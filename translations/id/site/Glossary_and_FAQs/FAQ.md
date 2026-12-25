@@ -1,137 +1,137 @@
 # Pertanyaan yang Sering Diajukan
 
-Daftar pertanyaan paling umum tentang Zcash. Untuk pemecahan masalah klien Zcash, silakan lihat [panduan pemecahan masalah resmi](https://zcash.readthedocs.io/en/latest/rtd_pages/troubleshooting_guide.html).
+Daftar pertanyaan yang paling sering diajukan tentang Zcash. Untuk mengatasi masalah pada klien Zcash, lihat [panduan pemecahan masalah resmi](https://zcash.readthedocs.io/en/latest/rtd_pages/troubleshooting_guide.html).
 
 ## Jawaban singkat
 
-<FaqGlance items='[{"label":"Buy ZEC","text":"On exchanges, DEXs or swap platforms.","href":"#how-can-i-acquire-zcash"},{"label":"Privacy","text":"Shielded transactions hide sender, amount and recipient.","href":"#is-zcash-really-private"},{"label":"zcashd","text":"Retired. Run Zebra, Zaino and Zallet instead.","href":"#zcashd-stopped-working-what-do-i-run-now"},{"label":"Ironwood","text":"Live since 28 July 2026. Shielded funds may need to move.","href":"#what-is-ironwood-and-do-i-need-to-do-anything"}]' />
+<FaqGlance items='[{"label":"Beli ZEC","text":"di exchange, DEX, atau platform swap.","href":"#how-can-i-acquire-zcash"},{"label":"Privasi","text":"transaksi shielded menyembunyikan pengirim, jumlah, dan penerima.","href":"#is-zcash-really-private"},{"label":"zcashd","text":"sudah pensiun. Gunakan Zebra, Zaino, dan Zallet sebagai gantinya.","href":"#zcashd-stopped-working-what-should-i-run-now"},{"label":"Ironwood","text":"aktif sejak 28 Juli 2026. Dana shielded mungkin perlu dipindahkan.","href":"#what-is-ironwood-and-do-i-need-to-do-anything"}]' />
 
 ## Dasar-dasar
 
-<FaqItem q="What is Zcash?">
+<FaqItem q="Apa itu Zcash?">
 
-Zcash adalah mata uang digital dengan transaksi yang cepat dan rahasia serta biaya rendah. Privasi adalah fitur utama Zcash. Mata uang ini memelopori penggunaan zero-knowledge proof untuk mengenkripsi semua transaksi.
+Zcash adalah mata uang digital dengan transaksi yang cepat dan rahasia serta biaya yang rendah. Privasi adalah fitur utamanya. Zcash memelopori penggunaan zero-knowledge proof untuk mengenkripsi transaksi.
 
-Tersedia beberapa dompet untuk pembayaran instan, seluler, aman, dan privat: [Wallets](/using-zcash/wallets)
-
-</FaqItem>
-
-<FaqItem q="How can I acquire Zcash?">
-
-Anda dapat membeli ZEC di [custodial exchanges](/using-zcash/custodial-exchanges), [DEXs](/using-zcash/dex), atau [centralized swap platforms](/using-zcash/centralized-swaps).
-
-Anda juga dapat membeli Zcash secara peer-to-peer atau mendapatkannya melalui penambangan.
+Ada beberapa wallet untuk pembayaran yang instan, aman, dan privat lewat ponsel: [Wallet](/using-zcash/wallets)
 
 </FaqItem>
 
-<FaqItem q="What is the difference between Zcash and other cryptocurrencies?">
+<FaqItem q="Bagaimana cara mendapatkan Zcash?">
 
-Zcash pada dasarnya lebih privat daripada Bitcoin atau Ethereum. Mata uang ini menawarkan waktu blok yang cepat (25 detik sejak NU7 diaktifkan pada November 2026, turun dari 75 detik), biaya rendah, dan peningkatan berkala.
+Kamu bisa membeli ZEC di [exchange kustodial](/using-zcash/custodial-exchanges), [DEX](/using-zcash/dex), atau [platform swap terpusat](/using-zcash/centralized-swaps).
 
-Pengguna dapat memilih transaksi **Transparan** atau **Terlindungi**. Untuk informasi selengkapnya, lihat [Ekosistem Terlindungi](https://electriccoin.co/blog/shielded-ecosystem).
+Kamu juga bisa membeli Zcash secara peer-to-peer atau mendapatkannya dari mining.
 
 </FaqItem>
 
-<FaqItem q="Is Zcash really Private?">
+<FaqItem q="Apa bedanya Zcash dengan mata uang kripto lain?">
 
-**Ya.** Zcash mengenkripsi data pengirim, jumlah, dan penerima untuk transaksi terlindungi.
+Zcash pada dasarnya lebih privat daripada Bitcoin atau Ethereum. Waktu bloknya cepat (25 detik sejak NU7 aktif pada November 2026, turun dari 75 detik), biayanya rendah, dan jaringannya rutin ditingkatkan.
+
+Pengguna bisa memilih transaksi **transparent** atau **shielded**. Untuk penjelasan lebih lanjut, lihat [Ekosistem Shielded](https://electriccoin.co/blog/shielded-ecosystem).
+
+</FaqItem>
+
+<FaqItem q="Apakah Zcash benar-benar privat?">
+
+**Ya.** Pada transaksi shielded, Zcash mengenkripsi data pengirim, jumlah, dan penerima.
 
 Zcash **tidak**:
 
-- Mengenkripsi transaksi multisignature (integrasi FROST masih tertunda)
-- Melindungi dari korelasi dengan transaksi transparan
+- Mengenkripsi transaksi multisignature (integrasi FROST masih dalam pengerjaan)
+- Melindungi dari korelasi dengan transaksi transparent
 - Menyembunyikan alamat IP
 
-Bacaan lebih lanjut: [Ekosistem Terlindungi](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
+Bacaan lanjutan: [Ekosistem Shielded](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
 
 </FaqItem>
 
-<FaqItem q="How is the Zcash protocol governed?">
+<FaqItem q="Bagaimana protokol Zcash diatur?">
 
-Protokol ini dikelola melalui proses **Proposal Peningkatan Zcash (ZIP)**. Siapa pun dapat mengajukan draf ZIP. Draf dibahas oleh komunitas dan diterima atau ditolak oleh editor ZIP:
+Protokol ini diatur lewat proses **Zcash Improvement Proposal (ZIP)**. Siapa pun bisa mengajukan draf ZIP. Draf dibahas oleh komunitas, lalu diterima atau ditolak oleh editor ZIP:
 
 - [Daira Hopwood](https://twitter.com/feministPLT) (Electric Coin Company)
 - [Deirdre Connolly](https://twitter.com/durumcrustulum) (Zcash Foundation)
 
-Keputusan dicatat dalam spesifikasi dan disahkan on-chain saat jaringan menerapkannya.
+Keputusan ditulis ke dalam spesifikasi dan disahkan on-chain saat jaringan menerapkannya.
 
 </FaqItem>
 
 ## Mengirim dan menerima
 
-<FaqItem q="Where is my Transaction?">
+<FaqItem q="Di mana transaksi saya?">
 
-Pertama, baca [panduan kami tentang penjelajah blok](/guides/blockchain-explorers). Lalu, periksa [Zcash Block Explorer](https://mainnet.zcashexplorer.app).
+Pertama, baca [panduan kami tentang block explorer](/guides/blockchain-explorers). Setelah itu, periksa [Zcash Block Explorer](https://mainnet.zcashexplorer.app/).
 
-Tidak ada batas waktu kedaluwarsa tetap selama 25 menit atau hitung mundur pengembalian dana otomatis. Periksa ketinggian kedaluwarsa yang tercatat di dompet Anda dan apakah pembayaran awal telah ditambang. Jika kedaluwarsa tanpa ditambang, pembayaran tersebut tidak diselesaikan on-chain; kedaluwarsa tidak membuat transaksi pengembalian dana. Biarkan dompet melakukan sinkronisasi sebelum mengikuti panduan untuk mencoba kembali. Lihat [pemecahan masalah transaksi](/using-zcash/transactions#troubleshooting-stuck-transactions) dan [ZIP 203](https://zips.z.cash/zip-0203).
+Tidak ada batas kedaluwarsa tetap 25 menit atau hitung mundur pengembalian dana otomatis. Periksa expiry height yang dicatat wallet kamu dan apakah pembayaran awalnya sudah masuk blok. Kalau transaksi kedaluwarsa sebelum masuk blok, transaksi itu tidak pernah terselesaikan on-chain; kedaluwarsa tidak membuat transaksi pengembalian dana. Biarkan wallet selesai sinkronisasi sebelum mengikuti panduan untuk mencoba lagi. Lihat [pemecahan masalah transaksi](/using-zcash/transactions#troubleshooting-stuck-transactions) dan [ZIP 203](https://zips.z.cash/zip-0203).
 
-**Alasan umum transaksi mungkin tidak muncul:**
+**Alasan umum transaksi tidak muncul:**
 
 - Koneksi terputus
 - Biaya transaksi terlalu rendah
 - Jaringan kelebihan beban
-- Terlalu banyak input transparan (ukurannya terlalu besar)
+- Terlalu banyak input transparent (ukurannya terlalu besar)
 
 **Tips agar berhasil:**
 
 - Gunakan koneksi yang stabil
 - Bayar biaya standar (atau lebih tinggi untuk prioritas)
-- Tunggu dan coba lagi nanti
+- Tunggu, lalu coba lagi nanti
 - Gunakan lebih sedikit input agar ukuran transaksi tetap kecil
 
 </FaqItem>
 
-## Perangkat lunak dan peningkatan
+## Perangkat lunak dan peningkatan jaringan
 
-<FaqItem q="zcashd stopped working, what do I run now?">
+<FaqItem q="zcashd berhenti bekerja, sekarang saya harus menjalankan apa?">
 
-zcashd sudah dihentikan. Versi 6.20.0 mematikan dirinya sendiri pada blok 3417100 tanggal 18 Juli 2026, dan tidak pernah mendukung Ironwood (NU6.3), jadi tidak ada versi yang lebih baru untuk ditingkatkan.
+zcashd sudah pensiun. Versi 6.20.0 mematikan dirinya sendiri di blok 3417100 pada 18 Juli 2026 dan tidak pernah mendukung Ironwood (NU6.3), jadi tidak ada versi lebih baru untuk ditingkatkan.
 
-Sebagai gantinya, jalankan stack Z3. Tiga program membagi tugas yang sebelumnya dilakukan sendiri oleh zcashd:
+Jalankan stack Z3 sebagai gantinya. Tiga program membagi tugas yang dulu dikerjakan zcashd sendirian:
 
 - **[Zebra](/zcash-tech/zebra-full-node)** memvalidasi chain
-- **[Zaino](/zcash-tech/zaino)** mengindeksnya dan menyediakan data dompet
-- **[Zallet](/zcash-tech/zallet)** menyimpan dana Anda
+- **[Zaino](/zcash-tech/zaino)** mengindeks chain dan menyediakan data wallet
+- **[Zallet](/zcash-tech/zallet)** menyimpan dana kamu
 
-[Zakura](/zcash-tech/zakura-node) adalah full node alternatif. Perangkat ini juga menjalankan zcashd di atasnya, yang berguna jika perangkat lunak lain masih mengharapkan antarmuka lama.
+[Zakura](/zcash-tech/zakura-node) adalah full node alternatif. Zakura juga menjalankan zcashd di atasnya, yang berguna kalau perangkat lunak lain masih mengharapkan antarmuka lama.
 
-Mulailah dengan [panduan migrasi](/guides/migration-guide-zcashd-to-zebrad-zallet).
-
-</FaqItem>
-
-<FaqItem q="How do I move my zcashd wallet to Zallet?">
-
-Zallet memigrasikan `wallet.dat` yang sudah ada, sehingga dana dan alamat Anda tetap tersimpan.
-
-Cadangkan `wallet.dat` terlebih dahulu, lalu ikuti [panduan migrasi](/guides/migration-guide-zcashd-to-zebrad-zallet). Simpan cadangan tersebut sampai Anda memastikan saldo di Zallet.
-
-[Zalletreferensi cepat](/using-zcash/zallet-quick-reference-guide) mencakup perintah yang digunakan sehari-hari setelah Anda selesai bermigrasi.
+Mulailah dari [panduan migrasi](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
 </FaqItem>
 
-<FaqItem q="What is Ironwood, and do I need to do anything?">
+<FaqItem q="Bagaimana cara memindahkan wallet zcashd saya ke Zallet?">
 
-Ironwood adalah peningkatan jaringan NU6.3, yang aktif di mainnet sejak blok 3,428,143 pada 28 Juli 2026. Peningkatan ini menambahkan pool terlindungi yang dibangun berdasarkan circuit yang telah diperbaiki dan menyegel pool [Orchard](/using-zcash/shielded-pools) yang lebih lama, sehingga siapa pun dapat memverifikasi bahwa tidak ada ZEC yang dipalsukan.
+Zallet memigrasikan `wallet.dat` yang sudah ada, jadi dana dan alamat kamu tetap tersimpan.
 
-**Jika Anda memiliki dana terlindungi, dana tersebut mungkin perlu dipindahkan.** Nilai hanya dapat keluar dari Orchard melalui [turnstile](/zcash-tech/the-turnstile), dan dompet menangani pemindahan ini pada waktu dan dengan cara yang berbeda-beda. Tanyakan kepada penyedia dompet Anda sebelum memindahkan apa pun secara manual.
+Cadangkan `wallet.dat` terlebih dahulu, lalu ikuti [panduan migrasi](/guides/migration-guide-zcashd-to-zebrad-zallet). Simpan cadangan itu sampai kamu memastikan saldomu ada di Zallet.
 
-Baca [Ironwood](/zcash-tech/ironwood) untuk mengetahui perubahan yang terjadi dan alasannya.
-
-</FaqItem>
-
-<FaqItem q="Which full node should I run?">
-
-**[Zebra](/zcash-tech/zebra-full-node)** adalah pengganti langsung untuk zcashd dan node yang digunakan sebagai acuan dalam panduan migrasi. Pilih ini kecuali Anda memiliki alasan untuk tidak menggunakannya.
-
-**[Zakura](/zcash-tech/zakura-node)** adalah implementasi kedua yang dirancang untuk skala besar, dengan sinkronisasi yang lebih cepat dan pemangkasan blok bawaan. Pilih ini jika Anda memerlukan fitur tersebut atau bergantung pada perangkat lunak yang masih berkomunikasi dengan zcashd.
-
-Keduanya memvalidasi chain yang sama, jadi ini adalah pilihan operasional, bukan pilihan konsensus.
+[Referensi cepat Zallet](/using-zcash/zallet-quick-reference-guide) berisi perintah yang dipakai sehari-hari setelah migrasi selesai.
 
 </FaqItem>
 
-<FaqItem q="Where do I look up a term from a release note?">
+<FaqItem q="Apa itu Ironwood, dan apakah saya perlu melakukan sesuatu?">
 
-Lihat [Zcash Library](/glossary-and-faqs/zcash-library). Sumber ini membahas perangkat lunak node dan dompet, pool terlindungi, serta angka ZIP yang paling sering muncul.
+Ironwood adalah peningkatan jaringan NU6.3, aktif di mainnet sejak blok 3,428,143 pada 28 Juli 2026. Ironwood menambahkan pool shielded yang dibangun di atas circuit yang sudah diperbaiki dan menyegel pool [Orchard](https://zcash.readthedocs.io/en/latest/rtd_pages/orchard.html) yang lebih lama, sehingga siapa pun bisa memverifikasi bahwa tidak ada ZEC yang dipalsukan.
+
+**Kalau kamu memegang dana shielded, dana itu mungkin perlu dipindahkan.** Nilai hanya bisa keluar dari Orchard lewat [turnstile](https://electriccoin.co/blog/explaining-turnstile-migration-from-sprout-to-sapling), dan setiap wallet menangani pemindahan ini pada waktu dan dengan cara yang berbeda. Tanyakan ke penyedia wallet kamu sebelum memindahkan apa pun secara manual.
+
+Baca [Ironwood](/zcash-tech/ironwood) untuk mengetahui apa yang berubah dan alasannya.
+
+</FaqItem>
+
+<FaqItem q="Full node mana yang harus saya jalankan?">
+
+**[Zebra](/zcash-tech/zebra-full-node)** adalah pengganti langsung zcashd dan node yang diasumsikan dalam panduan migrasi. Pilih ini kecuali kamu punya alasan untuk tidak memakainya.
+
+**[Zakura](/zcash-tech/zakura-node)** adalah implementasi kedua yang dirancang untuk skala besar, dengan sinkronisasi lebih cepat dan pemangkasan blok bawaan. Pilih ini kalau kamu membutuhkan fitur tersebut, atau kalau kamu bergantung pada perangkat lunak yang masih berkomunikasi dengan zcashd.
+
+Keduanya memvalidasi chain yang sama, jadi ini pilihan operasional, bukan pilihan konsensus.
+
+</FaqItem>
+
+<FaqItem q="Di mana saya bisa mencari istilah dari catatan rilis?">
+
+Lihat [Zcash Library](/glossary-and-faqs/zcash-library). Library ini membahas perangkat lunak node dan wallet, pool shielded, serta nomor ZIP yang paling sering muncul.
 
 </FaqItem>
 
@@ -139,10 +139,13 @@ Lihat [Zcash Library](/glossary-and-faqs/zcash-library). Sumber ini membahas per
 
 | Kesalahpahaman | Jawaban yang benar |
 | --- | --- |
-| Apakah Zcash adalah koin terpusat? | Tidak. Perjanjian merek dagang mencegah Zcash Foundation atau ECC bertindak bertentangan dengan konsensus komunitas. Tata kelola terbukti terdesentralisasi (lihat [Messari report](https://messari.io/report/decentralizing-zcash)). Jajak pendapat komunitas, ZecHub, dan Zcash Foundation A/V Club semuanya memungkinkan partisipasi luas. |
-| Apakah Zcash memiliki pintu belakang? | Tidak. Baik Zcash maupun perangkat lunak kriptografi apa pun yang kami buat tidak memiliki pintu belakang, dan tidak akan pernah memilikinya. |
-| Apakah Zcash dikendalikan oleh perusahaan? | Tidak benar. Meskipun kami bermitra dengan perusahaan untuk penelitian, Zcash tetap berkomitmen pada desentralisasi. Berbagai organisasi otonom bekerja sama untuk mendukung hak atas penyimpanan mandiri dan privasi. |
-| Zcash memiliki privasi terbatas dibandingkan dengan koin privasi lainnya | Tidak. Privasi bergaya Monero/Grin mengandalkan umpan (yang dapat dikalahkan). Zcash mengenkripsi semua data transaksi terlindungi sehingga setiap transaksi di dalam pool tidak dapat dibedakan. Lihat [Privasi Tidak Cukup?](https://electriccoin.co/blog/not-private-enough-mixers-and-decoys-wont-protect-you-for-long/). |
+| Apakah Zcash koin yang terpusat? | Tidak. Perjanjian merek dagang mencegah Zcash Foundation atau ECC bertindak melawan konsensus komunitas. Tata kelolanya terbukti terdesentralisasi (lihat [laporan Messari](https://messari.io/report/an-analysis-of-zcash-governance)). Jajak pendapat komunitas, ZecHub, dan Zcash Foundation A/V Club semuanya memungkinkan partisipasi yang luas. |
+| Apakah Zcash punya pintu belakang? | Tidak. Baik Zcash maupun perangkat lunak kriptografi apa pun yang kami buat tidak punya pintu belakang, dan tidak akan pernah punya. |
+| Apakah Zcash dikendalikan oleh sebuah perusahaan? | Tidak benar. Meskipun kami bermitra dengan perusahaan untuk riset, Zcash tetap berkomitmen pada desentralisasi. Berbagai organisasi otonom bekerja sama untuk mendukung hak atas penyimpanan mandiri dan privasi. |
+| Privasi Zcash terbatas dibandingkan koin privasi lain | Tidak. Privasi ala Monero/Grin mengandalkan umpan (yang bisa dikalahkan). Zcash mengenkripsi semua data transaksi shielded sehingga setiap transaksi di dalam pool tidak bisa dibedakan satu sama lain. Lihat [Privasi Saja Tidak Cukup?](https://electriccoin.co/blog/not-private-enough-mixers-and-decoys-wont-protect-you-for-long/) |
+
+---
 
 **Terakhir diperbarui:** Oktober 2026
+
 **Ingin berkontribusi?** [Edit halaman ini di GitHub](https://github.com/ZecHub/zechub/edit/main/site/Glossary_and_FAQs/FAQ.md)
