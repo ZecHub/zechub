@@ -8,7 +8,7 @@
 
 What you'll take away: why shielded Zcash needs nullifiers at all, how Sprout, Sapling and Orchard each compute them, which keys can recognise them, and why the "Faerie Gold" attack shaped their design.
 
-Transparent Zcash works like Bitcoin. A transaction names the earlier output it spends, and every node can see that the output is now gone. Shielded Zcash can't do that, because naming the note being spent would show who paid whom. So the [Zcash Protocol Specification](https://zips.z.cash/protocol/protocol.pdf) splits the job in two. When a note is created, only its **note commitment** goes on chain, and it is added to the pool's note commitment tree. When the note is spent, the transaction reveals its **nullifier** instead, a value derived from the note and the owner's key that can't be linked back to the commitment.
+Transparent Zcash works like Bitcoin. A transaction names the earlier output it spends, and every node can see that the output is now gone. Shielded Zcash can't do that, because naming the note being spent would show who paid whom. So the [Zcash Protocol Specification](https://zips.z.cash/protocol/protocol.pdf) splits the job in two. When a note is created, only its **note commitment** goes on chain, and it is added to the pool's [note commitment tree](../zcash-tech/note-commitment-trees-and-anchors). When the note is spent, the transaction reveals its **nullifier** instead, a value derived from the note and the owner's key that can't be linked back to the commitment.
 
 Why this matters. Every shielded spend in Zcash, in every pool, relies on two facts about nullifiers: each note has exactly one, and each one can appear on chain only once. The first is what makes a double spend detectable. The second is a consensus rule every full node enforces. Together they let Zcash keep a public, checkable rule against spending the same money twice while hiding which money was spent.
 
@@ -119,6 +119,7 @@ No. A nullifier stays in its pool's set for good, because removing it would allo
 
 ## Related Pages
 
+- [Note Commitment Trees and Anchors](./Note_Commitment_Trees_and_Anchors.md) — the tree that records every note, and the anchors spends prove against
 - [Orchard](./Orchard.md) — the shielded protocol behind the Orchard and Ironwood pools
 - [Sapling](./Sapling.md) — the protocol that tied ρ to a note's position
 - [Sprout](./Sprout.md) — Zcash's first shielded protocol
