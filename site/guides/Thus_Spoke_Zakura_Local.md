@@ -27,16 +27,27 @@ Account 1 starts with 5 Ironwood ZEC. Use the dashboard or CLI to fund other acc
 
 ---
 
+## Updating from v0.4.1
+
+- `ths update` on v0.4.1 runs the installer built into v0.4.1, which pulls the new release's Docker images before it replaces the launcher. To upgrade without Docker, run `THS_SKIP_IMAGE_PULL=1 ths update 0.5.0`; the first `ths start` then installs the matching native runtime.
+- Native is now the default, so remove `--native` from existing commands and scripts. Add `--docker` where you want containers.
+- **Recreate your instances.** v0.5.0 moves the wallet to Zakura Common 4.0.0 and Zakura 1.7.0, so stop and start each instance after updating to initialise a fresh chain and wallet.
+- `ths update --check` only reports whether a newer release exists.
+
+---
+
 ## Mining controls
 
-v0.5.0 adds several ways to control block production:
+`ths start` picks one mining mode for the whole life of the server, so the flags below can't be combined. v0.5.0 adds the last three:
 
-| Mode | Command | Use case |
-|------|---------|----------|
-| Manual | Default or `--no-auto-mine` | Precise control over when blocks are produced |
-| Fixed interval | `ths start --block-time <SECONDS>` | Simulate steady block times |
-| Mempool-triggered | `ths start --mine-on-mempool` | Mine as soon as a transaction appears |
-| Disable auto-mine | `--no-auto-mine` | Full manual control |
+| Mode | Command | What it does |
+|------|---------|--------------|
+| Auto (default) | `ths start` | Each payment, faucet and treasury operation mines its own confirming block |
+| Fixed interval | `ths start --block-time <SECONDS>` | A background task mines an empty block every `SECONDS` seconds (simulates steady block times) |
+| Mempool | `ths start --mine-on-mempool` | A background task mines a block when the mempool holds a new, nonempty set of transactions |
+| Manual | `ths start --no-auto-mine` | Nothing is mined automatically; payments stay pending until you run `ths mine <BLOCKS>` |
+
+Startup funding completes in every mode. Blocks from the interval or mempool task don't count toward a `ths mine` request.
 
 Example for a 10-second block interval:
 
@@ -48,13 +59,16 @@ ths start --block-time 10
 
 ## Configurable NU7 activation
 
-You can choose the block height at which NU7 activates:
+You can choose the block height at which NU7 activates. The default is `1`, so NU7 is active from the start. Startup mines roughly 105 blocks, so pick a height above that to get an instance that starts under NU6.3 rules (Ironwood is still active from block 1):
 
 ```bash
-ths start --nu7-height 100
+ths start --nu7-height 200
+ths mine 100   # mine past height 200: NU7 activates at the chosen block
 ```
 
-The chosen height is shown on the Network page of the dashboard. This is useful for testing wallet and protocol behaviour both before and after NU7 activation on a private chain.
+Payments built before the activation height use the NU6.3 branch ID, and rollbacks and reorgs can cross the activation block in either direction. This is useful for testing wallet and protocol behaviour both before and after NU7 activation on a private chain.
+
+The chosen height is shown on the Network page of the dashboard (and as `nu7_activation_height` in `GET /api/v1/status`). It is fixed for the life of the instance: to use another height, start a new instance. `ths run` always activates NU7 at height 1.
 
 ---
 
@@ -73,6 +87,7 @@ ths rpc getinfo
 
 ## Other useful CLI commands
 
+- `ths mine <BLOCKS>` — mine blocks now and sync the wallet (confirmations, expiry, coinbase maturity)
 - `ths completions` — generate shell completions
 - `ths wallet send --to-address <ADDRESS>` — send to an external address
 - `ths wallet quote` — obtain a payment quote
@@ -101,7 +116,7 @@ ths start --docker
 ## Related
 
 - [Zakura Node](/zcash-tech/zakura-node)
-- [Thus Spoke Zakura on Akash](/guides/thus-spoke-zakura-akash) (cloud deployment)
+- [Thus Spoke Zakura on Akash](/guides/thus-spoke-zakura-akash) (cloud deployment; the Akash template still runs v0.4.1 with Docker images)
 - [Zcash Node RPC and Indexing](/guides/zcash-node-rpc-and-indexing)
 - Official book and docs: [github.com/zcashlabs/thus-spoke-zakura/tree/main/book](https://github.com/zcashlabs/thus-spoke-zakura/tree/main/book)
 - Website: [ths.zypherpunk.xyz](https://ths.zypherpunk.xyz/)
