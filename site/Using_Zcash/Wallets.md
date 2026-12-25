@@ -601,14 +601,15 @@
 
 ## [Wizard Wallet](https://wizardwallet.app/)
 ![logo](/content-images/wallets/wizard-wallet.webp "Wizard Wallet")
-- Devices: Mobile | Desktop
- - Operating System: Android | iOS | macOS
+ - Source Code: https://gitlab.com/principle-zero-labs-group/wizard
+ - Devices: Mobile | Desktop
+ - Operating System: Android | macOS
  - Wallet Support: Seed Phrase | 24-Word Seed Phrase | Self-Custodial | Secure Key Storage
- - Pools: Transparent | Shielded (Pool Specification Not Disclosed)
- - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | .zcash Names | Payment Notifications | Biometric Authentication
- - NU7: Not Verified
+ - Pools: Transparent | Sapling | Orchard | Ironwood
+ - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | .zcash Names | Payment Notifications | Biometric Authentication | NEAR Intents | OHTTP
+ - NU7: Compatible
  - Stage: Beta
- - Source: Closed Source
+ - Source: Open Source
 
 ---
 
