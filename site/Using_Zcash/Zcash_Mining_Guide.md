@@ -41,7 +41,7 @@ This guide focuses on mining Zcash using personal hardware. ASICs are far more e
 
 ### Block time and rewards
 
-NU7 activated ZIP 218, which shortens the target block time from 75 seconds to 25 seconds (3,456 blocks per day) and sets the block subsidy to 0.52083333 ZEC. Of each subsidy, 80% goes to the miner (~0.4167 ZEC), 12% to a coinholder-controlled fund, and 8% to Zcash Community Grants. Daily issuance remains roughly the same as before NU7 because blocks arrive three times as often. The halving interval is 5,040,000 blocks. See [Zcash Monetary Policy](/start-here/zcash-monetary-policy) for the full schedule.
+NU7 activated ZIP 218, which shortens the target block time from 75 seconds to 25 seconds (3,456 blocks per day) and sets the block subsidy to 0.52083333 ZEC. Of each subsidy, 80% goes to the miner (~0.4167 ZEC), 12% to a coinholder-controlled fund, and 8% to the Future Dev and Legal Defense Fund Lockbox. That 8% went to Zcash Community Grants until NU8 activated at block 3,685,000 on 17 December 2026 ([ZIP 1018](https://zips.z.cash/zip-1018)). Daily issuance remains roughly the same as before NU7 because blocks arrive three times as often. The halving interval is 5,040,000 blocks. See [Zcash Monetary Policy](/start-here/zcash-monetary-policy) for the full schedule.
 
 For a miner this means blocks and pool shares arrive more often, with a smaller reward each. Your expected share of the daily reward still depends on your hashrate compared with the whole network.
 
