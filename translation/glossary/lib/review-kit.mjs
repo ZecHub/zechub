@@ -79,6 +79,8 @@ const unquote = (s) => s.trim().replace(/^["\u201c\u201d']+|["\u201c\u201d']+$/g
 const isOptionsList = (s) => /\s\/\s/.test(s);
 const fmt = (n) => n.toLocaleString("en-US");
 
+const isDivider = (line) => /^\s*\|[\s:|-]+\|\s*$/.test(line ?? "");
+
 function splitRow(line) {
   // "| a | b \| c |" -> ["a", "b | c"]. Escaped pipes stay inside the cell.
   const body = line.trim().replace(/^\|/, "").replace(/\|$/, "");
@@ -157,7 +159,7 @@ export function parseKit(md) {
     if (/^#{1,6}\s/.test(line)) marker = null;
     const m = line.match(/^\(`([A-Za-z]+)`/);
     if (m) marker = m[1];
-    if (!line.trim().startsWith("|") || !/^\s*\|[\s:|-]+\|\s*$/.test(lines[i + 1] ?? "")) continue;
+    if (!line.trim().startsWith("|") || !isDivider(lines[i + 1])) continue;
     const header = splitRow(line);
     const confirm = header.findIndex((h) => h.includes("\u2705"));
     if (confirm < 0) {
@@ -783,13 +785,18 @@ export function markAllOk(md) {
   let confirm = -1;
   for (let i = 0; i < lines.length; i++) {
     const l = lines[i];
-    if (fenced[i] || !l.startsWith("|")) { confirm = -1; continue; }
-    if (/^\|[\s:|-]+\|$/.test(l)) continue;
-    const cells = splitRow(l);
-    if (cells.some((c) => c.includes("\u2705"))) { confirm = cells.findIndex((c) => c.includes("\u2705")); continue; }
+    if (fenced[i] || !l.trimStart().startsWith("|")) { confirm = -1; continue; }
+    // Only a table header chooses the column. Notes may contain ✅ too.
+    if (isDivider(lines[i + 1])) {
+      confirm = splitRow(l).findIndex((c) => c.includes("\u2705"));
+      i++;
+      continue;
+    }
     if (confirm < 0) continue;
-    cells[confirm] = cells[confirm] || "OK";
-    lines[i] = row(cells);
+    const cells = splitRow(l);
+    if (cells[confirm] !== "") continue;
+    cells[confirm] = "OK";
+    lines[i] = l.match(/^\s*/)[0] + row(cells) + (l.endsWith("\r") ? "\r" : "");
   }
   return lines.join("\n");
 }

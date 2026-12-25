@@ -477,3 +477,21 @@ test("review-instructions.json: every entry has text and a boolean machine flag,
     for (const kw of ["`OK`", "`keep English`", "ID", "Notes", "\u2705"]) assert.ok(v.text.includes(kw), `${l} lacks ${kw}`);
   }
 });
+
+test("markAllOk: a check mark in Notes cannot redirect later confirmations", () => {
+  const first = "| 1 | wallet | wallet | Dompet |  | ✅ verified |\n";
+  const second = "| 2 | fee | fee | Biaya |  |  |\n";
+  const out = markAllOk(FENCE_HEAD + first + second);
+  const [a, b] = parseKit(out)[0].rows;
+  assert.equal(a.confirmed, "OK");
+  assert.equal(b.confirmed, "OK");
+  assert.equal(b.notes, "");
+  assert.equal(markAllOk(out), out);
+});
+
+test("markAllOk: keep CRLF delimiters and existing decisions byte-for-byte", () => {
+  const reviewed = "| 1 | wallet | wallet | Dompet |Keep|  |\n";
+  const blank = "| 2 | fee | fee | Biaya |  |  |\n";
+  const md = (FENCE_HEAD + reviewed + blank).replaceAll("\n", "\r\n");
+  assert.equal(markAllOk(md), md.replace("Biaya |  |", "Biaya | OK |"));
+});
