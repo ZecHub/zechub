@@ -9,8 +9,8 @@
 - Operating System: Android | iOS
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Hardware | Keystone | Ledger | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Address Book | CrossPay | Flexa Payments | NEAR Intents | Offline Signing | Payment Request | Shielded Memo | Spend before Sync | TEX Address | Tor Support | Voting | OHTTP
-- NU7: Compatible
+- Features: Address Book | CrossPay | Flexa Payments | NEAR Intents | Offline Signing | Payment Request | Shielded Memo | Spend before Sync | TEX Address | Tor Support | Voting | OHTTP | Post-Quantum Transparent Address (Bonsai)
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -47,9 +47,9 @@
 - Operating System: Android | iOS | Windows | Linux | macOS
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sapling | Ironwood
-- Features: Address Book | Financial Insights | Batch Payments (desktop only) | Payment Request | PepperSync | Shielded Memo | Swaps | TEX Address | Testnet Support
+- Features: Address Book | Financial Insights | Batch Payments (desktop only) | Payment Request | PepperSync | Shielded Memo | Swaps | TEX Address | Testnet Support | Send to Post-Quantum Address
 - Nym Mixnet: Supported
-- NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -62,7 +62,7 @@
 - Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Automatic Shielding | Multi Coin | Shielded Memo | Spend before Sync | Swaps | TEX Address | ZNS Names
-- NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -75,7 +75,7 @@
 - Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: CrossPay | Multi Coin | Spend before Sync | Swaps | ZNS Names | TEX Address
-- NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -101,7 +101,6 @@
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Address Rotation | Batch Payments | Encrypted Backup | Multisig - FROST | Multi Account | Offline Signing | Shielded Memo | Testnet Support | Tor Support | Voting | TEX Address
 - Nym Mixnet: Supported
-- NU7: Compatible
 - NU8: Compatible
 - Source: Open Source
 
@@ -115,7 +114,7 @@
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Address Book | Address Rotation | Automatic Shielding | Batch Payments | Multi Coin | Shielded Memo | Swaps | Tor Support
-- NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -141,7 +140,7 @@
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address
 - Pools: Transparent | Sapling | Ironwood
 - Features: Command Line Interface | PepperSync | Shielded Memo | TEX Address | Testnet Support
-- NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -155,7 +154,6 @@
 - Pools: Transparent | Sapling | Ironwood
 - Features: RPC Interface | Shielded Memo | TEX Address | Testnet Support
 - Stage: Beta
-- NU7: Compatible
 - NU8: Compatible
 - Source: Open Source
 
@@ -203,12 +201,12 @@
 ## [Zucchini](https://zucchinifi.xyz/)
 ![logo](/content-images/wallets/zucchini.webp "Zucchini")
 - Source Code: https://github.com/zucchini-wallet/z-interface
-- Devices: Web
-- Operating System: Browser
-- Wallet Support: Seed Phrase | Unified Address
+- Devices: Mobile | Web (Browser Extension)
+- Operating System: Android | Browser (Chrome Extension)
+- Wallet Support: Seed Phrase | Wallet Import | Self-Custodial | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Swaps | ZNS Names | X Tipping
-- NU7: Compatible
+- Features: Swaps | ZNS Names | X Tipping | Bonsai (Post-Quantum) Addresses | DApp Connections | Cross-Chain Payments (NEAR) | QR Payments | Encrypted Backup
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -221,7 +219,7 @@
 - Wallet Support: Seed Phrase | Unified Address | Hardware | Keystone | Ledger | Self-Custodial
 - Pools: Transparent | Sapling | Ironwood
 - Features: Multi Account | Payment Request | Pool Transfer | Shielded Memo
-- NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -346,8 +344,7 @@
 - Operating System: Windows | macOS | Linux | Android | iOS
 - Wallet Support: Seed Phrase | Unified Address | Hardware | Keystone | Ledger | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Gift Cards | NEAR Intents | Offline Signing | Shielded Memo | Testnet Support | Voting | TEX Address
-- NU7: Compatible
+- Features: Gift Cards | NEAR Intents | Offline Signing | Shielded Memo | Testnet Support | Voting | TEX Address | Post-Quantum Vault (Bonsai)
 - NU8: Compatible
 - Source: Open Source
 
@@ -360,8 +357,8 @@
 - Operating System: Browser
 - Wallet Support: Seed Phrase | Unified Address | Hardware | Keystone | Ledger | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: DApp Connections | Lending & Borrowing | Swaps | TEX Address | ZNS Names | Voting
-- NU7: Compatible
+- Features: DApp Connections | Lending & Borrowing | Swaps | TEX Address | ZNS Names | Voting | Post-Quantum Transparent Address (Bonsai)
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -428,7 +425,6 @@
 - Pools: Ironwood
 - Features: Address Book | I2P Support | Shielded Memo | Tor Support | Transaction Export
 - Nym Mixnet: Supported
-- NU7: Compatible
 - NU8: Compatible
 - Source: Open Source
 - Stage: Beta
@@ -496,7 +492,6 @@
 - Pools: Transparent | Orchard | Ironwood | Penumbra Shielded
 - Features: Address Book | Automatic Shielding | Cross-Chain Bridge | DApp Connections | Encrypted Backup | Fiat Off-ramp | Multi Account | Multi Coin | Shielded Memo | Shielded Transactions | Shielded USDC | Swaps | Multisig - FROST | Messenger | NEAR Intents | Offline Signing | Payment Request | Pool Transfer | QR Payments | Reproducible Build | TEX Address | Testnet Support | Voting | TEX Address
 - Nym Mixnet: Supported
-- NU7: Compatible
 - NU8: Compatible
 - Source: Open Source
 
@@ -594,7 +589,7 @@
  - Wallet Support: Seed Phrase | Offline Signing | QR Code Transaction Signing | Self-Custodial
  - Pools: Transparent | Sapling | Orchard | Ironwood
  - Features: Air-Gapped Signing | Shielded Transactions | On-Demand Shielding | QR Code Communication | Offline Private Key Storage
- - NU7: Ready
+ - NU8: Ready
  - Source: Open Source
 
 ---
@@ -659,6 +654,18 @@
 - Wallet Support: Seed Phrase | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: ZEC Support | Multi Coin | Shielded Memo | Shielded Transactions | Swaps
-- NU7: Compatible
+- NU8: Compatible
+- Source: Open Source
+
+---
+
+## [Zipherd](https://zecblock.com/zipherd)
+![logo](/content-images/wallets/Zipherd.webp "Zipherd")
+- Source Code: https://github.com/atmospherelabs-dev/zipher-server
+- Devices: Server (CLI / JSON-RPC API)
+- Operating System: Linux (x86_64 | aarch64)
+- Wallet Support: Seed Phrase | Wallet Import | Viewing Keys | Cold Signing | Self-Custodial | Unified Address | 24-Word Seed Phrase
+- Pools: Transparent | Orchard | Ironwood
+- Features: Shielded Transactions | Offline Signing (PCZT) | Watch-Only Wallet | Multi Wallet | Pool Transfer (Sapling to Ironwood) | Batch Payouts | Deposit Webhooks | Bitcoin Core-style |JSON-RPC | Testnet Support | Voting | Post-Quantum Transparent Address (Bonsai)  
 - NU8: Compatible
 - Source: Open Source
