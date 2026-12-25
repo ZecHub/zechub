@@ -26,7 +26,7 @@ IPFS stores content as blocks identified by CIDs. Adding a file stores it on you
 
 For this example we are creating a simple website.
 
-[Example Site](https://squirrel.surf/)
+[Example Site](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/) (archived copy; original offline)
 
 **Step 1:** If you are unfamiliar with web design write the main content for your website including Title, Main Body of text, with links to other pages/site & footers.
 
@@ -91,7 +91,7 @@ In our case the CID = QmW2UEfap1vrRRvS5H9wed8qmsx4WsvXBk3GPGVVfWx3r3
 
 ## IPNS
 
-Interplanetary Naming System (IPNS) allows you to update the IPFS CIDs associated with your website and still serve a static link. It is provided as a key.
+InterPlanetary Naming System (IPNS) allows you to update the IPFS CIDs associated with your website and still serve a static link. It is provided as a key.
 
 
 <a href="">
