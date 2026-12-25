@@ -251,6 +251,7 @@ guides/Zero-Knowledge_vs_Decoys.md
 guides/Zgo_Payment_Processor.md
 guides/Zingolib_and_Zaino_Tutorial.md
 guides/Zkool_Multisig.md
+guides/Zodl_Wallet_Guide.md
 tutorials/shieldedNewsletter/daoAddresses.md
 tutorials/shieldedNewsletter/mynewsletter.md
 tutorials/shieldedNewsletter/readme.md
