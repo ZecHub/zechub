@@ -13,7 +13,7 @@ The scripts live in [`site/tutorials/shieldedNewsletter`](https://github.com/Zec
 ## What you need
 
 - Zebra 8.0.0 or later, fully synced on the same machine, with RPC bound to localhost. Zallet reads Zebra's state directly and no longer uses Zaino. That needs a `zebrad` built with the `indexer` feature (`git checkout v8.0.1`, then `cargo build --release -p zebrad --features indexer` in the Zebra repo; the release binaries and Docker images do not include it). In the `[rpc]` section of `zebrad.toml`, set `listen_addr = "127.0.0.1:8232"` and `indexer_listen_addr = "127.0.0.1:8230"`; Zebra leaves both off by default. Zebra 7.x and the 8.0.0 release candidates cannot follow Mainnet past [NU8](/zcash-tech/nu8) (block 3,685,000, 17 December 2026).
-- Zallet `v0.1.0-beta.5` or newer, wallet build, with its RPC bound to localhost. The book lists `z_sendmany` as implemented. A numeric fee is rejected: if you pass `fee`, it must be `null`, because Zallet always uses the ZIP 317 fee.
+- Zallet `v0.1.0-beta.5` or newer, wallet build, on Linux, with its RPC bound to localhost. The book lists `z_sendmany` as implemented. A numeric fee is rejected: if you pass `fee`, it must be `null`, because Zallet always uses the ZIP 317 fee.
 - A funded account whose Unified Address can spend shielded funds.
 - Recipient Unified Addresses. A memo on a transparent address is an error. Since NU8, Zallet also rejects a payment that can only go to a Sapling receiver, unless the transaction is funded only from Sapling notes.
 
