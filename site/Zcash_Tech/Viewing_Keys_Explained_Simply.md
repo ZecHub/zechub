@@ -8,7 +8,7 @@
 
 - A **viewing key** allows someone to view your shielded Zcash payments, but they cannot spend any of your funds.
 - An **incoming** viewing key shows when funds are received. A **full** viewing key also shows when funds are sent.
-- The viewing key covers your entire **account**, including past and future transactions. Creating a new address within the same account does not prevent someone with the viewing key from seeing all activity.
+- The viewing key covers your entire **account**, including past and future transactions. Creating a new address within the same account does not prevent the key holder from seeing payments to that address.
 - Once you share a viewing key, you cannot revoke access. The only option is to move your ZEC to a different account.
 - A viewing key provides insight into a single account. However, it does not prove you have no other accounts.
 
@@ -66,7 +66,7 @@ Zcash's developers wrote a document, [ZIP 310](https://zips.z.cash/zip-0310), ab
 - **Who paid.** A shielded payment doesn't carry the sender's address.
 - **Whether a payment was really a sale.** Maya moving ZEC from another account of her own can look absolutely identical to a customer paying her.
 - **Whether there is another account.** The key opens one account and says nothing about the rest. An auditor who needs the full picture still has to ask.
-- **Quite the whole balance.** The total the auditor calculates is a minimum. Two people who deliberately bypass the normal way of sending funds can leave a payment out of view. In everyday use the total is exact.
+- **The exact balance in every situation.** The total the auditor calculates is a minimum. Two people who deliberately bypass the normal way of sending funds can leave a payment out of view. In everyday use the total is exact.
 
 A viewing key is strong evidence about the payments it shows. For everything outside the account, the accountant is back to trusting Maya.
 
@@ -76,7 +76,7 @@ A viewing key is strong evidence about the payments it shows. For everything out
 
 A viewing key is a piece of information, and no one can be forced to forget it. There is no button that cancels it.
 
-If you want to end someone's access, create a **new account** and move your ZEC there. A new address in the old account does not change anything, because the old key still provides access to that account. The holder will see the money leave. They won't see what you do with it afterwards, but they will keep the old transaction history for good.
+If you want to end someone's access, create a **new account** and move your ZEC there. A new address in the old account does not change anything, because the old key still provides access to that account. The holder of a full viewing key will see the funds leave. The holder of an incoming viewing key won't. Neither will see what you do with the funds afterwards, but both will keep the old transaction history they could already read.
 
 Planning ahead is easier. Maya could open a separate account for the studio before the first student pays. Her accountant gets the key to that account, and her rent, her sister and her holiday fund were never included.
 
