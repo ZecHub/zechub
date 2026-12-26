@@ -1,100 +1,100 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Crosslink_Protocol.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="ページを編集"/>
 </a>
 
-# Crosslink プロトコル（Protocol）
+# Crosslinkプロトコル
 
-Crosslinkは、Zcashのコンセンサス（consensus）の次段階として提案されている設計であり、プルーフ・オブ・ワーク（Proof-of-Work、PoW）とプルーフ・オブ・ステーク（Proof-of-Stake、PoS）のハイブリッドです。マイナー（miner）は引き続きブロック（block）を生成し、ステーキングされたバリデーターのグループが、ブロックを確定させる第2層を追加します。これはShielded Labsによって開発されています。
+Crosslinkは、Zcashコンセンサスの次の段階として提案されている設計です。Proof-of-Work（PoW）とProof-of-Stake（PoS）を組み合わせたハイブリッド方式です。マイナーがブロックの生成を続け、ステーキングされたバリデーターのグループが第2のレイヤーを追加して、ブロックをファイナライズします。Shielded Labsが開発しています。
 
-> **ステータス：** Crosslinkは提案です。Zcashのメインネットでは有効化されておらず、まずZcashの標準的なガバナンス（governance）プロセスを経る必要があります。現在は、公開テストネットワークであるShielded LabsのFeature Netで稼働しています。
+> **ステータス:** Crosslinkは提案段階です。Zcashメインネットでは稼働しておらず、まずZcashの標準的なガバナンスプロセスを経る必要があります。現在は公開テストネットであるShielded LabsのFeature Netで稼働しています。
 
 ## 概要
 
 | | |
 |---|---|
-| **概要** | PoWとビザンチン障害耐性（BFT）プロトコルを組み合わせるハイブリッドPoW/PoS設計です |
-| **主な保証** | PoWまたはPoSのいずれかが安全である限り、保証されたファイナリティを提供します |
-| **2つの台帳** | 確定済み台帳（`LOG_fin`）と低レイテンシ台帳（`LOG_ba`）です |
-| **フェイルセーフ** | ファイナリティが大幅に遅れると、セーフティモードが経済活動を停止します |
-| **報酬配分（現行提案）** | マイナー40% / PoS 40%（ステーカー36%、ファイナライザー4%）/ Dev Fund 20% |
-| **開発元** | Shielded Labs。ZODLなどのパートナーと協力しています |
-| **稼働場所** | CrosslinkのFeature Net（テストネットワーク） |
+| **概要** | PoWとビザンチン障害耐性（BFT）プロトコルを組み合わせた、PoW/PoSのハイブリッド設計です |
+| **主な保証** | PoWまたはPoSのいずれかが安全である限り、確実なファイナリティが得られます |
+| **2つの台帳** | ファイナライズ済み台帳（`LOG_fin`）と低レイテンシ台帳（`LOG_ba`）です |
+| **フェイルセーフ** | ファイナリティが大きく遅れると、安全モードが経済活動を一時停止します |
+| **報酬の配分（現行の提案）** | マイナーに40% / PoSに40%（ステーカーに36%、ファイナライザーに4%） / 開発基金に20% |
+| **開発者** | Shielded Labsです。ZODLなどが協力しています |
+| **稼働環境** | Crosslink Feature Net（テストネット） |
 
 ## ハイブリッド設計の理由
 
-- **マイニング（mining）ハードウェアへの依存を低減します。** ステーキングにより、専門的なASIC運営者だけでなく、より多くのコイン保有者がネットワークの保護に参加できます。
-- **より強力なセキュリティ。** ステーキングされたバリデーターは、チェーン（chain）の再編成および51%攻撃に対する保護を加えます。
-- **エネルギー使用量の削減。** セキュリティの一部が、計算処理からステークへ移行します。
-- **段階的な道筋。** ハイブリッドは純粋なPoSへの第一歩です。マイニングとステーキングを共存させ、バリデーターのステークと信頼が高まる間のリスクを抑えます。Ethereumは本番環境で類似のアプローチを採用しています。
+- **マイニング用ハードウェアへの依存を減らせます。** ステーキングによって、専用ASICの運用者だけでなく、より多くのコイン保有者がネットワークの保護に参加できます。
+- **セキュリティが強化されます。** ステーキングされたバリデーターが、チェーンの再編成や51%攻撃への保護を加えます。
+- **エネルギー消費を抑えられます。** セキュリティの一部を計算処理からステークへ移します。
+- **段階的に移行できます。** ハイブリッド方式は純粋なPoSへ移るための第1歩です。マイニングとステーキングを共存させ、バリデーターのステークと信頼が高まる間のリスクを抑えます。Ethereumでも同様の方式が本番環境で運用されています。
 
 ![image](/content-images/a2ffb19d-e570-4723-b669-a66e14fc6b71-a727c958de.webp)
 
 ## 仕組み
 
-Crosslinkは、Zcashに同じチェーンの2つの見方を提供します。
+Crosslinkでは、同じチェーンをZcashつの視点から見ることができます。
 
-- **確定済み台帳（`LOG_fin`）。** BFTプロトコルまたはPoWチェーンのいずれかが安全である限り、ブロックがここに入るとロールバックされません。ネットワーク分断下でも稼働し続け、同等の承認数におけるレイテンシは現在のZcashブロックチェーン（blockchain）の2倍をわずかに上回ります。
-- **低レイテンシ台帳（`LOG_ba`）。** 高速なビューです。確定済み台帳を最大でも*L*ブロックまで拡張し、そのセキュリティとレイテンシは現在のZcashより悪化しません。簡略化されたCrosslink 2*設計では、これはPoWチェーンです。
+- **ファイナライズ済み台帳（`LOG_fin`）。** いったんブロックがこの台帳に入ると、BFTプロトコルまたはPoWチェーンのいずれかが安全である限り、ロールバックされません。ネットワークが分断されても稼働を続けます。確認数が同じ場合、レイテンシは現在のZcashブロックチェーンの2倍強です。
+- **低レイテンシ台帳（`LOG_ba`）。** 高速な視点です。ファイナライズ済み台帳を最大でも*L*ブロック分だけ先行し、セキュリティとレイテンシは現在のZcashと同等以上です。簡略化されたCrosslink 2*設計では、PoWチェーンです。
 
 ![image](/content-images/fd039664-4852-4fb0-8c88-0615f1ed116e-41459b81dc.webp)
 
-**ファイナライザー（Finalizers）。** ファイナライザーと呼ばれるバリデーターは、ステーキングされたZECに基づいてブロックを承認します。ステーカーはコインをファイナライザーに委任し、最も多くのステークを持つファイナライザーがブロックの確定に投票します。古い文書では、これらを公証人と呼んでいます。初期フェーズでは固定セットを使用し、後期フェーズではステークによって選出します。
+**ファイナライザー。** ファイナライザーと呼ばれるバリデーターが、ステークされたZECに基づいてブロックを承認します。ステーカーはコインをファイナライザーに委任し、最も多くのステークを持つファイナライザーが投票してブロックをファイナライズします。以前の文書では「ノータリー」と呼ばれていました。初期段階では固定メンバーを使い、後の段階ではステークに基づいて選出します。
 
-**Crosslink 2。** この簡略化された設計では、BFT提案者とマイナーを統合します。これは構造的変更を減らし、「ダミー」のBFT層を可能にするため、プロトタイプの作成と展開が容易になります。
+**Crosslink 2。** この簡略化された設計では、BFTの提案者とマイナーを統合します。これにより構造上の変更が少なくなり、プロトタイプの作成や展開を容易にする「ダミー」のBFTレイヤーを設けられます。
 
-### セーフティモード
+### 安全モード
 
-確定済み台帳が低レイテンシ台帳より*L*ブロックを超えて遅れると、Crosslinkは**セーフティモード**に入ります。PoWブロックの生成は継続するため、基本的なセキュリティは維持されますが、ファイナリティが追いつくまで経済活動は停止します。これは、高速台帳が確定済みの状態を大きく先行することを防ぎ、大規模な攻撃などの例外的な事象からの復旧を支援します。
+ファイナライズ済み台帳が低レイテンシ台帳から*L*ブロックを超えて遅れると、Crosslinkは**安全モード**に入ります。PoWによるブロック生成は続くため、基本的なセキュリティは維持されますが、ファイナリティが追いつくまで経済活動は一時停止します。これにより、高速台帳がファイナライズされていない状態で大きく先行するのを防ぎ、大規模な攻撃などの異常事態からの復旧を支援します。
 
 ## たとえ話
 
 ![image](/content-images/b34afda4-fe33-448f-b0dd-279fd6cef1f5-73f58cdcc6.webp)
 
-宅配サービスが、1つの配送に対して2つの書類を発行するとします。**追跡スキャン**はすぐに表示され、時折修正されます。**署名済み配達受領書**は後から届きますが、いったん存在すれば誰も異議を唱えません。低レイテンシ台帳はスキャンであり、確定済み台帳は受領書です。セーフティモードは、署名済み受領書が届かなくなった間、配送所がスキャンだけを根拠とした支払いを拒否する状態です。
+宅配サービスが、1回の配達に対して2種類の書類を発行するとします。**追跡スキャン**はすぐに表示されますが、後から訂正されることもあります。**署名入りの配達受領書**は後で届きますが、いったん発行されると誰も異議を唱えません。低レイテンシ台帳がスキャンで、ファイナライズ済み台帳が受領書です。安全モードでは、署名入りの受領書が届かなくなった間、配送拠点がスキャンだけを根拠に支払いを行わないようにします。
 
 ## Crosslinkの現状
 
-Crosslinkは依然として提案段階です。Shielded Labsの[Crosslink FAQ](https://shieldedlabs.net/crosslink-faq/)には、メインネットで有効化する前に「標準的なZcashガバナンスプロセスを経る必要がある」と記載されています。
+Crosslinkはまだ提案段階です。Shielded Labsの[Crosslink FAQ](https://shieldedlabs.net/crosslink-faq/)によると、メインネットで有効化する前に「標準的なZcashのガバナンスプロセスを経る必要があります」。
 
-現在存在するのは**Feature Net**です。これはShielded Labsが運営する、独自のテストコインcTAZを備えたテストネットワークであり、誰でもマイニング、ステーキング、ファイナライザーの運用を行えます。2026年10月1日にリリースされた[Version 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14)は、通常のプルーフ・オブ・ワークとして始まり、Crosslinkを段階的に有効化しました。ステーキングはブロック20,736から、最初のファイナライザー名簿はブロック34,560で取得され、BFTファイナリティはブロック36,288から開始されました。その後のリリースも同じネットワークをアップグレードしています。PoW高55,296での[version 15](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15)、高165,000での[version 17](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v17)（2026年11月5日）、ブロック189,000での[version 18](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18)（2026年11月17日）です。[19](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v19)（11月24日）、[20](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v20)（12月2日）、[21](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v21)（12月8日）、[22](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v22)（2026年12月17日）も、同じネットワークで新たなアップグレード高なしに続き、それぞれ直前のバージョンのノードと通信できます。Version 22は最初の起動時にノードのデータベースをアップグレードするため、更新前にバックアップを取ってください。これは2027年1月7日頃のブロック342,376で停止します。[version 16](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v16)以降、各バージョンはリリースから2週間後に停止するため、常に[latest release](https://github.com/ShieldedLabs/crosslink_monolith/releases/latest)を実行してください。
+現在稼働しているのは**Feature Net**です。Shielded Labsが運営するテストネットで、独自のテストコインcTAZを使います。誰でもマイニングやステーキングを行い、ファイナライザーを運用できます。[Version 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14)は2026年10月1日にリリースされ、当初は通常のプルーフ・オブ・ワークで稼働し、その後Crosslinkを段階的に有効化しました。ブロック20,736からステーキング、ブロック34,560で最初のファイナライザー名簿を取得し、ブロック36,288からBFTファイナリティが始まりました。後続リリースでは同じネットワークをアップグレードします。[version 15](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15)はPoWの高さ55,296で、[version 17](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v17)は2026年11月5日に高さ165,000で、[version 18](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18)は2026年11月17日にブロック189,000でリリースされました。[19](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v19)（11月24日）、[20](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v20)（12月2日）、[21](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v21)（12月8日）、[22](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v22)（2026年12月17日）も、同じネットワーク上で新たなアップグレード高を設けずにリリースされました。それぞれ、1つ前のバージョンのノードと通信できます。Version 22は初回起動時にノードのデータベースをアップグレードするため、更新前にバックアップを取ってください。ブロック342,376で停止する予定で、日付は2027年1月7日ごろです。[version 16](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v16)以降は、各バージョンのリリースから2週間後に稼働を停止するため、必ず[最新リリース](https://github.com/ShieldedLabs/crosslink_monolith/releases/latest)を使用してください。
 
-このページの記載以降、いくつかの点が変更されています。
+このページの執筆以降、いくつか変更がありました。
 
-- **ここで公証人と呼ばれている役割は、Shielded Labsのソフトウェアおよびリリースノートではファイナライザーと呼ばれます。** ステーカーはコインをファイナライザーに委任し、最も多くのステークを持つファイナライザーがブロックの確定に投票します。
-- **コードの場所が移動しました。** zebra-crosslinkリポジトリは2026年11月12日に廃止されました。Feature Netのリリースは[crosslink_monolith](https://github.com/ShieldedLabs/crosslink_monolith/releases)から提供され、設計は[Crosslink book](https://shieldedlabs.github.io/crosslink_book/)に記載されています。
-- **ステーキングにはIronwoodプール（pool）を使用します。** [Crosslink FAQ](https://shieldedlabs.net/crosslink-faq/)には依然として保有者がOrchardからステーキングすると記載されていますが、Orchardは[Ironwood](/zcash-tech/ironwood)の有効化以降、支払い専用となっており、ステーキングは現在Ironwoodから行われることをShielded Labsが確認しています。ステーカーが開示するのは、10のべき乗に丸められたステーク量だけです。
-- **報酬配分は、時間とともに段階導入されるものではなく、現行提案で固定されています。** マイナーに40%、プルーフ・オブ・ステーク報酬に40%（ステーカーとファイナライザーの間で90/10に分配されるため、36%と4%）、Dev Fundに20%です。新しいコインは作成されません。
-- **ファイナリティのタイミングは未決定です。** 10ブロック程度は妥当な例ですが、Shielded Labsは数値を確約していません。Crosslinkはまず安全機構として構築されており、より速いファイナリティは歓迎されますが二次的なものです。
-- **不正なファイナライザーにはユーザーが対処します。** 設計はユーザー起動型スラッシングに依存しています。ユーザーは、不正なファイナライザーに委任されたすべてのステークを焼却するハードフォークを協調して実行できるため、ステーカーは選択したファイナライザーに対する責任を共有します。Shielded Labsは、この協調を容易にする機能をソフトウェアで起草しています。
+- **ここで「ノータリー」と呼んでいる役割は、Shielded Labsのソフトウェアとリリースノートでは「ファイナライザー」と呼ばれています。** ステーカーはコインをファイナライザーに委任し、最も多くのステークを持つファイナライザーが投票してブロックをファイナライズします。
+- **コードの移管がありました。** zebra-crosslinkリポジトリは2026年11月12日に廃止されました。Feature Netのリリースは[crosslink_monolith](https://github.com/ShieldedLabs/crosslink_monolith/releases)から提供され、設計は[Crosslink book](https://shieldedlabs.github.io/crosslink_book/)に記されています。
+- **ステーキングにはIronwoodプールを使います。** [Crosslink FAQ](https://shieldedlabs.net/crosslink-faq/)では、保有者はOrchardからステークすると書かれていますが、Orchardは[Ironwood](/zcash-tech/ironwood)の有効化以降、送金専用になっています。また、Shielded Labsは現在、ステーキングにはIronwoodを使うと確認しています。ステーカーが開示するのはステークの規模だけで、10の累乗単位に丸められます。
+- **現行の提案では報酬の配分が固定されており、段階的には変更されません。** マイナーに40%、プルーフ・オブ・ステーク報酬に40%（ステーカーとファイナライザーに90対10で分配し、それぞれ36%と4%）、開発基金に20%が配分されます。新しいコインは発行されません。
+- **ファイナリティまでの時間は未決定です。** 10ブロック程度は妥当な例ですが、Shielded Labsは数値を確定していません。Crosslinkはまず安全機構として設計されています。より速いファイナリティも望まれますが、優先事項ではありません。
+- **不正を行うファイナライザーへの対処はユーザーが担います。** この設計ではユーザー主導のスラッシングを採用しています。ユーザーは協調してハードフォークを行い、不正を行ったファイナライザーに委任されたすべてのステークを焼却できます。そのため、ステーカーは選んだファイナライザーに対して共同責任を負います。Shielded Labsは、その協調を容易にする機能をソフトウェアに実装する案を作成しています。
 
-これらの点は2026年12月にShielded Labsと確認されており、[Shielded Labs](https://forum.zcashcommunity.com/t/no-take-backs-crosslink/60102)がレビューしたフォーラム解説でも扱われています。
+これらの点は2026年12月にShielded Labsと確認済みで、[フォーラムの解説記事（Shielded Labs](https://forum.zcashcommunity.com/t/no-take-backs-crosslink/60102)によるレビュー済み）でも取り上げられています。
 
-試すには、[Crosslink Feature Net](/guides/crosslink-feature-net)ガイドに従ってください。何も実行せずにネットワークを監視するには、Crosslinkの[ZecHub Tools](https://zechub.wiki/tools?tool=crosslink)にあるタブを開いてください。
+試すには、[Crosslink Feature Net](/guides/crosslink-feature-net)ガイドに従ってください。何も実行せずにネットワークを確認するには、[ZecHub Tools](https://zechub.wiki/tools?tool=crosslink)のCrosslinkタブを開いてください。
 
-## マイナーにとっての意味
+## マイナーへの影響
 
-現行提案では、マイナーは各ブロック報酬の40%を受け取り、さらに40%がプルーフ・オブ・ステーク報酬（ステーカー36%、ファイナライザー4%）に、20%がDev Fundに配分されます。報酬は既存の発行量から支払われるため、2,100万の上限は変わりません。マイナーは引き続きブロックを生成します。マイナーを含む誰でも、ZECをステーキングするか、ファイナライザーを運用することもできます。PoW自体がなくなるわけではなく、セーフティモード中もマイニングは継続します。
+現行の提案では、各ブロック報酬の40%がマイナーに配分され、さらに40%がプルーフ・オブ・ステーク報酬（ステーカーに36%、ファイナライザーに4%）、20%が開発基金に配分されます。報酬は既存の発行枠から支払われるため、上限の2,100万枚は変わりません。マイナーはブロックの生成を続けます。マイナーを含む誰でも、ZECをステーキングしたり、ファイナライザーを運用したりできます。PoW自体はなくなりません。安全モード中もマイニングは続きます。
 
 ## よくある誤解
 
-- **有効化済みとして扱うこと。** これはテストネットワークを伴う提案であり、メインネットのルールではありません。
-- **PoSがマイニングを置き換えると考えること。** これはハイブリッドです。PoWブロックの生成はステーキングされた検証と並行して続きます。
-- **ファイナリティをより速い承認と解釈すること。** ファイナリティは速度ではなく、ロールバックに対する安全性を追加します。低レイテンシ台帳が高速なビューです。
-- **2つの台帳を混同すること。** `LOG_ba`は別のチェーンではなく、確定済み台帳を最大*L*ブロックまで拡張します。
+- **すでに稼働していると思うこと。** これはテストネットを伴う提案であり、メインネットのルールではありません。
+- **PoSがマイニングに取って代わると思うこと。** ハイブリッド方式です。ステークによる検証と並行して、PoWによるブロック生成が続きます。
+- **ファイナリティを確認の高速化と捉えること。** ファイナリティが加えるのはロールバックへの安全性であり、速度ではありません。高速な視点は低レイテンシ台帳です。
+- **2つの台帳を混同すること。** `LOG_ba`は別のチェーンではありません。ファイナライズ済み台帳を最大でも*L*ブロック分だけ先行します。
 
 ## 関連ページ
 
-- [Crosslink Feature Net](/guides/crosslink-feature-net)：デスクトップアプリをインストールし、ファイナライザーにステーキングして、自分のポジションを確認します。
-- [Zebra フルノード（Full Node）](/zcash-tech/zebra-full-node)：クライアントCrosslink 2*が統合される予定です。
-- [フルノード（Full Nodes）](/zcash-tech/full-nodes)：現在ノードがコンセンサスルールをどのように検証しているかを説明します。
-- [ネットワークアップグレード（Network Upgrades）](/start-here/network-upgrades)：コンセンサスルールの変更がネットワークに到達する仕組みを説明します。
-- [Zcash 金融政策（Monetary Policy）](/start-here/zcash-monetary-policy)：Crosslinkが再配分するブロック報酬の構造を説明します。
+- [Crosslink Feature Net](/guides/crosslink-feature-net)：デスクトップアプリをインストールし、ファイナライザーにステークを委任して、自分の状況を確認できます。
+- [Zebraフルノード](/zcash-tech/zebra-full-node)：Crosslink 2*クライアントの統合が予定されています。
+- [フルノード](/zcash-tech/full-nodes)：ノードが現在どのようにコンセンサスルールを検証するかを説明します。
+- [ネットワークアップグレード](/start-here/network-upgrades)：コンセンサスルールの変更がどのようにネットワークに反映されるかを説明します。
+- [Zcash金融政策](/start-here/zcash-monetary-policy)：Crosslinkが再配分するブロック報酬の仕組みを説明します。
 
 ## リソース
 
-- [Crosslink：インセンティブ付きFeature Net（Zcash Community Forum）](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210)
-- [Crosslink（Shielded Labs](https://shieldedlabs.net/crosslink/)）および[Feature Netリリース](https://github.com/ShieldedLabs/crosslink_monolith/releases)
-- [Crosslink book](https://shieldedlabs.github.io/crosslink_book/)
+- [Crosslink：Incentivized Feature Net（Zcashコミュニティフォーラム）](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210)
+- [Crosslink（Shielded Labs](https://shieldedlabs.net/crosslink/)）と[Feature Netリリース](https://github.com/ShieldedLabs/crosslink_monolith/releases)
+- [The Crosslink book](https://shieldedlabs.github.io/crosslink_book/)
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
      <iframe
