@@ -10,7 +10,7 @@ This page summarises what the skills cover, how to install them and how far to t
 
 ## TL;DR
 
-- **14 skills in two groups.** Eight general ones (wallets, payments, light clients, protocol rules, the Zakura node, the zcash.js SDK, Sprout migration, and a router that picks the right one) and six for working inside the [Thus Spoke Zakura](https://github.com/zcashlabs/thus-spoke-zakura) Regtest stack.
+- **14 skills in two groups.** Eight general ones (wallets, payments, light clients, protocol rules, the Zakura node, the zcash.js SDK, old Sprout funds, and a router that picks the right one) and six for working inside the [Thus Spoke Zakura](https://github.com/zcashlabs/thus-spoke-zakura) Regtest stack.
 - **Install the whole folder.** The skills link to each other, so copying only some of them breaks the routing.
 - **Facts are tracked in one table.** Version- and date-sensitive claims live in [`docs/versioned-facts.md`](https://github.com/zcashlabs/zcash-skills/blob/add-initial-skills/docs/versioned-facts.md), and a checker plus a nightly job flag skill text that disagrees with it.
 - **Check dates before you rely on them.** The skills repo last verified its facts on 26 November 2026 and now correctly records that NU7 is live. NU7 activated on Mainnet at block 3,543,405 on 6 November 2026 (see [NU7](/zcash-tech/nu7)). Image tags and package versions can still drift; re-check anything height- or version-related.
@@ -27,7 +27,7 @@ This page summarises what the skills cover, how to install them and how far to t
 | `zcash-protocol` | Consensus rules, network-upgrade activation, transaction formats (v5/v6), proof verification and node validation |
 | `zcashjs` | The [`@zcashlabs/zcash.js`](/guides/zcash-js) SDK on Node.js and in browsers: chain queries, local wallets, sending, shielding, PCZT signing |
 | `zakura` | Running or integrating the [Zakura](/zcash-tech/zakura-node) full node: zcashd compatibility mode, pruning and snapshots, Regtest, its experimental P2P v2 stack |
-| `sprout-rescue` | Moving old Sprout funds with zcashd's migration tool (`z_setmigration`, `z_getmigrationstatus`) and the transparent-exposure tradeoff (see [Sprout](/zcash-tech/sprout)) |
+| `sprout-rescue` | What to tell someone who still holds Sprout funds. Since NU7 nobody can spend or move them, so treat any offer to do it for you as a scam. Keep `wallet.dat` safe and offline (see [Sprout](/zcash-tech/sprout)) |
 | `ths` and five `ths-*` skills | Changes inside the Thus Spoke Zakura repository: the `ths` launcher, the wallet server, the dashboard, live Docker verification and releases |
 
 The `zcash-*` skills are written to work with whatever node or library a project uses. The `ths-*` skills describe one repository, and the project tells agents to confirm their behaviour against that repository's own `AGENTS.md` and source.
