@@ -48348,13 +48348,13 @@
       "served_slug": "zcash-tech/canopy"
     },
     "Zcash_Tech/Crosslink_Protocol.md": {
-      "src": "sha256:725164ab20dda365ae214d8261a33685621ed149d62130828e2d09b602e5148d",
-      "src_commit": "96997b74365c698cf8321e819ae4fb113fa7a256",
+      "src": "sha256:dcf3cede6095d574fccbb00e793a81c4726a020fc58dec9ede344644d9b19565",
+      "src_commit": "265fc86ce1468d0b5e72cd700983ff6287d75e3e",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/openai/gpt-6-luna+srvbase+linkrepair",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:407a0777956fbeedb59893d8720464d41fe2ea0ee3d3ea15c9cdee754c2b2211",
+      "served_hash": "sha256:d1a3f6bffe311d7cad85511caa67c37a15f157a78f113417b7156a6484b886c6",
       "served_slug": "zcash-tech/crosslink-protocol"
     },
     "Zcash_Tech/Detecting_Shielded_Payments.md": {
