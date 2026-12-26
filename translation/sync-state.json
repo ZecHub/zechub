@@ -32635,8 +32635,8 @@
       "edited": false
     },
     "Zcash_Tech/Lightwallet_Nodes.md": {
-      "src": "sha256:e8ea55cfd0155141450beb17748eeecf2164f3518e06cf004ae143adf7f4cfbb",
-      "src_commit": "c4d303da4fd1c5c1f650d043edef4d12c5fb3f57",
+      "src": "sha256:d8e57580107d3b7a1faca5a8c3356da2912fbfe3bfc8597973fd716262f3b456",
+      "src_commit": "c4f536dd5dd731158a2127b1907772b15ddb441a",
       "engine": "llm",
       "mode": "diff",
       "tool": "codex/openai/gpt-6-luna+handfix+stampfix+handfix",
@@ -41641,8 +41641,8 @@
       "edited": false
     },
     "Zcash_Tech/Lightwallet_Nodes.md": {
-      "src": "sha256:e8ea55cfd0155141450beb17748eeecf2164f3518e06cf004ae143adf7f4cfbb",
-      "src_commit": "c4d303da4fd1c5c1f650d043edef4d12c5fb3f57",
+      "src": "sha256:d8e57580107d3b7a1faca5a8c3356da2912fbfe3bfc8597973fd716262f3b456",
+      "src_commit": "c4f536dd5dd731158a2127b1907772b15ddb441a",
       "engine": "llm",
       "mode": "diff",
       "tool": "codex/openai/gpt-6-luna+handfix",
