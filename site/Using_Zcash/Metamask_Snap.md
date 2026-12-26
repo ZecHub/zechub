@@ -6,13 +6,15 @@
 
 > Hold and send shielded ZEC from the MetaMask browser extension, using ChainSafe's Zcash Snap and the WebZjs web wallet.
 
+> **Don't deposit new ZEC yet (22 December 2026).** The published Snap (1.0.2) and the wallet at webzjs.red.dev support Zcash only up to the NU6.3 upgrade. Zcash has upgraded twice since: NU7 on 6 November and NU8 on 17 December. The network rejects transactions made for an older upgrade, so expect sends to fail until an update is out. ZEC you already hold there stays under your MetaMask recovery phrase, so keep that phrase safe. The red·bridge team, which now maintains the Snap, says its [NU7 update is waiting for a security audit](https://forum.zcashcommunity.com/t/zcash-elastic-subnet-bridge-on-avalanche/44220/130). Follow [NU8 support on GitHub](https://github.com/red-dev-inc/WebZjs/issues/38).
+
 ## TL;DR
 
 * The ChainSafe Zcash Snap adds shielded ZEC to MetaMask on desktop (Chrome, Edge, Firefox). No separate Zcash software is needed.
 * Your Zcash keys are derived from your MetaMask recovery phrase. That one phrase now protects both your ETH and your ZEC.
 * You manage ZEC through the WebZjs wallet at webzjs.red.dev, not in MetaMask's own asset list.
 * Your account gets a unified address, so senders pay you in the most private pool they support.
-* Fund it by swapping (for example ETH to ZEC) or by withdrawing ZEC from an exchange to your shielded address.
+* Once an NU8 update is out (see the notice above), fund it by swapping (for example ETH to ZEC) or by withdrawing ZEC from an exchange to your shielded address.
 * Recovery: reinstall MetaMask and the Snap, then import your existing recovery phrase.
 
 ## Core Explanation
@@ -102,6 +104,8 @@ The WebZjs wallet reaches Zcash through `https://zjs.zec.rocks/mainnet`, a WebZj
 
 ## **4. Fund Your Wallet**
 
+> **Not yet:** see the notice at the top of this page. Expect sends to fail until the Snap supports NU8.
+
 > **Swap ETH -> ZEC** - Use services like **LeoDex** and send to your shielded address.  
 > **Exchange Withdrawal** - Withdraw purchased ZEC to your WebZjs shielded address.  
 
@@ -130,6 +134,7 @@ The WebZjs wallet reaches Zcash through `https://zjs.zec.rocks/mainnet`, a WebZj
 ## **6. Verify / Troubleshoot**
 
 > Check **WebZjs** for updated balances **(MetaMask has not listed ZEC directly)** .  
+> If a send fails, check the notice at the top of this page: Snap 1.0.2 doesn't support NU7 or NU8.  
 > If issues occur:
   ```
   - Confirm you have the official Snap (Zcash WebZjs Wallet, from the MetaMask Snaps Directory).  
