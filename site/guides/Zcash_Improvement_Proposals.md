@@ -4,7 +4,7 @@
 
 # Zcash Improvement Proposals
 
-<img width="672" height="378" alt="1" src="/content-images/fbce4a28-585b-4caa-b306-4cf06bcb5977-0b61791008.webp" />
+<img width="672" height="378" alt="A zebra holds a small rectangular object in its mouth at sunset." src="/content-images/fbce4a28-585b-4caa-b306-4cf06bcb5977-0b61791008.webp" />
 
 
 
