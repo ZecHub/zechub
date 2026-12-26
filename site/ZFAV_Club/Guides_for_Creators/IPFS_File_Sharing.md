@@ -10,8 +10,6 @@ So what is the problem: IPFS gateways do not work for large files, they will tim
 
 **Requirements**: [IPFS Desktop](https://docs.ipfs.tech/install/ipfs-desktop/) + [Brave Browser](https://brave.com/)
 
-tldr, The video is at the end.
-
 We can use this between us in the ZF AV Club for transferring large media files and document it for you all because its fun and super cool!!
 
 *PLUS*, we will collaborate directly with the IPFS team at Protocol Labs to develop this use case.
@@ -21,4 +19,4 @@ Without IPFS installed on the receiving machine AND using a browser that is not 
 
 Next: How to pin other peoples files on your machine so that we dont have the single point of failure problem when the original node goes offline.
 
-The sharing link for the video in this video is [https://ipfs.io/ipfs/QmU8SDV1ozFf2n7FVq52jxuQ3jKjHXj48V6k4xbDqojmNy?filename=MadBitcoinsOnABoat_kaiber.mp4](https://ipfs.io/ipfs/QmU8SDV1ozFf2n7FVq52jxuQ3jKjHXj48V6k4xbDqojmNy?filename=MadBitcoinsOnABoat_kaiber.mp4)
+The file we shared as an example is [https://ipfs.io/ipfs/QmU8SDV1ozFf2n7FVq52jxuQ3jKjHXj48V6k4xbDqojmNy?filename=MadBitcoinsOnABoat_kaiber.mp4](https://ipfs.io/ipfs/QmU8SDV1ozFf2n7FVq52jxuQ3jKjHXj48V6k4xbDqojmNy?filename=MadBitcoinsOnABoat_kaiber.mp4)
