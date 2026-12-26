@@ -9,7 +9,7 @@
 - How to optionally migrate an existing zcashd config/wallet into Zallet
 
 ## What changed from the old guide
-The previous version of this guide walked through compiling **zcashd** natively on a Pi 4 — a single-threaded compile that took 3–4 hours because the Pi 4 doesn't have enough memory for a parallel (`-j$(nproc)`) build. Zebra and Zallet both now ship **official pre-built ARM64 binaries and Docker images**. A Zebra node on its own needs no compiling. Running Zallet on top of it does: Zallet reads Zebra's state through an `indexer` feature that the pre-built Zebra binaries and images leave out (Step 4, Option C).
+The previous version of this guide walked through compiling **zcashd** natively on a Pi 4 — a single-threaded compile that took 3–4 hours because the Pi 4 doesn't have enough memory for a parallel (`-j$(nproc)`) build. Zebra and Zallet both now ship **official pre-built ARM64 binaries and Docker images**. A Zebra node on its own needs no compiling. Running Zallet on top of it does: Zallet needs Zebra's `indexer` feature, which the pre-built Zebra binaries and images leave out (Step 4, Option C).
 
 ## Prerequisites
 - A Raspberry Pi 4 (4 GB RAM or more recommended)
@@ -41,7 +41,7 @@ sudo reboot
 ```
 
 ## Step 4: Install and run Zebra
-If you plan to run Zallet (Step 5 onward), use **Option C**. Zallet reads chain data straight from Zebra's state database through Zebra's indexer interface, which only exists in a `zebrad` built with the `indexer` feature ([Zallet Book: Reading chain state from a local zebrad](https://zcash.github.io/zallet/guide/setup.html#reading-chain-state-from-a-local-zebrad)). The Docker image and the pre-built binaries are built with Zebra's default release features only, so Options A and B give you a working node that Zallet cannot use.
+If you plan to run Zallet (Step 5 onward), use **Option C**. Zallet reads chain data straight from Zebra's state database, and the [Zallet Book](https://zcash.github.io/zallet/guide/setup.html#reading-chain-state-from-a-local-zebrad) asks for a `zebrad` built with the `indexer` feature. The Docker image and the pre-built binaries leave that feature out. Zallet still starts with Options A and B and shows no error, but it can't look up which transaction spent a transparent output, so your transparent balance or history may be wrong ([Zebra Book: known issues](https://zebra.zfnd.org/user/zallet.html#known-issues)).
 
 Whichever option you pick, use Zebra 8.0.1 or newer. [NU8](/zcash-tech/nu8) activated on Mainnet at block 3,685,000 (17 December 2026), and Zebra 7 and older can't follow the chain past that height ([release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1)). Zebra 8.0.1 stops itself after block 3,777,123 (about 12 January 2027), so install a newer one before then. If you already run Zebra 7, back up `state/v29` first: Zebra 8 converts the database one way ([upgrade steps](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0)). Zallet 0.1.0-beta.5 can only read the new database format (v30).
 
