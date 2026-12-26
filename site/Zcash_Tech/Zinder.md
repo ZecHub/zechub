@@ -78,6 +78,8 @@ docker compose --env-file deploy/.env.testnet \
 
 Env files for Mainnet and for a Zakura node (`deploy/.env.zakura-mainnet`, `deploy/.env.zakura-testnet`) sit beside it. Since 0.11.0 the Compose file no longer assumes Z3: the env file must name the node's network, cookie volume and RPC address.
 
+> **December 2026: Z3's default Zebra pin predates NU7 and NU8.** Z3's `docker-compose.yml` still pins `zfnd/zebra:6.2.3`. [NU7](/zcash-tech/nu7) activated on Mainnet at block 3,543,405 on 6 November 2026 and on Testnet at block 4,465,026 ([ZIP 259](https://zips.z.cash/zip-0259)). [NU8](/zcash-tech/nu8) followed at Mainnet block 3,685,000 on 17 December 2026 and at Testnet block 4,726,000 ([ZIP 280](https://zips.z.cash/zip-0280)). Only Zebra 8.0.0 and later follow both upgrades on both networks. Set `Z3_ZEBRA_IMAGE` to the newest [Zebra release](https://github.com/ZcashFoundation/zebra/releases) before the quickstart. Each Zebra release halts on Mainnet at its end-of-support height, a few days to a few weeks after it ships, so upgrade Zebra whenever a new release comes out. See [Z3 Stack](/zcash-tech/z3-stack).
+
 Default host ports (Testnet adds 10000):
 
 | Service | Mainnet | Testnet |
