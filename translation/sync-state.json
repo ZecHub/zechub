@@ -8862,6 +8862,14 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "Zcash_Tech/Road_To_Quantum_Safe_ZEC.md": {
+      "src": "sha256:dedd990700c085403fddae5e10772034aac2d61bbede1e50b08118bc5f605b65",
+      "src_commit": "e0ea186dbf9ca382f0d7a897b2f0c478b84927fa",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
     }
   },
   "el": {
@@ -15821,7 +15829,7 @@
       "src_commit": "7526d221329fa11a94b7a033ff7b2d0ad5513da4",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna+srvbase+linkrepair",
+      "tool": "codex/openai/gpt-6-luna+srvbase+linkrepair+stampfix",
       "edited": false
     },
     "Research/What_25_Second_Blocks_Actually_Change.md": {
@@ -30246,7 +30254,7 @@
       "src_commit": "96997b74365c698cf8321e819ae4fb113fa7a256",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/openai/gpt-6-luna+srvbase+linkrepair",
+      "tool": "codex/openai/gpt-6-luna+srvbase+linkrepair+stampfix",
       "edited": false,
       "served_hash": "sha256:407a0777956fbeedb59893d8720464d41fe2ea0ee3d3ea15c9cdee754c2b2211",
       "served_slug": "zcash-tech/crosslink-protocol"

@@ -101,6 +101,6 @@ Zcash ne peut peut-être pas encore se targuer d'une communauté aussi vaste que
 - Messari. (2025). Tableau de bord Messari ZEC. https://messari.io/asset/zcash
 - Shawn ; modérateur principal du forum communautaire Zcash. (2025). 
 - Analyse du sentiment sur la plateforme X. (2025, juillet). Jeu de données interne. 
-- Zcash Community Hub. (2025). Actualités de la communauté et statistiques d'engagement. https://z.cash
+- Zcash Centre communautaire. (2025). Actualités de la communauté et statistiques d'engagement. https://z.cash
 - Zcash Foundation. (2025). Sortie du portefeuille Zashi 2.0. https://zfnd.org/blog/
 - ZecHub. (2025).  Graphique du tableau de bord ZecHub.
