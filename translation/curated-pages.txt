@@ -157,6 +157,8 @@ Zcash_Tech/NU6_2.md
 Zcash_Tech/NU7.md
 Zcash_Tech/NU8.md
 Zcash_Tech/Network_Sustainability_Mechanism.md
+Zcash_Tech/Note_Commitment_Trees_and_Anchors.md
+Zcash_Tech/Nullifiers.md
 Zcash_Tech/Oblivious_HTTP.md
 Zcash_Tech/Orchard.md
 Zcash_Tech/Outgoing_View_Keys.md

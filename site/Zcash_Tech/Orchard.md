@@ -49,7 +49,7 @@ Each action puts these fields on chain ([ZIP 225](https://zips.z.cash/zip-0225))
 | Field | Size | What it does |
 |---|---|---|
 | Value commitment (`cv`) | 32 bytes | Commits to the spent note's value minus the new note's value, so the bundle can be balanced without showing amounts |
-| Nullifier (`nf`) | 32 bytes | Marks the spent note as used, without showing which note it was |
+| Nullifier (`nf`) | 32 bytes | Marks the spent note as used, without showing which note it was ([Nullifiers](../zcash-tech/nullifiers)) |
 | Randomized verification key (`rk`) | 32 bytes | The key that the action's spend authorization signature is checked against |
 | Note commitment (`cmx`) | 32 bytes | Commitment to the new note, added to the note commitment tree |
 | Ephemeral key | 32 bytes | A one-time Pallas public key used to encrypt the new note |
@@ -143,7 +143,7 @@ There is no public evidence that the circuit bug was used to create ZEC, but tha
 | Bundle | All the Orchard actions in a transaction, with one proof and one binding signature |
 | Dummy note | A zero-value note that fills half of an action so the real shape of the transaction stays hidden |
 | Nullifier | A unique tag published when a note is spent, so the same note can't be spent twice |
-| Anchor | A root of the note commitment tree that a bundle's proof refers to |
+| Anchor | A root of the [note commitment tree](../zcash-tech/note-commitment-trees-and-anchors) that a bundle's proof refers to |
 | Pallas and Vesta | The pair of curves behind Orchard: Pallas for keys and notes, Vesta for proofs |
 | Sinsemilla | A hash function that is cheap to compute inside Halo 2 circuits |
 | Spend-only | A pool that funds can leave but cannot enter |
