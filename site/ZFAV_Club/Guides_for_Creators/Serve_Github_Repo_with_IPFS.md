@@ -24,7 +24,7 @@ Check installation was successful using   ipfs –version
 
 To start, select a Git repository you want to host & clone it:
 
-Run Command: “git clone https://github.com/zechub/zechub”
+Run Command: `git clone https://github.com/zechub/zechub`
 
 ![https://i.ibb.co/HxFX37b/Screenshot-from-2023-05-20-14-14-46.png](/content-images/Screenshot-from-2023-05-20-14-14-46-8503afccc3.webp)
 
