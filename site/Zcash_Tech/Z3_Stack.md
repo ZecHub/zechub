@@ -8,7 +8,7 @@ The **Z3 Stack** is the Zcash Foundation’s packaged node platform: **Zebra** (
 
 The reference implementation is the Docker Compose project at [github.com/ZcashFoundation/z3](https://github.com/ZcashFoundation/z3).
 
-> **Status, 14 November 2026: the default pins predate NU7.** Z3's `docker-compose.yml` was last changed on 10 August 2026. It still pins `zfnd/zebra:6.2.3` and `zodlinc/zallet:v0.1.0-beta.1`, started as the `zallet-zaino` binary. [NU7](NU7.md) activated on Mainnet at block 3,543,405 on 6 November 2026, and only Zebra 7.0.0 or later follows it: a 6.x Zebra stays on the old rules and falls off the real chain. Zallet v0.1.0-beta.4, the first release that follows NU7, no longer ships `zallet-zaino` at all. Check the repo for newer pins before deploying. If you override the images yourself, note that Zallet's remaining `zebra` backend reads Zebra's state directory directly, so Zallet must run on the same host with access to that directory ([Zallet](Zallet.md)).
+> **Status, 26 December 2026: Z3's default images don't follow mainnet or testnet.** [NU8](NU8.md) activated on Mainnet at block 3,685,000 on 17 December 2026, and only Zebra 8.0.0 or later follows it. Z3's `docker-compose.yml` was last changed on 10 August 2026. It still pins `zfnd/zebra:6.2.3`, which doesn't know [NU7](NU7.md) either and can't follow Mainnet past block 3,543,404, and `zodlinc/zallet:v0.1.0-beta.1`, started as the `zallet-zaino` binary. Regtest isn't affected, because Z3 sets its own activation heights there (up to NU6.3). Z3's [FAQ](https://github.com/ZcashFoundation/z3/blob/main/docs/faq.md) shows how to override the Zebra image, but that doesn't fix the wallet: the pinned Zallet follows neither upgrade, and Zallet v0.1.0-beta.5, the first release that follows NU8, no longer includes the `zallet-zaino` binary that Z3 starts ([Zallet](Zallet.md)). For mainnet or testnet, wait until Z3 pins releases that support NU8.
 
 ---
 
@@ -182,7 +182,7 @@ Default Grafana ports are 3000 (mainnet), 13000 (testnet), 23000 (regtest).
 
 ## Operator notes
 
-* **Pinned images.** Z3 does not silently float onto `:latest`. Bump a pin in a reviewed change, or set `Z3_<SERVICE>_IMAGE`. The pins have not moved since August 2026, so they predate NU7 (see the status note at the top).
+* **Pinned images.** Z3 does not silently float onto `:latest`. Bump a pin in a reviewed change, or set `Z3_<SERVICE>_IMAGE`. The pins have not moved since August 2026, so they predate NU7 and NU8 (see the status note at the top).
 * **Non-root containers.** Linux capabilities are dropped. Health checks hold the wallet back until Zebra is ready. Restart policy is on by default.
 * **Logs.** Z3 does not pin a logging driver. Set size limits in the Docker daemon config or logs grow without bound on a 24/7 node.
 * **P2P.** Mainnet and testnet publish Zebra’s P2P port. Behind NAT, set `ZEBRA_NETWORK__EXTERNAL_ADDR` to the address peers should dial. Regtest has no peers.

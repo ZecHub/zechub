@@ -29,9 +29,9 @@ sudo apt install libclang-dev clang pkg-config openssl protobuf-compiler npm
 
 [Zebra GitHub](https://github.com/ZcashFoundation/zebra)
 
-* `time cargo install --git https://github.com/ZcashFoundation/zebra --tag v7.0.0 zebrad`
+* `time cargo install --git https://github.com/ZcashFoundation/zebra --tag v8.0.1 zebrad`
 
-Use Zebra 7.0.0 or newer. NU7 activated on Mainnet at block 3,543,405, and older `zebrad` versions can't follow the chain past that height ([release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)). Zebra 7 needs Rust 1.91 or newer (`rustup update`).
+Use Zebra 8.0.1 or newer. NU8 activated on Mainnet at block 3,685,000 (17 December 2026), and Zebra 7 and older can't follow the chain past that height ([release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1)). Zebra 8.0.1 stops itself after block 3,777,123 (about 12 January 2027), so install a newer one before then. If you already run Zebra 7, back up `state/v29` first: Zebra 8 converts the database one way ([upgrade steps](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0)). Zebra 8 needs Rust 1.91 or newer (`rustup update`).
 
 ## Configure zebrad.toml
 
@@ -64,6 +64,8 @@ make
 make install
 export PATH=$PATH:~/go/bin
 ```
+
+If you built lightwalletd before NU8, update and rebuild it: v0.6.3 and earlier stop syncing at block 3,685,000 ([release notes](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0)).
 
 ## Sync lightwalletd
 
