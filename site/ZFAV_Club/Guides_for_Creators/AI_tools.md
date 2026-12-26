@@ -19,11 +19,9 @@ You can always ask Chatbot assistants to help generate a good prompt for you.
 - [Anthropic's Claude](https://claude.ai/) - might need VPN to register (US only)
 - [ChatGPT 3.5](https://chat.openai.com/) - asks for phone number
 - [Bing Chat (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - limited prompts per day
-- [Llama 2 - 70B](https://www.llama2.ai/) - free on website
 
 ### Paid tools:
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - Pay with ZEC / 2Zs for GPT-3.5 and GPT-4 cents/prompt
 - [Chat GPT-4](https://chat.openai.com/auth/login) - $20/month.
 
 ## Image generating
@@ -62,7 +60,7 @@ can get about 100 free generations by rating a lot of others [images in here](ht
 
 ### Video/audio translation tools:
 
-- [HeyGen Labs](https://labs.heygen.com/guest/video-translate) video translation dubbing and lip syncing tool
+- [HeyGen](https://www.heygen.com/translate) video translation dubbing and lip syncing tool
 - [Ezdubs Bot on X](https://twitter.com/ezdubs_bot) video translation dubbing and lip syncing tool
 
 ## Audio stuff
