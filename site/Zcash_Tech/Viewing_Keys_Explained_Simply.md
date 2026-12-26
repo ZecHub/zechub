@@ -14,7 +14,7 @@
 
 ---
 
-![Infographic: compares a spending key and a viewing key, and illustrates three ways to visualize read-only access: a glass safe, a one-way mirror and a keyhole. It also highlights two uses: tax audits and payment verification.](/content-images/viewing-keys-explained-simply.webp)
+[![Infographic: compares a spending key and a viewing key, and illustrates three ways to visualize read-only access: a glass safe, a one-way mirror and a keyhole. It also highlights two uses: tax audits and payment verification.](/content-images/viewing-keys-explained-simply.webp)](https://zechub.wiki/content-images/viewing-keys-explained-simply.webp)
 
 In 1993, Eric Hughes, one of the founders of the cypherpunk movement, opened a short manifesto by separating two words people tend to mix up. A secret is something you want nobody to know. A private matter is something you don't want the whole world to know. "Privacy," he wrote, "is the power to selectively reveal oneself to the world."
 
