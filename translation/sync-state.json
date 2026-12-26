@@ -4964,8 +4964,8 @@
       "edited": false
     },
     "Using_Zcash/Spend_Zcash/Top_10_Places_to_spend_ZEC.md": {
-      "src": "sha256:a589f9b582fc5f08f8e485136ba3ff72c7ed1a3647146f7d202fb93a75e111c5",
-      "src_commit": "908304c900d3767bb6b240fde919c0667ba75ef8",
+      "src": "sha256:795e72b11b2cee2e9a78269f3d84f5925959cd4edc9e6620ad80c58fe926fc2a",
+      "src_commit": "887975d1a8d2f57b199e3b56e39d5a57ddd72a7b",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra+handfix",
@@ -7233,11 +7233,11 @@
       "edited": false
     },
     "Using_Zcash/Spend_Zcash/Top_10_Places_to_spend_ZEC.md": {
-      "src": "sha256:a589f9b582fc5f08f8e485136ba3ff72c7ed1a3647146f7d202fb93a75e111c5",
-      "src_commit": "c91be3158d602cb0006f8d79b250130c9ddbb8c6",
+      "src": "sha256:795e72b11b2cee2e9a78269f3d84f5925959cd4edc9e6620ad80c58fe926fc2a",
+      "src_commit": "887975d1a8d2f57b199e3b56e39d5a57ddd72a7b",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+handfix",
       "edited": false
     },
     "Using_Zcash/Testnet.md": {
@@ -34316,11 +34316,11 @@
       "edited": false
     },
     "Using_Zcash/Spend_Zcash/Top_10_Places_to_spend_ZEC.md": {
-      "src": "sha256:a589f9b582fc5f08f8e485136ba3ff72c7ed1a3647146f7d202fb93a75e111c5",
-      "src_commit": "f41f1400f74409768a12e7d2ab854dd7b6c61b6e",
+      "src": "sha256:795e72b11b2cee2e9a78269f3d84f5925959cd4edc9e6620ad80c58fe926fc2a",
+      "src_commit": "887975d1a8d2f57b199e3b56e39d5a57ddd72a7b",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5",
+      "tool": "claude-opus-5-5+handfix",
       "edited": false
     },
     "Using_Zcash/Testnet.md": {
