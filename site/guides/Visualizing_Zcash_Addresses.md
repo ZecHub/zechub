@@ -1,78 +1,144 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/guides/Visualizing_Zcash_Addresses.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
-
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/guides/Visualizing_Zcash_Addresses.md)
 
 # Visualizing Zcash Addresses
 
-If you're learning about Zcash for the first time you will immediately realize there are two types of [transactions](https://zechub.wiki/using-zcash/transactions) that can occur: *transparent* and *shielded*.
-Furthermore, if you have been keeping up with the latest developments in the Zcash ecosystem, you may have learned about [Unified Addresses](https://zips.z.cash/zip-0316), or UA's.
-When folks in the Zcash industry talk about *shielded* transactions, they mean transactions that involve addresses that are encoded for either the sapling or orchard protocols. 
-UA's are designed to unify *any* type of shielded or transparent transaction into a single address. This generalization is the key to simplifying the UX moving forward. The purpose of this guide is to supplement understanding of UA's with concrete visual examples.
+## TL;DR
 
-## Types of Zcash addresses
+- The prefix tells you the address type: `t1` is transparent, `zs` is Sapling, and `u1` is unified.
+- A unified address (UA) holds one or more receivers. More receivers make a longer address and a denser QR code.
+- The five unified addresses on this page look unrelated, but they share the same three receivers.
+- You cannot tell which receivers a `u1` address holds by looking at it. Software has to decode it.
+- The addresses here are examples. Do not send ZEC to them.
 
-Currently there are three main types of addresses in use to date. These include
+## Core Explanation
 
-* transparent
+Zcash has two kinds of [transactions](/using-zcash/transactions), transparent and shielded. A transparent transaction is public. A shielded one hides the sender, receiver, and amount.
 
-![img1](/content-images/219261771-a9957ec3-2841-4073-9cfd-1db9d6-574fc930f0.webp)
+A unified address, defined in [ZIP 316](https://zips.z.cash/zip-0316), can hold receivers for both kinds. A receiver is the part of an address that tells a wallet how to pay you with one specific protocol.
 
-* sapling
+### Three main address types
 
-![img2](/content-images/219261784-1a617e70-f588-4eed-96bf-f0789d-e10ebfc543.webp)
+#### Transparent
 
-* Unified Address (Full)
+![QR code of a transparent address that starts with t1](/content-images/219261771-a9957ec3-2841-4073-9cfd-1db9d6-574fc930f0.webp)
 
-![img3](/content-images/219261794-bcc79db6-4dc6-4c6a-867b-3717b8-a3650f8968.webp)
+35 characters:
 
+`t1goiSyw2JinFCmUnfiwwp72LEZzD42TyYu`
 
-First thing to notice is how the length of each type of address is different. You can see this visually by the number of characters in the address string *or* by looking at the associated QR codes. As length of the address increases, the QR code tends to zoom out and fit more data into the square.
+#### Sapling
 
-* `t1goiSyw2JinFCmUnfiwwp72LEZzD42TyYu` is 35 characters long
-* `zs1cpf4prtmnqpg6x2ngcrwelu9a39z9l9lqukq9fwagnaqrknk34a7n3szwxpjuxfjdxkuzykel53` is 78 characters long
-* `u1ckeydud0996ftppqrnpdsqyeq4e57qcyjr4raht4dc8j3njuyj3gmm9yk7hq9k88cdkqfuqusgpcpjfhwu3plm2vrd32g8du78kzkm5un357r4vkhz4vhxd4yfl8zvszk99cmsc89qv4trd7jzkcs8h6lukzgy25j8cv76p0g603nrrg6yt6cxsh2v8rmkasskd69ylfyphhjyv0cxs` is 213 characters long
+![QR code of a Sapling address that starts with zs1](/content-images/219261784-1a617e70-f588-4eed-96bf-f0789d-e10ebfc543.webp)
 
-Second thing to notice is the prefix of each address string -- transparent start with a *t*, sapling with a *zs*, and finally UA's with a *u1*.
+78 characters:
 
-It is important to note:
+`zs1cpf4prtmnqpg6x2ngcrwelu9a39z9l9lqukq9fwagnaqrknk34a7n3szwxpjuxfjdxkuzykel53`
 
-#### "Orchard payment addresses do not have a stand-alone string encoding. Instead, we define "unified addresses" that can bundle together addresses of different types, including Orchard. Unified addresses have a Human-Readable Part of "u" on Mainnet, i.e. they will have the prefix "u1". "
+#### Unified, with all three receivers
 
-## Unified Address receivers
+![QR code of a unified address with transparent, Sapling, and Orchard receivers](/content-images/219261794-bcc79db6-4dc6-4c6a-867b-3717b8-a3650f8968.webp)
 
-As discussed [here](https://medium.com/@hanh425/transaction-privacy-78f80f9f175e) one can build UA's with different receivers -- some combination of transparent,sapling, and orchard address types.
-Besides a full UA, here are the most common that you will find in the wild:
+213 characters:
 
-* transparent + sapling
+`u1ckeydud0996ftppqrnpdsqyeq4e57qcyjr4raht4dc8j3njuyj3gmm9yk7hq9k88cdkqfuqusgpcpjfhwu3plm2vrd32g8du78kzkm5un357r4vkhz4vhxd4yfl8zvszk99cmsc89qv4trd7jzkcs8h6lukzgy25j8cv76p0g603nrrg6yt6cxsh2v8rmkasskd69ylfyphhjyv0cxs`
 
-![img4](/content-images/219267475-38ad1419-0aac-4205-b18e-687328-46b8f12f80.webp)
+A QR code needs more modules (the small squares) to store a longer address. At the same printed size, each square gets smaller.
 
-* transparent + orchard
+There is no separate address format for Orchard. An Orchard receiver always sits inside a unified address.
 
+### The same receivers in different combinations
 
-![img5](/content-images/219267496-90db21ff-f4e1-4a50-8f2a-1a71d9-7423486eb5.webp)
+A wallet can choose which receivers to include. The four addresses below reuse receivers from the 213-character address above.
 
-* sapling + orchard
+#### Transparent and Sapling
 
+![QR code of a unified address with transparent and Sapling receivers](/content-images/219267475-38ad1419-0aac-4205-b18e-687328-46b8f12f80.webp)
 
-![img6](/content-images/219267520-6b731ec2-e911-4469-acc5-c39d4a-a89ba01b88.webp)
+141 characters:
 
-* orchard
-  
-![img7](/content-images/219267538-1a748fff-4034-4559-96ac-182723-3d69e23dac.webp)
+`u13qutpuktq026dwczvxmnh8mxdacsjx3kg2rrhzgns8zsty53t9y0hqp5d440zc9w7z7zkkjqw8dq0uuc0mkt883464mq8mkys7l4xjnhylh7u3u02ukknurm5yxerqlf500y2atq28e`
 
-First thing to note is that each of these UA's are from the same private key! Second thing to note is the lengths of each type of UA:
+#### Transparent and Orchard
 
-* t+s `u13qutpuktq026dwczvxmnh8mxdacsjx3kg2rrhzgns8zsty53t9y0hqp5d440zc9w7z7zkkjqw8dq0uuc0mkt883464mq8mkys7l4xjnhylh7u3u02ukknurm5yxerqlf500y2atq28e` 141 characters
-* t+o `u1yvwppp7ann6n3pgkysdu0spvr50w4jf4jwgme3c8x8fp4av59rupgvdd3fddc3f2cwrk3ghs5lxt87ggj8cvjuzcrf4jkejwlu9pc83gk2vtx03ucqcc3ed0furcuypqs6d6swu3nws` 141 characters
-* s+o `u1dq8kg78fgpjsc7dn2ynpdzc8xu99wra0jec4jy30rjqk5frsj62qtgqcu9nn0j8g352phlwprshancgxcuhdcclx0wxtvqylhmuegas7ul8hwnwggy727l05pyujuywtnn4nkfznctaelpkcrqcm9cxhkgv3t9jtrvgym7la5varrmzc` 178 characters
-* o   `u1cysntkxwt0h4sahp7rhj7u27pgc2ga7685ekf65g0d5ht5glkfm4zkumhvkd2zg2pdrgv3mrwq2x3vw2yl5u7zef3cr2nqwrzu7v2dsa` 106 characters
+![QR code of a unified address with transparent and Orchard receivers](/content-images/219267496-90db21ff-f4e1-4a50-8f2a-1a71d9-7423486eb5.webp)
 
-Third thing to note is how visually each UA is slightly different! The power of UA's is the *choice* they allow for end users. If in the future a new protocol is needed, UA's will be ready to roll.
+141 characters:
 
-## Sources
+`u1yvwppp7ann6n3pgkysdu0spvr50w4jf4jwgme3c8x8fp4av59rupgvdd3fddc3f2cwrk3ghs5lxt87ggj8cvjuzcrf4jkejwlu9pc83gk2vtx03ucqcc3ed0furcuypqs6d6swu3nws`
 
-https://zcash.github.io/orchard/design/keys.html
+#### Sapling and Orchard
 
-https://medium.com/@hanh425/transaction-privacy-78f80f9f175e
+![QR code of a unified address with Sapling and Orchard receivers](/content-images/219267520-6b731ec2-e911-4469-acc5-c39d4a-a89ba01b88.webp)
+
+178 characters:
+
+`u1dq8kg78fgpjsc7dn2ynpdzc8xu99wra0jec4jy30rjqk5frsj62qtgqcu9nn0j8g352phlwprshancgxcuhdcclx0wxtvqylhmuegas7ul8hwnwggy727l05pyujuywtnn4nkfznctaelpkcrqcm9cxhkgv3t9jtrvgym7la5varrmzc`
+
+#### Orchard only
+
+![QR code of a unified address with only an Orchard receiver](/content-images/219267538-1a748fff-4034-4559-96ac-182723-3d69e23dac.webp)
+
+106 characters:
+
+`u1cysntkxwt0h4sahp7rhj7u27pgc2ga7685ekf65g0d5ht5glkfm4zkumhvkd2zg2pdrgv3mrwq2x3vw2yl5u7zef3cr2nqwrzu7v2dsa`
+
+### Compare all seven
+
+| Address type | Transparent | Sapling | Orchard | Characters |
+|---|---|---|---|---|
+| Transparent | Yes | No | No | 35 |
+| Sapling | No | Yes | No | 78 |
+| Unified | Yes | Yes | Yes | 213 |
+| Unified | Yes | Yes | No | 141 |
+| Unified | Yes | No | Yes | 141 |
+| Unified | No | Yes | Yes | 178 |
+| Unified | No | No | Yes | 106 |
+
+Two of the unified addresses have the same length because Sapling and Orchard receivers are the same size, 43 bytes each. A transparent receiver takes 20 bytes.
+
+The standalone addresses match too. Decode the 213-character address and you find the same transparent and Sapling receivers that the `t1` and `zs1` addresses encode.
+
+### Which receiver gets the payment
+
+The sender's wallet uses the best receiver it supports: Orchard first, then Sapling, then transparent.
+
+Two upgrades in 2026 changed where the funds go:
+
+- **NU6.3, July 28.** Payments to an Orchard receiver now arrive in the Ironwood pool ([ZIP 326](https://zips.z.cash/zip-0326)). Existing unified addresses still work.
+- **NU8, December 17.** New value can no longer enter the Sapling pool ([ZIP 219](https://zips.z.cash/zip-0219)). A Sapling receiver can be paid only with funds that are already in that pool, so wallets are advised to leave it out of new unified addresses.
+
+### Why similar addresses look so different
+
+Before a unified address is written as text, its contents pass through a scrambling step called F4Jumble. A small change in the contents changes the whole string. That is why the five examples have nothing in common after `u1`, although they share receivers.
+
+The scrambling hides nothing. Anyone can decode a unified address and read its receivers. If you give two people addresses that share a receiver, they can compare them and learn that both belong to you. Use a new address from your wallet for each person to avoid this.
+
+For the decoding steps, see [Unified Address (ZIP 316) Validation](/zcash-tech/unified-addresses).
+
+## Visual / Analogy
+
+Imagine a key ring with up to three keys, sealed inside an opaque box. You can guess from the size of the box how many keys are inside, but you cannot see which ones. Two boxes can look completely different and still hold a copy of the same key.
+
+The box is the unified address, and the keys are its receivers.
+
+## Common Mistakes
+
+- **Judging privacy by the `u1` prefix.** The address may include a transparent receiver, and a payment to that receiver is public.
+- **Expecting different strings to mean different wallets.** Unified addresses that look unrelated can hold the same receivers.
+- **Looking for an Orchard or Ironwood address type.** Both pools use the Orchard receiver inside a unified address.
+
+## Resources
+
+- [ZIP 316: Unified Addresses and Unified Viewing Keys](https://zips.z.cash/zip-0316)
+- [ZIP 326: NU6.3 Consequences for Wallets](https://zips.z.cash/zip-0326) (Draft)
+- [ZIP 219: Disabling Addition of New Value to the Sapling Chain Value Pool](https://zips.z.cash/zip-0219) (Draft status, active on Mainnet since NU8)
+- [Orchard design notes: Keys and addresses](https://zcash.github.io/orchard/design/keys.html)
+- [Transaction Privacy](https://medium.com/@hanh425/transaction-privacy-78f80f9f175e) by Hanh Huynh Huu, 2022
+
+## Related Pages
+
+- [Unified Addresses](/using-zcash/unified-addresses): how to use a unified address day to day.
+- [Unified Addresses (technical)](/zcash-tech/unified-addresses): how the format is encoded and checked.
+- [Zcash Addresses](/zero-to-zero-knowledge/zcash-addresses): a beginner's introduction to address types.
+- [Shielded Pools](/using-zcash/shielded-pools): what each pool is for and its current status.
+- [Orchard](/zcash-tech/orchard): the protocol behind the Orchard receiver.
