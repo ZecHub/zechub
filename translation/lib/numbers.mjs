@@ -211,7 +211,7 @@ const strip0 = (s) => s.replace(/^0+(?=\d)/, "");
 
 // One raw match -> normalised numbers. Grouping is accepted only in its real
 // shapes (1,234,567 / 12,34,567 / 1 234 567), each with a single separator
-// character; a lone separator with a non-3-digit tail is a decimal mark;
+// character; a lone dot or comma after zero or with a non-3-digit tail is a decimal mark;
 // anything else ("24.08.2026", "5.4.0", "1, 2") splits into its parts.
 export function normaliseNumber(raw) {
   const seps = raw.match(/[^\d]/g) || [];
@@ -223,8 +223,10 @@ export function normaliseNumber(raw) {
     const western = /^\d{1,3}$/.test(groups[0]) && groups.slice(1).every((g) => g.length === 3);
     const lakh = groups.length >= 3 && /^\d{1,2}$/.test(groups[0]) &&
       groups.slice(1, -1).every((g) => g.length === 2) && groups.at(-1).length === 3;
+    // "0.001 ZEC" and "0,001 ZEC" are fractions even though the tail has three digits.
+    if (groups.length === 2 && (s === "." || s === ",") && (!western || groups[0] === "0"))
+      return [`${strip0(groups[0])}.${groups[1]}`];
     if (western || lakh) return [strip0(groups.join(""))];
-    if (groups.length === 2 && (s === "." || s === ",")) return [`${strip0(groups[0])}.${groups[1]}`];
   } else if (uniq.length === 2 && (uniq.includes(".") || uniq.includes(","))) {
     // 1,234.5 / 1.234,5 / 1 234,5: the LAST separator is the decimal mark.
     const dec = seps.at(-1);
