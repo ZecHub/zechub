@@ -1,45 +1,67 @@
 #!/bin/bash
 
-# HISTORICAL -- this script does not run.
+# Receiving side of the Magic-Wormhole memo demo, ported from zcashd to Zallet.
 #
-# It drives zcashd through zcash-cli. zcashd reached its automatic
-# End-of-Support halt on 18 July 2026, so the calls below cannot reach a
-# running node. The script has not been ported.
+# Needs a running Zallet (v0.1.0-beta.5 or later) synced against Zebra, plus
+# jq and the wormhole CLI. Each time the wallet scans a new block, the script
+# reads the memo of the newest shielded note the wallet has received and
+# offers to use it as a Magic-Wormhole code.
 #
-# The memo-reading step has a Zallet equivalent: `zallet rpc z_listunspent`
-# returns each received shielded note with the same memoStr field read below.
+# zallet rpc finds Zallet's default data directory. If yours is elsewhere, run:
+#   ZALLET="zallet --datadir /path/to/zallet" bash receiveOwlsWormhole.sh
 #
-# Kept as a record of the Magic-Wormhole memo demo. For the Zallet command see:
-#   https://zechub.wiki/using-zcash/zallet-quick-reference-guide
+# Guide: https://zechub.wiki/using-zcash/memos
 
-current_block=$(zcash-cli getbestblockhash | xargs zcash-cli getblock | jq .height)
+set -o pipefail
 
-result=""
+ZALLET="${ZALLET:-zallet}"
+
+# zcashd's getbestblockhash/getblock are node RPCs that Zallet does not have.
+# getwalletstatus reports the height the wallet has fully scanned to instead
+# (its wallet_tip can run ahead of the scan).
+wallet_height() {
+    $ZALLET rpc getwalletstatus 2>/dev/null | jq -r '.fully_synced_height // empty'
+}
+
+current_block=$(wallet_height)
+last_note=""
 
 while true
 do
-    # Get latest block count
-    latest_block=$(zcash-cli getbestblockhash | xargs zcash-cli getblock | jq .height)
-    
+    # Get the wallet's latest scanned block
+    latest_block=$(wallet_height)
+
     # Check if latest block is greater than current block
-    if [ "$latest_block" -gt "$current_block" ]
+    if [ -n "$latest_block" ] && [ "$latest_block" -gt "${current_block:-0}" ]
     then
-        clear
-	result=$(zcash-cli z_listunspent | jq .[] | jq -s 'sort_by(.confirmations)' | jq -r 'reverse' | jq .[-1].memoStr | tr -d \")
-        echo
-        echo "Current Memo: $result"
-        echo
-        read -r -p "Use memo for Secret code? [y/N] " response
-	case "$response" in
-    		[yY][eE][sS]|[yY]) 
-        	wormhole receive --accept-file $result
-       		;;
-    	*)
-        	clear
-        	;;
-	esac
-        current_block=$latest_block
-    fi   
+        # Newest shielded note that carries a text memo. Zallet's z_listunspent
+        # also lists transparent outputs, which have no memo, and leaves memoStr
+        # out until it has fetched the full transaction. It returns an error
+        # while the wallet is catching up, so that block is simply retried.
+        if note=$($ZALLET rpc z_listunspent 2>/dev/null | jq -c '[.[] | select(.memoStr != null)] | sort_by(.confirmations) | first // empty')
+        then
+            current_block=$latest_block
+            note_id=$(jq -r '"\(.txid):\(.pool):\(.outindex)"' <<<"$note")
+            if [ -n "$note" ] && [ "$note_id" != "$last_note" ]
+            then
+                last_note=$note_id
+                result=$(jq -r '.memoStr' <<<"$note")
+                clear
+                echo
+                echo "Current Memo: $result"
+                echo
+                read -r -p "Use memo for Secret code? [y/N] " response
+                case "$response" in
+                    [yY][eE][sS]|[yY])
+                        wormhole receive --accept-file "$result"
+                        ;;
+                    *)
+                        clear
+                        ;;
+                esac
+            fi
+        fi
+    fi
     # Wait for 5 seconds before checking again
     sleep 5
 
