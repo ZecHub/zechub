@@ -14,7 +14,7 @@
 - `gpg` reports the **subkey** that signed a file, not the primary key named in announcements. A fingerprint that looks wrong is usually a subkey, not an attack.
 - If verification fails, do not run the binary.
 
-*Verified against Zebra `v6.3.0` and Zallet `v0.1.0-beta.2` on 2026-08-18.*
+*Verified against Zebra `v8.0.1` and Zallet `v0.1.0-beta.5` on 2026-12-22.*
 
 ## Why this matters more for Zcash
 
@@ -52,11 +52,14 @@ Zebra publishes these assets for each release:
 | `SHA256SUMS` | checksums for all architectures |
 | `SHA256SUMS.sigstore.json` | Sigstore bundle signing `SHA256SUMS` |
 
+> **Use the newest release.** Each Zebra release stops running after a short support window. `v8.0.1`, used in the examples below, stops after block 3,777,123 (around 12 January 2027). Get the current version from the [Zebra releases page](https://github.com/ZcashFoundation/zebra/releases); the commands are the same with the version number changed.
+
 ### Step 1 — Download
 
 ```bash
-BASE=https://github.com/ZcashFoundation/zebra/releases/download/v6.3.0
-curl -sLO $BASE/zebrad-6.3.0-x86_64-unknown-linux-gnu.tar.gz
+BASE=https://github.com/ZcashFoundation/zebra/releases/download/v8.0.1
+curl -sLO $BASE/zebrad-8.0.1-x86_64-unknown-linux-gnu.tar.gz
+curl -sLO $BASE/zebrad-8.0.1-x86_64-unknown-linux-gnu.tar.gz.sha256
 curl -sLO $BASE/SHA256SUMS
 curl -sLO $BASE/SHA256SUMS.sigstore.json
 ```
@@ -70,7 +73,7 @@ sha256sum -c --ignore-missing SHA256SUMS
 Real output:
 
 ```
-zebrad-6.3.0-x86_64-unknown-linux-gnu.tar.gz: OK
+zebrad-8.0.1-x86_64-unknown-linux-gnu.tar.gz: OK
 ```
 
 `--ignore-missing` is required here because `SHA256SUMS` covers every architecture and you only downloaded one. Without it, `sha256sum` reports the absent aarch64 archive as a failure and you may misread a pass as a fail.
@@ -78,11 +81,11 @@ zebrad-6.3.0-x86_64-unknown-linux-gnu.tar.gz: OK
 The per-file variant works too:
 
 ```bash
-sha256sum -c zebrad-6.3.0-x86_64-unknown-linux-gnu.tar.gz.sha256
+sha256sum -c zebrad-8.0.1-x86_64-unknown-linux-gnu.tar.gz.sha256
 ```
 
 ```
-zebrad-6.3.0-x86_64-unknown-linux-gnu.tar.gz: OK
+zebrad-8.0.1-x86_64-unknown-linux-gnu.tar.gz: OK
 ```
 
 **This step alone is not enough.** You downloaded the checksum from the same place as the binary. Anyone who could replace one could replace the other. The checksum proves integrity; the next step proves origin.
@@ -92,22 +95,22 @@ zebrad-6.3.0-x86_64-unknown-linux-gnu.tar.gz: OK
 PowerShell has no `-c` verify mode, so you compare manually:
 
 ```powershell
-Get-FileHash .\zebrad-6.3.0-x86_64-unknown-linux-gnu.tar.gz -Algorithm SHA256 | Format-List
+Get-FileHash .\zebrad-8.0.1-x86_64-unknown-linux-gnu.tar.gz -Algorithm SHA256 | Format-List
 ```
 
-Real output:
+The output has this form (the `Path` line shows your own folder):
 
 ```
 Algorithm : SHA256
-Hash      : 86326F5324F4E59CC2008C15F94407CC8D5FEACF75D64942164BB5F08ECA8C5E
-Path      : \\wsl$\Ubuntu\home\briefking\verify\zebrad-6.3.0-x86_64-unknown-linux-gnu.tar.gz
+Hash      : BCCA8C8D6B88B9E7DBBA4244F14A5104CDBE906BD09F7C714045F94B4C551E4A
+Path      : C:\verify\zebrad-8.0.1-x86_64-unknown-linux-gnu.tar.gz
 ```
 
 Compare that against the Linux result earlier in this page:
 
 ```
-86326f5324f4e59cc2008c15f94407cc8d5feacf75d64942164bb5f08eca8c5e
-86326F5324F4E59CC2008C15F94407CC8D5FEACF75D64942164BB5F08ECA8C5E
+bcca8c8d6b88b9e7dbba4244f14a5104cdbe906bd09f7c714045f94b4c551e4a
+BCCA8C8D6B88B9E7DBBA4244F14A5104CDBE906BD09F7C714045F94B4C551E4A
 ```
 
 **Identical values.** Hex carries no case, and this is the single most common false alarm on Windows.
@@ -118,8 +121,8 @@ Two more Windows-specific traps:
 - **Reading 64 hex characters by eye is unreliable.** Let the shell do it:
 
 ```powershell
-$expected = "86326f5324f4e59cc2008c15f94407cc8d5feacf75d64942164bb5f08eca8c5e"
-$actual = (Get-FileHash .\zebrad-6.3.0-x86_64-unknown-linux-gnu.tar.gz -Algorithm SHA256).Hash.ToLower()
+$expected = "bcca8c8d6b88b9e7dbba4244f14a5104cdbe906bd09f7c714045f94b4c551e4a"
+$actual = (Get-FileHash .\zebrad-8.0.1-x86_64-unknown-linux-gnu.tar.gz -Algorithm SHA256).Hash.ToLower()
 if ($actual -eq $expected) { "OK" } else { "MISMATCH" }
 ```
 
@@ -137,6 +140,12 @@ cosign verify-blob \
   --certificate-identity-regexp '^https://github\.com/ZcashFoundation/zebra/' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
   SHA256SUMS
+```
+
+Real output with cosign `v3.1.7`:
+
+```
+Verified OK
 ```
 
 The two `--certificate-*` flags are the whole point. **Without them you are only confirming that somebody, somewhere signed the file.** With them you are confirming it was signed by a workflow in the Zebra repository, authenticated by GitHub's OIDC issuer.
@@ -164,27 +173,27 @@ open('cert.der','wb').write(base64.b64decode(d['verificationMaterial']['certific
 openssl x509 -in cert.der -inform DER -noout -issuer -ext subjectAltName
 ```
 
-Real output for Zebra v6.3.0:
+Real output for Zebra v8.0.1 (OpenSSL 3.6; older versions print spaces around `=` in the issuer line):
 
 ```
-issuer=O = sigstore.dev, CN = sigstore-intermediate
+issuer=O=sigstore.dev, CN=sigstore-intermediate
 X509v3 Subject Alternative Name: critical
-    URI:https://github.com/ZcashFoundation/zebra/.github/workflows/zfnd-release-binaries.yml@refs/tags/v6.3.0
+    URI:https://github.com/ZcashFoundation/zebra/.github/workflows/zfnd-release-binaries.yml@refs/tags/v8.0.1
 ```
 
 The Subject Alternative Name is the identity. It names the repository, the exact workflow file, and the tag. Sigstore embeds further build metadata in custom extensions:
 
-| Field | Value for v6.3.0 |
+| Field | Value for v8.0.1 |
 |---|---|
 | OIDC issuer | `https://token.actions.githubusercontent.com` |
 | Source repository | `https://github.com/ZcashFoundation/zebra` |
-| Build commit | `f5c5277fe41eba9c74f37098738f93f35dd70d60` |
-| Ref | `refs/tags/v6.3.0` |
+| Build commit | `ffb797028f9559fe330ee87f40d23068174cd834` |
+| Ref | `refs/tags/v8.0.1` |
 | Runner environment | `github-hosted` |
-| Workflow run | `.../actions/runs/31424510487/attempts/1` |
+| Workflow run | `.../actions/runs/49899920196/attempts/1` |
 | Repository visibility | `public` |
 
-Every one of these is checkable. The commit hash should match the tag in the repository; the workflow run should exist and be public.
+Every one of these is checkable. The commit hash should match the tag in the repository; the workflow run should exist and be public. The run for v8.0.1 is marked as failed on GitHub: its Docker image job failed while generating an SBOM. The jobs that built, signed and attached these archives all succeeded, so open the run and read the individual jobs before you draw a conclusion from the overall status.
 
 ### Step 5 — Verify the signature cryptographically
 
@@ -209,8 +218,8 @@ Verified OK
 The bundle also records the digest it signed. Confirm it matches your local file:
 
 ```
-bundle digest : 3eb5de0634f637e793d0411b6c7108802a36e1219f9151803ecc6108fd0f59f6
-local  digest : 3eb5de0634f637e793d0411b6c7108802a36e1219f9151803ecc6108fd0f59f6
+bundle digest : 0c95ca7f6d20166c323f21487b3fa5344237bc116046d802333ee978421c2942
+local  digest : 0c95ca7f6d20166c323f21487b3fa5344237bc116046d802333ee978421c2942
 ```
 
 ### Step 6 — The transparency log entry
@@ -219,9 +228,9 @@ The bundle carries a Rekor entry proving the signature was published to a public
 
 | Field | Value |
 |---|---|
-| Rekor log index | `2412071838` |
+| Rekor log index | `4442101435` |
 | Entry type | `hashedrekord v0.0.1` |
-| Integrated at | 2026-08-10 19:43:09 UTC |
+| Integrated at | 2026-12-16 20:54:38 UTC |
 
 This is what makes silent key misuse detectable. A signature that never appeared in the log, or appeared at an implausible time, is a signal worth acting on. Compare the integration time against the release announcement.
 
@@ -243,17 +252,25 @@ Zallet publishes a different set of assets:
 
 ### Step 1 — Identify the signing key before you go looking for it
 
+Download the archive and its signature:
+
+```bash
+BASE=https://github.com/zcash/zallet/releases/download/v0.1.0-beta.5
+curl -sLO $BASE/zallet-v0.1.0-beta.5-linux-amd64.tar.gz
+curl -sLO $BASE/zallet-v0.1.0-beta.5-linux-amd64.tar.gz.asc
+```
+
 Run the verification *first*, with no key imported:
 
 ```bash
-gpg --verify zallet-v0.1.0-beta.2-linux-amd64.tar.gz.asc \
-             zallet-v0.1.0-beta.2-linux-amd64.tar.gz
+gpg --verify zallet-v0.1.0-beta.5-linux-amd64.tar.gz.asc \
+             zallet-v0.1.0-beta.5-linux-amd64.tar.gz
 ```
 
 Real output:
 
 ```
-gpg: Signature made Tue Jul 28 19:18:44 2026 WAT
+gpg: Signature made Thu 17 Dec 2026 02:47:21 AM UTC
 gpg:                using RSA key 1FE99324758F296718B457067F4BBBBA23F0617F
 gpg:                issuer "sysadmin@zodl.com"
 gpg: Can't check signature: No public key
@@ -261,21 +278,21 @@ gpg: Can't check signature: No public key
 
 This is not a failure. It tells you a signature exists and names exactly which key you need, **before** you start searching. Note the fingerprint and the issuer, then obtain the key from a source independent of the download.
 
-> `gpg` prints timestamps in your local timezone. The output above shows `WAT` (UTC+1); the same signature reads `18:18:44 UTC` elsewhere. Same instant. Don't treat a timezone difference as a mismatch.
+> `gpg` prints timestamps in your local timezone. The output above was produced in UTC; on a machine set to UTC+1 the same signature reads one hour later. Same instant. Don't treat a timezone difference as a mismatch.
 
 ### Step 2 — Import the key and verify
 
 ```bash
 curl -sL https://apt.z.cash/zodl.asc -o zodl.asc
 gpg --import zodl.asc
-gpg --verify zallet-v0.1.0-beta.2-linux-amd64.tar.gz.asc \
-             zallet-v0.1.0-beta.2-linux-amd64.tar.gz
+gpg --verify zallet-v0.1.0-beta.5-linux-amd64.tar.gz.asc \
+             zallet-v0.1.0-beta.5-linux-amd64.tar.gz
 ```
 
 Real output:
 
 ```
-gpg: Signature made Tue Jul 28 19:18:44 2026 WAT
+gpg: Signature made Thu 17 Dec 2026 02:47:21 AM UTC
 gpg:                using RSA key 1FE99324758F296718B457067F4BBBBA23F0617F
 gpg:                issuer "sysadmin@zodl.com"
 gpg: Good signature from "Zcash Open Development Lab (ZODL) (Dallas, Texas) <sysadmin@zodl.com>" [unknown]
@@ -334,10 +351,10 @@ Zcash release signing moved from Electric Coin Company to Zcash Open Development
 |---|---|---|
 | Fingerprint | `B1C9 095E AA18 48DB B54D 9DDA 1D05 FDC6 6B37 2CFE` | `0338 34DD 49DE CF9D BB99 34BC 6C93 CA8E 58E2 6AB1` |
 | UID | Zcash Master Signing Key (ECC) `<sysadmin@z.cash>` | Zcash Open Development Lab (ZODL) `<sysadmin@zodl.com>` |
-| Type | RSA 3072-bit, created 2023-06-19 | RSA 4096-bit, created 2026-03-23, expires 2028-03-22 |
+| Type | RSA 3072-bit, created 2023-06-19 | RSA 4096-bit, created 2026-03-23. The statement gives an expiry of 2028-03-22, but the published key has no expiry date set |
 | Published at | `https://apt.z.cash/zcash.asc` | `https://apt.z.cash/zodl.asc` |
 
-Published timeline: new key generated 2026-03-23, announced 2026-03-27, exclusive signing from 2026-04-23, old ECC key revocation planned 2026-06-23.
+Published timeline: new key generated 2026-03-23, announced 2026-03-27, exclusive signing from 2026-04-23, old ECC key revocation planned 2026-06-23. On 2026-12-22 the copy at `https://apt.z.cash/zcash.asc` still carried no revocation.
 
 A rotation announcement on a website is only as trustworthy as the website. The correct mechanism is a statement **clear-signed by both keys**, so the old key vouches for the new one. ZODL publishes exactly that:
 
@@ -351,13 +368,13 @@ gpg --verify key-transition.txt.asc
 Real output (abridged — two signatures on one document):
 
 ```
-gpg: Signature made Fri Mar 27 01:11:14 2026 WAT
+gpg: Signature made Fri 27 Mar 2026 12:11:14 AM UTC
 gpg:                using RSA key B1C9095EAA1848DBB54D9DDA1D05FDC66B372CFE
 gpg:                issuer "sysadmin@z.cash"
 gpg: Good signature from "Zcash Master Signing Key (Electric Coin Company) <sysadmin@z.cash>" [unknown]
 Primary key fingerprint: B1C9 095E AA18 48DB B54D  9DDA 1D05 FDC6 6B37 2CFE
 
-gpg: Signature made Fri Mar 27 01:11:14 2026 WAT
+gpg: Signature made Fri 27 Mar 2026 12:11:14 AM UTC
 gpg:                using RSA key 1FE99324758F296718B457067F4BBBBA23F0617F
 gpg:                issuer "sysadmin@zodl.com"
 gpg: Good signature from "Zcash Open Development Lab (ZODL) (Dallas, Texas) <sysadmin@zodl.com>" [unknown]
@@ -383,7 +400,7 @@ Always compare the **full** fingerprint against the **primary** key. Short key I
 Verification is only useful if you know what failure looks like. Here is a real one, produced by appending a single null byte to a valid archive:
 
 ```bash
-cp zebrad-6.3.0-x86_64-unknown-linux-gnu.tar.gz tampered.tar.gz
+cp zebrad-8.0.1-x86_64-unknown-linux-gnu.tar.gz tampered.tar.gz
 sha256sum tampered.tar.gz > tampered.sha256
 printf '\x00' >> tampered.tar.gz
 sha256sum -c tampered.sha256
@@ -401,22 +418,22 @@ Exit code: `1`.
 Put the two digests side by side:
 
 ```bash
-sha256sum zebrad-6.3.0-x86_64-unknown-linux-gnu.tar.gz tampered.tar.gz
+sha256sum zebrad-8.0.1-x86_64-unknown-linux-gnu.tar.gz tampered.tar.gz
 ```
 
 ```
-86326f5324f4e59cc2008c15f94407cc8d5feacf75d64942164bb5f08eca8c5e  zebrad-6.3.0-x86_64-unknown-linux-gnu.tar.gz
-8d4e2e22adcb014e006fafc71a974f987ba11297587f593cf89eb9bb1feff0b5  tampered.tar.gz
+bcca8c8d6b88b9e7dbba4244f14a5104cdbe906bd09f7c714045f94b4c551e4a  zebrad-8.0.1-x86_64-unknown-linux-gnu.tar.gz
+89e2d1fdd6ce83266d6fefef295789e3f423d1da1173599c8b1806de20c1e3d6  tampered.tar.gz
 ```
 
-One byte appended to a 66,992,676-byte file. The two hashes share nothing — not a prefix, not a pattern. There is no partial match and no "close enough": a checksum either matches exactly or the file is not the file you wanted.
+One byte appended to a 68,036,863-byte file. The two hashes share nothing — not a prefix, not a pattern. There is no partial match and no "close enough": a checksum either matches exactly or the file is not the file you wanted.
 
 ### What to do when this happens
 
 1. **Do not run the binary.** Do not extract it, do not `chmod +x` it.
 2. **Try again from the official release page.** Most failures are truncated downloads.
 3. **If it fails a second time, change network path.** Different connection, or a VPN. A failure that follows you across networks is different from one that doesn't.
-4. **Confirm you have the right checksum file for the right version.** Comparing v6.3.0 against v6.2.3 sums will fail correctly.
+4. **Confirm you have the right checksum file for the right version.** Comparing v8.0.1 against v8.0.0 sums will fail correctly.
 5. **If it still fails, report it.** Open an issue at the project's repository, or use the security contact in `SECURITY.md` for anything you suspect is deliberate. See the [Zcash Ecosystem Security](/zcash-community/zcash-ecosystem-security) page for disclosure channels.
 6. **Keep the artifact.** A tampered binary is evidence. Do not delete it before reporting.
 
@@ -459,4 +476,4 @@ Verification works differently once you leave direct downloads.
 
 ---
 
-*Commands in this page were run against Zebra `v6.3.0` and Zallet `v0.1.0-beta.2` on 2026-08-18. Release tooling changes: if output differs from what is shown here, trust your own run and please open a PR.*
+*Commands in this page were run against Zebra `v8.0.1` and Zallet `v0.1.0-beta.5` on 2026-12-22. The PowerShell and macOS commands and the cosign `v2.4.1` error were not re-run for these versions. Release tooling changes: if output differs from what is shown here, trust your own run and please open a PR.*
