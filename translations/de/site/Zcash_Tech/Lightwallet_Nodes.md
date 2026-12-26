@@ -195,16 +195,10 @@ Server, die zum Zeitpunkt der Erstellung auf öffentlichen Dashboards aufgeführ
 | zec.0xrpc.io:443 | Betrieben von 0xRPC, das kostenlose öffentliche Endpunkte für mehrere Chains anbietet und um Spenden zur Deckung der Kapazitätskosten bittet |
 | zaino.unsafe.zec.rocks:443 | Eine Zaino-Instanz. Beachte den Hostnamen und behandle sie als experimentell |
 | testnet.zec.rocks:443 | Testnet, mit einer Zaino-Testnet-Instanz unter zaino.testnet.unsafe.zec.rocks |
-<<<<<<< Updated upstream
 | rpc.fastz.cash | Öffentliches ztreamer-Netzwerk von Zcash Labs. Prüfe status.fastz.cash auf regionale Endpunkte und den Status. |
 | zec.global | Öffentlicher zingod-Endpunkt von Zingo Labs. Prüfe status.zec.global. |
 | zero.zec.rocks:443 | zero-indexer (Shielded Labs). Synchronisiere wie gewohnt; Orchard/Sapling-Turnstile-Transaktionen gehen an einen gemeinsamen Hub, der sie gebündelt und gemischt veröffentlicht. Attestierungsstatus unter [ZecBlock](https://zecblock.com/network/attestations). |
 | shield.fastz.cash:443 | zero-indexer-Server von Zcash Labs, mit demselben Aufbau wie zero.zec.rocks. |
-=======
-| rpc.fastz.cash | Öffentliches ztreamer-Netzwerk von Zcash Labs. Unter status.fastz.cash finden Sie regionale Endpunkte und den Status. |
-| zero.zec.rocks:443 | Betreibt [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): Synchronisierung wie gewohnt; Orchard-Transaktionen gehen an einen gemeinsamen Hub, der sie veröffentlicht. Attestierungsstatus unter [ZecBlock](https://zecblock.com/network/attestations) |
-| shield.fastz.cash:443 | Der zero-indexer-Server von Zcash Labs, mit demselben Aufbau wie zero.zec.rocks |
->>>>>>> Stashed changes
 
 Prüfe die Dashboards, statt dieser Liste zu vertrauen. Betreiber kommen und gehen, und eine Seite wie diese veraltet.
 

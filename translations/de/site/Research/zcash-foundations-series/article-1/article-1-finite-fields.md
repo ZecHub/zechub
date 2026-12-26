@@ -9,7 +9,7 @@
 > **Zielgruppe:** Einsteiger. Wir setzen nur gewöhnliche Schulmathematik voraus (Addieren, Multiplizieren, Dividieren). Keine Vorkenntnisse in Kryptographie oder höherer Mathematik.
 > **Was Sie mitnehmen werden:** ein intuitives und korrektes Verständnis endlicher Körper, warum Kryptographen sie verwenden und wo sie innerhalb von Zcash auftauchen.
 
-In [Artikel 0](article-0-shielded-transaction.md) sind wir fünf Figuren begegnet: der Note, dem Commitment, dem Note-Commitment-Baum, dem Nullifier und dem Zero-Knowledge-Proof. Wir haben dabei eine offene Frage zurückgelassen: *Woher kommen eigentlich all die Schlüssel und geheimen Rezepte?* Sie kommen aus Zahlen. Aber nicht aus den gewöhnlichen Zahlen, mit denen Sie aufgewachsen sind. Sie kommen aus einem besonderen, in sich geschlossenen Zahlensystem namens **endlicher Körper**, und fast jeder Teil der Kryptographie in Zcash baut darauf auf.
+In [Artikel 0](../article-0/article-0-shielded-transaction) sind wir fünf Figuren begegnet: der Note, dem Commitment, dem Note-Commitment-Baum, dem Nullifier und dem Zero-Knowledge-Proof. Wir haben dabei eine offene Frage zurückgelassen: *Woher kommen eigentlich all die Schlüssel und geheimen Rezepte?* Sie kommen aus Zahlen. Aber nicht aus den gewöhnlichen Zahlen, mit denen Sie aufgewachsen sind. Sie kommen aus einem besonderen, in sich geschlossenen Zahlensystem namens **endlicher Körper**, und fast jeder Teil der Kryptographie in Zcash baut darauf auf.
 
 Dieser Artikel entwickelt diese Idee Schritt für Schritt. Wie versprochen: zuerst die Intuition. Keine Formeln, bis sie sich wirklich lohnen.
 
@@ -167,7 +167,7 @@ Die Antwort auf die offene Frage aus Artikel 0, *„Woher kommen die geheimen Re
 
 ## 8. Ein ehrlicher Hinweis
 
-Damit der Text einsteigerfreundlich bleibt, haben wir einige wahre Dinge vereinfacht. Endliche Körper gibt es nicht nur in der Form `F_p`; man kann auch Körper mit `p^n` Elementen bauen (sogenannte **Erweiterungskörper**), und diese sind wichtig für die „Pairings“, auf denen Saplings Proof-System beruht. Wir haben außerdem die vollständige Liste der Körperaxiome ausgelassen und nur oberflächlich behandelt, wie Primzahlen dieser Größe ausgewählt und validiert werden. Nichts davon verändert die Intuition, die Sie jetzt haben; es verfeinert sie. Wir fügen die Präzision später wieder hinzu, mit Warnschildern, wenn ein späterer Artikel sie braucht.
+Damit der Text einsteigerfreundlich bleibt, haben wir einige wahre Dinge vereinfacht. Endliche Körper gibt es nicht nur in der Form `F_p`; man kann auch Körper mit `p^n` Elementen bauen (sogenannte **Erweiterungskörper**), und diese sind wichtig für die „Pairings“, auf denen das Proof-System von Sapling beruht. Wir haben außerdem die vollständige Liste der Körperaxiome ausgelassen und nur oberflächlich behandelt, wie Primzahlen dieser Größe ausgewählt und validiert werden. Nichts davon verändert die Intuition, die Sie jetzt haben; es verfeinert sie. Wir fügen die Präzision später wieder hinzu, mit Warnhinweisen, wenn ein späterer Artikel sie braucht.
 
 ---
 

@@ -9,7 +9,7 @@
 > **Zielgruppe:** Einsteiger, die die Artikel 0 bis 5 gelesen haben. Hier fügt sich alles zusammen.
 > **Was du mitnimmst:** ein vollständiges, korrektes mentales Modell einer shielded Zcash-Transaktion, bei dem jedes Konzept aus der Reihe an seinem richtigen Platz sitzt und jeder offene Kreis aus Artikel 0 geschlossen wird.
 
-Wir begannen in [Artikel 0](article-0-shielded-transaction.md) mit einem Paradoxon und einer Geschichte über versiegelte Umschläge auf einem öffentlichen Brett. Dann verbrachten wir fünf Artikel damit, die Bausteine aufzubauen: endliche Körper, elliptische Kurven, Commitments, Merkle-Bäume und Zero-Knowledge-Beweise. Jetzt setzen wir sie zusammen und beobachten, wie eine echte private Zahlung von Anfang bis Ende funktioniert.
+Wir begannen in [Artikel 0](../article-0/article-0-shielded-transaction) mit einem Paradoxon und einer Geschichte über versiegelte Umschläge auf einem öffentlichen Brett. Dann verbrachten wir fünf Artikel damit, die Bausteine aufzubauen: endliche Körper, elliptische Kurven, Commitments, Merkle-Bäume und Zero-Knowledge-Beweise. Jetzt setzen wir sie zusammen und beobachten, wie eine echte private Zahlung von Anfang bis Ende funktioniert.
 
 ---
 

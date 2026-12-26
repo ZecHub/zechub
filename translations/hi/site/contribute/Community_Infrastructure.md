@@ -18,11 +18,13 @@ ZecHub बाउंटी (bounty) प्रोग्राम इस काम 
 
 - [Zebra बुक](https://zebra.zfnd.org)
 
+- [Zakura](https://github.com/zakura-core/zakura)
+
 - [Akash Network डॉक्स](https://akash.network/docs/)
 
 - [Akash Network पर Zebrad का सेटअप](https://zechub.wiki/guides/akash-network-zebra#content)
 
-- [Zcash भुगतान अनुरोधों की व्याख्या (वीडियो)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
+- [Zcash Payment अनुरोधों की व्याख्या (वीडियो)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
 
 - [ZIP-321 स्पेसिफ़िकेशन](https://zips.z.cash/zip-0321)
 

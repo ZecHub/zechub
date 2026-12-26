@@ -6,10 +6,10 @@
 ### Uma rua de mão única construída com pontos de uma curva
 
 > **Série:** *Zcash a partir dos primeiros princípios* . **Artigo 2 . Curvas elípticas**
-> **Público:** iniciantes. Pressupomos apenas o [Artigo 1 (corpos finitos)](article-1-finite-fields.md): aritmética que dá a volta módulo um número primo. Nenhum outro conhecimento prévio é necessário.
+> **Público:** iniciantes. Pressupomos apenas [Artigo 1 (corpos finitos)](../article-1/article-1-finite-fields): aritmética que dá a volta módulo um número primo. Nenhum outro conhecimento prévio é necessário.
 > **O que você vai levar daqui:** uma imagem intuitiva e correta das curvas elípticas, do "alçapão" que as torna úteis e de exatamente como o Zcash as transforma em chaves e compromissos.
 
-O [Artigo 1](article-1-finite-fields.md) nos deu um ambiente perfeito para a aritmética: o corpo finito. Mas um corpo, sozinho, é apenas um conjunto de números. Para construir chaves e os "envelopes lacrados" do [Artigo 0](article-0-shielded-transaction.md), o Zcash precisa de um objeto com um tipo especial de dificuldade, que vale em uma direção só: fácil de calcular para frente, praticamente impossível de reverter. Esse objeto é uma **curva elíptica**. Este artigo a constrói do zero, com a intuição antes da álgebra.
+O [Artigo 1](../article-1/article-1-finite-fields) nos deu um ambiente perfeito para a aritmética: o corpo finito. Mas um corpo, sozinho, é apenas um conjunto de números. Para construir chaves e os "envelopes lacrados" do [Artigo 0](../article-0/article-0-shielded-transaction), o Zcash precisa de um objeto com um tipo especial de dificuldade, que vale em uma direção só: fácil de calcular para frente, praticamente impossível de reverter. Esse objeto é uma **curva elíptica**. Este artigo a constrói do zero, com a intuição antes da álgebra.
 
 ---
 
@@ -224,6 +224,6 @@ Usando a tabela verificada da Seção 3, quanto é `9G + 10G` na nossa curva de 
 
 ### O que vem a seguir
 
-**Artigo 3 . Hashing e compromissos:** vamos abrir de verdade o "envelope lacrado mágico". Você já viu uma forma de construir um compromisso a partir de pontos de curva; a seguir, vamos perguntar o que ocultação e vinculação realmente significam, conhecer as funções de hash e conectar ambos aos compromissos de note que ancoram todo pagamento no Zcash.
+**Artigo 3 . Hashing e compromissos:** vamos abrir de verdade o "envelope lacrado mágico". Você já viu uma forma de construir um compromisso a partir de pontos de curva; a seguir, vamos perguntar o que ocultação e vinculação realmente significam, conhecer as funções de hash e conectar ambos aos compromissos de note que ancoram todo Zcash payment.
 
 *Parte da série* Zcash a partir dos primeiros princípios *para [ZecHub](https://zechub.org). Licenciado sob CC BY-SA 4.0.*

@@ -94,7 +94,7 @@ NEAR Intents는 또한 통합 견적 흐름을 여러 AML 데이터베이스와 
 - **먼저 이용하는 앱을 확인하세요.** 앱은 주요 문의 창구입니다. 1Click API 약관에 따르면 Intents Technology는 이를 기반으로 구축된 앱의 사용자와 직접적인 관계가 없습니다.
 - **NEAR Intents:** near.com/terms의 약관과 near.com/privacy의 프라이버시 정책, 그리고 [1Click API 약관](https://docs.near-intents.org/security-compliance/terms-of-service)과 [위험 및 규정 준수](https://docs.near-intents.org/security-compliance/risk-and-compliance)를 확인하세요.
 - **추적 및 지원:** [NEAR Intents 탐색기](https://explorer.near-intents.org)에서 스왑을 조회하거나 [NEAR Intents Telegram](https://t.me/near_intents)에 문의하세요.
-- **THORChain 스왑 및 Omni 브릿지 입금:** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/)에 Zcash 거래 ID 또는 주소를 입력하면 해당 거래의 처리 내역을 확인할 수 있습니다. 무료이며, 키가 필요 없고 읽기 전용입니다.
+- **THORChain 스왑 및 Omni 브릿지 입금:** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/)에는 Zcash 거래 ID 또는 주소를 입력하면 해당 거래의 처리 내역을 확인할 수 있습니다. 무료이며, 키가 필요 없고 읽기 전용입니다.
 - **환불:** 실패한 스왑은 사용자가 지정한 환불 주소로 반환될 수 있지만, near.com 약관에 따르면 환불은 보장되지 않습니다. 1Click 약관에도 사용자 실수로 발생한 300 USD 미만의 복구 요청은 검토하지 않는다고 명시되어 있습니다.
 
 이제 Zcash 거래를 지원하는 몇 가지 이용하기 쉬운 비수탁형 거래소를 살펴보겠습니다. 이러한 플랫폼을 이용하면 Zcash 코인을 편리하게 더 많이 확보할 수 있습니다.

@@ -9,7 +9,7 @@
 > **Audiens:** pendatang baru. Kami memanfaatkan setiap artikel sebelumnya (finite fields, curves, commitments, Merkle trees), tetapi setiap ide akan diingatkan kembali saat kami membutuhkannya.
 > **Apa yang akan Anda dapatkan:** pemahaman intuitif dan benar tentang apa itu zero-knowledge proof, tiga jaminan yang diberikannya, bagaimana pernyataan arbitrer dibuktikan, dan apa yang mendasari Sapling dan Orchard milik Zcash.
 
-Inilah artikel yang menjadi tujuan dari seluruh rangkaian ini. Sejak [Artikel 0](article-0-shielded-transaction.md) dan seterusnya, kami terus mengatakan bahwa sebuah pembayaran divalidasi "di balik tirai," terbukti benar tanpa mengungkapkan apa pun. Sebuah zero-knowledge proof adalah tirai tersebut. Inilah bagian yang akhirnya menyelesaikan paradoks yang kita buka di awal: *bagaimana publik dapat memverifikasi transaksi yang tidak diperbolehkan untuk mereka lihat?*
+Inilah artikel yang menjadi tujuan dari seluruh rangkaian ini. Sejak [Artikel 0](../article-0/article-0-shielded-transaction) dan seterusnya, kami terus mengatakan bahwa sebuah pembayaran divalidasi "di balik tirai," terbukti benar tanpa mengungkapkan apa pun. Sebuah zero-knowledge proof adalah tirai tersebut. Inilah bagian yang akhirnya menyelesaikan paradoks yang kita buka di awal: *bagaimana publik dapat memverifikasi transaksi yang tidak diperbolehkan untuk mereka lihat?*
 
 ---
 
@@ -18,7 +18,7 @@ Inilah artikel yang menjadi tujuan dari seluruh rangkaian ini. Sejak [Artikel 0]
 Ingat kembali kontradiksi di inti dari Zcash:
 
 - Sebuah blockchain dapat dipercaya karena bersifat **dapat diverifikasi secara publik**.
-- Pembayaran Zcash bersifat **sepenuhnya privat**: jumlah, pengirim, penerima, semuanya tersembunyi.
+- Zcash payments sepenuhnya **privat**: jumlah, pengirim, penerima, semuanya tersembunyi.
 
 Ini tampak saling eksklusif. Verifikasi tampaknya *memerlukan* pengamatan. Privasi *melarang* pengamatan. Jika Anda tidak dapat menyelaraskan keduanya, Anda tidak akan bisa memiliki uang privat yang dipercayai oleh siapa pun.
 

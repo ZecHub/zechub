@@ -57,12 +57,8 @@ Misali, ku yi la'akari da jerin NFT da aka saka a kan Solana; yanayinsa na jama'
 ***
 
 
-<<<<<<< Updated upstream
 **[Iron Fish Network](https://web.archive.org/web/20251205120607/https://ironfish.network/)**: Iron Fish tana ɓoye kowace mu'amalar kudi, tana kare bayanan kaddarar dijital ɗinku masu muhimmanci daga gani a bainar jama'a. Da viewing key na karatu kawai, za ku ci gaba da bin ƙa'ida kuma ku kasance da iko. Iron Fish aikin sarkar tubalan ne mai rarraba iko na layer 1, bisa proof-of-work (PoW), mai juriya ga takunkumi kuma a buɗe ga jama'a. An ƙera shi don samar da ƙaƙƙarfan tabbacin sirrin kudi a kowace mu'amalar kudi - **Asset Swap**: Eh - [Whitepaper](https://web.archive.org/web/20251115204624/https://ironfish.network/learn/whitepaper/introduction) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
 ***
-=======
-**[Iron Fish Network](https://ironfish.network/)**: Iron Fish tana ɓoye kowace mu'amalar kudi, tana kare bayanan kaddarar dijital ɗinku masu muhimmanci daga gani a bainar jama'a. Da viewing key na karatu kawai, za ku ci gaba da bin ƙa'ida kuma ku kasance da iko. Iron Fish aikin sarkar tubalan ne mai rarraba iko na layer 1, bisa proof-of-work (PoW), mai juriya ga takunkumi kuma a buɗe ga jama'a. An ƙera shi don samar da ƙaƙƙarfan tabbacin sirrin kudi a kowace mu'amalar kudi - **Asset Swap**: Eh - [Whitepaper](https://ironfish.network/learn/whitepaper) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
->>>>>>> Stashed changes
 
 
 **[zkBob](https://zkbob.com/)**: Ku kare sirrin kudinku da wallet na kwangilar dijital Mai sarrafa kanta na zkBob. Ta amfani da zkBob, bayanan wallet ɗinku da adadin kuɗin da kuke kashewa ko karɓa suna kasancewa a ɓoye gaba ɗaya. Ku yi amfani da zkBob don aika ko karɓar albashi, biyan kuɗi, gudummawa da ƙari, cikin sirri kuma tare da bin ƙa'ida a ciki. Haka kuma yana ba da damar turawa P2P a asirce ta amfani da fasahar zero-knowledge proof don kare waɗanda ke karɓa da ɓoye adadin kuɗi - **Asset Swap**: Eh - ![zkBob.png](/content-images/aalptltf_400x400-0fa94999b5.webp) - [Whitepaper](https://docs.zkbob.com/zkbob-overview/basic-concepts)

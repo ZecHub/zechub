@@ -77,7 +77,7 @@
 
 Tor은 IP 주소와 지갑 트래픽 사이의 연결을 끊어 위 표에서 가장 강력한 식별 정보를 없앱니다.
 
-많은 Zcash 지갑이 기반으로 사용하는 Rust 라이브러리에서 이를 지원합니다. zcash_client_backend에는 Rust Tor 구현인 [Arti](https://tpo.pages.torproject.net/core/arti/) 기반의 Tor 모듈이 포함되어 있습니다. 따라서 지갑은 별도의 Tor 클라이언트를 함께 배포하지 않고도 동기화, 거래 브로드캐스트, 가격 조회를 Tor을 통해 라우팅할 수 있습니다.
+많은 Zcash 지갑이 기반으로 사용하는 Rust 라이브러리에서 이를 지원합니다. zcash_client_backend에는 Rust Tor 구현인 [Arti](https://tpo.pages.torproject.net/core/arti/) 기반의 Tor 모듈이 포함되어 있습니다. 따라서 지갑은 별도의 Tor 클라이언트를 함께 배포하지 않고도 동기화, 거래 브로드캐스트, 가격 조회를 Tor을 통해 라우팅할 수 있습니다.
 
 Zaino 개발자들도 위협 모델을 직접 인용하며 같은 주장을 합니다. “Zcash 인덱싱 서버로부터 클라이언트의 신원을 숨기려면 Nym 또는 Tor 같은 익명 전송 프로토콜을 사용할 필요가 있습니다.”
 
@@ -96,15 +96,15 @@ Zaino 개발자들도 위협 모델을 직접 인용하며 같은 주장을 합�
 | 서버 | 상태 (2026년 12월) | 백엔드 | 비고 |
 |:--|:--|:--|:--|
 | **lightwalletd** | 프로덕션 | JSON-RPC → Zebra / Zakura | 기존 Go 구현입니다. v0.7.0(2026년 12월)은 NU8 지원(PQ 투명 주소, ZIP 248 v7 파싱)을 추가합니다. 기본 포트는 `:9067`입니다. |
-| **Zaino** (`zainod`) | 프로덕션 수준 | JSON-RPC 또는 동일 호스트의 Zebra 상태 | Zingo 팀의 Rust 인덱서입니다. 최근 버전은 0.11.0 전후입니다. `feat/nu7` 브랜치에서 NU7을 지원합니다. 기본적으로 TLS를 적용합니다. lightwalletd을 그대로 대체할 수 있습니다. |
+| **Zaino** (`zainod`) | 프로덕션 수준 | JSON-RPC 또는 동일 호스트의 Zebra 상태 | Zingo 팀의 Rust 인덱서입니다. 최근 버전은 0.11.0 전후입니다. `feat/nu7` 브랜치에서 NU7을 지원합니다. 기본적으로 TLS를 적용합니다. lightwalletd을 그대로 대체할 수 있습니다. |
 | **ztreamer** | 프로덕션 (fastz.cash) | 내장 또는 원격 Zakura | Zcash Labs의 고성능 Rust 인덱서입니다. v0.2 이상은 원격 모드(스냅샷, 피어 또는 원격 Zakura에서 동기화)와 P2P CompactTxStreamer을 추가합니다. 지역 [fastz.cash](https://fastz.cash) 네트워크를 구동합니다. |
-| **zingod** | 프로덕션 | 검증자 + 로컬 인덱스 | Zingo Labs 인덱서입니다. 처리량이 높고 NU7을 지원합니다. 공개 엔드포인트는 `zec.global`입니다. lightwalletd와 동일한 프로토콜을 사용합니다. |
+| **zingod** | 프로덕션 | 검증자 + 로컬 인덱스 | Zingo Labs 인덱서입니다. 처리량이 높고 NU7을 지원합니다. 공개 엔드포인트는 `zec.global`입니다. lightwalletd와 동일한 프로토콜을 사용합니다. |
 | **Zinder** | 초기 / 알파 | 자체 인덱스 + 어댑터 | Zcash Foundation의 자체 호스팅 인덱서입니다. 호환성 어댑터를 통해 CompactTxStreamer을 사용하며(자체적으로 더 풍부한 WalletQuery API도 제공합니다), Zebra 또는 Zakura에서 데이터를 읽습니다. 공개 TLS 엔드포인트를 사용할 수 있습니다. |
 | **zero-indexer** | 특수 목적 프로덕션 | 기존 라이트 지갑 서버 앞의 심 | Shielded Labs 인증 프런트엔드입니다. 풀 경계(턴스타일)를 통과하는 거래(Orchard 및 Sapling 마이그레이션)를 묶어 섞으므로 운영자가 IP 주소와 공개된 금액을 쉽게 연결할 수 없습니다. 이를 지원하는 지갑에서 서버 주소를 그대로 대체해 사용할 수 있습니다. |
 | **zebrad 네이티브** | 실험적 | 프로세스 내 | Zebra 자체에 포함된 CompactTxStreamer입니다(2026년 중반 병합). 평문만 지원하며 TLS는 제공하지 않습니다. 루프백 및 개발 환경에 적합하며, 공개 노출에는 적합하지 않습니다. |
 | **lightwalletd-rs** | 베타 | zebrad JSON-RPC 또는 같은 위치의 상태 | Rust 재작성 버전입니다. 기본적으로 TLS를 사용합니다. 감사를 받지 않았으며, 공개 호스팅은 제한적입니다. |
 
-**NU8 노트(2026년 12월 17일 블록 3,685,000에서 활성화):** 서버와 지갑은 양자 내성 투명 주소와 새로운 거래 형식을 처리할 수 있도록 업데이트해야 합니다. lightwalletd 0.7.0이 기준 업그레이드이며, 다른 서버들도 이를 따라가고 있습니다.
+**NU8 노트(2026년 12월 17일 블록 3,685,000에서 활성화):** 서버와 지갑은 양자 내성 투명 주소와 새로운 거래 형식을 처리할 수 있도록 업데이트해야 합니다. lightwalletd 0.7.0이 기준 업그레이드이며, 다른 서버들도 이를 따라가고 있습니다.
 
 ### Rust 인덱서, Zaino
 
@@ -124,7 +124,7 @@ fastz.cash는 지역별 엣지 서버를 운영합니다(현재 프랑크푸르�
 
 **프라이버시 참고:** fastz.cash는 Valar Group의 wallet-pir 서비스도 운영합니다. Vizor 사용자는 이를 이용해 요청하는 노트나 범위에 관해 서버가 알아내는 메타데이터를 줄이는 비공개 동기화 질의를 할 수 있습니다. 이는 위에서 설명한 일반적인 라이트월렛 위협 모델에 프라이버시 보호 계층을 더하지만, Tor을 대체하거나 운영자 선택의 중요성을 없애지는 않습니다.
 
-ztreamer는 오픈 소스이며 독립적으로 실행할 수 있습니다(내장형 Zakura 노드 또는 원격 모드 — 스냅샷, 다른 ztreamer 피어 또는 원격 Zakura 노드에서 동기화). lightwalletd 및 Zaino처럼 gRPC를 통해 라이트 지갑 프로토콜을 제공합니다. 활발히 개발 중이며, 프로덕션 인프라이자 향후 라이트 지갑 프로토콜 개선을 검증하는 시험대로 자리매김하고 있습니다. v0.2+에서는 원격 모드와 P2P CompactTxStreamer 지원이 추가되었습니다.
+ztreamer는 오픈 소스이며 독립적으로 실행할 수 있습니다(내장형 Zakura 노드 또는 원격 모드 — 스냅샷, 다른 ztreamer 피어 또는 원격 Zakura 노드에서 동기화). lightwalletd 및 Zaino처럼 gRPC를 통해 라이트 지갑 프로토콜을 제공합니다. 활발히 개발 중이며, 프로덕션 인프라이자 향후 라이트 지갑 프로토콜 개선을 검증하는 시험대로 자리매김하고 있습니다. v0.2+에서는 원격 모드와 P2P CompactTxStreamer 지원이 추가되었습니다.
 
 ### zingod
 
@@ -147,7 +147,7 @@ ztreamer는 오픈 소스이며 독립적으로 실행할 수 있습니다(내�
 
 [zero-indexer](https://github.com/ShieldedLabs/zero-indexer)는 [Shielded Labs](https://shieldedlabs.net)가 구축한 특수 증명 프런트엔드입니다. 범용 라이트 지갑 서버 대체품은 아닙니다. 기존 라이트 지갑 서버 앞단에 위치하며, 풀 경계(“턴스타일”) 거래의 특정 프라이버시 문제를 해결하도록 설계되었습니다.
 
-거래정보 보호 노트가 풀 경계를 넘을 때(예를 들어 Orchard 또는 Sapling에서 이동할 때), 턴스타일 검증을 위해 설계상 금액이 온체인에 공개됩니다. 따라서 일반 라이트 지갑 서버 운영자는 거래를 보낸 IP 주소와 공개된 금액을 연결할 수 있습니다. zero-indexer는 이러한 연결 가능성을 줄입니다:
+거래정보 보호 노트가 풀 경계를 넘을 때(예를 들어 Orchard 또는 Sapling에서 이동할 때), 턴스타일 검증을 위해 설계상 금액이 온체인에 공개됩니다. 따라서 일반 라이트 지갑 서버 운영자는 거래를 보낸 IP 주소와 공개된 금액을 연결할 수 있습니다. zero-indexer는 이러한 연결 가능성을 줄입니다:
 
 - 일반적인 라이트 지갑 서버 앞에는 작은 **중계 계층(shim)**(인증된 보안 영역에서 실행)이 있습니다.
 - 중계 계층은 풀 경계 거래를 **허브(hub)**에 전달합니다.
@@ -184,7 +184,7 @@ zec.rocks 서버는 [Zcash Stack](/guides/zcash-stack)로 배포됩니다. 이�
 
 ### 서버 목록
 
-[hosh.zec.rocks](https://hosh.zec.rocks/zec) 대시보드에서는 공개 서버와 서버 상태를 추적하므로, 실제로 어떤 서버가 작동 중인지 확인할 수 있습니다. [status.zec.rocks](https://status.zec.rocks/)에서는 서비스 상태를 보여줍니다. fastz.cash 네트워크 상태는 [status.fastz.cash](https://status.fastz.cash)에서, zingod 상태는 [status.zec.global](https://status.zec.global)에서 확인할 수 있습니다.
+[hosh.zec.rocks](https://hosh.zec.rocks/zec) 대시보드에서는 공개 서버와 서버 상태를 추적하므로, 실제로 어떤 서버가 작동 중인지 확인할 수 있습니다. [status.zec.rocks](https://status.zec.rocks/)에서는 서비스 상태를 보여줍니다. fastz.cash 네트워크 상태는 [status.fastz.cash](https://status.fastz.cash)에서, zingod 상태는 [status.zec.global](https://status.zec.global)에서 확인할 수 있습니다.
 
 작성 시점에 공개 대시보드에 나열된 서버:
 
@@ -196,7 +196,7 @@ zec.rocks 서버는 [Zcash Stack](/guides/zcash-stack)로 배포됩니다. 이�
 | zaino.unsafe.zec.rocks:443 | Zaino 인스턴스입니다. 호스트 이름을 확인하고 실험용으로 취급하세요 |
 | testnet.zec.rocks:443 | 테스트넷이며, zaino.testnet.unsafe.zec.rocks에 Zaino 테스트넷 인스턴스가 나열되어 있습니다 |
 | rpc.fastz.cash | Zcash Labs에서 제공하는 공개 ztreamer 네트워크입니다. 지역 엔드포인트와 상태는 status.fastz.cash에서 확인하세요. |
-| zec.global | Zingo Labs에서 제공하는 공개 zingod 엔드포인트입니다. status.zec.global에서 확인하세요. |
+| zec.global | Zingo Labs에서 제공하는 공개 zingod 엔드포인트입니다. status.zec.global에서 확인하세요. |
 | zero.zec.rocks:443 | zero-indexer(Shielded Labs)입니다. 평소처럼 동기화하세요. Orchard/Sapling 턴스타일 거래는 일괄 처리하고 섞어서 게시하는 공유 허브로 전송됩니다. 증명 상태는 [ZecBlock](https://zecblock.com/network/attestations)에서 확인하세요. |
 | shield.fastz.cash:443 | Zcash Labs의 zero-indexer 서버이며, zero.zec.rocks와 동일한 설계입니다. |
 

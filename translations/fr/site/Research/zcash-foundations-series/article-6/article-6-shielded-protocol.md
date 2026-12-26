@@ -9,7 +9,7 @@
 > **Public :** les nouveaux venus qui ont lu les articles 0 à 5. C'est ici que tout se rejoint.
 > **Ce que vous en retirerez :** un modèle mental complet et correct d'une transaction Zcash protégée, avec chaque concept de la série à sa juste place, et chaque boucle de l'article 0 refermée.
 
-Nous avons commencé, dans l'[article 0](article-0-shielded-transaction.md), par un paradoxe et une histoire d'enveloppes scellées sur un tableau public. Nous avons ensuite consacré cinq articles à construire les pièces : corps finis, courbes elliptiques, engagements, arbres de Merkle et preuves à divulgation nulle de connaissance. Maintenant, nous les assemblons et regardons un véritable paiement privé fonctionner, du début à la fin.
+Nous avons commencé, dans l’[article 0](../article-0/article-0-shielded-transaction), par un paradoxe et une histoire d’enveloppes scellées sur un tableau public. Nous avons ensuite consacré cinq articles à construire les pièces : corps finis, courbes elliptiques, engagements, arbres de Merkle et preuves à divulgation nulle de connaissance. Maintenant, nous les assemblons et regardons un véritable paiement privé fonctionner, du début à la fin.
 
 ---
 

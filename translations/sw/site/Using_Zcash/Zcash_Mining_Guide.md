@@ -1,49 +1,49 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Zcash_Mining_Guide.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Hariri Ukurasa"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash Mwongozo wa Uchimbaji: Kujiunga na Bwawa la Uchimbaji kwa Kutumia Vifaa Binafsi
+# Mwongozo wa Uchimbaji wa Zcash: Kujiunga na Bwawa la Uchimbaji kwa Kutumia Vifaa Binafsi
 
-Elekeza Equihash ASIC yako (au GPU ya kujifurahisha) kwenye bwawa, shiriki kazi na wachimbaji wengine, na upokee malipo ZEC ya mara kwa mara badala ya kusubiri miaka mingi ili uchimbe block peke yako.
+Elekeza ASIC yako ya Equihash (au GPU ya kujifunzia) kwenye bwawa (pool), shiriki kazi na wachimbaji (miners) wengine, na upokee malipo ya ZEC mara kwa mara badala ya kusubiri miaka mingi kupata block ukiwa unachimba peke yako.
 
-> **Usomaji zaidi**  
-> Kwa mwongozo wa ziada unaolenga faragha kuhusu uchimbaji wa nyumbani (ikiwemo umeme wa 240 V na kutumia tena joto), mabwawa yasiyohitaji akaunti au KYC, malipo ya faragha, uchimbaji unaosimamiwa na wengine, na ukodishaji wa kiwango cha heshi, angalia [minezec.org](https://minezec.org/). Huu ni rasilimali huru ya jamii.
+> **Soma zaidi**  
+> Kwa mwongozo wa ziada unaozingatia faragha (privacy) kuhusu uchimbaji (mining) wa nyumbani (ikiwa ni pamoja na umeme wa 240 V na matumizi tena ya joto), mabwawa yasiyohitaji akaunti / KYC, malipo ya faragha (shielded), uchimbaji unaohifadhiwa na mtoa huduma, na ukodishaji wa uwezo wa kukokotoa heshi (hashrate), tazama [minezec.org](https://minezec.org/). Hii ni rasilimali huru ya jamii.
 
-## Kwa ufupi
+## Kwa Ufupi
 
-* Zcash hutumia uthibitisho wa kazi wa [Equihash](/zcash-tech/equihash). ASIC hutawala mtandao, kwa hivyo GPU hutumiwa hasa na wapenda uchimbaji na kwa majaribio.
-* Uchimbaji wa kujitegemea hupata block mara chache sana kwa mipangilio midogo. Bwawa huunganisha kiwango cha heshi na kukulipa sehemu ya kila block inayopata.
-* Unahitaji vitu vitatu: anwani ya pochi ya Zcash ya kupokea malipo, vifaa vya uchimbaji, na programu ya uchimbaji (au dashibodi iliyojengewa ndani ya ASIC).
-* Pendelea anwani za aina ya unified (`u1…`) kwa malipo ya faragha pale bwawa linapozikubali. Hamishia malipo ya uwazi kwenye faragha mara moja.
-* Mabwawa hutofautiana kwa ada (kwa kawaida 0–3%), njia ya malipo (PPLNS, PPS+, TIDES, n.k.), kiwango cha chini cha malipo, usaidizi wa malipo ya faragha, na eneo la seva.
-* Kagua faida kwanza: bei ya umeme, gharama ya vifaa, na bei ya ZEC huamua kama uchimbaji utaleta faida.
-* Njia ya watumiaji wa hali ya juu: endesha node yako ya Zebra na uchimbe kwa kutumia RPC yake ya `getblocktemplate`.
+* Zcash hutumia thibitisho la kazi (proof of work) la [Equihash](/zcash-tech/equihash). ASIC zinatawala mtandao, kwa hiyo GPU hutumiwa hasa kwa kujifunzia na kufanya majaribio.
+* Uchimbaji wa peke yako hupata block mara chache sana kwa vifaa vidogo. Bwawa huunganisha uwezo wa kukokotoa heshi na kukulipa sehemu ya kila block linayopata.
+* Unahitaji vitu 3: anwani (address) ya pochi (wallet) ya Zcash kwa ajili ya malipo, vifaa vya uchimbaji, na programu ya uchimbaji (au dashibodi (dashboard) iliyojengwa ndani ya ASIC).
+* Pendelea anwani zilizounganishwa (`u1…`) kwa malipo ya faragha pale bwawa linapozikubali. Hamisha malipo ya uwazi (transparent) kwenye faragha mara moja.
+* Mabwawa hutofautiana kwa ada (fee) (kwa kawaida 0–3%), njia ya malipo (PPLNS, PPS+, TIDES, n.k.), kiwango cha chini cha malipo, uwezo wa kutumia faragha, na eneo la seva.
+* Kwanza kagua faida: Bei ya umeme, gharama ya vifaa, na bei ya ZEC huamua kama uchimbaji una faida yoyote.
+* Njia ya kiwango cha juu: Endesha node yako mwenyewe ya Zebra au [Zakura](/zcash-tech/zakura-node) na uchimbe kwa kutumia RPC yake ya `getblocktemplate`.
 
 ## Maelezo ya Msingi
 
-Uchimbaji ndio njia ya kutengeneza block mpya za Zcash. Wachimbaji hushindana kutatua fumbo la Equihash; suluhisho la kwanza lililo sahihi huongeza block inayofuata na kupata zawadi ya block. Kadiri unavyochangia kiwango kikubwa cha heshi, ndivyo unavyoshinda mara nyingi zaidi, lakini kwa mtandao wa leo kifaa kimoja cha nyumbani karibu hakiwezi kushinda peke yake.
+Uchimbaji ndio njia ambayo block mpya za Zcash hutengenezwa. Wachimbaji hushindana kutatua fumbo la Equihash; suluhisho la kwanza halali huongeza block inayofuata na kupata zawadi ya block. Kadiri unavyochangia uwezo zaidi wa kukokotoa heshi, ndivyo unavyoshinda mara nyingi zaidi, lakini dhidi ya mtandao wa sasa kifaa kimoja cha nyumbani karibu hakiwezi kushinda chenyewe.
 
-Bwawa la uchimbaji hutatua tatizo hilo. Bwawa hugawa kazi katika sehemu ndogo zinazoitwa shares kwa kila mchimbaji. Kila share inayokubaliwa huthibitisha kuwa umechangia kiwango cha heshi. Mtu yeyote katika bwawa anapopata block, zawadi hugawanywa kulingana na shares, na unalipwa kiotomatiki salio lako linapozidi kiwango cha chini cha bwawa.
+Bwawa la uchimbaji hutatua tatizo hilo. Bwawa humpa kila mchimbaji vipande vidogo vya kazi vinavyoitwa hisa (shares). Kila hisa inayokubaliwa inathibitisha kuwa umechangia uwezo wa kukokotoa heshi. Mtu yeyote katika bwawa anapopata block, zawadi hugawanywa kulingana na hisa, na hulipwa kiotomatiki salio lako linapozidi kiwango cha chini cha bwawa.
 
-Mipangilio ina sehemu tano, zitakazoelezwa hatua kwa hatua hapa chini:
+Mpangilio huu una sehemu 5, zilizoelezwa hatua kwa hatua hapa chini:
 
 1. Anwani ya pochi ya kupokea malipo.
-2. Vifaa: hasa ASIC ya Equihash (GPU ni za kujifurahisha au majaribio pekee).
+2. Vifaa: Hasa ASIC ya Equihash (GPU kwa kujifunzia/kufanya majaribio pekee).
 3. Bwawa (kuna chaguo zinazohitaji akaunti na zisizohitaji akaunti).
-4. Programu ya uchimbaji iliyoelekezwa kwenye seva ya stratum ya bwawa, huku `YOUR_ADDRESS.WORKER_NAME` ikiwa jina la mtumiaji.
-5. Ufuatiliaji: shares zilizokubaliwa, kiwango cha heshi, halijoto, na salio ambalo halijalipwa.
+4. Programu ya uchimbaji iliyoelekezwa kwenye seva ya stratum ya bwawa, ikiwa na `YOUR_ADDRESS.WORKER_NAME` kama jina la mtumiaji.
+5. Ufuatiliaji: Hisa zilizokubaliwa, uwezo wa kukokotoa heshi, halijoto, na salio ambalo halijalipwa.
 
 ## Utangulizi
 
-Zcash (ZEC) ni sarafu ya kidijitali inayolenga faragha na inayotumia algoriti ya uthibitisho wa kazi ya Equihash kwa uchimbaji. Uchimbaji wa Zcash hutumia nguvu ya kompyuta kutatua matatizo changamano ya kihisabati, kuthibitisha miamala, na kulinda mtandao, huku mchimbaji akipokea zawadi za ZEC. Kwa sababu ugumu wa mtandao ni mkubwa, uchimbaji wa kujitegemea haupendekezwi kwa watumiaji wengi. Kujiunga na bwawa la uchimbaji ndiyo njia bora ya kupata zawadi za mara kwa mara kwa kuunganisha nguvu yako ya heshi na ya wengine.
+Zcash (ZEC) ni sarafu ya kidijitali inayozingatia faragha na inayotumia algoriti ya thibitisho la kazi ya Equihash kwa uchimbaji. Uchimbaji wa Zcash unahusisha kutumia uwezo wa kompyuta kutatua matatizo changamano ya hisabati, kuthibitisha miamala (transactions), na kulinda mtandao ili kupata zawadi za ZEC. Kwa sababu ya ugumu mkubwa wa mtandao, uchimbaji wa peke yako haupendekezwi kwa watumiaji wengi. Kujiunga na bwawa la uchimbaji ndiyo njia bora ya kupata zawadi za mara kwa mara kwa kuunganisha uwezo wako wa kukokotoa heshi na wa wengine.
 
-Mwongozo huu unalenga uchimbaji wa Zcash kwa kutumia vifaa binafsi. ASIC zina ufanisi mkubwa zaidi kuliko GPU. Kagua faida kwa kutumia kifaa kama [WhatToMine](https://whattomine.com/) au kikokotoo cha [minezec.org](https://minezec.org/calculator/), kwa sababu gharama za umeme, bei za vifaa, na bei ya ZEC hubadilisha matokeo. Huenda uchimbaji usiwe na faida kwa kila mtu; chunguza kanuni za eneo lako na viwango vya bei ya nishati.
+Mwongozo huu unazingatia uchimbaji wa Zcash kwa kutumia vifaa binafsi. ASIC zina ufanisi mkubwa zaidi kuliko GPU. Kagua faida kwa kutumia kifaa (tool) kama [WhatToMine](https://whattomine.com/) au [kikokotoo cha minezec.org](https://minezec.org/calculator/), kwa sababu gharama za umeme, bei za vifaa, na bei ya ZEC vyote hubadilisha matokeo. Uchimbaji huenda usiwe na faida kwa kila mtu; chunguza kanuni na viwango vya bei ya nishati katika eneo lako.
 
 ### Muda wa block na zawadi
 
-NU7 iliwasha ZIP 218, ambayo hupunguza muda lengwa wa block kutoka sekunde 75 hadi sekunde 25 (block 3,456 kwa siku) na kuweka ruzuku ya block kuwa 0.52083333 ZEC. Kati ya kila ruzuku, 80% huenda kwa mchimbaji (~0.4167 ZEC), 12% huenda kwenye mfuko unaodhibitiwa na wamiliki wa sarafu, na 8% huenda kwa Zcash Community Grants. Utoaji wa kila siku unabaki takribani kama ulivyokuwa kabla ya NU7 kwa sababu block huwasili mara tatu zaidi. Kipindi cha kupunguzwa kwa nusu ni block 5,040,000. Tazama [Zcash Sera ya Fedha](/zcash-tech/zcash-monetary-policy) kwa ratiba kamili.
+NU7 iliwezesha ZIP 218, ambayo inapunguza muda lengwa wa block kutoka sekunde 75 hadi sekunde 25 (block 3,456 kwa siku) na kuweka ruzuku ya block kuwa ZEC 0.52083333. Kati ya kila ruzuku, 80% huenda kwa mchimbaji (~ZEC 0.4167), 12% huenda kwenye mfuko unaodhibitiwa na wamiliki wa sarafu, na 8% huenda kwa Zcash Community Grants. Utoaji wa kila siku unabaki takriban sawa na kabla ya NU7 kwa sababu block zinapatikana mara 3 zaidi. Kipindi cha kupunguzwa kwa nusu (halving) ni block 5,040,000. Tazama [Sera ya Fedha ya Zcash](/start-here/zcash-monetary-policy) kwa ratiba kamili.
 
-Kwa mchimbaji, hii inamaanisha block na shares za bwawa huwasili mara nyingi zaidi, huku zawadi ya kila moja ikiwa ndogo. Sehemu ya zawadi ya kila siku unayotarajia bado hutegemea kiwango chako cha heshi ikilinganishwa na mtandao mzima.
+Kwa mchimbaji, hii inamaanisha kuwa block na hisa za bwawa zinapatikana mara nyingi zaidi, kila moja ikiwa na zawadi ndogo zaidi. Sehemu yako inayotarajiwa ya zawadi ya kila siku bado inategemea uwezo wako wa kukokotoa heshi ukilinganishwa na mtandao mzima.
 
 ## Mahitaji
 
@@ -51,94 +51,94 @@ Kwa mchimbaji, hii inamaanisha block na shares za bwawa huwasili mara nyingi zai
 
 **Uchimbaji kwa ASIC (unapendekezwa):**
 
-- ASIC zinazooana na Equihash kama vile Bitmain Antminer Z15 Pro (~840 kSol/s, ~2,780 W) au vifaa vya awali vya mfululizo wa Z15.
-- ASIC kubwa za sasa za Equihash kwa kawaida huhitaji saketi maalum ya 200–240 V (sawa na soketi ya mashine ya kukaushia nguo). Panga kwa ajili ya mzigo endelevu na uwekaji sahihi wa umeme.
-- Mashine hizi zina sauti kubwa (~75 dB) na hutoa joto jingi. Zinafaa kwa maeneo maalum kama gereji, karakana au nje. Joto linaweza kutumiwa tena kupasha nafasi joto wakati wa miezi ya baridi.
-- Nunua kutoka kwa wauzaji wanaoaminika. Vifaa vidogo vipya vya nyumbani vinavyotumia nishati kidogo vinatengenezwa; hakiki vipimo kabla ya kununua.
+- ASIC zinazooana na Equihash kama Antminer ya Bitmain Z15 Pro (~840 kSol/s, ~2,780 W) au vifaa vya awali vya mfululizo wa Z15.
+- ASIC za sasa za Equihash zenye ukubwa kamili kwa kawaida zinahitaji saketi maalumu ya 200–240 V (sawa na soketi ya mashine ya kukaushia nguo). Panga kwa matumizi endelevu ya umeme na usakinishaji sahihi wa umeme.
+- Mashine hizi zina kelele kubwa (~75 dB) na hutoa joto jingi. Zinafaa kwa maeneo maalumu kama karakana, warsha, au nje. Joto linaweza kutumiwa tena kupasha nafasi joto katika miezi ya baridi.
+- Nunua kutoka kwa wauzaji wanaoaminika. Vifaa vipya vidogo vya nyumbani vinavyotumia umeme kidogo vinaendelezwa; hakiki vipimo kabla ya kununua.
 
-**Uchimbaji kwa GPU (kwa kujifurahisha au majaribio pekee):**
+**Uchimbaji kwa GPU (kwa kujifunzia / kufanya majaribio pekee):**
 
-- GPU za NVIDIA au AMD zenye angalau 4 GB za VRAM (kwa mfano, RTX 3060 au zinazofanana).
-- Zina ufanisi mdogo zaidi kuliko ASIC. Mipangilio ya GPU nyingi inaweza kufikia viwango vya wastani vya heshi lakini haina ushindani wa kupata faida.
-- Inahitaji ubao mama unaofaa, PSU yenye uwezo wa kutosha, na mfumo mzuri wa kupooza.
+- GPU za NVIDIA au AMD zenye angalau GB 4 za VRAM (kwa mfano, RTX 3060 au inayofanana nayo).
+- Zina ufanisi mdogo zaidi kuliko ASIC. Mitambo yenye GPU nyingi inaweza kufikia uwezo wa wastani wa kukokotoa heshi lakini haiwezi kushindana kwa upande wa faida.
+- Inahitaji ubao mama unaofaa, PSU yenye uwezo wa kutosha, na mfumo mzuri wa kupoza.
 
-**Kwa jumla:** Intaneti thabiti na kompyuta ya kusanidi na kufuatilia. ASIC hutawala mtandao.
+**Kwa ujumla:** Intaneti thabiti na kompyuta kwa ajili ya usanidi/ufuatiliaji. ASIC zinatawala mtandao.
 
 ### Programu
 
-- **Mfumo endeshi:** Windows 10/11 au Linux (Ubuntu inapendekezwa kwa uthabiti).
-- **Programu ya uchimbaji:**
-  - Kwa ASIC: Tumia firmware/dashibodi iliyojengewa ndani na mtengenezaji (kwa mfano, kiolesura cha wavuti cha Bitmain).
-  - Kwa GPU: lolMiner (inayotumia AMD/NVIDIA), GMiner au miniZ (inayolenga NVIDIA). Pakua kutoka kwenye hazina rasmi za GitHub (kwa mfano, github.com/Lolliedieb/lolMiner-releases).
+- **Mfumo wa Uendeshaji:** Windows 10/11 au Linux (Ubuntu inapendekezwa kwa uthabiti).
+- **Programu ya Uchimbaji:**
+  - Kwa ASIC: Tumia programu dhibiti/dashibodi iliyojengwa ndani na mtengenezaji (kwa mfano, kiolesura cha wavuti cha Bitmain).
+  - Kwa GPU: LolMiner (inakubali AMD/NVIDIA), GMiner, au miniZ (inayozingatia NVIDIA). Pakua kutoka kwenye hazina rasmi za GitHub (kwa mfano, github.com/Lolliedieb/lolMiner-releases).
 - **Pochi:** Pochi ya Zcash ya kupokea malipo. Zinazopendekezwa:
-  - Ya faragha / unified: ZODL Wallet, Zingo (simu/kompyuta), Zkool (simu/kompyuta).
-  - Pendelea anwani ya unified (`u1…`) kwa malipo ya faragha pale bwawa linapoikubali.
-  - Anwani za uwazi (`t1…`) ni rahisi zaidi lakini zina faragha ndogo — hamishia fedha kwenye faragha mara moja.
-  - Pakua kutoka [wallets](/using-zcash/wallets). Hifadhi nakala rudufu ya maneno yako ya kurejesha pochi kwa usalama.
+  - Ya faragha / iliyounganishwa: ZODL Wallet, Zingo (simu/kompyuta), Zkool (simu/kompyuta).
+  - Pendelea anwani iliyounganishwa (`u1…`) kwa malipo ya faragha pale bwawa linapoikubali.
+  - Anwani za uwazi (`t1…`) ni rahisi zaidi lakini zina faragha ndogo — hamisha fedha kwenye faragha mara moja.
+  - Pakua kutoka [pochi](/using-zcash/wallets). Hifadhi nakala ya maneno yako ya kurejesha pochi (seed phrase) kwa usalama.
 
-### Mengineyo
+### Mengine
 
-- **Umeme:** Kokotoa gharama kwa uangalifu. Z15 Pro hutumia ~2.8 kW mfululizo.
-- **Antivirus:** Izime wakati wa usanidi kwa sababu inaweza kutambua programu za uchimbaji kuwa vitisho.
-- **Maelezo kuhusu faragha:** Sarafu zilizochimbwa hivi karibuni hazina historia ya ununuzi kwenye mnyororo. Bado huenda kukawa na taarifa za nje ya mnyororo (rekodi za ununuzi wa vifaa, bili za umeme, anwani ya IP iliyounganishwa na bwawa). Pendelea mabwawa yasiyohitaji akaunti na malipo ya faragha inapowezekana.
+- **Umeme:** Kokotoa gharama kwa makini. Kifaa cha Z15 Pro hutumia takriban kW 2.8 mfululizo.
+- **Programu ya kuzuia virusi:** Izime wakati wa usanidi kwa sababu inaweza kutambua programu za uchimbaji kama vitisho.
+- **Maelezo ya faragha:** Sarafu zilizochimbwa hivi karibuni hazina historia ya ununuzi on-chain. Viashiria vya nje ya blockchain (off-chain), kama rekodi za ununuzi wa vifaa, bili za umeme, na anwani ya IP inayotumiwa kuwasiliana na bwawa, bado vinaweza kuwepo. Pendelea mabwawa yasiyohitaji akaunti na malipo ya faragha inapowezekana.
 
 ## Mwongozo wa Hatua kwa Hatua wa Kujiunga na Bwawa la Uchimbaji
 
 ### Hatua ya 1: Sanidi Pochi Yako ya Zcash
 
-1. Pakua na usakinishe pochi kutoka kwenye tovuti rasmi ya Zcash [wallets](/using-zcash/wallets).
-2. Unda pochi mpya na uhifadhi nakala rudufu ya maneno yako ya kurejesha pochi kwa usalama.
-3. Tengeneza anwani ya kupokea. Pendelea anwani ya unified (`u1…`) kwa malipo ya faragha ikiwa bwawa linaiunga mkono. Iandike.
-4. Ukitumia anwani ya uwazi (`t1…`), itumie kwa uchimbaji pekee na hamishia fedha kwenye faragha mara moja.
+1. Pakua na usakinishe pochi kutoka kwenye tovuti rasmi ya Zcash [pochi](/using-zcash/wallets).
+2. Unda pochi mpya na uhifadhi nakala ya maneno yako ya kurejesha pochi kwa usalama.
+3. Tengeneza anwani ya kupokea. Pendelea anwani iliyounganishwa (`u1…`) kwa malipo ya faragha ikiwa bwawa linaiunga mkono. Iandike.
+4. Ikiwa unatumia anwani ya uwazi (`t1…`), itumie kwa uchimbaji pekee na uhamishe fedha kwenye faragha mara moja.
 
-### Hatua ya 2: Andaa Vifaa Vyako
+### Hatua ya 2: Tayarisha Vifaa Vyako
 
 **Kwa ASIC:**
 
-1. Unganisha ASIC kwenye saketi ya umeme inayofaa ya 200–240 V na Ethernet.
-2. Tafuta anwani yake ya IP kwa kutumia kichanganuzi cha mtandao au kifaa cha mtengenezaji.
-3. Fungua dashibodi ya wavuti (vitambulisho chaguomsingi mara nyingi ni root/root — vibadilishe).
+1. Unganisha ASIC kwenye saketi ya umeme inayofaa ya 200–240 V na kwenye Ethernet.
+2. Pata anwani yake ya IP kwa kutumia kichanganuzi cha mtandao au kifaa cha mtengenezaji.
+3. Fungua dashibodi ya wavuti (taarifa chaguomsingi za kuingia mara nyingi ni root/root — zibadilishe).
 
-**Kwa GPU (kwa kujifurahisha pekee):**
+**Kwa GPU (kwa kujifunzia pekee):**
 
 1. Sakinisha GPU kwenye kompyuta yako na usasishe viendeshi (NVIDIA: GeForce Experience; AMD: Radeon Software).
-2. Ongeza kasi ya saa ikiwa una uzoefu (tumia MSI Afterburner kwa uthabiti; lenga +100-200 kwa kasi ya msingi na -500 kwa kumbukumbu ili kuongeza ufanisi).
+2. Ongeza kasi zaidi ya kiwango cha kawaida ikiwa una uzoefu (tumia MSI Afterburner kwa uthabiti; lenga +100-200 kwa kasi ya kiini, -500 kwa kumbukumbu ili kuongeza ufanisi).
 
-> **Onyo:** Hakikisha kuna hewa ya kutosha. Uchimbaji huzalisha joto jingi. Anza kwa kiwango kidogo ili kufanya majaribio.
+> **Onyo:** Hakikisha kuna uingizaji hewa unaofaa. Uchimbaji hutoa joto jingi. Anza kwa kiwango kidogo ili kufanya majaribio.
 
 ### Hatua ya 3: Chagua na Ujiunge na Bwawa la Uchimbaji
 
-Mabwawa ya uchimbaji hugawa kazi na kushiriki zawadi kulingana na kiwango cha heshi ulichochangia. Chagua kwa kuzingatia ada (kwa kawaida 0–3%), njia ya malipo, kiwango cha chini cha malipo, usaidizi wa faragha/unified, eneo la seva (ucheleweshaji mdogo), kutegemewa, na kama yanahitaji akaunti au KYC.
+Mabwawa ya uchimbaji hugawa kazi na kushiriki zawadi kulingana na uwezo wako wa kukokotoa heshi uliochangia. Chagua kulingana na ada (kwa kawaida 0–3%), njia ya malipo, kiwango cha chini cha malipo, uwezo wa kutumia faragha/anwani zilizounganishwa, eneo la seva (ucheleweshaji mdogo), uaminifu, na kama akaunti au KYC inahitajika.
 
-**Mabwawa yanayotumiwa na jamii.** Ada, viwango vya chini vya malipo, na kanuni hubadilika — zithibitishe kwenye tovuti ya kila bwawa:
+**Mabwawa yanayotumiwa na jamii.** Ada, viwango vya chini vya malipo, na sheria hubadilika — zithibitishe kwenye tovuti ya kila bwawa:
 
-- **2Miners** (zec.2miners.com): Ada ya ~1%, PPLNS (kuna chaguo la solo), halihitaji usajili.
-- **F2Pool** (zec.f2pool.com): Mtindo wa PPS+, usaidizi wa sarafu nyingi.
-- **ViaBTC** (zec.viabtc.com): Chaguo za PPS+/PPLNS, seva za kimataifa.
+- **2Miners** (zec.2miners.com): Ada ya takriban 1%, PPLNS (chaguo la kuchimba peke yako linapatikana), hakuna usajili unaohitajika.
+- **F2Pool** (zec.f2pool.com): Mfumo wa PPS+, unakubali sarafu nyingi.
+- **ViaBTC** (zec.viabtc.com): Chaguo za PPS+/PPLNS, seva duniani kote.
 - **AntPool** (zec.antpool.com): Linahusishwa na Bitmain, linafaa kwa ASIC.
-- **Foundry Zcash Pool** (foundrydigital.com/foundry-zcash-pool/): Bwawa la kitaalamu la uchimbaji wa Zcash linaloendeshwa na Foundry Digital. Hutumia malipo ya PPLNS, hutoa ufuatiliaji wa zawadi ulio wazi na usaidizi wa kiwango cha biashara. Linafaa zaidi kwa wachimbaji wa taasisi na wa kiwango kikubwa wa ASIC; linahitaji uthibitishaji wa akaunti.
-- **Luxor**: Bwawa lililoimarika lenye chaguo za FPPS.
-- **Sovright** (mining.sovright.com): Bwawa la Zcash lililojengwa kwa kutumia Stratum V2, linaloendeshwa kama testnet ya umma. Bado hakuna malipo halisi ya ZEC, kwa hivyo lichukulie kama njia ya kujaribu mipangilio yako badala ya chanzo cha mapato. Tazama sehemu maalum hapa chini kwa maelezo.
-- Mengineyo: Kryptex Pool, Sluicey, na chaguo ndogo zisizohitaji akaunti.
+- **Foundry Zcash Pool** (foundrydigital.com/foundry-zcash-pool/): Bwawa la kitaalamu la uchimbaji wa Zcash linaloendeshwa na Foundry Digital. Linatumia malipo ya PPLNS, linatoa ufuatiliaji wa zawadi kwa uwazi na usaidizi wa kiwango cha biashara. Linafaa zaidi kwa taasisi na wachimbaji wa ASIC wa kiwango kikubwa; linahitaji uthibitishaji wa akaunti.
+- **Luxor**: Bwawa lililojengeka lenye chaguo za FPPS.
+- **Sovright** (mining.sovright.com): Bwawa la Zcash lililojengwa kwa Stratum V2, linaloendeshwa kama mtandao wa majaribio (testnet) wa umma. Bado hakuna malipo halisi ya ZEC, kwa hiyo litumie kama njia ya kujaribu usanidi wako badala ya chanzo cha mapato. Tazama sehemu maalumu hapa chini kwa maelezo.
+- Mengine: Kryptex Pool, Sluicey, na chaguo ndogo zisizohitaji akaunti.
 
-Kwa orodha inayolenga faragha na inayoweka kwanza mabwawa yasiyohitaji akaunti au KYC (ikiwemo chaguo zenye coinbase ya faragha au malipo ya `u1`), angalia [minezec.org/pools](https://minezec.org/pools/). Inapowezekana, pendelea mabwawa madogo ili kusaidia ugatuzi. Hakiki kila mara anwani za sasa za stratum, ada, na kanuni za malipo kwenye tovuti ya bwawa husika.
+Kwa orodha inayozingatia faragha na kuonyesha kwanza mabwawa yasiyohitaji akaunti / KYC (ikiwa ni pamoja na chaguo zenye coinbase ya faragha au malipo ya `u1`), tazama [minezec.org/pools](https://minezec.org/pools/). Pendelea mabwawa madogo inapowezekana ili kuunga mkono ugatuzi (decentralization). Daima hakiki sehemu za kuunganisha za stratum, ada, na sheria za malipo za sasa kwenye tovuti ya bwawa husika.
 
 1. Tembelea tovuti ya bwawa (au andika anwani ya stratum kwa mabwawa yasiyohitaji akaunti).
-2. Fungua akaunti ikiwa inahitajika, au tumia tu anwani yako ya pochi.
+2. Unda akaunti ikiwa inahitajika, au tumia tu anwani yako ya pochi.
 3. Ongeza anwani yako ya pochi ya Zcash kwa ajili ya malipo.
-4. Andika seva ya stratum ya bwawa na porti ya eneo lako.
+4. Andika seva ya stratum na port ya bwawa kwa eneo lako.
 
-### Hatua ya 4: Sakinisha na Sanidi Programu ya Uchimbaji
+### Hatua ya 4: Sakinisha na Usanidi Programu ya Uchimbaji
 
-**Kwa ASIC (mfano: Bitmain Antminer):**
+**Kwa ASIC (mfano: Antminer ya Bitmain):**
 
 1. Ingia kwenye dashibodi ya wavuti.
 2. Nenda kwenye Miner Configuration.
 3. Ongeza maelezo ya bwawa:
    - URL: `stratum+tcp://zec.2miners.com:1010` (au sehemu ya kuunganisha inayopendekezwa na bwawa)
    - Jina la mtumiaji: `YOUR_WALLET_ADDRESS.WORKER_NAME`
-   - Nenosiri: `x` (au kama bwawa lilivyoelekeza)
-4. Hifadhi na uwashe upya mchimbaji.
+   - Nenosiri: `x` (au kama ilivyoelekezwa na bwawa)
+4. Hifadhi na uwashe upya kifaa cha uchimbaji.
 
 **Kwa GPU (mfano: lolMiner):**
 
@@ -146,7 +146,7 @@ Kwa orodha inayolenga faragha na inayoweka kwanza mabwawa yasiyohitaji akaunti a
 lolMiner.exe --coin ZEC --pool zec.2miners.com:1010 --user YOUR_WALLET_ADDRESS.WORKER_NAME --pass x
 ```
 
-Badilisha `YOUR_WALLET_ADDRESS` na anwani yako ya ZEC na uweke jina la kifaa. Tumia seva za eneo lako zinapopatikana (kwa mfano, `eu.zec.2miners.com:1010`).
+Badilisha `YOUR_WALLET_ADDRESS` kwa anwani yako ya ZEC na uweke jina la kifaa cha uchimbaji (worker). Tumia seva za eneo lako zinapopatikana (kwa mfano, `eu.zec.2miners.com:1010`).
 
 **Kwa programu nyingine (kwa mfano, GMiner):**
 
@@ -154,52 +154,52 @@ Badilisha `YOUR_WALLET_ADDRESS` na anwani yako ya ZEC na uweke jina la kifaa. Tu
 miner.exe --algo 125_4 --server zec.2miners.com:1010 --user YOUR_WALLET_ADDRESS.WORKER_NAME --pass x
 ```
 
-**Jaribio:** Iendeshe kwa dakika 10–15; kagua dashibodi ya amri ili kuona shares zilizokubaliwa na kiwango cha heshi.
+**Jaribio:** Endesha kwa dakika 10–15; kagua kiolesura cha amri kuona hisa zilizokubaliwa na uwezo wa kukokotoa heshi.
 
-### Hatua ya 5: Anza Uchimbaji na Ufuatiliaji
+### Hatua ya 5: Anza Kuchimba na Kufuatilia
 
-1. Washa programu ya uchimbaji: itaunganishwa na bwawa na kuanza kutuma shares.
+1. Anzisha kifaa cha uchimbaji: Kitaunganishwa na bwawa na kuanza kuwasilisha hisa.
 2. Fuatilia kupitia:
-   - Dashibodi ya bwawa (tafuta kwa anwani ya pochi kwa mabwawa yasiyohitaji akaunti): kiwango cha heshi, salio ambalo halijalipwa, na takwimu.
-   - Dashibodi ya programu au ASIC: makosa, halijoto (ihakikishe iko ndani ya mipaka ya mtengenezaji).
-   - Vifaa: Tumia HiveOS au mfumo endeshi wa SimpleMining kwa usimamizi wa mbali wa vifaa vya uchimbaji.
-3. Malipo: Mabwawa mengi hulipa kiotomatiki unapofikia kiwango cha chini (kwa mfano, 0.05 ZEC). Kagua kanuni za bwawa.
+   - Dashibodi ya bwawa (tafuta kwa anwani ya pochi kwa mabwawa yasiyohitaji akaunti): Uwezo wa kukokotoa heshi, salio ambalo halijalipwa, na takwimu.
+   - Kiolesura cha amri cha programu au dashibodi ya ASIC: Hitilafu, halijoto (iwe ndani ya viwango vya mtengenezaji).
+   - Vifaa: Tumia HiveOS au SimpleMining OS kusimamia mtambo kwa mbali.
+3. Malipo: Mabwawa mengi hulipa kiotomatiki unapofikia kiwango cha chini (kwa mfano, ZEC 0.05). Kagua sheria za bwawa.
 
-### Kufuatilia Bwawa la Foundry Zcash
+### Kufuatilia Foundry Zcash Pool
 
-Kwa watumiaji wa Bwawa la Foundry Zcash:
+Kwa watumiaji wa Foundry Zcash Pool:
 
-- Fuatilia utendaji wa mchimbaji kupitia dashibodi ya bwawa la Foundry.
+- Fuatilia utendaji wa kifaa cha uchimbaji kupitia dashibodi ya bwawa la Foundry.
 - Kagua:
-  - Vifaa vinavyofanya kazi
-  - Kiwango cha heshi kilichoripotiwa
-  - Shares zilizokubaliwa
+  - Vifaa vya uchimbaji vinavyofanya kazi
+  - Uwezo wa kukokotoa heshi ulioripotiwa
+  - Hisa zilizokubaliwa
   - Zawadi zinazokadiriwa
   - Hali ya malipo
 
-Kwa kuwa Foundry hutumia modeli ya zawadi ya PPLNS, zawadi za uchimbaji hutegemea shares zilizochangiwa katika kipindi cha zawadi cha bwawa badala ya kutegemea kiwango cha heshi cha papo hapo pekee.
+Kwa sababu Foundry inatumia mfumo wa zawadi wa PPLNS, zawadi za uchimbaji hutegemea hisa zilizochangiwa katika kipindi cha zawadi cha bwawa badala ya uwezo wa kukokotoa heshi wa wakati huo pekee.
 
-Mbinu zinazopendekezwa za ufuatiliaji:
+Njia zinazopendekezwa za ufuatiliaji:
 
-- Linganisha kiwango cha heshi cha dashibodi ya ASIC na kiwango cha heshi kilichoripotiwa na Foundry.
-- Chunguza shares zilizokataliwa, zilizopitwa na wakati, au ukosefu wa uthabiti wa muunganisho.
-- Dumisha muunganisho thabiti wa mtandao kwa sababu kukatika kwa huduma hupunguza shares zilizotumwa na zawadi zinazoweza kupatikana.
+- Linganisha uwezo wa kukokotoa heshi kwenye dashibodi ya ASIC na uwezo ulioripotiwa na Foundry.
+- Chunguza hisa zilizokataliwa, hisa zilizochelewa, au kutokuwa thabiti kwa muunganisho.
+- Dumisha muunganisho thabiti wa mtandao kwa sababu muda ambao mfumo haufanyi kazi hupunguza hisa zinazowasilishwa na zawadi zinazoweza kupatikana.
 
-## Njia Nyingine za Kupata Kiwango cha Heshi
+## Njia Nyingine za Kupata Uwezo wa Kukokotoa Heshi
 
-- **Uchimbaji unaosimamiwa na wengine:** Unamiliki mashine; kituo husimamia umeme, kupoza, na mara nyingi ukarabati. Bado unachagua bwawa na anwani ya malipo. Tazama [uchimbaji unaosimamiwa na wengine kwenye minezec.org](https://minezec.org/hosting/).
-- **Ukodishaji wa kiwango cha heshi:** Kodisha kiwango cha heshi cha Equihash kwenye soko la mtandaoni na ukielekeze kwenye bwawa. Huhitaji kuhifadhi vifaa, lakini gharama zinaweza kuzidi mapato na bei hubadilika. Tazama [ukodishaji wa kiwango cha heshi kwenye minezec.org](https://minezec.org/rental/).
+- **Uchimbaji unaohifadhiwa na mtoa huduma (hosted mining):** Unamiliki mashine; kituo kinashughulikia umeme, upoaji, na mara nyingi matengenezo. Bado unachagua bwawa na anwani ya malipo. Tazama [uchimbaji unaohifadhiwa na mtoa huduma kwenye minezec.org](https://minezec.org/hosting/).
+- **Ukodishaji wa uwezo wa kukokotoa heshi (hashrate rental):** Kodisha uwezo wa kukokotoa heshi wa Equihash kwenye soko na uuelekeze kwenye bwawa. Hakuna vifaa vya kuhifadhi, lakini gharama zinaweza kuzidi mapato na bei hubadilika. Tazama [ukodishaji wa uwezo wa kukokotoa heshi kwenye minezec.org](https://minezec.org/rental/).
 
-## Sovright: Bwawa la Testnet na Mtandao wa Relay
+## Sovright: Bwawa la Mtandao wa Majaribio na Mtandao wa Kusambaza Block
 
-Sovright (sovright.com) huendesha bwawa la uchimbaji la Stratum V2 na mtandao tofauti wa relay ya block. Hufanya kazi tofauti, kwa hivyo zinaelezwa kando hapa chini.
+Sovright (sovright.com) inaendesha bwawa la uchimbaji la Stratum V2 na mtandao tofauti wa kusambaza block (block relay). Kila kimoja kina kazi tofauti, kwa hiyo vinaelezwa kando hapa chini.
 
 ### Bwawa la Uchimbaji (mining.sovright.com)
 
-Bwawa la Sovright linaendeshwa kwenye testnet ya umma ya Zcash (NU6, Stratum V2), si mainnet. Testnet hailipi ZEC halisi. Itumie kujaribu mipangilio ya mchimbaji wako, si kupata mapato.
+Bwawa la Sovright linaendeshwa kwenye mtandao wa majaribio wa umma wa Zcash (NU6, Stratum V2), si mtandao mkuu (mainnet). Mtandao wa majaribio haulipi ZEC halisi. Utumie kujaribu usanidi wa kifaa chako cha uchimbaji, si kupata mapato.
 
-- Huhitaji akaunti ili kuanza. Elekeza mchimbaji wa CPU au ASIC wa Equihash kwenye bwawa na shares zako zitaonekana kwenye dashibodi ya moja kwa moja.
-- Sovright pia huchapisha proksi ya Stratum V2 iliyo huria kwa wachimbaji wanaotaka kuchagua violezo vyao vya block badala ya kutumia tu kazi za bwawa:
+- Hakuna akaunti inayohitajika ili kuanza. Elekeza kifaa chako cha uchimbaji cha CPU au ASIC cha Equihash kwenye bwawa na hisa zako zitaonekana kwenye dashibodi ya moja kwa moja.
+- Sovright pia huchapisha proksi ya chanzo huria ya Stratum V2 kwa wachimbaji wanaotaka kuchagua violezo vyao wenyewe vya block badala ya kupokea tu kazi za bwawa:
 
   ```bash
   git clone https://github.com/sovright/mining-infra
@@ -208,76 +208,76 @@ Bwawa la Sovright linaendeshwa kwenye testnet ya umma ya Zcash (NU6, Stratum V2)
   ./target/release/sovright-v1-stratum-proxy --listen 0.0.0.0:3334 --upstream 34.28.134.13:3333
   ```
 
-  Elekeza mchimbaji wako kwenye proksi badala ya moja kwa moja kwenye bwawa:
+  Elekeza kifaa chako cha uchimbaji kwenye proksi badala ya moja kwa moja kwenye bwawa:
 
   ```
   stratum+tcp://<your-proxy-ip>:3334
   ```
 
-  kwa kutumia jina la kifaa kama `yourname.rig1`.
+  Kwa kutumia jina la kifaa cha uchimbaji kama `yourname.rig1`.
 
-- Ukurasa wa uwazi wa Sovright unasema kuwa sera yake ni “kujumuisha yote” kwa miamala ya faragha, tofauti na baadhi ya mabwawa yanayoichuja. Kila block hupata uthibitisho uliotiwa saini ili sera iweze kukaguliwa kwa kujitegemea.
-- Fungua akaunti kwenye mining.sovright.com (Google au ingia kwa barua pepe) ili kufuatilia vifaa vyako mwenyewe badala ya data ya mfano kwenye dashibodi.
+- Ukurasa wa uwazi wa Sovright unaeleza sera ya “kujumuisha yote” kwa miamala ya faragha, tofauti na baadhi ya mabwawa yanayoiondoa kwa uchujaji. Kila block hupata uthibitisho uliotiwa sahihi ili sera hiyo iweze kukaguliwa kwa kujitegemea.
+- Unda akaunti kwenye mining.sovright.com (kwa kuingia kupitia Google au barua pepe) ili kufuatilia vifaa vyako vya uchimbaji badala ya data ya mfano ya dashibodi.
 
-### Mtandao wa Relay (relay.sovright.com)
+### Mtandao wa Kusambaza Block (relay.sovright.com)
 
-Sovright huendesha kando mtandao wa umma wa relay ya block kwenye mainnet ya Zcash. Bwawa linapopata block, kasi ambayo block hiyo hufikia sehemu nyingine za mtandao huamua ni mara ngapi itaachwa nyuma, yaani, itashindwa katika mbio za usambazaji na zawadi yake kupotea. Relay husambaza block katika maeneo manne kwa kutumia usambazaji wa block fupi wenye urekebishaji wa hitilafu za usambazaji.
+Sovright inaendesha pia mtandao tofauti wa umma wa kusambaza block kwenye mtandao mkuu wa Zcash. Bwawa linapopata block, kasi ambayo block hiyo hufikia sehemu nyingine za mtandao huamua ni mara ngapi inaachwa nje (orphaned), yaani inapoteza mbio za kusambazwa na zawadi yake inapotea. Mtandao huo husambaza block katika maeneo 4 kwa kutumia usambazaji wa block zilizopunguzwa ukubwa pamoja na urekebishaji wa makosa wa mapema (forward error correction).
 
-Dashibodi ya umma huonyesha matokeo moja kwa moja: maeneo yaliyounganishwa na relay hupokea block mpya kwa muda ulio chini sana ya nusu ya muda unaochukuliwa na usambazaji wa kawaida wa taarifa kati ya wenzao, na dashibodi hufuatilia kiwango cha sasa cha block zinazoachwa nyuma kwenye mtandao.
+Dashibodi ya umma inaonyesha athari hiyo moja kwa moja: Maeneo yaliyounganishwa na mtandao huo hupokea block mpya kwa muda ulio chini sana ya nusu ya muda unaotumiwa na usambazaji wa kawaida wa rika kwa rika, na dashibodi hufuatilia kiwango cha sasa cha block zinazoachwa nje kwenye mtandao.
 
-Hii ni miundombinu ya waendeshaji wa mabwawa, si wachimbaji binafsi. Hazina ya uchimbaji huria ya Sovright inaeleza lango la relay la submitblock kwa kusambaza block zilizopatikana kwenye mtandao kwa kasi zaidi kuliko P2P asilia. Ili kuunganisha, wasiliana moja kwa moja na Sovright (support@sovright.com) ili upate anwani za relay peer na ufunguo wa uthibitishaji.
+Huu ni miundombinu kwa waendeshaji wa mabwawa, si wachimbaji binafsi. Hazina ya chanzo huria ya mining-infra ya Sovright inaeleza lango la usambazaji la submitblock la kueneza block zilizopatikana kwenye mtandao wa mesh kwa kasi zaidi kuliko P2P ya kawaida. Ili kuunganisha, wasiliana moja kwa moja na Sovright (support@sovright.com) kwa anwani za rika za mtandao wa kusambaza block na ufunguo wa uthibitishaji.
 
-## Uchimbaji kwa kutumia node yako mwenyewe ya Zebra
+## Kuchimba kwa kutumia node yako mwenyewe ya Zebra
 
-Maelezo yote hapo juu yanaelekeza mchimbaji wako kwenye bwawa la mtu mwingine. Njia nyingine ni kuendesha node mwenyewe na kuifanya programu yako ya uchimbaji iombe kazi kutoka kwake. Kwa kuwa zcashd ilisimamishwa tarehe 18 Julai 2026, hilo linamaanisha [Zebra](/zcash-tech/zebra-full-node), node inayozungumziwa katika sehemu hii.
+Maelekezo yote hapo juu yanaelekeza mchimbaji (miner) wako kwenye bwawa (pool) la mtu mwingine. Njia nyingine ni kuendesha node mwenyewe na kuifanya programu yako ya uchimbaji (mining) iiombe kazi. Kwa kuwa zcashd ilisimama tarehe 18 Julai 2026, hiyo inamaanisha [Zebra](/zcash-tech/zebra-full-node), node inayoshughulikiwa katika sehemu hii.
 
-Jukumu la Zebra ni dogo na mahususi: huunda violezo vya block na kupokea block zilizotatuliwa kupitia kiolesura chake cha RPC. Programu ya uchimbaji hufanya ukokotoaji wa hash, na programu ya bwawa husimamia ugawaji wa zawadi kati ya wachimbaji kadhaa. Ikiwa uchimbaji wa kujitegemea utapata block hutegemea sehemu yako ya kiwango cha hash cha mtandao; sehemu hii haijaribu kukadiria hilo. Ndiyo maana utangulizi wa ukurasa huu haupendekezi uchimbaji wa kujitegemea kwa watumiaji wengi.
+Jukumu la Zebra ni dogo na maalumu: Hutengeneza violezo vya block na kukubali block zilizotatuliwa kupitia kiolesura chake cha RPC. Ukokotoaji wa hashi hufanywa na programu ya uchimbaji, na kugawanya zawadi kati ya wachimbaji kadhaa ni kazi ya programu ya bwawa. Ikiwa uchimbaji wa kujitegemea utawahi kupata block inategemea sehemu yako ya kiwango cha hashi cha mtandao, ambacho sehemu hii haijaribu kukikadiria. Ndiyo sababu utangulizi wa ukurasa huu haupendekezi uchimbaji wa kujitegemea kwa watumiaji wengi.
 
-Hatua hizi zinafuata kurasa mbili za Zebra Book, [Uchimbaji Zcash kwa kutumia Zebra](https://zebra.zfnd.org/user/mining.html) na [Uchimbaji kwa kutumia Zebra katika Docker](https://zebra.zfnd.org/user/mining-docker.html), jinsi zilivyokuwa tarehe 8 Oktoba 2026. Majina ya funguo na mipangilio chaguomsingi hubadilika kati ya matoleo, kwa hiyo kagua Book kabla ya kutegemea mojawapo.
+Hatua hizi zinafuata kurasa mbili za Kitabu cha Zebra, [Kuchimba Zcash kwa kutumia Zebra](https://zebra.zfnd.org/user/mining.html) na [Kuchimba kwa kutumia Zebra katika Docker](https://zebra.zfnd.org/user/mining-docker.html), kama zilivyokuwa tarehe 8 Oktoba 2026. Majina ya funguo na thamani chaguomsingi hubadilika kati ya matoleo, kwa hiyo kagua Kitabu kabla ya kuzitegemea.
 
 ### Weka anwani inayopokea zawadi
 
-Unda faili ya usanidi yenye mipangilio chaguomsingi, kisha uihariri:
+Unda faili la usanidi lenye mipangilio chaguomsingi, kisha ulihariri:
 
 ```bash
 mkdir -p ~/.config
 zebrad generate -o ~/.config/zebrad.toml
 ```
 
-Anwani ya mchimbaji inahitajika ([Book: Anwani ya mchimbaji](https://zebra.zfnd.org/user/mining.html#miner-address)):
+Anwani (address) ya mchimbaji inahitajika ([Kitabu: Anwani ya mchimbaji](https://zebra.zfnd.org/user/mining.html#miner-address)):
 
 ```toml
 [mining]
 miner_address = "YOUR_ADDRESS"
 ```
 
-Zebra inakubali anwani ya uwazi ya P2PKH au P2SH, anwani ya Sapling, au Anwani Jumuishi. Kwa Anwani Jumuishi yenye vipokezi zaidi ya kimoja, Book inasema kuwa Zebra hulipa kipokezi kimoja, “ikipa kipaumbele Orchard, kisha Sapling, halafu anwani ya uwazi”.
+Zebra inakubali anwani ya uwazi (transparent) ya P2PKH au P2SH, anwani ya Sapling, au anwani iliyounganishwa (Unified Address). Kwa anwani iliyounganishwa yenye vipokezi zaidi ya kimoja, Kitabu kinasema Zebra hulipa kipokezi kimoja, “ikipendelea Orchard, kisha Sapling, kisha cha uwazi”.
 
-Funguo mbili za hiari huwekwa katika sehemu ileile ya `[mining]`:
+Funguo mbili za hiari huwekwa katika sehemu hiyo hiyo ya `[mining]`:
 
 | Ufunguo | Kazi yake | Kikomo |
 |---|---|---|
-| `extra_coinbase_data` | Huongeza lebo ya umma, kama vile jina la bwawa, kwenye ingizo la coinbase la kila block unayochimba, baada ya alama yake yenyewe ya Zebra ([Book](https://zebra.zfnd.org/user/mining.html#extra-coinbase-data)) | Baiti 86. Zaidi ya hapo, “Zebra hukataa kuanza” |
-| `miner_memo` | Huambatisha ujumbe wa faragha kwenye matokeo ya zawadi. Tofauti na `extra_coinbase_data`, huu si wa umma: ni mtu mwenye ufunguo wa kutazama wa anwani inayopokea zawadi pekee anayeweza kuusoma ([Book](https://zebra.zfnd.org/user/mining.html#miner-memo)) | Baiti 512. Hufanya kazi tu zawadi inapoenda kwa kipokezi cha faragha. Kwa anwani ya uwazi, “haina athari bila kutoa taarifa” |
+| `extra_coinbase_data` | Huongeza lebo ya umma, kama vile jina la bwawa, kwenye ingizo la coinbase la kila block unayochimba, baada ya alama ya Zebra yenyewe ([Kitabu](https://zebra.zfnd.org/user/mining.html#extra-coinbase-data)) | Baiti 86. Ikizidi hapo, “Zebra inakataa kuanza” |
+| `miner_memo` | Huambatanisha ujumbe (memo) wa faragha (shielded) kwenye pato la zawadi. Tofauti na `extra_coinbase_data`, si wa umma: Ni mtu aliye na ufunguo wa kutazama (viewing key) wa anwani inayopokea pekee anayeweza kuusoma ([Kitabu](https://zebra.zfnd.org/user/mining.html#miner-memo)) | Baiti 512. Hufanya kazi tu zawadi inapoenda kwa kipokezi cha faragha. Kwa anwani ya uwazi “haileti athari yoyote bila kutoa taarifa” |
 
 ### Fungua mlango wa RPC
 
-Programu ya uchimbaji huwasiliana na Zebra kupitia JSON-RPC, ambayo hubaki imezimwa hadi uipe anwani ya kusikilizia ([Book: Sehemu ya RPC](https://zebra.zfnd.org/user/mining.html#rpc-section)):
+Programu ya uchimbaji huwasiliana na Zebra kupitia JSON-RPC, ambayo hubaki imezimwa hadi uiwekee anwani ya kusikiliza ([Kitabu: Sehemu ya RPC](https://zebra.zfnd.org/user/mining.html#rpc-section)):
 
 ```toml
 [rpc]
 listen_addr = "127.0.0.1:8232"
 ```
 
-8232 ndiyo mlango wa kawaida wa RPC kwenye Mainnet. `127.0.0.1` huhakikisha kuwa mlango huo unaweza kufikiwa kutoka kwenye mashine hiyo hiyo pekee.
+8232 ni mlango wa kawaida wa RPC kwenye Mainnet. `127.0.0.1` hufanya mlango huo ufikike kutoka kwenye mashine hiyo hiyo pekee.
 
-Tangu Zebra 2.0.0, kidakuzi hulinda mlango wa RPC; huu ni utaratibu unaofanana na ule uliotumiwa na zcashd. Zebra huandika kidakuzi wakati kiishio cha RPC kinapoanza na kukifuta inapozima. Kwa chaguomsingi, faili hiyo huhifadhiwa kwenye saraka ya akiba ya Zebra, kwa mfano `/home/user/.cache/zebra/.cookie` kwenye Linux, na huwa na mstari mmoja:
+Tangu toleo la 2.0.0 la Zebra, kidakuzi hulinda mlango wa RPC, kwa njia inayofanana na ile iliyotumiwa na zcashd. Zebra huandika kidakuzi wakati sehemu ya mwisho ya RPC inapoanza na kukifuta inapozimwa. Kwa chaguomsingi, faili hilo huwa katika saraka ya akiba ya Zebra, kwa mfano `/home/user/.cache/zebra/.cookie` kwenye Linux, na lina mstari mmoja:
 
 ```text
 __cookie__:PASSWORD
 ```
 
-`rpc.cookie_dir` huhamisha faili hiyo. `rpc.enable_cookie_auth = false` huzima ukaguzi huo, na hivyo kuzima njia pekee ya uthibitishaji iliyo nayo milango ya RPC: kitu chochote kinachoweza kufikia mlango huo kinaweza kuitumia.
+`rpc.cookie_dir` huhamisha faili hilo. `rpc.enable_cookie_auth = false` huzima ukaguzi huo, na pamoja nao uthibitishaji pekee ulio nao mlango wa RPC: Kitu chochote kinachoweza kufikia mlango huo kinaweza kuutumia.
 
 ### Anzisha Zebra na uiruhusu isawazishe
 
@@ -285,30 +285,30 @@ __cookie__:PASSWORD
 zebrad
 ```
 
-Zebra husoma usanidi kutoka mahali chaguomsingi. Pitisha `-c /path/to/zebrad.toml` ili kutumia faili nyingine. Subiri usawazishaji ukamilike. Kumbukumbu huonyesha `sync_percent=100.000%` ukikamilika ([Book: Kuendesha zebra](https://zebra.zfnd.org/user/mining.html#running-zebra)). [Zebra Full Node](/zcash-tech/zebra-full-node) inaeleza kuhusu maunzi na nafasi ya diski.
+Zebra husoma usanidi kutoka eneo chaguomsingi. Toa `-c /path/to/zebrad.toml` ili kutumia faili jingine. Subiri usawazishaji ukamilike. Kumbukumbu huonyesha `sync_percent=100.000%` unapokamilika ([Kitabu: Kuendesha zebra](https://zebra.zfnd.org/user/mining.html#running-zebra)). [Zebra Full Node](/zcash-tech/zebra-full-node) inashughulikia vifaa na nafasi ya diski.
 
-### Ijaribu kwa kutumia getblocktemplate
+### Ikague kwa kutumia getblocktemplate
 
-`getblocktemplate` ndiyo ombi ambalo programu ya uchimbaji hutuma ili kupata kazi, kwa hiyo pia ndiyo jaribio la haraka zaidi ([Book: Kujaribu usanidi](https://zebra.zfnd.org/user/mining.html#testing-the-setup)). Weka yaliyomo kwenye faili yako ya kidakuzi badala ya `__cookie__:PASSWORD`:
+`getblocktemplate` ni ombi ambalo programu ya uchimbaji hutuma kupata kazi, kwa hiyo pia ni jaribio la haraka zaidi ([Kitabu: Kujaribu usanidi](https://zebra.zfnd.org/user/mining.html#testing-the-setup)). Weka yaliyomo kwenye faili lako la kidakuzi badala ya `__cookie__:PASSWORD`:
 
 ```bash
 curl --silent --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblocktemplate", "params": [] }' -H 'Content-type: application/json' http://__cookie__:PASSWORD@127.0.0.1:8232/ | jq
 ```
 
-Usanidi unaofanya kazi hurejesha kitu cha `result` chenye sehemu zinazohitajika na mchimbaji, zikiwemo `previousblockhash`, `coinbasetxn`, `target` na `height`. Ukiweka `extra_coinbase_data`, Book inaeleza jinsi ya kupata lebo yako katika `coinbasetxn.data`.
+Usanidi unaofanya kazi hurudisha kitu cha `result` chenye sehemu anazohitaji mchimbaji, zikiwemo `previousblockhash`, `coinbasetxn`, `target` na `height`. Ikiwa umeweka `extra_coinbase_data`, Kitabu kinaeleza jinsi ya kupata lebo yako katika `coinbasetxn.data`.
 
-### Elekeza programu yako ya uchimbaji kwake
+### Elekeza programu yako ya uchimbaji kwenye node
 
-Ipe programu yako ya uchimbaji au bwawa kiishio cha RPC, `127.0.0.1:8232`, pamoja na jina la mtumiaji na nenosiri kutoka kwenye kidakuzi. Book inasema kuwa Zebra “inasaidia mbinu za RPC zinazohitajika kuendesha programu nyingi za mabwawa ya uchimbaji” ([Book: Kuendesha bwawa la uchimbaji](https://zebra.zfnd.org/user/mining.html#run-a-mining-pool)).
+Ipe programu yako ya uchimbaji au ya bwawa sehemu ya mwisho ya RPC, `127.0.0.1:8232`, na jina la mtumiaji na nenosiri kutoka kwenye kidakuzi. Kitabu kinasema Zebra “inaunga mkono mbinu za RPC zinazohitajika kuendesha programu nyingi za mabwawa ya uchimbaji” ([Kitabu: Kuendesha bwawa la uchimbaji](https://zebra.zfnd.org/user/mining.html#run-a-mining-pool)).
 
-Kabla ya kuchagua programu, zingatia mambo mawili yaliyo kwenye Book:
+Maelezo mawili kutoka Kitabuni kabla ya kuchagua programu:
 
-- **s-nomp ni ya majaribio pekee.** Book inaita usanidi wake wa s-nomp “wa majaribio” na inasema kuwa s-nomp “haiendani na NU5, kwa hiyo baadhi ya kazi za uchimbaji zimezimwa”. Mwongozo wake wa [Testnet](https://zebra.zfnd.org/user/mining-testnet-s-nomp.html) unaongeza kuwa s-nomp “haijasasishwa rasmi kwa NU5 au maboresho ya baadaye ya mtandao” na kuwaelekeza wachimbaji wa uzalishaji kwenye programu za mabwawa zinazotumia maboresho ya sasa.
-- **Zebra huja na mkusanyiko wa programu ulio tayari.** Hifadhi ya Zebra ina usanidi wa Compose wa Docker katika [`docker/mining/`](https://github.com/ZcashFoundation/zebra/tree/main/docker/mining) unaoanzisha Zebra pamoja na bwawa la uchimbaji na, ukiomba, mchimbaji wa CPU. Bwawa lililomo ni s-nomp na huanza kwenye Testnet isipokuwa ukibadilisha hilo, kwa hiyo lichukulie kama njia ya kujifunza jinsi vipengele vinavyofanya kazi pamoja.
+- **s-nomp ni kwa majaribio pekee.** Kitabu kinaita usanidi wake wa s-nomp “wa majaribio” na kinasema s-nomp “haiendani na NU5, kwa hiyo baadhi ya vipengele vya uchimbaji vimezimwa”. [Mwongozo wake wa Testnet](https://zebra.zfnd.org/user/mining-testnet-s-nomp.html) unaongeza kuwa s-nomp “haijasasishwa rasmi kwa ajili ya NU5 au maboresho ya mtandao yaliyofuata” na kuwaelekeza wachimbaji wa mazingira ya uzalishaji kwenye programu ya bwawa inayounga mkono maboresho ya sasa.
+- **Zebra huja na mkusanyiko wa programu ulio tayari.** Hifadhi ya Zebra ina usanidi wa Compose wa Docker katika [`docker/mining/`](https://github.com/ZcashFoundation/zebra/tree/main/docker/mining) unaoanzisha Zebra pamoja na bwawa la uchimbaji na, ukiomba, programu ya uchimbaji ya CPU. Bwawa lililomo ni s-nomp na huanza kwenye Testnet isipokuwa ubadilishe mpangilio huo, kwa hiyo litumie kama njia ya kujifunza jinsi vipengele vinavyoshirikiana.
 
 ### Njia ya Docker
 
-Njia fupi zaidi katika Book hutumia picha ya `zfnd/zebra` Docker, huku anwani na mlango wa RPC zikipitishwa kama vigezo vya mazingira ([Book: Uchimbaji kwa kutumia Zebra katika Docker](https://zebra.zfnd.org/user/mining-docker.html)). Amri iliyo hapa chini ni ile ya Book ikiwa na mabadiliko moja: inachapisha mlango wa RPC kwenye anwani ya loopback ya host pekee, kwa hiyo mashine nyingine haziwezi kuufikia.
+Njia fupi zaidi katika Kitabu ni kutumia image ya `zfnd/zebra` Docker, huku anwani na mlango wa RPC zikitolewa kama vigeu vya mazingira ([Kitabu: Kuchimba kwa kutumia Zebra katika Docker](https://zebra.zfnd.org/user/mining-docker.html)). Amri iliyo hapa chini ni ya Kitabu ikiwa na badiliko moja: Inachapisha mlango wa RPC kwenye anwani ya loopback ya mashine mwenyeji pekee, ili mashine nyingine zisiweze kuufikia.
 
 ```bash
 docker run -d --name zebra_local \
@@ -320,32 +320,32 @@ docker run -d --name zebra_local \
   zfnd/zebra:latest
 ```
 
-Hii huanzisha node ya Mainnet, huchapisha mlango wa P2P (8233) kwenye host ya Docker, na kufanya mlango wa RPC (8232) uweze kufikiwa kutoka kwenye host yenyewe pekee. Chapisha kidakuzi kwa kutumia:
+Hii huanzisha node ya Mainnet, huchapisha mlango wa P2P (8233) kwenye mashine mwenyeji ya Docker, na kufanya mlango wa RPC (8232) ufikike kutoka kwenye mashine mwenyeji yenyewe pekee. Onyesha kidakuzi kwa kutumia:
 
 ```bash
 docker exec -it zebra_local cat /home/zebra/.cache/zebra/.cookie
 ```
 
-- **Weka `0.0.0.0` katika `ZEBRA_RPC__LISTEN_ADDR`.** Hiyo ndiyo anwani ambayo Zebra husikilizia ndani ya kontena. Docker huelekeza mlango uliochapishwa kwenye kiolesura cha mtandao cha kontena lenyewe, kwa hiyo Zebra inayosikilizia kwenye `127.0.0.1` ndani ya kontena haitapokea muunganisho, hata kutoka kwa host. `127.0.0.1:` iliyo mbele ya `-p` ndiyo inayoweka mlango huo nje ya mtandao.
-- **Amri ya Book** huchapisha mlango wa RPC kwa kutumia `-p 8232:8232`, ambayo huufungua kwenye violesura vyote vya mtandao vya host.
-- **Ili kufanya mazoezi kwenye Testnet**, ongeza `-e ZEBRA_NETWORK__NETWORK="Testnet"`, weka `ZEBRA_RPC__LISTEN_ADDR=0.0.0.0:18232`, chapisha `-p 18233:18233` na `-p 127.0.0.1:18232:18232`, kisha utumie anwani ya Testnet. Anwani ya Mainnet huzuia Zebra kuanza kwenye Testnet, na hali hiyo hutokea pia kinyume chake.
+- **Weka `0.0.0.0` katika `ZEBRA_RPC__LISTEN_ADDR`.** Hiyo ndiyo anwani ambayo Zebra husikiliza ndani ya kontena. Docker huelekeza mlango uliochapishwa kwenye kiolesura cha mtandao cha kontena lenyewe, kwa hiyo Zebra inayosikiliza kwenye `127.0.0.1` ndani ya kontena haitapokea muunganisho, hata kutoka kwenye mashine mwenyeji. `127.0.0.1:` iliyo mbele ya `-p` ndiyo inayozuia mlango kufikiwa kutoka kwenye mtandao.
+- **Amri ya Kitabu** huchapisha mlango wa RPC kwa kutumia `-p 8232:8232`, jambo ambalo huufungua kwenye kila kiolesura cha mtandao cha mashine mwenyeji.
+- **Ili kufanya mazoezi kwenye Testnet**, ongeza `-e ZEBRA_NETWORK__NETWORK="Testnet"`, weka `ZEBRA_RPC__LISTEN_ADDR=0.0.0.0:18232`, chapisha `-p 18233:18233` na `-p 127.0.0.1:18232:18232`, na utoe anwani ya Testnet. Anwani ya Mainnet huzuia Zebra kuanza kwenye Testnet, na vivyo hivyo kwa anwani ya Testnet kwenye Mainnet.
 
-Kulipa wachimbaji na kusimamia pochi havimo katika sehemu hii. Kwa upande wa pochi, tazama [Zallet](/zcash-tech/zallet).
+Kuwalipa wachimbaji na kushughulikia pochi (wallet) hakumo katika sehemu hii. Kwa upande wa pochi, tazama [Zallet](/zcash-tech/zallet).
 
 ## Vidokezo na Mbinu Bora
 
-- **Faida:** Tumia vikokotoo (WhatToMine, [Kikokotoo cha minezec.org](https://minezec.org/calculator/)). Namba hubadilika kulingana na bei ya ZEC, kiwango cha hash cha mtandao na gharama za umeme. Z15 Pro ndiyo mashine ya sasa inayotumika kama rejea ya makadirio.
-- **Faragha:** Pendelea anwani jumuishi (`u1…`) na mabwawa yasiyohitaji akaunti. Hamisha malipo ya anwani za uwazi kwenda anwani za faragha mara moja. Epuka kutumia anwani tena.
-- **Usalama:** Tumia nywila imara; washa uthibitishaji wa hatua mbili kwenye mabwawa na pochi. Usishiriki kamwe funguo za faragha. Badilisha taarifa za kuingia chaguomsingi za ASIC.
-- **Utatuzi wa matatizo:** Ikiwa hakuna hisa, kagua ngome, kingavirusi au usanidi usio sahihi. Jiunge na majukwaa kama [forum.zcashcommunity.com](https://forum.zcashcommunity.com) au Reddit r/zec.
-- **Ufuatiliaji:** Linganisha kiwango cha hash kinachoonyeshwa kwenye dashibodi ya ASIC na kile kinachoripotiwa na bwawa. Chunguza hisa zilizokataliwa au zilizopitwa na wakati. Dumisha muunganisho thabiti.
-- **Mazingira:** Uchimbaji hutumia nishati; ikiwezekana, tumia vyanzo vinavyoweza kurejeshwa. Kutumia tena joto kunaweza kupunguza baadhi ya gharama katika maeneo yenye baridi.
-- **Masasisho:** Zcash inaendelea kubadilika. Kagua vyanzo rasmi ili kupata mabadiliko ya mtandao.
+- **Faida:** Tumia vikokotoo (WhatToMine, [kikokotoo cha minezec.org](https://minezec.org/calculator/)). Nambari hubadilika kulingana na bei ya ZEC, kiwango cha hashi cha mtandao na gharama za umeme. Z15 Pro ndiyo mashine inayotumiwa kwa sasa kama rejea ya makadirio.
+- **Faragha (privacy):** Pendelea anwani zilizounganishwa (`u1…`) na mabwawa yasiyohitaji akaunti. Hamisha malipo ya uwazi kwenda kwenye faragha mara moja. Epuka kutumia anwani ile ile tena.
+- **Usalama:** Tumia manenosiri imara; washa uthibitishaji wa hatua mbili (2FA) kwenye mabwawa na pochi. Usishiriki kamwe funguo za siri. Badilisha taarifa chaguomsingi za kuingia za ASIC.
+- **Kutatua matatizo:** Ikiwa hakuna hisa za uchimbaji, kagua ngome ya mtandao, programu ya kuzuia virusi au usanidi usio sahihi. Jiunge na mijadala kama [forum.zcashcommunity.com](https://forum.zcashcommunity.com) au Reddit r/zec.
+- **Ufuatiliaji:** Linganisha kiwango cha hashi kwenye dashibodi (dashboard) ya ASIC na kiwango kinachoripotiwa na bwawa. Chunguza hisa za uchimbaji zilizokataliwa au zilizopitwa na wakati. Dumisha muunganisho thabiti.
+- **Mazingira:** Uchimbaji hutumia nishati; tumia vyanzo vinavyoweza kurejeshwa ikiwezekana. Kutumia tena joto kunaweza kupunguza sehemu ya gharama katika maeneo yenye hali ya hewa baridi.
+- **Masasisho:** Zcash inaendelea kubadilika. Angalia vyanzo rasmi kwa mabadiliko ya mtandao.
 
-## Kurasa Zinazohusiana
+## Kurasa zinazohusiana
 
 - [Zcash Mabwawa ya Uchimbaji](/using-zcash/zcash-mining-pools) — orodha na ulinganisho wa mabwawa
-- [Zcash Sera ya Fedha](/zcash-tech/zcash-monetary-policy) — zawadi za block na utoaji wa sarafu
+- [Zcash Sera ya Fedha](/start-here/zcash-monetary-policy) — zawadi za block na utoaji wa sarafu
 - [Pochi](/using-zcash/wallets) — chagua pochi ya kupokea malipo
 - [Zebra Full Node](/zcash-tech/zebra-full-node) — endesha node yako mwenyewe
-- [minezec.org](https://minezec.org/) — mwongozo wa uchimbaji unaozingatia faragha (nyumbani, mwenyeji, upangishaji, mabwawa yasiyohitaji akaunti)
+- [minezec.org](https://minezec.org/) — mwongozo wa vitendo wa uchimbaji unaozingatia faragha (nyumbani, unaopangishiwa, wa kukodisha, mabwawa yasiyohitaji akaunti)

@@ -9,7 +9,7 @@
 > **Audiencia:** principiantes. Nos basamos en cada artículo anterior (campos finitos, curvas, compromisos, árboles de Merkle), pero retomamos cada idea cuando la necesitamos.
 > **Con qué te quedarás:** una comprensión intuitiva y correcta de qué es una prueba zero-knowledge, las tres garantías que ofrece, cómo se demuestran afirmaciones arbitrarias y qué potencia los Zcash de Sapling y Orchard.
 
-Este es el artículo hacia el que ha avanzado toda la serie. Desde [Artículo 0](article-0-shielded-transaction.md) hemos seguido diciendo que un pago [payment] se valida «detrás de una cortina», se demuestra correcto sin revelar nada. Una prueba zero-knowledge es esa cortina. Es la pieza que finalmente resuelve la paradoja con la que comenzamos: *¿cómo puede el público verificar una transacción [transaction] que no tiene permitido ver?*
+Este es el artículo hacia el que ha avanzado toda la serie. Desde [Artículo 0](../article-0/article-0-shielded-transaction) hemos seguido diciendo que un pago se valida «detrás de una cortina» y se demuestra correcto sin revelar nada. Una prueba zero-knowledge es esa cortina. Es la pieza que finalmente resuelve la paradoja con la que comenzamos: *¿cómo puede el público verificar una transacción que no tiene permitido ver?*
 
 ---
 
@@ -18,7 +18,7 @@ Este es el artículo hacia el que ha avanzado toda la serie. Desde [Artículo 0]
 Recuerda la contradicción en el corazón de Zcash:
 
 - Una blockchain es fiable porque es **verificable públicamente**.
-- Los pagos de Zcash son **completamente privados**: importes, remitente, receptor, todo está oculto.
+- Zcash payments son **completamente privados**: importes, remitente, receptor, todo está oculto.
 
 Esto parece mutuamente excluyente. La verificación parece *requerir* mirar. La privacidad [privacy] *prohíbe* mirar. Si no puedes conciliarlas, no puedes tener dinero privado en el que cualquiera confíe.
 

@@ -58,11 +58,7 @@ published: 2024-01-12
 ***
 
 
-<<<<<<< Updated upstream
 **[Iron Fish Network](https://web.archive.org/web/20251205120607/https://ironfish.network/)**: Το Iron Fish κρυπτογραφεί κάθε συναλλαγή, θωρακίζοντας τις ευαίσθητες πληροφορίες των περιουσιακών στοιχείων σου από τη δημόσια θέα. Με viewing keys μόνο για ανάγνωση, παραμένεις συμβατός και διατηρείς τον έλεγχο. Το Iron Fish είναι ένα αποκεντρωμένο blockchain επιπέδου 1, βασισμένο σε proof-of-work (PoW), ανθεκτικό στη λογοκρισία και δημόσια προσβάσιμο έργο blockchain. Έχει σχεδιαστεί για να υποστηρίζει ισχυρές εγγυήσεις ιδιωτικότητας σε κάθε συναλλαγή - **Swap περιουσιακών στοιχείων**: Ναι - [Whitepaper](https://web.archive.org/web/20251115204624/https://ironfish.network/learn/whitepaper/introduction) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
-=======
-**[Iron Fish Network](https://ironfish.network/)**: Το Iron Fish κρυπτογραφεί κάθε συναλλαγή, θωρακίζοντας τις ευαίσθητες πληροφορίες των περιουσιακών στοιχείων σου από τη δημόσια θέα. Με viewing keys μόνο για ανάγνωση, παραμένεις συμβατός και διατηρείς τον έλεγχο. Το Iron Fish είναι ένα αποκεντρωμένο blockchain layer 1, βασισμένο σε proof-of-work (PoW), ανθεκτικό στη λογοκρισία και δημόσια προσβάσιμο έργο blockchain. Έχει σχεδιαστεί για να υποστηρίζει ισχυρές εγγυήσεις ιδιωτικότητας σε κάθε συναλλαγή - **Swap περιουσιακών στοιχείων**: Ναι - [Whitepaper](https://ironfish.network/learn/whitepaper) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
->>>>>>> Stashed changes
 ***
 
 

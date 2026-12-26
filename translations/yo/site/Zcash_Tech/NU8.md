@@ -6,19 +6,19 @@
 
 *Àwọn ìkọ́ tuntun fún ilé Zcash*
 
-> **Ipò ní ọjọ́ December 16, 2026:** NU8 yóò ṣiṣẹ́ ní gíga Búlọ́ọ̀kù 3,685,000. [ZIP 280](https://zips.z.cash/zip-0280) wà ní ipò Àkọsílẹ̀ Àkọ́kọ́.
+> **Ipò ní ọjọ́ 19 Oṣù Kejìlá 2026:** NU8 bẹ̀rẹ̀ sí í ṣiṣẹ́ lórí Mainnet ní Búlọ́ọ̀kù (block) **3,685,000** ní ọjọ́ 17 Oṣù Kejìlá 2026 ní 03:33 UTC (ní ìrọ̀lẹ́ ọjọ́ 16 Oṣù Kejìlá ní àwọn agbègbè àkókò orílẹ̀-èdè Amẹ́ríkà). [ZIP 280](https://zips.z.cash/zip-0280) ṣètò gíga Búlọ́ọ̀kù yìí ní ọjọ́ 13 Oṣù Kejìlá 2026; ó ṣì wà ní ipò Àkọsílẹ̀ Àkọ́kọ́ (Draft). NU8 bẹ̀rẹ̀ sí í ṣiṣẹ́ lórí Testnet ní Búlọ́ọ̀kù 4,726,000.
 
 ## Ní ṣókí
 
-- NU8 ni Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì Zcash [tó ń bọ̀](/start-here/network-upgrades). Iṣẹ́ rẹ̀ ni láti mú Zcash múrasílẹ̀ fún àwọn kọ̀ǹpútà quantum.
-- ZEC Gbangba yóò ní irú Àdírẹ́sì tuntun kan. Owó tí a bá fi ránṣẹ́ síbẹ̀, Bonsai nìkan ni a lè lò láti ná wọn, àmì-ìfọwọ́sí tí a ṣe láti inú àwọn iṣẹ́ hash.
-- Púùlù **Sapling** yóò di ibi tí a ti ń yọ owó jáde nìkan. O ṣì lè ná àti gbé àwọn owó Sapling, kò sì ní ṣeé ṣe mọ́ láti fi owó tuntun sínú rẹ̀.
-- Àwọn Ìṣípò Owó yóò gba ọ̀nà àgbékalẹ̀ tuntun, **v7**. Àwọn ọ̀nà àgbékalẹ̀ àtijọ́ yóò ṣì ṣiṣẹ́.
-- Búlọ́ọ̀kù yóò ṣì jẹ́ ìṣẹ́jú-àáyá 25. A kò tíì ṣètò ọjọ́ ìmúṣiṣẹ́ Mainnet.
+- NU8 ni Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì Zcash [tó ṣẹ̀ṣẹ̀ dé jù lọ](/start-here/network-upgrades). Iṣẹ́ rẹ̀ ni láti mú Zcash múrasílẹ̀ fún àwọn kọ̀ǹpútà quantum.
+- ZEC Gbangba yóò ní irú Àdírẹ́sì Kírípítò (address) tuntun kan. Owó tí a bá fi ránṣẹ́ síbẹ̀, **Bonsai** nìkan ni a lè lò láti ná wọn, Àmì-ìfọwọ́sí Kíríptógíràfì (signature) tí a ṣe láti inú àwọn iṣẹ́ hash.
+- Púùlù (pool) **Sapling** yóò di ibi tí a ti ń yọ owó jáde nìkan. O ṣì lè ná àti gbé àwọn owó Sapling, kò sì ní ṣeé ṣe mọ́ láti fi owó tuntun sínú rẹ̀.
+- Àwọn Ìṣípò Owó (transactions) yóò gba ọ̀nà àgbékalẹ̀ tuntun, **v7**. Àwọn ọ̀nà àgbékalẹ̀ àtijọ́ yóò ṣì ṣiṣẹ́.
+- Búlọ́ọ̀kù (block) yóò ṣì jẹ́ ìṣẹ́jú-àáyá 25. NU8 bẹ̀rẹ̀ iṣẹ́ lórí Mainnet ní Búlọ́ọ̀kù 3,685,000 ní ọjọ́ 17 Oṣù Kejìlá, 2026.
 
 ---
 
-![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, and draft specifications with no Mainnet date as of December 11, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
+![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, activated on Mainnet at block 3,685,000 on December 17, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
 
 ## Fún ta ni èyí ṣe wúlò
 
@@ -32,7 +32,7 @@
 
 Fojú inú wo Zcash gẹ́gẹ́ bí ilé kan tó ní ilẹ̀kùn mẹ́ta.
 
-- **Ilé ìtajà olódi dígí** ni apá Gbangba. Àwọn Àdírẹ́sì Gbangba (`t`) ń ṣiṣẹ́ bíi ti Bitcoin, gbogbo ènìyàn sì lè wo inú wọn. Ìṣírò àwọn ilé iṣẹ́ atẹ̀wé sọ pé nǹkan bíi mílíọ̀nù 7.45 ti ZEC ló wà níbẹ̀, tí àwọn kọ́kọ́rọ́ gbogbogbòò wọn ti ṣí síta tẹ́lẹ̀ ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
+- **Ilé ìtajà olódi dígí** ni apá Gbangba. Àwọn Àdírẹ́sì Kírípítò Gbangba `t` ń ṣiṣẹ́ bíi ti Bitcoin, gbogbo ènìyàn sì lè wo inú wọn. Ìṣírò àwọn ilé iṣẹ́ atẹ̀wé sọ pé nǹkan bíi mílíọ̀nù 7.45 ti ZEC ló wà níbẹ̀, tí àwọn kọ́kọ́rọ́ gbogbogbòò wọn ti ṣí síta tẹ́lẹ̀ ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
 - **Ilẹ̀kùn ẹ̀gbẹ́** ni [Sapling](/zcash-tech/sapling), Púùlù Tí a dáàbò bò àgbà.
 - **Àpótí ìpamọ́ tó lágbára** ni [Ironwood](/zcash-tech/ironwood), Púùlù Tí a dáàbò bò tuntun. A lè gbé àwọn Ẹyọ-owó inú rẹ̀ sínú ìlànà post-quantum ọjọ́ iwájú.
 
@@ -73,7 +73,6 @@ Lẹ́yìn NU8, kò sí ohun tuntun tí yóò wọ Púùlù Sapling ([ZIP 219](h
 
 - Kò sọ àwọn Púùlù Tí a dáàbò bò di post-quantum ní kíkún. Púùlù náà yóò wá ní ìgbésẹ̀ tó tẹ̀ lé, NU8 sì ń pèsè ìpìlẹ̀ fún un.
 - Ó ń pa àkókò Búlọ́ọ̀kù mọ́ sí ìṣẹ́jú-àáyá 25, èyí tí [NU7](/zcash-tech/nu7) ṣètò ní November 6, 2026. A ti fi èrò Búlọ́ọ̀kù ìṣẹ́jú-àáyá 20 sílẹ̀.
-- Kò tíì ní ọjọ́ Mainnet. A ó ṣètò gíga ìmúṣiṣẹ́ náà nínú ZIP 280 nígbà tí àwọn ìlànà bá ti parí.
 
 <br/>
 
@@ -81,7 +80,7 @@ Lẹ́yìn NU8, kò sí ohun tuntun tí yóò wọ Púùlù Sapling ([ZIP 219](h
 
 ### Tí o bá ní ZEC
 
-Lọ́wọ́lọ́wọ́, kò sí ohun kankan. Nígbà tí ìmúdójúìwọ̀n Àpò Owó tó ní àtìlẹ́yìn fún NU8 bá jáde tí a sì ti ṣètò gíga ìmúṣiṣẹ́:
+Lọ́wọ́lọ́wọ́, kò sí ohun kankan. Nígbà tí Àpò Owó rẹ bá ṣe àtẹ̀jáde ìmúdójúìwọ̀n tó ní àtìlẹ́yìn fún NU8:
 
 1. Ṣe ìmúdójúìwọ̀n Àpò Owó rẹ.
 2. Gbé àwọn owó Gbangba sí Àdírẹ́sì post-quantum tuntun rẹ.
@@ -91,11 +90,19 @@ A ṣì lè ná àwọn owó àtijọ́, nítorí náà kò sídìí láti yára
 
 ### Tí o bá ń kọ Àpò Owó
 
-Ìpele àkọ́kọ́: fi branch ID NU8 kún un, kí o sì gba gíga ìmúṣiṣẹ́ láti ọ̀dọ̀ ọ̀pọ̀ orísun òmìnira, bí àpẹẹrẹ, méjì nínú mẹ́ta. Ìpele kejì, lẹ́yìn tí àwọn ìlànà ìkẹyìn bá ti dé: gbígba owó sí àwọn Àdírẹ́sì tuntun, ìwọ̀ntúnwọ̀nsì, fífi àmì-ìfọwọ́sí sí i, Ledger àti firmware Keystone, àwọn irinṣẹ́ ìṣípadà àti ààbò lòdì sí lílo àwọn kọ́kọ́rọ́ ìgbà-kan náà lẹ́ẹ̀kejì.
+NU8 ti ń ṣiṣẹ́ lórí Mainnet, nítorí náà branch ID àti gíga ìmúṣiṣẹ́ (activation height) ti dúró ṣinṣin. Ṣàfikún àtìlẹ́yìn fún gbígba owó sí àwọn Àdírẹ́sì Kírípítò (addresses) tuntun, ìwọ̀ntúnwọ̀nsì (balances), fífi Àmì-ìfọwọ́sí Kíríptógíràfì (signing) sí i, firmware Ledger àti Keystone, Àwọn Irinṣẹ́ (tools) ìṣípadà àti ààbò lòdì sí lílo àwọn kọ́kọ́rọ́ ìgbà-kan náà lẹ́ẹ̀kejì.
+
+### Tí o bá ń ṣiṣẹ́ nódù (node)
+
+NU8 ti ń ṣiṣẹ́ láti Búlọ́ọ̀kù (block) 3,685,000. Àwọn ẹ̀yà nódù (node) tí kò ní àtìlẹ́yìn fún Mainnet NU8 dúró kí wọ́n tó dé gíga Búlọ́ọ̀kù yẹn, a sì ti ké wọn kúrò nínú Nẹ́tíwọ́ọ̀kì (network), nítorí náà ṣe ìmúdójúìwọ̀n tí o kò bá tíì ṣe bẹ́ẹ̀.
+
+- **Zebra**: Yan [8.0.1](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1) (tàbí 8.0.0) ní ààyò. Àwọn méjèèjì tẹ̀ lé NU8. Àtìlẹ́yìn (support) wà títí dé Búlọ́ọ̀kù (block) 3,777,123 (ní nǹkan bí 12 January 2027).
+- **Zakura**: Yan [1.10.2](https://github.com/zakura-core/zakura/releases/tag/v1.10.2) (tàbí 1.10.1 / 1.10.0) ní ààyò. Gbogbo wọn ṣe àtìlẹ́yìn fún Mainnet NU8. Àkókò àtìlẹ́yìn parí ní nǹkan bí Búlọ́ọ̀kù 3,728,739 (ní ìparí December 2026).
+- **lightwalletd**: Ṣe ìmúdójúìwọ̀n (upgrade) sí [v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0). v0.6.3 àti àwọn ẹ̀yà tó ṣáájú rẹ̀ kò lè túmọ̀ àwọn Ìṣípò Owó (transactions) V7, wọ́n sì máa dáwọ́ amuṣiṣẹpọ̀ (syncing) dúró ní Búlọ́ọ̀kù 3,685,000.
 
 ### Tí o bá ń ṣiṣẹ́ ilé pàṣípààrọ̀ tàbí Púùlù mining
 
-A kò ní lè san èrè Búlọ́ọ̀kù sí Sapling mọ́, fífi àwọn owó tuntun Tí a dáàbò bò sínú Sapling kò sì ní ṣiṣẹ́ mọ́. Ṣètò ètò fún Ironwood tàbí àwọn Àdírẹ́sì ìsanwó Gbangba àti fún irú Àdírẹ́sì tuntun náà nígbà tí àwọn ìlànà ìkẹyìn bá ti dé.
+A kò lè san ẹ̀san Búlọ́ọ̀kù (block) sí Sapling mọ́, dídáàbò bo owó tuntun sínú Sapling sì máa dáwọ́ iṣẹ́ dúró. Ṣètò fún àwọn Àdírẹ́sì Kírípítò (addresses) Ironwood tàbí Gbangba (transparent) tí a ó ti gba owó sí, àti fún irú Àdírẹ́sì Kírípítò tuntun náà.
 
 <br/>
 
@@ -120,16 +127,16 @@ A kò ní lè san èrè Búlọ́ọ̀kù sí Sapling mọ́, fífi àwọn owó
 
 ## Àkójọ ọ̀rọ̀
 
-| Ọ̀rọ̀ | Ìtumọ̀ rẹ̀ ní èdè rọrùn |
+| Ọ̀rọ̀ | Ìtumọ̀ ní èdè Gẹ̀ẹ́sì tó rọrùn |
 |---|---|
-| NU8 | Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì Zcash tó ń bọ̀, tí a ṣàlàyé nínú ZIP 280 |
-| Post-quantum | A ṣe é kí ó lè kojú ìkọlù láti ọ̀dọ̀ kọ̀ǹpútà quantum tó lágbára |
-| Bonsai | Ètò àmì-ìfọwọ́sí tí a ṣe láti inú àwọn iṣẹ́ hash, fún àwọn owó Gbangba (ZIP 274) |
-| Transparent address | Àdírẹ́sì gbogbo ènìyàn lè rí, tó bẹ̀rẹ̀ pẹ̀lú `t`, tó sì ń ṣiṣẹ́ bí Àdírẹ́sì Bitcoin |
-| Sapling | Púùlù Tí a dáàbò bò àgbà, tí yóò di ibi tí a ti ń yọ owó jáde nìkan |
-| Ironwood | Púùlù Tí a dáàbò bò tuntun, ilé fún àwọn ZEC aládàáni |
+| NU8 | Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì (network upgrade) Zcash tuntun jù lọ (tí a mú ṣiṣẹ́ lórí Mainnet ní Búlọ́ọ̀kù (block) 3,685,000), tí a ṣàlàyé nínú ZIP 280 |
+| Post-quantum | Tí a ṣe láti kọjú ìjà sí àwọn ìkọlù láti ọ̀dọ̀ kọ̀ǹpútà quantum ńlá kan |
+| Bonsai | Ètò Àmì-ìfọwọ́sí Kíríptógíràfì (signature) tí a kọ́ láti inú àwọn iṣẹ́ hash, fún àwọn owó Gbangba (transparent) (ZIP 274) |
+| Transparent address | Àdírẹ́sì Kírípítò Gbangba tí ó bẹ̀rẹ̀ pẹ̀lú `t`, tí ó sì ń ṣiṣẹ́ bí Àdírẹ́sì Kírípítò Bitcoin |
+| Sapling | Púùlù (pool) Tí a dáàbò bò (shielded) tí ó ti dàgbà jù, tí yóò di èyí tí a lè yọ owó kúrò nínú rẹ̀ nìkan |
+| Ironwood | Púùlù Tí a dáàbò bò tuntun, ibùjókòó fún ZEC aládàáni |
 | v7 transaction | Ọ̀nà àgbékalẹ̀ Ìṣípò Owó tuntun láti inú ZIP 248 |
-| Consensus branch ID | Nọ́ńbà tó ń dá àkójọpọ̀ àwọn òfin Nẹ́tíwọ́ọ̀kì mọ̀ |
+| Consensus branch ID | Nọ́ńbà tí ó fi àkójọpọ̀ àwọn òfin Nẹ́tíwọ́ọ̀kì (network) hàn |
 
 <br/>
 

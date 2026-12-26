@@ -1,204 +1,206 @@
 # Zcash Ìmúpadàbọ̀ Owó Àpò Owó
 
-> **NU7 ṣiṣẹ́ lórí Mainnet ní November 6, 2026 (UTC), ní Búlọ́ọ̀kù 3,543,405.** Ó fòfin de àwọn Ìṣípò Owó ẹ̀yà 4 ([ZIP 2003](https://zips.z.cash/zip-2003)), àwọn owó Sprout sì lè jẹ́ lílò nínú àwọn Ìṣípò Owó ẹ̀yà 4 nìkan, nítorí náà ọ̀nà ìṣípadà kúrò nínú Púùlù Sprout àtijọ́ kò ṣiṣẹ́ mọ́.
+> **NU7 ṣiṣẹ́ lórí Mainnet ní November 6, 2026 (UTC), ní Búlọ́ọ̀kù 3,543,405.** Ó dí àwọn Ìṣípò Owó ẹ̀yà 4 ([ZIP 2003](https://zips.z.cash/zip-2003)), àti pé a lè ná owó Sprout nìkan nínú àwọn Ìṣípò Owó ẹ̀yà 4, nítorí náà ọ̀nà ìṣíkiri jáde kúrò nínú Púùlù Sprout àtijọ́ kò ṣiṣẹ́ mọ́.
 >
-> **Sprout ti di dídì sínú yìnyín báyìí.** Àwọn irinṣẹ́ tó wà kò lè gbé àwọn owó Sprout lọ sí Sapling, Àwọn Àdírẹ́sì Gbangba, tàbí ibi míì mọ́. ZIP 2003 kò jó àwọn owó Sprout run, ó sì jẹ́ kí ọ̀nà ìmúpadàbọ̀ ọjọ́ iwájú ṣì ṣeé ṣe, ṣùgbọ́n kò sí ètò kankan fún un lọ́wọ́lọ́wọ́. Tí o bá ní àwọn kọ́kọ́rọ́ Sprout, pa wọ́n mọ́ dáadáa.
+> **Sprout ti di dídì sínú yìnyín báyìí.** Àwọn irinṣẹ́ tó wà tẹ́lẹ̀ kò lè gbé owó Sprout lọ sí Sapling, Àdírẹ́sì Gbangba, tàbí ibi míì mọ́. ZIP 2003 kò jó owó Sprout, ó sì ṣì jẹ́ kí ọ̀nà ìmúpadàbọ̀ ọjọ́ iwájú ṣeé ṣe, ṣùgbọ́n kò sí ètò kankan fún un lọ́wọ́lọ́wọ́. Tí o bá ní àwọn kọ́kọ́rọ́ Sprout, pa wọ́n mọ́ ní ààbò.
 
-Ọ̀nà ìmúpadàbọ̀ tó lè ṣiṣẹ́ sinmi lórí ohun tó ṣì ní àti ibi tí àwọn owó náà wà. Àwọn Ọ̀rọ̀ Ìmúpadàbọ̀, spending keys, viewing keys, àti àwọn fáìlì Àpò Owó kì í ṣe ohun kan náà. Ọ̀rọ̀ Ìmúpadàbọ̀ lè mú àwọn kọ́kọ́rọ́ Àpò Owó jáde fún ọ̀pọ̀ Àpò Owó, ṣùgbọ́n kò lè rópò gbogbo kọ́kọ́rọ́ àtijọ́ tàbí fáìlì Àpò Owó. Viewing key lè ṣí iṣẹ́ Tí a dáàbò bò hàn, ṣùgbọ́n kò lè fúnni ní àṣẹ láti ná owó.
+Ọ̀nà ìmúpadàbọ̀ tó lè ṣiṣẹ́ sinmi lórí ohun tó ṣì ní àti ibi tí owó náà wà. Àwọn ọ̀rọ̀ ìmúpadàbọ̀, àwọn spending key, viewing key, àti àwọn fáìlì Àpò Owó kì í ṣe ohun kan náà. Ọ̀rọ̀ Ìmúpadàbọ̀ kan lè mú àwọn kọ́kọ́rọ́ Àpò Owó jáde fún ọ̀pọ̀ Àpò Owó, ṣùgbọ́n kò lè rọ́pò gbogbo kọ́kọ́rọ́ àtijọ́ tàbí fáìlì Àpò Owó. Viewing key lè fi ìgbòkègbodò Tí a dáàbò bò hàn, ṣùgbọ́n kò lè fúnni ní àṣẹ láti ná owó.
 
 ## Ààbò àti ojúṣe
 
-Ó ṣe pàtàkì kí àwọn olùlò lóye àwọn ewu tó wà nínú lílo àwọn kọ́kọ́rọ́ àṣírí àti láti dáàbò bo àwọn kọ́kọ́rọ́ wọ̀nyí lọ́wọ́ wíwọlé láìsí àṣẹ. Ààbò àwọn owó sinmi lórí ojúṣe olùlò láti dáàbò bo àwọn kọ́kọ́rọ́ àṣírí wọn. Ìmúpadàbọ̀ sinmi lórí níní àṣẹ ìná owó tó tọ́ àti ọ̀nà tí a ṣì ń ṣe àtìlẹ́yìn fún nínú Púùlù tó ní àwọn owó náà. Pa àwọn ohun ìmúpadàbọ̀ mọ́ ní àṣírí, má sì ṣe pín àwọn Ọ̀rọ̀ Ìmúpadàbọ̀, spending keys, tàbí àwọn fáìlì Àpò Owó fún ẹnikẹ́ni tí o kò gbẹ́kẹ̀ lé.
+Ó ṣe pàtàkì kí àwọn olùlò lóye àwọn ewu tó wà nínú lílo àwọn kọ́kọ́rọ́ àṣírí, kí wọ́n sì pa àwọn kọ́kọ́rọ́ wọ̀nyí mọ́ lọ́wọ́ àwọn tí kò ní àṣẹ láti lò wọ́n. Ààbò owó sinmi lórí ojúṣe olùlò láti dáàbò bo àwọn kọ́kọ́rọ́ àṣírí rẹ̀. Ìmúpadàbọ̀ sinmi lórí níní àṣẹ ìnáwó tó tọ́ àti ọ̀nà tó ṣì ń ṣiṣẹ́ fún Púùlù tó ní owó náà. Pa àwọn ohun ìmúpadàbọ̀ mọ́ ní àṣírí, má sì ṣe pín àwọn ọ̀rọ̀ ìmúpadàbọ̀, spending key, tàbí fáìlì Àpò Owó fún ẹnikẹ́ni tí o kò fọkàn tán.
 
 ## Bẹ̀rẹ̀ pẹ̀lú ohun tó ní
 
-> **Kí o tó bẹ̀rẹ̀:** kọ́kọ́ mọ̀ dájú **ohun tí o ń gbìyànjú láti mú padà àti àwọn ohun ìmúpadàbọ̀ tó ṣì ní**. Ọ̀rọ̀ Ìmúpadàbọ̀ Àpò Owó lọ́wọ́lọ́wọ́ tàbí spending key tí kì í ṣe ti Sprout tí a ṣì ń ṣe àtìlẹ́yìn fún lè nílò ìmúpadàbọ̀ déédéé lásán. Àwọn ohun àtijọ́ — bíi Ọ̀rọ̀ Ìmúpadàbọ̀ Zecwallet Lite, `wallet.dat` àtijọ́, tàbí spending key Sapling tàbí Sprout tí ó dá dúró — lè nílò ọ̀nà ìmúpadàbọ̀ pàtó.
+> **Kí o tó bẹ̀rẹ̀:** kọ́kọ́ mọ̀ dájú **ohun tí o ń gbìyànjú láti mú padà àti àwọn ohun ìmúpadàbọ̀ tí o ṣì ní**. Ọ̀rọ̀ ìmúpadàbọ̀ Àpò Owó tuntun tàbí spending key tí kì í ṣe ti Sprout tí a ṣì ń ṣe àtìlẹ́yìn fún lè nílò ìmúpadàbọ̀ déédéé nìkan. Àwọn ohun àtijọ́ — bíi ọ̀rọ̀ ìmúpadàbọ̀ Zecwallet Lite, `wallet.dat` àtijọ́, tàbí spending key Sapling tàbí Sprout tó dúró lọ́tọ̀ — lè nílò ọ̀nà ìmúpadàbọ̀ pàtàkì.
 >
-> Tí o bá rò pé àwọn owó náà wà nínú **Sprout**, jẹ́rìí pé o ṣì ní àṣẹ láti ná wọn kí o tó fi àkókò sí ìmúpadàbọ̀. Àdírẹ́sì `zc...` tàbí ohun èlò wíwo nìkan kò tó láti gbé àwọn owó náà.
+> Tí o bá rò pé owó náà wà nínú **Sprout**, jẹ́rìí pé o ṣì ní àṣẹ láti ná a kí o tó ya àkókò sí ìmúpadàbọ̀. Àdírẹ́sì `zc...` tàbí ohun ìwòye nìkan kò tó láti gbé owó náà.
 >
-> **YWallet kò ṣe àtìlẹ́yìn fún Zcash mọ́ lẹ́yìn Ironwood.** Lo **Zkool** fún àwọn ìmúpadàbọ̀ déédéé tí kì í ṣe ti Sprout, láti inú àwọn Ọ̀rọ̀ Ìmúpadàbọ̀ àti kọ́kọ́rọ́ tí a ṣì ń ṣe àtìlẹ́yìn fún. Lo **Argos** 2.0.0 tàbí ẹ̀yà tuntun fún ìmúpadàbọ̀ Zecwallet Lite, àwọn fáìlì Àpò Owó àtijọ́, àti àwọn spending keys Sapling tí ó dá dúró. A kò lè gbé àwọn owó Sprout mọ́ láti ìgbà NU7 (wo àkíyèsí tó wà lókè); Argos ṣì ń dá àwọn àkọsílẹ̀ Sprout mọ̀ nínú fáìlì Àpò Owó, ṣùgbọ́n kò ṣàyẹ̀wò tàbí ná wọn mọ́.
+> **YWallet kò ṣe àtìlẹ́yìn fún Zcash mọ́ lẹ́yìn Ironwood.** Lo **Zkool** fún ìmúpadàbọ̀ déédéé ti àwọn ohun tí kì í ṣe ti Sprout láti inú àwọn ọ̀rọ̀ ìmúpadàbọ̀ àti kọ́kọ́rọ́ tí a ṣe àtìlẹ́yìn fún. Lo **Argos** 2.0.0 tàbí tuntun ju fún ìmúpadàbọ̀ Zecwallet Lite, àwọn fáìlì Àpò Owó àtijọ́, àti àwọn spending key Sapling tó dúró lọ́tọ̀. A kò lè gbé owó Sprout mọ́ láti ìgbà NU7 (wo àkíyèsí tó wà lókè); Argos ṣì ń dá àwọn àkọsílẹ̀ Sprout mọ̀ nínú fáìlì Àpò Owó, ṣùgbọ́n kò ṣàyẹ̀wò tàbí ná wọn mọ́.
 >
-> Lo tábìlì tó wà ní ìsàlẹ̀ gẹ́gẹ́ bí **ohun tí o ní gan-an**, kì í ṣe irinṣẹ́ ìmúpadàbọ̀ tí o rántí pé o ti lò tẹ́lẹ̀.
+> Lo tábìlì tó wà ní ìsàlẹ̀ gẹ́gẹ́ bí **ohun tí o ní gan-an**, kì í ṣe irinṣẹ́ ìmúpadàbọ̀ tí o rántí pé o lò.
 
-| Ohun tí o ní | Bẹ̀rẹ̀ níbí |
+| Ohun tó ní | Bẹ̀rẹ̀ níbí |
 | --- | --- |
-| Ọ̀rọ̀ Ìmúpadàbọ̀ tàbí **spending key tí kì í ṣe ti Sprout** tí a ṣì ń ṣe àtìlẹ́yìn fún láti inú Àpò Owó lọ́wọ́lọ́wọ́ tàbí èyí tí a ṣì ń tọ́jú láìpẹ́ yìí, pẹ̀lú àwọn ohun èlò YWallet Zcash àtijọ́ | [Zkool](#fund-recovery-with-zkool) |
-| **Viewing key nìkan** | Zkool lè kó àwọn viewing keys tí a ṣì ń ṣe àtìlẹ́yìn fún wọlé fún wíwọlé kíkà nìkan, ṣùgbọ́n viewing key kò lè fúnni ní àṣẹ láti ná owó ìmúpadàbọ̀. Wá Ọ̀rọ̀ Ìmúpadàbọ̀ tàbí spending key tó bá a mu. |
-| Ọ̀rọ̀ Ìmúpadàbọ̀ **Zecwallet Lite** ọlọ́rọ̀-24 | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) |
-| Zecwallet Lite tàbí zcashd `wallet.dat`, tàbí spending key Sapling tí ó dá dúró | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Lo [v2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (November 13, 2026) tàbí ẹ̀yà tuntun: èyí ni ìtújáde NU7, ẹgbẹ́ Argos sì ń rọ àwọn olùlò ẹ̀yà 1.6.1 àti àwọn tó ṣáájú láti ṣe àtúnṣe kí wọ́n tó ṣe sweep tuntun kankan. |
-| Ohun èlò Sprout (ìwọ̀ntúnwọ̀nsí `zc...` kan nínú `wallet.dat` kan, tàbí spending key Sprout kan) | Kò sí irinṣẹ́ tó lè gbé e mọ́ láti ìgbà NU7; wo àkíyèsí tó wà ní orí ojú-ewé yìí. Pa á mọ́ dáadáa. Ọ̀nà sidecar àtijọ́ tó wà nínú [ìtọ́sọ́nà pípé fún gbogbo ẹ̀ka](/research/zec-pool-migration/view) kò ṣiṣẹ́ lórí Mainnet mọ́. |
-| Kò sí Ọ̀rọ̀ Ìmúpadàbọ̀ tàbí spending key tó ń ṣiṣẹ́, ṣùgbọ́n ẹ̀rọ tó ti dì, ọ̀rọ̀ aṣínà tí a gbàgbé, tàbí disiki tó bàjẹ́ | [Ìmúpadàbọ̀ Ọ̀jọ̀gbọ́n](#professional-recovery-when-you-do-not-have-the-seed). Má ṣe fi Ọ̀rọ̀ Ìmúpadàbọ̀ tàbí spending key tó ń ṣiṣẹ́ ránṣẹ́ sí ẹnikẹ́ni tó kàn sí ọ láìbéèrè pé kó ṣe bẹ́ẹ̀. |
+| Ọ̀rọ̀ Ìmúpadàbọ̀ tàbí **spending key tí kì í ṣe ti Sprout** tí a ṣe àtìlẹ́yìn fún láti inú Àpò Owó tuntun tàbí èyí tí wọ́n ṣì ń tọ́jú láìpẹ́, títí kan àwọn ohun àtijọ́ ti YWallet Zcash | [Zkool](#fund-recovery-with-zkool) |
+| **Viewing key nìkan** | Zkool lè kó viewing key tí a ṣe àtìlẹ́yìn fún wọlé fún ìṣíwọlé kíkà nìkan, ṣùgbọ́n viewing key kò lè fúnni ní àṣẹ láti ná owó ìmúpadàbọ̀. Wá ọ̀rọ̀ ìmúpadàbọ̀ tàbí spending key tó bá a mu. |
+| Ọ̀rọ̀ ìmúpadàbọ̀ **Zecwallet Lite** ọ̀rọ̀ 24 | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) |
+| Zecwallet Lite tàbí zcashd `wallet.dat`, tàbí spending key Sapling tó dúró lọ́tọ̀ | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Lo [v2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (November 13, 2026) tàbí tuntun ju: èyí ni ìtújáde NU7, ẹgbẹ́ Argos sì ń rọ àwọn olùlò ẹ̀yà 1.6.1 àti àwọn tó ti ṣáájú rẹ̀ láti ṣe àtúnṣe sí ẹ̀yà tuntun kí wọ́n tó ṣe ìgbálẹ̀ tuntun kankan. |
+| Ohun Sprout (ìwọ̀ntúnwọ̀nsì `zc...` nínú `wallet.dat`, tàbí spending key Sprout) | Kò sí irinṣẹ́ kankan tó lè gbé e láti ìgbà NU7; wo àkíyèsí tó wà ní òkè ojú-ewé yìí. Pa á mọ́ ní ààbò. Ọ̀nà sidecar àtijọ́ nínú [ìtọ́sọ́nà pápá kíkún](/research/zec-pool-migration/view) kò ṣiṣẹ́ lórí Mainnet mọ́. |
+| Kò sí ọ̀rọ̀ ìmúpadàbọ̀ tàbí spending key tó ń ṣiṣẹ́, ṣùgbọ́n ẹ̀rọ tó tì pa, ọ̀rọ̀ aṣínà tí o gbàgbé, tàbí disiki tó bàjẹ́ | [Ìmúpadàbọ̀ Ọ̀jọ̀gbọ́n](#professional-recovery-when-you-do-not-have-the-seed). Má ṣe fi ọ̀rọ̀ ìmúpadàbọ̀ tàbí spending key tó ń ṣiṣẹ́ ránṣẹ́ sí ẹni tó kàn sí ọ láìjẹ́ pé o béèrè. |
 
-## Àwọn owó Tí a dáàbò bò àtijọ́: Sprout, Sapling àti Orchard
+## Owó Tí a dáàbò bò àtijọ́: Sprout, Sapling àti Orchard
 
-Àwọn ZEC Tí a dáàbò bò àtijọ́ lè nílò ìṣípadà gẹ́gẹ́ bí apá kan ìmúpadàbọ̀. Ọ̀nà náà sinmi lórí Púùlù Tí a dáàbò bò tó ní àwọn owó náà lọ́wọ́lọ́wọ́.
+Ó lè jẹ́ dandan láti ṣí àwọn Ẹyọ-owó ZEC Tí a dáàbò bò àtijọ́ lọ sí ibòmíì gẹ́gẹ́ bí apá kan ìmúpadàbọ̀. Ọ̀nà náà sinmi lórí Púùlù Tí a dáàbò bò tí owó náà wà nínú rẹ̀ lọ́wọ́lọ́wọ́.
 
 ### Ọ̀nà wo fún Púùlù wo
 
-| Àwọn owó rẹ wà nínú | Ọ̀nà ìṣípadà | Ohun tó yẹ kí o ṣe |
+| Owó rẹ wà nínú | Ọ̀nà ìṣíkiri | Ohun tí o yẹ kí o ṣe |
 | --- | --- | --- |
-| **Sprout** | **Sprout → Sapling → Ironwood** (kò ṣeé ṣe mọ́) | Láti ìgbà tí NU7 ti ṣiṣẹ́ (Búlọ́ọ̀kù 3,543,405), a kò lè gbé àwọn owó Sprout lórí Mainnet mọ́; wo àkíyèsí tó wà lókè. Pa spending key `wallet.dat` tàbí Sprout rẹ mọ́ dáadáa. Argos 2.0.0 yọ àyẹ̀wò àti lílo owó Sprout kúrò, ọ̀nà sidecar àtijọ́ náà sì sinmi lórí àwọn Ìṣípò Owó ẹ̀yà 4 tí NU7 fòfin de. |
-| **Sapling** | **Sapling → Ironwood** | A kò nílò àyíká ìmúpadàbọ̀ Sprout. Lo Àpò Owó lọ́wọ́lọ́wọ́ tó lè mú àkọọ́lẹ̀ Sapling pàtó rẹ padà tàbí ná owó rẹ, tó sì lè kọ́ àwọn Ìṣípò Owó Ironwood. Àtìlẹ́yìn fún Ironwood nìkan kò fi hàn pé a ń ṣe àtìlẹ́yìn fún ìmúpadàbọ̀ Sapling àtijọ́. |
-| **Orchard** | **Orchard → Ironwood** | Orchard jẹ́ ọ̀nà ìjáde nìkan. Lo ìṣàn ìṣípadà Orchard-sí-Ironwood tó wà nínú Àpò Owó lọ́wọ́lọ́wọ́ tó bá a mu. Wo [Àwọn owó tí a mú padà àti Púùlù Ironwood](#recovered-funds-and-the-ironwood-pool). |
+| **Sprout** | **Sprout → Sapling → Ironwood** (kò ṣeé ṣe mọ́) | Láti ìgbà tí NU7 ṣiṣẹ́ (Búlọ́ọ̀kù 3,543,405), a kò lè gbé owó Sprout lórí Mainnet; wo àkíyèsí tó wà lókè. Pa `wallet.dat` tàbí spending key Sprout rẹ mọ́ ní ààbò. Argos 2.0.0 ti yọ àyẹ̀wò àti ìnáwó Sprout kúrò, ọ̀nà sidecar àtijọ́ sì sinmi lórí àwọn Ìṣípò Owó ẹ̀yà 4 tí NU7 dí. |
+| **Sapling** | **Sapling → Ironwood** | Kò nílò àyíká ìmúpadàbọ̀ Sprout. Lo Àpò Owó tuntun tó lè mú àkọọ́lẹ̀ Sapling pàtó rẹ padà tàbí ná owó inú rẹ, tó sì lè kọ àwọn Ìṣípò Owó Ironwood. Àtìlẹ́yìn fún Ironwood nìkan kò fi hàn pé wọ́n ṣe àtìlẹ́yìn fún ìmúpadàbọ̀ Sapling àtijọ́. |
+| **Orchard** | **Orchard → Ironwood** | Orchard jẹ́ fún jíjáde nìkan. Lo ìṣàn ìṣíkiri Orchard-sí-Ironwood tí a ṣe sínú Àpò Owó tuntun tó bá a mu. Wo [Owó tí a mú padà àti Púùlù Ironwood](#recovered-funds-and-the-ironwood-pool). |
 
-### Ìlànà ìpinnu ìbéèrè márùn-ún
+### Ìṣàn ìpinnu ìbéèrè márùn-ún
 
-1. **Ṣé Sprout ni?** Ọ̀rọ̀ Ìmúpadàbọ̀ nìkan ń tọ́ka sí ọ̀nà ìmúpadàbọ̀ ti àsìkò Sapling/Orchard tó tẹ̀ lé e, kì í ṣe Sprout. Àdírẹ́sì `zc...`, tàbí Àpò Owó tí a mú padà tí ó ń fi ìwọ̀ntúnwọ̀nsí Sprout hàn, ń tọ́ka sí Sprout.
-2. **Àwọn ohun ìmúpadàbọ̀ wo lo ní?** Wá `wallet.dat`, kọ̀ǹpútà àtijọ́ tàbí datadir rẹ, àtìlẹ́yìn `z_exportwallet`, tàbí spending key Sprout tí a kó jáde. Àdírẹ́sì `zc...` nìkan kò tó.
-3. **Argos tàbí sidecar àtijọ́?** Fún Sprout, kò sí èyíkéyìí tó ṣiṣẹ́ láti ìgbà NU7: pa àwọn kọ́kọ́rọ́ mọ́, kí o sì dúró síbí. Fún àwọn owó Gbangba, Sapling tàbí Orchard nínú `wallet.dat` kan, Ọ̀rọ̀ Ìmúpadàbọ̀ tàbí fáìlì Zecwallet Lite, tàbí spending key Sapling tí ó dá dúró, lo [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) 2.0.0 tàbí ẹ̀yà tuntun.
-4. **Ṣé o ti ní datadir zcashd tó ti bá gbogbo rẹ̀ mu, tí a kò sì gé apá rẹ̀ kúrò?** Èyí ṣe pàtàkì fún ọ̀nà sidecar àtijọ́ nìkan. Da dátà nódù tó wà tẹ́lẹ̀ kọ, lẹ́yìn tí o bá ti pa á dáadáa; bí bẹ́ẹ̀ kọ́, ìtọ́sọ́nà pípé náà ṣàlàyé àwọn àṣàyàn snapshot/títẹ̀ síwájú láti ìbẹ̀rẹ̀.
-5. **Ibo ni àwọn owó náà yóò parí sí?** **Ironwood.** Sprout gba ọ̀nà Sapling kọ́kọ́, nítorí kò sí Ìṣípò Owó Sprout-sí-Ironwood kan ṣoṣo tó lọ tààrà. Má ṣe dúró ní Sapling.
+1. **Ṣé Sprout ni?** Ọ̀rọ̀ Ìmúpadàbọ̀ nìkan tọ́ka sí ọ̀nà ìmúpadàbọ̀ ìgbà Sapling/Orchard tó wá lẹ́yìn náà, kì í ṣe Sprout. Àdírẹ́sì `zc...`, tàbí Àpò Owó tí a mú padà tó ń fi ìwọ̀ntúnwọ̀nsì Sprout hàn, tọ́ka sí Sprout.
+2. **Ohun ìmúpadàbọ̀ wo lo ní?** Wá `wallet.dat`, kọ̀ǹpútà àtijọ́ tàbí datadir rẹ, àdàkọ ààbò `z_exportwallet`, tàbí spending key Sprout tí o kó jáde. Àdírẹ́sì `zc...` nìkan kò tó.
+3. **Argos tàbí sidecar àtijọ́?** Fún Sprout, àwọn méjèèjì kò ṣiṣẹ́ láti ìgbà NU7: pa àwọn kọ́kọ́rọ́ mọ́, kí o sì dá síbí. Fún àwọn owó Gbangba, Sapling tàbí Orchard nínú `wallet.dat`, ọ̀rọ̀ ìmúpadàbọ̀ tàbí fáìlì Zecwallet Lite, tàbí spending key Sapling tó dúró lọ́tọ̀, lo [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) 2.0.0 tàbí tuntun ju.
+4. **Ṣé o ti ní datadir zcashd tó ti ṣiṣẹ́pọ̀, tí a kò gé àwọn dátà àtijọ́ rẹ kúrò?** Èyí ṣe pàtàkì fún ọ̀nà sidecar àtijọ́ nìkan. Da dátà nódù tó ti wà tẹ́lẹ̀ kọ̀ sílẹ̀ lẹ́yìn tí o ti pa á dáadáa; bí bẹ́ẹ̀ kọ́, ìtọ́sọ́nà pápá ṣàlàyé àwọn àṣàyàn láti inú snapshot tàbí láti bẹ̀rẹ̀ láti òfo.
+5. **Ibo ni owó náà yóò lọ sí?** **Ironwood.** Sprout gba ọ̀nà kọjá Sapling kọ́kọ́ nítorí kò sí Ìṣípò Owó tààrà kan ṣoṣo láti Sprout sí Ironwood. Má ṣe dúró sí Sapling.
 
-### Ìtọ́sọ́nà Pípé fún Ìṣípadà Púùlù ZEC
+### Ìtọ́sọ́nà Pápá Ìṣíkiri Púùlù ZEC Kíkún
 
-Fún ìtọ́kasí ìṣípadà pípé, pẹ̀lú àwọn ọ̀nà ìmúpadàbọ̀ tó ṣe kedere, àwọn àṣẹ, owó Nẹ́tíwọ́ọ̀kì, ohun èlò ẹ̀rọ tó yẹ, àwọn ohun tó kan Àṣírí, ìtúnṣe ìṣòro, àti àkíyèsí orísun, ka ìtọ́sọ́nà pípé náà.
+Fún ìtọ́kasí ìṣíkiri pípé, pẹ̀lú àwọn ọ̀nà ìmúpadàbọ̀ kíkún, àwọn àṣẹ, Owó Nẹ́tíwọ́ọ̀kì, ohun èlò ẹ̀rọ tó nílò, àwọn ọ̀ràn Àṣírí, ìtúnṣe ìṣòro àti àkíyèsí orísun, ka ìtọ́sọ́nà kíkún náà.
 
-**Ẹ̀yà 1.1 · Àtúnṣe September 18, 2026**
+**Ẹ̀yà 1.1 · Túnṣe September 18, 2026**
 
-[Ka Ìtọ́sọ́nà Pípé fún Ìṣípadà Púùlù ZEC ní ZecHub](/research/zec-pool-migration/view)
+[Ka Ìtọ́sọ́nà Pápá Ìṣíkiri Púùlù ZEC kíkún ní ZecHub](/research/zec-pool-migration/view)
 
 ## Ìmúpadàbọ̀ Owó pẹ̀lú Zkool
 
-[Zkool](https://github.com/hhanh00/zkool2/releases) ni arọ́pò Zcash tí a ṣì ń tọ́jú fún YWallet láti ọ̀dọ̀ olùdàgbàsókè sọ́fítíwè kan náà. Ó ṣe àtìlẹ́yìn fún àwọn ọ̀nà ìmúpadàbọ̀ Gbangba àti Tí a dáàbò bò ti òde òní, títí kan àwọn kọ́kọ́rọ́ Sapling àtijọ́, ṣùgbọ́n **kì í ṣe Sprout**.
+[Zkool](https://github.com/hhanh00/zkool2/releases) ni arọ́pò Zcash tí a ṣì ń tọ́jú fún YWallet láti ọ̀dọ̀ olùdàgbàsókè kan náà. Ó ṣe àtìlẹ́yìn fún àwọn ọ̀nà ìmúpadàbọ̀ Gbangba àti ti ìgbàlódé Tí a dáàbò bò, títí kan àwọn kọ́kọ́rọ́ Sapling àtijọ́, ṣùgbọ́n **kì í ṣe Sprout**.
 
 Àwọn ipò méjì ni a ṣàlàyé níbí:
 
 1. **Mímú àkọọ́lẹ̀ padà** láti inú Ọ̀rọ̀ Ìmúpadàbọ̀, kọ́kọ́rọ́ àṣírí, tàbí viewing key
-2. **Gbigba gbogbo owó jáde** láti inú Àpò Owó tó ti ṣe àtìlẹ́yìn fún àwọn Àdírẹ́sì Gbangba nìkan
+2. **Ìgbálẹ̀ owó** kúrò nínú Àpò Owó tí ó ti ṣe àtìlẹ́yìn fún Àdírẹ́sì Gbangba nìkan
 
 ### 1) Mímú Àkọọ́lẹ̀ Padà
 
-1. Fi Zkool sori ẹrọ láti ojú-ewé [ìtújáde](https://github.com/hhanh00/zkool2/releases) kí o sì ṣí i
-2. Lórí **Alákóso Àkọọ́lẹ̀** (ojú-ewé àkọ́kọ́), tẹ bọ́tìnì **+** láti lọ sí ojú ìfihàn **Àkọọ́lẹ̀ Tuntun**
-3. Tẹ **Orúkọ Àkọọ́lẹ̀** kan láti dá àkọọ́lẹ̀ yìí mọ̀
-4. Tan **Mú Àkọọ́lẹ̀ Padà?** Èyí á fi àwọn pápá kọ́kọ́rọ́ àti gíga ìbẹ̀rẹ̀ hàn
-5. Lẹ̀ kọ́kọ́rọ́ rẹ sínú **Kọ́kọ́rọ́ (Ọ̀rọ̀ Ìmúpadàbọ̀, Kọ́kọ́rọ́ Àṣírí, tàbí Viewing Key)**. Zkool gba àwọn Ọ̀rọ̀ Ìmúpadàbọ̀, àwọn kọ́kọ́rọ́ àṣírí Sapling, àwọn kọ́kọ́rọ́ Gbangba tó gùn, àti viewing keys tí a ṣì ń ṣe àtìlẹ́yìn fún. Viewing key jẹ́ fún kíkà nìkan, kò sì lè fúnni ní àṣẹ láti ná owó.
-6. Tẹ **Gíga Ìbẹ̀rẹ̀** fún àkọọ́lẹ̀ àtijọ́ kan. Zkool kì í ṣàyẹ̀wò àwọn Búlọ́ọ̀kù tó wà ṣáájú gíga yìí, nítorí náà yan gíga kan tó ṣáájú iṣẹ́ àkọ́kọ́ Àpò Owó náà bí o kò bá dá ọ lójú. Gíga ìbẹ̀rẹ̀ tó ga jù lè mú kí ó dà bí ẹni pé àwọn Ìṣípò Owó gidi kan sọnù.
+1. Fi Zkool sí ẹ̀rọ láti ojú-ewé [ìtújáde](https://github.com/hhanh00/zkool2/releases) kí o sì ṣí i
+2. Lórí **Account Manager** (ojú-ewé àkọ́kọ́), tẹ bọ́tìnì **+** láti lọ sí ojú-ewé **New Account**
+3. Tẹ **Account Name** láti fi mọ àkọọ́lẹ̀ yìí
+4. Tan **Restore Account?**. Èyí yóò fi àwọn pápá kọ́kọ́rọ́ àti gíga ìbẹ̀rẹ̀ hàn
+5. Lẹ̀ kọ́kọ́rọ́ rẹ sínú **Key (Seed Phrase, Private Key, or Viewing Key)**. Zkool gba Ọ̀rọ̀ Ìmúpadàbọ̀, àwọn kọ́kọ́rọ́ àṣírí Sapling, àwọn kọ́kọ́rọ́ títẹ̀síwájú Gbangba àti viewing key tí a ṣe àtìlẹ́yìn fún. Viewing key jẹ́ fún kíkà nìkan, kò sì lè fúnni ní àṣẹ láti ná owó.
+6. Tẹ **Birth Height** fún àkọọ́lẹ̀ àtijọ́. Zkool kì í ṣàyẹ̀wò àwọn Búlọ́ọ̀kù ṣáájú gíga yìí, nítorí náà yan gíga kan tó ṣáájú ìgbòkègbodò àkọ́kọ́ ti Àpò Owó náà tí o kò bá dá ọ lójú. Gíga ìbẹ̀rẹ̀ tó pẹ́ jù lè mú kí ó dà bíi pé àwọn Ìṣípò Owó gidi kò sí.
 
 ![Zkool New Account screen with Restore Account and Advanced Options both turned on](/content-images/zkool-restore-account-60b1d2777e.webp)
 
-7. Fi àkọọ́lẹ̀ náà pamọ́, lẹ́yìn náà mú un bá dátà mu
+7. Fi àkọọ́lẹ̀ náà pamọ́, lẹ́yìn náà mú kí ó ṣiṣẹ́pọ̀
 
-### Mímú Ọ̀rọ̀ Ìmúpadàbọ̀ láti inú Àpò Owó míì padà
+### Mímú ọ̀rọ̀ ìmúpadàbọ̀ láti inú Àpò Owó mìíràn padà
 
-Tí Ọ̀rọ̀ Ìmúpadàbọ̀ náà bá wá láti inú Àpò Owó tó ń tẹ̀lé ZIP 316 — pẹ̀lú ZODL (tí a mọ̀ tẹ́lẹ̀ sí Zashi), Zingo, tàbí zcashd — tan **Àwọn Àṣàyàn Ilọsíwájú** kí o sì mú **Lo Àdírẹ́sì Ìyípadà Abẹ́nu** ṣiṣẹ́ kí o tó fi pamọ́.
+Tí ọ̀rọ̀ ìmúpadàbọ̀ náà bá wá láti inú Àpò Owó tó ń tẹ̀lé ZIP 316 — títí kan ZODL (tí a ń pè tẹ́lẹ̀ ní Zashi), Zingo, tàbí zcashd — tan **Advanced Options** kí o sì ṣiṣẹ́ **Use Internal Change** kí o tó fi pamọ́.
 
-ZIP 316 ń lo àdírẹ́sì ìyípadà/àdírẹ́sì abẹ́nu ọ̀tọ̀. Mímú ọ̀kan lára àwọn àkọọ́lẹ̀ wọ̀nyí padà láìtan **Lo Àdírẹ́sì Ìyípadà Abẹ́nu** lè mú kí àwọn owó ìyípadà dà bí ẹni pé wọ́n sọnù, bó tilẹ̀ jẹ́ pé wọ́n ṣì wà.
+ZIP 316 ń lo àdírẹ́sì àtúnṣe/inú ọ̀tọ̀. Mímú ọ̀kan nínú àwọn àkọọ́lẹ̀ wọ̀nyí padà láìlo **Use Internal Change** lè mú kí àwọn owó àtúnṣe dà bí ẹni pé wọ́n sọnù bí ó tilẹ̀ jẹ́ pé wọ́n ṣì wà.
 
-Àwọn pápá méjì míì wà lábẹ́ **Àwọn Àṣàyàn Ilọsíwájú**:
+Àwọn pápá méjì míì wà lábẹ́ **Advanced Options**:
 
-- **Ọ̀rọ̀ Aṣínà Àfikún (àṣàyàn)**, bíi ti Àpò Owó àtilẹ̀wá bá lò ó nìkan
-- **Atọ́ka Àkọọ́lẹ̀**, bí Àpò Owó àtilẹ̀wá bá ní ọ̀pọ̀ àkọọ́lẹ̀ lórí Ọ̀rọ̀ Ìmúpadàbọ̀ kan. Ó ṣeé ṣe kí àwọn owó náà wà lábẹ́ atọ́ka míì
+- **Extra Passphrase (optional)**, bí Àpò Owó àkọ́kọ́ bá lò ó nìkan
+- **Account Index**, bí Àpò Owó àkọ́kọ́ bá ní ọ̀pọ̀ àkọọ́lẹ̀ lórí ọ̀rọ̀ ìmúpadàbọ̀ kan. Owó náà lè wà lábẹ́ nọ́mbà atọ́ka mìíràn
 
-> **Àwọn méjèèjì wọ̀nyí kì í hàn títí Ọ̀rọ̀ Ìmúpadàbọ̀ tó bófin mu yóò fi wà nínú pápá Kọ́kọ́rọ́.** Tí pápá náà bá ṣófo, tàbí tí kọ́kọ́rọ́ àṣírí tàbí viewing key bá wà nínú rẹ̀, Zkool ń fi **Lo Àdírẹ́sì Ìyípadà Abẹ́nu** àti **H/W Ledger** nìkan hàn. Lẹ̀ Ọ̀rọ̀ Ìmúpadàbọ̀ náà kọ́kọ́, lẹ́yìn náà ṣí Àwọn Àṣàyàn Ilọsíwájú.
+> **Àwọn méjèèjì yìí máa ń hàn lẹ́yìn tí Ọ̀rọ̀ Ìmúpadàbọ̀ tó bófin mu bá wà nínú pápá Key.** Tí pápá náà bá ṣófo, tàbí tí kọ́kọ́rọ́ àṣírí tàbí viewing key bá wà nínú rẹ̀, Zkool máa ń fi **Use Internal Change** àti **H/W Ledger** nìkan hàn. Lẹ̀ ọ̀rọ̀ ìmúpadàbọ̀ náà kọ́kọ́, lẹ́yìn náà ṣí Advanced Options.
 
-### 2) Gbigba Gbogbo Owó Jáde Láti inú Àpò Owó Gbangba-Nìkan
+### 2) Ìgbálẹ̀ Owó Láti Inú Àpò Owó Gbangba Nìkan
 
-Tí Àpò Owó tàbí àkọọ́lẹ̀ àtijọ́ náà bá ní **ZEC Gbangba nìkan**, kọ́kọ́ mú àkọọ́lẹ̀ náà padà, wá gbogbo Àdírẹ́sì Gbangba tí a ti lò, lẹ́yìn náà gbé àwọn owó náà lọ sí ibi tí a ń gbà wọlé Tí a dáàbò bò lọ́wọ́lọ́wọ́ tí o ní àṣẹ lórí. Má ṣe rò pé àmì-ẹ̀yà Àpò Owó àtijọ́ kan ti jẹ́ Gbangba-nìkan ní gbogbo ìgbà; àwọn ọjà kan fi àtìlẹ́yìn fún Tí a dáàbò bò kún un ní àwọn ẹ̀yà tuntun.
+Tí Àpò Owó tàbí àkọọ́lẹ̀ àtijọ́ bá ní **ZEC Gbangba nìkan**, mú àkọọ́lẹ̀ náà padà kọ́kọ́, wá gbogbo Àdírẹ́sì Gbangba tí a ti lò, lẹ́yìn náà gbé owó náà lọ sí ibi tí a ń gba owó Tí a dáàbò bò tuntun tí o ń ṣàkóso. Má ṣe rò pé orúkọ Àpò Owó àtijọ́ kan sábà máa ń jẹ́ ti Gbangba nìkan; àwọn ọjà kan fi àtìlẹ́yìn fún ohun Tí a dáàbò bò kún un nínú àwọn ẹ̀yà tó tẹ̀lé.
 
 1. Mú àkọọ́lẹ̀ náà padà nípa lílo àwọn ìgbésẹ̀ tó wà lókè
-2. Ṣí àkọọ́lẹ̀ náà kí o lọ sí ojú-ewé **Gba Owó**
-3. Tẹ àmì gíláàsì ìwádìí tó wà lórí pẹpẹ òkè (**Wá àwọn àdírẹ́sì Gbangba mìíràn**). Àwọn Àpò Owó tó ń yí Àdírẹ́sì padà, bíi Ledger àti Exodus, ń dá ọ̀pọ̀ Àdírẹ́sì Gbangba sílẹ̀ láti inú Ọ̀rọ̀ Ìmúpadàbọ̀ kan, èyí sì máa ń rí àwọn tó ní owó
-4. **Tún àkọọ́lẹ̀ náà bẹ̀rẹ̀, kí o sì mú un bá dátà mu lẹ́yìn náà.** Àwọn àdírẹ́sì tí a ṣẹ̀ṣẹ̀ rí yóò gba ìwọ̀ntúnwọ̀nsí wọn nínú àyẹ̀wò tó tẹ̀ lé e nìkan, nítorí náà bí o bá fo ìgbésẹ̀ yìí kọjá, ó máa dà bí ẹni pé ìgbìyànjú láti kó owó náà jáde kò rí nǹkan kan
-5. Lọ sí ojú-ewé **Fi Ránṣẹ́**. Lẹ́gbẹ̀ẹ́ ìwọ̀ntúnwọ̀nsí náà ni iwọ yóò ti rí àwọn bọ́tìnì àmì àwòrán mẹ́ta. Kò sí ọ̀rọ̀ tó ń ṣàlàyé wọn, nítorí náà gbé kọ́sọ̀ lé wọn lórí tàbí tẹ mọ́ wọn pẹ́ díẹ̀ láti rí orúkọ wọn:
-   - **Dá Ọ̀kan Ààbò** (àwòrán apata tí a yà lókè) ń gbé owó láti inú Àdírẹ́sì Gbangba kan lẹ́ẹ̀kan
-   - **Dá Gbogbo Rẹ̀ Ààbò** (àwòrán apata líle) ń gbé gbogbo owó láti inú gbogbo Àdírẹ́sì Gbangba lẹ́ẹ̀kan náà
-   - **Yọ Gbogbo Ààbò Kúrò** (àwòrán pááló tí ó ṣí) ń gbé owó lọ sí ọ̀nà òdìkejì, sínú Àdírẹ́sì Gbangba kan
+2. Ṣí àkọọ́lẹ̀ náà kí o sì lọ sí ojú-ewé **Receive Funds**
+3. Tẹ àmì gíláàsì tó wà lókè (**Find other transparent addresses**). Àwọn Àpò Owó tó máa ń yí Àdírẹ́sì padà, bíi Ledger àti Exodus, máa ń dá ọ̀pọ̀ Àdírẹ́sì Gbangba jáde láti inú ọ̀rọ̀ ìmúpadàbọ̀ kan, èyí sì máa ń rí àwọn tó ní owó
+4. **Tún àkọọ́lẹ̀ ṣe kí o sì mú un ṣiṣẹ́pọ̀ lẹ́yìn náà.** Àwọn Àdírẹ́sì tuntun tí a rí yóò gba ìwọ̀ntúnwọ̀nsì wọn nígbà àyẹ̀wò tó tẹ̀lé nìkan, nítorí náà fífi ìgbésẹ̀ yìí sílẹ̀ máa ń mú kí ó dà bíi pé ìgbálẹ̀ náà kò rí ohunkóhun
+5. Lọ sí ojú-ewé **Send**. Lẹ́gbẹ̀ẹ́ ìwọ̀ntúnwọ̀nsì náà, wàá rí àwọn bọ́tìnì àmì mẹ́ta. Wọn kò ní àkọlé, nítorí náà gbé kọsọ lé wọn tàbí tẹ̀ wọ́n mú láti rí orúkọ wọn:
+   - **Shield One** (àpáta ààbò tí a yàlà) máa ń gbé owó láti Àdírẹ́sì Gbangba kan lẹ́ẹ̀kọ̀ọ̀kan
+   - **Shield All** (àpáta ààbò líle) máa ń gbé gbogbo owó kúrò ní gbogbo Àdírẹ́sì Gbangba lẹ́ẹ̀kan náà
+   - **Unshield All** (títì tí ó ṣí) máa ń lọ sí ọ̀nà kejì, sínú Àdírẹ́sì Gbangba kan
 
-> **Dá Ọ̀kan Ààbò ni àṣàyàn tó dá Àṣírí sí i jù.** Dídáàbò bo ọ̀pọ̀ àdírẹ́sì nínú Ìṣípò Owó kan ń so wọ́n pọ̀ ní gbangba pé gbogbo wọn jẹ́ ti ẹni kan náà. Zkool fúnra rẹ̀ ń kìlọ̀ nípa èyí kí o tó ṣiṣẹ́ Dá Gbogbo Rẹ̀ Ààbò.
+> **Shield One ni àṣàyàn tó dá Àṣírí síi.** Dídáàbò bo ọ̀pọ̀ Àdírẹ́sì nínú Ìṣípò Owó kan máa ń so wọ́n pọ̀ ní gbangba gẹ́gẹ́ bí ohun ìní ẹni kan náà. Zkool fúnra rẹ̀ ń kìlọ̀ nípa èyí kí o tó ṣiṣẹ́ Shield All.
 
 6. Ṣàyẹ̀wò Ìṣípò Owó náà kí o sì fi ránṣẹ́
 
-Yọ Gbogbo Ààbò Kúrò wúlò nígbà tí o bá ń yọ owó lọ sí Ilé paṣípààrọ̀ tó ń gba Àdírẹ́sì Gbangba nìkan. Àwọn bọ́tìnì dídáàbò bo máa ń hàn bí àkọọ́lẹ̀ náà bá ní Àdírẹ́sì Tí a dáàbò bò, Yọ Gbogbo Ààbò Kúrò yóò sì hàn bí ó bá ní Àdírẹ́sì Gbangba.
+Unshield All wúlò nígbà tí o bá ń yọ owó sí Ilé paṣípààrọ̀ tó ń gba Àdírẹ́sì Gbangba nìkan. Àwọn bọ́tìnì ìdáàbòbò máa ń hàn bí àkọọ́lẹ̀ náà bá ní Àdírẹ́sì Tí a dáàbò bò, Unshield All yóò sì hàn bí ó bá ní Àdírẹ́sì Gbangba.
 
 ## Zecwallet Lite àti ìmúpadàbọ̀ Àpò Owó àtijọ́ pẹ̀lú Argos
 
-A kò ṣe àtìlẹ́yìn fún [Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) mọ́, a sì ti fi ibi ìpamọ́ kóòdù rẹ̀ pamọ́. Ọ̀nà ìyọrí Ọ̀rọ̀ Ìmúpadàbọ̀ rẹ̀ yàtọ̀ sí ètò tí àwọn Àpò Owó lọ́wọ́lọ́wọ́ ń lò, nítorí náà kíkó ọ̀rọ̀ kan náà wọlé sínú Àpò Owó òde òní lè má rí àwọn owó tó wà ní àwọn àdírẹ́sì àfikún tí Zecwallet Lite mú jáde. [Argos](https://argos.sovright.com), láti ọ̀dọ̀ Sovright, jẹ́ ààyè ìmúpadàbọ̀ lórí kọ̀ǹpútà tí a kọ́ fún èyí àti àwọn ọ̀ràn ìmúpadàbọ̀ àtijọ́ mìíràn.
+[Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) kò sí lábẹ́ ìtọ́jú mọ́, a sì ti fi ibi ìpamọ́ kóòdù rẹ̀ pamọ́. Bí ó ṣe ń mú àwọn kọ́kọ́rọ́ jáde yàtọ̀ sí ìṣètò tí àwọn Àpò Owó tuntun ń lò, nítorí náà kíkó gbólóhùn kan náà wọlé sínú Àpò Owó òde òní lè mú kí owó tó wà ní àwọn Àdírẹ́sì àfikún tí Zecwallet Lite mú jáde pàdánù. [Argos](https://argos.sovright.com), láti ọ̀dọ̀ Sovright, jẹ́ ibi iṣẹ́ ìmúpadàbọ̀ kọ̀ǹpútà tí a ṣe fún èyí àti àwọn ipò ìmúpadàbọ̀ àtijọ́ mìíràn.
 
-Argos ń ka àwọn Ọ̀rọ̀ Ìmúpadàbọ̀ àti àwọn fáìlì Àpò Owó Zecwallet Lite, zcashd `wallet.dat`, àti àwọn spending keys gígùn Sapling tí ó dá dúró, ó sì ń mú àwọn owó Gbangba, Sapling àti Orchard padà láti inú wọn. Láti ẹ̀yà 2.0.0 ni kò ti ṣàyẹ̀wò tàbí ná Sprout mọ́: tí fáìlì Àpò Owó bá ní àwọn àkọsílẹ̀ Sprout, Argos ń dá wọn mọ̀, ń ṣàlàyé ìdíwọ́ NU7, ó sì ń mú àwọn kọ́kọ́rọ́ mìíràn padà. Argos jẹ́ irinṣẹ́ ìmúpadàbọ̀, kì í ṣe Àpò Owó ojoojúmọ́: ṣàyẹ̀wò ohun èlò orísun rẹ ní agbègbè rẹ, ṣe àyẹ̀wò, lẹ́yìn náà kó owó lọ sínú Àpò Owó tí a ṣì ń tọ́jú, tí o sì ní àṣẹ lórí.
+Argos ń ka àwọn ọ̀rọ̀ ìmúpadàbọ̀ Zecwallet Lite àti àwọn fáìlì Àpò Owó, zcashd `wallet.dat`, àti àwọn spending key títẹ̀síwájú Sapling tó dúró lọ́tọ̀, ó sì ń mú owó Gbangba, Sapling àti Orchard padà láti inú wọn. Láti ẹ̀yà 2.0.0, kò ṣàyẹ̀wò tàbí ná Sprout mọ́: tí fáìlì Àpò Owó bá ní àwọn àkọsílẹ̀ Sprout, Argos á dá wọn mọ̀, á ṣàlàyé ìdíwọ́ NU7, á sì mú àwọn kọ́kọ́rọ́ yòókù padà. Argos jẹ́ irinṣẹ́ ìmúpadàbọ̀, kì í ṣe Àpò Owó fún lílò ojoojúmọ́: yẹ ohun ìpilẹ̀ wò lórí ẹ̀rọ rẹ, ṣe àyẹ̀wò, lẹ́yìn náà gbé owó lọ sí Àpò Owó tí a ṣì ń tọ́jú tí o ń ṣàkóso.
 
-Least Authority [ṣe àyẹ̀wò ààbò](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf) irinṣẹ́ náà. Ìmúpadàbọ̀ fúnra rẹ̀ jẹ́ ọ̀fẹ́. Ẹ̀bùn àṣàyàn sí Sovright lè hàn nígbà tí o bá ń kó owó jáde.
+Least Authority [ṣàyẹ̀wò ààbò](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf) irinṣẹ́ náà. Ìmúpadàbọ̀ fúnra rẹ̀ jẹ́ ọ̀fẹ́. Ẹ̀bùn àṣàyàn sí Sovright lè hàn nígbà ìgbálẹ̀.
 
-> **Má ṣe tẹ Ọ̀rọ̀ Ìmúpadàbọ̀ sínú ojú-òpó wẹ́ẹ̀bù rárá.** Ojú-òpó Argos jẹ́ fún gbígbà fáìlì àti [ìtọ́sọ́nà olùlò](https://argos.sovright.com/guide.html) nìkan. Àwọn kọ́kọ́rọ́ máa ń wà nínú àpù kọ̀ǹpútà tí a fọwọ́ sí. Ìjẹ́rìí máa ń ṣẹlẹ̀ ní agbègbè rẹ nípa lílo àyẹ̀wò àpapọ̀ BIP-39. Pápá Ọ̀rọ̀ Ìmúpadàbọ̀ máa ń ṣófo nígbà tí àyẹ̀wò bá bẹ̀rẹ̀. Ẹnikẹ́ni tó bá fi ìfiránṣẹ́ ránṣẹ́ sí ọ, tó sì béèrè fún Ọ̀rọ̀ Ìmúpadàbọ̀ náà “láti ràn ọ́ lọ́wọ́ láti gba owó rẹ padà” ń gbìyànjú láti tàn ọ́ jẹ.
+> **Má ṣe tẹ ọ̀rọ̀ ìmúpadàbọ̀ sínú ojú-òpó wẹ́ẹ̀bù.** Ojú-òpó Argos jẹ́ fún gbígbà fáìlì àti [ìtọ́sọ́nà olùlò](https://argos.sovright.com/guide.html) nìkan. Àwọn kọ́kọ́rọ́ dúró sínú àìrídìmú kọ̀ǹpútà tí a fọwọ́ sí. Ìmúdájú náà wáyé ní agbègbè lórí àyẹ̀wò àpapọ̀ BIP-39. Pápá ọ̀rọ̀ ìmúpadàbọ̀ máa ń ṣófo nígbà tí àyẹ̀wò bá bẹ̀rẹ̀. Ẹnikẹ́ni tó bá fi ìránṣẹ́ ránṣẹ́ sí ọ, tó sì béèrè fún ọ̀rọ̀ ìmúpadàbọ̀ yẹn láti “ràn ọ́ lọ́wọ́ láti gba owó rẹ padà” ń gbìyànjú láti tàn ọ jẹ.
 
 ### Kí o tó ṣí Argos
 
-1. Gba àpù kọ̀ǹpútà láti inú ojú-òpó [àṣẹ ti Argos](https://argos.sovright.com) tàbí ojú-ewé ìtújáde [GitHub](https://github.com/sovright/argos/releases). Ṣàyẹ̀wò àwọn checksum tàbí àmì ìfọwọ́sí nígbà tí wọ́n bá tẹ̀ jáde.
-2. Lo **Argos 2.0.0 tàbí ẹ̀yà tuntun**. [2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (November 13, 2026) ṣe àtúnṣe ìtòlẹ́sẹẹsẹ ìfohùnṣọ̀kan fún NU7, títí kan yíyan ẹ̀ka Ìṣípò Owó, ìparí àkókò àti ààlà àwọn ìgbésẹ̀ Tí a dáàbò bò, ó sì pín àwọn ìkójọpọ̀ owó ńlá sí ọ̀pọ̀ ìpele. Àwọn olùlò ẹ̀yà 1.6.1 àti àwọn tó ṣáájú yẹ kí wọ́n ṣe àtúnṣe kí wọ́n tó ṣe sweep tuntun kankan. Tí ìmúpadàbọ̀ bá dá dúró lórí ẹ̀yà àtijọ́, pa Àpò Owó àtilẹ̀wá àti dátà ìmúpadàbọ̀ àtijọ́ mọ́: ṣíṣe àtúnṣe kò mú kí àwọn Ìṣípò Owó tí a ti fọwọ́ sí tẹ́lẹ̀ bófin mu. Ṣàyẹ̀wò ipò Ìṣípò Owó tí a ti fipamọ́, lẹ́yìn náà ṣe àyẹ̀wò tuntun, kí o sì ṣàyẹ̀wò àbá náà kí o tó tún kó owó jáde.
-3. Ṣiṣẹ́ lórí ẹ̀rọ tí o gbẹ́kẹ̀ lé. Ó dára kí ìṣàmìpamọ́ gbogbo disiki wà ní ṣíṣe. Má ṣe pín ojú ìbòjú nígbà tí Ọ̀rọ̀ Ìmúpadàbọ̀, ọ̀rọ̀ aṣínà, tàbí spending key bá hàn.
-4. Mú Unified Address ibi tí o fẹ́ gbé owó sí sílẹ̀ látinú Àpò Owó tí a ṣì ń tọ́jú, tí o sì ní àṣẹ lórí, bíi [ZODL](https://zodl.com/). Jẹ́rìí àdírẹ́sì náà nínú Àpò Owó yẹn kí o tó lẹ̀ ẹ́ sínú Argos.
+1. Gba àìrídìmú kọ̀ǹpútà láti ojú-òpó [osìṣẹ́ ti Argos](https://argos.sovright.com) tàbí ojú-ewé ìtújáde [GitHub](https://github.com/sovright/argos/releases). Jẹ́rìí àwọn checksum tàbí àmì ìfọwọ́sí tí wọ́n bá tẹ̀ jáde.
+2. Lo **Argos 2.0.0 tàbí tuntun ju**. [2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (November 13, 2026) ṣe àtúnṣe ìtòlẹ́sẹẹsẹ Ìfohùnṣọ̀kan fún NU7, pẹ̀lú yíyan ẹ̀ka Ìṣípò Owó, àkókò ìparí àti ààlà ìṣe Tí a dáàbò bò, ó sì pín àwọn ìgbálẹ̀ ńlá sí àwọn ìpele. Àwọn olùlò ẹ̀yà 1.6.1 àti àwọn tó ti ṣáájú rẹ̀ yẹ kí wọ́n ṣe àtúnṣe sí ẹ̀yà tuntun kí wọ́n tó ṣe ìgbálẹ̀ tuntun kankan. Tí ìmúpadàbọ̀ bá dáwọ́ dúró nígbà tí o ń lo ẹ̀yà àtijọ́, pa Àpò Owó àkọ́kọ́ àti dátà ìmúpadàbọ̀ àtijọ́ mọ́: ṣíṣe àtúnṣe kò sọ àwọn Ìṣípò Owó tí a fọwọ́ sí tẹ́lẹ̀ di èyí tó bófin mu. Ṣàyẹ̀wò ipò Ìṣípò Owó tí a fi pamọ́, lẹ́yìn náà ṣe àyẹ̀wò tuntun kí o sì ṣàyẹ̀wò àbá náà kí o tó tún ṣe ìgbálẹ̀.
+3. Ṣiṣẹ́ lórí ẹ̀rọ tí o fọkàn tán. Ó dára kí o lo ìṣàmìpamọ́ gbogbo disiki. Má ṣe pín ojú ìbòjú nígbà tí ọ̀rọ̀ ìmúpadàbọ̀, ọ̀rọ̀ aṣínà àfikún, tàbí spending key bá hàn.
+4. Mú Àdírẹ́sì Àpapọ̀ kan sílẹ̀ gẹ́gẹ́ bí ibi tí owó yóò lọ, láti inú Àpò Owó tí a ṣì ń tọ́jú tí o ń ṣàkóso, bíi [ZODL](https://zodl.com/). Jẹ́rìí Àdírẹ́sì náà nínú Àpò Owó yẹn kí o tó lẹ̀ ẹ́ sínú Argos.
 
-### Ìmúpadàbọ̀ Ọ̀rọ̀ Ìmúpadàbọ̀
+### Ìmúpadàbọ̀ ọ̀rọ̀ ìmúpadàbọ̀
 
-1. Ṣí Argos kí o sì yan **Mo ní Ọ̀rọ̀ Ìmúpadàbọ̀ ọlọ́rọ̀-24 mi**. Ìmúpadàbọ̀ Ọ̀rọ̀ Ìmúpadàbọ̀ kò nílò fáìlì Àpò Owó.
-2. Lẹ̀ ọ̀rọ̀ náà, kí o sì tẹ **Jẹ́rìí Ọ̀rọ̀ Ìmúpadàbọ̀**. Tí ó bá sọ pé Ọ̀rọ̀ Ìmúpadàbọ̀ náà bófin mu, tẹ̀ síwájú.
-3. Tẹ **gíga Búlọ́ọ̀kù ọjọ́ ìbẹ̀rẹ̀**, tàbí ìṣírò tó sún mọ́ àkókò tí a ṣẹ̀dá Àpò Owó náà jù. Gíga tó ṣáájú máa ń lọ lọ́ra sí i, ṣùgbọ́n ó léwu díẹ̀ sí i ju àfojúsùn tí ó pẹ́ jù lọ.
-4. Lábẹ́ àwọn ìṣàkóso olupin, lo àṣàyàn olupin lọ́wọ́lọ́wọ́ tí a ti ṣètò tẹ́lẹ̀, tàbí tẹ àwọn URL lightwalletd wọlé. A máa ń dán àwọn URL tí a yà sọ́tọ̀ pẹ̀lú kómà wò ní títẹ̀lé ara wọn. Àwọn àpẹẹrẹ gbogbogbòò:
+1. Ṣí Argos kí o sì yan **I have my 24-word seed phrase**. Ìmúpadàbọ̀ ọ̀rọ̀ ìmúpadàbọ̀ kò nílò fáìlì Àpò Owó.
+2. Lẹ̀ gbólóhùn náà kí o sì tẹ **Validate seed**. Tí ó bá sọ pé ọ̀rọ̀ ìmúpadàbọ̀ náà bófin mu, tẹ̀síwájú.
+3. Tẹ [**gíga Búlọ́ọ̀kù ọjọ́ ìbí**](../using-zcash/wallet-birthday-height), tàbí ìṣírò tó sún mọ́ àkókò tí a dá Àpò Owó náà. Gíga tó ṣáájú máa ń lọ lọ́ra, ṣùgbọ́n ó dáàbò bo ọ́ ju ṣíṣe àfojúsùn àkókò tó pẹ́ jù lọ.
+4. Lábẹ́ àwọn ìṣàkóso server, lo àṣàyàn server lọ́wọ́lọ́wọ́, tàbí tẹ àwọn URL lightwalletd. A máa ń dán àwọn URL tó yà sọ́tọ̀ pẹ̀lú kọ́mà wò ní ìtòlẹ́sẹẹsẹ wọn. Àwọn àpẹẹrẹ gbogbogbòò:
 
    `https://zec.rocks:443,https://zec-node.cakewallet.com:443,https://na.zec.rocks:443`
 
-5. Lẹ̀ Unified Address ibi tí o fẹ́ gbé owó sí.
-6. Tẹ **bẹ̀rẹ̀ àyẹ̀wò**. Èyí lè gba ìṣẹ́jú díẹ̀ tàbí ọjọ́ mélòó kan, ó sinmi lórí gíga ọjọ́ ìbẹ̀rẹ̀. O lè jáde, kí o sì tún ṣí ààyè iṣẹ́ kan náà; àyẹ̀wò náà yóò tẹ̀síwájú.
-7. Nígbà tí àyẹ̀wò bá parí, ṣàyẹ̀wò àwọn ìwọ̀ntúnwọ̀nsí, ìṣírò Owó Nẹ́tíwọ́ọ̀kì àti ibi tí owó yóò lọ, lẹ́yìn náà tẹ **kó gbogbo owó jáde**.
+5. Lẹ̀ Àdírẹ́sì Àpapọ̀ ibi tí owó yóò lọ.
+6. Tẹ **start scan**. Èyí lè gba ìṣẹ́jú díẹ̀ tàbí ọjọ́ púpọ̀, ó sinmi lórí gíga ọjọ́ ìbí. O lè jáde kí o sì tún ṣí ibi iṣẹ́ kan náà; àyẹ̀wò náà yóò tẹ̀síwájú.
+7. Nígbà tí àyẹ̀wò bá parí, ṣàyẹ̀wò ìwọ̀ntúnwọ̀nsì, ìṣírò Owó Nẹ́tíwọ́ọ̀kì àti ibi tí owó yóò lọ, lẹ́yìn náà tẹ **sweep**.
 
-Kíkó sweep jáde sínú Nẹ́tíwọ́ọ̀kì kò ṣeé yí padà. Pa fáìlì Àpò Owó àtilẹ̀wá mọ́ títí gbogbo Púùlù tó yẹ yóò fi gba sweep, tí Àpò Owó ibi tí owó lọ yóò sì fi àwọn owó tí o retí hàn. Nígbà tí ìmúpadàbọ̀ bá parí, dá lílo àwọn àṣírí àtijọ́ dúró dípò lílo wọn fún iṣẹ́ tuntun.
+Fífi ìgbálẹ̀ ránṣẹ́ kò ṣeé yí padà. Pa fáìlì Àpò Owó àkọ́kọ́ mọ́ títí gbogbo Púùlù tó yẹ yóò fi gbálẹ̀, tí Àpò Owó ibi tí owó ń lọ yóò sì fi hàn pé owó tó yẹ dé. Nígbà tí ìmúpadàbọ̀ bá parí, dá lílo àwọn àṣírí àtijọ́ dúró dípò lílo wọn fún ìgbòkègbodò tuntun.
 
-### Àwọn fáìlì Àpò Owó àti àwọn kọ́kọ́rọ́ tí ó dá dúró
+### Àwọn fáìlì Àpò Owó àti àwọn kọ́kọ́rọ́ tó dúró lọ́tọ̀
 
-Lórí ojú ìbẹ̀rẹ̀, **Mo ní fáìlì Àpò Owó** kan àwọn fáìlì Zecwallet Lite, zcashd `wallet.dat`, tàbí àwọn spending keys gígùn Sapling tí ó dá dúró. A kò lè kó owó jáde pẹ̀lú àwọn spending keys Sprout tí ó dá dúró mọ́ (wo àwọn àkíyèsí [Sprout](#sprout-notes)).
+Lórí ojú-ìbẹ̀rẹ̀, **I have a wallet file** kan fáìlì Zecwallet Lite, zcashd `wallet.dat`, tàbí àwọn spending key títẹ̀síwájú Sapling tó dúró lọ́tọ̀. A kò lè gbálẹ̀ àwọn spending key Sprout tó dúró lọ́tọ̀ mọ́ (wo àwọn àkíyèsí [Sprout](#sprout-notes)).
 
-Argos ń ka àwọn fáìlì Àpò Owó láìyí wọn padà. Tí ìṣàmìpamọ́ bá wà lórí Àpò Owó náà, tẹ ọ̀rọ̀ aṣínà nígbà tí a bá béèrè; a lò ó nínú ìrántí kọ̀ǹpútà, a kò sì kọ ọ́ sínú disiki. Ṣàyẹ̀wò iye àwọn kọ́kọ́rọ́ Gbangba, Sapling, àti Sprout kí o tó bẹ̀rẹ̀ àyẹ̀wò.
+Argos ń ka àwọn fáìlì Àpò Owó láìyí wọn padà. Tí Àpò Owó náà bá ní ìṣàmìpamọ́, tẹ ọ̀rọ̀ aṣínà náà nígbà tí a bá béèrè; a lò ó sínú ìrántí ẹ̀rọ, a kò sì kọ ọ́ sí disiki. Ṣàyẹ̀wò iye àwọn kọ́kọ́rọ́ Gbangba, Sapling, àti Sprout kí o tó bẹ̀rẹ̀ àyẹ̀wò.
 
-A kò gba viewing keys fún sweep nítorí wọn kò lè fúnni ní àṣẹ láti ná owó.
+A kò gba viewing key fún ìgbálẹ̀ nítorí wọn kò lè fúnni ní àṣẹ láti ná owó.
 
 ### Àwọn àkíyèsí Sprout
 
-Argos 1.x lè ṣàyẹ̀wò àwọn Ẹyọ-owó Sprout kí ó sì kó wọn jáde sínú Sapling. NU7 fòfin de àwọn Ìṣípò Owó ẹ̀yà 4, èyí tó jẹ́ ọ̀nà kan ṣoṣo tí a lè fi ná àwọn owó Sprout, nítorí náà [Argos 2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) yọ àyẹ̀wò àti lílo owó Sprout kúrò. Kíkó Àpò Owó wọlé ṣì ń dá àwọn àkọsílẹ̀ Sprout mọ̀, ó sì ń ṣàlàyé ìdíwọ́ náà nígbà tó ń mú àwọn kọ́kọ́rọ́ tí a ṣì ń ṣe àtìlẹ́yìn fún padà.
+Argos 1.x lè ṣàyẹ̀wò àwọn Ẹyọ-owó Sprout kí ó sì gbálẹ̀ wọn sínú Sapling. NU7 dí àwọn Ìṣípò Owó ẹ̀yà 4, fọ́ọ̀mù kan ṣoṣo tó lè ná owó Sprout, nítorí náà [Argos 2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) ti yọ àyẹ̀wò àti ìnáwó Sprout kúrò. Kíkó Àpò Owó wọlé ṣì máa ń dá àwọn àkọsílẹ̀ Sprout mọ̀, ó sì máa ń ṣàlàyé ìdíwọ́ náà nígbà tí ó ń mú àwọn kọ́kọ́rọ́ tí a ṣe àtìlẹ́yìn fún padà.
 
-Tí o bá ní àwọn owó Sprout, pa `wallet.dat`, spending key Sprout àti gbogbo checkpoint tó lè ná owó tí Argos àtijọ́ kọ sílẹ̀ mọ́. ZIP 2003 kò jó àwọn owó Sprout run, ó sì jẹ́ kí ọ̀nà ìmúpadàbọ̀ ọjọ́ iwájú ṣì ṣeé ṣe, bó tilẹ̀ jẹ́ pé kò sí ètò fún un.
+Tí o bá ní owó Sprout, pa `wallet.dat`, spending key Sprout àti ibi ìpamọ́ àyẹ̀wò èyíkéyìí tí Argos àtijọ́ kọ sílẹ̀ mọ́. ZIP 2003 kò jó owó Sprout, ó sì jẹ́ kí ọ̀nà ìmúpadàbọ̀ ọjọ́ iwájú ṣeé ṣe, bó tilẹ̀ jẹ́ pé kò sí ètò fún un.
 
-## Owó tí a gba padà àti Púùlù Ironwood
+## Àwọn owó tí a gba padà àti Púùlù Ironwood
 
-Láti ìgbà tí ìmúdójúìwọ̀n Ironwood (NU6.3) ti ṣiṣẹ́ ní 28 July 2026, Púùlù Orchard jẹ́ fún lílo owó nìkan. Kò sí iye tuntun tó lè wọ inú rẹ̀, iye tó ti wà nínú rẹ̀ sì ń jáde nípasẹ̀ turnstile sínú Ironwood.
+Láti ìgbà tí àtúnṣe Ironwood (NU6.3) ti bẹ̀rẹ̀ iṣẹ́ ní ọjọ́ 28 Oṣù Keje 2026, Púùlù Orchard ti di ohun tí a lè ná láti inú rẹ̀ nìkan. Kò sí iye tuntun tó lè wọ inú rẹ̀, iye tó ti wà nínú rẹ̀ sì máa ń jáde nípasẹ̀ turnstile sí Ironwood.
 
-Tí owó tí o gba padà bá wà nínú Orchard, gbé e lọ sí Ironwood nípa lílo **ọ̀nà ìṣíkiri tí a ṣe sínú Àpò Owó òde òní**. Orchard jẹ́ fún jíjáde nìkan lẹ́yìn NU6.3.
+Tí àwọn owó tí o gba padà bá wà nínú Orchard, gbé wọn lọ sí Ironwood nípa lílo **ọ̀nà ìṣípadà owó inú Àpò Owó òde òní**. Orchard jẹ́ fún jíjáde nìkan lẹ́yìn NU6.3.
 
-Zkool 6.37.0 ni ẹ̀dà tó wà lọ́wọ́lọ́wọ́ láti 12 November 2026, ó sì ṣe àtìlẹ́yìn fún Ironwood. Lo 6.35.0 tàbí èyí tó tuntun jù: àwọn ẹ̀dà tó ti ṣáájú kò mọ ibi gíga ìmúṣiṣẹ́ Mainnet ti NU7 (búlọ́ọ̀kù 3,543,405), nítorí náà wọ́n ń kọ àwọn Ìṣípò Owó fún àwọn òfin ṣáájú NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)). Ètò ìṣíkiri rẹ̀ dá lórí Àṣírí, ṣùgbọ́n kò túmọ̀ sí pé ó bá ZIP 318 mu. Àwọn Àpò Owó òde òní mìíràn lè lo ìṣíkiri onítẹ̀lé irú ZIP 318. Tẹ̀lé ojú ìṣíkiri àti àkọsílẹ̀ ìtújáde tó wà lọ́wọ́lọ́wọ́ nínú Àpò Owó tí o ti fi sórí ẹ̀rọ, dípò kí o dá iye tàbí ìṣètò àkókò afọwọ́ṣe sílẹ̀.
+Zkool 6.37.0 ni ẹ̀dà òde òní ní ọjọ́ 12 Oṣù Kọkànlá 2026, ó sì ń ṣe àtìlẹ́yìn fún Ironwood. Lo ẹ̀dà 6.35.0 tàbí tuntun ju bẹ́ẹ̀ lọ: àwọn ẹ̀dà àtijọ́ kò mọ ibi gíga ìmúṣiṣẹ́ Mainnet ti NU7 (búlọ́ọ̀kù 3,543,405), nítorí náà wọ́n ń kọ àwọn Ìṣípò Owó fún àwọn òfin ṣáájú NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)). Apẹrẹ ìṣípadà owó rẹ̀ dojú kọ Àṣírí, ṣùgbọ́n kò túmọ̀ sí pé ó bá ìbámu ZIP 318 mu. Àwọn Àpò Owó òde òní mìíràn lè lo ìṣípadà owó onípele tí ó tẹ̀lé ZIP 318. Tẹ̀lé ojú ìṣípadà owó àti àkọsílẹ̀ ẹ̀dà ti Àpò Owó tí a fi sí ẹ̀rọ rẹ lọ́wọ́lọ́wọ́ dípò ṣíṣe iye tàbí ìtòlẹ́sẹẹsẹ àfọwọ́ṣe tuntun.
 
-Ìṣíkiri onítẹ̀lé lè lo ọ̀pọ̀ Ìṣípò Owó, nítorí náà gbogbo Owó Nẹ́tíwọ́ọ̀kì lè ga ju ti ìgbésẹ̀ kan ṣoṣo lọ.
+Ìṣípadà owó onípele lè lo ọ̀pọ̀ Ìṣípò Owó, nítorí náà gbogbo Owó Nẹ́tíwọ́ọ̀kì lè ga ju ti ìfìránṣẹ́ lẹ́ẹ̀kan lọ.
 
-> **A máa ń rí iye ìṣíkiri gbangba.** Nígbà tí iye bá kọjá turnstile, iye náà àti gíga búlọ́ọ̀kù máa ń hàn gbangba lórí chain, bó tilẹ̀ jẹ́ pé a ṣì ń dáàbò bo olùránṣẹ́ àti olùgbà. Lo ètò ìṣíkiri àṣírí/onítẹ̀lé tí a ṣe sínú Àpò Owó nígbà tí Àṣírí bá ṣe pàtàkì, kí o sì lo Àṣírí ní ìpele Nẹ́tíwọ́ọ̀kì bí Tor tàbí ìpele Àṣírí mìíràn tí o gbẹ́kẹ̀lé níbi tó bá yẹ. Àṣírí Nẹ́tíwọ́ọ̀kì lè fi ìsopọ̀ IP rẹ pamọ́; kò fi iye tí ó kọjá pamọ́, èyí tó jẹ́ gbangba.
+> **Àwọn iye ìṣípadà owó hàn gbangba.** Nígbà tí iye bá kọjá turnstile, iye àti gíga búlọ́ọ̀kù hàn lórí chain bí ó tilẹ̀ jẹ́ pé olùránṣẹ́ àti olùgbà ṣì jẹ́ Tí a dáàbò bò. Lo ìlànà ìṣípadà owó àṣírí/onípele tí ó wà nínú Àpò Owó nígbà tí Àṣírí bá ṣe pàtàkì, kí o sì lo Àṣírí ní ipele nẹ́tíwọ́ọ̀kì bíi Tor tàbí ìpele Àṣírí míì tí a gbẹ́kẹ̀ lé níbi tó bá yẹ. Àṣírí nẹ́tíwọ́ọ̀kì lè fi ìsopọ̀ IP rẹ pamọ́; kò fi iye tí ó kọjá hàn gbangba pamọ́.
 
-## Ìmúpadàbọ̀ Jíjinlẹ̀ pẹ̀lú ZExCavator
+## Ìgbàpadà Jíjinlẹ̀ pẹ̀lú ZExCavator
 
-[ZExCavator](https://github.com/zingolabs/zexcavator) jẹ́ iṣẹ́ ìmúpadàbọ̀ Zingo Labs tó ṣì ń lọ lọ́wọ́lọ́wọ́, tó dojúkọ àwọn fáìlì Àpò Owó Zecwallet Lite àti ìṣíkiri fọ́ọ̀mátì Àpò Owó. README rẹ̀ ń tọ́ àwọn tó fẹ́ gba owó padà sí àṣàyàn ìtajà **Zingolib** lọ́wọ́lọ́wọ́, nígbà tí wọ́n ṣì ń ṣe àtìlẹ́yìn ZeWIF tó péye sí i.
+[ZExCavator](https://github.com/zingolabs/zexcavator) jẹ́ iṣẹ́ ìgbàpadà Zingo Labs tó ṣì ń lọ lọ́wọ́, tí ó dojú kọ àwọn fáìlì Àpò Owó Zecwallet Lite àti ìṣípadà sí ọ̀nà ìkọ̀wé Àpò Owó mìíràn lọ́wọ́lọ́wọ́. README rẹ̀ ń tọ́ àwọn tó fẹ́ gba owó padà sí àṣàyàn ìjáde **Zingolib** lọ́wọ́lọ́wọ́, nígbà tí ìtìlẹ́yìn ZeWIF tó péye ṣì ń lọ lọ́wọ́.
 
-Ka a sí irinṣẹ́ fún àwọn ọ̀ràn tó ṣọ̀wọ́n tàbí tó ṣòro dípò ọ̀nà ìmúpadàbọ̀ àkọ́kọ́. Fún àwọn irúgbìn Zecwallet Lite lásán, àwọn fáìlì Àpò Owó, zcashd `wallet.dat`, àti àwọn spending key kọ̀ọ̀kan tí a ṣe àtìlẹ́yìn fún, kọ́kọ́ gbìyànjú Argos. Jẹ́rìí sí ohunkóhun tí o gba padà nípasẹ̀ ZExCavator nínú Àpò Owó tí a ṣì ń tọ́jú dáadáa kí o tó gbẹ́kẹ̀ lé e.
+Ka a sí irinṣẹ́ fún àwọn ọ̀ràn àrà ọ̀tọ̀ tó díjú dípò ọ̀nà ìgbàpadà àkọ́kọ́. Fún àwọn irúgbìn Zecwallet Lite déédéé, àwọn fáìlì Àpò Owó, zcashd `wallet.dat`, àti àwọn spending key aládàáṣe tí a ń ṣe àtìlẹ́yìn fún, kọ́kọ́ gbìyànjú Argos. Ṣàyẹ̀wò ohunkóhun tí a bá gbà padà nípasẹ̀ ZExCavator nínú Àpò Owó tí a ń tọ́jú kí o tó gbẹ́kẹ̀ lé e.
 
-## Ìmúpadàbọ̀ Ọ̀jọ̀gbọ́n nígbà tí o kò bá ní irúgbìn náà
+## Ìgbàpadà Ọ̀jọ̀gbọ́n nígbà tí o kò bá ní irúgbìn náà
 
-Tí irúgbìn tàbí kọ́kọ́rọ́ bá sọnù, ìmúpadàbọ̀ tí o gbàlejò fúnra rẹ kò lè bẹ̀rẹ̀. Àwọn kan tó wà ní ipò yẹn máa ń lo ilé-iṣẹ́ ìmúpadàbọ̀ ọ̀jọ̀gbọ́n fún àwọn ọ̀rọ̀ aṣínà tí wọ́n gbàgbé, ìkùnà ẹ̀rọ hardware, tàbí àwọn disiki tí kò ṣeé kà.
+Tí irúgbìn tàbí kọ́kọ́rọ́ bá sọnù, ìmúpadàbọ̀ tí o gbàlejò fúnra rẹ kò lè bẹ̀rẹ̀. Àwọn kan ní ipò yìí máa ń lo ilé-iṣẹ́ ìgbàpadà ọ̀jọ̀gbọ́n fún àwọn ọ̀rọ̀ aṣínà tí wọ́n gbàgbé, ìbàjẹ́ ẹ̀rọ, tàbí àwọn disiki tí kò ṣeé kà.
 
-Ọ̀nà yẹn yàtọ̀ sí mímú irúgbìn tí o ṣì ní padà. Má ṣe fún ẹnikẹ́ni ní irúgbìn tó ṣì ń ṣiṣẹ́ tí wọ́n bá sọ pé wọ́n máa “gbà á padà” fún ọ. Ẹ̀tàn irú iṣẹ́ yìí wọ́pọ̀.
+Ọ̀nà yẹn yàtọ̀ sí mímú irúgbìn tí o ṣì ní padà. Má ṣe fi irúgbìn tó ṣì ń ṣiṣẹ́ fún ẹnikẹ́ni tó bá sọ pé òun máa “gba” á padà fún ọ. Ẹ̀tàn irú iṣẹ́ yìí wọ́pọ̀.
 
-[Unciphered](https://unciphered.com) jẹ́ ọ̀kan lára àwọn ilé-iṣẹ́ tó ń ṣe iṣẹ́ yìí fúnra wọn, tí àwọn ibi bí Wired sì ti kọ̀wé nípa rẹ̀. Iṣẹ́ ìmúpadàbọ̀ Kírípítò gbogbogbò ni wọ́n ń ṣe, kì í ṣe irinṣẹ́ pàtó fún Zcash, wọ́n sì ń gba owó fún iṣẹ́ náà. ZecHub kò fọwọ́ sí ilé-iṣẹ́ ìmúpadàbọ̀ kankan. Tí o bá yan ọ̀nà yìí, jẹ́rìí sí ojúlé òṣìṣẹ́ fúnra rẹ, kí o sì máa rò pé ẹnikẹ́ni tó bá kọ́kọ́ fi DM ránṣẹ́ sí ọ jẹ́ jìbìtì.
+[Unciphered](https://unciphered.com) jẹ́ ọ̀kan lára àwọn ilé-iṣẹ́ tó ń ṣe iṣẹ́ yìí fúnra wọn, tí àwọn ibi bíi Wired sì ti ṣe àkọsílẹ̀ nípa rẹ̀. Ilé-iṣẹ́ náà ń ṣe iṣẹ́ ìgbàpadà krípítò gbogbogbòò, kì í ṣe irinṣẹ́ pàtó fún Zcash, wọ́n sì ń gba owó fún iṣẹ́ náà. ZecHub kò fọwọ́ sí ilé-iṣẹ́ ìgbàpadà kankan. Tí o bá yan ọ̀nà yìí, jẹ́rìí sí domain òṣìṣẹ́ náà fúnra rẹ, kí o sì gbà pé ẹnikẹ́ni tó kọ́kọ́ fi DM ránṣẹ́ sí ọ jẹ́ afòmọ́ra.
 
-Tí irúgbìn tàbí spending key tó ṣì ń ṣiṣẹ́ bá ṣì wà lọ́wọ́ rẹ, bẹ̀rẹ̀ pẹ̀lú ọ̀nà ìmúpadàbọ̀ tí o gbàlejò fúnra rẹ, bí Zkool tàbí Argos lórí ẹ̀rọ tirẹ dípò bẹ́ẹ̀.
+Tí o bá ṣì ní irúgbìn tàbí spending key tó ń ṣiṣẹ́, bẹ̀rẹ̀ pẹ̀lú ọ̀nà ìgbàpadà tí o gbàlejò fúnra rẹ bíi Zkool tàbí Argos lórí ẹ̀rọ tìrẹ dípò bẹ́ẹ̀.
 
 ## YWallet kò sí ní ìtọ́jú mọ́
 
-YWallet ni irinṣẹ́ ìmúpadàbọ̀ tí a dábàá lórí ojú-ewé yìí fún ìgbà pípẹ́, ọ̀pọ̀ ìtọ́sọ́nà àtijọ́ ṣì ń tọ́ka sí i.
+YWallet ni irinṣẹ́ ìgbàpadà tí a dábàá lórí ojú-ewé yìí fún ìgbà pípẹ́, ọ̀pọ̀ ìtọ́sọ́nà àtijọ́ sì ṣì ń tọ́ka sí i.
 
-Olùdàgbàsókè rẹ̀ ti sọ báyìí pé YWallet kò ṣe àtìlẹ́yìn fún Zcash mọ́ láti ìgbà ìmúdójúìwọ̀n Ironwood, ó sì ń tọ́ àwọn olùlò Zcash sí **Zkool**, èyí tó rọ́pò rẹ̀ tí a ṣì ń tọ́jú. Pa àwọn ohun èlò irúgbìn/kọ́kọ́rọ́ YWallet àtijọ́ mọ́, ṣùgbọ́n má ṣe bẹ̀rẹ̀ ìṣíkiri Zcash tuntun nínú YWallet.
+Olùdàgbàsókè rẹ̀ sọ ní báyìí pé YWallet kò ṣe àtìlẹ́yìn fún Zcash mọ́ láti ìgbà àtúnṣe Ironwood, ó sì ń tọ́ àwọn olùlò Zcash sí **Zkool**, tó jẹ́ arọ́pò tí wọ́n ń tọ́jú. Pa ohun èlò irúgbìn/kọ́kọ́rọ́ YWallet àtijọ́ mọ́, ṣùgbọ́n má ṣe bẹ̀rẹ̀ ìṣípadà Zcash tuntun nínú YWallet.
 
-Tí o bá ti ní àwọn ohun èlò ìmúpadàbọ̀ Zcash láti inú YWallet tẹ́lẹ̀, mú wọn padà sínú Zkool nípa lílo ọ̀nà irúgbìn/kọ́kọ́rọ́ tí a ṣe àtìlẹ́yìn fún lókè.
+Tí o bá ti ní ohun èlò ìgbàpadà Zcash láti ọ̀dọ̀ YWallet tẹ́lẹ̀, mú un padà sínú Zkool nípa lílo ọ̀nà irúgbìn/kọ́kọ́rọ́ tí a ṣe àtìlẹ́yìn fún lókè.
 
 ## Àwọn ojú-ewé tó jọ mọ́ ọn
 
-- [Àwọn Àpò Owó](/using-zcash/wallets) - àwọn Àpò Owó wo ni a ṣì ń tọ́jú àti ìmúrasílẹ̀ Ironwood wọn, títí kan Argos
-- [Ironwood](/zcash-tech/ironwood) - ohun tí ìmúdójúìwọ̀n náà yí padà àti ìdí tí owó fi ń ṣí
-- [Àwọn Ọ̀rọ̀ Ìfiránṣẹ́](/using-zcash/memos) - bí àwọn Ọ̀rọ̀ Ìfiránṣẹ́ tí a fi ìṣàmìpamọ́ ṣe ṣe ń ṣiṣẹ́
-- [Àwọn Kọ́kọ́rọ́ Wiwo](/zcash-tech/viewing-keys) - àǹfààní kíkà nìkan láìní agbára láti náwó
-- [Àwọn Nódù Lightwallet](/zcash-tech/lightwallet-nodes) - àwọn ojú-ọ̀nà gbangba ti lightwalletd lè lò Argos
-- [Argos ìtọ́sọ́nà olùlò](https://argos.sovright.com/guide.html) - ìrìn-àjò ìtọ́sọ́nà òṣìṣẹ́ láti ọ̀dọ̀ Sovright
-- [Naomi Brockwell lórí àwọn irinṣẹ́ ìmúpadàbọ̀](https://x.com/naomibrockwell/status/2079146521405333526) - ìtọ́sọ́nà Argos àti àkíyèsí lórí ìmúpadàbọ̀ ọ̀jọ̀gbọ́n
+- [Àwọn Àpò Owó](/using-zcash/wallets) - àwọn Àpò Owó wo ni a ṣì ń tọ́jú àti ìmúrasílẹ̀ wọn fún Ironwood, títí kan Argos
+- [Ironwood](/zcash-tech/ironwood) - ohun tí àtúnṣe náà yí padà àti ìdí tí àwọn owó fi ń ṣí lọ
+- [Ọ̀rọ̀ Ìfiránṣẹ́](/using-zcash/memos) - bí àwọn ọ̀rọ̀ ìfiránṣẹ́ tí a ṣe ìṣàmìpamọ́ ṣe ń ṣiṣẹ́
+- [Àwọn Kọ́kọ́rọ́ Wiwo](/zcash-tech/viewing-keys) - àyè kíkà nìkan láìsí agbára láti ná owó
+- [Àwọn Nódù Lightwallet](/zcash-tech/lightwallet-nodes) - àwọn ojú-ọ̀nà lightwalletd gbogbogbòò tí Argos lè lò
+- [Argos ìtọ́sọ́nà olùlò](https://argos.sovright.com/guide.html) - ìtọ́sọ́nà ìgbésẹ̀-ní-ìgbésẹ̀ òṣìṣẹ́ láti ọ̀dọ̀ Sovright
+- [Naomi Brockwell lórí àwọn irinṣẹ́ ìgbàpadà](https://x.com/naomibrockwell/status/2079146521405333526) - ìtọ́sọ́nà ìgbésẹ̀-ní-ìgbésẹ̀ Argos àti àlàyé nípa ìgbàpadà ọ̀jọ̀gbọ́n
+- [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) - tọpinpin Ìṣípò Owó ZEC kan nípasẹ̀ swap THORChain tàbí afárá blockchain Omni NEAR (ọ̀fẹ́, kò nílò kọ́kọ́rọ́, kíkà nìkan)
+- [Zcash Refund Helper](https://cryppit.github.io/zec-refund-helper/) - àwọn ìgbésẹ̀ agbapadà ti afárá blockchain Omni NEAR fún ìfowópamọ́ ZEC tí wọn kò fi kún àkọọ́lẹ̀ (ọ̀fẹ́, kò nílò kọ́kọ́rọ́, kíkà nìkan)

@@ -4,23 +4,23 @@
 
 # Zallet
 
-ZalletはRustで書かれたフルノードZcashウォレットです。以前は`zcashd`に組み込まれていたウォレットの後継です。`zcashd`が2026年7月18日、高さ3417100のブロックでサポート終了に伴い停止した後、コンセンサスとウォレットの役割は分離されました。チェーンを検証するのは**Zebra**または**Zakura**で、鍵を保持し、ノートをスキャンし、ウォレットJSON-RPCを提供するのは**Zallet**です。
+ZalletはRustで書かれたフルノード（full node）Zcashウォレットです。以前`zcashd`に組み込まれていたウォレットの後継です。`zcashd`が2026年7月18日、高さ3417100のブロックでサポート終了に伴い停止した後、コンセンサスとウォレットの役割は分離されました。チェーンを検証するのは**Zebra**または**Zakura**で、**Zallet**は鍵を保持し、ノートをスキャンして、ウォレットのJSON-RPCを提供します。
 
-Zalletは現在**ベータ**版です。十分なレビューは完了していません。破壊的変更により、ウォレットを削除して作り直す必要が生じる場合があります。[The Zallet Book](https://zcash.github.io/zallet/)のセキュリティに関する警告を読まずに、多額のZECを預ける本番環境のカストディとして扱わないでください。
+Zalletは現在**ベータ**版です。十分なレビューは完了していません。破壊的変更により、ウォレットを削除して作り直す必要が生じる場合があります。[The Zallet Book](https://zcash.github.io/zallet/)のセキュリティ警告を読まずに、多額のZECを預ける本番用カストディとして扱わないでください。
 
 ---
 
-## 要約
+## 概要
 
 - Zalletは**フルノードRPCウォレット**であり、モバイルライトウォレットでもコンセンサスノードでもありません。
 - `zcashd`のウォレット部分を置き換えます。ノード部分は[Zebra](/zcash-tech/zebra-full-node)または[Zakura](/zcash-tech/zakura-node)です。
-- **Rust**で書かれ、MIT / Apache-2.0のデュアルライセンスで、[zcash/zallet](https://github.com/zcash/zallet)で保守されています。
+- **Rust**で書かれており、MIT / Apache-2.0のデュアルライセンスで、[zcash/zallet](https://github.com/zcash/zallet)で保守されています。
 - 最新の公開リリース：**v0.1.0-beta.4**（2026年11月2日）。[NU7](NU7.md)に準拠し、`zebrad` **7.0.0以降**が必要です。
-- チェーンデータは1つのバックエンド、**zebra**から読み込みます。`zebrad`の状態ディレクトリに対する`ReadStateService`と、ZebraのJSON-RPCを使用します。Zainoバックエンドはv0.1.0-beta.4で削除されました。
-- **zcashd互換のJSON-RPC**の一部を提供します。一部のメソッドは変更され、一部は意図的に省略されています。
-- 鍵のマテリアルは常に**age**で暗号化されます。トランザクション履歴、アドレス、ビューイングキーは`wallet.db`に暗号化されずに保存されます。
-- 署名済みアーカイブ1つに2つのバイナリが含まれます：`zallet`（ランチャー）と`zallet-zebra`です。ウォレットの同期に使えるのは**Linuxのみ**です。macOSとWindowsではチェーンバックエンドはまだ動作しません。
-- `zallet backup`（beta.4で追加）を使うと、実行中または停止中のウォレットの一貫性のあるスナップショットを作成できます。
+- チェーンデータは、唯一のバックエンドである**zebra**を通じて読み込みます。`zebrad`の状態ディレクトリに対する`ReadStateService`を同じホスト上で実行し、さらにZebraのJSON-RPCを利用します。Zainoバックエンドはv0.1.0-beta.4で削除されました。
+- **zcashd互換のJSON-RPC**サブセットを提供します。一部のメソッドは変更され、一部は意図的に省略されています。
+- 鍵素材は常に**age**で暗号化されます。トランザクション履歴、アドレス、ビューイングキーは`wallet.db`に平文で保存されます。
+- 署名済みアーカイブ1つに2つのバイナリが含まれます。`zallet`（ランチャー）と`zallet-zebra`です。ウォレットの同期に対応するのは**Linuxのみ**です。macOSやWindowsでは、チェーンバックエンドはまだ動作しません。
+- `zallet backup`（beta.4で追加）を使うと、稼働中または停止中のウォレットの一貫性のあるスナップショットを作成できます。
 - 公式ドキュメント：[The Zallet Book](https://zcash.github.io/zallet/)。
 
 ---
@@ -29,43 +29,43 @@ Zalletは現在**ベータ**版です。十分なレビューは完了してい�
 
 `zcashd`は、Bitcoin Core由来のコンセンサスノードとウォレットを1つのプロセスにまとめていました。この設計は廃止されました。
 
-| 役割 | 以前の構成 | 現在の構成 |
+| 役割 | 旧構成 | 現在の構成 |
 |------|-----------|---------------|
-| コンセンサス / P2P | `zcashd` | Zebra（`zebrad`）またはZakura |
-| ウォレット / 鍵 / 残高 | `zcashd` `wallet.dat` | **Zallet**（`wallet.db`） |
+| コンセンサス / P2P | `zcashd` | Zebra (`zebrad`) または Zakura |
+| ウォレット / 鍵 / 残高 | `zcashd` `wallet.dat` | **Zallet** (`wallet.db`) |
 | ライトクライアント用インデクサー | `lightwalletd` | Zainoまたは`lightwalletd` |
 
-ウォレットをノードから分離することで、次のことが可能になります。
+ウォレットをノードから分離すると、次のことが可能になります。
 
-- 鍵を移さずにノードソフトウェアを切り替えられます（ZebraとZakura）。
-- ウォレットのスキャンと支出権限を、個別に制限できるプロセスに置けます。
-- RPCの仕様を`zcashd`の制約に固定せず、ZIP 32アカウント、統合アドレス、PCZTへと発展させられます。
+- 鍵を移動せずにノードソフトウェアを切り替えられます（ZebraとZakura）。
+- ウォレットのスキャンと支出権限を、個別にロックダウンできるプロセスに置けます。
+- RPCの仕様を`zcashd`の癖に固定せず、ZIP 32アカウント、ユニファイドアドレス、PCZTへと発展させられます。
 
-Zalletは、以前`zcashd`をホットウォレット、取引所のバックエンド、フォーセット、またはマイニング報酬の支払い用ウォレットとして運用していた事業者向けのウォレットです。
+Zalletは、これまで`zcashd`をホットウォレット、取引所のバックエンド、フォーセット、またはマイニング報酬用ウォレットとして運用していた事業者向けのウォレットです。
 
 ---
 
-## 状況
+## ステータス
 
-Zalletは**ベータ**版です。[Zcash Community Forumのウォレットトラッカー](https://forum.zcashcommunity.com/t/ironwood-is-here-updated-wallets-libraries-aug-20/56557)では、Zallet v0.1.0-beta.2（2026年7月28日）がIronwood対応として掲載されています。そのトラッカーにもZallet Bookにも、NU7についての記載はありません。
+Zalletは**ベータ**版です。Zallet v0.1.0-beta.2（2026年7月28日）は、[Zcash Community Forumのウォレットトラッカー](https://forum.zcashcommunity.com/t/ironwood-is-here-updated-wallets-libraries-aug-20/56557)でIronwood対応として掲載されています。このトラッカーにもZallet Bookにも、NU7についての記載はありません。
 
-実際には、次のことを意味します。
+実際には、次のような意味があります。
 
-- どのベータ版でも破壊的変更が入る可能性があります。データディレクトリを削除して、最初からやり直さなければならない場合があります。
-- `zcashd`ウォレットRPCのすべてが移植されているわけではありません。
-- 移植済みメソッドの一部は、`zcashd`と動作が異なります。連携する場合は[altered-semantics page](https://zcash.github.io/zallet/zcashd/json_rpc.html)を確認してください。
-- クレートは開発中で、十分なレビューは完了していません。
-- Zalletは**Rustライブラリではありません**。ライブラリとして依存する場合の保証はありません。
+- どのベータ版でも破壊的変更が入る可能性があります。データディレクトリを削除して、最初からやり直す必要が生じることがあります。
+- `zcashd`ウォレットのRPCは、すべてが移植されているわけではありません。
+- 移植済みのメソッドでも、`zcashd`とは挙動が異なる場合があります。連携機能を作る場合は、[altered-semantics page](https://zcash.github.io/zallet/zcashd/json_rpc.html)を確認してください。
+- クレートは開発中であり、十分なレビューは完了していません。
+- Zalletは**Rustライブラリではありません**。ライブラリとして依存しても、何の保証もありません。
 
 フィードバックは[GitHub issues](https://github.com/zcash/zallet/issues/new)または[Zcash R&D Discord](https://discord.gg/xpzPR53xtU)の`#wallet-dev`チャンネルにお寄せください。
 
-想定されるRPC機能がそろった後、安定版へ移行する予定です。その段階では、呼び出し側は文書化された動作上の差異を含め、Zalletのメソッドへ移行することが求められます。
+想定するRPCの仕様が整った後、安定版へ移行する予定です。その際、呼び出し側には、文書化された挙動の違いを含め、Zalletのメソッドへの移行が求められます。
 
 ---
 
 ## アーキテクチャ
 
-ZalletはCargoワークスペースに分かれており、各チェーンバックエンドがそれぞれの依存関係グラフを管理できます。v0.1.0-beta.4以降、同梱されるのはzebraバックエンドのみです。
+ZalletはCargoワークスペースに分かれており、各チェーンバックエンドが独自の依存関係グラフを管理できます。v0.1.0-beta.4以降、同梱されるのはzebraバックエンドのみです。
 
 ```
 zallet            launcher: reads `backend` in zallet.toml (default "zebra")
@@ -74,9 +74,9 @@ zallet-core       shared wallet: CLI, config, JSON-RPC, SQLite DB, sync
 zallet-zebra      zebra-state backend (ReadStateService + Zebra JSON-RPC)
 ```
 
-両方のバイナリは同じ`wallet.db`を開きます。v0.1.0-beta.3までは`zallet-zaino`バックエンドもありました。`zallet.toml`が`backend = "zaino"`の場合は、`backend = "zebra"`に変更してください。ウォレットデータベースの移行は不要で、データディレクトリ内の古い`zaino`フォルダーは削除できます。
+どちらのバイナリも同じ`wallet.db`を開きます。v0.1.0-beta.3までは`zallet-zaino`バックエンドもありました。`zallet.toml`に`backend = "zaino"`と記載されている場合は、`backend = "zebra"`に変更してください。ウォレットデータベースの移行は不要です。データディレクトリにある古い`zaino`フォルダーは削除できます。
 
-zebraバックエンドは`zebrad`の状態データベースを直接読み込むため、`indexer`機能付きでビルドされた`zebrad`と、その状態ディレクトリが**同じホスト上**に必要です。あるコンテナ内のZalletがネットワーク越しに別のコンテナ内の`zebrad`と通信する構成は、ネットワーク専用バックエンドが追加されるまでサポートされません（[zallet#900](https://github.com/zcash/zallet/pull/900)）。
+zebraバックエンドは`zebrad`の状態データベースを直接読み込むため、`indexer`機能を有効にしてビルドした`zebrad`と、その状態ディレクトリが**同じホスト上**に必要です。あるコンテナ内のZalletがネットワーク経由で別のコンテナ内の`zebrad`と通信する構成は、ネットワーク専用バックエンドが実装されるまでサポートされません（[zallet#900](https://github.com/zcash/zallet/pull/900)）。
 
 一般的なデプロイ構成：
 
@@ -90,58 +90,58 @@ Zallet  (zallet-zebra)
 Your application, exchange, faucet, or operator scripts
 ```
 
-Zalletは**フルノードウォレット**であり、ローカルで検証を行うノードを必要とします。ライトクライアントではありません。ライトウォレットとコンパクトブロックサーバーについては、[Zaino](/zcash-tech/zaino)と[Lightwallet Nodes](/zcash-tech/lightwallet-nodes)を参照してください。
+Zalletは**フルノードウォレット**であり、ローカルの検証ノードを必要とします。ライトクライアントではありません。ライトウォレットとコンパクトブロックサーバーについては、[Zaino](/zcash-tech/zaino)と[Lightwallet Nodes](/zcash-tech/lightwallet-nodes)を参照してください。
 
-Zcash Foundationの[Z3](https://github.com/ZcashFoundation/z3) Compose構成では、ZebraとZalletを一緒に実行し、外部ライトクライアント向けのZainoを単独で追加することもできます。固定されたイメージはNU7およびZallet beta.4より前のものです。使用前に[Z3 Stack](Z3_Stack.md)を確認してください。
+Zcash Foundationの[Z3](https://github.com/ZcashFoundation/z3) composeスタックは、ZebraとZalletを一緒に実行し、外部ライトクライアント向けにZainoを単独で追加することもできます。固定されたイメージはNU7およびZallet beta.4より前のものです。利用する前に[Z3 Stack](Z3_Stack.md)を確認してください。
 
 ---
 
 ## アカウント、アドレス、鍵
 
-Zalletは、`zcashd`の暗黙の単一アカウントではなく、ZIP 32アカウントを中心に構成されています。
+Zalletは、`zcashd`の単一の暗黙的アカウントではなく、ZIP 32アカウントを中心に設計されています。
 
-- ウォレットには**複数のBIP 39ニーモニック**を保持できます。それぞれ独立した支出ルートであり、**シードフィンガープリント**（`zip32seedfp1…`）で識別されます。
-- **アカウント**は、ZIP 32アカウントインデックスを使ってシードから導出されます。1つのZalletインスタンス内では、ローカルの**UUID**も持ちます。アカウントのポータブルな識別子は`(seedfp, account index)`です。
-- アドレスは**ZIP 316統合アドレス**で、`z_getaddressforaccount`を使って生成されます。1つのアカウントに複数の多様化アドレスを持たせることができ、シールドされた受信先はオンチェーンで互いに関連付けられません。
-- インポートした支出鍵（`z_importkey`）と監視専用アドレス（`z_importaddress`）は、ニーモニックに紐付かないUUIDアカウントになります。
-- ビューイングキーはエクスポートおよびインポートできます（`z_exportviewingkey`、`z_importviewingkey`）。統合フルビューイングキーとインカミングビューイングキーにも対応しています。
+- ウォレットには、**複数のBIP 39ニーモニック**を保持できます。それぞれのニーモニックは独立した支出ルートで、**シードフィンガープリント**（`zip32seedfp1…`）によって識別されます。
+- **アカウント**は、シードからZIP 32のアカウントインデックスを使って導出されます。1つのZalletインスタンス内では、ローカルの**UUID**も割り当てられます。アカウントのポータブルな識別子は`(seedfp, account index)`です。
+- アドレスは`z_getaddressforaccount`を使って生成する**ZIP 316ユニファイドアドレス**です。1つのアカウントに多数の多様化アドレスを持たせられます。シールドされた受信者はオンチェーンでリンクできません。
+- インポートした支出鍵（`z_importkey`）と監視専用アドレス（`z_importaddress`）は、ニーモニックに関連付けられないUUIDアカウントになります。
+- ビューイングキーはエクスポートとインポートが可能です（`z_exportviewingkey`、`z_importviewingkey`）。ユニファイドフルビューイングキーとインカミングビューイングキーも扱えます。
 
-`getnewaddress`は実装されていません。`z_getnewaccount`と`z_getaddressforaccount`を使ってください。
+`getnewaddress`は実装されていません。`z_getnewaccount`と`z_getaddressforaccount`を使用してください。
 
-`keystore.require_backup`が有効な場合（`zcashd`の`walletrequirebackup`を移行した設定です）、Zalletはバックアップの確認が済んでいないニーモニックから、新たな支出権限を導出しません。
+`keystore.require_backup`が有効な場合（`zcashd`の`walletrequirebackup`を移行した設定です）、バックアップの確認が済んでいないニーモニックから新しい支出権限を導出することをZalletが拒否します。
 
 ---
 
 ## 暗号化とバックアップ
 
-鍵のマテリアルは**常に**暗号化されます。暗号化しないモードはなく、`encryptwallet` RPCもありません。`zcashd`メソッドは完全にサポートされたことがありません。
+鍵素材は**常に**暗号化されます。暗号化しないモードはなく、`encryptwallet` RPCもありません。この`zcashd`メソッドは完全にはサポートされていませんでした。
 
-- セットアップ時にage IDが作成されます。デフォルトのパスは`{datadir}/encryption-identity.txt`です。
+- セットアップ時にageアイデンティティが作成されます。デフォルトのパスは`{datadir}/encryption-identity.txt`です。
 - ニーモニックとインポートした支出鍵は、`wallet.db`にage暗号文として保存されます。
-- データベースのその他の部分は暗号化されません。ファイルを入手した人は、履歴、アドレス、ビューイングキーを読み取れます。
-- IDはパスフレーズで保護できます（`generate-encryption-identity -p`）。`walletpassphrase` RPCでロック解除し、`walletlock`でロックします。
-- IDファイルまたはそのパスフレーズを失うと、支出鍵を復元できません。ID、すべてのニーモニック、および保管する`wallet.db`のコピー（別途暗号化したもの）をバックアップしてください。
+- データベースのその他の部分は**暗号化されません**。ファイルを入手した人は履歴、アドレス、ビューイングキーを読み取れます。
+- アイデンティティはパスフレーズで保護できます（`generate-encryption-identity -p`）。`walletpassphrase` RPCでロックを解除し、`walletlock`でロックします。
+- アイデンティティファイルまたはそのパスフレーズを失うと、支出鍵を復元できません。アイデンティティとすべてのニーモニックをバックアップしてください。また、保管している`wallet.db`のコピーも別途暗号化してバックアップしてください。
 
-Zalletの実行中に`wallet.db`を手作業でコピーするのは安全なバックアップ方法ではありません。SQLiteのデータが破損する可能性があります。v0.1.0-beta.4以降は、[`backup`コマンド](https://github.com/zcash/zallet/blob/main/book/src/cli/backup.md)を使ってください。
+Zalletの稼働中に`wallet.db`を手作業でコピーしても、安全なバックアップにはなりません。SQLiteのデータが破損する可能性があります。v0.1.0-beta.4以降は[`backup`コマンド](https://github.com/zcash/zallet/blob/main/book/src/cli/backup.md)を使用してください。
 
 ```bash
 zallet -d /path/to/zallet/datadir backup /path/to/backups/
 ```
 
-このコマンドは、実行中または停止中のウォレットから、トランザクション整合性があり、整合性検査済みのスナップショットを書き出します。ディレクトリを指定すると、ファイル名は`zallet-wallet-backup-<UTC time>.db`になり、既存のファイルを上書きしません。ウォレットへの書き込みが絶えず行われ（初回同期中など）、コピーが再試行され続ける場合は、10分後にエラーを出して終了します。その場合は、後でもう一度試すか、先にウォレットを停止してください。バックアップにはage IDファイルは含まれません。IDファイルは1度バックアップし、データベースのバックアップとは別に保管してください。両方を持つ人は鍵を復号できます。
+このコマンドは、稼働中または停止中のウォレットについて、トランザクション整合性があり、整合性検査済みのスナップショットを作成します。ディレクトリを指定すると、ファイル名は`zallet-wallet-backup-<UTC time>.db`になります。既存のファイルを上書きすることはありません。初回同期中など、ウォレットへの書き込みが続いてコピーが何度も再開される場合は、10分後にエラーを明示して終了します。その場合は後で再試行するか、先にウォレットを停止してください。バックアップにageアイデンティティファイルは含まれません。これも一度バックアップし、データベースのバックアップとは分けて保管してください。両方を持つ人は鍵を復号できます。
 
 ---
 
 ## JSON-RPC
 
-Zalletは、HTTPとBasic認証を使って`zcashd`ウォレットRPCの一部を実装しています。バインド先はループバックにしてください。リモートで使う場合は暗号化トンネルを経由してください。`rpc.allow_insecure_remote_bind`は存在し、安全ではありません。
+Zalletは、`zcashd`ウォレットRPCのサブセットをBasic認証付きHTTPで実装しています。ループバックにバインドしてください。リモートから使う場合は暗号化トンネルを経由してください。`rpc.allow_insecure_remote_bind`も存在しますが、安全ではありません。
 
 `zcashd`との主な違い：
 
-- `getwalletinfo`の残高フィールドは空です。`z_getbalances`、`z_getbalanceforaccount`、`z_gettotalbalance`を使ってください。
-- 手数料は**ZIP 317**に従います。`settxfee`はありません。
-- 支出の構築は**PCZT**（部分作成済みZcashトランザクション、ZIP 374）へ移行中です。PCZT RPCはベータ版で追加されました。
-- ウォレットの同期中または再編成からの復旧中は、グローバルな**同期ロック**により、残高と支出のRPCがブロックされます（`ClientInInitialDownload` / `ForbiddenBySafeMode`）。
+- `getwalletinfo`の残高フィールドは空です。`z_getbalances`、`z_getbalanceforaccount`、`z_gettotalbalance`を使用してください。
+- 手数料は**ZIP 317**に準拠します。`settxfee`はありません。
+- 支出の構築は**PCZT**（部分作成済みZcashトランザクション、ZIP 374）へ移行中です。PCZT RPCはベータ版の間に追加されました。
+- グローバルな**同期ロック**により、ウォレットが同期中または再編成から復旧中は、残高と支出に関するRPCがブロックされます（`ClientInInitialDownload` / `ForbiddenBySafeMode`）。
 
 意図的に省略されたメソッドには、`createrawtransaction`、`fundrawtransaction`、`getnewaddress`、`getrawchangeaddress`、`keypoolrefill`、`importwallet`、`encryptwallet`があります。代替手段は[Zallet Book](https://zcash.github.io/zallet/zcashd/json_rpc.html)に記載されています。
 
@@ -149,21 +149,21 @@ Zalletは、HTTPとBasic認証を使って`zcashd`ウォレットRPCの一部を
 
 ## 要件と既知の問題
 
-[ZebraのZallet](https://zebra.zfnd.org/user/zallet.html)に関するブックページより：
+[ZebraのZallet](https://zebra.zfnd.org/user/zallet.html)に関する書籍ページより：
 
-- **バージョンを一致させてください。** Zallet 0.1.0-beta.3はデータベース形式28を読み込みます。この形式はZebra 6.xが書き込みます。Zebra 7.0.0は形式29を書き込むため、beta.3の`zebra`バックエンドはその状態を読み込めません（Zebraのアップグレードガイドによると、`zaino`バックエンドには影響しません）。NU7にはZebra 7.0.0以降が必要です。いずれかをアップグレードする前に、Zalletのリリースノートで対応するZebraのバージョンを確認してください。
-- **同じマシンを使ってください。** Zalletはzebradのキャッシュディレクトリを直接読み込むため、zebradと同じマシンで実行する必要があります。リモートバックエンドは提案段階です（[zcash/wallet issue 899](https://github.com/zcash/wallet/issues/899)）。
-- **インデクサーをビルドしてください。** zebradは`indexer`機能付きでビルドする必要があります。リリースバイナリと公開済みのDockerイメージには、この機能が含まれません。この機能がないとZalletは起動しますが、空の支出トランザクションインデックスを読み込みます。
-- **インデクサーを非公開にしてください。** インデクサーのgRPCサービスには認証がありません。ループバックにバインドしてください（ブックではJSON-RPCを127.0.0.1:8232、インデクサーを127.0.0.1:8230に設定しています）。
-- **バックエンド。** ブックによると、beta.3の次のリリースから、ZalletのチェーンバックエンドはZebraのみです。以下に記載するZainoバックエンドが適用されるのはbeta.3以前です。
+- **バージョンを合わせてください。** Zallet 0.1.0-beta.3は、Zebra 6.xが書き込むデータベース形式28を読み込みます。Zebra 7.0.0は形式29を書き込むため、beta.3の`zebra`バックエンドはその状態を読み込めません（Zebraのアップグレードガイドによると、`zaino`バックエンドには影響しません）。NU7にはZebra 7.0.0以降が必要です。どちらかをアップグレードする前に、Zalletのリリースノートで対応するZebraのバージョンを確認してください。
+- **同じマシンで実行してください。** Zalletはzebradのキャッシュディレクトリを直接読み込むため、zebradと同じマシンで実行する必要があります。リモートバックエンドはまだ提案段階です（[zcash/wallet issue 899](https://github.com/zcash/wallet/issues/899)）。
+- **インデクサーのビルド。** zebradは`indexer`機能を有効にしてビルドする必要があります。リリースバイナリと公開済みのDockerイメージには、この機能が含まれていません。有効でない場合、Zalletは起動しますが、空の支出トランザクションインデックスを読み込みます。
+- **インデクサーを非公開にしてください。** インデクサーのgRPCサービスには認証がありません。ループバックにバインドしてください（書籍では127.0.0.1:8230を使い、JSON-RPCは127.0.0.1:8232で動作します）。
+- **バックエンド。** beta.3の次のリリースからは、ZalletのチェーンバックエンドはZebraのみになると書籍に記載されています。以下で説明するZainoバックエンドが対象とするのはbeta.3以前です。
 
 ---
 
 ## はじめに
 
-Debianパッケージ、Docker、リリースバイナリなどの公式インストール方法は、[installation guide](https://zcash.github.io/zallet/guide/installation/index.html)に記載されています。リリースアーカイブの名前は`zallet-v<version>-linux-<amd64|arm64>.tar.gz`で、`zallet`と`zallet-zebra`が含まれます。Dockerイメージは`zodlinc/zallet`として公開されています。
+公式のインストール方法（Debianパッケージ、Docker、リリースバイナリ）は[installation guide](https://zcash.github.io/zallet/guide/installation/index.html)に記載されています。リリースアーカイブの名前は`zallet-v<version>-linux-<amd64|arm64>.tar.gz`で、`zallet`と`zallet-zebra`が含まれます。Dockerイメージは`zodlinc/zallet`として公開されています。
 
-新しいウォレットを作成する最小限の手順：
+新しいウォレットを作る最小限の手順：
 
 ```bash
 # data directory; default is $HOME/.zallet
@@ -177,15 +177,15 @@ zallet -d /path/to/zallet/datadir confirm-backup
 zallet -d /path/to/zallet/datadir start
 ```
 
-`[indexer]`で`validator_address`を指定し、ローカルの`zebrad` JSON-RPCエンドポイントに接続してください。これは必須で、localhostはデフォルト値ではありません。zebraバックエンドにはさらに`[indexer.read_state_service]`と、`indexer`機能付きでビルドされ状態ディレクトリが同じホスト上にある`zebrad` 7.0.0以降が必要です。これによりZalletはチェーン状態を直接読み込めます。`indexer.db_path`で設定できるのは削除済みのZainoバックエンドのみです。現在は警告とともに無視されます。
+`validator_address`を指定して、`[indexer]`をローカルの`zebrad` JSON-RPCエンドポイントに接続してください。この指定は必須で、localhostはデフォルトになりません。zebraバックエンドには`[indexer.read_state_service]`と、`indexer`機能を有効にしてビルドした`zebrad` 7.0.0以降も必要です。その状態ディレクトリを同じホスト上に置くことで、Zalletがチェーンの状態を直接読み込めます。`indexer.db_path`で設定されるのは、削除済みのZainoバックエンドのみです。現在は警告が表示され、設定は無視されます。
 
-再現可能なイメージは、Docker 25以降、containerdのイメージストア、GNU Makeを使い、[StageX](https://codeberg.org/stagex/stagex/)でビルドできます。
+再現可能なイメージは[StageX](https://codeberg.org/stagex/stagex/)でビルドできます（Docker 25以降、containerdイメージストア、GNU Makeが必要です）。
 
 ---
 
 ## zcashdからの移行
 
-残高を確認し、復元テストが完了するまで、古い`zcashd`のデータディレクトリを保持してください。
+残高を確認し、復元テストを終えるまで、古い`zcashd`データディレクトリを保持してください。
 
 ```bash
 zallet init-wallet-encryption
@@ -194,46 +194,46 @@ zallet migrate-zcash-conf --zcashd-datadir /path/to/zcashd/datadir \
 zallet migrate-zcashd-wallet --zcashd-datadir /path/to/zcashd/datadir
 ```
 
-`migrate-zcashd-wallet`を使えるのは、`zcashd-import`機能付きのビルドのみです。`wallet.dat`を読み込むには、`zcashd`が使用していたBerkeley DB 6.2の`db_dump`が必要です。
+`migrate-zcashd-wallet`は`zcashd-import`機能を有効にしたビルドにのみ含まれます。`wallet.dat`を読み込むには、`zcashd`が使用していた**Berkeley DB 6.2**の`db_dump`が必要です。
 
-運用者向けの手順：[Migration Guide: zcashdからZebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet)への移行。
+運用者向けの手順：[Migration Guide: zcashdからZebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet)へ。
 
 ---
 
 ## Zalletと他のソフトウェアの関係
 
-| | Zallet | zecd | ZODL（Zashi） / Zingo / Zkool | Zebra / Zakura | Zaino |
+| | Zallet | zecd | ZODL (Zashi) / Zingo / Zkool | Zebra / Zakura | Zaino |
 |--|--------|------|------------------------------|----------------|-------|
 | 概要 | フルノードRPCウォレット | シールド優先のウォレットサーバー | エンドユーザー向けウォレット | コンセンサスノード | インデクサー / lightwalletdの代替 |
-| 置き換えるもの | `zcashd`のウォレット | そのまま置き換えられる`zcashd`クローンではない | モバイル / デスクトップアプリ | `zcashd`ノード | `lightwalletd` |
-| ローカルノードの要否 | はい | はい（デフォルトではZebra） | いいえ（ライトクライアント） | それ自体がノードです | はい |
-| zcashd RPCとの互換性 | 互換性を重視した移行先 | 選択された一部のみ | 該当なし | 部分対応 / Zakura互換モード | 異なるAPI |
-| 鍵の管理方式 | 運用者が`wallet.db`で鍵を保持 | シードから復元可能なサーバー | ユーザー端末上の鍵 | ウォレットなし | 鍵なし |
+| 置き換えるもの | `zcashd`ウォレット | `zcashd`のそのまま置き換えられるクローンではない | モバイル / デスクトップアプリ | `zcashd`ノード | `lightwalletd` |
+| ローカルノードが必要か | はい | はい（デフォルトはZebra） | いいえ（ライトクライアント） | ノードそのものです | はい |
+| zcashd RPC互換性 | 互換性を想定した経路として設計 | 限られた選択的なサブセットのみ | 該当なし | 部分的 / Zakura互換モード | 異なるAPI |
+| カストディモデル | 運用者が`wallet.db`で鍵を保持 | シードから復元可能なサーバー | ユーザーデバイス上の鍵 | ウォレットなし | 鍵なし |
 
-Zalletと**zecd**はどちらもZebraの前段に配置できます。`wallet.dat`からの移行手段と`z_*`ウォレットの機能が必要な場合はZalletを選んでください。明確に`zcashd`クローンではないシールド優先のサーバーを使いたい場合はzecdを選んでください。
+Zalletと**zecd**はどちらもZebraの前段に配置できます。Zalletからの移行経路と`z_*`ウォレットのAPIが必要なら、`wallet.dat`を選んでください。シールド優先のサーバーを使いたく、`zcashd`のクローンではないことを明確にしたいなら、zecdを選んでください。
 
-同じ名前を再利用した別の一般消費者向け製品が[zallet.io](https://www.zallet.io/)にあります。そのアプリはこのプロジェクトとは別のものです。
+同じ名前を使った別の一般消費者向け製品が[zallet.io](https://www.zallet.io/)にあります。このアプリは本プロジェクトとは別のものです。
 
 ---
 
 ## 関連ページ
 
-- [Full Nodes](/zcash-tech/full-nodes) — Zebra、Zakura、廃止された`zcashd`ノード
-- [Zebra Full Node](/zcash-tech/zebra-full-node) — Zalletのデフォルトバックエンドが読み込むノード
+- [Full Nodes](/zcash-tech/full-nodes) — Zebra、Zakura、および廃止された`zcashd`ノード
+- [Zebra Full Node](/zcash-tech/zebra-full-node) — ノードZalletがデフォルトで読み込むバックエンド
 - [Zakura Node](/zcash-tech/zakura-node) — 代替の検証ノード
-- [Zaino](/zcash-tech/zaino) — インデクサーとライトクライアント用サーバー（beta.4以降、Zalletバックエンドではありません）
-- [Z3 Stack](Z3_Stack.md) — Zebra + ZalletのCompose構成
-- [zecd](/zcash-tech/zecd) — librustzcash上の別のウォレットサーバー設計
-- [Zcash Wallet Syncing](/zcash-tech/zcash-wallet-syncing) — シールドされたウォレットがチェーンをスキャンする仕組み
+- [Zaino](/zcash-tech/zaino) — インデクサーとライトクライアントサーバー（beta.4以降、Zalletバックエンドではありません）
+- [Z3 Stack](Z3_Stack.md) — ZebraとZalletのcomposeスタック
+- [zecd](/zcash-tech/zecd) — librustzcash上に構築された、別のウォレットサーバー設計
+- [Zcash Wallet Syncing](/zcash-tech/zcash-wallet-syncing) — シールドされたウォレットがチェーンをスキャンする方法
 - [Viewing Keys](/zcash-tech/viewing-keys)
 
 ## リソース
 
 - [The Zallet Book](https://zcash.github.io/zallet/)
-- [GitHub上のzcash/zallet](https://github.com/zcash/zallet)
-- [Releases](https://github.com/zcash/zallet/releases) · [v0.1.0-beta.4 changelog](https://github.com/zcash/zallet/blob/v0.1.0-beta.4/CHANGELOG.md)
-- [JSON-RPC altered semantics](https://zcash.github.io/zallet/zcashd/json_rpc.html)
-- [ZecHub migration guide](/guides/migration-guide-zcashd-to-zebrad-zallet)
-- [ZecHub Raspberry Pi guide（Zebra + Zallet）](/guides/raspberry-pi-4-full-node)
-- [Z3（Zebra + Zallet Compose構成）](https://github.com/ZcashFoundation/z3)
+- [zcash/zallet on GitHub](https://github.com/zcash/zallet)
+- [リリース](https://github.com/zcash/zallet/releases) · [v0.1.0-beta.4の変更履歴](https://github.com/zcash/zallet/blob/v0.1.0-beta.4/CHANGELOG.md)
+- [JSON-RPCの挙動変更](https://zcash.github.io/zallet/zcashd/json_rpc.html)
+- [ZecHub移行ガイド](/guides/migration-guide-zcashd-to-zebrad-zallet)
+- [ZecHub Raspberry Piガイド（Zebra + Zallet）](/guides/raspberry-pi-4-full-node)
+- [Z3（Zebra + Zallet composeスタック）](https://github.com/ZcashFoundation/z3)
 - [Zcash R&D Discord](https://discord.gg/xpzPR53xtU) — `#wallet-dev`

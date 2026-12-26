@@ -18,11 +18,13 @@ ZecHubのバウンティプログラム（bounty program）は、この作業に
 
 - [Zebra ブック](https://zebra.zfnd.org)
 
+- [Zakura](https://github.com/zakura-core/zakura)
+
 - [Akash Network ドキュメント](https://akash.network/docs/)
 
 - [Akash NetworkでのZebradの設定](https://zechub.wiki/guides/akash-network-zebra#content)
 
-- [Zcash 支払い（Payment）リクエストの解説（動画）](https://www.youtube.com/watch?v=l5auYQIzYsQ)
+- [Zcash Paymentリクエストの解説（動画）](https://www.youtube.com/watch?v=l5auYQIzYsQ)
 
 - [ZIP-321仕様](https://zips.z.cash/zip-0321)
 

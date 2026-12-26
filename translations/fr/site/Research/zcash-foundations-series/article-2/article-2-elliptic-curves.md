@@ -6,10 +6,10 @@
 ### Une rue à sens unique construite à partir des points d’une courbe
 
 > **Série :** *Zcash à partir des premiers principes* . **Article 2 . Courbes elliptiques**
-> **Public :** débutants. Nous supposons seulement connu l’[Article 1 (corps finis)](article-1-finite-fields.md) : une arithmétique qui « boucle » modulo un nombre premier. Aucune autre connaissance préalable n’est nécessaire.
+> **Public :** débutants. Nous supposons seulement connu l’[Article 1 (corps finis)](../article-1/article-1-finite-fields) : une arithmétique qui « boucle » modulo un nombre premier. Aucune autre connaissance préalable n’est nécessaire.
 > **Ce que vous en retiendrez :** une image intuitive et correcte des courbes elliptiques, de la « trappe » qui les rend utiles, et de la manière exacte dont Zcash les transforme en clés et en engagements.
 
-L’[Article 1](article-1-finite-fields.md) nous a offert un terrain de jeu parfait pour l’arithmétique : le corps fini. Mais un corps, à lui seul, n’est qu’un ensemble de nombres. Pour construire des clés et les « enveloppes scellées » de l’[Article 0](article-0-shielded-transaction.md), Zcash a besoin d’un objet doté d’un type de difficulté particulier, à sens unique : facile à calculer dans un sens, pratiquement impossible à inverser. Cet objet est une **courbe elliptique**. Cet article la construit à partir de zéro, l’intuition avant l’algèbre.
+[Article 1](../article-1/article-1-finite-fields) nous a offert un terrain de jeu parfait pour l’arithmétique : le corps fini. Mais un corps, à lui seul, n’est qu’un ensemble de nombres. Pour construire des clés et les « enveloppes scellées » de [Article 0](../article-0/article-0-shielded-transaction), Zcash a besoin d’un objet doté d’un type de difficulté particulier, à sens unique : facile à calculer dans un sens, pratiquement impossible à inverser. Cet objet est une **courbe elliptique**. Cet article la construit à partir de zéro, en privilégiant l’intuition avant l’algèbre.
 
 ---
 
@@ -224,6 +224,6 @@ Pour des tâches différentes. Une courbe porte le système de preuves à divulg
 
 ### Et ensuite
 
-**Article 3 . Hachage et engagements :** nous ouvrirons vraiment l’« enveloppe scellée magique ». Vous avez maintenant vu une manière de construire un engagement à partir de points de courbe ; nous verrons ensuite ce que signifient réellement le masquage et la liaison, nous découvrirons les fonctions de hachage et nous relierons les deux aux engagements de note qui ancrent chaque paiement Zcash.
+**Article 3 . Hachage et engagements :** nous ouvrirons vraiment l’« enveloppe scellée magique ». Vous avez maintenant vu une manière de construire un engagement à partir de points de courbe ; nous verrons ensuite ce que signifient réellement le masquage et la liaison, nous découvrirons les fonctions de hachage et nous relierons les deux aux engagements de note qui ancrent chaque Zcash payment.
 
 *Fait partie de la série* Zcash à partir des premiers principes *pour [ZecHub](https://zechub.org). Sous licence CC BY-SA 4.0.*

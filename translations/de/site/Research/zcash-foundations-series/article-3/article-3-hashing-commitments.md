@@ -6,10 +6,10 @@
 ### Wie man ein Geheimnis öffentlich einschließt und danach niemals darüber lügen kann
 
 > **Serie:** *Zcash from First Principles* . **Artikel 3 . Hashing und Commitments**
-> **Zielgruppe:** Einsteiger. Wir bauen auf [Artikel 1 (endliche Körper)](article-1-finite-fields.md) und [Artikel 2 (elliptische Kurven)](article-2-elliptic-curves.md) auf, aber die Intuition steht auch für sich allein.
+> **Zielgruppe:** Einsteiger. Wir bauen auf [Artikel 1 (endliche Körper)](../article-1/article-1-finite-fields) und [Artikel 2 (elliptische Kurven)](../article-2/article-2-elliptic-curves) auf, aber die Intuition steht auch für sich allein.
 > **Was du mitnimmst:** ein klares Verständnis von Hash-Funktionen, was „hiding“ und „binding“ wirklich bedeuten und wie Zcash die Note-Commitments aufbaut, die jede private Zahlung verankern.
 
-In [Artikel 0](article-0-shielded-transaction.md) haben wir einen „magisch versiegelten Umschlag“ beschrieben: etwas, das du an eine öffentliche Tafel heften kannst und das beweist, dass ein Umschlag existiert, während es verbirgt, was sich darin befindet, und das du später niemals austauschen kannst. Wir haben versprochen zu erklären, wie so etwas möglich ist. Das ist dieser Artikel. Wir brauchen dafür zwei Zutaten: **Hash-Funktionen** und **Commitments**.
+In [Artikel 0](../article-0/article-0-shielded-transaction) haben wir einen „magisch versiegelten Umschlag“ beschrieben: etwas, das du an eine öffentliche Tafel heften kannst und das beweist, dass ein Umschlag existiert, während es verbirgt, was sich darin befindet, und das du später niemals austauschen kannst. Wir haben versprochen zu erklären, wie so etwas möglich ist. Das ist dieser Artikel. Wir brauchen dafür zwei Zutaten: **Hash-Funktionen** und **Commitments**.
 
 ---
 

@@ -6,10 +6,10 @@
 ### Adzɔgbeɖeɖewo Miliɔn Geɖe ƒe Kpɔkplɔɖa Ƒe Ɖeɖe Kpuie Me
 
 > **Series:** *Zcash Tso Gɔmedzedze Me* . **Nunyaŋlɔɖi 4 . Merkle Ƒe Titiwo**
-> **Ame Siwo Wòna Be Wòaxlẽ:** Ame yeyeawo. Míetsɔa [Nunyaŋlɔɖi 3 (hashing kple adzɔgbeɖeɖewo)](article-3-hashing-commitments.md) ƒe nu nyuie wɔa dɔ. Ne nènya nu si nye kpɔkplɔɖa kple adzɔgbeɖeɖe la, èɖo ŋu.
+> **Ame Siwo Wòna Be Wòaxlẽ:** Ame yeyeawo. Míetsɔa [Nunyaŋlɔɖi 3 (hashing kple adzɔgbeɖeɖewo)](../article-3/article-3-hashing-commitments) ƒe nu nyuie wɔa dɔ. Ne nènya nu si nye kpɔkplɔɖa kple adzɔgbeɖeɖe la, èɖo ŋu.
 > **Nu Si Nàdzɔ Le Emegbe:** Nunya si ƒo nu tso Merkle ƒe titiwo ŋu, ale si wòate ŋu aɖe kpekpeɖeŋu ƒe ɖaseɖigbalɛ fia ne mèfia nu si nèdi o, kple ale si esia trɔ zu Zcash ƒe didienu adzɔgbeɖeɖe ƒe ti.
 
-[Nunyaŋlɔɖi 0](article-0-shielded-transaction.md) ƒo nu tso "kplɔdzi si ame katã ate ŋu akpɔ" si me didienu katã si wowɔ kpɔ gbeɖe le eye wòganɔa dzi ɖaa. Fifia àte ŋu agblɔ nu si wotsɔ dea eme: **adzɔgbeɖeɖewo [commitments]** (Nunyaŋlɔɖi 3), agbalẽ dzɔdzɔwo. Ke kplɔdzi vavã aɖe **miliɔn alafa geɖewo**. Aleke network la atsɔe adzra, aɖe kpekpeɖeŋu na, eye wòana nàɖe ɖase be wò agbalẽ dzɔdzɔ le kplɔdzi la dzi ne mètsɔ asi fia eŋu o? Ŋuɖoɖo la nye ɖoɖo dzɔdzɔ aɖe si nyo ŋutɔ le computer science me: **Merkle ƒe ti.**
+[Nunyaŋlɔɖi 0](../article-0/article-0-shielded-transaction) ƒo nu tso "kplɔdzi si ame katã ate ŋu akpɔ" si me didienu katã si wowɔ kpɔ gbeɖe le eye wòganɔa dzi ɖaa. Fifia àte ŋu agblɔ nu si wotsɔ dea eme: **adzɔgbeɖeɖewo [commitments]** (Nunyaŋlɔɖi 3), agbalẽ dzɔdzɔwo. Ke kplɔdzi vavã aɖe **miliɔn alafa geɖewo**. Aleke network la atsɔe adzra, aɖe kpekpeɖeŋu na, eye wòana nàɖe ɖase be wò agbalẽ dzɔdzɔ le kplɔdzi la dzi ne mètsɔ asi fia eŋu o? Ŋuɖoɖo la nye ɖoɖo dzɔdzɔ aɖe si nyo ŋutɔ le computer science me: **Merkle ƒe ti.**
 
 ---
 

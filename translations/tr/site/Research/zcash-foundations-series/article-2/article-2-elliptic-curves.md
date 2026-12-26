@@ -1,88 +1,88 @@
-# Eliptik Eğriler: Zcash'nin Anahtarlarının ve Taahhütlerinin Doğduğu Yer
-##### [Annkkitaaa](https://github.com/Annkkitaaa)'dan Özgün Araştırma
+# Eliptik Eğriler: Zcash'ın Anahtarları ve Kriptografik Taahhütleri Nerede Doğar
+##### [Annkkitaaa](https://github.com/Annkkitaaa) tarafından yapılan özgün araştırma
 
-![alternatif metin](/content-images/image-10-c1097b22d7.webp)
+![alt text](/content-images/image-10-c1097b22d7.webp)
 
-### Bir eğri üzerindeki noktalardan oluşturulmuş tek yönlü bir yol
+### Bir eğri üzerindeki noktalardan oluşan tek yönlü yol
 
-> **Seri:** *İlk Prensiplerden Zcash* . **Makale 2 . Eliptik Eğriler**
-> **Hedef kitle:** yeni başlayanlar. Yalnızca [Makale 1'i (sonlu alanlar)](article-1-finite-fields.md) varsayıyoruz: bir asal modunda etrafına sarılan aritmetik. Başka hiçbir arka plan bilgisi gerekmiyor.
-> **Bu yazıdan elinizde kalacaklar:** eliptik eğrilerin sezgisel ve doğru bir resmi, onları kullanışlı kılan "tuzak kapı", ve Zcash'nin bunları anahtarlara ve taahhütlere tam olarak nasıl dönüştürdüğü.
+> **Seri:** *Zcash İlk İlkelerden* . **Makale 2 . Eliptik Eğriler**
+> **Hedef kitle:** konuya yeni başlayanlar. Yalnızca [Makale 1 (sonlu cisimler)](../article-1/article-1-finite-fields) konusunu bildiğinizi varsayıyoruz: asal bir modda döngüsel aritmetik. Başka bir ön bilgi gerekmiyor.
+> **Bu makalenin sonunda:** eliptik eğriler, onları kullanışlı kılan “arka kapı” ve Zcash'ın bunları anahtarlara ve kriptografik taahhütlere tam olarak nasıl dönüştürdüğü hakkında sezgisel ve doğru bir anlayış kazanacaksınız.
 
-[1](article-1-finite-fields.md) Makalesi bize aritmetik için mükemmel bir oyun alanı sundu: sonlu cisim. Ama bir cisim tek başına yalnızca sayılardan ibarettir. [0](article-0-shielded-transaction.md) Makalesi]'ndeki anahtarları ve "mühürlü zarfları" inşa etmek için Zcash'nin özel, tek yönlü bir zorluk türüne sahip bir nesneye ihtiyacı var: ileri yönde hesaplaması kolay, tersine çevirmesi ise pratikte imkânsız. Bu nesne bir **eliptik eğri**dir. Bu makale onu en temelden inşa ediyor; cebirden önce sezgi geliyor.
+[Makale 1](../article-1/article-1-finite-fields), aritmetik için kusursuz bir oyun alanı sunmuştu: sonlu cisim. Ancak tek başına bir cisim yalnızca sayılardan ibarettir. [Makale 0](../article-0/article-0-shielded-transaction)'daki anahtarları ve “mühürlü zarfları” oluşturmak için Zcash'ın özel, tek yönlü bir zorluk sunan bir nesneye ihtiyacı var: ileri yönde hesaplaması kolay, tersine çevirmesi ise uygulamada imkânsız. Bu nesne **eliptik eğridir**. Bu makale, cebirden önce sezgiye odaklanarak konuyu temelden kuruyor.
 
 ---
 
 ## 1. Neden önemsemelisiniz?
 
-Her gizlilik sistemi bir **tek yönlü caddeye** ihtiyaç duyar: ileri doğru gitmesi son derece kolay, geri doğru dönmesi ise pratikte imkânsız olan bir işlem.
+Her gizlilik sistemi **tek yönlü bir yola** ihtiyaç duyar: ileri yönde ilerlemesi son derece kolay, geri dönmesi ise pratikte imkânsız bir işleme.
 
-İşte nedeni. **Gizli anahtarınız**, saklı tuttuğunuz bir sayıdır. **Açık anahtarınız** (ve adresiniz) ondan türetilir ve dünyaya gösterilir. Sistemin tüm güvenliği tek bir gerçeğe dayanır: *açık anahtar verildiğinde, hiç kimse geriye doğru gidip gizli anahtarınıza ulaşamaz.* Eğer ulaşabilselerdi, paranızı harcayabilirlerdi.
+Nedeni şu. **Gizli anahtarınız**, sakladığınız bir sayıdır. **Açık anahtarınız** (ve adresiniz) bu sayıdan türetilir ve dünyayla paylaşılır. Sistemin tüm güvenliği tek bir gerçeğe dayanır: *Açık anahtarı bilen hiç kimse gizli anahtarınıza geriye doğru ulaşamaz.* Ulaşabilselerdi paranızı harcayabilirlerdi.
 
-Öyleyse şöyle bir matematiksel işleme ihtiyacımız var:
+Bu yüzden şu matematiksel işleme ihtiyacımız var:
 
-- **ileri** gitmek (gizli -> herkese açık) hızlı ve kolaydır, ancak
-- **geri** gitmek (herkese açık -> gizli) o kadar zordur ki, Dünya’daki tüm bilgisayarlar evrenin ömrü boyunca birlikte çalışsa bile bunu tamamlayamaz.
+- **İleri** yönde (gizli -> açık) hızlı ve kolay olmalı, ancak
+- **Geri** yönde (açık -> gizli) o kadar zor olmalı ki Dünya'daki bütün bilgisayarlar evrenin ömrü boyunca çalışsa bile bitirememeli.
 
-Sade sonlu cisim çarpımı yeterince iyi değildir; bölme işlemi onu anında geri alır (Zaten 1. Makale’nin bütün amacı buydu). Kolay bir "geri alma" düğmesi olmayan bir şeye ihtiyacımız var. Eliptik eğriler tam olarak bunu sağlar ve ayrıca, noktaları taahhütler oluşturmak için mükemmel olan bir şekilde birleşir. Nasıl olduğuna bakalım.
+Sonlu cisimlerde sıradan çarpma yeterli değildir; bölme işlemi onu anında tersine çevirir (Makale 1'in tüm amacı buydu). Kolay bir “geri al” düğmesi olmayan bir şeye ihtiyacımız var. Eliptik eğriler tam da bunu sağlar; ayrıca noktaları, kriptografik taahhütler oluşturmak için kusursuz bir şekilde birleştirilebilir. Nasıl olduğuna bakalım.
 
 ---
 
-## 2. Sezgi: noktalarını "toplayabildiğiniz" bir eğri
+## 2. Sezgi: Noktalarını “toplayabildiğiniz” bir eğri
 
-Kriptografiyi bir anlığına unutun. Bir **eliptik eğri**, sadece şu biçimdeki bir denklemi sağlayan `(x, y)` noktalarının kümesidir:
+Bir anlığına kriptografiyi unutun. **Eliptik eğri**, `(x, y)` biçiminde bir denklemi sağlayan noktaların kümesidir:
 
 ```
 y^2 = x^3 + ax + b
 ```
 
-Sıradan sayıların üzerinde, genellikle yuvarlak bir ilmek ve iki kuyruğa sahip, pürüzsüz ve kıvrımlı bir eğri gibi görünür:
+Sıradan sayılar üzerinde, çoğu zaman yuvarlak bir döngüsü ve iki kuyruğu olan, düzgün ve kıvrımlı bir eğri gibi görünür:
 
-![alternatif metin](/content-images/image-14-1d2e8c25d2.webp)]
+![alt text](/content-images/image-14-1d2e8c25d2.webp)
 
-Gerçekten şaşırtıcı olan kısım şu: **bu eğri üzerindeki iki noktayı "toplayarak" yine aynı eğri üzerinde üçüncü bir nokta elde edebilirsiniz.** Bu, koordinatların bildiğimiz anlamda toplanması değildir. Bu geometrik bir kuraldır ve söylemektense *görmek* daha kolaydır.
+Asıl şaşırtıcı olan şu: **Bu eğri üzerindeki iki noktayı “toplayıp” aynı eğri üzerinde üçüncü bir nokta elde edebilirsiniz.** Bu, koordinatların bildiğimiz anlamda toplanması değildir. Geometrik bir kuraldır ve anlatmaktansa *görmek* daha kolaydır.
 
-### Kiriş kuralı (iki farklı noktanın toplanması)
+### Kiriş kuralı (iki farklı noktayı toplama)
 
-`P + Q` eklemek için:
+`P + Q`'yı toplamak için:
 
-1. `P` ile `Q` üzerinden düz bir çizgi çizin.
-2. Bu çizgi, eğriyi tam olarak bir başka noktada daha keser. Bu noktaya `R*` deyin.
-3. **`R*`’yi yatay eksene göre yansıtın.** Bu yansıma, cevap olan `P + Q`’dir.
+1. `P` ve `Q`'den geçen düz bir çizgi çizin.
+2. Bu çizgi eğriye tam bir noktada daha değecektir. Bu noktaya `R*` diyelim.
+3. **`R*`'ı yatay eksenin karşı tarafına yansıtın.** Bu yansıma, cevap olan `P + Q`'dır.
 
-![alternatif metin](/content-images/image-11-61f3df1989.webp)
+![alt text](/content-images/image-11-61f3df1989.webp)
 
-### Teğet kuralı (bir noktayı kendisine ekleme)
+### Teğet kuralı (bir noktayı kendisiyle toplama)
 
-`P + P`’ı (`2P` olarak yazılır) hesaplamak için, içinden bir doğru geçireceğiniz ikinci bir nokta yoktur; bu yüzden onun yerine `P` noktasındaki **teğet** doğrusunu kullanır, ardından aynı “üçüncü kesişimi bul, sonra yansıt” yöntemini izlersiniz.
+`P + P`'yı hesaplamak için (`2P` biçiminde yazılır), üzerinden çizgi geçirecek ikinci bir nokta yoktur. Bu yüzden `P` noktasındaki **teğet** çizgisini kullanın, ardından aynı “üçüncü kesişim, sonra yansıtma” adımlarını izleyin.
 
-İşlemin tamamı bu. İki geometrik kural. Bunlarla, bir eliptik eğrinin noktaları matematikçilerin **grup** dediği şeyi oluşturur: iyi tanımlanmış bir "toplama"ya sahip bir küme. Hatta bir "sıfır"ı bile vardır.
+İşlemin tamamı bundan ibaret. İki geometrik kural. Bu kurallarla eliptik eğrinin noktaları, matematikçilerin **grup** dediği yapıyı oluşturur: iyi tanımlanmış bir “toplamaya” sahip bir küme. Bir de “sıfır” elemanı vardır.
 
 ### Sonsuzdaki nokta (eğrinin sıfırı)
 
-Her sayı sisteminin bir `0`’si vardır; topladığınızda hiçbir şeyi değiştirmeyen şey. Eliptik bir eğri üzerinde bu rolü, **sonsuzdaki nokta** denilen ve `O` şeklinde yazılan özel bir ek nokta oynar. Bunu, “sonsuz derecede yukarıda”, dikey doğruların buluştuğu yer olarak düşünebilirsiniz. `O`’yi herhangi bir noktaya eklemek, onu hiç değiştirmez; tıpkı `0` eklemek gibi.
+Her sayı sisteminde, toplandığında hiçbir şeyi değiştirmeyen bir `0` gerekir. Eliptik eğride bu rolü, `O` ile gösterilen **sonsuzdaki nokta** adlı özel bir nokta üstlenir. Bunu “sonsuzca yukarıda” bulunan, dikey çizgilerin buluştuğu yer olarak düşünebilirsiniz. `O`'ı herhangi bir noktaya eklemek onu değiştirmez; tıpkı `0` eklemek gibi.
 
 ---
 
-## 3. Resimlerden sonlu bir cisme
+## 3. Şekillerden sonlu cisme
 
-Yukarıdaki düzgün eğri *sezgidir*. Ancak Zcash gerçek sayılar kullanmaz (Madde 1'de açıklandığı gibi, yuvarlarlar ve boyutu sızdırırlar). Bunun yerine, **sonlu bir cisim üzerindeki** bir eliptik eğri kullanır: aynı `y^2 = x^3 + ax + b` denklemi, ancak tüm aritmetik bir asal sayıya göre mod alınarak yapılır.
+Yukarıdaki düzgün eğri *sezgiyi* anlatıyor. Ancak Zcash gerçek sayıları kullanmaz (Makale 1'de belirtildiği gibi, gerçek sayılar yuvarlamaya ve boyut bilgisinin sızmasına yol açar). Bunun yerine **sonlu cisim üzerindeki** bir eliptik eğriyi kullanır: Aynı `y^2 = x^3 + ax + b` denklemi, ancak tüm aritmetik asal bir modda yapılır.
 
-Bunu yaptığınızda, o güzel eğri **birbirinden kopuk noktaların saçılımına** dönüşür; denklemi `p` modunda sağlayan her `(x, y)` çifti için bir nokta vardır. Artık hiç eğri gibi görünmez. Ama işte kritik nokta şudur:
+Bunu yaptığınızda güzel eğri, denklemi `p` modunda sağlayan her bir `(x, y)` çifti için bir nokta olacak şekilde **birbirinden kopuk noktalara** dağılır. Artık eğriye hiç benzemez. Ancak kritik nokta şudur:
 
-> **Kiriş-ve-teğet kuralının cebiri hâlâ kusursuz şekilde çalışır.** `P + Q`’yi geometrik olarak bulan aynı formüller, şimdi onu sonlu cisim aritmetiğiyle hesaplar. Noktalar hâlâ bir grup oluşturur ve aynı `0`’ye (sonsuzdaki nokta) sahiptir.
+> **Kiriş ve teğet kuralının cebiri hâlâ kusursuzca çalışır.** `P + Q`'yı geometrik olarak bulmak için kullanılan formüller, artık sonlu cisim aritmetiğiyle hesaplar. Noktalar, aynı `0`'la (sonsuzdaki noktayla) birlikte hâlâ bir grup oluşturur.
 
-Bunu küçük, tamamen doğrulanmış bir örnekle somutlaştıralım.
+Bunu küçük ve bütünüyle doğrulanmış bir örnekle somutlaştıralım.
 
-### Tam bir eğri, tam olarak hesaplandı
+### Tam bir eğrinin kesin hesaplaması
 
-`F_17` sonlu cismi üzerinde `y^2 = x^3 + 2x + 2`'yi ele alalım. Geçerli her noktayı hesapladığımızda tam olarak **18 nokta eder; sonsuzdaki noktayla birlikte toplam = 19.** Bunlardan birkaçı:
+Sonlu cisim `F_17` üzerinde `y^2 = x^3 + 2x + 2`'yı ele alalım. Geçerli bütün noktaları hesapladığımızda **tam 18 nokta ve sonsuzdaki noktayla birlikte toplam 19 nokta** elde ederiz. Bunlardan birkaçı:
 
 ```
 (0,6) (0,11) (3,1) (3,16) (5,1) (5,16) (6,3) (6,14) (7,6) (7,11) ...
 ```
 
-Şimdi `G = (5, 1)` noktasını seçin ve onu sürekli kendisiyle toplayın. Ne olduğuna bakın (aşağıdaki her satır tahmin edilmedi, hesaplandı):
+Şimdi `G = (5, 1)` noktasını seçip kendisiyle tekrar tekrar toplayın. Ne olduğuna bakın (aşağıdaki her satır tahmin edilmedi, hesaplandı):
 
 | Adım | Nokta | Adım | Nokta |
 |---|---|---|---|
@@ -97,135 +97,133 @@ Bunu küçük, tamamen doğrulanmış bir örnekle somutlaştıralım.
 | `9G` | (7, 6) | `19G` | **O (sonsuzluk)** |
 | `10G` | (7, 11) | | |
 
-Dikkat edilmesi gereken iki şey:
+Dikkat edilmesi gereken iki nokta:
 
-- 19. adımda **tüm sonlu 18 noktayı ziyaret eder ve ardından `O`'ye ulaşır**, sonra da bunu sonsuza dek tekrar ederdi. Başlangıç noktası `G` tüm grubu "üretir", bu yüzden ona bir **üreteç** deriz.
-- Bu, doğrulanmış bir gruptur: örneğin `1G + 2G = (5,1) + (6,3) = (10,6)`; bu da tam olarak `3G`'dir.  Toplama işlemi, bir grubun gerektirdiği gibi kendi içinde tutarlıdır.
+- **18 sonlu noktanın tümünü ziyaret edip 19. adımda `O`'a ulaşır**, sonra aynı döngüyü tekrar eder. Başlangıç noktası `G` grubun tamamını “üretir”; bu nedenle ona **üreteç** deriz.
+- Bu, doğrulanmış bir gruptur: Örneğin `1G + 2G = (5,1) + (6,3) = (10,6)` ve bu, tam olarak `3G`'dır. Toplama kendi içinde tutarlıdır; bir grubun gerektirdiği de budur.
 
 ---
 
-## 4. Arka kapı: skaler çarpma
+## 4. Arka kapı: skaler çarpım
 
-`1G, 2G, 3G, ...` tablosu her şeyin özüdür. Bir noktayı tekrar tekrar kendisine eklemeye **skaler çarpma** denir: `kG` noktası, "`G`'nin kendisine `k` kez eklenmiş hâli" anlamına gelir.
+`1G, 2G, 3G, ...` tablosu her şeyin özüdür. Bir noktayı tekrar tekrar kendisiyle toplamak **skaler çarpım** olarak adlandırılır: `kG` noktası, “`G` noktasının kendisiyle `k` kez toplanması” demektir.
 
-Şimdi sihirli kısım. İki yönü düşünün:
+Şimdi sihir başlıyor. İki yönü ele alalım:
 
 | Yön | Soru | Zorluk |
 |---|---|---|
-| **İleri** | `k` ve `G` verildiğinde, `kG` hesaplayın | **Kolay.** Astronomik derecede büyük `k` için bile, *double-and-add* adlı bir hile bunu birkaç yüz adımda başarır |
-| **Geri** | `G` ve `kG` verildiğinde, `k` değerini geri elde edin | Gerçek bir kriptografik eğri üzerinde **fiilen imkânsızdır** |
+| **İleri** | `k` ve `G` verildiğinde `kG`'yı hesaplayın | **Kolay.** Astronomik büyüklükte `k` değerleri için bile, *ikiye katla ve topla* adı verilen bir yöntem bunu birkaç yüz adımda hesaplar |
+| **Geri** | `G` ve `kG` verildiğinde `k`'yı bulun | Gerçek bir kriptografik eğride **uygulamada imkânsızdır** |
 
-Bu asimetri, 1. Bölümde ihtiyaç duyduğumuz **tek yönlü caddeydi**. Geriye dönük problem ("bu noktayı hangi `k` üretti?") **Eliptik Eğri Ayrık Logaritma Problemi (ECDLP)** olarak adlandırılır ve Zcash'in kullandığı eğrilerde, bilinen hiçbir yöntem bunu evrenin ısıl ölümünden önce çözemaz.
+Bu asimetri, 1. bölümde aradığımız **tek yönlü yoldur**. Geriye doğru çözülmesi gereken problem (“Bu noktayı hangi `k` üretti?”) **Eliptik Eğri Ayrık Logaritma Problemi (ECDLP)** olarak adlandırılır. Zcash'ın kullandığı eğrilerde, evrenin ısıl ölümünden önce bu problemi çözen bilinen bir yöntem yoktur.
 
-![alternatif metin](/content-images/image-12-86b9ace6cb.webp)]
+![alt text](/content-images/image-12-86b9ace6cb.webp)
 
-> Oyuncak `F_17` eğrimizde, yalnızca 19 noktası olduğu için `k`'i tablodan doğrudan okuyabilirdiniz. Gerçek eğrilerde yaklaşık `2^(255)` nokta vardır. Tabloda evrendeki atom sayısından daha fazla satır olurdu, bu yüzden "tablodan okuyup bulmak" bir seçenek değildir. Küçüklüğü, oyuncak eğriyi öğretilebilir kılan şeydir; aynı zamanda neden güvenli olmadığının da sebebidir.
+> Oyuncak `F_17` eğrimizde, sadece 19 noktası olduğu için `k`'yı tablodan okuyabilirsiniz. Gerçek eğrilerde yaklaşık `2^(255)` nokta vardır. Tablo, evrendeki atomlardan daha fazla satıra sahip olurdu; bu yüzden “tablodan okumak” mümkün değildir. Oyuncak eğrinin küçük olması, onu öğretilebilir kılar ve aynı zamanda güvenli olmamasının nedenidir.
 
 ---
 
-## 5. Anahtarlar nasıl doğar (asıl mesele)
+## 5. Anahtarlar nasıl doğar (sonuç)
 
-Artık gerçek bir kriptografik anahtarı açıklamak için gereken her şeye sahibiz ve bu şaşırtıcı derecede basit:
+Artık gerçek bir kriptografik anahtarı açıklamak için gereken her şeye sahibiz. Açıklaması şaşırtıcı derecede basit:
 
-> **Gizli bir sayı `k` seçin. `kG` noktasını yayınlayın. Hepsi bu kadar.**
-> `k` sizin **özel anahtarınızdır**. `kG` sizin **açık anahtarınızdır**. Tek yönlü yol (ECDLP), hiç kimsenin `kG` değerinden geri gidip `k` değerine ulaşamayacağını garanti eder.
+> **`k` gizli bir sayı seçin. `kG` noktasını yayımlayın. Hepsi bu.**
+> `k` **özel anahtarınızdır**. `kG` **açık anahtarınızdır**. Tek yönlü yol (ECDLP), hiç kimsenin `kG`'yı alıp geriye doğru `k`'ya ulaşamamasını sağlar.
 
-Bu tek fikir, *bir açık anahtarın sabit bir üreteç ile çarpılmış gizli bir skaler olması*, Zcash'nin harcama anahtarlarının, görüntüleme anahtarlarının ve adreslerinin tohumudur. Tam anahtar ağacı bunun üzerine daha fazla yapı katmanı ekler, ancak her dal bu kökten büyür.
+Bu tek fikir, *bir açık anahtarın sabit bir üreteçle çarpılmış gizli bir skaler olması*, Zcash'ın harcama anahtarlarının, görüntüleme anahtarlarının ve adreslerinin temelini oluşturur. Anahtar ağacının tamamı bunun üzerine daha fazla yapı ekler, ancak her dal bu kökten büyür.
 
-### Bonus: eğri noktaları neden mükemmel taahhütler oluşturur
+### Ek bilgi: Eğri noktaları neden kusursuz kriptografik taahhütler oluşturur?
 
-Madde 0’daki “mühürlü zarfı” (taahhüt) hatırlayın; içeriğini **gizlemesi** ama aynı zamanda **sahtecilik yapılamaz** olması gerekiyordu. Eliptik eğriler bize bunu oluşturmak için temiz bir yol sunar. İki sabit, herkese açık üreteç noktası `G` ve `H`, gizli bir değer `v` ve rastgele bir körleme sayısı `r` alın ve şunu oluşturun:
+Makale 0'daki, içeriği **gizlemesi** ama **sahtesinin yapılmasının imkânsız olması** gereken “mühürlü zarfı” (kriptografik taahhüdü) hatırlayın. Eliptik eğriler bunu oluşturmak için temiz bir yöntem sunar. Sabit, herkese açık iki üreteç noktası olan `G` ve `H`'ı, `v` gizli değerini ve `r` rastgele körleme sayısını alın ve şu ifadeyi oluşturun:
 
 ```
 Commitment  =  v.G  +  r.H
 ```
 
-Bu bir **Pedersen taahhüdüdür** ve istediğimiz her iki özelliğe de sahiptir:
+Bu bir **Pedersen kriptografik taahhüttür** ve istediğimiz iki özelliği de taşır:
 
-- **Gizleme:** rastgele `r`, sonucu tüm eğri boyunca dağıtır; bu nedenle nokta, `v` hakkında hiçbir şey açığa çıkarmaz.
-- **Bağlayıcılık:** ECDLP, aynı noktayı veren *farklı* bir `(v, r)` bulmayı uygulanamaz hâle getirir; bu yüzden neye taahhütte bulunduğunuz konusunda sonradan fikrinizi değiştiremezsiniz.
+- **Gizleme:** Rastgele `r` sonucu tüm eğriye yayar; dolayısıyla nokta, `v` hakkında hiçbir şey açığa çıkarmaz.
+- **Bağlayıcılık:** ECDLP, aynı noktayı veren *farklı bir* `(v, r)` bulmayı uygulanamaz kılar; böylece neyi taahhüt ettiğiniz konusunda fikrinizi değiştiremezsiniz.
 
-Daha sonra paha biçilmez olduğu ortaya çıkan ek bir özellik daha var: bu taahhütler **toplanabiliyor**. `v_1` için olan taahhüt ile `v_2` için olan taahhüdün toplamı, `v_1 + v_2` için geçerli bir taahhüttür. Bu "homomorfik" davranış sayesinde Zcash, daha sonra bir işleme *giren* paranın işlemden *çıkan* paraya eşit olduğunu, herhangi bir miktarı açığa vurmadan ispatlayabilecek. Bunun karşılığını yaklaşık 6. Makale civarında alacağız.
+Daha sonra paha biçilmez olduğu anlaşılacak ek bir özellik daha var: Bu kriptografik taahhütler **toplanabilir**. `v_1` için verilen kriptografik taahhüt ile `v_2` için verilen kriptografik taahhüdün toplamı, `v_1 + v_2` için geçerli bir kriptografik taahhüttür. Bu “homomorfik” özellik, Zcash'ın daha sonra herhangi bir miktarı açığa çıkarmadan, bir işleme *giren* paranın *çıkan* paraya eşit olduğunu kanıtlamasını sağlar. Bunu yaklaşık Makale 6'da kullanacağız.
 
 ---
 
-## 6. Bunun Zcash içindeki yeri
+## 6. Zcash'ta bunun yeri
 
-Parmak izleri somut ve doğrulanabilirdir.
+İzler somut ve doğrulanabilir.
 
 | Zcash tasarımı | Kullandığı eğriler | Rolü |
 |---|---|---|
-| **Sapling** (eski) | **BLS12-381** artı **Jubjub** adlı gömülü bir eğri | BLS12-381 ispat sistemini taşır; Jubjub, BLS12-381'in skaler alanı üzerine kuruludur; böylece anahtar ve taahhüt işlemleri bir sıfır bilgi ispatının *içinde* gerçekleştirilirken düşük maliyetli olur |
-| **Orchard** (güncel) | **Pallas** ve **Vesta** ("Pasta" döngüsü) | Pallas, Orchard'nin anahtarlarını ve taahhütlerini taşır; Pallas/Vesta eşleşmesi, gelişmiş ispatları verimli kılmak için özel olarak düzenlenmiştir |
+| **Sapling** (eski) | **BLS12-381** ve **Jubjub** adlı, içine gömülü bir eğri | BLS12-381 kanıt sistemini taşır; Jubjub, anahtar ve kriptografik taahhüt işlemlerinin sıfır bilgi kanıtının *içinde* düşük maliyetle yapılabilmesi için BLS12-381'in skaler cismi üzerinde kurulur |
+| **Orchard** (güncel) | **Pallas** ve **Vesta** (“Pasta” döngüsü) | Pallas, Orchard'ın anahtarlarını ve kriptografik taahhütlerini taşır; Pallas/Vesta eşleşmesi, gelişmiş kanıtları verimli kılacak şekilde özel olarak düzenlenmiştir |
 
-Bir eğrinin neden başka bir eğrinin alanının içine "gömüldüğü" ve iki eğriden oluşan bir *döngü*nün neden faydalı olduğu gerçek ve önemli konulardır, ancak bunlar ispat sistemi makalelerine aittir. Şimdilik çıkarılacak sonuç nettir: **her Zcash anahtarı, bir üretecin skalerle çarpımıdır ve her Zcash taahhüdü, eğri noktalarının bir toplamıdır**; bunların her biri bu adlandırılmış eğrilerden biri üzerinde bulunur.
+Bir eğrinin neden başka bir eğrinin cismine “gömüldüğü” ve iki eğriden oluşan bir *döngünün* neden işe yaradığı gerçek ve önemli sorulardır; ancak bunların yanıtları kanıt sistemi makalelerinde. Şimdilik şu çıkarım yeterli: **Her Zcash anahtarı bir üreteçle çarpılmış bir skalerdir ve her Zcash kriptografik taahhüdü bu adlandırılmış eğrilerden biri üzerinde yaşayan eğri noktalarının toplamıdır.**
 
-![alternatif metin](/content-images/image-13-ffdd703c60.webp)]
+![alt text](/content-images/image-13-ffdd703c60.webp)
 
 ---
 
-## 7. Dürüst bir uyarı
+## 7. Açık bir uyarı
 
-Birkaç basitleştirme bunu okunabilir tuttu. **Kısa Weierstrass** formunu (`y^2 = x^3 + ax + b`) kullandık; Zcash'nin eğrileri genellikle verimlilik ve güvenlik için seçilen başka eşdeğer biçimlerde yazılır (Jubjub, *twisted Edwards* eğrisidir), ancak grup fikri aynıdır. Tam nokta-toplama formüllerini tanımlamadık (bunlar, "üçüncü kesişim, sonra yansıt" fikrinin cebirsel versiyonudur) ve eğri mertebesi, kofaktörler ve "pairing"ler gibi, ispat sistemi makalelerinde önemli hâle gelen incelikleri bir kenara bıraktık. Bunların hiçbiri sezgiyi değiştirmez; onu keskinleştirir.
-
-The Markdown fragment to translate was not included after the `---` separator, so there is no source text to translate.
+Okunabilirliği korumak için birkaç basitleştirme yaptık. **Kısa Weierstrass** biçimini kullandık (`y^2 = x^3 + ax + b`). Zcash'ın eğrileri çoğu zaman verimlilik ve güvenlik için seçilen, eşdeğer başka biçimlerde yazılır (Jubjub bir *bükülmüş Edwards* eğrisidir); ancak grup fikri aynıdır. Nokta toplamanın kesin formüllerini tanımlamadık (bunlar “üçüncü kesişim, sonra yansıtma” kuralının cebirsel karşılığıdır). Eğri mertebesi, kofaktörler ve kanıt sistemi makalelerinde önem kazanan “eşleşmeler” gibi incelikleri de bir kenara bıraktık. Bunların hiçbiri sezgiyi değiştirmez; aksine, onu keskinleştirir.
 
 ---
 
 ## 8. Özet
 
-- Bir gizlilik sistemi bir **tek yönlü caddeye** ihtiyaç duyar: ileriye gitmek kolay, geriye dönmek ise pratikte imkânsız olmalı. Eliptik eğriler bunu sağlar.
-- Bir **eliptik eğri**, `y^2 = x^3 + ax + b` koşulunu sağlayan noktaların kümesidir ve bu noktalar geometrik **kiriş-ve-teğet** kuralı ile **toplanabilir**; özel bir **sonsuzdaki nokta** da sıfır görevi görür.
-- Bir **sonlu cisim** üzerinde eğri, dağınık noktalar kümesine dönüşür; ancak aynı toplama işlemi yine geçerlidir ve noktalar bir **grup** oluşturur. (Doğrulanmış örnek: `F_17` üzerinde `y^2 = x^3 + 2x + 2`’in 19 noktası vardır ve `G = (5,1)` bunların hepsini üretir.)
-- **Skaler çarpım** `kG` hesaplaması kolaydır ama tersine çevrilmesi pratikte imkânsızdır: **ECDLP**. İşte tuzak kapı budur.
-- **Anahtarlar:** özel anahtar `k`, açık anahtar `kG`. **Taahhütler:** Pedersen biçimi `v.G + r.H`; bu yapı gizler, bağlayıcıdır ve elverişli şekilde **toplanabilir**.
-- **Zcash** içinde, Sapling **BLS12-381 + Jubjub** kullanır ve Orchard **Pallas/Vesta (Pasta)** eğrilerini kullanır; her anahtar ve taahhüt bunların üzerinde yer alır.
+- Bir gizlilik sistemi **tek yönlü bir yola** ihtiyaç duyar: ileri yönde kolay, geri yönde uygulanamaz olmalı. Eliptik eğriler böyle bir yol sağlar.
+- **Eliptik eğri**, `y^2 = x^3 + ax + b` koşulunu sağlayan noktaların kümesidir. Noktaları, özel bir **sonsuzdaki nokta** sıfır görevi görürken geometrik **kiriş ve teğet** kuralıyla **toplanabilir**.
+- **Sonlu cisim** üzerinde eğri nokta kümelerine dönüşür; ancak aynı toplama kuralı işler ve noktalar bir **grup** oluşturur. (Doğrulanmış örnek: `F_17` üzerindeki `y^2 = x^3 + 2x + 2` 19 noktaya sahiptir ve `G = (5,1)` bu noktaların tümünü üretir.)
+- **Skaler çarpım** `kG` kolayca hesaplanabilir ama tersine çevrilmesi uygulanamaz: **ECDLP**. Arka kapı budur.
+- **Anahtarlar:** özel anahtar `k`, açık anahtar `kG`. **Kriptografik taahhütler:** Pedersen, gizleyen, bağlayan ve kolayca **toplanabilen** `v.G + r.H`'ı oluşturur.
+- **Zcash'ta**, Sapling **BLS12-381 + Jubjub** eğrilerini, Orchard ise **Pallas/Vesta (Pasta)** eğrilerini kullanır; her anahtar ve kriptografik taahhüt bu eğriler üzerinde yaşar.
 
 ---
 
 ## Sözlük
 
-| Terim | Sade İngilizce anlamı |
+| Terim | Sade dille anlamı |
 |---|---|
-| **Eliptik eğri** | `y^2 = x^3 + ax + b` koşulunu sağlayan noktalar ve noktaların özel bir "toplanması" |
-| **Nokta toplama** | Kiriş-ve-teğet kuralı: iki noktadan geçen doğruyu çiz, üçüncü kesişimi al, yansıt |
-| **Sonsuzdaki nokta (`O`)** | Eğrinin "sıfırı"; onu eklemek hiçbir şeyi değiştirmez |
-| **Üreteç (`G`)** | Katları sonunda tüm grubu kapsayan bir taban nokta |
-| **Skaler çarpma (`kG`)** | `G`'ü kendi kendine `k` kez eklemek; ileri yönde kolay, tersine çevirmesi zor |
-| **ECDLP** | `kG`'den `k`'yi geri elde etmenin zor problemi; güvenliğin temeli |
-| **Pedersen taahhüdü** | `v.G + r.H`; gizleyen, bağlayan ve toplanabilen mühürlü bir zarf |
+| **Elliptic curve** | `y^2 = x^3 + ax + b` koşulunu sağlayan ve özel bir “toplama” işlemine sahip noktalar |
+| **Point addition** | Kiriş ve teğet kuralı: İki noktadan çizgi geçir, üçüncü kesişim noktasını al ve yansıt |
+| **Point at infinity (`O`)** | Eğrinin “sıfırı”; eklendiği şeyi değiştirmez |
+| **Generator (`G`)** | Katları zamanla grubun tamamını kapsayan bir temel nokta |
+| **Scalar multiplication (`kG`)** | `G`'ı kendiyle `k` kez toplama; ileri yönde kolay, tersine çevirmesi zor |
+| **ECDLP** | Güvenliğin temeli olan, `kG`'ten `k`'ı bulma zorluğu |
+| **Pedersen commitment** | `v.G + r.H`; gizleyen, bağlayan ve toplanabilen mühürlü bir zarf |
 
 ---
 
 ## SSS
 
-**Neden sadece bir asal modunda büyük sayılar yerine eğriler kullanılıyor?**
-Her ikisi de tek yönlü bir yol sağlayabilir, ancak eliptik eğriler aynı güvenliği çok daha küçük anahtarlarla ve daha hızlı işlemlerle sunar; ayrıca nokta aritmetiği taahhütler için idealdir.
+**Asal modda büyük sayılar kullanmak yerine neden eğriler kullanılıyor?**
+İkisi de tek yönlü bir yol sağlayabilir; ancak eliptik eğriler çok daha küçük anahtarlarla ve daha hızlı işlemlerle aynı güvenliği sağlar. Ayrıca noktaların aritmetiği, kriptografik taahhütler için idealdir.
 
-**ECDLP'nin zor olduğu kanıtlandı mı?**
-Bunun imkânsız olduğu *kanıtlanmış* değil, ancak onlarca yıllık yoğun çabaya rağmen iyi seçilmiş eğriler üzerinde etkin bir saldırı bulunamadı. Güvenlik, iyi test edilmiş bu varsayıma dayanır.
+**ECDLP'nın zor olduğu kanıtlandı mı?**
+İmkânsız olduğu *kanıtlanmadı*, ancak onlarca yıllık yoğun çabaya rağmen iyi seçilmiş eğrilere yönelik verimli bir saldırı bulunamadı. Güvenlik, kapsamlı biçimde sınanmış bu varsayıma dayanır.
 
-**Bunu bir kuantum bilgisayar bozabilir mi?**
-Yeterince büyük bir kuantum bilgisayar ECDLP'yi bozabilir. Bu, sektör genelinde bilinen uzun vadeli bir endişe ve aktif bir araştırma alanıdır; günümüzde kullanılan eğriler klasik bilgisayarlara karşı hâlâ güvenlidir.
+**Kuantum bilgisayar bunu kırabilir mi?**
+Yeterince büyük bir kuantum bilgisayar ECDLP'ı kırabilir. Bu, sektör genelinde uzun vadeli olduğu bilinen bir endişe ve aktif bir araştırma alanıdır; günümüzün eğrileri klasik bilgisayarlara karşı güvenli kalıyor.
 
 **Zcash neden birden fazla eğri kullanıyor?**
-Farklı görevler için. Bir eğri, sıfır bilgi ispat sistemini taşır; bir diğeri ise (ilk eğrinin alanına gömülü olarak) ispat içindeki anahtar ve taahhüt işlemlerini verimli hâle getirir. Sonraki makaleler, bu eşleşmenin neden önemli olduğunu açıklar.
+Farklı işler için. Bir eğri sıfır bilgi kanıt sistemini taşır; başka bir eğri ise (ilk eğrinin cismine gömülü olarak) kanıt içindeki anahtar ve kriptografik taahhüt işlemlerini verimli kılar. Sonraki makaleler bu eşleşmenin neden önemli olduğunu açıklıyor.
 
 ---
 
-### Sezgilerini test et
+### Sezgilerinizi sınayın
 
-Bölüm 3’teki doğrulanmış tabloyu kullanarak, oyuncak eğrimizde `9G + 10G` nedir? Peki cevap bize `G` hakkında ne söylüyor? *(Cevap aşağıda.)*
+3. bölümdeki doğrulanmış tabloyu kullanarak, oyuncak eğrimizde `9G + 10G` nedir? Bu yanıt, `G` hakkında ne söylüyor? *(Yanıt aşağıda.)*
 
 <details><summary>Yanıt</summary>
 
-`9 + 10 = 19` ve `19G = O`’nin sonsuzdaki nokta olduğunu gördük. Dolayısıyla `9G + 10G = O`. Bu, `10G`’nin `9G`’nin **negatifi** (toplamsal tersi) olduğu anlamına gelir: “sıfır” noktasını veren iki nokta. Bir eğri üzerinde, bir noktanın negatifi sadece x-ekseni boyunca ayna görüntüsüdür ve gerçekten de `9G = (7,6)` ile `10G = (7,11)` aynı `x`’yi paylaşır ve `y` değerlerinin toplamı `17 = 0 (mod 17)` eder. Yapı tamamen tutarlıdır; “bu bir gruptur” ifadesinin güvence altına aldığı şey de tam olarak budur.
+`9 + 10 = 19` ve `19G = O`'ün sonsuzdaki nokta olduğunu gördük. Yani `9G + 10G = O`. Bu, `9G`'nın **negatifinin** (toplamsal tersinin) `10G` olduğu anlamına gelir: Toplandıklarında “sıfır” noktasını veren iki nokta. Eğri üzerinde bir noktanın negatifi, x eksenine göre ayna görüntüsüdür. Gerçekten de `9G = (7,6)` ve `10G = (7,11)` aynı `x` değerine sahiptir ve `y` değerleri toplamı `17 = 0 (mod 17)` eder. Yapı bütünüyle tutarlıdır; “grup olması”nın garanti ettiği de tam olarak budur.
 </details>
 
 ---
 
 ### Sırada ne var
 
-**Makale 3 . Hashleme ve taahhütler:** "sihirli mühürlü zarfı" şimdi düzgünce açacağız. Artık eğri noktalarından bir taahhüt oluşturmanın bir yolunu gördünüz; sırada gizleme ve bağlayıcılığın gerçekten ne anlama geldiğini sormak, hash fonksiyonlarıyla tanışmak ve her Zcash ödemesini sabitleyen note taahhütleriyle ikisini de ilişkilendirmek var.
+**Makale 3 . Hashleme ve kriptografik taahhütler:** “sihirli mühürlü zarfı” hakkıyla açacağız. Artık eğri noktalarından kriptografik taahhüt oluşturmanın bir yolunu gördünüz. Sırada gizleme ve bağlayıcılığın gerçekte ne anlama geldiğini öğrenmek, hash işlevleriyle tanışmak ve her Zcash payment'ın temelini oluşturan note kriptografik taahhütleriyle bunları ilişkilendirmek var.
 
-*İlk İlkelerden* Zcash serisinin [ZecHub](https://zechub.org)](ZecHub](https://zechub.org)) için bir parçası. CC BY-SA 4.0 lisanslı.
+*[ZecHub](https://zechub.org) için hazırlanmış, İlk İlkelerden serisinin Zcash bölümüdür. CC BY-SA 4.0 lisansıyla lisanslanmıştır.*

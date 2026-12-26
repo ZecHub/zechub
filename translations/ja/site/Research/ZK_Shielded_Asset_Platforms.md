@@ -58,11 +58,7 @@ Firnを使用するには、ETHをプロトコルへ預け入れます。Firnの
 ***
 
 
-<<<<<<< Updated upstream
 **[Iron Fish Network](https://web.archive.org/web/20251205120607/https://ironfish.network/)**: Iron Fishはすべてのトランザクションを暗号化し、機密性の高いアセット情報を公開ビューからシールドします。読み取り専用のビューイングキーにより、コンプライアンスを維持しながら管理できます。Iron Fishは、分散型レイヤー1ブロックチェーンで、プルーフ・オブ・ワーク（PoW）に基づき、検閲耐性を備え、誰でもアクセスできるプロジェクトです。あらゆるトランザクションで強力なプライバシー保証を提供するよう設計されています - **アセットスワップ**: はい - [ホワイトペーパー](https://web.archive.org/web/20251115204624/https://ironfish.network/learn/whitepaper/introduction) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
-=======
-**[Iron Fish Network](https://ironfish.network/)**: Iron Fishはすべてのトランザクション（transaction）を暗号化し、機密性の高いアセット情報を公開ビューからシールドします。読み取り専用のビューイングキー（viewing key）により、コンプライアンスを維持しながら管理できます。Iron Fishは、分散型レイヤー1ブロックチェーンで、プルーフ・オブ・ワーク（PoW）に基づき、検閲耐性を備え、誰でもアクセスできるプロジェクトです。あらゆるトランザクションで強力なプライバシー（privacy）保証を提供するよう設計されています - **アセットスワップ**: はい - [ホワイトペーパー](https://ironfish.network/learn/whitepaper) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
->>>>>>> Stashed changes
 ***
 
 

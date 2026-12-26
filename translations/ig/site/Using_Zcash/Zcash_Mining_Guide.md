@@ -1,144 +1,144 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Zcash_Mining_Guide.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Ibe"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Peeji"/>
 </a>
 
-# Zcash Nduzi Ịgwụputa: Ịbanye na Mining Pool site na Iji Ngwaọrụ Onwe Gị
+# Zcash Ntuziaka ịgwụputa: Isonyere pool Ịgwụputa site na iji Ngwaọrụ Onwe Gị
 
-Tụnye Equihash ASIC (ma ọ bụ GPU ị ji eme ntụrụndụ) gị na pool, soro ndị ọzọ na-egwụputa kesaa ọrụ ahụ, ma nata ZEC ụgwọ a na-akwụ mgbe niile kama ichere ọtụtụ afọ ka ị gwụpụta block naanị gị.
+Tụnye Equihash ASIC (ma ọ bụ GPU maka ihe omume ntụrụndụ) gị n’ebe pool dị, soro ndị ọzọ na-egwụputa kerịta ọrụ ahụ, nweta ZEC ụgwọ a na-akwụ mgbe niile kama ichere ọtụtụ afọ ka ị chọta block naanị gị.
 
-> **Ihe ndị ọzọ ị ga-agụ**  
-> Maka ntuziaka bara uru ọzọ lekwasịrị anya na Nzuzo nke na-ekwu maka ịgwụputa n'ụlọ (gụnyere ọkụ eletrik 240 V na iji okpomọkụ eme ihe ọzọ), pool na-achọghị akaụntụ / KYC, ụgwọ a na-akwụ n'ụdị nke e chebere echebe, ịkwụ ụgwọ maka ịgwụputa n'ebe ọzọ, na ịgbazite hashrate, lee [minezec.org](https://minezec.org/). Ọ bụ akụrụngwa obodo nwere onwe ya.
+> **Ọgụgụ ọzọ**  
+> Maka ntuziaka ọzọ lekwasịrị anya na Nzuzo, nke na-akọwa ịgwụputa n’ụlọ (gụnyere ọkụ 240 V na iji okpomọkụ ọzọ), pool ndị na-achọghị akaụntụ / KYC, ụgwọ nke e chebere echebe, ịkwụ ụgwọ maka ịgwụputa nke onye ọzọ kwadoro, na ịgbazite hash rate, lee [minezec.org](https://minezec.org/). Ọ bụ akụrụngwa obodo nọọrọ onwe ya.
 
-## TL;DR
+## Na Nkenke
 
-* Zcash na-eji [Equihash](/zcash-tech/equihash) proof of work. ASIC na-achịkwa network ahụ, ya mere GPU bụkarị maka ndị na-eme ntụrụndụ na nnwale.
-* Ịgwụputa naanị gị anaghị achọtakarị block ma ọ bụrụ na ị nwere obere ngwa. Pool na-achịkọta hashrate, ma na-akwụ gị otu akụkụ nke block ọ bụla ọ chọtara.
-* Ị chọrọ ihe 3: Adreesị akpa ego Zcash maka ịnata ụgwọ, ngwa ịgwụputa, na ngwanrọ ịgwụputa (ma ọ bụ dashboard e wuru n'ime ASIC).
-* Họrọ Adreesị jikọtara ọnụ (`u1…`) maka ụgwọ nke e chebere echebe mgbe pool na-akwado ha. Chebe ụgwọ Oha ngwa ngwa.
-* Pool dị iche n'ihe gbasara ugwo (nke na-adịkarị 0–3%), usoro ịkwụ ụgwọ (PPLNS, PPS+, TIDES, wdg.), obere ụgwọ kacha nta, nkwado maka ụgwọ nke e chebere echebe, na ebe sava dị.
-* Buru ụzọ lelee ma ịgwụputa ọ ga-aba uru: ọnụ ahịa ọkụ eletrik, ọnụ ahịa ngwa, na ọnụ ahịa ZEC na-ekpebi ma ịgwụputa ga-eweta uru.
-* Ụzọ dị elu: gbaa node Zebra nke gị ma gwụpụta site na iji RPC `getblocktemplate` ya.
+* Zcash na-eji [Equihash](/zcash-tech/equihash) proof of work. ASIC na-achịkwa netwọk ahụ, ya mere GPU bụkarị maka ndị na-eme ihe omume ntụrụndụ na nnwale.
+* Ịgwụputa naanị gị anaghị achọtakarị block ma ọ bụrụ na ngwaọrụ gị pere mpe. Pool na-ejikọta hash rate ma na-enye gị òkè n’ime block ọ bụla ọ chọtara.
+* Ihe atọ dị gị mkpa: Adreesị akpa ego Zcash iji nata ụgwọ, ngwaọrụ ịgwụputa, na ngwanrọ ịgwụputa (ma ọ bụ dashboard e wuru n’ime ASIC).
+* Ọ bụrụ na pool na-akwado ha, họrọ Adreesị jikọtara ọnụ (`u1…`) maka ụgwọ nke e chebere echebe. Chebe ụgwọ Oha ngwa ngwa.
+* Pool dị iche na ugwo (ọ na-abụkarị 0–3%), usoro ịkwụ ụgwọ (PPLNS, PPS+, TIDES, wdg.), opekempe ịkwụ ụgwọ, nkwado nke e chebere echebe, na ebe sava dị.
+* Buru ụzọ lelee ma ọ bara uru: ọnụ ahịa ọkụ, ọnụ ahịa ngwaọrụ, na ọnụ ahịa ZEC na-ekpebi ma ịgwụputa ọ ga-eweta uru.
+* Ụzọ dị elu: rụọ Zebra nke gị ma ọ bụ node [Zakura](/zcash-tech/zakura-node), ma gwuoputa site na RPC `getblocktemplate` ya.
 
-## Nkọwa Ndị Dị Mkpa
+## Nkọwa bụ́ Isi
 
-Ịgwụputa bụ otú e si emepụta block ọhụrụ nke Zcash. Ndị na-egwụputa na-asọmpi idozi nsogbu mgbakọ na mwepụ Equihash; azịza mbụ ziri ezi na-agbakwunye block na-esote ma nweta ụgwọ block ahụ. Ka hashrate ị na-enye na-abawanye, otú ahụ ka ị na-enwekarị ohere imeri, ma n’ihu network nke taa, otu ngwa ịgba n’ụlọ ga-adịkarịchaghị emeri n’onwe ya.
+Ịgwụputa bụ ụzọ e si emepụta block Zcash ọhụrụ. Ndị na-egwụputa na-agba ọsọ idozi ihe mgbagwoju anya Equihash; azịza mbụ ziri ezi na-agbakwunye block na-esote ma na-eweta ụgwọ block. Ka hash rate unu na-enye na-abawanye, otú ahụ ka unu nwere ike imeri ugboro ugboro; ma n’ọnọdụ netwọk taa, otu igwe ịgwụputa dị n’ụlọ agaghị enwekarị ike imeri naanị ya.
 
-Pool na-edozi nsogbu ahụ. Pool na-enye onye ọ bụla na-egwụputa obere ọrụ a na-akpọ shares. Share ọ bụla a nabatara na-egosi na ị nyere hashrate. Mgbe onye ọ bụla nọ na pool chọtara block, a na-ekewa ụgwọ ahụ dịka shares si dị, a na-akwụkwa gị na akpaghị aka mgbe ego fọdụrụ na akaụntụ gị gafere obere ego kacha nta pool setịpụrụ.
+Pool ịgwụputa na-edozi nsogbu ahụ. Pool na-enye onye ọ bụla na-egwụputa obere ọrụ a na-akpọ shares. Share ọ bụla a nabatara na-egosi na i nyere hash rate. Mgbe onye ọ bụla n’ime pool chọtara block, a na-ekewa ụgwọ ahụ dịka shares si dị, a na-akwụkwa gị ụgwọ na-akpaghị aka ozugbo ego fọdụrụ na akaụntụ gị gafere opekempe pool ahụ.
 
-Ntọala a nwere akụkụ 5, nke a kọwara otu otu n'okpuru:
+Nhazi ahụ nwere akụkụ ise, a ga-akọwa ha otu otu n’okpuru:
 
 1. Adreesị akpa ego iji nata ụgwọ.
-2. Ngwaọrụ: tumadi ASIC Equihash (GPU bụ naanị maka ntụrụndụ/nnwale).
-3. Pool (enwere nhọrọ chọrọ akaụntụ na nke na-achọghị).
-4. Ngwanrọ ịgwụputa ejikọrọ na sava stratum pool, ebe `YOUR_ADDRESS.WORKER_NAME` bụ aha njirimara.
-5. Nlekota: shares a nabatara, hashrate, okpomọkụ, na ego a na-akwụbeghị.
+2. Ngwaọrụ: nke bụ isi bụ Equihash ASIC (GPU bụ naanị maka ihe omume ntụrụndụ / nnwale).
+3. Pool (enwere nhọrọ akaụntụ ma ọ bụ nke na-achọghị akaụntụ).
+4. Ngwanrọ ịgwụputa nke e jikọtara na sava stratum pool, yana `YOUR_ADDRESS.WORKER_NAME` dịka aha njirimara.
+5. Nleba anya: shares a nabatara, hash rate, okpomọkụ, na ego a na-akwụghị.
 
-## Okwu Mmalite
+## Okwu mmalite
 
-Zcash (ZEC) bụ cryptocurrency lekwasịrị anya na Nzuzo nke na-eji algọridim proof-of-work Equihash maka ịgwụputa. Ịgwụputa Zcash gụnyere iji ike mgbakọ nke kọmputa dozie nsogbu mgbakọ na mwepụ dị mgbagwoju anya, kwado Azụmahia, ma chekwaa network iji nweta ụgwọ ZEC. N'ihi na network ahụ siri ike ịgwụpụta na ya, anaghị atụ aro ka ọtụtụ ndị ọrụ gwụpụta naanị ha. Ịbanye na mining pool bụ ụzọ kacha mma isi nweta ụgwọ mgbe niile site n'ijikọta hash power gị na nke ndị ọzọ.
+Zcash (ZEC) bụ cryptocurrency lekwasịrị anya na Nzuzo, nke na-eji algọridim proof-of-work Equihash maka ịgwụputa. Ịgwụputa Zcash gụnyere iji ike mgbakọ na mwepụ dozie nsogbu mgbakọ dị mgbagwoju anya, kwado Azụmahia, ma chekwaa netwọk iji nweta ụgwọ ZEC. N’ihi na ihe isi ike nke netwọk ahụ dị elu, a naghị atụ aro ka ọtụtụ ndị ọrụ gwuoputa naanị ha. Isonyere pool ịgwụputa bụ ụzọ kachasị mma iji nweta ụgwọ na-aga n’ihu site n’ịjikọta hash power gị na nke ndị ọzọ.
 
-Nduzi a lekwasịrị anya n'ịgwụputa Zcash site n'iji ngwa nkeonwe. ASIC na-arụ ọrụ nke ọma karịa GPU nke ukwuu. Lelee ma ịgwụputa ọ ga-aba uru site na iji ngwá ọrụ dịka [WhatToMine](https://whattomine.com/) ma ọ bụ ihe mgbako [minezec.org](https://minezec.org/calculator/), n'ihi na ọnụ ahịa ọkụ eletrik, ọnụ ahịa ngwa, na ọnụ ahịa ZEC niile na-agbanwe nsonaazụ ya. Ịgwụputa nwere ike ghara ịba uru nye onye ọ bụla; nyochaa iwu obodo gị na ọnụ ahịa ọkụ eletrik.
+Ntuziaka a lekwasịrị anya n’ịgwụputa Zcash site na iji ngwaọrụ nke gị. ASIC na-arụ ọrụ nke ọma karịa GPU nke ukwuu. Lelee uru ị ga-enweta site na ngwá ọrụ dịka [WhatToMine](https://whattomine.com/) ma ọ bụ ihe mgbako [minezec.org](https://minezec.org/calculator/), n’ihi na ọnụ ahịa ọkụ, ọnụ ahịa ngwaọrụ, na ọnụ ahịa ZEC na-agbanwe ihe ga-esi na ya pụta. Ịgwụputa nwere ike ọ gaghị abara onye ọ bụla uru; nyochaa iwu mpaghara unu na ọnụego ọkụ eletrik.
 
-### Oge block na ụgwọ
+### Oge block na ụgwọ ọrụ
 
-NU7 gbanyere ZIP 218, nke belatara oge e bu n'obi ka block were site na sekọnd 75 ruo sekọnd 25 (block 3,456 kwa ụbọchị) ma debe ụgwọ block na 0.52083333 ZEC. N'ime ụgwọ ahụ, 80% na-aga n'aka onye na-egwụputa (~0.4167 ZEC), 12% na-aga n'ego ndị ji coin na-achịkwa, 8% na-agakwa Zcash Community Grants. Ego a na-ewepụta kwa ụbọchị ka dị ihe dịka ọ dị tupu NU7 n'ihi na block na-abịa ugboro 3 karịa. Oge halving bụ block 5,040,000. Lee [Zcash Iwu Ego](/zcash-tech/zcash-monetary-policy) maka usoro zuru ezu.
+NU7 mere ka ZIP 218 rụọ ọrụ, nke mere ka oge e lekwasịrị anya maka block si na sekọnd 75 ruo sekọnd 25 (block 3,456 kwa ụbọchị), ma debe ụgwọ ntọala block na 0.52083333 ZEC. N’ime ụgwọ ntọala ọ bụla, 80% na-aga n’aka onye na-egwụputa (~0.4167 ZEC), 12% na-aga n’ego nke ndị ji mkpụrụ ego na-achịkwa, 8% na-agakwa Zcash Community Grants. Ọnụ ego a na-ewepụta kwa ụbọchị ka dị ihe dịka otu o si dị tupu NU7, n’ihi na block na-abịa ugboro atọ karịa. Oge halving bụ block 5,040,000. Lee [Zcash Iwu gbasara Ego](/start-here/zcash-monetary-policy) maka usoro zuru ezu.
 
-Nye onye na-egwụputa, nke a pụtara na block na pool share na-abịa ugboro ugboro, ma ụgwọ nke ọ bụla pere mpe. Otu akụkụ ụgwọ kwa ụbọchị ị na-atụ anya inweta ka dabere na hashrate gị ma e jiri ya tụnyere network niile.
+Nye onye na-egwụputa, nke a pụtara na block na shares pool ga na-abịa ugboro ugboro, ma ụgwọ nke ọ bụla ga-adị ntakịrị. Òkè ị tụrụ anya inweta n’ime ụgwọ kwa ụbọchị ka dabere n’otú hash rate gị si tụnyere nke netwọk niile.
 
-## Ihe Ndị A Chọrọ
+## Ihe Achọrọ
 
 ### Ngwaọrụ
 
-**Ịgwụputa na ASIC (akwadoro):**
+**Ịgwụputa site na ASIC (nke a tụrụ aro):**
 
-- ASIC dakọtara na Equihash dịka Bitmain Antminer Z15 Pro (~840 kSol/s, ~2,780 W) ma ọ bụ ngwa usoro Z15 ndị bu ya ụzọ.
-- ASIC Equihash zuru oke nke ugbu a na-achọkarị sekit ọkụ eletrik pụrụ iche nke 200–240 V (dịka nke igwe nkụ uwe). Hazie maka ibu ọkụ eletrik na-aga n'ihu na ntinye ọkụ eletrik kwesịrị ekwesị.
-- Igwe ndị a na-eme mkpọtụ nke ukwuu (~75 dB) ma na-ewepụta okpomọkụ dị ukwuu. Ha dabara maka ebe pụrụ iche dịka ebe a na-adọba ụgbọala, ebe ọrụ aka, ma ọ bụ n'èzí. N'oge ọnwa oyi, a pụrụ iji okpomọkụ ahụ kpoo ụlọ.
-- Zụta n'aka ndị a pụrụ ịtụkwasị obi. A ka na-emepụta ngwa nta nke na-eji obere ọkụ maka ụlọ; nyochaa nkọwa ha tupu ịzụta.
+- ASIC dakọtara na Equihash dịka Bitmain Antminer Z15 Pro (~840 kSol/s, ~2,780 W) ma ọ bụ ngwaọrụ usoro Z15 ochie.
+- ASIC Equihash zuru oke nke oge ugbu a na-achọkarị sekit ọkụ 200–240 V pụrụ iche (dị ka oghere ọkụ maka igwe nkụ uwe). Hazie maka ibu ọkụ na-aga n’ihu na ntinye ọkụ eletrik kwesịrị ekwesị.
+- Igwe ndị a na-eme mkpọtụ nke ukwuu (~75 dB) ma na-emepụta okpomọkụ dị ukwuu. Ha dabara maka ebe pụrụ iche dịka ebe a na-adọba ụgbọala, ebe ọrụ, ma ọ bụ n’èzí. Enwere ike iji okpomọkụ ha kpoo ụlọ n’oge ọnwa oyi.
+- Zụta n’ebe a pụrụ ịtụkwasị obi. A ka na-emepụta ngwaọrụ obere karịa / na-eji obere ọkụ maka ụlọ; nyochaa nkọwa ya tupu ịzụta.
 
-**Ịgwụputa na GPU (naanị maka ntụrụndụ / nnwale):**
+**Ịgwụputa site na GPU (naanị maka ihe omume ntụrụndụ / nnwale):**
 
 - GPU NVIDIA ma ọ bụ AMD nwere opekata mpe 4 GB VRAM (dịka RTX 3060 ma ọ bụ nke yiri ya).
-- Ha anaghị arụ ọrụ nke ọma ka ASIC ma e jiri ya tụnyere. Ngwa nwere ọtụtụ GPU nwere ike inweta hashrate dị ntakịrị, ma ha anaghị asọmpi n'ihe gbasara ị nweta uru.
+- Ha anaghị arụ ọrụ nke ọma dịka ASIC. Igwe nwere ọtụtụ GPU nwere ike iru hash rate dị ala, mana ha anaghị asọ mpi n’ihe gbasara uru.
 - Ọ chọrọ motherboard kwesịrị ekwesị, PSU zuru ezu, na sistemụ jụrụ oyi dị mma.
 
-**N'ozuzu:** Ịntanetị kwụsiri ike na kọmputa maka ịtọlite/nlekota. ASIC na-achịkwa network.
+**N’izugbe:** Ịntanetị kwụsiri ike na kọmputa iji hazie / nyochaa. ASIC na-achịkwa netwọk ahụ.
 
-### Ngwanrọ
+### Sọftụwia
 
-- **Sistemụ arụmọrụ:** Windows 10/11 ma ọ bụ Linux (Ubuntu ka mma maka nkwụsi ike).
+- **Sistemụ arụmọrụ:** Windows 10/11 ma ọ bụ Linux (a tụrụ aro Ubuntu maka nkwụsi ike).
 - **Ngwanrọ ịgwụputa:**
-  - Maka ASIC: Jiri firmware/dashboard e wuru n'ime ngwaọrụ nke onye nrụpụta (dịka interface webụ nke Bitmain).
-  - Maka GPU: lolMiner (na-akwado AMD/NVIDIA), GMiner, ma ọ bụ miniZ (lekwasịrị anya na NVIDIA). Budata na ebe nchekwa GitHub gọọmentị (dịka github.com/Lolliedieb/lolMiner-releases).
-- **E-akpa ego:** E-akpa ego Zcash iji nata ụgwọ. Ndị akwadoro:
+  - Maka ASIC: Jiri firmware/dashboard e wuru n’ime ya nke onye nrụpụta nyere (dịka interface webụ Bitmain).
+  - Maka GPU: lolMiner (na-akwado AMD/NVIDIA), GMiner, ma ọ bụ miniZ (nke lekwasịrị anya na NVIDIA). Budata ha na ebe nchekwa GitHub gọọmentị (dịka github.com/Lolliedieb/lolMiner-releases).
+- **E-akpa ego:** E-akpa ego Zcash iji nata ụgwọ. Ndị a ka a tụrụ aro:
   - Nke e chebere echebe / jikọtara ọnụ: ZODL Wallet, Zingo (Mobile/Desktop), Zkool (mobile/desktop).
-  - Họrọ Adreesị jikọtara ọnụ (`u1…`) maka ụgwọ nke e chebere echebe mgbe pool na-akwado ha.
-  - Adreesị Oha (`t1…`) dị mfe karị iji, ma Nzuzo ha pere mpe — chebe ha ngwa ngwa.
-  - Budata na [wallets](/using-zcash/wallets). Debe Mkpuru mgbake gị n'ebe nchekwa.
+  - Maka ụgwọ nke e chebere echebe, họrọ Adreesị jikọtara ọnụ (`u1…`) ma ọ bụrụ na pool na-akwado ya.
+  - Adreesị Oha (`t1…`) dị mfe iji, mana ha na-enye Nzuzo dị nta — chebe ego ngwa ngwa.
+  - Budata na [wallets](/using-zcash/wallets). Debe Mkpuru mgbake gị n’ebe nchekwa.
 
-### Ihe Ndị Ọzọ
+### Ndị ọzọ
 
-- **Ọkụ eletrik:** Jiri nlezianya gbakọọ ụgwọ ya. Z15 Pro na-eji ~2.8 kW mgbe niile.
-- **Antivirus:** Gbanyụọ ya mgbe ị na-edozi ngwa n'ihi na ọ nwere ike ịkọwa ndị na-egwụputa dị ka ihe iyi egwu.
-- **Ihe gbasara Nzuzo:** Coin ndị e gwụrụpụta ọhụrụ enweghị akụkọ ịzụta ha na on-chain. Ihe ngosi off-chain (ndekọ ịzụta ngwa, ụgwọ ọkụ eletrik, Adreesị IP e ji jikọọ na pool) ka nwere ike ịdị. Họrọ pool na-achọghị akaụntụ na ụgwọ nke e chebere echebe mgbe o kwere omume.
+- **Ọkụ eletrik:** Gbakọọ ọnụ ahịa ya nke ọma. Z15 Pro na-eji ~2.8 kW na-aga n’ihu.
+- **Antivirus:** Gbanyụọ ya n’oge nhazi, n’ihi na ọ nwere ike ịhụ ngwanrọ ịgwụputa dịka ihe iyi egwu.
+- **Ihe gbasara Nzuzo:** Mkpụrụ ego e gwupụtara ọhụrụ enweghị akụkọ ịzụta na on-chain. Ihe na-eme n’èzí chain (ndekọ ịzụta ngwaọrụ, ụgwọ ọkụ, Adreesị IP e zigara pool) ka nwere ike ịdị. Họrọ pool ndị na-achọghị akaụntụ na ụgwọ nke e chebere echebe ma ọ bụrụ na o kwe omume.
 
-## Ntuziaka Nzọụkwụ Nzọụkwụ Maka Ịbanye na Mining Pool
+## Ntuziaka Nzọụkwụ site na Nzọụkwụ Maka Isonyere Pool Ịgwụputa
 
 ### Nzọụkwụ 1: Hazie E-akpa ego Zcash Gị
 
-1. Budata ma wụnye e-akpa ego na webụsaịtị Zcash gọọmentị [wallets](/using-zcash/wallets).
-2. Mepụta e-akpa ego ọhụrụ ma debe Mkpuru mgbake gị n'ebe nchekwa.
-3. Mepụta Adreesị nnata. Họrọ Adreesị jikọtara ọnụ (`u1…`) maka ụgwọ nke e chebere echebe ma ọ bụrụ na pool na-akwado ya. Dee ya.
+1. Budata ma wụnye e-akpa ego site na webụsaịtị gọọmentị Zcash [wallets](/using-zcash/wallets).
+2. Mepụta e-akpa ego ọhụrụ ma debe Mkpuru mgbake gị n’ebe nchekwa.
+3. Mepụta Adreesị nnata ego. Họrọ Adreesị jikọtara ọnụ (`u1…`) maka ụgwọ nke e chebere echebe ma ọ bụrụ na pool na-akwado ya. Detuo ya.
 4. Ọ bụrụ na ị na-eji Adreesị Oha (`t1…`), jiri ya naanị maka ịgwụputa ma chebe ego ahụ ngwa ngwa.
 
 ### Nzọụkwụ 2: Kwadebe Ngwaọrụ Gị
 
 **Maka ASIC:**
 
-1. Jikọọ ASIC na sekit ọkụ eletrik 200–240 V kwesịrị ekwesị na Ethernet.
-2. Chọta Adreesị IP ya site na iji ihe nyocha network ma ọ bụ ngwá ọrụ onye nrụpụta.
-3. Banye na web dashboard (aha njirimara na paswọọdụ mbụ na-abụkarị root/root — gbanwee ha).
+1. Jikọọ ASIC na sekit ọkụ 200–240 V kwesịrị ekwesị na Ethernet.
+2. Chọta Adreesị IP ya site na iji ihe nyocha netwọk ma ọ bụ ngwá ọrụ onye nrụpụta nyere.
+3. Mepee dashboard webụ (aha njirimara na paswọọdụ ndabara na-abụkarị root/root — gbanwee ha).
 
-**Maka GPU (ntụrụndụ naanị):**
+**Maka GPU (naanị maka ihe omume ntụrụndụ):**
 
-1. Wụnye GPU n'ime PC gị ma melite drivers (NVIDIA: GeForce Experience; AMD: Radeon Software).
-2. Mee overclock ma ọ bụrụ na ị ma ya (jiri MSI Afterburner maka nkwụsi ike; gbalịa +100-200 core clock, -500 memory iji belata ọkụ eletrik a na-eji).
+1. Wụnye GPU n’ime PC gị ma melite drivers (NVIDIA: GeForce Experience; AMD: Radeon Software).
+2. Mee overclock ma ọ bụrụ na ị ma ya (jiri MSI Afterburner ka ọ kwụsie ike; chọọ +100-200 core clock, -500 memory iji rụọ ọrụ nke ọma).
 
-> **Ịdọ aka ná ntị:** Hụ na ikuku na-agafe nke ọma. Ịgwụputa na-ewepụta okpomọkụ dị ukwuu. Malite na obere ihe iji nwalee.
+> **Ịdọ aka ná ntị:** Gbaa mbọ hụ na ikuku na-agafe nke ọma. Ịgwụputa na-emepụta nnukwu okpomọkụ. Malite n’obere iji nwalee.
 
-### Nzọụkwụ 3: Họrọ ma Sonyere Mining Pool
+### Nzọụkwụ 3: Họrọ Pool Ịgwụputa ma Soro Ya
 
-Mining pool na-ekesa ọrụ ma na-ekekọrịta ụgwọ dịka hashrate ị nyere si dị. Họrọ dabere na ugwo (nke na-abụkarị 0–3%), usoro ịkwụ ụgwọ, obere ụgwọ kacha nta, nkwado nke e chebere echebe/jikọtara ọnụ, ebe sava dị (latency dị ala), ntụkwasị obi, na ma achọrọ akaụntụ ma ọ bụ KYC.
+Pool ịgwụputa na-ekesa ọrụ ma na-ekekọrịta ụgwọ dịka hash rate unu nyere si dị. Họrọ dabere na ugwo (ọ na-abụkarị 0–3%), usoro ịkwụ ụgwọ, opekempe ịkwụ ụgwọ, nkwado nke e chebere echebe / jikọtara ọnụ, ebe sava dị (latency dị ala), ntụkwasị obi, yana ma akaụntụ ma ọ bụ KYC dị mkpa.
 
-**Pool ndị obodo na-eji.** Ugwo, obere ego kacha nta a na-akwụ, na iwu na-agbanwe — kwenye ha na webụsaịtị pool nke ọ bụla:
+**Pool ndị obodo na-eji.** Ugwo, opekempe ịkwụ ụgwọ, na iwu nwere ike ịgbanwe — gosi ha n’ebe nrụọrụ weebụ pool nke ọ bụla:
 
 - **2Miners** (zec.2miners.com): ugwo ~1%, PPLNS (enwerekwa nhọrọ solo), ndebanye aha adịghị mkpa.
-- **F2Pool** (zec.f2pool.com): usoro ụdị PPS+, na-akwado ọtụtụ coin.
+- **F2Pool** (zec.f2pool.com): ụdị PPS+, nkwado ọtụtụ mkpụrụ ego.
 - **ViaBTC** (zec.viabtc.com): nhọrọ PPS+/PPLNS, sava zuru ụwa ọnụ.
-- **AntPool** (zec.antpool.com): metụtara Bitmain, dabara na ASIC.
-- **Foundry Zcash Pool** (foundrydigital.com/foundry-zcash-pool/): Mining pool Zcash ọkachamara nke Foundry Digital na-arụ. Ọ na-eji ụgwọ PPLNS, na-enye nlekota ụgwọ Oha na nkwado dị elu maka ụlọ ọrụ. Ọ kacha dabara ndị na-egwụputa ASIC nke ụlọ ọrụ na nke buru ibu; ọ chọrọ nkwenye akaụntụ.
-- **Luxor**: Pool ochie a ma ama nwere nhọrọ FPPS.
-- **Sovright** (mining.sovright.com): Pool Zcash e wuru na Stratum V2, nke na-arụ ọrụ dịka public testnet. Enweghị ụgwọ ZEC a na-akwụ ugbu a, ya mere were ya dị ka ụzọ isi nwalee ntọala gị kama ebe ị ga-esi nweta ego. Lee ngalaba pụrụ iche dị n'okpuru maka nkọwa.
-- Ndị ọzọ: Kryptex Pool, Sluicey, na obere nhọrọ ndị na-achọghị akaụntụ.
+- **AntPool** (zec.antpool.com): nke metụtara Bitmain, dabara maka ASIC.
+- **Foundry Zcash Pool** (foundrydigital.com/foundry-zcash-pool/): pool ịgwụputa Zcash ọkachamara nke Foundry Digital. Ọ na-eji ịkwụ ụgwọ PPLNS, na-enye ụzọ doro anya iji soro ụgwọ yana nkwado nke ọkwa ụlọ ọrụ. Ọ kacha dabara maka ndị na-egwụputa ASIC nke ụlọ ọrụ na ndị nwere nnukwu ngwaọrụ; ọ chọrọ nkwenye akaụntụ.
+- **Luxor**: Pool guzosiri ike nke nwere nhọrọ FPPS.
+- **Sovright** (mining.sovright.com): Pool Zcash e wuru na Stratum V2, nke na-arụ ọrụ dịka testnet ọha. Enwebeghị ịkwụ ụgwọ ZEC n’ezie, ya mere were ya dịka ụzọ iji nwalee nhazi gị kama ebe a ga-enweta ego. Lee ngalaba pụrụ iche dị n’okpuru maka nkọwa.
+- Ndị ọzọ: Kryptex Pool, Sluicey, na nhọrọ nta ndị na-achọghị akaụntụ.
 
-Maka ndekọ lekwasịrị anya na Nzuzo nke na-ebute pool na-achọghị akaụntụ / KYC ụzọ (gụnyere nhọrọ nwere coinbase nke e chebere echebe ma ọ bụ ụgwọ `u1`), lee [minezec.org/pools](https://minezec.org/pools/). Họrọ pool ndị pere mpe mgbe o kwere omume iji kwado decentralized. Na-enyocha mgbe niile stratum endpoint, ugwo, na iwu ịkwụ ụgwọ dị ugbu a na webụsaịtị pool n'onwe ya.
+Maka ndepụta ebe lekwasịrị anya na Nzuzo nke na-ebute pool ndị na-achọghị akaụntụ / KYC ụzọ (gụnyere nhọrọ nwere coinbase nke e chebere echebe ma ọ bụ ịkwụ ụgwọ `u1`), lee [minezec.org/pools](https://minezec.org/pools/). Ọ bụrụ na o kwe omume, họrọ pool ndị pere mpe iji kwado decentralized. Na-enyocha adreesị stratum, ugwo, na iwu ịkwụ ụgwọ dị ugbu a n’ebe nrụọrụ weebụ pool n’onwe ya mgbe niile.
 
-1. Gaa na webụsaịtị pool (ma ọ bụ dee Adreesị stratum maka pool ndị na-achọghị akaụntụ).
+1. Gaa na webụsaịtị pool (ma ọ bụ detuo Adreesị stratum maka pool ndị na-achọghị akaụntụ).
 2. Mepụta akaụntụ ma ọ bụrụ na achọrọ ya, ma ọ bụ jiri Adreesị akpa ego gị ozugbo.
 3. Tinye Adreesị akpa ego Zcash gị maka ịnata ụgwọ.
-4. Dee sava stratum pool na port maka mpaghara gị.
+4. Detuo sava stratum pool na ọdụ ụgbọ mmiri maka mpaghara gị.
 
 ### Nzọụkwụ 4: Wụnye ma Hazie Ngwanrọ Ịgwụputa
 
 **Maka ASIC (ọmụmaatụ: Bitmain Antminer):**
 
-1. Banye na web dashboard.
+1. Banye na dashboard webụ.
 2. Gaa na Miner Configuration.
 3. Tinye nkọwa pool:
-   - URL: `stratum+tcp://zec.2miners.com:1010` (ma ọ bụ endpoint pool tụrụ aro)
+   - URL: `stratum+tcp://zec.2miners.com:1010` (ma ọ bụ ebe njikọ pool tụrụ aro)
    - Aha njirimara: `YOUR_WALLET_ADDRESS.WORKER_NAME`
-   - Paswọọdụ: `x` (ma ọ bụ dịka pool si kwuo)
-4. Chekwaa ma malitegharịa onye na-egwụputa.
+   - Paswọọdụ: `x` (ma ọ bụ dịka pool kwuru)
+4. Chekwaa ma malitegharịa miner.
 
 **Maka GPU (ọmụmaatụ: lolMiner):**
 
@@ -146,60 +146,60 @@ Maka ndekọ lekwasịrị anya na Nzuzo nke na-ebute pool na-achọghị akaụ
 lolMiner.exe --coin ZEC --pool zec.2miners.com:1010 --user YOUR_WALLET_ADDRESS.WORKER_NAME --pass x
 ```
 
-Dochie `YOUR_WALLET_ADDRESS` na Adreesị ZEC gị ma tọọ aha worker. Jiri sava mpaghara mgbe ha dị (dịka `eu.zec.2miners.com:1010`).
+Dochie `YOUR_WALLET_ADDRESS` na Adreesị ZEC gị ma tọọ aha worker. Jiri sava mpaghara ma ọ bụrụ na ha dị (dịka `eu.zec.2miners.com:1010`).
 
-**Maka ngwanrọ ọzọ (dịka GMiner):**
+**Maka ngwanrọ ndị ọzọ (dịka GMiner):**
 
 ```bash
 miner.exe --algo 125_4 --server zec.2miners.com:1010 --user YOUR_WALLET_ADDRESS.WORKER_NAME --pass x
 ```
 
-**Nnwale:** Gbaa ya nkeji 10–15; lelee console maka shares a nabatara na hashrate.
+**Nnwale:** Gbaa ya ruo nkeji 10–15; lelee console maka shares a nabatara na hash rate.
 
-### Nzọụkwụ 5: Malite Ịgwụputa ma Nyochaa
+### Nzọụkwụ 5: Malite Ịgwụputa ma Lekọta Ya
 
-1. Mepee onye na-egwụputa: ọ ga-ejikọ na pool ma malite izipu shares.
+1. Mepee miner: ọ ga-ejikọta na pool ma malite izipu shares.
 2. Nyochaa site na:
-   - Dashboard pool (chọọ site na Adreesị akpa ego maka pool na-achọghị akaụntụ): hashrate, ego a na-akwụbeghị, na stats.
-   - Console ngwanrọ ma ọ bụ dashboard ASIC: njehie, okpomọkụ (debe ya n'ime oke onye nrụpụta setịpụrụ).
-   - Ngwá ọrụ: Jiri HiveOS ma ọ bụ SimpleMining OS maka ijikwa rig site n'ebe dị anya.
-3. Ịkwụ ụgwọ: Ọtụtụ pool na-akwụ na akpaghị aka mgbe i ruru obere ego kacha nta (dịka 0.05 ZEC). Lelee iwu pool.
+   - Dashboard pool (maka pool ndị na-achọghị akaụntụ, chọọ site na Adreesị akpa ego): hash rate, ego a na-akwụghị, na ọnụ ọgụgụ.
+   - Console ngwanrọ ma ọ bụ dashboard ASIC: njehie, okpomọkụ (debe ya n’ókè onye nrụpụta kwuru).
+   - Ngwá ọrụ: Jiri HiveOS ma ọ bụ OS SimpleMining maka njikwa igwe ịgwụputa dịpụrụ adịpụ.
+3. Ịkwụ ụgwọ: Ọtụtụ pool na-akwụ na-akpaghị aka mgbe ị ruru opekempe (dịka 0.05 ZEC). Lelee iwu pool.
 
-### Nlekota Foundry Zcash Pool
+### Nleba anya Pool Foundry Zcash
 
-Maka ndị ọrụ Pool Foundry Zcash:
+Maka ndị ọrụ Foundry Zcash Pool:
 
-- Nyochaa arụmọrụ onye na-egwụputa site na dashboard pool Foundry.
+- Nyochaa arụmọrụ miner site na dashboard pool Foundry.
 - Lelee:
-  - Workers na-arụ ọrụ
-  - Hashrate a kọrọ
+  - Ndị worker na-arụ ọrụ
+  - Hash rate a kọrọ
   - Shares a nabatara
-  - Ụgwọ e mere atụmatụ
+  - Ụgwọ ọrụ a tụrụ anya
   - Ọnọdụ ịkwụ ụgwọ
 
-N'ihi na Foundry na-eji usoro ụgwọ PPLNS, ụgwọ ịgwụputa na-adabere na shares e nyere n'ime oge ụgwọ pool, kama ịdabere naanị na hashrate ozugbo.
+N’ihi na Foundry na-eji ụdị ụgwọ PPLNS, ụgwọ ịgwụputa na-adabere na shares e nyere n’ime oge nlele ụgwọ pool kama ịdabere naanị na hash rate ozugbo.
 
-Omume nlekota akwadoro:
+Ụzọ nleba anya a tụrụ aro:
 
-- Tulee hashrate dashboard ASIC na hashrate Foundry kọrọ.
-- Nyochaa shares a jụrụ ajụ, shares oge ha gafere, ma ọ bụ nsogbu njikọ.
-- Debe njikọ network kwụsiri ike n'ihi na oge ọrụ kwụsịrị na-ebelata shares ezitere na ụgwọ i nwere ike inweta.
+- Tulee hash rate dashboard ASIC na hash rate Foundry kọrọ.
+- Nyochaa shares a jụrụ, shares ochie, ma ọ bụ nsogbu njikọ.
+- Debe njikọ netwọk kwụsiri ike n’ihi na nkwụsị na-ebelata shares e zigara na ụgwọ enwere ike inweta.
 
-## Ụzọ Ndị Ọzọ Ị Ga-esi Nweta Hashrate
+## Ụzọ Ndị Ọzọ Isi Nweta Hash Rate
 
-- **Ịkwụ ụgwọ maka ịgwụputa n'ebe ọzọ:** Igwe ahụ bụ nke gị; ụlọ ọrụ na-elekọta ọkụ eletrik, jụrụ oyi, na ọtụtụ mgbe nrụzi. Ị ka na-ahọrọ pool na Adreesị akpa ego a ga-eji kwụọ gị. Lee [minezec.org hosted mining](https://minezec.org/hosting/).
-- **Ịgbazite hashrate:** Gbazite hashrate Equihash n'ahịa ma jikọọ ya na pool. Ị gaghị echekwa ngwa ahụ, ma ụgwọ nwere ike karịa ego ị nwetara, ọnụ ahịa ya na-agbanwekwa. Lee [minezec.org hashrate rental](https://minezec.org/rental/).
+- **Ịgwụputa nke onye ọzọ kwadoro:** Igwe ahụ bụ nke gị; ebe ahụ na-ahụ maka ọkụ, jụrụ oyi, na ọtụtụ mgbe mmezi. Ị ka na-ahọrọ pool na Adreesị ịkwụ ụgwọ. Lee [minezec.org hosted mining](https://minezec.org/hosting/).
+- **Ịgbazite hash rate:** Gbazite hash rate Equihash n’ebe a na-ere ma ọ bụ na-agbazinye ya ma tụnye ya n’ebe pool dị. Ị gaghị achọ ebe ị ga-edobe ngwaọrụ, mana ọnụ ahịa nwere ike karịa ego a na-enweta, ọnụ ahịa ya na-agbanwekwa. Lee [minezec.org hashrate rental](https://minezec.org/rental/).
 
-## Sovright: Testnet Pool na Relay Network
+## Sovright: Pool Testnet na Netwọk Relay
 
-Sovright (sovright.com) na-arụ mining pool Stratum V2 na relay network block dị iche. Ha na-arụ ọrụ dị iche iche, ya mere a kọwara ha iche iche n'okpuru.
+Sovright (sovright.com) na-arụ pool ịgwụputa Stratum V2 na netwọk relay block dị iche. Ha na-arụ ọrụ dị iche iche, ya mere akọwara ha iche iche n’okpuru.
 
-### Mining Pool (mining.sovright.com)
+### Pool Ịgwụputa (mining.sovright.com)
 
-Pool Sovright na-arụ na public Zcash testnet (NU6, Stratum V2), ọ bụghị mainnet. Testnet anaghị akwụ ezigbo ZEC. Jiri ya nwalee nhazi onye na-egwụputa gị, ọ bụghị iji nweta ego.
+Pool Sovright na-arụ ọrụ na testnet ọha Zcash (NU6, Stratum V2), ọ bụghị mainnet. Testnet anaghị akwụ ezigbo ZEC. Jiri ya nwalee nhazi miner gị, ọ bụghị iji nweta ego.
 
-- A chọghị akaụntụ iji malite. Tụnye onye na-egwụputa CPU ma ọ bụ ASIC Equihash na pool, shares gị ga-apụta na dashboard dị ndụ.
-- Sovright na-ebipụta proxy Stratum V2 open source maka ndị na-egwụputa chọrọ ịhọrọ block template nke ha kama iji naanị ọrụ pool na-enye:
+- Ọ dịghị mkpa ịmepụta akaụntụ iji malite. Tụnye miner CPU ma ọ bụ ASIC Equihash gị n’ebe pool dị, shares gị ga-apụta na dashboard dị ndụ.
+- Sovright na-ebipụtakwa proxy Stratum V2 nke koodu ya ghe oghe, maka ndị na-egwụputa chọrọ ịhọrọ block template nke ha kama ịnara naanị ọrụ pool:
 
   ```bash
   git clone https://github.com/sovright/mining-infra
@@ -208,7 +208,7 @@ Pool Sovright na-arụ na public Zcash testnet (NU6, Stratum V2), ọ bụghị 
   ./target/release/sovright-v1-stratum-proxy --listen 0.0.0.0:3334 --upstream 34.28.134.13:3333
   ```
 
-  Tụnye onye na-egwụputa gị na proxy kama ijikọ ya na pool ozugbo:
+  Tụnye miner gị na proxy kama ijikọ ya na pool ozugbo:
 
   ```
   stratum+tcp://<your-proxy-ip>:3334
@@ -216,26 +216,26 @@ Pool Sovright na-arụ na public Zcash testnet (NU6, Stratum V2), ọ bụghị 
 
   jiri aha worker dịka `yourname.rig1`.
 
-- Ibe transparency nke Sovright na-ekwu na iwu ha bụ itinye Azụmahia niile nke e chebere echebe, n'adịghị ka ụfọdụ pool na-ewepụ ha. A na-etinye attestation e binyere aka na block ọ bụla ka e wee nwee ike nyochaa iwu ahụ n'onwe ya.
-- Mepụta akaụntụ na mining.sovright.com (Google ma ọ bụ jiri email banye) iji soro workers nke gị kama iji data dashboard ihe atụ.
+- Peeji Oha nke Sovright na-ekwu na iwu ya bụ itinye Azụmahia niile, gụnyere nke e chebere echebe, n’adịghị ka ụfọdụ pool na-ewepụ ha. A na-etinye nkwenye e binyere aka na block nke ọ bụla ka e wee nwee ike nyochaa iwu ahụ n’onwe ya.
+- Mepụta akaụntụ na mining.sovright.com (Google ma ọ bụ jiri email banye) iji soro ndị worker nke gị kama iji data dashboard ihe atụ.
 
-### Relay Network (relay.sovright.com)
+### Netwọk Relay (relay.sovright.com)
 
-Sovright na-arụkwa public block relay network na mainnet Zcash. Mgbe pool chọtara block, ọsọ block ahụ ji erute network ndị ọzọ na-ekpebi ugboro ole a ga-ahapụ ya ka ọ bụrụ orphan, ya bụ, ọ tụfuru asọmpi ịgbasa block ahụ, ụgwọ ya efunahụkwa. Relay ahụ na-eziga block gafee mpaghara 4 site na iji compact block relay na forward error correction.
+Sovright na-arụkwa netwọk relay block ọha dị iche na mainnet Zcash. Mgbe pool chọtara block, ọsọ block ahụ ji erute netwọk ndị ọzọ na-ekpebi ugboro ole a ga-atụfu ya dịka orphan; nke a pụtara na ọ tụfuru asọmpi mgbasa ozi, ụgwọ ya efukwaala. Relay ahụ na-ebufe block gafee mpaghara anọ site na iji compact block relay na mgbazi njehie mgbasa ozi.
 
-Dashboard ọha na-egosi mmetụta ya ozugbo: mpaghara ejikọrọ na relay na-ahụ block ọhụrụ n'ime obere oge nke na-erughị ọkara oge mgbasa ozi peer-to-peer nkịtị na-ewe, dashboard ahụ na-esokwa orphan rate dị ugbu a nke network.
+Dashboard ọha na-egosi ihe na-eme ozugbo: mpaghara jikọrọ na relay na-ahụ block ọhụrụ n’oge dị nnọọ ala karịa ọkara oge mgbasa ozi peer to peer nkịtị na-ewe, dashboard ahụ na-esokwa ọnụego orphan netwọk dị ndụ.
 
-Nke a bụ akụrụngwa maka ndị na-arụ pool, ọ bụghị ndị mmadụ n'otu n'otu na-egwụputa. Ebe nchekwa mining-infra open source nke Sovright na-akọwa submitblock relay gateway iji zipu block a chọtara n'ime mesh ngwa ngwa karịa native P2P. Iji jikọọ, kpọtụrụ Sovright ozugbo (support@sovright.com) maka Adreesị relay peer na igodo auth.
+Nke a bụ akụrụngwa maka ndị na-arụ pool, ọ bụghị maka ndị mmadụ n’otu n’otu na-egwụputa. Ebe nchekwa mining-infra Sovright nke koodu ya ghe oghe na-akọwa submitblock relay gateway iji zipụ block ndị a chọtara n’ime mesh ngwa ngwa karịa P2P e wuru n’ime ya. Iji jikọọ, kpọtụrụ Sovright ozugbo (support@sovright.com) maka Adreesị relay peer na igodo auth.
 
-## Ịgwụputa n’onwe gị na node Zebra
+## Ịgwụputa megide node Zebra nke gị
 
-Ihe niile dị n’elu na-eduga onye na-egwụputa gị na pool onye ọzọ. Ụzọ nke ọzọ bụ ịrụ node n’onwe gị ma mee ka ngwanrọ ị na-eji egwuputa rịọ ya maka ọrụ. Ebe ọ bụ na zcashd kwụsịrị ịrụ ọrụ na 18 July 2026, nke a pụtara [Zebra](/zcash-tech/zebra-full-node), node nke ngalaba a na-ekwu maka ya.
+Ihe niile dị n’elu na-eduga onye na-egwụputa gị n’ebe pool onye ọzọ nọ. Ụzọ ọzọ bụ ịrụ node n’onwe gị, ka ngwanrọ ịgwụputa gị rịọ ya maka ọrụ. Ebe ọ bụ na zcashd kwụsịrị ịrụ ọrụ na 18 July 2026, nke a pụtara [Zebra](/zcash-tech/zebra-full-node), node nke ngalaba a na-ekwu maka ya.
 
-Ọrụ Zebra dị ntakịrị ma doo anya: ọ na-ewu ndebiri block ma na-anabata block ndị a chọtara site na RPC interface ya. Ngwanrọ ịgụpụta hash na-arụ ọrụ ahụ, ebe ngwanrọ pool na-ahụ maka ikesa ụgwọ ọrụ n’etiti ọtụtụ ndị na-egwụputa. Ma ịgụpụta naanị gị ga-achọta block ọ bụla dabere n’otú hash rate netwọk si dị n’aka gị; ngalaba a anaghị anwa ịtụle nke ahụ. Ọ bụ ya mere mmeghe peeji a anaghị atụ aro ka ọtụtụ ndị ọrụ gwuputa naanị ha.
+Ọrụ Zebra pere mpe ma doo anya: ọ na-ewu ndebiri block ma na-anabata block ndị e doziri site na interface RPC ya. Ngwanrọ ịgwụputa na-eme hashing, ebe nkesa ụgwọ ọrụ n’etiti ọtụtụ ndị na-egwụputa bụ ọrụ ngwanrọ pool. Ma ịgwụputa naanị gị ọ ga-achọta block dabere n’oke hash rate netwọk nke gị, ngalaba a anaghị anwa ịkọwa ya. Ọ bụ ya mere mmeghe ibe a anaghị atụ aro ịgwụputa naanị gị nye ọtụtụ ndị ọrụ.
 
-Nzọụkwụ ndị a na-agbaso peeji abụọ nke Zebra Book, [Mining Zcash with Zebra](https://zebra.zfnd.org/user/mining.html) na [Mining with Zebra in Docker](https://zebra.zfnd.org/user/mining-docker.html), dịka ha dị na 8 October 2026. Aha igodo na ntọala ndabara na-agbanwe n’etiti mbipụta, ya mere lelee Book tupu ịdabere n’otu.
+Nzọụkwụ ndị a na-eso ibe abụọ nke Zebra Book, [Ịgwụputa Zcash na Zebra](https://zebra.zfnd.org/user/mining.html) na [Ịgwụputa na Zebra n’ime Docker](https://zebra.zfnd.org/user/mining-docker.html), dịka ha dị na 8 October 2026. Aha igodo na ntọala ndabara na-agbanwe n’etiti mwepụta dị iche iche, ya mere lelee Book tupu ịdabere n’otu n’ime ha.
 
-### Tọọ Adreesị akpa ego na-anata ụgwọ ọrụ
+### Tọọ Adreesị akpa ego ga-anata ụgwọ ọrụ
 
 Mepụta faịlụ nhazi nwere ntọala ndabara, ma dezie ya:
 
@@ -244,71 +244,71 @@ mkdir -p ~/.config
 zebrad generate -o ~/.config/zebrad.toml
 ```
 
-A chọrọ Adreesị akpa ego onye na-egwụputa ([Book: Miner address](https://zebra.zfnd.org/user/mining.html#miner-address)):
+A chọrọ Adreesị akpa ego onye na-egwụputa ([Book: Adreesị onye na-egwụputa](https://zebra.zfnd.org/user/mining.html#miner-address)):
 
 ```toml
 [mining]
 miner_address = "YOUR_ADDRESS"
 ```
 
-Zebra na-anabata Adreesị transparent P2PKH ma ọ bụ P2SH, Adreesị Sapling, ma ọ bụ Unified Address. Maka Unified Address nwere ihe nnata karịrị otu, Book na-ekwu na Zebra na-akwụ otu onye nnata ụgwọ, …na-ahọrọ Orchard, emesịa Sapling, emesịa nke transparent….
+Zebra na-anabata Adreesị Oha P2PKH ma ọ bụ P2SH, Adreesị Sapling, ma ọ bụ Unified Address. Maka Unified Address nwere ihe nnata karịrị otu, Book na-ekwu na Zebra na-akwụ otu onye nnata, …na-ahọrọ Orchard, emesịa Sapling, emesịa Oha….
 
-Igodo nhọrọ abụọ na-abanye n’otu ngalaba `[mining]`:
+Igodo nhọrọ abụọ na-aga n'otu ngalaba `[mining]`:
 
 | Igodo | Ihe ọ na-eme | Oke |
 |---|---|---|
-| `extra_coinbase_data` | Na-agbakwunye mkpado ọha, dịka aha pool, na ntinye coinbase nke block ọ bụla ị gwuputara, mgbe akara nke Zebra n’onwe ya gasịrị ([Book](https://zebra.zfnd.org/user/mining.html#extra-coinbase-data)) | 86 bytes. Ọ bụrụ na ọ gafere nke ahụ, …Zebra anaghị amalite… |
-| `miner_memo` | Na-ejikọta memo nke e chebere echebe na mmepụta ụgwọ ọrụ. N’adịghị ka `extra_coinbase_data`, ọ bụghị nke ọha: naanị onye nwere viewing key maka Adreesị nnata nwere ike ịgụ ya ([Book](https://zebra.zfnd.org/user/mining.html#miner-memo)) | 512 bytes. Ọ na-arụ ọrụ naanị mgbe ụgwọ ọrụ gara n’aka onye nnata nke e chebere echebe. Maka Adreesị transparent, …ọ naghị enwe mmetụta n’enweghị ozi… |
+| `extra_coinbase_data` | Na-agbakwunye akara ọha, dịka aha pool, na ntinye coinbase nke block ọ bụla ị na-egwụputa, mgbe akara nke Zebra n’onwe ya gasịrị ([Book](https://zebra.zfnd.org/user/mining.html#extra-coinbase-data)) | 86 bytes. Ọ bụrụ na ọ gafee nke ahụ, …Zebra jụrụ ịmalite… |
+| `miner_memo` | Na-etinye memo nke e chebere echebe na mmepụta ụgwọ ọrụ. N’adịghị ka `extra_coinbase_data`, ọ bụghị nke ọha: ọ bụ naanị onye nwere viewing key maka Adreesị nnata ga-enwe ike ịgụ ya ([Book](https://zebra.zfnd.org/user/mining.html#miner-memo)) | 512 bytes. Ọ na-arụ ọrụ naanị mgbe ụgwọ ọrụ gara n’aka onye nnata nke e chebere echebe. Maka Adreesị Oha, …ọ naghị enwe mmetụta n’ụzọ pụtara ìhè… |
 
-### Mepee ọdụ ụgbọ mmiri RPC
+### Mepee ọdụ ụgbọ RPC
 
-Ngwanrọ ịgụpụta na-agwa Zebra okwu site na JSON-RPC; ọ na-anọgide na-emechi ruo mgbe ị nyere ya Adreesị ọ ga-ege ntị na ya ([Book: RPC section](https://zebra.zfnd.org/user/mining.html#rpc-section)):
+Ngwanrọ ịgwụputa na-agwa Zebra okwu site na JSON-RPC, nke na-anọghị n’ọrụ ruo mgbe i nyere ya Adreesị ọ ga-ege ntị na ya ([Book: ngalaba RPC](https://zebra.zfnd.org/user/mining.html#rpc-section)):
 
 ```toml
 [rpc]
 listen_addr = "127.0.0.1:8232"
 ```
 
-8232 bụ ọdụ ụgbọ mmiri RPC ọkọlọtọ na Mainnet. `127.0.0.1` na-eme ka ọdụ ụgbọ mmiri ahụ rute naanị site n’otu igwe ahụ.
+8232 bụ ọdụ ụgbọ mmiri RPC ọkọlọtọ na Mainnet. `127.0.0.1` na-eme ka ọdụ ụgbọ mmiri ahụ ruo naanị site n’otu igwe ahụ.
 
-Kemgbe Zebra 2.0.0, cookie na-echebe ọdụ ụgbọ mmiri RPC, usoro yiri nke zcashd ji. Zebra na-ede cookie ahụ mgbe RPC endpoint malitere, ma na-ehichapụ ya mgbe ọ kwụsịrị. Site na ndabara, faịlụ ahụ dị na nchekwa cache nke Zebra, dịka `/home/user/.cache/zebra/.cookie` na Linux, ma nwee otu ahịrị:
+Kemgbe Zebra 2.0.0, cookie na-echebe ọdụ ụgbọ mmiri RPC; usoro yiri nke zcashd ji mee ihe. Zebra na-ede cookie ahụ mgbe ebe njedebe RPC malitere, ma na-ehichapụ ya mgbe ọ kwụsịrị. Na ndabara, faịlụ ahụ dị na nchekwa cache nke Zebra, dịka `/home/user/.cache/zebra/.cookie` na Linux, ma nwee otu ahịrị:
 
 ```text
 __cookie__:PASSWORD
 ```
 
-`rpc.cookie_dir` na-akwaga faịlụ ahụ. `rpc.enable_cookie_auth = false` na-ewepụ nlele ahụ, ya na naanị ụzọ e si enyocha onye na-akpọ ọdụ ụgbọ mmiri RPC: ihe ọ bụla nwere ike iru ọdụ ụgbọ mmiri ahụ nwere ike ịkpọ ya.
+`rpc.cookie_dir` na-akwagharị faịlụ ahụ. `rpc.enable_cookie_auth = false` na-ewepụ nyocha ahụ, tinyere naanị ụzọ nyocha onye ọrụ nke ọdụ ụgbọ mmiri RPC nwere: ihe ọ bụla nwere ike iru ọdụ ụgbọ mmiri ahụ nwere ike ịkpọ ya.
 
-### Malite Zebra ma hapụ ya ka ọ mekọrịta
+### Malite Zebra ma hapụ ya ka ọ sync
 
 ```bash
 zebrad
 ```
 
-Zebra na-agụ nhazi site na ebe ndabara. Nyefee `-c /path/to/zebrad.toml` iji faịlụ ọzọ. Chere ka mmekọrịta ahụ gwụ. Log ga-egosi `sync_percent=100.000%` mgbe o mechara ([Book: Running zebra](https://zebra.zfnd.org/user/mining.html#running-zebra)). [Zebra Full Node](/zcash-tech/zebra-full-node) na-ekwu maka akụrụngwa na ohere diski.
+Zebra na-agụ nhazi site n’ebe ndabara. Nyefee `-c /path/to/zebrad.toml` iji faịlụ ọzọ. Chere ka mmekọrịta ahụ gwụ. Log ga-egosi `sync_percent=100.000%` mgbe o mechara ([Book: Ịrụ zebra](https://zebra.zfnd.org/user/mining.html#running-zebra)). [Zebra Full Node](/zcash-tech/zebra-full-node) na-ekwu maka ngwaike na ohere diski.
 
-### Nyochaa ya site na getblocktemplate
+### Nyochaa ya na getblocktemplate
 
-`getblocktemplate` bụ oku ngwanrọ ịgụpụta na-eme iji nweta ọrụ, ya mere ọ bụkwa nnwale kacha ngwa ngwa ([Book: Testing the setup](https://zebra.zfnd.org/user/mining.html#testing-the-setup)). Tinye ihe dị n’ime faịlụ cookie gị n’ọnọdụ `__cookie__:PASSWORD`:
+`getblocktemplate` bụ oku ngwanrọ ịgwụputa na-eme iji nweta ọrụ, ya mere ọ bụkwa ule kacha ọsọ ([Book: Ịnwale nhazi](https://zebra.zfnd.org/user/mining.html#testing-the-setup)). Tinye ihe dị n’ime faịlụ cookie gị n’ọnọdụ `__cookie__:PASSWORD`:
 
 ```bash
 curl --silent --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblocktemplate", "params": [] }' -H 'Content-type: application/json' http://__cookie__:PASSWORD@127.0.0.1:8232/ | jq
 ```
 
-Nhazi na-arụ ọrụ na-eweghachite ihe `result` nwere mpaghara onye na-egwụputa chọrọ, gụnyere `previousblockhash`, `coinbasetxn`, `target` na `height`. Ọ bụrụ na i setịpụrụ `extra_coinbase_data`, Book kọwara otu esi achọta mkpado gị na `coinbasetxn.data`.
+Nhazi na-arụ ọrụ na-eweghachite ihe `result` nwere mpaghara onye na-egwụputa chọrọ, gụnyere `previousblockhash`, `coinbasetxn`, `target` na `height`. Ọ bụrụ na ị tọọ `extra_coinbase_data`, Book na-akọwa otu esi achọta akara gị na `coinbasetxn.data`.
 
-### Tụọ ngwanrọ ịgụpụta gị aka na ya
+### Tụnye ngwanrọ ịgwụputa gị na ya
 
-Nye ngwanrọ ịgụpụta ma ọ bụ ngwanrọ pool gị RPC endpoint, `127.0.0.1:8232`, yana aha njirimara na okwuntughe sitere na cookie. Book na-ekwu na Zebra …na-akwado ụzọ RPC achọrọ iji rụọ ọtụtụ ngwanrọ pool ịgụpụta… ([Book: Run a mining pool](https://zebra.zfnd.org/user/mining.html#run-a-mining-pool)).
+Nye ngwanrọ ịgwụputa ma ọ bụ pool gị ebe njedebe RPC, `127.0.0.1:8232`, yana aha njirimara na okwuntughe sitere na cookie. Book na-ekwu na Zebra …na-akwado ụzọ RPC achọrọ iji rụọ ọtụtụ ngwanrọ pool ịgwụputa… ([Book: Ịrụ pool ịgwụputa](https://zebra.zfnd.org/user/mining.html#run-a-mining-pool)).
 
-Ihe abụọ Book kwuru tupu ịhọrọ ngwanrọ:
+Ihe abụọ sitere na Book ị kwesịrị ịma tupu ịhọrọ ngwanrọ:
 
-- **s-nomp bụ naanị maka nnwale.** Book kpọrọ nhazi s-nomp ya …nke a ka na-anwale… ma kwuo na s-nomp …adabaghị na NU5, ya mere agbanyụrụ ụfọdụ ọrụ ịgụpụta…. Ntuziaka [Testnet guide](https://zebra.zfnd.org/user/mining-testnet-s-nomp.html) ya gbakwụnyere na s-nomp …emelitebeghị ya n’ụzọ gọọmentị maka NU5 ma ọ bụ network upgrade ndị sochiri ya… ma tụọ ndị na-egwụputa maka mmepụta aka na ngwanrọ pool na-akwado upgrade ndị dị ugbu a.
-- **Zebra na-enye stack e doziri njikere.** Ebe nchekwa Zebra nwere nhazi Compose nke Docker na [`docker/mining/`](https://github.com/ZcashFoundation/zebra/tree/main/docker/mining) nke na-amalite Zebra yana pool ịgụpụta, ma ọ bụrụ na ị rịọ ya, onye na-egwụputa CPU. Pool dị na ya bụ s-nomp, ọ na-amalitekwa na Testnet ma ọ bụrụ na ị gbanweghị ya; ya mere were ya dịka ụzọ isi mụta akụkụ dị iche iche.
+- **s-nomp bụ naanị maka nnwale.** Book kpọrọ nhazi s-nomp ya …nnwale… ma kwuo na s-nomp …adabaghị na NU5, ya mere ụfọdụ ọrụ ịgwụputa anaghị arụ ọrụ…. [Ntuziaka ](https://zebra.zfnd.org/user/mining-testnet-s-nomp.html)Testnet na-agbakwụnye na s-nomp …emelitebeghị ya n’ụzọ gọọmentị maka NU5 ma ọ bụ network upgrade ndị e mere ma emechaa… ma na-atụ ndị na-egwụputa maka mmepụta aka na ngwanrọ pool na-akwado network upgrade ndị dị ugbu a.
+- **Zebra na-abịa na nchịkọta ngwanrọ dị njikere.** Ebe nchekwa Zebra nwere nhazi Compose nke Docker na [`docker/mining/`](https://github.com/ZcashFoundation/zebra/tree/main/docker/mining), nke na-amalite Zebra tinyere pool ịgwụputa, ma ọ bụrụ na ị rịọ ya, onye na-egwụputa CPU. Pool dị n’ime ya bụ s-nomp, ọ na-amalite na Testnet ma ọ bụrụ na ị gbanweghị ya, ya mere were ya dịka ụzọ isi mụta otu akụkụ dị iche iche si arụkọ ọrụ.
 
 ### Ụzọ Docker
 
-Ụzọ kachasị mkpụmkpụ na Book bụ ihe oyiyi `zfnd/zebra` Docker, ebe a na-enye Adreesị na ọdụ ụgbọ mmiri RPC dịka mgbanwe gburugburu ebe obibi ([Book: Mining with Zebra in Docker](https://zebra.zfnd.org/user/mining-docker.html)). Iwu dị n’okpuru bụ nke Book nwere otu mgbanwe: ọ na-ebipụta ọdụ ụgbọ mmiri RPC naanị na loopback address nke kọmputa nnabata, ka igwe ndị ọzọ ghara iru ya.
+Ụzọ kacha dị mkpụmkpụ nke Book bụ onyonyo `zfnd/zebra` Docker, ebe a na-enyefe Adreesị na ọdụ ụgbọ mmiri RPC dịka mgbanwe gburugburu ebe obibi ([Book: Ịgwụputa na Zebra n’ime Docker](https://zebra.zfnd.org/user/mining-docker.html)). Iwu dị n’okpuru bụ nke Book nwere otu mgbanwe: ọ na-ebipụta ọdụ ụgbọ mmiri RPC n’Adreesị loopback nke host naanị, ka igwe ndị ọzọ ghara iru ya.
 
 ```bash
 docker run -d --name zebra_local \
@@ -320,32 +320,32 @@ docker run -d --name zebra_local \
   zfnd/zebra:latest
 ```
 
-Nke a na-amalite node Mainnet, na-ebipụta ọdụ ụgbọ mmiri P2P (8233) na kọmputa nnabata Docker, ma mee ka ọdụ ụgbọ mmiri RPC (8232) rute naanị site na kọmputa nnabata ahụ. Bipụta cookie ahụ site na:
+Nke a na-amalite node Mainnet, na-ebipụta ọdụ ụgbọ mmiri P2P (8233) na host Docker, ma mee ka ọdụ ụgbọ mmiri RPC (8232) ruo naanị site na host n’onwe ya. Bipụta cookie ahụ site na:
 
 ```bash
 docker exec -it zebra_local cat /home/zebra/.cache/zebra/.cookie
 ```
 
-- **Debe `0.0.0.0` na `ZEBRA_RPC__LISTEN_ADDR`.** Nke ahụ bụ Adreesị Zebra na-ege ntị na ya n’ime container. Docker na-ebuga ọdụ ụgbọ mmiri e bipụtara na interface netwọk nke container ahụ, ya mere Zebra na-ege ntị na `127.0.0.1` n’ime container agaghị anabata njikọ ahụ, ọbụna site na kọmputa nnabata. `127.0.0.1:` dị n’ihu `-p` bụ ihe na-eme ka ọdụ ụgbọ mmiri ahụ ghara ịdị na netwọk.
-- **Iwu Book** na-ebipụta ọdụ ụgbọ mmiri RPC site na `-p 8232:8232`, nke na-emepe ya na interface netwọk niile nke kọmputa nnabata.
-- **Iji mee nnwale na Testnet**, tinye `-e ZEBRA_NETWORK__NETWORK="Testnet"`, setịpụ `ZEBRA_RPC__LISTEN_ADDR=0.0.0.0:18232`, bipụta `-p 18233:18233` na `-p 127.0.0.1:18232:18232`, ma nye Adreesị Testnet. Adreesị Mainnet na-egbochi Zebra ịmalite na Testnet, otu ahụkwa n’akụkụ nke ọzọ.
+- **Debe `0.0.0.0` n’ime `ZEBRA_RPC__LISTEN_ADDR`.** Nke ahụ bụ Adreesị Zebra na-ege ntị na ya n’ime container. Docker na-ebuga ọdụ ụgbọ mmiri e bipụtara gaa na network interface nke container n’onwe ya, ya mere Zebra na-ege ntị na `127.0.0.1` n’ime container agaghị enweta njikọ ahụ, ọbụna site na host. `127.0.0.1:` dị n’ihu `-p` bụ ihe na-egbochi ọdụ ụgbọ mmiri ahụ ịbanye na netwọk.
+- **Iwu Book** na-ebipụta ọdụ ụgbọ mmiri RPC site na `-p 8232:8232`, nke na-emepe ya na network interface niile nke host.
+- **Iji mụọ ihe na Testnet**, tinye `-e ZEBRA_NETWORK__NETWORK="Testnet"`, tọọ `ZEBRA_RPC__LISTEN_ADDR=0.0.0.0:18232`, bipụta `-p 18233:18233` na `-p 127.0.0.1:18232:18232`, ma nye Adreesị Testnet. Adreesị Mainnet na-egbochi Zebra ịmalite na Testnet, otu ahụkwa ka ọ dị n’ụzọ ọzọ.
 
-Ịkwụ ndị na-egwụputa ụgwọ na ijikwa e-akpa ego abụghị akụkụ ngalaba a. Maka akụkụ e-akpa ego, lee [Zallet](/zcash-tech/zallet).
+Ịkwụ ndị na-egwụputa ụgwọ ọrụ na ijikwa e-akpa ego dị n’èzí ngalaba a. Maka akụkụ e-akpa ego, lee [Zallet](/zcash-tech/zallet).
 
 ## Ndụmọdụ na Omume Kachasị Mma
 
-- **Uru:** Jiri ihe mgbako (WhatToMine, [minezec.org calculator](https://minezec.org/calculator/)). Ọnụọgụ na-agbanwe dabere na ọnụ ahịa ZEC, hash rate netwọk, na ọnụego ọkụ eletrik. Z15 Pro bụ igwe ntụaka dị ugbu a maka atụmatụ.
-- **Nzuzo:** Họrọ Adreesị jikọtara ọnụ (`u1…`) na pool ndị na-achọghị akaụntụ. Nyefee ụgwọ sitere na Adreesị transparent gaa na Adreesị e chebere echebe ozugbo. Zere iji Adreesị ahụ ugboro ugboro.
-- **Nchekwa:** Jiri okwuntughe siri ike; mee ka 2FA rụọ ọrụ na pool/e-akpa ego. Ekekọrịtala igodo nzuzo. Gbanwee nzere ndabara nke ASIC.
-- **Nchọpụta nsogbu:** Ọ bụrụ na enweghị shares, lelee firewall, antivirus, ma ọ bụ nhazi na-ezighi ezi. Sonyere forum dịka [forum.zcashcommunity.com](https://forum.zcashcommunity.com) ma ọ bụ Reddit r/zec.
-- **Nlekota:** Tulee hash rate dashboard ASIC na hash rate pool kọrọ. Nyochaa shares a jụrụ ma ọ bụ ndị ochie. Debe njikọ ahụ ka ọ kwụsie ike.
-- **Gbasara gburugburu ebe obibi:** Ịgụpụta na-eri ike; jiri isi mmalite ume ọhụrụ ma ọ bụrụ na o kwe omume. Iji okpomọkụ ahụ eme ihe ọzọ nwere ike ibelata ụfọdụ ụgwọ n’ebe oyi na-atụ.
+- **Ịba uru:** Jiri ihe mgbako (WhatToMine, [ihe mgbako minezec.org](https://minezec.org/calculator/)). Ọnụọgụ na-agbanwe dabere na ọnụ ahịa ZEC, hash rate netwọk, na ọnụego ọkụ eletrik. Z15 Pro bụ igwe ntụaka dị ugbu a maka atụmatụ.
+- **Nzuzo:** Họrọ Adreesị unified (`u1…`) na pool anaghị achọ akaụntụ. Nyefee ụgwọ Oha na Adreesị nke e chebere echebe ozugbo. Zere iji Adreesị eme ihe ugboro ugboro.
+- **Nchekwa:** Jiri okwuntughe siri ike; mee 2FA ka ọ rụọ ọrụ na pool/e-akpa ego. Ekekọrịtala igodo nzuzo. Gbanwee nzere ndabara ASIC.
+- **Nchọpụta nsogbu:** Ọ bụrụ na enweghị shares, lelee firewall, antivirus, ma ọ bụ nhazi na-ezighi ezi. Sonye na ọgbakọ dịka [forum.zcashcommunity.com](https://forum.zcashcommunity.com) ma ọ bụ Reddit r/zec.
+- **Nlekota:** Tụnyere hash rate dashboard ASIC na hash rate pool kọrọ. Nyochaa shares ndị a jụrụ ma ọ bụ nke oge ha gafere. Nọgide na-enwe njikọ kwụsiri ike.
+- **Gburugburụ:** Ịgwụputa na-eri ike; jiri isi iyi ume ọhụrụ ma ọ bụrụ na o kwere omume. Iji okpomọkụ ọzọ eme ihe nwere ike belata ụfọdụ ụgwọ n’ebe ihu igwe na-ajụ oyi.
 - **Mmelite:** Zcash na-aga n’ihu na-agbanwe. Lelee isi mmalite gọọmentị maka mgbanwe netwọk.
 
-## Peeji ndị metụtara ya
+## Ibe ndị metụtara ya
 
-- [Zcash Pool Ịgụpụta](/using-zcash/zcash-mining-pools) — ndepụta pool na ntụnyere ha
-- [Zcash Iwu Ego](/zcash-tech/zcash-monetary-policy) — ụgwọ block na mwepụta ego
+- [Zcash Pool Ịgwụputa](/using-zcash/zcash-mining-pools) — ndepụta pool na ntụnyere
+- [Zcash Iwu Ego](/start-here/zcash-monetary-policy) — ụgwọ block na iwepụta ego
 - [E-akpa ego](/using-zcash/wallets) — họrọ e-akpa ego maka ịnata ụgwọ
 - [Zebra Full Node](/zcash-tech/zebra-full-node) — rụọ node nke gị
-- [minezec.org](https://minezec.org/) — ntuziaka ubi gbasara ịgụpụta nke na-elekwasị anya na Nzuzo (n’ụlọ, nke a kwadoro, nke e gbaziri, pool na-achọghị akaụntụ)
+- [minezec.org](https://minezec.org/) — ntuziaka ubi maka ịgwụputa na Nzuzo (ụlọ, nke a kwadoro, mgbazinye, pool anaghị achọ akaụntụ)

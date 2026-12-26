@@ -1,24 +1,24 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Zcash_Resources.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
 </a>
 
-# Zcash Albarkatu
+# Abubuwan Taimako na Zcash
 
 
-Akwai albarkatu da dama da ke taimaka wa masu amfani su fahimci Zcash.
+Akwai wasu albarkatu da ke taimaka wa masu amfani su fahimci Zcash.
 
-## Koyi game da al’umma kuma ku ci gaba da bibiyarta
+## Koyi game da al'umma, kuma ku bibiyeta
 
-Inda za ku fara sanin Zcash kuma ku ci gaba da samun labarai game da mutanen da ke ginawa da amfani da shi.
+Inda za ku fara sanin Zcash da kuma bibiyar mutanen da ke gina shi da amfani da shi.
 
 <div className="hidden md:block">
 
-| Albarkatu | Menene shi |
+| Albarkatu | Abin da yake |
 | --- | --- |
-| **[Zcash Kafofin watsa labarai](https://www.youtube.com/c/ZcashMedia)** | Ƙungiya mai zaman kanta da ke shirya shirye-shiryen ilmantarwa game da Zcash. Bidiyonsu na farko, …An gina shi don gyara babban aibi na Bitcoin, Menene Zcash (ZEC)?… Gabatarwa ce mai kyau ga Zcash. |
-| **[X (wanda a da ake kira Twitter)](https://x.com)** | Babbar cibiyar sadarwa ta sadarwa ga al’ummar Zcash, da kuma faɗin duniyar kuɗaɗen kirifto. Wuri ne mai kyau don samun labaran dukkan abubuwan da suka shafi Zcash, da kuma bibiyar fitattun mambobin al’umma. Ga wani [takarda](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) da ke jera manyan asusun da za a bi. |
-| **[Zcash Al’umma](https://www.zcashcommunity.com/)** | Shafin da al’umma ke gudanarwa, wanda ke haskaka ayyukan al’umma da ke tallafa wa tsarin halittar Zcash. Hanya ce mai kyau ta fara sanin al’ummar Zcash da kuma hanyoyi daban-daban da ake amfani da shi a matsayin kuɗi. |
-| **[Dandalin Zcash](https://forum.zcashcommunity.com/)** | Kamar yadda aka ambata a cikin [jagorar sabbin masu amfani](/start-here/new-user-guide), dandalin Zcash wuri ne mai kyau don tattaunawa mai zurfi kan batutuwan Zcash da kuma ra’ayoyin da aka gabatar. Ana gabatar da shawarwari a dandalin koyaushe domin al’umma ta samu damar tattaunawa da muhawara kan ra’ayoyin da aka gabatar. |
+| **[Zcash Media](https://www.youtube.com/c/ZcashMedia)** | Ƙungiya mai zaman kanta da ke shirya shirye-shiryen bidiyo na ilimantarwa game da Zcash. Bidiyonsu na farko, …An gina shi ne don gyara babban kuskuren Bitcoin, menene Zcash (ZEC)?… Gabatarwa ce mai kyau ga Zcash. |
+| **[X (wanda a da ake kira Twitter)](https://x.com)** | Babban cibiyar sadarwa ta sadarwa ga al'ummar Zcash da kuma faɗin duniyar kuɗaɗen intanet. Wuri ne mai kyau don sanin halin da ake ciki game da komai na Zcash, da kuma bibiyar fitattun mutane a cikin al'umma. Ga wani [takarda](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) da ke jera manyan asusun da za ku bi. |
+| **[Zcash Community](https://www.zcashcommunity.com/)** | Shafin da al'umma ke gudanarwa, wanda ke haskaka ayyukan al'umma masu tallafa wa tsarin Zcash. Hanya ce mai kyau ta fara sanin al'ummar Zcash da kuma hanyoyi daban-daban na amfani da shi a matsayin kuɗi. |
+| **[Dandalin Zcash](https://forum.zcashcommunity.com/)** | Kamar yadda aka ambata a cikin [jagorar sababbin masu amfani](/start-here/new-user-guide), dandalin Zcash wuri ne mai kyau don tattaunawa mai zurfi game da batutuwan Zcash da kuma ra'ayoyin da aka gabatar. Ana gabatar da shawarwari a dandalin koyaushe domin al'umma ta sami damar tattaunawa da muhawara kan ra'ayoyin. |
 
 </div>
 
@@ -26,9 +26,9 @@ Inda za ku fara sanin Zcash kuma ku ci gaba da samun labarai game da mutanen da 
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**[Zcash Kafofin watsa labarai](https://www.youtube.com/c/ZcashMedia)**
+**[Zcash Media](https://www.youtube.com/c/ZcashMedia)**
 
-Ƙungiya mai zaman kanta da ke shirya shirye-shiryen ilmantarwa game da Zcash. Bidiyonsu na farko, …An gina shi don gyara babban aibi na Bitcoin, Menene Zcash (ZEC)?… Gabatarwa ce mai kyau ga Zcash.
+Ƙungiya mai zaman kanta da ke shirya shirye-shiryen bidiyo na ilimantarwa game da Zcash. Bidiyonsu na farko, …An gina shi ne don gyara babban kuskuren Bitcoin, menene Zcash (ZEC)?… Gabatarwa ce mai kyau ga Zcash.
 
 </div>
 
@@ -36,15 +36,15 @@ Inda za ku fara sanin Zcash kuma ku ci gaba da samun labarai game da mutanen da 
 
 **[X (wanda a da ake kira Twitter)](https://x.com)**
 
-Babbar cibiyar sadarwa ta sadarwa ga al’ummar Zcash, da kuma faɗin duniyar kuɗaɗen kirifto. Wuri ne mai kyau don samun labaran dukkan abubuwan da suka shafi Zcash, da kuma bibiyar fitattun mambobin al’umma. Ga wani [takarda](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) da ke jera manyan asusun da za a bi.
+Babban cibiyar sadarwa ta sadarwa ga al'ummar Zcash da kuma faɗin duniyar kuɗaɗen intanet. Wuri ne mai kyau don sanin halin da ake ciki game da komai na Zcash, da kuma bibiyar fitattun mutane a cikin al'umma. Ga wani [takarda](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) da ke jera manyan asusun da za ku bi.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**[Zcash Al’umma](https://www.zcashcommunity.com/)**
+**[Zcash Community](https://www.zcashcommunity.com/)**
 
-Shafin da al’umma ke gudanarwa, wanda ke haskaka ayyukan al’umma da ke tallafa wa tsarin halittar Zcash. Hanya ce mai kyau ta fara sanin al’ummar Zcash da kuma hanyoyi daban-daban da ake amfani da shi a matsayin kuɗi.
+Shafin da al'umma ke gudanarwa, wanda ke haskaka ayyukan al'umma masu tallafa wa tsarin Zcash. Hanya ce mai kyau ta fara sanin al'ummar Zcash da kuma hanyoyi daban-daban na amfani da shi a matsayin kuɗi.
 
 </div>
 
@@ -52,7 +52,7 @@ Shafin da al’umma ke gudanarwa, wanda ke haskaka ayyukan al’umma da ke talla
 
 **[Dandalin Zcash](https://forum.zcashcommunity.com/)**
 
-Kamar yadda aka ambata a cikin [jagorar sabbin masu amfani](/start-here/new-user-guide), dandalin Zcash wuri ne mai kyau don tattaunawa mai zurfi kan batutuwan Zcash da kuma ra’ayoyin da aka gabatar. Ana gabatar da shawarwari a dandalin koyaushe domin al’umma ta samu damar tattaunawa da muhawara kan ra’ayoyin da aka gabatar.
+Kamar yadda aka ambata a cikin [jagorar sababbin masu amfani](/start-here/new-user-guide), dandalin Zcash wuri ne mai kyau don tattaunawa mai zurfi game da batutuwan Zcash da kuma ra'ayoyin da aka gabatar. Ana gabatar da shawarwari a dandalin koyaushe domin al'umma ta sami damar tattaunawa da muhawara kan ra'ayoyin.
 
 </div>
 
@@ -60,13 +60,13 @@ Kamar yadda aka ambata a cikin [jagorar sabbin masu amfani](/start-here/new-user
 
 ## Tashar yanar gizo ta hukuma
 
-Babban tushen abubuwan da ke cikin Zcash da takardun bayanai.
+Babban tushen abubuwan ciki da takardun bayani na Zcash.
 
 <div className="hidden md:block">
 
-| Albarkatu | Menene shi |
+| Albarkatu | Abin da yake |
 | --- | --- |
-| **[Z.cash](https://z.cash/)** | Babban shafin yanar gizo na Zcash. Yana samar da abubuwa da takardun bayanai kan Zcash ga masu amfani iri-iri, kuma yana ba sababbin masu amfani damar zurfafa bincike kan bayanan fasaha game da Zcash. |
+| **[Z.cash](https://z.cash/)** | Babban shafin yanar gizo na Zcash. Yana samar da abubuwan ciki da takardun bayani game da Zcash ga masu amfani iri-iri, kuma yana bai wa sababbin masu amfani damar zurfafa fahimta game da bayanan fasaha na Zcash. |
 
 </div>
 
@@ -76,24 +76,24 @@ Babban tushen abubuwan da ke cikin Zcash da takardun bayanai.
 
 **[Z.cash](https://z.cash/)**
 
-Babban shafin yanar gizo na Zcash. Yana samar da abubuwa da takardun bayanai kan Zcash ga masu amfani iri-iri, kuma yana ba sababbin masu amfani damar zurfafa bincike kan bayanan fasaha game da Zcash.
+Babban shafin yanar gizo na Zcash. Yana samar da abubuwan ciki da takardun bayani game da Zcash ga masu amfani iri-iri, kuma yana bai wa sababbin masu amfani damar zurfafa fahimta game da bayanan fasaha na Zcash.
 
 </div>
 
 </div>
 
-## Lambobi da takardun bayanai na fasaha
+## Lambar kwamfuta da takardun fasaha
 
-Ga masu haɓaka manhaja da duk wanda ke son zurfafa fahimtar yadda Zcash ke aiki.
+Ga masu haɓakawa da duk wanda yake son zurfafa fahimtar yadda Zcash ke aiki.
 
 <div className="hidden md:block">
 
-| Albarkatu | Menene shi |
+| Albarkatu | Abin da yake |
 | --- | --- |
-| **[Zcash GitHub](https://github.com/zcash/zcash)** | Kun iya rubuta lamba kuma kuna son zurfafa fahimtar ɓangaren fasaha na Zcash? Ma’ajiyar lambar Zcash GitHub ita ce ma’ajiyar lambar zcashd, farkon aiwatar da node na Zcash. zcashd ya kai ƙarshen tallafinsa ta atomatik a ranar 18 ga Yuli, 2026, kuma ba a ƙara kula da shi. Ba a kuma samun shafin saukewa da wannan shigarwa ta taɓa danganta shi da shi. Tsarin da ake ci gaba da kula da shi ya ƙunshi [Zebra](https://github.com/ZcashFoundation/zebra) na node da [Zallet](https://github.com/zcash/zallet) na wallet. Ku duba [zcashd zuwa Zebra da Zalletjagorar ƙaura](/guides/migration-guide-zcashd-to-zebrad-zallet). |
-| **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)** | Wata ma’ajiyar lambar GitHub ce da ke ɗauke da ayyukan Zcash Foundation, ciki har da [zebra](https://github.com/ZcashFoundation/zebra), aiwatar da node na Zcash a cikin Rust. |
-| **[Halo2](https://zcash.github.io/halo2/index.html)** | Ka’idojin da ke bayan tsarin proof na zero-knowledge. |
-| **[Zcash Takardun RPC](https://zcash.github.io/rpc/)** | Jerin umarnin RPC da zcashd ke bayarwa. Don samun bayanan RPC na wallet da ake ci gaba da kula da su, ku duba [Zallet Littafin](https://zcash.github.io/zallet/). |
+| **[Zcash GitHub](https://github.com/zcash/zcash)** | Kun iya rubuta lamba kuma kuna son zurfafa fahimtar ɓangaren fasaha na Zcash? Ma'ajiyar Zcash GitHub ita ce ma'ajiyar zcashd, aiwatarwar node ta farko ta Zcash. zcashd ya kai ƙarshen tallafinsa na atomatik a ranar 18 ga Yuli, 2026, kuma ba a ƙara kula da shi; haka kuma, ba a ƙara samar da shafin saukewa da wannan shigarwa ta taɓa haɗawa da shi ba. Tarin kayan aikin da ake kulawa da su yanzu ya ƙunshi [Zebra](https://github.com/ZcashFoundation/zebra) don node da [Zallet](https://github.com/zcash/zallet) don wallet. Ku duba [zcashd zuwa Zebra da Zalletjagorar ƙaura](/guides/migration-guide-zcashd-to-zebrad-zallet). [Zakura](https://github.com/zakura-core/zakura), wani full node da aka samo daga Zebra, wani zaɓi ne na node kuma yana da yanayin dacewa da zcashd. |
+| **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)** | Wata ma'ajiyar GitHub da ke ɗauke da ayyukan Zcash Foundation, ciki har da [zebra](https://github.com/ZcashFoundation/zebra), aiwatarwar node ta Zcash a cikin Rust. |
+| **[Halo2](https://zcash.github.io/halo2/index.html)** | Ra'ayoyin da ke bayan tsarin zero-knowledge proof. |
+| **[Zcash Takardun RPC](https://zcash.github.io/rpc/)** | Jerin umarnin RPC da zcashd ke samarwa. Game da mu'amalar RPC ta wallet da ake kulawa da ita, ku duba [LittafinZallet](https://zcash.github.io/zallet/). |
 
 </div>
 
@@ -103,7 +103,7 @@ Ga masu haɓaka manhaja da duk wanda ke son zurfafa fahimtar yadda Zcash ke aiki
 
 **[Zcash GitHub](https://github.com/zcash/zcash)**
 
-Kun iya rubuta lamba kuma kuna son zurfafa fahimtar ɓangaren fasaha na Zcash? Ma’ajiyar lambar Zcash GitHub ita ce ma’ajiyar lambar zcashd, farkon aiwatar da node na Zcash. zcashd ya kai ƙarshen tallafinsa ta atomatik a ranar 18 ga Yuli, 2026, kuma ba a ƙara kula da shi. Ba a kuma samun shafin saukewa da wannan shigarwa ta taɓa danganta shi da shi. Tsarin da ake ci gaba da kula da shi ya ƙunshi [Zebra](https://github.com/ZcashFoundation/zebra) na node da [Zallet](https://github.com/zcash/zallet) na wallet. Ku duba [zcashd zuwa Zebra da Zalletjagorar ƙaura](/guides/migration-guide-zcashd-to-zebrad-zallet).
+Kun iya rubuta lamba kuma kuna son zurfafa fahimtar ɓangaren fasaha na Zcash? Ma'ajiyar Zcash GitHub ita ce ma'ajiyar zcashd, aiwatarwar node ta farko ta Zcash. zcashd ya kai ƙarshen tallafinsa na atomatik a ranar 18 ga Yuli, 2026, kuma ba a ƙara kula da shi; haka kuma, ba a ƙara samar da shafin saukewa da wannan shigarwa ta taɓa haɗawa da shi ba. Tarin kayan aikin da ake kulawa da su yanzu ya ƙunshi [Zebra](https://github.com/ZcashFoundation/zebra) don node da [Zallet](https://github.com/zcash/zallet) don wallet. Ku duba [zcashd zuwa Zebra da Zalletjagorar ƙaura](/guides/migration-guide-zcashd-to-zebrad-zallet). [Zakura](https://github.com/zakura-core/zakura), wani full node da aka samo daga Zebra, wani zaɓi ne na node kuma yana da yanayin dacewa da zcashd.
 
 </div>
 
@@ -111,7 +111,7 @@ Kun iya rubuta lamba kuma kuna son zurfafa fahimtar ɓangaren fasaha na Zcash? M
 
 **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)**
 
-Wata ma’ajiyar lambar GitHub ce da ke ɗauke da ayyukan Zcash Foundation, ciki har da [zebra](https://github.com/ZcashFoundation/zebra), aiwatar da node na Zcash a cikin Rust.
+Wata ma'ajiyar GitHub da ke ɗauke da ayyukan Zcash Foundation, ciki har da [zebra](https://github.com/ZcashFoundation/zebra), aiwatarwar node ta Zcash a cikin Rust.
 
 </div>
 
@@ -119,7 +119,7 @@ Wata ma’ajiyar lambar GitHub ce da ke ɗauke da ayyukan Zcash Foundation, ciki
 
 **[Halo2](https://zcash.github.io/halo2/index.html)**
 
-Ka’idojin da ke bayan tsarin proof na zero-knowledge.
+Ra'ayoyin da ke bayan tsarin zero-knowledge proof.
 
 </div>
 
@@ -127,7 +127,7 @@ Ka’idojin da ke bayan tsarin proof na zero-knowledge.
 
 **[Zcash Takardun RPC](https://zcash.github.io/rpc/)**
 
-Jerin umarnin RPC da zcashd ke bayarwa. Don samun bayanan RPC na wallet da ake ci gaba da kula da su, ku duba [Zallet Littafin](https://zcash.github.io/zallet/).
+Jerin umarnin RPC da zcashd ke samarwa. Game da mu'amalar RPC ta wallet da ake kulawa da ita, ku duba [LittafinZallet](https://zcash.github.io/zallet/).
 
 </div>
 

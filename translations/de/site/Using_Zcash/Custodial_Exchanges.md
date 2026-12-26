@@ -94,7 +94,7 @@ ___
 
 - Website: [Gemini](https://gemini.com)
 - Handelspaare: ALLE/ZEC
-- Unterstützt: Transparente | abgeschirmte Einzahlungen an eine von Gemini ausgestellte einheitliche Adresse (seit November 2026) | abgeschirmte und einheitliche Auszahlungen
+- Unterstützt: Transparent | abgeschirmte Einzahlungen an eine von Gemini ausgestellte einheitliche Adresse (seit November 2026) | abgeschirmte und einheitliche Auszahlungen
 - Einzahlungszeit: 10 Minuten
 - Ironwood: Für abgeschirmte Ein- und Auszahlungen unterstützt
 

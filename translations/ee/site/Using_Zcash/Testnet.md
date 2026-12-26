@@ -1,175 +1,174 @@
-# Zcash Kpɔɖeŋumɔ̃
+# Zcash Testnet
 
-## Kpukpui kpuie
+## TL;DR
 
-- **Kpɔɖeŋumɔ̃** nye Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu (blockchain) vovovo si ƒe sewo sɔ kple Mɔ̃ vevi (Mainnet) tɔ, si wozãna be woakpɔ mɔ̃ ƒe ɖoɖonuwo kple mɔ̃ ƒe sewo trɔtrɔ (network upgrade) ɖo, eye womahe ga ƒe afɔku o.
-- Eƒe gawo nye **TAZ**. Asixɔxɔ aɖeke mele wo si o, eye womate ŋu atrɔ wo ade ZEC teƒe o.
-- Wokpɔa mɔ̃ ƒe sewo trɔtrɔwo ɖe Kpɔɖeŋumɔ̃ dzi hafi wodzea dɔwɔwɔ gɔme le Mɔ̃ vevi dzi.
-- Ehiã be nànɔ Kpɔɖeŋumɔ̃ gakotoku (wallet) alo ɣaɣla dzesi ŋɔŋlɔ (node) kple ga suewo nanaƒe (faucet) si nàtsɔ akpɔ TAZ. [Zkool](/using-zcash/wallets) kple Zingo! ɖea Kpɔɖeŋumɔ̃ ƒe kpekpeɖeŋu fia le Gakotokuwo ƒe axa dzi.
-- Mègadɔ ga ZEC vavãwo ɖe Kpɔɖeŋumɔ̃ ƒe gaɖoƒe ƒe dzesi (address) o. Mɔ̃ eveawo nye vovovo.
+- **Testnet** la Zcash blockchain yeye si si la kɔ Mainnet ƒe sewo ke, eye wozãnae tsɔna kpɔa software kple mɔ̃ ƒe sewo trɔtrɔ, ne wò me le ga ƒe asixɔxɔ te o.
+- Eƒe gaŋɔŋlɔwo nye **TAZ**. Womeɖo asixɔxɔ aɖeke ɖe wo ŋu o, eye womate ŋu atrɔ wo ɖe ZEC o.
+- Wotrɔna mɔ̃ ƒe sewo trɔtrɔwo le Testnet dzi hafi woawɔe dɔ le Mainnet.
+- Ele be nàxɔ Testnet gakotoku alo ɣaɣla dzesi ŋɔŋlɔ kple ga suewo nanaƒe be nàxɔ TAZ. [Zkool](/using-zcash/wallets) kple Zingo! ɖe Testnet ƒe kpekpeɖeŋu fia le Wallets ƒe axa dzi.
+- Màɖo ZEC nyateƒe aɖeke ɖe Testnet gaɖoƒe ƒe dzesi dzi o. Mɔ̃ evea le ɖekaɖeka.
 
-## Nukae nye Zcash Kpɔɖeŋumɔ̃?
+## Nu Ka Nye Zcash Testnet?
 
-**Zcash Kpɔɖeŋumɔ̃** nye gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu si zɔa mɔ ɖe Zcash ƒe mɔ̃ vavã (Mɔ̃ vevi) ŋu, si wɔa ɖeɖe kple protokol, sewo, kple gaɖoɖowo ƒe dɔwɔɖoɖo pɛpɛpɛ - gake vovototo vevi eve le eme:
+**Zcash Testnet** nye blockchain si le ɖe real Zcash ƒe mɔ̃ gã (Mainnet) gbɔ, eye wòtsɔa protocol, se kple gaɖoɖo ƒe mɔ̃nu nyateƒe la ƒe ɖoɖo kpɔa - gake nu vevi eve tɔxɛ le eme:
 
-1. **Gawo mele asixɔxɔ vavã aɖeke o** - woyɔa wo be **TAZ**, menye ZEC o, eye wozãa wo ɖe kpɔɖeŋu ɖeɖe ko.  
-2. **Wokpɔa mɔ̃ ƒe sewo trɔtrɔwo, dɔwɔnuwo, kple mɔ̃ ƒe ɖoɖonuwo ɖe afi sia gbɔntɔ** hafi woado wo ɖe Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu vavã la dzi.  
+1. **Gaŋɔŋlɔwo ƒe asixɔxɔ mele wo ŋu nyateƒe o** - woyɔa wo be **TAZ**, menye ZEC o, eye wozãa wo ɖe kpɔkpɔ ko ta.  
+2. **Wotrɔna mɔ̃ ƒe sewo trɔtrɔ, dɔwɔnu kple softwarewo le afisia hafi wode wo ɖe nyateƒe Zcash blockchain dzi.**  
 
-Le nya bubu me la, Kpɔɖeŋumɔ̃ sɔ kple **kpɔɖeŋuƒe alo teƒe si wotena kpɔa nuwo ɖo** si dzi mɔ̃ ƒe ɖoɖoŋlɔla (developer) siwo wɔa gakotokuwo, dzikpɔlawo, kple nujitɔwo ate ŋu akpɔ woƒe susuwo ɖo, eye womahe ga vavã ƒe afɔku o.
+Le nya bubu me la, Testnet le abe **sandbox alo kpɔkpɔƒe** si mɔ̃ ƒe ɖoɖoŋlɔlawo, auditorwo kple ɖoɖowɔlawo ate ŋu akpɔ nu yeye le eme, ne womaxɔ ga nyateƒe ƒe afɔku o.
 
 
-## Nukatae Kpɔɖeŋumɔ̃ li?
+## Nu Ka Ta Wode Testnet?
 
-Kpɔɖeŋumɔ̃ le vevie ŋutɔ ɖe gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonuwo gɔmeɖeɖe ŋu elabena **gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu vavãwo abe Zcash ene mate ŋu atrɔ o** - ne woɖe gaɖoɖo (transaction) ɖe mɔ̃ vevi dzi la, womate ŋu atrɔe azɔ o. Kpɔɖeŋumɔ̃ naa **nu si sɔ ɖe eteƒe si nye dedie** be woatsɔ akpɔ nuwo ɖo, ado wo ɖe kpɔ, eye woadzra nuwo gɔme hafi woado wo ɖe Mɔ̃ vevi dzi.
+Testnet vevi ŋutɔ na blockchain ƒe ɖoɖowɔwɔ elabena **blockchain nyateƒe abe Zcash ene la, womeʋãa wo o** - ne wòɖo gaɖoɖowo ɖe mɔ̃ gã dzi la, womate ŋu atrɔ wo o. Testnet nana **kpɔkpɔɖoɖo si le dedie** be woakpɔ, akpɔ nuwo kpɔ, eye woaɖo vodadawo ɖa hafi woatsɔ wo ade Mainnet dzi.
 
-### Kpɔɖeŋumɔ̃ ƒe zã nyawo (use case)
+### Testnet Zãɖeɖewo
 
-#### 1. Mɔ̃ ƒe ɖoɖonuwo dzi dɔwɔwɔ kple wo ƒoƒo ɖekae
+#### 1. Software Ɖoɖo Kple Ɖoɖo Ɖekaɖeɖe
 
-Mɔ̃ ƒe ɖoɖoŋlɔla siwo wɔa gakotokuwo, gatrɔƒewo (exchange), nukuku (mining) mɔ̃ ƒe ɖoɖonuwo, alo ɣaɣla dɔwɔnuwo (tools) ate ŋu akpɔ wo ɖo dedie le Kpɔɖeŋumɔ̃ dzi. Nu siwo wòate ŋu awɔ dometɔ aɖewoe nye:
+Mɔ̃ ƒe ɖoɖoŋlɔlawo si wɔna gakotokuwo, gatrɔƒewo, nukuku ƒe software alo ɣaɣla dɔwɔnuwo la ate ŋu akpɔ wo le Testnet dzi dedie. Nu siwo ate ŋu awɔ lae nye:
 
-- Gaɖoɖowo dɔdɔ kple xɔxɔ  
-- Gaɖoɖowo ƒuƒoƒe yeyewo kuku kple TAZ ga siwo ƒe asixɔxɔ nye zero  
-- Zãla ƒe nukpɔƒewo kple API-wo wɔwɔ  
-- Gaɖoɖo ƒe ɣaɣla (privacy) nuwo ɖeɖekpɔkpɔ (nuwo ƒe ʋuʋuɖi (transparent) kple ɣaɣla (shielded))  
+- Ɖo gaɖoɖowo ɖa, eye nàxɔ wo  
+- Kuku gaɖoɖowo ƒuƒoƒe yeye kple TAZ gaŋɔŋlɔ siwo ƒe asixɔxɔ menye naneke o  
+- Wɔa zãla ƒe interface kple API  
+- Ɖoa gaɖoɖo ƒe ɣaɣla nuwɔwɔwo kpɔ (nuwo ƒe ʋuʋuɖi kple ɣaɣla)  
 
-**Kpɔɖeŋu:**  
-Dɔwɔnu abe [`zcash_tx_tool`](https://github.com/QED-it/zcash_tx_tool) ene zãa Kpɔɖeŋumɔ̃ tsɔ wɔa gaɖoɖowo eye wokpɔa Zcash ƒe ɣaɣla nuwo ƒe dɔwɔwɔ ɖo.  
+**Example:**  
+Dɔwɔnu abe [`zcash_tx_tool`](https://github.com/QED-it/zcash_tx_tool) ene la zãa Testnet be wòawɔ gaɖoɖowo, eye wòakpɔ Zcash ƒe ɣaɣla asset ƒe dɔwɔwɔwo kpɔ.  
 
-**Nuwɔna si dzɔna le agbe me:**  
-Gakotoku ƒe ɖoɖoŋlɔla aɖe ate ŋu ado eƒe mɔ̃ ƒe ɖoɖonu ɖe Kpɔɖeŋumɔ̃ ƒe RPC ƒeƒe ŋu eye wòawɔ agbemeŋkekea katã ƒe kpɔɖeŋu - gaɖoƒe ƒe dzesiwo wɔwɔ, ɣaɣla gaɖoɖowo dɔdɔ, kple ga siwo le gakotoku me ƒe dzikpɔkpɔ - hafi wòadze dɔwɔwɔ gɔme le Mɔ̃ vevi dzi.
+**Nyateƒe me nɔnɔme:**  
+Gakotoku mɔ̃ ƒe ɖoɖoŋlɔla ate ŋu akpe software la ɖe Testnet RPC endpoint ŋu, eye wòatsɔ gaɖoɖo ƒe mɔ̃nu blibo la kpɔ - tsɔ gaɖoƒe ƒe dzesiwo wɔ, ɖo gaɖoɖowo ɖa, eye kpɔ gaŋɔŋlɔ ƒe agbaleawo nyateƒe - hafi wòade Mainnet dzi.
 
-#### 2. Mɔ̃ ƒe sewo trɔtrɔwo ɖeɖekpɔkpɔ
+#### 2. Mɔ̃ Ƒe Sewo Trɔtrɔwo Kpɔkpɔ
 
-Zcash trɔa eƒe protokol vevi ŋu ɣeaɖewoɣi (abe NU6.3, Ironwood, kple NU7 ene). Kpɔɖeŋumɔ̃ doa trɔtrɔ yeyewo dze dɔwɔwɔ gɔme **hafi Mɔ̃ vevi**, eye edea mɔ na mɔ̃ ƒe ɖoɖoŋlɔlawo kple hawo be woakpɔ kuxiwo dzesi eye woaɖɔ wo ɖo.
+Zcash trɔa eƒe protocol vevi la ƒe sewo ɣeyiɣi aɖewo me (abe NU6.3, Ironwood, kple NU7 ene). Testnet xɔa mɔ̃ ƒe sewo trɔtrɔ yeyeawo **hafi Mainnet**, eye esia na mɔ̃ ƒe ɖoɖoŋlɔlawo kple dukɔa ate ŋu akpɔ vodadawo, eye woaɖo wo ɖa.
 
-**Kpɔɖeŋu:**  
-Wohetia gbegbɔgblɔ ɖi (consensus) ƒe se yeye alo gaɖoɖo ƒe ƒomevi yeye ɖe Kpɔɖeŋumɔ̃ dzi gbɔntɔ. Ne kpɔɖeŋu la dzidzedze la, edzea dɔwɔwɔ gɔme le Mɔ̃ vevi dzi le gaɖoɖowo ƒuƒoƒe ƒe kɔkɔ si wotsɔ ɖo ɖi la dzi.
+**Example:**  
+Wotsɔ gbegbɔgblɔ ɖi ƒe se yeye alo gaɖoɖo ƒe nɔnɔme yeye ɖo Testnet dzi gbã. Ne wòkpɔkpɔ nyo vɔ la, wòawɔ dɔ le Mainnet le gaɖoɖowo ƒuƒoƒe ƒe teƒe si wodo ŋgɔ na.
 
-#### 3. Ɣaɣla dzesi ŋɔŋlɔ ƒe ɖoɖowo ɖeɖekpɔkpɔ
+#### 3. Ɣaɣla Dzesi Ŋɔŋlɔ Ɖoɖoɖeɖe Kpɔkpɔ
 
-Zcash ƒe ɣaɣla dzesi ŋɔŋlɔ si wole dzikpɔm nye **Zebra** (Rust dzi woŋlɔ ɣaɣla dzesi ŋɔŋlɔ si Zcash Foundation le dzikpɔm) eye gakotoku si wole dzikpɔm nye [Zallet](https://github.com/zcash/zallet). `zcashd`, ɣaɣla dzesi ŋɔŋlɔ gbãtɔ la, va ɖo kpekpeɖeŋu ƒe nuwuwu le 18 July 2026 dzi, eye womele edzi dzikpɔm o - kpɔ [zcashd ɖe Zebra kple Zallet ƒe ɖeɖetrɔ ɖoɖo mɔfiame](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet). Kpɔɖeŋumɔ̃ naa mɔ be wokpɔa ɣaɣla dzesi ŋɔŋlɔwo ɖo le nɔnɔme vavãwo me, eye ga ƒe afɔku aɖeke menɔa eme o.
+Zcash ƒe ɣaɣla dzesi ŋɔŋlɔ si wodea ta la nye **Zebra** (ɣaɣla dzesi ŋɔŋlɔ si wɔ Rust dzi, si Zcash Foundation dea ta), eye gakotoku si wodea ta la nye [Zallet](https://github.com/zcash/zallet). `zcashd`, ɣaɣla dzesi ŋɔŋlɔ ƒe ɖoɖo gbãtɔ la, to eƒe automatic end-of-support halt me le 18 July 2026, eye womedea tae azɔ o - kpɔ [zcashd kple Zebra kple Zallet ƒe trɔtrɔɖoɖo nɔnɔme](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet). Testnet na woate ŋu akpɔ ɣaɣla dzesi ŋɔŋlɔwo le nɔnɔme nyateƒe me, ne womaxɔ ga ƒe afɔku o.
 
 Ɣaɣla dzesi ŋɔŋlɔ ƒe ɖoɖoŋlɔlawo ate ŋu:
 
-- Gaɖoɖowo ƒuƒoƒe ƒe kaka ɖeɖe da ɖe enu  
-- RPC ƒe ƒomedodoƒewo ɖeɖekpɔkpɔ  
-- Ɣaɣla dzesi ŋɔŋlɔ ƒe nuwɔna kpɔkpɔ ne dɔ sɔ gbɔ  
-- Nukuku mɔ̃ ƒe ɖoɖonuwo ƒe ƒoƒo ɖekae ɖeɖekpɔkpɔ  
+- Ɖo gaɖoɖowo ƒe ɖeɖe tso gaɖoɖowo ƒuƒoƒe ɖeka me yi bubu me la kpɔ  
+- RPC ƒe interfacewo kpɔ  
+- Ɣaɣla dzesi ŋɔŋlɔ ƒe nɔnɔme le dɔ sesẽ ƒe teƒe kpɔ  
+- Nukuku ƒe softwarewo ƒe dɔwɔwɔ kpɔ  
 
-#### 4. Nusɔsrɔ̃ kple nuhehe
+#### 4. Nusɔsrɔ̃ Kple Nusrɔ̃
 
-Gɔmedzedze viwo ate ŋu asrɔ̃ Zcash ƒe nuwo abe nukuku, ɣaɣla gaɖoɖowo wɔwɔ, kple Ɖekae Gaɖoƒe ƒe Dzesiwo zãzã ene.  
-Hawo ƒe nusɔsrɔ̃ nuŋlɔɖiwo kple gbalɛwo naa mɔ be woakpɔ **Kpɔɖeŋumɔ̃ ƒe ga suewo nanaƒewo, nu dzikpɔƒewo, kple mɔfiamewo**.
+Gɔmedzedzelawo ate ŋu asrɔ̃ Zcash ƒe nuwɔwɔwo, abe nukuku, ɣaɣla gaɖoɖowo wɔwɔ, kple Unified Addresses zã ene.  
+Dukɔa ƒe nusrɔ̃ kple nyatakakawo nana woate ŋu akpɔ **Testnet ga suewo nanaƒewo, kpɔɖeŋuwo kple mɔfiamewo**.
 
 
-## Kpɔɖeŋumɔ̃ ƒe zã nyawo le agbe me
+## Testnet Zãɖeɖe Nyateƒe Me
 
-### 1. Mɔ̃ ƒe ɖoɖoŋlɔla ƒe kpɔɖeŋu (Gakotoku / Dɔwɔnu)
+### 1. Mɔ̃ Ƒe Ɖoɖoŋlɔla Ɖoɖo Kpɔkpɔ (Gakotoku / App)
 
-- Do ƒomedodo kple Zcash Kpɔɖeŋumɔ̃  
-- Bia TAZ tso ga suewo nanaƒe aɖe gbɔ  
-- Dɔ ɣaɣla gaɖoɖowo  
-- Kpɔ ɣaɣla kple UI ƒe dzimeseɖeɖe ɖo  
+- Kpe ɖe Zcash Testnet ŋu  
+- Biabia TAZ tso ga suewo nanaƒe  
+- Ɖo ɣaɣla gaɖoɖowo ɖa  
+- Kpɔ ɣaɣla kple UI ƒe nɔnɔme dedie  
 
-Ga ZEC vavã aɖeke mabubu o ne vodada gɔ̃ hã dzɔ.
+Ne vodadawo va dzɔ hã la, ZEC nyateƒe aɖeke mele ya o.
 
-### 2. Gatrɔƒe ƒe ƒoƒo ɖekae ɖeɖekpɔkpɔ
+### 2. Gatrɔƒe Kpeɖeŋu Kpɔkpɔ
 
-- Wɔ Kpɔɖeŋumɔ̃ ɣaɣla dzesi ŋɔŋlɔ  
-- Zã Zebrad JSON-RPC ƒeƒewo tsɔ wɔ gaɖoɖowo dzi dɔ  
-- Kpɔ ga tsɔtsɔ ɖe me kple ga xɔxɔ le eɖokui si ƒe ɖoɖo ɖo  
+- Zã Testnet ɣaɣla dzesi ŋɔŋlɔ  
+- Zã Zebrad JSON-RPC endpoints be nàwɔ gaɖoɖowo  
+- Ɖo gaɖoɖo ƒe deposit/withdrawal mɔ̃nuwo kpɔ  
 
-Enaa be dɔwɔƒe ƒe kɔd la anɔ dedie, eye ewɔnɛ be womaganɔ ga o.
+Esia na production ƒe code nɔ dedie, eye wòtsia ga ƒe afɔku.
 
-### 3. Nukuku ɖoɖo ƒe kpɔɖeŋuwo
+### 3. Nukuku Ɖoɖo Kpɔkpɔ
 
-- Zã nukuku ƒe ɖoɖo ɖiɖiwo  
-- Kpɔ gaɖoɖowo ƒuƒoƒe ɖo  
+- Zã nukuku ƒe templatewo  
+- Ɖo gaɖoɖowo ƒuƒoƒe ƒe nyateƒe kpɔkpɔ kpɔ  
 - Kpɔ nukuku ƒe fetuwo (TAZ ko)  
-- Wɔ nukuku ƒe dɔwɔwɔ ɖo  
+- Trɔ nukuku ƒe dɔwɔwɔ nyo  
 
-Ewɔnɛ be dɔwɔwɔ mate ŋu atɔtɔ alo fetuwo mabubu o ne wotrɔ yi Mɔ̃ vevi dzi.
+Esia tsia mɔ̃ ƒe dɔdasi alo ga si wòabu ne wòatrɔ yi Mainnet.
 
-### 4. Sukukɔ ƒe nusɔsrɔ̃ / Protokol ƒe nyinyi
+### 4. Nusɔsrɔ̃ / Protocol Ƒe Nyadzɔdzɔ
 
-Nyinyilawo ate ŋu akpɔ nu yeyewo abe **nɔnɔme aɖeke manɔmee ƒe ɖoɖokpɔ**, **zero-knowledge ɖaseɖigbalɛ (proof) ƒe ɖoɖo nyuie**, alo protokol ƒe kpɔɖeŋu bubuwo ɖo to Kpɔɖeŋumɔ̃ zãzã.  
-Zãla kɔkɔtɔwo hã ate ŋu awɔ **woɖokui ƒe Kpɔɖeŋumɔ̃wo alo regtest nɔnɔƒewo** na kpɔɖeŋu tɔxɛwo.
+Nyadzɔdzɔwɔlawo ate ŋu akpɔ nu yeyewo abe **stateless verification**, **zero-knowledge ɖaseɖigbalɛ ƒe nuwɔwɔ nyo**, alo protocol ƒe kpɔkpɔ bubuwo zã Testnet.  
+Zãlawo siwo dze ŋgɔ la ate ŋu awɔ **custom Testnet alo regtest nɔnɔme** hã be woakpɔ nu tɔxɛwo.
 
 
-## Vovototo veviwo le Mɔ̃ vevi kple Kpɔɖeŋumɔ̃ dome
+## Nu Siwo Trɔna le Mainnet Kple Testnet Dome
 
-| Feature               | Mainnet           | Testnet                  |
-|-----------------------|-----------------|--------------------------|
-| Nɔnɔme                | Mɔ̃ vevi         | Kpɔɖeŋumɔ̃                |
-| Gawo ƒe asixɔxɔ       | ZEC vavã      | TAZ (ga ƒe asixɔxɔ aɖeke meli o) |
-| Afɔku                 | Ga ƒe afɔku      | Dedie na kpɔɖeŋu         |
-| Protokol trɔtrɔwo     | Dɔwɔƒe ƒe zãzã   | Dze dɔwɔwɔ gɔme gbɔntɔ   |
-| Nukuku ƒe fetuwo      | Ga vavã ƒe nana  | Kpɔɖeŋu ƒe fetu ko      |
-| Mɔ̃ ƒe dɔwɔwɔ          | Gaɖoɖo siwo le dɔwɔm | Kpɔɖeŋu kple ŋgɔyiyidɔwɔwɔ |
+| Nɔnɔme              | Mainnet           | Testnet                  |
+|----------------------|-----------------|--------------------------|
+| Gaŋɔŋlɔwo ƒe asixɔxɔ | ZEC         | TAZ (asixɔxɔ mele wo ŋu o)  |
+| Afɔku                 | Ga ƒe afɔku   | De dedie na kpɔkpɔ         |
+| Protocol ƒe sewo trɔtrɔ | Production       | Wɔ dɔ do ŋgɔ         |
+| Nukuku ƒe fetuwo        | Ga ƒe fefewo nyateƒe    | Fetu si wo kpɔ le kpɔkpɔ me ko |
+| Mɔ̃ ƒe zãɖeɖe            | Gaɖoɖo siwo le dɔ me| Kpɔkpɔ kple ɖoɖowɔwɔ  |
 
-## Nukpɔsusu siwo mele eteƒe o
+## Nukpɔkpɔ Vovototo Siwo Le
 
-- **Kpɔɖeŋumɔ̃ ƒe gawo ƒe asixɔxɔ le** -> Emele eteƒe o, asixɔxɔ meli na TAZ o.  
-- **Kpɔɖeŋumɔ̃ ƒe gawo bubu le vevie** -> Emele eteƒe o, asixɔxɔ vavã aɖeke mabubu o.  
-- **Kpɔɖeŋumɔ̃ kple Mɔ̃ vevi sɔ ɖe wo nɔewo ŋu pɛpɛpɛ** -> Emele eteƒe o. Wogate ŋu atrɔ Kpɔɖeŋumɔ̃ ɖe eteƒe, eye womele eƒe dedie ɖo ɖe ga ƒe mɔnu dzi abe Mɔ̃ vevi ene o.
+- **Testnet gaŋɔŋlɔwo ƒe asixɔxɔ le wo ŋu** -> Emenye nyateƒe o, TAZ ƒe asixɔxɔ menye naneke o.  
+- **Ne wòbu Testnet gaŋɔŋlɔwo la, enyo o** -> Emenye nyateƒe o, asixɔxɔ nyateƒe aɖeke mebu o.  
+- **Testnet kple Mainnet le ɖekaɖeka** -> Emenye nyateƒe o. Woate ŋu agbugbɔ Testnet ɖo, eye womedea ga nyateƒe si megbɔna ene ɖe eŋu abe Mainnet ene o.
 
 ---
 
-## Nukae nye TAZ?
+## Nu Ka Nye TAZ?
 
-**TAZ** nye Zcash gawo ƒe Kpɔɖeŋumɔ̃ ƒe tɔtrɔ:  
+**TAZ** nye Testnet ƒe nɔnɔme na Zcash gaŋɔŋlɔwo:  
 
-- Menye ga vavã o; womate ŋu atrɔe ade ZEC alo fiat teƒe o  
-- Wozãa wo ɖe kpɔɖeŋu, ŋgɔyiyidɔwɔwɔ, kple nusɔsrɔ̃  
-- Wɔa ɖeɖe kple Zcash ƒe sewo katã: wodɔa wo ɖa, wokua wo, eye wozãa wo le ɣaɣla gaɖoƒe ƒe dzesiwo me  
+- Menye ga nyateƒe o; womate ŋu atrɔ wo ɖe ZEC alo fiat o  
+- Wozãna wo ɖe kpɔkpɔ, ɖoɖowɔwɔ, kple nusrɔ̃ ta  
+- Eƒoa Zcash ƒe sewo katã nu: woate ŋu aɖo wo ɖa, akuku wo, eye woazã wo le ɣaɣla gaɖoƒe ƒe dzesiwo me  
 
-**Kpɔɖeŋu:**  
-Mɔ̃ ƒe ɖoɖoŋlɔla aɖe ate ŋu adɔ TAZ 100 tso Kpɔɖeŋumɔ̃ gaɖoƒe ƒe dzesi aɖe dzi yi bubu gbɔ be wòakpɔ gakotoku ƒe nu aɖe ɖo, eye wòmahe ga ZEC vavãwo ƒe afɔku o.  
+**Example:**  
+Mɔ̃ ƒe ɖoɖoŋlɔla ate ŋu aɖo 100 TAZ tso Testnet gaɖoƒe ƒe dzesi ɖeka me ayi bubu me be wòakpɔ gakotoku ƒe nuwɔwɔ aɖe, ne wòmaxɔ ga nyateƒe ZEC ƒe afɔku o.  
 
-Bu TAZ be enye **"feƒega" na Zcash Kpɔɖeŋumɔ̃**.
-
-
-## Nukae nye ga suewo nanaƒewo?
-
-**Ga suewo nanaƒe** nye dɔwɔwɔ aɖe si naa TAZ gawo femaxee na kpɔɖeŋu:
-
-- Zi geɖe la, wonye website alo API-wo  
-- Zãlawo tsɔa Kpɔɖeŋumɔ̃ gaɖoƒe ƒe dzesi na; ga suewo nanaƒe la dɔa TAZ sue aɖe ɖa  
-- Ewɔnɛ be womehiã be woaƒo asi nukuku na TAZ o  
-
-**Kpɔɖeŋu:**  
-1. Yi Kpɔɖeŋumɔ̃ ƒe ga suewo nanaƒe aɖe gbɔ (abe [fauzec.com](https://fauzec.com/) | [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz/) ene)  
-2. Ŋlɔ wò Kpɔɖeŋumɔ̃ gaɖoƒe ƒe dzesi ɖe eme  
-3. Bia TAZ  
-4. Xɔ TAZ ne gaɖoɖo la ɖo eɖokui ɖe edzi, ekemàdze kpɔɖeŋu gɔme  
-
-Ga suewo nanaƒewo vana eye yia. [Ga suewo nanaƒewo](/using-zcash/faucets) ƒe axa la ɖea esiwo wiki la nya la fia.
-
-**Nukatae wòle vevie:**  
-- Kpɔɖeŋu dedie, eye màhe ga ZEC ƒe afɔku o  
-- Bɔbɔe na gɔmedzedze viwo kple mɔ̃ ƒe ɖoɖoŋlɔlawo  
-- Gakotokuwo, gatrɔƒewo, kple dɔwɔnuwo ƒe kpɔɖeŋu kabakaba wɔwɔ
+Bu taɖo be TAZ nye **"ŋuƒoƒo ƒe ga" na Zcash Testnet**.
 
 
+## Nu Ka Nye Ga Suewo Nanaƒe?
 
-## Zkool kple Zingo! gakotokuwo
+**Ga suewo nanaƒe** nye dɔwɔƒe si nana TAZ gaŋɔŋlɔ siwo wozãna ɖe kpɔkpɔ ta la le mɔ vɔ̃ me:
+
+- Esi wònye la, nye website alo API  
+- Zãlawo nana Testnet gaɖoƒe ƒe dzesi; ga suewo nanaƒe la ɖo TAZ sue aɖe ɖa  
+- Wòtsia nu si wòhiã be nàku TAZ le eya ŋutɔ o  
+
+**Example:**  
+1. Yi Testnet ga suewo nanaƒe (abe [fauzec.com](https://fauzec.com/) ene)  
+2. Ŋlɔ wò Testnet gaɖoƒe ƒe dzesi  
+3. Biabia TAZ  
+4. Xɔ TAZ ne gaɖoɖoa ɖo ta vɔ, eye nàdze kpɔkpɔ gɔme  
+
+Ga suewo nanaƒewo vaa eye yinaa. [Faucets](/using-zcash/faucets) ƒe axa la kɔ ga suewo nanaƒe siwo wiki la nya la katã ɖe teƒe ɖeka.
+
+**Nu Ka Ta Esi Le Vevi:**  
+- Kpɔkpɔ dedie ne wòmaxɔ ZEC ƒe afɔku o  
+- Nusrɔ̃ gɔmedzedzelawo kple mɔ̃ ƒe ɖoɖoŋlɔlawo ate ŋu asrɔ̃ dɔ  
+- Gakotokuwo, gatrɔƒewo kple appwo ƒe kpɔkpɔ gɔme tsitsi
+
+
+
+## Zkool Kple Zingo! Ƒe Gakotokuwo
 
 ### Zkool
 
-- Gakotoku si kplɔa akɔnta geɖewo ɖo na Zcash zãla kɔkɔtɔwo  
-- Exɔa gadzraɖoɖi nya (seed phrase), nukpɔsafui (viewing key), nuwo ƒe ʋuʋuɖi kple ɣaɣla gaɖoƒe ƒe dzesiwo ɖe eme  
-- Ate ŋu ado ƒomedodo kple Mɔ̃ vevi, Kpɔɖeŋumɔ̃, alo Regtest to ɣaɣla dzesi ŋɔŋlɔ blibo (full node) alo kɔmɛlɔ̃ gakotoku dɔwɔƒewo dzi
+- Gakotoku si xɔa akawnt geɖe na Zcash zãlawo siwo dze ŋgɔ  
+- Kpeɖe gadzraɖoɖi nya, nukpɔsafui, nuwo ƒe ʋuʋuɖi kple ɣaɣla gaɖoƒe ƒe dzesiwo ŋu  
+- Ate ŋu akpe ɖe Mainnet, Testnet, alo Regtest ŋu to ɣaɣla dzesi ŋɔŋlɔ blibo alo lightwallet serverwo dzi
 
 ### Zingo!
 
-- Telefon dzi gakotoku si le ɣaɣla kple bɔbɔe ŋu  
-- Exɔa ɣaɣla kple ɖekae gaɖoƒe ƒe dzesiwo ɖe eme  
-- Eɖea Kpɔɖeŋumɔ̃ ƒe kpekpeɖeŋu fia le [Gakotokuwo](/using-zcash/wallets) ƒe axa dzi
+- Mɔ̃ŋkeke gakotoku si ɖo ɣaɣla kple bɔbɔe ŋu  
+- Kpeɖe ɣaɣla kple unified gaɖoƒe ƒe dzesiwo ŋu  
+- Ɖe Testnet ƒe kpekpeɖeŋu fia le [Wallets](/using-zcash/wallets) ƒe axa dzi
 
-## Kpɔɖeŋumɔ̃ ʋuʋu le gakotokuwo me
+## Testnet Ɖoɖo le Gakotokuwo Me
 
-### Zkool Gakotoku
+### Zkool Wallet
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -182,12 +181,12 @@ Ga suewo nanaƒewo vana eye yia. [Ga suewo nanaƒewo](/using-zcash/faucets) ƒe 
   />
 </div>
 
-**Nu veviwo:**  
-- Gakotoku ate ŋu agadze dɔwɔwɔ gɔme ne wotrɔ mɔ̃  
-- Mɔ̃ vevi ZEC ƒe akɔntawo ŋu tɔtrɔ aɖeke medzɔ o  
-- Zã Kpɔɖeŋumɔ̃ gakotoku sue ƒe dɔwɔƒe aɖe ne wobiae
+**Nyametsotso:**  
+- Gakotoku ate ŋu agbugbɔ dze egɔme ne wòatrɔ mɔ̃wo  
+- Mainnet ZEC akawntwo mele esia ƒe asi me o  
+- Zã Testnet lightwallet server ne wobia wòe
 
-### Zingo! Gakotoku
+### Zingo! Wallet
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -201,26 +200,26 @@ Ga suewo nanaƒewo vana eye yia. [Ga suewo nanaƒewo](/using-zcash/faucets) ƒe 
 </div>
 
 
-Ne woɖee ɖe go la, gakotokuwo ate ŋu adɔ eye axɔ TAZ, akpɔ ɣaɣla gaɖoɖowo ɖo, eye awɔ kpɔɖeŋu dedie.
+Ne woɖo wo ɖe dɔ me vɔ la, gakotokuwo ate ŋu aɖo TAZ ɖa eye woaxɔ wo, akpɔ ɣaɣla gaɖoɖowo, eye woakpɔ nuwo le dedie.
 
 
-## Ne mèɖe Kpɔɖeŋumɔ̃ ɖe go vɔ
+## Ne Wòɖo Testnet ɖe Dɔ Me Vɔ
 
-- Gaɖoɖowo wɔa nu abe Mɔ̃ vevi tɔ ene, gake kple **TAZ si ƒe asixɔxɔ nye zero**  
-- Wokpɔa ɣaɣla gaɖoɖowo, gaɖoƒe ƒe dzesi geɖewo, kple ɣaɣla ƒe nuwo ɖo  
-- Mɔ̃ ƒe ɖoɖoŋlɔlawo ate ŋu aɖɔ kuxiwo ɖo eye woado nuwo ɖe kpɔ, eye womahe ga ZEC vavãwo ƒe afɔku o
+- Gaɖoɖowo wɔa dɔ abe Mainnet ene gake wole **TAZ siwo ƒe asixɔxɔ menye naneke o**  
+- Woate ŋu akpɔ ɣaɣla gaɖoɖowo, gaɖoƒe ƒe dzesi geɖe, kple ɣaɣla ƒe nuwɔwɔwo  
+- Mɔ̃ ƒe ɖoɖoŋlɔlawo ate ŋu aɖo vodadawo ɖa eye woakpɔ nuwɔwɔwo, ne womaxɔ ga nyateƒe ZEC ƒe afɔku o
 
 
-## Kpukpui kpuie
+## Nya Ƒuƒoƒo Bɔbɔe
 
-- **Zcash Kpɔɖeŋumɔ̃** nye kpɔɖeŋuƒe dedie na nuwɔwɔ, ɖeɖekpɔkpɔ, kple kpɔɖeŋu wɔwɔ  
-- Zã nyawo: mɔ̃ ƒe ɖoɖoŋlɔla ƒe kpɔɖeŋu, ɣaɣla dzesi ŋɔŋlɔ ƒe kpɔɖeŋu, gatrɔƒe ƒe ƒoƒo ɖekae, nyinyi, kple nuhehe  
-- Wozãa **TAZ gawo** ɖe ZEC teƒe, eye asixɔxɔ vavã aɖeke mele wo si o  
-- Kpɔɖeŋumɔ̃ le vevie hafi woado nuwo awɔ dɔ le Mɔ̃ vevi dzi
+- **Zcash Testnet** nye sandbox nɔnɔme si le dedie na ɖoɖo, kpɔkpɔ kple kpɔkpɔ nu yeye  
+- Zãɖeɖe: mɔ̃ ƒe ɖoɖoŋlɔla ƒe kpɔkpɔ, ɣaɣla dzesi ŋɔŋlɔ ƒe kpɔkpɔ, gatrɔƒe kpekpeɖeŋu, nyadzɔdzɔ, kple nusrɔ̃  
+- Wozã **TAZ gaŋɔŋlɔwo** ɖe ZEC teƒe, eye asixɔxɔ nyateƒe mele wo ŋu o  
+- Testnet vevi na nuwɔwɔwo ɖoɖeɖe hafi wode wo ɖe Mainnet dzi le mɔ nyateƒe me
 
-## Axa siwo ku ɖe esia ŋu
+## Axa siwo Sɔ
 
-- [Ga suewo nanaƒewo](/using-zcash/faucets): afi si nàkpɔ TAZ le
-- [Gakotokuwo](/using-zcash/wallets): gakotoku siwo kpena ɖe Kpɔɖeŋumɔ̃ ŋu
-- [Zebra Ɣaɣla Dzesi Ŋɔŋlɔ Blibo](/zcash-tech/zebra-full-node): ɣaɣla dzesi ŋɔŋlɔ si woawɔ na Kpɔɖeŋumɔ̃
-- [Zcash Mɔ̃ ƒe Sewo Trɔtrɔwo](/start-here/network-upgrades): nu siwo wokpɔa ɖo hafi Mɔ̃ vevi
+- [Faucets](/using-zcash/faucets): afi si nàte ŋu axɔ TAZ
+- [Wallets](/using-zcash/wallets): gakotoku siwo kpe ɖe Testnet ŋu
+- [Zebra Full Node](/zcash-tech/zebra-full-node): ɣaɣla dzesi ŋɔŋlɔ si wòazã na Testnet
+- [Zcash Network Upgrades](/start-here/network-upgrades): nu siwo wotrɔna kpɔ hafi Mainnet

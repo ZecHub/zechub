@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Zcash_Resources.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Editar página"/>
 </a>
 
 # Zcash Recursos
@@ -7,18 +7,18 @@
 
 Há vários recursos que ajudam os usuários a entender Zcash.
 
-## Aprenda e acompanhe a comunidade
+## Conheça e acompanhe a comunidade
 
 Onde conhecer Zcash e acompanhar as pessoas que o desenvolvem e usam.
 
 <div className="hidden md:block">
 
-| Resource | What it is |
+| Recurso | O que é |
 | --- | --- |
-| **0** | An independent organization that makes educational documentaries about Zcash. Their first video, "Built to Fix Bitcoin's Fatal Flaw, What is Zcash (ZEC)?", is a great introduction to Zcash. |
-| **1** | The de facto communication hub for the Zcash community, and the broader cryptocurrency space as well. It's a great place to get a pulse check on all things Zcash, and also follow prominent community members. Here's a 2 that lists the top accounts to follow. |
-| **3** | A community run site that highlights community run projects supporting the Zcash ecosystem. It's a great way to get introduced to the Zcash community and its various applications as a currency. |
-| **4** | As mentioned in the 5, the Zcash forum is a great place to have long form discussions about Zcash topics and also proposed ideas. Proposals always make it to the forum so the community has a chance to discuss and debate the proposed ideas. |
+| **[Zcash Media](https://www.youtube.com/c/ZcashMedia)** | Uma organização independente que produz documentários educativos sobre Zcash. O primeiro vídeo, "Criado para corrigir a falha fatal do Bitcoin: o que é Zcash (ZEC)?", é uma ótima introdução a Zcash. |
+| **[X (anteriormente Twitter)](https://x.com)** | O principal centro de comunicação da comunidade Zcash e também do universo mais amplo das criptomoedas. É um ótimo lugar para acompanhar tudo o que acontece com Zcash e seguir membros influentes da comunidade. Este [document](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) lista as principais contas para seguir. |
+| **[Zcash Community](https://www.zcashcommunity.com/)** | Um site administrado pela comunidade que destaca projetos comunitários que apoiam o ecossistema Zcash. É uma ótima maneira de conhecer a comunidade Zcash e suas diversas aplicações como moeda. |
+| **[O Zcash Forum](https://forum.zcashcommunity.com/)** | Como mencionado no [guia para novos usuários](/start-here/new-user-guide), o fórum Zcash é um ótimo lugar para conversas aprofundadas sobre temas relacionados a Zcash e ideias propostas. As propostas sempre são publicadas no fórum para que a comunidade possa discuti-las e debatê-las. |
 
 </div>
 
@@ -26,33 +26,33 @@ Onde conhecer Zcash e acompanhar as pessoas que o desenvolvem e usam.
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**6**
+**[Zcash Media](https://www.youtube.com/c/ZcashMedia)**
 
-An independent organization that makes educational documentaries about Zcash. Their first video, "Built to Fix Bitcoin's Fatal Flaw, What is Zcash (ZEC)?", is a great introduction to Zcash.
-
-</div>
-
-<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
-
-**7**
-
-The de facto communication hub for the Zcash community, and the broader cryptocurrency space as well. It's a great place to get a pulse check on all things Zcash, and also follow prominent community members. Here's a 8 that lists the top accounts to follow.
+Uma organização independente que produz documentários educativos sobre Zcash. O primeiro vídeo, "Criado para corrigir a falha fatal do Bitcoin: o que é Zcash (ZEC)?", é uma ótima introdução a Zcash.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**9**
+**[X (anteriormente Twitter)](https://x.com)**
 
-A community run site that highlights community run projects supporting the Zcash ecosystem. It's a great way to get introduced to the Zcash community and its various applications as a currency.
+O principal centro de comunicação da comunidade Zcash e também do universo mais amplo das criptomoedas. É um ótimo lugar para acompanhar tudo o que acontece com Zcash e seguir membros influentes da comunidade. Este [document](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) lista as principais contas para seguir.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**10**
+**[Zcash Community](https://www.zcashcommunity.com/)**
 
-As mentioned in the 11, the Zcash forum is a great place to have long form discussions about Zcash topics and also proposed ideas. Proposals always make it to the forum so the community has a chance to discuss and debate the proposed ideas.
+Um site administrado pela comunidade que destaca projetos comunitários que apoiam o ecossistema Zcash. É uma ótima maneira de conhecer a comunidade Zcash e suas diversas aplicações como moeda.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[O Zcash Forum](https://forum.zcashcommunity.com/)**
+
+Como mencionado no [guia para novos usuários](/start-here/new-user-guide), o fórum Zcash é um ótimo lugar para conversas aprofundadas sobre temas relacionados a Zcash e ideias propostas. As propostas sempre são publicadas no fórum para que a comunidade possa discuti-las e debatê-las.
 
 </div>
 
@@ -64,9 +64,9 @@ A principal fonte de conteúdo e documentação sobre Zcash.
 
 <div className="hidden md:block">
 
-| Resource | What it is |
+| Recurso | O que é |
 | --- | --- |
-| **12** | Zcash's main website. It provides content and documentation of Zcash for a wide range of users and allows new users to dive deeper into the technical explanations around Zcash. |
+| **[Z.cash](https://z.cash/)** | O site principal do Zcash. Ele oferece conteúdo e documentação sobre Zcash para uma ampla variedade de usuários e permite que novos usuários se aprofundem nas explicações técnicas sobre Zcash. |
 
 </div>
 
@@ -74,9 +74,9 @@ A principal fonte de conteúdo e documentação sobre Zcash.
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**13**
+**[Z.cash](https://z.cash/)**
 
-Zcash's main website. It provides content and documentation of Zcash for a wide range of users and allows new users to dive deeper into the technical explanations around Zcash.
+O site principal do Zcash. Ele oferece conteúdo e documentação sobre Zcash para uma ampla variedade de usuários e permite que novos usuários se aprofundem nas explicações técnicas sobre Zcash.
 
 </div>
 
@@ -88,12 +88,12 @@ Para desenvolvedores e qualquer pessoa que queira se aprofundar em como Zcash fu
 
 <div className="hidden md:block">
 
-| Resource | What it is |
+| Recurso | O que é |
 | --- | --- |
-| **14** | Got coding chops and want to dive deeper into the technical side of Zcash? The Zcash GitHub Repo is the repository for zcashd, the first Zcash node implementation. zcashd reached its automatic end-of-support halt on 18 July 2026 and is no longer maintained, and the download page this entry used to link to is no longer served. The maintained stack is 15 for the node and 16 for the wallet. See the 17. |
-| **18** | Another GitHub repository hosting projects of the Zcash Foundation, including 19, a Zcash node implementation in Rust. |
-| **20** | The concepts behind zero-knowledge proof systems. |
-| **21** | List of the RPC commands zcashd exposed. For the maintained wallet RPC surface, see the 22. |
+| **[Zcash GitHub](https://github.com/zcash/zcash)** | Tem experiência com programação e quer se aprofundar no lado técnico de Zcash? O repositório Zcash GitHub é o repositório de zcashd, a primeira implementação de nó Zcash. zcashd chegou ao fim automático do suporte em 18 de julho de 2026 e não é mais mantido; a página de download para a qual esta entrada apontava não está mais disponível. A stack mantida é [Zebra](https://github.com/ZcashFoundation/zebra) para o nó e [Zallet](https://github.com/zcash/zallet) para a carteira. Consulte [zcashd para Zebra e o Zalletguia de migração](/guides/migration-guide-zcashd-to-zebrad-zallet). [Zakura](https://github.com/zakura-core/zakura), um nó integral derivado de Zebra, é outra opção de nó e tem um modo de compatibilidade zcashd. |
+| **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)** | Outro repositório GitHub que hospeda projetos do Zcash Foundation, incluindo [zebra](https://github.com/ZcashFoundation/zebra), uma implementação de nó Zcash em Rust. |
+| **[Halo2](https://zcash.github.io/halo2/index.html)** | Os conceitos por trás dos sistemas de provas de conhecimento zero. |
+| **[Zcash RPC Docs](https://zcash.github.io/rpc/)** | Lista dos comandos RPC disponibilizados por zcashd. Para a interface RPC da carteira mantida, consulte o [Zallet Book](https://zcash.github.io/zallet/). |
 
 </div>
 
@@ -101,33 +101,33 @@ Para desenvolvedores e qualquer pessoa que queira se aprofundar em como Zcash fu
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**23**
+**[Zcash GitHub](https://github.com/zcash/zcash)**
 
-Got coding chops and want to dive deeper into the technical side of Zcash? The Zcash GitHub Repo is the repository for zcashd, the first Zcash node implementation. zcashd reached its automatic end-of-support halt on 18 July 2026 and is no longer maintained, and the download page this entry used to link to is no longer served. The maintained stack is 24 for the node and 25 for the wallet. See the 26.
-
-</div>
-
-<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
-
-**27**
-
-Another GitHub repository hosting projects of the Zcash Foundation, including 28, a Zcash node implementation in Rust.
+Tem experiência com programação e quer se aprofundar no lado técnico de Zcash? O repositório Zcash GitHub é o repositório de zcashd, a primeira implementação de nó Zcash. zcashd chegou ao fim automático do suporte em 18 de julho de 2026 e não é mais mantido; a página de download para a qual esta entrada apontava não está mais disponível. A stack mantida é [Zebra](https://github.com/ZcashFoundation/zebra) para o nó e [Zallet](https://github.com/zcash/zallet) para a carteira. Consulte [zcashd para Zebra e o Zalletguia de migração](/guides/migration-guide-zcashd-to-zebrad-zallet). [Zakura](https://github.com/zakura-core/zakura), um nó integral derivado de Zebra, é outra opção de nó e tem um modo de compatibilidade zcashd.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**29**
+**[Zcash Foundation GitHub](https://github.com/ZcashFoundation)**
 
-The concepts behind zero-knowledge proof systems.
+Outro repositório GitHub que hospeda projetos do Zcash Foundation, incluindo [zebra](https://github.com/ZcashFoundation/zebra), uma implementação de nó Zcash em Rust.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**30**
+**[Halo2](https://zcash.github.io/halo2/index.html)**
 
-List of the RPC commands zcashd exposed. For the maintained wallet RPC surface, see the 31.
+Os conceitos por trás dos sistemas de provas de conhecimento zero.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[Zcash RPC Docs](https://zcash.github.io/rpc/)**
+
+Lista dos comandos RPC disponibilizados por zcashd. Para a interface RPC da carteira mantida, consulte o [Zallet Book](https://zcash.github.io/zallet/).
 
 </div>
 

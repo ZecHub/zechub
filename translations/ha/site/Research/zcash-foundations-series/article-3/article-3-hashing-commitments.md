@@ -6,10 +6,10 @@
 ### Yadda ake kulle sirri a bainar jama'a ba tare da yiwuwar yin ƙarya a kansa ba
 
 > **Jerin:** *Zcash daga Tushen Farko* . **Makala ta 3 . Hashing da Alkawuran Sirri**
-> **Masu sauraro:** sabbin masu koyo. Za mu gina a kan [Makala ta 1 (filayen ƙididdiga masu iyaka)](article-1-finite-fields.md) da [Makala ta 2 (lanƙwasassun layuka)](article-2-elliptic-curves.md), amma ana iya fahimtar ainihin manufar ita kaɗai.
+> **Masu sauraro:** sabbin masu koyo. Za mu gina a kan [Makala ta 1 (filayen ƙididdiga masu iyaka)](../article-1/article-1-finite-fields) da [Makala ta 2 (lanƙwasassun layuka)](../article-2/article-2-elliptic-curves), amma ana iya fahimtar ainihin manufar ita kaɗai.
 > **Abin da za ku fahimta:** bayyanannen fahimtar ayyukan hash, ainihin ma'anar “ɓoyewa” da “ɗaurewa”, da yadda Zcash ke gina alkawuran sirrin kimar kudi ta sirri waɗanda ke zama tushen kowane biyan kudi na sirri.
 
-A cikin [Makala ta 0](article-0-shielded-transaction.md) mun bayyana “ambulan sihirtacce da aka rufe”: wani abu da za ku iya manna wa a kan allo na jama'a wanda ke tabbatar da cewa ambulan yana nan yayin da yake ɓoye abin da ke ciki, kuma ba za ku iya musanya shi daga baya ba. Mun yi alƙawarin bayyana yadda hakan zai yiwu. Wannan ita ce makalar. Muna buƙatar abubuwa biyu: **ayyukan hash** da **alkawuran sirri**.
+A cikin [Makala ta 0](../article-0/article-0-shielded-transaction) mun bayyana “ambulan sihirtacce da aka rufe”: wani abu da za ku iya manna wa a kan allo na jama'a wanda ke tabbatar da cewa ambulan yana nan yayin da yake ɓoye abin da ke ciki, kuma ba za ku iya musanya shi daga baya ba. Mun yi alƙawarin bayyana yadda hakan zai yiwu. Wannan ita ce makalar. Muna buƙatar abubuwa biyu: **ayyukan hash** da **commitment**.
 
 ---
 

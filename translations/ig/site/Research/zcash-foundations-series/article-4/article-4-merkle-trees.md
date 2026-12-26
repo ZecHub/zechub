@@ -6,10 +6,10 @@
 ### Ịchịkọta ọtụtụ nde commitment n'ime otu obere mkpịsị aka dijitalụ [fingerprint]
 
 > **Usoro isiokwu:** *Zcash site na Ụkpụrụ Mbụ* . **Edemede 4 . Osisi Merkle**
-> **Ndị e lekwasịrị anya:** ndị mbido. Anyị na-ewulite n'elu [Edemede 3 (hashing na commitment)](article-3-hashing-commitments.md). Ọ bụrụ na ị maara ihe mkpịsị aka dijitalụ na commitment bụ, ị dị njikere.
+> **Ndị e lekwasịrị anya:** ndị mbido. Anyị na-ewulite n'elu [Edemede 3 (hashing na commitment)](../article-3/article-3-hashing-commitments). Ọ bụrụ na ị maara ihe mkpịsị aka dijitalụ na commitment bụ, ị dị njikere.
 > **Ihe ị ga-enwe mgbe ị gụchara:** nghọta doro anya, ziri ezi banyere osisi Merkle, otu esi egosi na ihe dị n'ime ya n'ekpugheghị ihe ị na-ekwu, na otu nke a si aghọ osisi note commitment nke Zcash.
 
-[Edemede 0](article-0-shielded-transaction.md) kọwara “bọọdụ ọha” nke na-ejide note ọ bụla e mepụtara ma na-aga n'ihu ito naanị. Ka ọ dị ugbu a, ị nwere ike ịkọ ihe a kpọgidere na ya: **commitment** (Edemede 3), bụ envelopu ndị a kachiri emechi. Ma ezigbo bọọdụ ga-ejide *ọtụtụ narị nde* n'ime ha. Olee otu netwọk si echekwa nke ahụ, nyochaa ya, ma hapụ gị ka ị gosi na envelopu gị dị na bọọdụ ahụ n'atụghị aka na ya? Azịza ya bụ otu n'ime usoro kacha maa mma na sayensị kọmputa: **osisi Merkle.**
+[Edemede 0](../article-0/article-0-shielded-transaction) kọwara “bọọdụ ọha” nke na-ejide note ọ bụla e mepụtara ma na-aga n'ihu ito naanị. Ka ọ dị ugbu a, ị nwere ike ịkọ ihe a kpọgidere na ya: **commitment** (Edemede 3), bụ envelopu ndị a kachiri emechi. Ma ezigbo bọọdụ ga-ejide *ọtụtụ narị nde* n'ime ha. Olee otu netwọk si echekwa nke ahụ, nyochaa ya, ma hapụ gị ka ị gosi na envelopu gị dị na bọọdụ ahụ n'atụghị aka na ya? Azịza ya bụ otu n'ime usoro kacha maa mma na sayensị kọmputa: **osisi Merkle.**
 
 ---
 

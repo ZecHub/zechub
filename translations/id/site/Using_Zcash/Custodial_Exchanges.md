@@ -94,7 +94,7 @@ ___
 - Pasangan: ALL/ZEC
 - Mendukung: Transparan | Deposit terlindungi ke Unified Address yang diterbitkan oleh Gemini (sejak November 2026) | Penarikan terlindungi dan terpadu
 - Waktu Deposit: 10 menit
-- Ironwood: Mendukung deposit dan penarikan terlindungi
+- Ironwood: Deposit dan penarikan terlindungi didukung
 
 ### [HTX](https://www.htx.com)
 

@@ -195,16 +195,10 @@ Servidores listados em painéis públicos no momento da redação:
 | zec.0xrpc.io:443 | Operado pela 0xRPC, que oferece endpoints públicos gratuitos para várias chains e pede doações para cobrir a capacidade |
 | zaino.unsafe.zec.rocks:443 | Uma instância de Zaino. Observe o nome do host e trate-o como experimental |
 | testnet.zec.rocks:443 | Testnet, com uma instância de testnet de Zaino listada em zaino.testnet.unsafe.zec.rocks |
-<<<<<<< Updated upstream
 | rpc.fastz.cash | Rede pública ztreamer de Zcash Labs. Consulte status.fastz.cash para ver os endpoints regionais e o status. |
 | zec.global | Endpoint público de zingod de Zingo Labs. Consulte status.zec.global. |
 | zero.zec.rocks:443 | zero-indexer (Shielded Labs). Sincronize como de costume; as transações de catraca Orchard/Sapling vão para um hub compartilhado, que as publica em lotes e embaralhadas. Status da atestação em [ZecBlock](https://zecblock.com/network/attestations). |
 | shield.fastz.cash:443 | Servidor zero-indexer de Zcash Labs, com o mesmo design de zero.zec.rocks. |
-=======
-| rpc.fastz.cash | Rede pública ztreamer operada por Zcash Labs. Consulte status.fastz.cash para ver os endpoints regionais e o status. |
-| zero.zec.rocks:443 | Executa [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): sincronize normalmente; as transações Orchard vão para um hub compartilhado que as publica. Status da atestação em [ZecBlock](https://zecblock.com/network/attestations) |
-| shield.fastz.cash:443 | Servidor zero-indexer de Zcash Labs, com o mesmo design de zero.zec.rocks |
->>>>>>> Stashed changes
 
 Confira os painéis em vez de confiar nesta lista. Os operadores vêm e vão, e uma página como esta fica desatualizada.
 

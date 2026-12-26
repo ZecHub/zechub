@@ -5,19 +5,19 @@
 
 # منابع توسعه‌دهندگان
 
-منابع موردنیاز شما برای ساختن روی Zcash، بر اساس کاربرد هرکدام دسته‌بندی شده‌اند، نه اینکه همگی در یک فهرست کنار هم قرار بگیرند.
+منابع موردنیاز شما برای ساختن روی Zcash‏، بر اساس کاربرد هرکدام دسته‌بندی شده‌اند، نه اینکه همگی در یک فهرست کنار هم قرار بگیرند.
 
-پشته در سال 2026 تغییرات زیادی کرد. zcashd، که بیشتر تاریخچه شبکه را اداره می‌کرد، در 18 ژوئیه 2026 و در ارتفاع بلوک 3417100 به پایان عمر خود رسید و همه نودهای اصلاح‌نشده در همان ارتفاع خاموش شدند و از راه‌اندازی دوباره خودداری خواهند کرد. راهنماهایی که برای zcashd نوشته شده‌اند، اکنون بخشی از تاریخ‌اند و دیگر نقطه شروع نیستند؛ به همین دلیل این صفحه بر اساس جایگزین‌های آن سازمان‌دهی شده است.
+پشته در سال 2026 تغییرات زیادی کرد. zcashd‏، که بیشتر تاریخچه شبکه را اداره می‌کرد، در 18 ژوئیه 2026 و در ارتفاع بلوک 3417100 به پایان عمر خود رسید و همه نودهای اصلاح‌نشده در همان ارتفاع خاموش شدند و از راه‌اندازی دوباره خودداری خواهند کرد. راهنماهایی که برای zcashd نوشته شده‌اند، اکنون بخشی از تاریخ‌اند و دیگر نقطه شروع نیستند؛ به همین دلیل این صفحه بر اساس جایگزین‌های آن سازمان‌دهی شده است.
 
 ## نگاهی گذرا به پشته
 
 | لایه | چه چیزی استفاده کنید | با این‌ها شروع کنید |
 |:--|:--|:--|
-| فول‌نود | Zebra یا Zakura | [کتاب Zebra](https://zebra.zfnd.org/)، [zakura.com](https://zakura.com/) |
-| کیف‌پول فول‌نود | Zallet، در نسخه بتا | [کتاب Zallet](https://zcash.github.io/zallet/) |
+| فول‌نود | Zebra یا Zakura | [کتاب Zebra](https://zebra.zfnd.org/)‏، [zakura.com](https://zakura.com/) |
+| کیف‌پول فول‌نود | Zallet‏، در نسخه بتا | [کتاب Zallet](https://zcash.github.io/zallet/) |
 | سرورهای کیف‌پول سبک | چندین گزینه | [صفحه Lightwallet](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
 | کتابخانه‌های کیف‌پول | crateهای librustzcash | [librustzcash](https://github.com/zcash/librustzcash) |
-| موبایل | Android و SDKهای iOS | [Android](https://github.com/zcash/zcash-android-wallet-sdk)، [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
+| موبایل | Android و SDKهای iOS | [Android](https://github.com/zcash/zcash-android-wallet-sdk)‏، [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | مشخصات | مشخصات پروتکل و ZIPها | [zips.z.cash](https://zips.z.cash) |
 
 ## نودها
@@ -26,7 +26,7 @@
 
 [Zebra](/zcash-tech/zebra-full-node) نود Zcash Foundation است که با Rust نوشته شده و اکنون بیشتر راهنماها بر پایه آن هستند. [کتاب Zebra](https://zebra.zfnd.org/) نصب و اجرای آن را توضیح می‌دهد و توسعه در [مخزن](https://github.com/ZcashFoundation/zebra) انجام می‌شود.
 
-[Zakura](/zcash-tech/zakura-node) نود جدیدتری است که نویسندگانش آن را «فول‌نود Zcash سازگار با اجماع و ساخته‌شده برای مقیاس‌پذیری» توصیف می‌کنند؛ این نود همگام‌سازی سریع‌تر، هرس بلوک و حالت سازگاری zcashd دارد. رهبری آن را Sean Bowe، هم‌بنیان‌گذار Zcash، و Dev Ojha بر عهده دارند. این پروژه در Apache 2.0 متن‌باز است و در [zakura-core/zakura](https://github.com/zakura-core/zakura) قرار دارد.
+[Zakura](/zcash-tech/zakura-node) نود جدیدتری است که نویسندگانش آن را «فول‌نود Zcash سازگار با اجماع و ساخته‌شده برای مقیاس‌پذیری» توصیف می‌کنند؛ این نود همگام‌سازی سریع‌تر، هرس بلوک و حالت سازگاری zcashd دارد. رهبری آن را Sean Bowe‏، هم‌بنیان‌گذار Zcash‏، و Dev Ojha بر عهده دارند. این پروژه در Apache 2.0 متن‌باز است و در [zakura-core/zakura](https://github.com/zakura-core/zakura) قرار دارد.
 
 ZecHub صفحه [فول‌نودها](/zcash-tech/full-nodes) را دارد که بده‌بستان‌های میان آن‌ها را توضیح می‌دهد.
 
@@ -40,7 +40,7 @@ zcashd یک کیف‌پول را همراه نود ارائه می‌کرد. آ�
 
 ## سرورهای کیف‌پول سبک
 
-بیشتر کیف‌پول‌ها نودی اجرا نمی‌کنند. آن‌ها با سروری ارتباط می‌گیرند که زنجیره را نگه می‌دارد و نمایی فشرده از آن را برمی‌گرداند.
+بیشتر کیف‌های پول نودی اجرا نمی‌کنند. آن‌ها با سروری ارتباط می‌گیرند که زنجیره را نگه می‌دارد و نمایی فشرده از آن را برمی‌گرداند.
 
 [lightwalletd](https://github.com/zcash/lightwalletd) سرویس اصلی است که با Go نوشته شده و به‌عنوان «سرویس پشتیبانی‌ای که رابطی با مصرف پهنای باند بهینه برای بلاک‌چین Zcash فراهم می‌کند» توصیف شده است. [Zaino](/zcash-tech/zaino) نمایه‌ساز جدیدتری است که با Rust نوشته شده و به‌جای نگهداری نسخه‌ای از زنجیره، داده‌ها را از اعتبارسنج کامل می‌خواند.
 
@@ -78,13 +78,13 @@ zcashd یک کیف‌پول را همراه نود ارائه می‌کرد. آ�
 
 [testnet.zecblock.com](https://testnet.zecblock.com/) مرورگر بلوک تست‌نتِ فعال از ZecBlock است (که پیش‌تر CipherScan نام داشت) و نسخه متناظر شبکه اصلی آن در [zecblock.com](https://zecblock.com/) قرار دارد. [REST API](https://api.testnet.zecblock.com/v1/blocks) تست‌نت و نقطه پایانی lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) آن در فایل README [ZecBlock](https://github.com/Kenbak/zecblock#testnet) آمده‌اند.
 
-برای دریافت TAZ، صفحه فاست ما را ببینید: [اینجا](https://zechub.wiki/using-zcash/faucets)
+برای دریافت TAZ‏، صفحه فاست ما را ببینید: [اینجا](https://zechub.wiki/using-zcash/faucets)
 
 ## ابزارهای دیگری که توسعه‌دهندگان به آن‌ها اشاره کرده‌اند
 
 [Arti](https://docs.rs/arti/latest/arti/) پیاده‌سازی Rust از Tor است که zcash_client_backend برای مسیریابی ترافیک کیف‌پول از آن استفاده می‌کند. [Tailscale](https://github.com/tailscale/tailscale) برای اتصال به نودی که خودتان اجرا می‌کنید مطرح می‌شود. [warp2](https://github.com/hhanh00/warp2) پیاده‌سازی همگام‌سازی سریع از سوی Hanh است، اما از سال 2023 به‌روزرسانی نشده است.
 
-اگر با یک عامل کدنویسی هوش مصنوعی کار می‌کنید، [Zcashمهارت‌های Agent](/guides/zcash-agent-skills) شامل Zcash Labs zcash-skills است: یادداشت‌هایی درباره پشته فعلی (Zakura، Ironwood، کلاینت‌های سبک، zcash.js) که عامل پیش از نوشتن کد می‌خواند. تاریخ‌های تأیید آن‌ها را با صفحات ارتقای شبکه مقایسه کنید.
+اگر با یک عامل کدنویسی هوش مصنوعی کار می‌کنید، [Zcashمهارت‌های Agent](/guides/zcash-agent-skills) شامل Zcash Labs zcash-skills است: یادداشت‌هایی درباره پشته فعلی (Zakura‏، Ironwood‏، کلاینت‌های سبک، zcash.js) که عامل پیش از نوشتن کد می‌خواند. تاریخ‌های تأیید آن‌ها را با صفحات ارتقای شبکه مقایسه کنید.
 
 [zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) شامل 320 بردار آزمون آدرس TEX ZIP است، از جمله ورودی‌های نامعتبری که مفسرها در پردازش آن‌ها خطا می‌کنند؛ همچنین یک کدک مرجع (MIT) دارد.
 
@@ -92,7 +92,7 @@ zcashd یک کیف‌پول را همراه نود ارائه می‌کرد. آ�
 
 [Zcash بخش تحقیق‌وتوسعه (R&D) Discord](https://discord.gg/6AK7keWFaK) محل گفت‌وگو درباره توسعه پروتکل و کیف‌پول است و [Zcashانجمن کامیونیتی](https://forum.zcashcommunity.com/) میزبان پیشنهادهای مفصل‌تر و رشته‌گفت‌وگوهای پشتیبانی است.
 
-نتایج اخیر هکاتون‌ها تصویر خوبی از چیزهایی ارائه می‌دهند که افراد در حال ساختن آن‌ها هستند: [ZecHub 2024](https://x.com/ZecHub/status/1845212469809033489)، [ZecHub 2025](https://x.com/ZecHub/status/1975565960661635283) و [Zypherpunk هکاتون 2025](https://forum.zcashcommunity.com/t/zypherpunk-hackathon-winners/53985).
+نتایج اخیر هکاتون‌ها تصویر خوبی از چیزهایی ارائه می‌دهند که افراد در حال ساختن آن‌ها هستند: [ZecHub 2024](https://x.com/ZecHub/status/1845212469809033489)‏، [ZecHub 2025](https://x.com/ZecHub/status/1975565960661635283) و [Zypherpunk هکاتون 2025](https://forum.zcashcommunity.com/t/zypherpunk-hackathon-winners/53985).
 
 ## منابع بازنشسته
 

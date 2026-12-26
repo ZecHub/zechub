@@ -1,6 +1,6 @@
 {
   "locale": "fa",
-  "version": 3,
+  "version": 4,
   "meta": {
     "language_name": "Persian",
     "native_name": "فارسی",
@@ -34,7 +34,7 @@
       "etc"
     ],
     "writing_rules": [
-      "Use the half-space (ZWNJ, نیم‌فاصله) in compounds and before suffixes: کیف‌پول‌ها, استخراج‌کننده, سخت‌افزاری.",
+      "Use the half-space (ZWNJ, نیم‌فاصله) in compounds and before suffixes: تراکنش‌ها, استخراج‌کننده, سخت‌افزاری.",
       "Put a right-to-left mark (U+200F) immediately before every Persian comma «،» that follows a Latin letter or digit (after a closing \")\" or backtick when the Latin word ends a link or code span): in RTL text «Sprout، Sapling» otherwise displays with the two Latin words in the wrong order. It never goes inside URLs and is harmless when Persian text follows the comma, so apply it with no exceptions."
     ]
   },
@@ -43,7 +43,7 @@
       "target": "کیف‌پول",
       "forms": [
         "کیف‌پول",
-        "کیف‌پول‌های"
+        "کیف‌های پول"
       ],
       "applies_to": "both",
       "status": "approved",
@@ -2438,6 +2438,14 @@
         "Wallets"
       ],
       "summary": "Stage-2 review by @samizdatproject (#2663, 2026-12-12): wallet plural = کیف‌های پول (replaces stage 1); new terms sweep (kept English) and workbook (کتابچه آموزشی); RTL-mark rule for «،» between Latin words."
+    },
+    {
+      "version": 4,
+      "date": "2026-12-21",
+      "terms": [
+        "wallet"
+      ],
+      "summary": "wallet: corrected the plural forms list (the retrofitted pages use «کیف‌های پول», never «کیف‌پول‌ها») after the stage-2 review found sync windows reintroducing the old plural (#2663 comment, 2026-12-21)."
     }
   ]
 }

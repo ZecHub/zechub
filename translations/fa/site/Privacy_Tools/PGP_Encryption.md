@@ -13,9 +13,9 @@ Pretty Good Privacy (PGP) یک بسته نرم‌افزاری رمزنگاری �
 
 | ابزار | پلتفرم | توضیحات |
 | --- | --- | --- |
-| [GnuPG](https://gnupg.org/) | Linux، macOS، Windows | پیاده‌سازی مرجع رایگان و متن‌باز. در Windows با [Gpg4win](https://www.gpg4win.org/) و در macOS با [GPG Suite](https://gpgtools.org/) ارائه می‌شود. |
-| [Thunderbird](https://www.thunderbird.net/) | Windows، macOS، Linux | پشتیبانی OpenPGP از نسخه 78 به بعد به‌صورت داخلی فراهم شده است، بنابراین به نرم‌افزار دیگری نیاز نیست. |
-| [Mailvelope](https://mailvelope.com/) | Chrome، Edge، Firefox | افزونه رایگان و متن‌باز مرورگر که PGP را به سرویس‌های ایمیل تحت وب مانند Gmail اضافه می‌کند. |
+| [GnuPG](https://gnupg.org/) | Linux‏، macOS‏، Windows | پیاده‌سازی مرجع رایگان و متن‌باز. در Windows با [Gpg4win](https://www.gpg4win.org/) و در macOS با [GPG Suite](https://gpgtools.org/) ارائه می‌شود. |
+| [Thunderbird](https://www.thunderbird.net/) | Windows‏، macOS‏، Linux | پشتیبانی OpenPGP از نسخه 78 به بعد به‌صورت داخلی فراهم شده است، بنابراین به نرم‌افزار دیگری نیاز نیست. |
+| [Mailvelope](https://mailvelope.com/) | Chrome‏، Edge‏، Firefox | افزونه رایگان و متن‌باز مرورگر که PGP را به سرویس‌های ایمیل تحت وب مانند Gmail اضافه می‌کند. |
 
 گزینه‌های بیشتری در [openpgp.org/software](https://www.openpgp.org/software/) فهرست شده‌اند.
 

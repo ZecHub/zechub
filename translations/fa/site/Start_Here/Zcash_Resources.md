@@ -5,20 +5,20 @@
 # منابع Zcash
 
 
-منابع متعددی وجود دارند که به کاربران کمک می‌کنند Zcash را درک کنند.
+منابع متعددی به کاربران کمک می‌کنند تا Zcash را درک کنند.
 
-## یادگیری و پیگیری کامیونیتی
+## آشنایی با کامیونیتی و دنبال‌کردن آن
 
-از کجا با Zcash آشنا شوید و از افرادی که آن را می‌سازند و استفاده می‌کنند باخبر بمانید.
+از کجا با Zcash آشنا شوید و از افرادی که در حال ساخت و استفاده از آن هستند باخبر بمانید.
 
 <div className="hidden md:block">
 
 | منبع | چیست |
 | --- | --- |
-| **[Zcash رسانه](https://www.youtube.com/c/ZcashMedia)** | سازمانی مستقل که مستندهای آموزشی دربارهٔ Zcash می‌سازد. نخستین ویدیوی آن‌ها، «ساخته‌شده برای رفع نقص مرگبار Bitcoin؛ Zcash (ZEC) چیست؟»، مقدمه‌ای عالی برای Zcash است. |
-| **[X (که پیش‌تر Twitter بود)](https://x.com)** | مرکز ارتباطی غیررسمی کامیونیتی Zcash و همچنین فضای گسترده‌تر ارزهای دیجیتال است. اینجا جای خوبی است تا از همه‌چیز دربارهٔ Zcash باخبر شوید و اعضای برجستهٔ کامیونیتی را نیز دنبال کنید. در این [سند](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) فهرستی از برترین حساب‌هایی که باید دنبال کنید آمده است. |
-| **[Zcash کامیونیتی](https://www.zcashcommunity.com/)** | وب‌سایتی تحت مدیریت کامیونیتی که پروژه‌های تحت مدیریت کامیونیتی را معرفی می‌کند؛ پروژه‌هایی که از اکوسیستم Zcash پشتیبانی می‌کنند. این سایت راهی عالی برای آشنایی با کامیونیتی Zcash و کاربردهای گوناگون آن به‌عنوان یک ارز است. |
-| **[انجمن Zcash](https://forum.zcashcommunity.com/)** | همان‌طور که در [راهنمای کاربران جدید](/start-here/new-user-guide) اشاره شده است، انجمن Zcash جای خوبی برای گفت‌وگوهای مفصل دربارهٔ موضوعات مرتبط با Zcash و ایده‌های پیشنهادی است. پیشنهادها همیشه در انجمن مطرح می‌شوند تا کامیونیتی فرصت بحث و بررسی ایده‌های پیشنهادی را داشته باشد. |
+| **[Zcash Media](https://www.youtube.com/c/ZcashMedia)** | سازمانی مستقل که مستندهای آموزشی درباره Zcash می‌سازد. نخستین ویدیوی آن‌ها، «ساخته‌شده برای رفع نقص مرگبار بیت‌کوین، Zcash (ZEC) چیست؟»، معرفی بسیار خوبی برای Zcash است. |
+| **[X (پیش‌تر Twitter)](https://x.com)** | مرکز ارتباطی غیررسمی کامیونیتی Zcash و همچنین فضای گسترده‌تر رمزارزهاست. اینجا جای خوبی است تا از تازه‌ترین خبرهای Zcash باخبر شوید و اعضای شناخته‌شده کامیونیتی را نیز دنبال کنید. این [سند](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) فهرستی از حساب‌های برتر برای دنبال‌کردن دارد. |
+| **[Zcash Community](https://www.zcashcommunity.com/)** | وب‌سایتی که کامیونیتی اداره می‌کند و پروژه‌های کامیونیتی‌محورِ پشتیبان اکوسیستم Zcash را معرفی می‌کند. این سایت راه خوبی برای آشنایی با کامیونیتی Zcash و کاربردهای گوناگون آن به‌عنوان ارز است. |
+| **[انجمن Zcash](https://forum.zcashcommunity.com/)** | همان‌طور که در [راهنمای کاربران جدید](/start-here/new-user-guide) آمده است، انجمن Zcash جای خوبی برای گفت‌وگوهای مفصل درباره موضوعات Zcash و ایده‌های پیشنهادی است. پیشنهادها همیشه در انجمن مطرح می‌شوند تا کامیونیتی فرصت گفت‌وگو و بحث درباره آن‌ها را داشته باشد. |
 
 </div>
 
@@ -26,25 +26,25 @@
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**[Zcash رسانه](https://www.youtube.com/c/ZcashMedia)**
+**[Zcash Media](https://www.youtube.com/c/ZcashMedia)**
 
-سازمانی مستقل که مستندهای آموزشی دربارهٔ Zcash می‌سازد. نخستین ویدیوی آن‌ها، «ساخته‌شده برای رفع نقص مرگبار Bitcoin؛ Zcash (ZEC) چیست؟»، مقدمه‌ای عالی برای Zcash است.
-
-</div>
-
-<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
-
-**[X (که پیش‌تر Twitter بود)](https://x.com)**
-
-مرکز ارتباطی غیررسمی کامیونیتی Zcash و همچنین فضای گسترده‌تر ارزهای دیجیتال است. اینجا جای خوبی است تا از همه‌چیز دربارهٔ Zcash باخبر شوید و اعضای برجستهٔ کامیونیتی را نیز دنبال کنید. در این [سند](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) فهرستی از برترین حساب‌هایی که باید دنبال کنید آمده است.
+سازمانی مستقل که مستندهای آموزشی درباره Zcash می‌سازد. نخستین ویدیوی آن‌ها، «ساخته‌شده برای رفع نقص مرگبار بیت‌کوین، Zcash (ZEC) چیست؟»، معرفی بسیار خوبی برای Zcash است.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**[Zcash کامیونیتی](https://www.zcashcommunity.com/)**
+**[X (پیش‌تر Twitter)](https://x.com)**
 
-وب‌سایتی تحت مدیریت کامیونیتی که پروژه‌های تحت مدیریت کامیونیتی را معرفی می‌کند؛ پروژه‌هایی که از اکوسیستم Zcash پشتیبانی می‌کنند. این سایت راهی عالی برای آشنایی با کامیونیتی Zcash و کاربردهای گوناگون آن به‌عنوان یک ارز است.
+مرکز ارتباطی غیررسمی کامیونیتی Zcash و همچنین فضای گسترده‌تر رمزارزهاست. اینجا جای خوبی است تا از تازه‌ترین خبرهای Zcash باخبر شوید و اعضای شناخته‌شده کامیونیتی را نیز دنبال کنید. این [سند](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) فهرستی از حساب‌های برتر برای دنبال‌کردن دارد.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[Zcash Community](https://www.zcashcommunity.com/)**
+
+وب‌سایتی که کامیونیتی اداره می‌کند و پروژه‌های کامیونیتی‌محورِ پشتیبان اکوسیستم Zcash را معرفی می‌کند. این سایت راه خوبی برای آشنایی با کامیونیتی Zcash و کاربردهای گوناگون آن به‌عنوان ارز است.
 
 </div>
 
@@ -52,7 +52,7 @@
 
 **[انجمن Zcash](https://forum.zcashcommunity.com/)**
 
-همان‌طور که در [راهنمای کاربران جدید](/start-here/new-user-guide) اشاره شده است، انجمن Zcash جای خوبی برای گفت‌وگوهای مفصل دربارهٔ موضوعات مرتبط با Zcash و ایده‌های پیشنهادی است. پیشنهادها همیشه در انجمن مطرح می‌شوند تا کامیونیتی فرصت بحث و بررسی ایده‌های پیشنهادی را داشته باشد.
+همان‌طور که در [راهنمای کاربران جدید](/start-here/new-user-guide) آمده است، انجمن Zcash جای خوبی برای گفت‌وگوهای مفصل درباره موضوعات Zcash و ایده‌های پیشنهادی است. پیشنهادها همیشه در انجمن مطرح می‌شوند تا کامیونیتی فرصت گفت‌وگو و بحث درباره آن‌ها را داشته باشد.
 
 </div>
 
@@ -60,13 +60,13 @@
 
 ## وب‌سایت رسمی
 
-منبع اصلی محتوا و مستندات Zcash.
+منبع اصلی محتوای Zcash و مستندات آن.
 
 <div className="hidden md:block">
 
 | منبع | چیست |
 | --- | --- |
-| **[Z.cash](https://z.cash/)** | وب‌سایت اصلی Zcash است. این وب‌سایت محتوا و مستندات Zcash را برای طیف گسترده‌ای از کاربران ارائه می‌دهد و به کاربران جدید امکان می‌دهد دربارهٔ توضیحات فنی Zcash بیشتر بدانند. |
+| **[Z.cash](https://z.cash/)** | وب‌سایت اصلی Zcash است. این سایت محتوا و مستندات Zcash را برای طیف گسترده‌ای از کاربران ارائه می‌کند و به کاربران تازه‌وارد اجازه می‌دهد توضیحات فنی پیرامون Zcash را عمیق‌تر بررسی کنند. |
 
 </div>
 
@@ -76,7 +76,7 @@
 
 **[Z.cash](https://z.cash/)**
 
-وب‌سایت اصلی Zcash است. این وب‌سایت محتوا و مستندات Zcash را برای طیف گسترده‌ای از کاربران ارائه می‌دهد و به کاربران جدید امکان می‌دهد دربارهٔ توضیحات فنی Zcash بیشتر بدانند.
+وب‌سایت اصلی Zcash است. این سایت محتوا و مستندات Zcash را برای طیف گسترده‌ای از کاربران ارائه می‌کند و به کاربران تازه‌وارد اجازه می‌دهد توضیحات فنی پیرامون Zcash را عمیق‌تر بررسی کنند.
 
 </div>
 
@@ -84,16 +84,16 @@
 
 ## کد و مستندات فنی
 
-برای توسعه‌دهندگان و هر کسی که می‌خواهد بیشتر دربارهٔ نحوهٔ کار Zcash بداند.
+برای توسعه‌دهندگان و هر کسی که می‌خواهد درباره نحوه کار Zcash بیشتر بداند.
 
 <div className="hidden md:block">
 
 | منبع | چیست |
 | --- | --- |
-| **[Zcash GitHub](https://github.com/zcash/zcash)** | در برنامه‌نویسی مهارت دارید و می‌خواهید دربارهٔ جنبه‌های فنی Zcash بیشتر بدانید؟ مخزن Zcash GitHub‏، مخزن کد zcashd‏، نخستین پیاده‌سازی نود Zcash است. zcashd در 18 ژوئیهٔ 2026 به پایان خودکار پشتیبانی رسید و دیگر نگهداری نمی‌شود؛ صفحهٔ دانلودی که این مدخل پیش‌تر به آن پیوند می‌داد نیز دیگر در دسترس نیست. پشتهٔ نگهداری‌شده برای نود شامل [Zebra](https://github.com/ZcashFoundation/zebra) و برای کیف‌پول شامل [Zallet](https://github.com/zcash/zallet) است. راهنمای مهاجرت از [zcashd به Zebra و Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet) را ببینید. |
-| **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)** | مخزن دیگری در GitHub که پروژه‌های Zcash Foundation را میزبانی می‌کند؛ از جمله [zebra](https://github.com/ZcashFoundation/zebra)‏، پیاده‌سازی نودی برای Zcash در Rust. |
+| **[Zcash GitHub](https://github.com/zcash/zcash)** | در کدنویسی مهارت دارید و می‌خواهید جنبه فنی Zcash را عمیق‌تر بررسی کنید؟ مخزن Zcash GitHub‏، مخزن کد zcashd و نخستین پیاده‌سازی نود Zcash است. zcashd در 18 ژوئیه 2026 به‌طور خودکار به پایان پشتیبانی رسید و دیگر نگهداری نمی‌شود؛ صفحه دانلودی که این مدخل پیش‌تر به آن پیوند می‌داد نیز دیگر در دسترس نیست. پشته نگهداری‌شده برای نود شامل [Zebra](https://github.com/ZcashFoundation/zebra) و برای کیف‌پول شامل [Zallet](https://github.com/zcash/zallet) است. [zcashd را برای Zebra و Zalletراهنمای مهاجرت](/guides/migration-guide-zcashd-to-zebrad-zallet) ببینید. [Zakura](https://github.com/zakura-core/zakura) که فول‌نودی انشعاب‌یافته از Zebra است، گزینه دیگری برای نود به‌شمار می‌رود و حالت سازگاری zcashd دارد. |
+| **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)** | مخزن دیگری از GitHub که پروژه‌های Zcash Foundation را میزبانی می‌کند؛ از جمله [zebra](https://github.com/ZcashFoundation/zebra)‏، پیاده‌سازی نود Zcash در Rust. |
 | **[Halo2](https://zcash.github.io/halo2/index.html)** | مفاهیم پشت سامانه‌های اثبات دانش صفر. |
-| **[Zcash مستندات RPC](https://zcash.github.io/rpc/)** | فهرست فرمان‌های RPC که zcashd ارائه می‌دهد. برای رابط RPC کیف‌پولِ تحت نگهداری، به [Zallet Book](https://zcash.github.io/zallet/) مراجعه کنید. |
+| **[Zcash مستندات RPC](https://zcash.github.io/rpc/)** | فهرست فرمان‌های RPC که zcashd ارائه می‌دهد. برای رابط RPC کیف‌پولِ نگهداری‌شده، [Zallet Book](https://zcash.github.io/zallet/) را ببینید. |
 
 </div>
 
@@ -103,7 +103,7 @@
 
 **[Zcash GitHub](https://github.com/zcash/zcash)**
 
-در برنامه‌نویسی مهارت دارید و می‌خواهید دربارهٔ جنبه‌های فنی Zcash بیشتر بدانید؟ مخزن Zcash GitHub‏، مخزن کد zcashd‏، نخستین پیاده‌سازی نود Zcash است. zcashd در 18 ژوئیهٔ 2026 به پایان خودکار پشتیبانی رسید و دیگر نگهداری نمی‌شود؛ صفحهٔ دانلودی که این مدخل پیش‌تر به آن پیوند می‌داد نیز دیگر در دسترس نیست. پشتهٔ نگهداری‌شده برای نود شامل [Zebra](https://github.com/ZcashFoundation/zebra) و برای کیف‌پول شامل [Zallet](https://github.com/zcash/zallet) است. راهنمای مهاجرت از [zcashd به Zebra و Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet) را ببینید.
+در کدنویسی مهارت دارید و می‌خواهید جنبه فنی Zcash را عمیق‌تر بررسی کنید؟ مخزن Zcash GitHub‏، مخزن کد zcashd و نخستین پیاده‌سازی نود Zcash است. zcashd در 18 ژوئیه 2026 به‌طور خودکار به پایان پشتیبانی رسید و دیگر نگهداری نمی‌شود؛ صفحه دانلودی که این مدخل پیش‌تر به آن پیوند می‌داد نیز دیگر در دسترس نیست. پشته نگهداری‌شده برای نود شامل [Zebra](https://github.com/ZcashFoundation/zebra) و برای کیف‌پول شامل [Zallet](https://github.com/zcash/zallet) است. [zcashd را برای Zebra و Zalletراهنمای مهاجرت](/guides/migration-guide-zcashd-to-zebrad-zallet) ببینید. [Zakura](https://github.com/zakura-core/zakura) که فول‌نودی انشعاب‌یافته از Zebra است، گزینه دیگری برای نود به‌شمار می‌رود و حالت سازگاری zcashd دارد.
 
 </div>
 
@@ -111,7 +111,7 @@
 
 **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)**
 
-مخزن دیگری در GitHub که پروژه‌های Zcash Foundation را میزبانی می‌کند؛ از جمله [zebra](https://github.com/ZcashFoundation/zebra)‏، پیاده‌سازی نودی برای Zcash در Rust.
+مخزن دیگری از GitHub که پروژه‌های Zcash Foundation را میزبانی می‌کند؛ از جمله [zebra](https://github.com/ZcashFoundation/zebra)‏، پیاده‌سازی نود Zcash در Rust.
 
 </div>
 
@@ -127,7 +127,7 @@
 
 **[Zcash مستندات RPC](https://zcash.github.io/rpc/)**
 
-فهرست فرمان‌های RPC که zcashd ارائه می‌دهد. برای رابط RPC کیف‌پولِ تحت نگهداری، به [Zallet Book](https://zcash.github.io/zallet/) مراجعه کنید.
+فهرست فرمان‌های RPC که zcashd ارائه می‌دهد. برای رابط RPC کیف‌پولِ نگهداری‌شده، [Zallet Book](https://zcash.github.io/zallet/) را ببینید.
 
 </div>
 

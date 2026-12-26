@@ -2,177 +2,251 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="ページを編集"/>
 </a>
 
-# Zcash Paymentプロセッサー
+# Zcash Payment プロセッサー
 
-加盟店としてZECを受け付ける8つの方法を、横並びで比較します。それぞれ、**2026年7月29日**にプロバイダーの公式サイトとAPIで確認しました。プライバシーコインへの対応は頻繁に変わるため、連携する前にプロバイダーのサイトで確認してください。
+加盟店としてZECを受け付ける方法を横並びで比較します。各項目は、Zcash Payment Service（**2026年11月1日**に追加）とPetraPay（**2026年12月9日**に追加）を除き、**2026年7月29日**にプロバイダー自身のサイトとAPIで確認しました。
 
-## どれを選ぶべきか
+プライバシー資産への対応状況は頻繁に変わるため、各行には個別の確認日を記載しています。数か月後にこの記事を読んでいる場合は、連携する前にプロバイダーのサイトをご確認ください。
 
-プライバシーとコントロールを最も重視するなら、**BTCPay Server**、セルフホスト型の**CipherPay**、またはサイトに少しコードを追加できる場合は**Zcash Payment Service**を使ってください。いずれもシールドされており、オープンソースで、資金を預かりません。
+<div class="processor-table">
 
-オンラインではなく店舗で支払いを受け付けるなら、**Flexa**を使ってください。
+| プロセッサー | カストディ | シールドされたZEC | セルフホスト | 加盟店手数料 | 対応地域 / KYC | 確認日 |
+|:--|:--|:--|:--|:--|:--|:--|
+| [CipherPay](https://www.cipherpay.app) | ノンカストディアル | はい、Unified Addresses経由のOrchard | はい、オープンソース | 支払いごとに1%、セルフホストなら無料 | KYC不要、地域の記載なし | 2026-07-29 |
+| [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) | ノンカストディアル、ビューキーのみ | はい、シールドされたもののみ（Sapling、Orchard、UA） | はい、オープンソース | なし、ネットワーク手数料のみ利用者負担 | 全世界、KYC不要 | 2026-07-29 |
+| [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service) | ノンカストディアル、受信ビューイングキーのみ | はい、シールドされたもののみ（SaplingとOrchard） | はい、セルフホストのみ、オープンソース | なし、ネットワーク手数料のみ利用者負担 | アカウント不要、KYC不要 | 2026-11-01 |
+| [PetraPay](https://www.petrapay.xyz) | ノンカストディアル | はい、Orchardのみ、支払いごとに新しいアドレスを使用 | はい、オープンソース（MIT） | 加盟店手数料なし、顧客向け見積もりにスワップ手数料を含む | アカウント不要、KYC不要 | 2026-12-09 |
+| [ZGo](https://zgo.cash/) | ノンカストディアル | はい、SaplingとOrchard | いいえ、ホスト型サービス | 前払いセッション制、価格非公開 | KYCの記載なし、地域の記載なし | 2026-07-29 |
+| [Flexa](https://flexa.co/) | 顧客が自己管理、加盟店は法定通貨で決済 | 顧客はシールドされた状態で支払い、受取側は未文書化 | いいえ | 支払いごとに1% | 米国と37か国のSEPA、EUでのZEC対応は未確認 | 2026-07-29 |
+| [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) | デフォルトでノンカストディアル | いいえ、公開型アドレスのみ | いいえ | 0.5%、または両替ありの場合は1% | 禁止地域を除く全世界、利用開始時にKYC不要 | 2026-07-29 |
+| Plisio — 支払い停止中、サイトに接続不可 | マーケティング上の説明にかかわらずカストディアル | 未文書化 | いいえ | APIは0.5%、ホワイトラベルは1.5% | 受け取りにKYC不要 | 2026-07-29 |
+| [Binance Pay](https://pay.binance.com/en) | カストディアル、オフチェーン | いいえ、シールドされた入金は拒否 | いいえ | ウォレット間送金は無料、出金は0.8% | 地域制限あり、フランス、スペイン、イタリア、ポーランドではZECが利用停止 | 2026-07-29 |
 
-公開型での支払いを許容できるホスト型ゲートウェイなら、**NOWPayments**を使ってください。**Plisio**は支払いを停止しているため（下の項目に記載した日付入りのお知らせを参照）、現時点では選ばないでください。
+</div>
 
-繰り返しになりますが、公開型のみのプロセッサーでは、すべての支払い額とアドレスがブロックチェーン上に公開されます。また、ホスト型のノンカストディアルプロセッサーでは、どのサービスでもビューイングキーを渡すことになり、会社は資金を使えなくても支払いを確認できます。これを避けるには、自分でホストするしかありません。
+### 各列の意味
 
-**ZGoサービスに関する注意、2026年7月29日。** 確認中、api.zgo.cashのZGoバックエンドはすべてのエンドポイントでHTTP 503を返しました。プロジェクトは放棄されておらず、メンテナーは今月もコミュニティで活動していましたが、利用する前にサービスが稼働していることを確認してください。
+**カストディ**は、プロセッサーがあなたのZECを保管するかどうかを示します。ノンカストディアルなら、あなたが管理するウォレットに送られます。
 
-## 選択肢を比較する
+**シールドされたZEC**は、シールドされたプールで支払いを受け取れるかどうかを示します。公開型のみの場合、金額とアドレスはブロックチェーン上で公開されます。
 
-[[processors:W3sibmFtZSI6IkNpcGhlclBheSIsImhyZWYiOiJodHRwczovL3d3dy5jaXBoZXJwYXkuYXBwIiwiYW5jaG9yIjoiY2lwaGVycGF5Iiwic3RhdHVzIjoic2hpZWxkZWQiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIFpFQyIsInJvd3MiOltbIkN1c3RvZHkiLCJOb24tY3VzdG9kaWFsIl0sWyJTaGllbGRlZCBaRUMiLCJZZXMsIE9yY2hhcmQgdmlhIFVuaWZpZWQgQWRkcmVzc2VzIl0sWyJTZWxmLWhvc3QiLCJZZXMsIG9wZW4gc291cmNlIl0sWyJNZXJjaGFudCBmZWUiLCIxJSBwZXIgcGF5bWVudCwgZnJlZSBpZiBzZWxmLWhvc3RlZCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQywgcmVnaW9ucyBub3Qgc3RhdGVkIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiL2NvbnRlbnQtaW1hZ2VzL2NpcGhlcnBheS1tYXJrLnBuZyIsImluaXRpYWwiOiJDIn0seyJuYW1lIjoiQlRDUGF5IFNlcnZlciIsImhyZWYiOiJodHRwczovL2dpdGh1Yi5jb20vYnRjcGF5LXpjYXNoL2J0Y3BheXNlcnZlci16Y2FzaC1wbHVnaW4iLCJhbmNob3IiOiJidGNwYXktc2VydmVyIiwic3RhdHVzIjoic2hpZWxkZWQiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIFpFQyIsInJvd3MiOltbIkN1c3RvZHkiLCJOb24tY3VzdG9kaWFsLCB2aWV3IGtleSBvbmx5Il0sWyJTaGllbGRlZCBaRUMiLCJZZXMsIHNoaWVsZGVkIG9ubHkgKFNhcGxpbmcsIE9yY2hhcmQsIFVBKSJdLFsiU2VsZi1ob3N0IiwiWWVzLCBvcGVuIHNvdXJjZSJdLFsiTWVyY2hhbnQgZmVlIiwiTm9uZSwgeW91IHBheSBuZXR3b3JrIGZlZXMgb25seSJdLFsiUmVnaW9ucyAvIEtZQyIsIkdsb2JhbCwgbm8gS1lDIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiL2NvbnRlbnQtaW1hZ2VzL2J0Y3BheS1tYXJrLnBuZyIsImluaXRpYWwiOiJCIn0seyJuYW1lIjoiWmNhc2ggUGF5bWVudCBTZXJ2aWNlIiwiaHJlZiI6Imh0dHBzOi8vZ2l0aHViLmNvbS9uZXJkY2FzaC96Y2FzaC1wYXltZW50LXNlcnZpY2UiLCJhbmNob3IiOiJ6Y2FzaC1wYXltZW50LXNlcnZpY2UiLCJzdGF0dXMiOiJzaGllbGRlZCIsInN0YXR1c0xhYmVsIjoiU2hpZWxkZWQgWkVDIiwicm93cyI6W1siQ3VzdG9keSIsIk5vbi1jdXN0b2RpYWwsIGluY29taW5nIHZpZXcga2V5IG9ubHkiXSxbIlNoaWVsZGVkIFpFQyIsIlllcywgc2hpZWxkZWQgb25seSAoU2FwbGluZyBhbmQgT3JjaGFyZCkiXSxbIlNlbGYtaG9zdCIsIlllcywgc2VsZi1ob3N0ZWQgb25seSwgb3BlbiBzb3VyY2UiXSxbIk1lcmNoYW50IGZlZSIsIk5vbmUsIHlvdSBwYXkgbmV0d29yayBmZWVzIG9ubHkiXSxbIlJlZ2lvbnMgLyBLWUMiLCJObyBhY2NvdW50LCBubyBLWUMiXV0sInZlcmlmaWVkIjoiMjAyNi0xMS0wMSIsImxvZ28iOiIiLCJpbml0aWFsIjoiWiJ9LHsibmFtZSI6IlpHbyIsImhyZWYiOiJodHRwczovL3pnby5jYXNoLyIsImFuY2hvciI6InpnbyIsInN0YXR1cyI6InNoaWVsZGVkIiwic3RhdHVzTGFiZWwiOiJTaGllbGRlZCBaRUMiLCJyb3dzIjpbWyJDdXN0b2R5IiwiTm9uLWN1c3RvZGlhbCJdLFsiU2hpZWxkZWQgWkVDIiwiWWVzLCBTYXBsaW5nIGFuZCBPcmNoYXJkIl0sWyJTZWxmLWhvc3QiLCJObywgaG9zdGVkIHNlcnZpY2UiXSxbIk1lcmNoYW50IGZlZSIsIlByZXBhaWQgc2Vzc2lvbiwgcHJpY2Ugbm90IHB1Ymxpc2hlZCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQyBzdGF0ZWQsIHJlZ2lvbnMgbm90IHN0YXRlZCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy96Z28tcHJwMi00OTc2NzkwMzliLndlYnAiLCJpbml0aWFsIjoiWiJ9LHsibmFtZSI6IkZsZXhhIiwiaHJlZiI6Imh0dHBzOi8vZmxleGEuY28vIiwiYW5jaG9yIjoiZmxleGEiLCJzdGF0dXMiOiJ1bmNsZWFyIiwic3RhdHVzTGFiZWwiOiJTaGllbGRlZCB1bmNsZWFyIiwicm93cyI6W1siQ3VzdG9keSIsIkN1c3RvbWVyIHNlbGYtY3VzdG9keSwgbWVyY2hhbnQgc2V0dGxlcyBpbiBmaWF0Il0sWyJTaGllbGRlZCBaRUMiLCJDdXN0b21lciBzcGVuZHMgc2hpZWxkZWQsIHJlY2VpdmluZyBzaWRlIG5vdCBkb2N1bWVudGVkIl0sWyJTZWxmLWhvc3QiLCJObyJdLFsiTWVyY2hhbnQgZmVlIiwiMSUgcGVyIHBheW1lbnQiXSxbIlJlZ2lvbnMgLyBLWUMiLCJVUyBhbmQgMzcgU0VQQSBjb3VudHJpZXMsIFpFQyBpbiBFVSB1bmNvbmZpcm1lZCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy9mbGV4YS1tYXJrLnBuZyIsImluaXRpYWwiOiJGIn0seyJuYW1lIjoiTk9XUGF5bWVudHMiLCJocmVmIjoiaHR0cHM6Ly9ub3dwYXltZW50cy5pby9zdXBwb3J0ZWQtY29pbnMvemNhc2gtcGF5bWVudHMiLCJhbmNob3IiOiJub3dwYXltZW50cyIsInN0YXR1cyI6InRyYW5zcGFyZW50Iiwic3RhdHVzTGFiZWwiOiJUcmFuc3BhcmVudCBvbmx5Iiwicm93cyI6W1siQ3VzdG9keSIsIk5vbi1jdXN0b2RpYWwgYnkgZGVmYXVsdCJdLFsiU2hpZWxkZWQgWkVDIiwiTm8sIHRyYW5zcGFyZW50IGFkZHJlc3Mgb25seSJdLFsiU2VsZi1ob3N0IiwiTm8iXSxbIk1lcmNoYW50IGZlZSIsIjAuNSUsIG9yIDElIHdpdGggY29udmVyc2lvbiJdLFsiUmVnaW9ucyAvIEtZQyIsIkdsb2JhbCBleGNlcHQgd2hlcmUgcHJvaGliaXRlZCwgbm8gS1lDIHRvIHN0YXJ0Il1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiIiwiaW5pdGlhbCI6Ik4ifSx7Im5hbWUiOiJQbGlzaW8g4oCUIHBheW1lbnRzIHN1c3BlbmRlZCIsImhyZWYiOiJodHRwczovL3BsaXNpby5uZXQvIiwiYW5jaG9yIjoicGxpc2lvIiwic3RhdHVzIjoidW5jbGVhciIsInN0YXR1c0xhYmVsIjoiU2hpZWxkZWQgdW5jbGVhciIsInJvd3MiOltbIkN1c3RvZHkiLCJDdXN0b2RpYWwsIGRlc3BpdGUgbWFya2V0aW5nIl0sWyJTaGllbGRlZCBaRUMiLCJOb3QgZG9jdW1lbnRlZCJdLFsiU2VsZi1ob3N0IiwiTm8iXSxbIk1lcmNoYW50IGZlZSIsIjAuNSUgQVBJ，MS41JSB3aGl0ZSBsYWJlbCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQyB0byByZWNlaXZlIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiIiwiaW5pdGlhbCI6IlAifSx7Im5hbWUiOiJCaW5hbmNlIFBheSIsImhyZWYiOiJodHRwczovL3BheS5iaW5hbmNlLmNvbS9lbiIsImFuY2hvc iIjo iYmluYW5jZS1wYXkiLCJzdGF0dXMiOiJ0cmFuc3BhcmVudCIsInN0YXR1c0xhYmVsIjoiVHJhbnNwYXJlbnQgb25seSIsInJvd3MiOltbIkN1c3RvZHkiLCJDdXN0b2RpYWwsIG9mZi1jaGFpbiJdLFsiU2hpZWxkZWQgWkVDIiwiTm8sIHNoaWVsZGVkIGRlcG9zaXRzIHJlamVjdGVkIl0sWyJTZWxmLWhvc3QiLCJObyJdLFsiTWVyY2hhbnQgZmVlIiwiRnJlZSB3YWxsZXQgdG8gd2FsbGV0LCAwLjglIHBheW91dHMiXSxbIlJlZ2lvbnMgLyBLWUMiLCJHZW8tcmVzdHJpY3RlZCwgWkVDIGRlbGlzdGVkIGluIEZSLCBFUywgSVQsIFBMIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiL2NvbnRlbnQtaW1hZ2VzL2JpbmFuY2VwYXktbWFyay5wbmciLCJpbml0aWFsIjoiQiJ9XQ==]]
+**セルフホスト**は、企業を介さずに自分でソフトウェアを実行できるかどうかを示します。
 
-### カードの読み方
+**加盟店手数料**には、いずれの場合も誰かが支払うZcashのネットワーク手数料は含まれません。
 
-- **カストディ**とは、プロセッサーがZECを保管するかどうかです。ノンカストディアルの場合、資金は自分で管理するウォレットに送られます。
-- **シールドされたZEC**とは、シールドされたプールで支払いを受けられるかどうかです。公開型のみの場合、金額とアドレスはブロックチェーン上で公開されます。
-- **セルフホスト**とは、間に会社を挟まず、自分でソフトウェアを実行できるかどうかです。
-- **加盟店手数料**にはZcashネットワーク手数料は含まれません。どの場合も、誰かがネットワーク手数料を支払います。
+プロバイダーが情報を公開していない場合、推測せずに「記載なし」または「未文書化」としています。これは「なし」と同じ意味ではありません。
 
-プロバイダーが情報を公開していない場合、推測せずに「記載なし」または「文書化されていません」と記載しています。これは「なし」と同じ意味ではありません。
+### どれを選ぶか
 
-## [CipherPay](https://www.cipherpay.app)
+プライバシーと管理性を最大限にしたい場合は、セルフホスト型の**BTCPay Server**、**CipherPay**、またはサイトに少しコードを追加できるなら**Zcash Payment Service**をお使いください。3つともシールドに対応したオープンソースで、資金を預かりません。
 
-*数分でZcashを受け付けられます。ノンカストディアル、購入者データゼロ、仲介者なしです。*
+オンラインではなく店舗で支払いを受け付ける場合は、**Flexa**をお使いください。
 
-CipherPayには閲覧専用キーを渡します。そのため、支払いは直接自分のウォレットに送られ、サービスが資金を保管することはありません。請求ごとに新しいアドレスが使われます。
+公開型の支払いを許容でき、ホスト型ゲートウェイを使う場合は、**NOWPayments**をお使いください。**Plisio**は支払いを停止しており、サイトにも接続できません（下記の項目に日付入りの告知があります）。そのため、選ばないでください。
 
-Orchardのみです。Saplingにも公開型にも対応していませんが、リポジトリのREADMEにはSaplingについて記載されています。
+改めて注意点です。公開型のみのプロセッサーでは、すべての支払い額とアドレスがブロックチェーン上に公開されます。また、ホスト型のノンカストディアルプロセッサーでは、ビューイングキーを渡すため、企業は支払いを確認できますが、資金を使うことはできません。これを避ける唯一の方法はセルフホストです。
 
-手数料は支払い1件につき1%で、自分で実行する場合は無料です。すべてオープンソースで、SQLiteを使うRustバイナリ、またはDockerイメージとして利用できます。KYCはなく、購入者はアカウントを作成する必要もありません。
+<div class="processor-note">
 
-連携にはShopify、WooCommerce、REST API、ホスト型チェックアウト、支払いリンク、対面用QRが含まれます。
+**ZGoサービスに関する注意、2026年7月29日。** このページの確認中、api.zgo.cashのZGoバックエンドはすべてのエンドポイントでHTTP 503を返しました。プロジェクトは放棄されておらず、メンテナーは今月もコミュニティで活動していましたが、利用する前にサービスが稼働していることをご確認ください。
 
-考慮すべき点が2つあります。2026年2月に公開されたばかりで、セキュリティ監査は公開されていません。また、ホスト型プランでは運営者がビューイングキーを保持するため、支払いを確認できます。自分でホストすればこれを避けられます。シールドされた支払いは取り消せないため、返金には購入者からアドレスを教えてもらう必要があります。
+</div>
+
+---
+
+## [CipherPay](https://www.cipherpay.app) <img src="/content-images/cipherpay-mark.png" alt="CipherPay ロゴ" class="processor-logo" />
+- **対応タイプ**: シールド対応（Orchard、Unified Addresses経由）
+- **説明**: 数分でZcashを受け付けられます。ノンカストディアル、購入者データなし、仲介者なし。
+- **URL**: [CipherPay](https://www.cipherpay.app)
+<img src="/content-images/cipherpay-mark.png" alt="CipherPay ロゴ" width="200" hidden />
+
+CipherPayに閲覧専用キーを渡すため、支払いはあなた自身のウォレットに直接送られ、資金が預けられることはありません。請求ごとに新しいアドレスを使います。
+
+Orchardのみ対応しています。リポジトリのREADMEにSaplingと書かれていますが、Saplingにも公開型にも対応していません。
+
+支払いごとに1%かかりますが、自分で実行する場合は完全無料です。全体がオープンソースで、RustバイナリとSQLiteを使う方法、またはDockerイメージとして利用する方法があります。KYCは不要で、購入者もアカウントを作成する必要はありません。
+
+連携方法はShopify、WooCommerce、REST API、ホスト型チェックアウト、支払いリンク、対面用QRに対応しています。
+
+検討すべき点が2つあります。2026年2月に公開されたばかりで、公開済みのセキュリティ監査はありません。また、ホスト型プランでは運営者があなたのビューイングキーを保管するため、支払いを確認できます。セルフホストならそれを避けられます。シールドされた支払いは取り消せないため、返金には購入者からアドレスを教えてもらう必要もあります。
 
 **最終確認日:** 2026-07-29
 
-## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
+---
 
-*BTCPay Serverはオープンソースのセルフホスト型暗号資産決済プロセッサーです。*
+## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) <img src="/content-images/btcpay-mark.png" alt="BTCPay Server ロゴ" class="processor-logo" />
+- **対応タイプ**: シールドのみ（Sapling、Orchard、Unified Address）
+- **説明**: BTCPay Serverはオープンソースのセルフホスト型暗号資産支払いプロセッサーです。
+- **URL**: [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
+<img src="/content-images/btcpay-mark.png" alt="BTCPay Server ロゴ" width="200" hidden />
 
-カストディの観点で最も優れた選択肢です。ウォレットのバックエンドは閲覧専用で、シードや秘密鍵を保持しないため、サーバーが侵害されても資金を使われることはありません。
+カストディの面では最も安全な選択肢です。ウォレットのバックエンドは閲覧専用で、シードや秘密鍵を保持しないため、サーバーが侵害されても資金を使われることはありません。
 
-Sapling、Orchard、および統合アドレスに対応したシールド型のみです。公開型への切り替え手段はないため、それを前提にしないでください。
+Sapling、Orchard、Unified Addressesに対応したシールドのみです。公開型へのフォールバックはないため、それを前提にしないでください。
 
 インストールにはfeat/zecブランチのbtcpay-zcash Dockerフォークと、ZkoolやZingoなどのウォレットからエクスポートしたビューイングキーが必要です。デフォルトではリモートのlightwalletdに接続しますが、Zebraとlightwalletdを自分で実行することもできます。
 
-知っておくべき制限が1つあります。このプラグインは、1つのインスタンス内のすべてのストアで単一のZcashウォレットを使用するため、共有サーバーでは実行しないでください。ストアごとのウォレット機能は開発中です。
+知っておくべき制限が1つあります。このプラグインは、1つのインスタンスにあるすべてのストアで単一のZcashウォレットを使うため、共有サーバーでは実行しないでください。ストアごとのウォレット機能は開発中です。
 
-ソフトウェア自体に手数料はかかりません。Zcashネットワーク手数料とホスティング費用を支払います。
+ソフトウェア自体の手数料はありません。Zcashのネットワーク手数料とホスティング費用がかかります。
 
 **最終確認日:** 2026-07-29
 
+---
+
 ## [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
+- **対応タイプ**: シールドのみ（SaplingとOrchard）
+- **説明**: オンライン加盟店向けの無料セルフホスト型Zcash paymentプロセッサーです。Dockerコンテナとして実行するか、Rustクレートとして組み込めます。
+- **URL**: [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
 
-*オンライン加盟店向けの無料セルフホスト型Zcash paymentプロセッサーです。Dockerコンテナとして実行するか、Rustクレートとして組み込めます。*
+Andrew Arnottが開発した無料のオープンソース（MIT）プロセッサーです。開発者自身のアプリで、すでに実際の支払いに利用されています。
 
-Andrew Arnottが構築した無料のオープンソース（MIT）プロセッサーです。彼はすでに自身のアプリで実際の支払いに利用しています。
+保持するのは受信ビューイングキー（UIVK）のみです。支払いの到着は確認できますが、資金を使うことはできないため、サーバーが侵害されても資金を移動されることはありません。キーはあなた自身のサーバーに置かれるため、企業に支払いを見られることもありません。
 
-受け取るのは入金用ビューイングキー（UIVK）のみです。入金は確認できますが、資金を使うことはできないため、サーバーが侵害されても資金を移動されることはありません。キーは自分のサーバーに置かれるため、会社に支払いを見られることもありません。
+チェックアウトごとに、SaplingとOrchardの受信先を備えた新しい統合アドレスが発行され、公開型の受信先は含まれません。支払いはあなた自身のウォレットに直接送られます。
 
-チェックアウトごとに、SaplingとOrchardの受信者を含み、公開型の受信者を含まない新しい統合アドレスが生成されます。支払いは直接自分のウォレットに送られます。
+手数料もアカウントも利用量の計測もありません。Zcashのネットワーク手数料とホスティング費用がかかります。
 
-手数料もアカウントも利用量の計測もありません。Zcashネットワーク手数料とホスティング費用を支払います。
+セルフホストのみです。Dockerコンテナ1つで実行するか、すでに使っているアプリにRustクレートを組み込みます。任意のlightwalletdサーバーからチェーンを読み取るため、フルノードは必要ありません。
 
-セルフホストのみです。単体のDockerコンテナとして、またはすでに実行しているアプリ内のRustクレートとして利用できます。自分で選んだlightwalletdサーバーからチェーンを読み取るため、フルノードは必要ありません。
+設定にはプラグインではなく、コードの作業が必要です。サイトはチェックアウト時にサービスへ支払いアドレスとQRコードを要求し、支払いが届くと署名付きWebhookでサイトに通知します。JavaScriptおよびTypeScriptバックエンド向けのnpmクライアントがあり、参考にできるオープンソースの[デモストア](https://github.com/nerdcash/zcash-payment-demo-store)もあります。ShopifyやWooCommerce用のプラグインはないため、サイトのコードを自分で管理できるか、管理できる開発者が必要です。
 
-設定にはプラグインではなくコードが必要です。サイトはチェックアウト時にサービスへ支払いアドレスとQRコードを要求し、入金があるとサービスは署名付きWebhookでサイトに通知します。JavaScriptおよびTypeScriptバックエンド向けのnpmクライアントがあり、参考にできるオープンソースの[デモストア](https://github.com/nerdcash/zcash-payment-demo-store)もあります。ShopifyやWooCommerceのプラグインはないため、サイトのコードを操作できるか、操作できる開発者が必要です。
-
-考慮すべき点があります。新しいプロジェクトです。リポジトリは2026年6月に始まり、npmクライアントはバージョン0.1で、タグ付きリリースはまだなく、公開されたセキュリティ監査もありません。API自体にログイン機能がないため、プライベートネットワーク内で運用し、インターネットに公開しないでください。また、他のシールド型支払いと同様、返金には購入者からアドレスを教えてもらう必要があります。
+検討すべき点があります。新しいプロジェクトで、リポジトリが始まったのは2026年6月です。npmクライアントはバージョン0.1で、タグ付きリリースも公開済みのセキュリティ監査もありません。API自体にログイン機能がないため、プライベートネットワーク内で運用し、インターネットに公開しないでください。また、シールドされた支払いは取り消せないため、返金には購入者からアドレスを教えてもらう必要があります。
 
 **最終確認日:** 2026-11-01
 
-## [ZGo](https://zgo.cash/)
+---
 
-*ZGoは、第三者を介さず、顧客から加盟店へ直接支払いを行う電子決済プラットフォームです。*
+## [PetraPay](https://www.petrapay.xyz)
+- **対応タイプ**: シールドのみ（Orchard）
+- **説明**: 顧客が190種類以上のトークンで支払い、加盟店はシールドされたZECを受け取る、ノンカストディアルの支払いゲートウェイです。
+- **URL**: [PetraPay](https://www.petrapay.xyz)
 
-ブラウザーで動作するレジで、ノートパソコン、タブレット、スマートフォンをチェックアウト端末として使えます。WooCommerceプラグインとREST APIもあります。Vergara Technologiesが開発し、Zcash Community Grantsの資金提供を受けました。その支援にはzcashdからZebraへの移行も含まれています。
+顧客はUSDC、ETH、SOL、BTCなどのトークンで支払い、NEAR IntentsスワップによってシールドされたZECがあなた自身のウォレットに届きます。ZIP-321 QRを使えば、顧客はシールドされたZECで直接支払うこともできます。PetraPayは資金やキーを保持しないと説明しており、ドキュメントとオープンソースのMITコードでその説明を確認できます。
 
-資金は顧客から自分のウォレットへ直接送られ、間に誰も入りません。
+ウォレットから統合アドレスのプールを渡すと、請求またはチェックアウトごとに新しいアドレスが使われます。ビューイングキーを求めることはありません。Orchard受信先を含むアドレスのみを受け付け、Saplingのみのアドレスと公開型アドレスは拒否します。
 
-SaplingとOrchardに対応し、統合アドレスを通じたシールド型で、ZIP 321に準拠しています。公開型アドレスを扱うという記述は、現在参照できる情報源にないため、このページでは対応していると記載していません。
+請求書、再利用可能な支払いリンク、ホスト型チェックアウト、「PetraPayで支払う」npmボタン、署名付きWebhookを備えたREST API、レシート印刷に対応したAndroid販売時点管理アプリで販売できます。アカウントのキーはブラウザー内に保管される12語のフレーズから導出されるため、メールアドレス、パスワード、KYCは不要です。独自のインスタンスを実行することもできます。
 
-実質的にセルフホストはできません。ZGoがZcashインフラを運用しており、デプロイ手順も公開していません。ソースコードはメンテナー自身のGitサーバーで公開されていますが、通常見つかるGitLabのコピーは、2022年の古いミラーです。
+加盟店はチェックアウトの金額をそのまま受け取ります。スワップ手数料とネットワーク手数料は顧客に表示される見積もりに含まれます。ホスト型インスタンスでは、プラットフォーム手数料が加算される場合があり、その場合も見積もりに表示されます。
 
-無料でもありません。ZGoはプリペイドセッションを販売しており、WooCommerceにはProセッションが必要ですが、料金ページに現在アクセスできないため、ここでは金額を記載していません。
+検討すべき点があります。新しいプロジェクトで、リポジトリが始まったのは2026年9月です。npmパッケージはバージョン0.1.0です。スワップ部分は支払者側のチェーンとNEAR Intentsエクスプローラー上で公開されますが、1回限りのシールドされた受取先によって、あなたの支払い同士が関連付けられるのを防げます。READMEによると、Orchardの決済は実際の見積もりを使って確認されていますが、資金を使ったエンドツーエンドの支払いはまだ実施されていません。公開済みのセキュリティ監査はありません。また、シールドされた支払いと同様に、返金には購入者からアドレスを教えてもらう必要があります。
 
-**最終確認日:** 2026-07-29
+**最終確認日:** 2026-12-09
 
-## [Flexa](https://flexa.co/)
+---
 
-*Flexaは、セルフカストディ型ウォレットからZcashを含むデジタル資産を使って、実店舗で支払いができる決済ネットワークです。*
+## [ZGo](https://zgo.cash/) <img src="/content-images/zgo-prp2-497679039b.webp" alt="ZGo ロゴ" class="processor-logo" />
+- **対応タイプ**: シールド対応（SaplingとOrchard）
+- **説明**: ZGoは、顧客からあなたへ直接支払いが行われ、第三者が関与しない電子決済プラットフォームです。
+- **URL**: [ZGo](https://zgo.cash/)
+<img src="/content-images/zgo-prp2-497679039b.webp" alt="ZGo ロゴ" width="200" hidden />
 
-Flexaはチェックアウトゲートウェイではないため、ここで紹介する他の選択肢の代わりにはなりません。顧客はZodlなどのFlexa対応ウォレットを開き、1回限りのコードを提示して、店舗がそれをスキャンします。ZEC請求書もeコマースプラグインもありません。
+ブラウザーで実行するレジです。ノートパソコン、タブレット、スマートフォンをチェックアウト端末として使えます。WooCommerceプラグインとREST APIもあります。Vergara Technologiesが開発し、Zcash Community Grantsから資金提供を受けました。その中にはzcashdからZebraへの移行も含まれます。
 
-顧客は支払いの時まで自分のコインを保有します。加盟店であるあなたがZECを受け取ることはありません。Flexaはあなたが選んだ通貨で決済するため、暗号資産側の処理は同社が担います。
+資金は顧客からあなたのウォレットへ直接送られ、間に仲介者は入りません。
 
-Flexaの公式発表では、Zcashとの連携により、シールドされたZECで支払えると説明されています。Flexaがどの種類のアドレスに入金するかは、どこにも公開されていません。
+Unified Addresses経由でSaplingとOrchardに対応したシールド型で、ZIP 321に準拠しています。公開型アドレスに対応しているという現行の情報源はないため、この記事では対応しているとは記載していません。
 
-手数料は支払い1件につき1%で、両替とカストディも追加料金なしで含まれます。
+実質的にセルフホストはできません。ZGoがZcashのインフラを運用しており、デプロイガイドは公開していません。ソースコードはメンテナー自身のGitサーバーで公開されていますが、一般に見つかるGitLab版は2022年の古いミラーです。
 
-米国で利用でき、2026年7月以降は37か国・地域のSEPAでも利用できます。ZECを特にヨーロッパで使えるかどうかは記載されていません。
-
-**最終確認日:** 2026-07-29
-
-## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
-
-*NOWPaymentsは、加盟店がZcash paymentsや寄付を簡単に受け付けられる暗号資産決済ゲートウェイです。*
-
-シールド型には対応していません。ドキュメントではZcash用に公開型アドレスを設定するよう案内されており、そのような形で個別に挙げられているコインはZECのみです。受け取る支払いはすべてブロックチェーン上で公開されます。
-
-デフォルトではノンカストディアルです。FAQによると、資金は保管せず、秘密鍵も保持しません。カストディアルの残高機能も任意で利用できるため、確認が必要な場合はアカウント設定を確認してください。
-
-手数料は通常の支払いで0.5%、複数通貨、固定レート、または「利用者が手数料を支払う」形式の支払いでは1%で、これにネットワーク手数料が加算されます。
-
-法律で禁止されている地域を除き、世界中で利用できます。暗号資産の受け付け開始にKYCは不要ですが、法定通貨の出金には必要です。
+無料でもありません。ZGoは前払いセッションを販売しており、WooCommerceにはProセッションが必要ですが、現在、料金ページに接続できないため、ここでは金額を記載していません。
 
 **最終確認日:** 2026-07-29
 
-## [Plisio](https://plisio.net/)
+---
 
-*PlisioはZcashへの対応を掲載している暗号資産決済ゲートウェイです。現在、決済処理は停止中です。上記の日付入りのお知らせを参照してください。*
+## [Flexa](https://flexa.co/) <img src="/content-images/flexa-mark.png" alt="Flexa ロゴ" class="processor-logo" />
+- **対応タイプ**: 顧客はシールドされた状態で支払います。受取側は未文書化です
+- **説明**: Flexaは、顧客がZcashを含むデジタル資産を自己管理型ウォレットから実店舗で使えるようにする支払いネットワークです。
+- **URL**: [Flexa](https://flexa.co/)
+<img src="/content-images/flexa-mark.png" alt="Flexa ロゴ" width="200" hidden />
 
-> **支払い停止中 — 2026年11月12日確認。** Plisioの[ホームページ](https://plisio.net/)によると、復旧作業中のため入出金は一時停止されています。資金を送る前にプロバイダーへ確認してください。Zcash専用ページは現在404を返しますが、これはZECが上場廃止されたことを示すものではありません。以下の手数料、カストディ、アドレス対応の詳細は2026年7月29日に確認したもので、再確認されていません。
+Flexaはチェックアウトゲートウェイではないため、ここに掲載した他のサービスと置き換えられるものではありません。顧客はFlexa対応ウォレット（Zodlなど）を開き、1回限りのコードを提示して、店舗がそれをスキャンします。ZEC請求書も、eコマース用プラグインもありません。
 
-カストディアルとして扱ってください。Plisioの宣伝ではノンカストディアルとされていますが、公式ヘルプページにはプラットフォーム上の残高、コールドストレージ、出金手順が記載されています。ノンカストディアルとの主張は確認できませんでした。
+顧客は支払いの瞬間まで自分のコインを管理します。加盟店であるあなたがZECを受け取ることはありません。Flexaは、あなたが選んだ通貨で決済するため、暗号資産側の処理は同社が担います。
 
-Plisioは、どのZcashアドレス形式を使うのか一切説明していません。そのため、別途確認できるまでは公開型と考えてください。
+Flexa自身の告知では、Zcashとの連携によりシールドされたZECで支払えると説明しています。Flexaがどの種類のアドレスに送金するかは、どこにも公開されていません。
 
-ウォレットは無料で、ゲートウェイとAPIの手数料は0.5%、White Labelは1.5%です。White Labelはホスト型サービスのブランドを変更するもので、セルフホストではありません。
+手数料は支払いごとに1%で、両替とカストディも追加料金なしで含まれます。
+
+米国で利用でき、2026年7月以降は37のSEPA加盟国と地域でも利用できます。ZECが特にヨーロッパで使えるかは記載されていません。
+
+**最終確認日:** 2026-07-29
+
+---
+
+## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) <img src="/content-images/nowpayments-wordmark.png" alt="NOWPayments ロゴ" class="processor-logo processor-logo-wide" />
+- **対応タイプ**: 公開型のみ
+- **説明**: NOWPaymentsは、加盟店がZcash paymentsや寄付を簡単に受け付けられる暗号資産支払いゲートウェイです。
+- **URL**: [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
+<img src="/content-images/nowpayments-wordmark.png" alt="NOWPayments ロゴ" width="200" hidden />
+
+シールドには対応していません。ドキュメントではZcash用に公開型アドレスを設定するよう案内されており、その形式で個別に挙げられているコインはZECだけです。受け取る支払いはすべてブロックチェーン上で公開されます。
+
+デフォルトではノンカストディアルです。FAQによると、資金を保管せず、秘密鍵も保持しません。任意でカストディアル残高を利用できるため、確認が必要な場合はアカウント設定をご覧ください。
+
+手数料は通常の支払いで0.5%、複数通貨、固定レート、または「ユーザーが手数料を負担する」支払いで1%です。これにネットワーク手数料が加算されます。
+
+法律で禁止されている地域を除き、全世界で利用できます。暗号資産の受け付け開始にKYCは不要ですが、法定通貨を出金する場合は必要です。
+
+**最終確認日:** 2026-07-29
+
+---
+
+## Plisio <img src="/content-images/plisio-wordmark.png" alt="Plisio ロゴ" class="processor-logo processor-logo-wide" />
+
+> **サイトに接続できません — 2026年12月16日確認。** plisio.netはDNSで名前解決されなくなったため、このページからリンクを削除しました。前回確認した2026年11月12日時点では、ホームページに復旧作業中のため入出金を一時停止していると記載されていました。プロバイダーのサイトに再び接続でき、支払い再開が確認できるまで、Plisioに資金を送らないでください。以下の手数料、カストディ、アドレス対応の情報は2026年7月29日に確認したもので、その後再確認されていません。
+
+- **対応タイプ**: 公開型（未文書化）
+- **説明**: PlisioはZcash対応を掲載している暗号資産支払いゲートウェイです。支払い処理は停止しており、現在サイトにも接続できません。上記の日付入り告知をご覧ください。
+- **URL**: plisio.net（現在接続不可）
+<img src="/content-images/plisio-wordmark.png" alt="Plisio ロゴ" width="200" hidden />
+
+カストディアルとして扱ってください。Plisioのマーケティングではノンカストディアルと説明されていますが、同社のヘルプページには、プラットフォーム上での残高保管、コールドストレージ、出金手続きについて記載されています。ノンカストディアルという主張は確認できませんでした。
+
+Plisioは、どのZcashアドレス形式を使うのか明記していないため、確認が取れるまでは公開型と想定してください。
+
+ウォレットは無料です。ゲートウェイとAPIの手数料は0.5%、ホワイトラベルは1.5%です。ホワイトラベルはホスト型サービスのブランドを変更したもので、セルフホストではありません。
 
 支払いの受け取りにKYCは不要で、制限対象国の一覧も公開されていません。
 
 **最終確認日:** 2026-07-29
 
-## [Binance Pay](https://pay.binance.com/en)
+---
 
-*Binance PayはZcash paymentsに対応する暗号資産決済プラットフォームです。*
+## [Binance Pay](https://pay.binance.com/en) <img src="/content-images/binancepay-mark.png" alt="Binance Pay ロゴ" class="processor-logo" />
+- **対応タイプ**: 公開型のみ。シールドされた入金は拒否
+- **説明**: Binance PayはZcash paymentsに対応した暗号資産支払いプラットフォームです。
+- **URL**: [Binance Pay](https://pay.binance.com/en)
+<img src="/content-images/binancepay-mark.png" alt="Binance Pay ロゴ" width="200" hidden />
 
-Binanceは、シールドされたアドレスから送られたZECを拒否します。この拒否が、TEXアドレスが作られた理由です。
+Binanceはシールドされたアドレスから送られたZECを拒否します。この拒否がTEXアドレス作成の理由です。
 
-完全なカストディアル方式です。支払いはBinance Payウォレット間でオフチェーンで移動し、本人確認済みのBinanceアカウントが必要です。
+完全なカストディアルです。支払いはBinance Payウォレット間でオフチェーン送金され、認証済みのBinanceアカウントが必要です。
 
-ウォレット間の送金は無料です。加盟店への出金手数料は0.8%で上限は5 USD、Mini Programの加盟店は1%です。
+ウォレット間送金は無料です。加盟店の出金手数料は0.8%で上限は5 USD、ミニプログラム加盟店の手数料は1%です。
 
-利用する前に、お住まいの地域で使えるか確認してください。Binance Payは一部の国や業種では提供されておらず、ZECは2023年以降、フランス、スペイン、イタリア、ポーランドのユーザー向けに上場廃止されており、EEAでのサービスもMiCAのもとで中断されています。
+利用する前に、居住地域での提供状況をご確認ください。Binance Payは一部の国や業種では提供されていません。ZECは2023年以降、フランス、スペイン、イタリア、ポーランドのユーザー向けに提供を停止しており、EEAでのサービスもMiCAのもとで中断されています。
 
 **最終確認日:** 2026-07-29
 
-## ZECの受付を終了したサービス
+---
 
-以前は、以下の2つもここに掲載していました。2026年7月29日に各プロバイダーの公開通貨リストを確認したところ、どちらからもZcashが削除されていました。
+### ZECの受付を終了したサービス
 
-**CoinPayments**は、v2のコインリスト、旧リスト、公開中の通貨APIのいずれにもZECを掲載しておらず、Zcashの記事は現在トップページにリダイレクトされます。
+以前は、以下の2つもここに掲載されていました。2026年7月29日に各プロバイダーの最新の通貨一覧を確認したところ、どちらからもZcashがなくなっていました。
 
-**CoinGate**は、対応通貨のページにも公開APIにもZECを掲載していません。上場廃止の発表はなかったため、理由と日付は不明です。
+**CoinPayments**は、v2のコイン一覧、旧一覧、最新の通貨APIのいずれにもZECを掲載しておらず、Zcashの記事は現在ホームページにリダイレクトされます。
 
-どちらかがZcashの取り扱いを再開した場合は、改めて確認日を記載して追加してください。
+**CoinGate**は、対応通貨のページにも公開APIにもZECを掲載していません。受付終了の告知はなく、理由と日付は不明です。
 
-## このページの情報を正確に保つには
+いずれかがZcashを再び受け付けるようになったら、最新の確認日を添えて再掲載してください。
 
-プライバシーコインへの対応は変化するため、このページの正確さは最後に確認した時点に左右されます。内容を確認する際は、次の手順に従ってください。
+### このページの正確性を保つ
 
-1. プロバイダーの公式通貨リストまたはAPIを確認します。上記で削除した2つのプロセッサーについては、第三者のリストが古くなっていました。
-2. 対応するZcashアドレス形式を確認します。「Zcashに対応」とある場合、通常は公開型アドレスのみを意味します。
-3. 表と各プロバイダーの項目にある確認日を更新します。
+プライバシーコインの対応状況は変わるため、このページの正確さは最後に確認した時点までです。確認する際は、次の点に注意してください。
+
+1. プロバイダー自身の通貨一覧またはAPIを確認してください。上記で削除した2つのプロセッサーについては、第三者の一覧が古い情報のままでした。
+2. どのZcashアドレス形式に対応しているか確認してください。「Zcashに対応」とあっても、通常は公開型アドレスのみを意味します。
+3. 表とプロバイダーの各項目の確認日を更新してください.

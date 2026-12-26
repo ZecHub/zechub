@@ -94,9 +94,9 @@ ___
 
 - Gidan yanar gizo: [Gemini](https://gemini.com)
 - Ma'aurata: ALL/ZEC
-- Yana goyon bayan: Bayyane ga jama'a | Ajiya zuwa adireshin karbar kudi Mai kariya ta sirri (shielded) na bai ɗaya da Gemini ya bayar (tun Nuwamba 2026) | Cire kuɗi zuwa adireshoshin Mai kariya ta sirri da na bai ɗaya
+- Yana goyon bayan: Bayyane ga jama'a | Adibasoshin karbar kudi masu kariya ta sirri (Shielded) zuwa Adireshin Karɓa na Haɗin Kai (Unified Address) da Gemini ta bayar (tun Nuwamba 2026) | Cire kuɗi masu kariya ta sirri da na haɗin kai
 - Lokacin ajiya: Mintuna 10
-- Ironwood: Ana goyon bayan ajiya da cire kuɗi zuwa adireshoshin Mai kariya ta sirri
+- Ironwood: Ana goyon bayan ajiya da cire kuɗi masu kariya ta sirri
 
 ### [HTX](https://www.htx.com)
 

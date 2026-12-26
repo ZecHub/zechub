@@ -14,15 +14,17 @@
 
 - [Ìtọ́sọ́nà Olùgbékalẹ̀ ZecHub](https://zechub.wiki/developers)
 
-- [Zcash Readdocs](https://zcash.readthedocs.io/en/latest/)
+- [Zcash Readthedocs](https://zcash.readthedocs.io/en/latest/)
 
 - [Ìwé Zebra](https://zebra.zfnd.org)
+
+- [Zakura](https://github.com/zakura-core/zakura)
 
 - [Àwọn ìwé àkójọpọ̀ nẹ́tíwọ́ọ̀kì Akash](https://akash.network/docs/)
 
 - [Ṣíṣeto Zebrad lórí Nẹ́tíwọ́ọ̀kì Akash](https://zechub.wiki/guides/akash-network-zebra#content)
 
-- [Àlàyé Àwọn Ìbéèrè Ìsanwó Zcash (fídíò)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
+- [Zcash Payment Àlàyé nípa Àwọn Ìbéèrè (fídíò)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
 
 - [ZIP-321 Specification](https://zips.z.cash/zip-0321)
 

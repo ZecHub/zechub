@@ -1,5 +1,7 @@
 # Wallets
 
+**[Browse with filters →](/wallets)**
+
 ## [ZODL](https://zodl.com)
 ![logo](/content-images/wallets/zodl.webp "ZODL")
 - Source Code: https://github.com/zodl-inc
@@ -507,7 +509,7 @@
 - Operating System: Android | Windows | Linux
 - Wallet Support: 24-Word Seed Phrase | Wallet Import | Offline Signing | Viewing Keys | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Self-Custodial | Shielded Transactions | QR Payments | Pool Transfers | Offline Signing | Encrypted Backup | TEX Address
+- Features: Shielded Transactions | QR Payments | Pool Transfers | Offline Signing | Encrypted Backup | TEX Address
 - NU7: Not Ready
 - Stage: Beta
 - Source: Open Source
@@ -591,7 +593,7 @@
  - Operating System: Android | iOS
  - Wallet Support: Seed Phrase | Offline Signing | QR Code Transaction Signing | Self-Custodial
  - Pools: Transparent | Sapling | Orchard | Ironwood
- - Features: Self-Custodial | Air-Gapped Signing | Shielded Transactions | On-Demand Shielding | QR Code Communication | Offline Private Key Storage
+ - Features: Air-Gapped Signing | Shielded Transactions | On-Demand Shielding | QR Code Communication | Offline Private Key Storage
  - NU7: Ready
  - Source: Open Source
 
@@ -617,7 +619,7 @@
  - Operating System: Android | iOS | Browser
  - Wallet Support: Self-Custodial | Hardware
  - Pools: Transparent | Shielded (Sapling)
- - Features: Self-Custodial | Multi-Chain | Decentralized Exchange (DEX) | Cross-Chain Swaps | ZEC Support | Shielded Transactions
+ - Features: Multi-Chain | Decentralized Exchange (DEX) | Cross-Chain Swaps | ZEC Support | Shielded Transactions
  - NU7: Not Verified
  - Source: Open Source
 
@@ -640,9 +642,23 @@
 - Source Code: https://github.com/OneKeyHQ/hardware-js-sdk
 - Devices: Mobile | Desktop | Hardware
 - Operating System: Android | iOS | macOS | Windows | Linux
-- Wallet Support: Self-Custodial | Hardware
+- Wallet Support: Self-Custodial | Hardware | Unified Address
 - Pools: Transparent | Shielded | Ironwood
-- Features: Self-Custodial | Multi-Chain | Swap | Hardware Wallet Signing | Air-Gap (QR) Signing | ZEC Support | Shielded Transactions | Unified Address
+- Features: Multi-Chain | Swap | Hardware Wallet Signing | Air-Gap (QR) Signing | ZEC Support | Shielded Transactions
 - NU7: Not Verified
 - NU8: Not Verified
+- Source: Open Source
+
+---
+
+## [P.CASH Wallet](https://p.cash/)
+![logo](/content-images/wallets/pcash.webp "P.CASH Wallet")
+- Source Code: https://github.com/piratecash/pcash-wallet
+- Devices: Mobile | Desktop
+- Operating System: Android | Windows | Linux | macOS
+- Wallet Support: Seed Phrase | Unified Address | Self-Custodial
+- Pools: Transparent | Sapling | Orchard | Ironwood
+- Features: ZEC Support | Multi Coin | Shielded Memo | Shielded Transactions | Swaps
+- NU7: Compatible
+- NU8: Compatible
 - Source: Open Source

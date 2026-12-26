@@ -192,7 +192,6 @@ Seva zilizoorodheshwa kwenye dashibodi za umma wakati wa kuandika:
 |:--|:--|
 | zec.rocks:443 | Vituo vya kikanda vimeorodheshwa pamoja nayo katika na.zec.rocks, eu.zec.rocks, ap.zec.rocks na sa.zec.rocks |
 | zec-node.cakewallet.com:443 | Kwenye kikoa cha Cake Wallet |
-<<<<<<< Updated upstream
 | zec.0xrpc.io:443 | Inaendeshwa na 0xRPC, ambayo hutoa vituo vya umma bila malipo kwa minyororo kadhaa na huomba michango ili kugharamia uwezo |
 | zaino.unsafe.zec.rocks:443 | Instansi ya Zaino. Zingatia jina la seva pangishi na ichukulie kuwa ya majaribio |
 | testnet.zec.rocks:443 | Testnet, ikiwa na instansi ya testnet ya Zaino iliyoorodheshwa kwenye zaino.testnet.unsafe.zec.rocks |
@@ -200,14 +199,6 @@ Seva zilizoorodheshwa kwenye dashibodi za umma wakati wa kuandika:
 | zec.global | Kituo cha umma cha zingod cha Zingo Labs. Angalia status.zec.global. |
 | zero.zec.rocks:443 | zero-indexer (Shielded Labs). Sawazisha kama kawaida; miamala ya turnstile ya Orchard/Sapling hutumwa kwenye kitovu cha pamoja kinachoichapisha ikiwa imekusanywa katika mafungu na kuchanganywa. Hali ya uthibitisho kwenye [ZecBlock](https://zecblock.com/network/attestations). |
 | shield.fastz.cash:443 | Seva ya zero-indexer ya Zcash Labs, yenye muundo sawa na zero.zec.rocks. |
-=======
-| zec.0xrpc.io:443 | Inaendeshwa na 0xRPC, ambayo hutoa anwani za umma zisizolipishwa kwa minyororo kadhaa na huomba michango ili kugharamia uwezo |
-| zaino.unsafe.zec.rocks:443 | Mfano wa Zaino. Zingatia jina la mwenyeji na ichukulie kuwa ya majaribio |
-| testnet.zec.rocks:443 | Testnet, yenye mfano wa testnet wa Zaino ulioorodheshwa kwenye zaino.testnet.unsafe.zec.rocks |
-| rpc.fastz.cash | Mtandao wa umma wa ztreamer wa Zcash Labs. Angalia status.fastz.cash kwa anwani za maeneo na hali ya mtandao. |
-| zero.zec.rocks:443 | Huendesha [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): sawazisha kama kawaida; miamala ya Orchard huenda kwenye kitovu cha pamoja kinachochapisha miamala hiyo. Hali ya uthibitisho kwenye [ZecBlock](https://zecblock.com/network/attestations) |
-| shield.fastz.cash:443 | Seva ya zero-indexer ya Zcash Labs, yenye muundo sawa na zero.zec.rocks |
->>>>>>> Stashed changes
 
 Angalia dashibodi badala ya kutegemea orodha hii. Waendeshaji huja na kuondoka, na ukurasa kama huu hupitwa na wakati.
 

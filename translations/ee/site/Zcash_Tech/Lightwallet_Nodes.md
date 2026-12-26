@@ -192,7 +192,6 @@ Server siwo woŋlɔ ɖe gbɔna le dukɔa nuƒoƒo ɖoɖowo ƒuƒopéwo dzi ɣe s
 |:--|:--|
 | zec.rocks:443 | Wole nɔƒe siawo ƒe mɔnuwo hã ɖe eŋu: na.zec.rocks, eu.zec.rocks, ap.zec.rocks kple sa.zec.rocks |
 | zec-node.cakewallet.com:443 | Le Cake Wallet ƒe domain dzi |
-<<<<<<< Updated upstream
 | zec.0xrpc.io:443 | 0xRPC ƒe dɔwɔƒe, si naa free public endpoint na ɖoɖonu geɖewo eye wobiaa nunana be woakpɔ agbɔsɔsɔ ƒe kɔsɔkɔ |
 | zaino.unsafe.zec.rocks:443 | Zaino ƒe instance. De ŋku hostname ŋu, bue be wole eŋu kpɔm |
 | testnet.zec.rocks:443 | Testnet, kple Zaino ƒe testnet instance si woŋlɔ ɖe zaino.testnet.unsafe.zec.rocks |
@@ -200,14 +199,6 @@ Server siwo woŋlɔ ɖe gbɔna le dukɔa nuƒoƒo ɖoɖowo ƒuƒopéwo dzi ɣe s
 | zec.global | Zingo Labs ƒe zingod public endpoint. Kpɔ status.zec.global. |
 | zero.zec.rocks:443 | zero-indexer (Shielded Labs). Ɖoɖo nɔnɔme abe alesi wòwɔna ene; gaɖoɖowo siwo tso Orchard/Sapling ƒe gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe la yina mɔxenu ƒe hub si ƒoa wo ɖe ƒu eye wòtsɔ wo ɖo ɖe teƒe si me woƒo wo ɖe ƒu, eye wòtsɔ wo ɖo ɖe mɔxenu me. Attestation nɔnɔme le [ZecBlock](https://zecblock.com/network/attestations). |
 | shield.fastz.cash:443 | Zcash Labs’ zero-indexer server, si ƒe nɔnɔme le abe zero.zec.rocks ene. |
-=======
-| zec.0xrpc.io:443 | 0xRPC ye wɔe, eye wòna mɔxɔxɔ ƒe endpoints siwo le dutoƒo eye wòbia nunana be wòakpɔ ga si hiã na woƒe capacity |
-| zaino.unsafe.zec.rocks:443 | Zaino ƒe instance. Bu hostname ŋu, eye nàbu be wòle experiment me |
-| testnet.zec.rocks:443 | Testnet, kple Zaino testnet ƒe instance si woŋlɔ ɖe zaino.testnet.unsafe.zec.rocks |
-| rpc.fastz.cash | Ztreamer ƒe network si le dutoƒo, si Zcash Labs wɔ. Kpɔ status.fastz.cash be nànya endpoints siwo le ƒuƒoƒo me kple woƒe ŋusẽ. |
-| zero.zec.rocks:443 | Etsɔ [zero-indexer](https://github.com/ShieldedLabs/zero-indexer) wɔe: zɔ ɖe edzi abe alesi wòwɔna ene; Orchard gaɖoɖowo yi ɖe dɔwɔƒe si wɔa wo ɖe ɖeka, eye wòɖea wo ɖe dutoƒo. Dzeɖoɖo ƒe nɔnɔme le [ZecBlock](https://zecblock.com/network/attestations) |
-| shield.fastz.cash:443 | Zcash Labs ƒe zero-indexer server, si wɔ ɖe ɖoɖo ma ke abe zero.zec.rocks ene |
->>>>>>> Stashed changes
 
 Kpɔ ɖoɖowo ƒuƒopéwo, mègaɖo ŋu ɖe xexlẽdzesi sia ko dzi o. Dɔwɔlawo va eye woyi, eye ɖoɖoŋlɔ si le abe esia ene la ƒe ŋkeke ƒoa tsi.
 
