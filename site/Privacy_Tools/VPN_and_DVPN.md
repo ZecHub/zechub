@@ -46,7 +46,7 @@ When choosing a VPN service, it's important to consider the following security f
 
 5. __Privacy and Jurisdiction__: Research the VPN provider's privacy practices and its jurisdiction, as different countries have varying data retention laws.
 
-6. __Leak Protection__: Ensure the VPN prevents DNS and WebRTC leaks to maintain your anonymity.
+6. __Leak Protection__: Ensure the VPN prevents DNS and WebRTC leaks to maintain your anonymity. Test it yourself with the VPN connected: [BrowserLeaks WebRTC](https://browserleaks.com/webrtc) should show only the VPN address, and the extended test on [dnsleaktest.com](https://www.dnsleaktest.com) should list only the VPN provider's resolvers. In Chrome, [VPN Leak Guard](https://github.com/ricco020/vpn-leak-guard) (open source, MIT) runs both checks from one popup and can turn off non-proxied WebRTC traffic.
 
 7. __Price and Features__: Evaluate the cost and features offered by different providers to find one that matches your needs and budget.
 
