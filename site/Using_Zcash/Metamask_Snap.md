@@ -14,7 +14,7 @@
 * Your Zcash keys are derived from your MetaMask recovery phrase. That one phrase now protects both your ETH and your ZEC.
 * You manage ZEC through the WebZjs wallet at webzjs.red.dev, not in MetaMask's own asset list.
 * Your account gets a unified address, so senders pay you in the most private pool they support.
-* Fund it by swapping (for example ETH to ZEC) or by withdrawing ZEC from an exchange to your shielded address.
+* Once an NU8 update is out (see the notice above), fund it by swapping (for example ETH to ZEC) or by withdrawing ZEC from an exchange to your shielded address.
 * Recovery: reinstall MetaMask and the Snap, then import your existing recovery phrase.
 
 ## Core Explanation
@@ -103,6 +103,8 @@ The WebZjs wallet reaches Zcash through `https://zjs.zec.rocks/mainnet`, a WebZj
 ---
 
 ## **4. Fund Your Wallet**
+
+> **Not yet:** see the notice at the top of this page. Expect sends to fail until the Snap supports NU8.
 
 > **Swap ETH -> ZEC** - Use services like **LeoDex** and send to your shielded address.  
 > **Exchange Withdrawal** - Withdraw purchased ZEC to your WebZjs shielded address.  
