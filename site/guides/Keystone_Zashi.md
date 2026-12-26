@@ -10,7 +10,7 @@
 
 * Keystone 3 Pro (or Keystone 3) with the Cypherpunk firmware works as an air-gapped signer for Zodl, so shielded ZEC can stay in cold storage.
 * Since the NU8 upgrade (17 December 2026), the Keystone needs firmware **4.0.6 or later** to send ZEC. Version 4.0.6 came out on 22 December 2026, so if you set yours up earlier, update the device before your next send.
-* Before you start: battery above 20%, the USB cable (or a FAT32 MicroSD card) for firmware updates, and the Zodl app on your phone.
+* Before you start: battery above 40%, the USB cable (or a FAT32 MicroSD card) for firmware updates, and the Zodl app on your phone.
 * Verify the device on Keystone's website first. This checks that it was not tampered with in transit.
 * Create the wallet on the Keystone and write down the 24-word seed phrase offline. It never goes into Zodl.
 * Connect: on Keystone tap "..." > Connect Software Wallet > Zodl, then in Zodl tap Connect Hardware Wallet and scan the QR.
@@ -49,7 +49,7 @@ This integration marks a significant evolution in Zcash usability by enabling co
 ## Preparation
 [Order & Receive Your Keystone 3 Pro or Keystone 3](https://keyst.one) 
 
-Battery Level: Ensure your keystone device has a battery level above 20%.
+Battery Level: Ensure your keystone device has a battery level above 40%. The firmware update doesn't start below that.
 
 USB Cable or SD Card:
 
@@ -74,15 +74,16 @@ Zodl app setup on your mobile device.
 
 - **Firmware Update:**
   - For Zcash, install 4.0.6 or later. Payments signed with older firmware fail since NU8 (see above).
+  - If your device is on firmware below 3.9.9, install the intermediate version first, then the latest one. The [firmware page](https://keyst.one/firmware) offers the right file for your current version ([Keystone's steps](https://guide.keyst.one/docs/firmware-update)).
   - Update via MicroSD card
-    - Make sure your Keystone wallet has at least 20% battery charge.
+    - Make sure your Keystone wallet has more than 40% battery charge.
     - Insert the SD card into your computer and format it as FAT32.
     - Download the latest Cypherpunk firmware version from the [Keystone Firmware Update page](https://keyst.one/firmware) and save the keystone3.bin file to the root of your MicroSD card.
     - Place the SD card with the firmware into your Keystone wallet.
     - Access the "Upgrade" option on your Keystone wallet, then follow the on-screen instructions to initiate the update process.
   - **Update via USB Cable**
     - If your firmware version is below 1.0.4, you will need to perform the initial update using a MicroSD card before you can proceed with USB updates.
-    - Ensure your Keystone wallet has at least 20% battery charge.
+    - Ensure your Keystone wallet has more than 40% battery charge.
     - Tap on via USB and use the USB cable to connect your Keystone wallet to your computer. Tap [Approve] to grant your Keystone wallet USB access, as it might otherwise only allow charging.
     - Open your computers web browser and go to the [Keystone Firmware Update page](https://keyst.one/firmware)
     - On the update page, click the Install Update button and follow the provided instructions to install the latest firmware.
