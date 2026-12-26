@@ -257,3 +257,4 @@ tutorials/shieldedNewsletter/readme.md
 tutorials/zenithserver/zenithBeta.md
 
 Zcash_Tech/Post_Quantum_Designs.md
+guides/Zcash_Python_ZIP321_UFVK.md
