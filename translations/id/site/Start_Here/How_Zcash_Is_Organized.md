@@ -1,137 +1,322 @@
-# Bagaimana Zcash diorganisir
+# Bagaimana Zcash diorganisasikan
 
-## Ringkasan Singkat
 
-- Zcash tidak dibangun oleh satu perusahaan, melainkan dibangun oleh banyak organisasi independen yang masing-masing memiliki bagian pekerjaan yang berbeda
-- Selama sebagian besar sejarahnya, dua organisasi memimpin pengembangan, yaitu Electric Coin Company dan Zcash Foundation
-- Pada Januari 2026 seluruh tim Electric Coin Company mengundurkan diri setelah sengketa tata kelola, dan ekosistem direorganisasi menjadi beberapa tim independen
-- Today the protocol, the node software, wallets, research, scaling, and funding are handled by separate groups
-- No single organization controls Zcash, the network is open source and permissionless, and it kept running normally through every change
+## Ringkasan
 
-<br/>
+- Zcash tidak dibangun oleh satu perusahaan, melainkan oleh banyak organisasi independen yang masing-masing bertanggung jawab atas bagian pekerjaan yang berbeda
+- Sepanjang sebagian besar sejarahnya, dua organisasi memimpin pengembangan, yaitu Electric Coin Company dan Zcash Foundation
+- Pada Januari 2026, seluruh tim Electric Coin Company mengundurkan diri setelah terjadi perselisihan tata kelola, lalu ekosistem ditata ulang menjadi beberapa tim independen
+- Saat ini, protokol, perangkat lunak node, dompet, riset, penskalaan, dan pendanaan ditangani oleh kelompok yang terpisah
+- Tidak ada satu organisasi pun yang mengendalikan Zcash; jaringannya bersifat sumber terbuka dan tanpa izin, serta terus berjalan normal selama setiap perubahan
 
-## Untuk siapa ini ditujukan
+## Untuk siapa panduan ini
 
-- Pendatang baru yang mencoba memahami siapa yang sebenarnya membangun dan memelihara Zcash
-- Siapa pun yang bingung dengan banyaknya nama organisasi dalam ekosistem ini
-- Kontributor yang sedang memutuskan dengan siapa mereka akan bekerja atau ke mana harus mengirimkan proposal
-
-<br/>
+- Pendatang baru yang ingin memahami siapa yang benar-benar membangun dan memelihara Zcash
+- Siapa pun yang bingung dengan banyaknya nama organisasi di dalam ekosistem
+- Kontributor yang sedang memutuskan dengan siapa akan bekerja atau ke mana mengirim proposal
 
 ## Mengapa ini penting
 
-Memahami strukturnya membuat segalanya menjadi lebih mudah. Ini memberitahumu siapa yang memelihara kode yang kamu andalkan, siapa yang harus dihubungi untuk mendapatkan hibah, dan siapa yang bertanggung jawab atas bagian jaringan yang kamu pedulikan. Hal ini juga mengungkap salah satu kekuatan tersembunyi dari Zcash: karena pekerjaan tersebar di berbagai grup independen, tidak ada satu titik kegagalan pun yang dapat mengambil alih atau menghentikan proyek ini.
+Memahami strukturnya akan memudahkan pemahaman terhadap hal-hal lainnya. Struktur ini memberi tahu kamu siapa yang memelihara kode yang kamu andalkan, siapa yang perlu dihubungi untuk mendapatkan hibah, dan siapa yang bertanggung jawab atas bagian jaringan yang kamu pedulikan. Struktur ini juga menunjukkan salah satu keunggulan Zcash yang tak banyak disadari: karena pekerjaan tersebar di antara kelompok-kelompok independen, tidak ada satu titik kegagalan yang bisa mengambil alih atau menghambat proyek.
 
-Halaman ini adalah sebuah peta. Untuk setiap organisasi yang sudah memiliki halaman lengkap di wiki ini, kamu akan menemukan catatan singkat dan tautan untuk membaca lebih lanjut, alih-alih pengulangan dari apa yang telah tertulis di sana.
+Halaman ini adalah peta. Untuk setiap organisasi yang sudah memiliki halaman lengkap di wiki ini, kamu akan menemukan catatan singkat dan tautan untuk membaca lebih lanjut, bukan pengulangan informasi yang sudah ditulis di sana.
 
-<br/>
+## Cara kerjanya dahulu
 
-## Bagaimana cara kerjanya dulu
+Sepanjang sebagian besar sejarah Zcash, dua organisasi memimpin.
 
-Selama sebagian besar sejarah Zcash, dua organisasi memimpin jalan.
+Electric Coin Company meluncurkan Zcash pada 2016 dan mempekerjakan sebagian besar tim pengembangan inti. Organisasi ini diawasi oleh Bootstrap, sebuah badan nirlaba yang dibentuk untuk mendukung Zcash. Zcash Foundation bekerja bersamanya sebagai badan nirlaba independen, dengan fokus pada pengelolaan protokol dan pembangunan node independen. Keduanya sebagian besar didanai dari sebagian imbalan blok yang disisihkan untuk pengembangan.
 
-Electric Coin Company meluncurkan Zcash pada tahun 2016 dan mempekerjakan sebagian besar tim pengembangan inti. Hal ini diawasi oleh Bootstrap, sebuah dewan nirlaba yang dibentuk untuk mendukung Zcash. Zcash Foundation bekerja berdampingan dengannya sebagai organisasi nirlaba independen, yang berfokus pada pengelolaan protokol dan pembangunan node independen. Keduanya didanai sebagian besar oleh sebagian dari imbalan blok yang disisihkan untuk pengembangan.
+Struktur dua pilar ini bertahan selama bertahun-tahun, tetapi bergantung pada pendanaan bersama tersebut dan keselarasan kedua organisasi. Seiring perubahan pendanaan pengembangan awal dan masa depannya dalam jangka panjang menjadi semakin tidak pasti, pertanyaan tentang cara membiayai pekerjaan berkelanjutan pun semakin mendesak. Pertanyaan pendanaan ini melatarbelakangi banyak perubahan berikutnya, dan menjadi salah satu alasan beberapa tim kini mencari modal eksternal, sementara tim lain mengandalkan hibah.
 
-Struktur dua pilar ini bertahan selama bertahun-tahun, tetapi hal itu bergantung pada pendanaan bersama tersebut dan pada kedua organisasi yang tetap selaras. Seiring berkembangnya pendanaan pengembangan asli dan masa depan jangka panjangnya menjadi kurang pasti, pertanyaan tentang bagaimana membayar pekerjaan berkelanjutan menjadi semakin mendesak. Pertanyaan pendanaan tersebut melatarbelakangi banyak hal yang berubah selanjutnya, dan ini adalah bagian dari alasan mengapa beberapa tim sekarang mengumpulkan modal luar sementara tim lainnya bergantung pada hibah.
+## Penataan ulang pada 2026
 
-<br/>
+Pada Januari 2026, struktur ini berubah drastis. Pada 7 Januari, CEO Electric Coin Company, Josh Swihart, mengumumkan di X bahwa seluruh tim perusahaan telah mengundurkan diri.
 
-## Reorganisasi 2026
+Bootstrap adalah organisasi nirlaba yang dibentuk pada 2020 untuk mengelola Electric Coin Company, yang kemudian menjadi anak perusahaan yang sepenuhnya dimiliki oleh organisasi tersebut. Perselisihan antara tim perusahaan dan dewan ini berkembang seiring waktu dan menyangkut beberapa hal, termasuk arah organisasi, cara mendanai pengembangan, serta masa depan dompet Zashi, yang ingin dipindahkan oleh tim ke perusahaan swasta untuk memperoleh modal eksternal. Swihart menyebut kepergian tersebut sebagai pemaksaan pengunduran diri secara konstruktif, istilah hukum yang berarti kondisi diubah sedemikian rupa sehingga pengunduran diri pada dasarnya dipaksakan, serta mengatakan bahwa mayoritas dewan telah menyimpang dari misi Zcash.
 
-Pada Januari 2026 strukturnya berubah drastis. Pada 7 Januari, CEO Electric Coin Company Josh Swihart mengumumkan di X bahwa seluruh tim perusahaan telah mengundurkan diri.
+Demi keadilan, sudut pandang pihak lain juga perlu dipahami. Bootstrap menggambarkan konflik tersebut sebagai persoalan tata kelola dan kepatuhan hukum organisasi nirlaba. Pendiri Zcash, Zooko Wilcox, secara terbuka membela para anggota dewan yang disebut dalam perselisihan tersebut. Ia mengatakan bahwa dirinya telah bekerja bersama mereka selama bertahun-tahun dan menganggap mereka orang-orang berintegritas tinggi, sembari menegaskan bahwa ia tidak memihak dalam perselisihan itu sendiri.
 
-Bootstrap adalah organisasi nirlaba yang dibentuk pada tahun 2020 untuk mengelola Electric Coin Company, yang telah menjadi anak perusahaan miliknya sepenuhnya. Ketidaksepakatan antara tim perusahaan dan dewan ini menumpuk seiring berjalannya waktu dan menyentuh beberapa isu, termasuk arah organisasi, bagaimana pengembangan harus didanai, dan masa depan dompet Zashi, yang ingin dipindahkan oleh tim ke dalam perusahaan swasta untuk mengumpulkan modal eksternal. Swihart menggambarkan pengunduran diri tersebut sebagai pemecatan konstruktif, sebuah istilah hukum yang berarti kondisi diubah sedemikian rupa sehingga pengunduran diri secara efektif terpaksa dilakukan, dan mengatakan bahwa mayoritas dewan telah tidak lagi sejalan dengan misi Zcash.
+Ada dua hal yang tidak diperdebatkan. Tidak ada pihak yang menuduh adanya tindakan kriminal, sehingga ini merupakan perselisihan perusahaan dan tata kelola, bukan perkara hukum. Jaringan Zcash sendiri juga tidak terdampak; jaringan tetap bersifat sumber terbuka, tanpa izin, aman, dan beroperasi sepenuhnya selama periode tersebut. Hal ini ditegaskan kepada pengguna oleh Swihart dan Wilcox.
 
-Sisi lain dari akun tersebut sangat penting demi keadilan. Bootstrap membingkai konflik ini sebagai masalah tata kelola dan kepatuhan hukum nirlaba. Pendiri Zcash, Zooko Wilcox, secara terbuka membela anggota dewan yang disebutkan dalam perselisihan tersebut, dengan mengatakan bahwa ia telah bekerja bersama mereka selama bertahun-tahun dan menganggap mereka sebagai orang dengan integritas tinggi, sembari memperjelas bahwa ia tidak memihak pada ketidaksepakatan itu sendiri.
+Yang terjadi selanjutnya adalah penataan ulang, bukan keruntuhan. Mantan tim perusahaan kemudian membentuk ZODL pada akhir 2026, sementara tiga mantan anggota dewan Bootstrap membentuk Sovright secara terpisah. Pengembangan beralih ke struktur yang lebih tersebar di antara beberapa tim independen.
 
-Dua hal tidak menjadi sengketa. Tidak ada pihak yang menuduh adanya perilaku kriminal, sehingga ini merupakan perselisihan korporasi dan tata kelola alih-alih sebuah kasus hukum. Dan jaringan Zcash itu sendiri tidak terdampak, ia tetap bersifat open source, permissionless, aman, dan sepenuhnya beroperasi selama proses berlangsung, sebuah poin yang ditekankan baik oleh Swihart maupun Wilcox kepada para pengguna.
+Pernyataan yang dijelaskan di sini disampaikan secara terbuka di X pada 7 Januari 2026 oleh Josh Swihart (@jswihart) dan Zooko Wilcox (@zooko). Unggahan asli mereka dapat dibaca selengkapnya di sana.
 
-Apa yang terjadi selanjutnya adalah reorganisasi, bukan keruntuhan. Tim perusahaan sebelumnya kemudian membentuk ZODL di akhir tahun 2026, dan secara terpisah tiga mantan anggota dewan Bootstrap membentuk Sovright. Pengembangan menetap ke dalam bentuk yang lebih terdistribusi di beberapa tim independen.
+## Siapa yang membangun Zcash sekarang
 
-Pernyataan yang dijelaskan di sini telah disampaikan secara publik di X pada 7 Januari 2026, oleh Josh Swihart (@jswihart) dan Zooko Wilcox (@zooko), di mana postingan aslinya dapat dibaca secara lengkap.
+Saat ini, pekerjaan tersebar di antara organisasi-organisasi independen yang masing-masing bertanggung jawab atas bagian tertentu.
 
-<br/>
+### Dua organisasi yang terbentuk dari perpecahan pada 2026
 
-## Siapa yang membangun Zcash saat ini
+<div className="hidden md:block">
 
-Pekerjaan hari ini tersebar di berbagai organisasi independen, yang masing-masing memiliki bagian yang jelas.
+| Organisasi | Pekerjaan | Baca selengkapnya |
+| --- | --- | --- |
+| **ZODL** | Lab Pengembangan Terbuka Zcash, dibentuk oleh mantan tim Electric Coin Company dan dipimpin oleh Josh Swihart. Organisasi ini menghimpun dana lebih dari dua puluh lima juta dolar dari investor eksternal dan mengerjakan pengembangan protokol inti, termasuk sistem pembuktian Halo 2 yang mendukung transaksi terlindungi terbaru Zcash, serta dompet ZODL, dompet seluler yang secara default menggunakan alamat terlindungi dan sebelumnya bernama Zashi. | [ZODL](/zcash-organizations/zodl) |
+| **Sovright** | Organisasi nirlaba yang dibentuk oleh tiga mantan anggota dewan Bootstrap. Organisasi ini berfokus pada alat dan dukungan bagi ekosistem, serta membangun Argos, alat untuk membantu pengguna awal memulihkan dana yang tertahan di dompet lama yang tidak lagi dipelihara. | [Sovright](/zcash-organizations/sovright) |
 
-### Dua organisasi dari pemisahan tahun 2026
+</div>
 
-1. ZODL, Zcash Open Development Lab, dibentuk oleh tim Electric Coin Company sebelumnya dan dipimpin oleh Josh Swihart. Mereka mengumpulkan lebih dari dua puluh lima juta dolar dari investor luar dan bekerja pada pengembangan protokol inti, termasuk sistem pembuktian Halo 2 yang mendukung transaksi terlindungi terbaru dari Zcash, serta pada dompet ZODL, sebuah dompet seluler yang secara default bersifat terlindungi yang sebelumnya disebut Zashi. Lihat [ZODL](https://zechub.wiki/zcash-organizations/zodl).
-2. Sovright adalah organisasi nirlaba yang dibentuk oleh tiga mantan anggota dewan Bootstrap. Organisasi ini berfokus pada tools dan dukungan untuk ekosistem, serta membangun Argos, sebuah alat untuk membantu pengguna awal memulihkan dana yang tertahan di dompet lama yang tidak lagi dikelola. Lihat [Sovright](https://zechub.wiki/zcash-organizations/sovright).
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**ZODL**
+
+Lab Pengembangan Terbuka Zcash, dibentuk oleh mantan tim Electric Coin Company dan dipimpin oleh Josh Swihart. Organisasi ini menghimpun dana lebih dari dua puluh lima juta dolar dari investor eksternal dan mengerjakan pengembangan protokol inti, termasuk sistem pembuktian Halo 2 yang mendukung transaksi terlindungi terbaru Zcash, serta dompet ZODL, dompet seluler yang secara default menggunakan alamat terlindungi dan sebelumnya bernama Zashi.
+
+[ZODL](/zcash-organizations/zodl)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Sovright**
+
+Organisasi nirlaba yang dibentuk oleh tiga mantan anggota dewan Bootstrap. Organisasi ini berfokus pada alat dan dukungan bagi ekosistem, serta membangun Argos, alat untuk membantu pengguna awal memulihkan dana yang tertahan di dompet lama yang tidak lagi dipelihara.
+
+[Sovright](/zcash-organizations/sovright)
+
+</div>
+
+</div>
 
 ### Pengelolaan protokol, riset, dan perangkat lunak node
 
-3. Zcash Foundation mengelola Zebra, node Rust yang akan menjadi node utama jaringan seiring dengan pensiunnya client zcashd yang lama. Organisasi ini juga mengelola GitHub Zcash, situs web z.cash, dan akun Zcash utama di X, serta bermitra dengan ZecHub untuk membantu mengelola beberapa aset tersebut. Lihat [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation).
-4. Shielded Labs adalah organisasi nirlaba independen yang didanai melalui donasi dan berbasis di Swiss. Organisasi ini berfokus pada penelitian dan keberlanjutan jangka panjang, termasuk mekanisme keberlanjutan jaringan yang mendanai pengembangan di masa depan dan pekerjaan Crosslink dalam menambahkan proof of stake finality ke Zcash, serta mendanai audit keamanan yang menemukan kerentanan pool Orchard pada tahun 2026. Lihat [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs).
-5. Electric Coin Company tetap menjadi bagian dari sejarah sebagai organisasi yang menciptakan dan meluncurkan Zcash pada tahun 2016. Lihat [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company).
+<div className="hidden md:block">
 
-### Skalabilitas dan kriptografi
+| Organisasi | Pekerjaan | Baca selengkapnya |
+| --- | --- | --- |
+| **Zcash Foundation** | Memelihara Zebra, node Rust yang akan menjadi node utama jaringan ketika klien zcashd yang lebih lama dihentikan. Organisasi ini juga mengelola organisasi Zcash GitHub, situs web z.cash, dan akun Zcash utama di X, serta bermitra dengan ZecHub untuk membantu mengelola beberapa aset tersebut. | [Zcash Foundation](/zcash-organizations/zcash-foundation) |
+| **Shielded Labs** | Organisasi nirlaba independen yang berbasis di Swiss dan didanai oleh donasi. Organisasi ini berfokus pada riset dan keberlanjutan jangka panjang, termasuk mekanisme keberlanjutan jaringan yang mendanai pengembangan pada masa mendatang serta upaya Crosslink untuk menambahkan finalitas proof of stake ke Zcash. Organisasi ini juga mendanai audit keamanan yang menemukan kerentanan pool Orchard pada 2026. | [Shielded Labs](/zcash-organizations/shielded-labs) |
+| **Electric Coin Company** | Tetap menjadi bagian dari sejarah sebagai organisasi yang membuat dan meluncurkan Zcash pada 2016. | [Electric Coin Company](/zcash-organizations/electric-coin-company) |
 
-6. Proyek Tachyon adalah upaya penskalaan yang dipimpin oleh kriptografer Sean Bowe. Proyek ini mengusulkan cara baru bagi dompet untuk sinkronisasi dengan blockchain, yang disebut oblivious synchronization, yang memperkecil transaksi dan, sebagai efek sampingnya, membawa Zcash menuju privasi post-quantum. Pekerjaannya didokumentasikan di [tachyon.z.cash](https://tachyon.z.cash/).
-7. Valar Group adalah laboratorium riset dan rekayasa kriptografi yang mengerjakan protokol Zcash untuk uang digital privat, post-quantum dalam skala besar. Mereka berkolaborasi erat dengan Proyek Tachyon dalam pekerjaan penskalaan dan quantum. Informasi lebih lanjut mengenai pekerjaannya ada di [valargroup.dev](https://valargroup.dev/).
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Zcash Foundation**
+
+Memelihara Zebra, node Rust yang akan menjadi node utama jaringan ketika klien zcashd yang lebih lama dihentikan. Organisasi ini juga mengelola organisasi Zcash GitHub, situs web z.cash, dan akun Zcash utama di X, serta bermitra dengan ZecHub untuk membantu mengelola beberapa aset tersebut.
+
+[Zcash Foundation](/zcash-organizations/zcash-foundation)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Shielded Labs**
+
+Organisasi nirlaba independen yang berbasis di Swiss dan didanai oleh donasi. Organisasi ini berfokus pada riset dan keberlanjutan jangka panjang, termasuk mekanisme keberlanjutan jaringan yang mendanai pengembangan pada masa mendatang serta upaya Crosslink untuk menambahkan finalitas proof of stake ke Zcash. Organisasi ini juga mendanai audit keamanan yang menemukan kerentanan pool Orchard pada 2026.
+
+[Shielded Labs](/zcash-organizations/shielded-labs)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Electric Coin Company**
+
+Tetap menjadi bagian dari sejarah sebagai organisasi yang membuat dan meluncurkan Zcash pada 2016.
+
+[Electric Coin Company](/zcash-organizations/electric-coin-company)
+
+</div>
+
+</div>
+
+### Penskalaan dan kriptografi
+
+<div className="hidden md:block">
+
+| Organisasi | Pekerjaan | Baca selengkapnya |
+| --- | --- | --- |
+| **Proyek Tachyon** | Upaya penskalaan yang dipimpin oleh kriptografer Sean Bowe. Proyek ini mengusulkan cara baru bagi dompet untuk melakukan sinkronisasi dengan blockchain, yang disebut sinkronisasi oblivious. Cara ini memperkecil transaksi dan, sebagai efek sampingnya, membawa Zcash menuju privasi pascakuantum. | [tachyon.z.cash](https://tachyon.z.cash/) |
+| **Valar Group** | Lab riset dan rekayasa kriptografi yang mengerjakan protokol Zcash untuk uang digital privat pascakuantum dalam skala besar. Lab ini bekerja sama erat dengan Proyek Tachyon dalam upaya penskalaan dan kuantum. | [valargroup.dev](https://valargroup.dev/) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Proyek Tachyon**
+
+Upaya penskalaan yang dipimpin oleh kriptografer Sean Bowe. Proyek ini mengusulkan cara baru bagi dompet untuk melakukan sinkronisasi dengan blockchain, yang disebut sinkronisasi oblivious. Cara ini memperkecil transaksi dan, sebagai efek sampingnya, membawa Zcash menuju privasi pascakuantum.
+
+[tachyon.z.cash](https://tachyon.z.cash/)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Valar Group**
+
+Lab riset dan rekayasa kriptografi yang mengerjakan protokol Zcash untuk uang digital privat pascakuantum dalam skala besar. Lab ini bekerja sama erat dengan Proyek Tachyon dalam upaya penskalaan dan kuantum.
+
+[valargroup.dev](https://valargroup.dev/)
+
+</div>
+
+</div>
 
 ### Organisasi regional dan komunitas
 
-8. Obscura Labs adalah organisasi independen yang terdaftar di Nigeria, berfokus pada Afrika dan pasar berkembang, serta membangun infrastruktur dan jalur adopsi. Lihat [Obscura Labs](https://zechub.wiki/zcash-organizations/obscura-labs).
+<div className="hidden md:block">
 
-### Edukasi
+| Organisasi | Pekerjaan | Baca selengkapnya |
+| --- | --- | --- |
+| **Obscura Labs** | Organisasi independen yang terdaftar di Nigeria, berfokus pada Afrika dan pasar berkembang, serta membangun infrastruktur dan jalur adopsi. | [Obscura Labs](/zcash-organizations/obscura-labs) |
 
-9. ZecHub adalah hub edukasi terdesentralisasi untuk Zcash. Anggota komunitas bekerja sama untuk membuat, memvalidasi, dan mempromosikan konten yang membantu orang memahami ekosistem dan mempelajari cara berpartisipasi, melalui tutorial, dokumentasi wiki, podcast, dan buletin mingguan. Wiki yang sedang kamu baca sekarang adalah bagian dari ZecHub, dan Zcash Foundation bermitra dengannya untuk membantu mengelola beberapa sumber daya komunitas.
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Obscura Labs**
+
+Organisasi independen yang terdaftar di Nigeria, berfokus pada Afrika dan pasar berkembang, serta membangun infrastruktur dan jalur adopsi.
+
+[Obscura Labs](/zcash-organizations/obscura-labs)
+
+</div>
+
+</div>
+
+### Pendidikan
+
+<div className="hidden md:block">
+
+| Organisasi | Pekerjaan | Baca selengkapnya |
+| --- | --- | --- |
+| **ZecHub** | Pusat pendidikan terdesentralisasi untuk Zcash. Anggota komunitas bekerja sama untuk membuat, memvalidasi, dan mempromosikan konten yang membantu orang memahami ekosistem dan mempelajari cara berpartisipasi melalui tutorial, dokumentasi wiki, podcast, dan newsletter mingguan. Wiki yang sedang kamu baca ini merupakan bagian dari ZecHub, dan Zcash Foundation bermitra dengannya untuk membantu mengelola sejumlah sumber daya komunitas. | [Apa itu ZecHub](/start-here/what-is-zechub) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**ZecHub**
+
+Pusat pendidikan terdesentralisasi untuk Zcash. Anggota komunitas bekerja sama untuk membuat, memvalidasi, dan mempromosikan konten yang membantu orang memahami ekosistem dan mempelajari cara berpartisipasi melalui tutorial, dokumentasi wiki, podcast, dan newsletter mingguan. Wiki yang sedang kamu baca ini merupakan bagian dari ZecHub, dan Zcash Foundation bermitra dengannya untuk membantu mengelola sejumlah sumber daya komunitas.
+
+[Apa itu ZecHub](/start-here/what-is-zechub)
+
+</div>
+
+</div>
 
 ### Pendanaan
 
-10. Zcash Community Grants mendanai kontributor independen dan proyek komunitas dari sebagian imbalan blok, menyebarkan pekerjaan ke banyak tim di luar organisasi inti. Lihat [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants).
-11. Financial Privacy Foundation mendukung ekosistem Zcash dan proyek komunitas. Lihat [Financial Privacy Foundation](https://zechub.wiki/zcash-organizations/financial-privacy-foundation).
+<div className="hidden md:block">
 
-Semua organisasi ini mengelola repositori open source, sehingga karya mereka dapat dibaca, diperiksa, dan dikembangkan lebih lanjut oleh siapa saja. Dan organisasi-organisasi tersebut bukanlah keseluruhan ceritanya. Banyak kontribusi signifikan datang dari individu dan dari perusahaan kontrak yang didanai melalui hibah, bukan hanya dari organisasi inti saja. Di samping mereka, terdapat tim dompet, komunitas regional, developer independen, dan investor yang memegang serta mendukung ZEC tanpa membangun protokolnya. Daftar di atas adalah tulang punggungnya, bukan gambaran lengkapnya.
+| Organisasi | Pekerjaan | Baca selengkapnya |
+| --- | --- | --- |
+| **Zcash Community Grants** | Mendanai kontributor independen dan proyek komunitas dari sebagian imbalan blok, sehingga pekerjaan tersebar di banyak tim di luar organisasi inti. | [Zcash Community Grants](/zcash-organizations/zcash-community-grants) |
+| **Yayasan Privasi Finansial** | Mendukung ekosistem Zcash dan proyek komunitas. | [Yayasan Privasi Finansial](/zcash-organizations/financial-privacy-foundation) |
 
-<br/>
+</div>
 
-## Di mana harus memulai sebagai pendatang baru
+<div className="md:hidden my-4 space-y-3">
 
-Organisasi mana yang penting bagimu bergantung pada apa yang ingin kamu lakukan.
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-1. Untuk menggunakan Zcash, kamu membutuhkan dompet, jadi ZODL dan dompetnya adalah titik awal yang tepat.
-2. Untuk menjalankan node atau memahami perangkat lunak jaringan, lihatlah Zcash Foundation dan node Zebra miliknya.
-3. Untuk mendanai sebuah proyek atau berkontribusi dalam pekerjaan berbayar, lihatlah Zcash Community Grants.
-4. Untuk mengikuti riset dan masa depan protokol, ikutilah Shielded Labs, Project Tachyon, dan Valar Group.
+**Zcash Community Grants**
 
-<br/>
+Mendanai kontributor independen dan proyek komunitas dari sebagian imbalan blok, sehingga pekerjaan tersebar di banyak tim di luar organisasi inti.
+
+[Zcash Community Grants](/zcash-organizations/zcash-community-grants)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Yayasan Privasi Finansial**
+
+Mendukung ekosistem Zcash dan proyek komunitas.
+
+[Yayasan Privasi Finansial](/zcash-organizations/financial-privacy-foundation)
+
+</div>
+
+</div>
+
+Semua organisasi ini memelihara repositori sumber terbuka, sehingga siapa pun dapat membaca, memeriksa, dan mengembangkan pekerjaan mereka. Namun, organisasi-organisasi ini bukanlah keseluruhan cerita. Banyak kontribusi penting berasal dari individu dan perusahaan kontrak yang didanai melalui hibah, bukan hanya dari organisasi inti. Selain mereka, ada tim dompet, komunitas regional, developer independen, dan investor yang memiliki serta mendukung ZEC tanpa membangun protokolnya. Daftar di atas adalah tulang punggungnya, bukan gambaran lengkap.
+
+## Harus mulai dari mana sebagai pendatang baru
+
+Organisasi yang relevan bagimu bergantung pada hal yang ingin kamu lakukan.
+
+<div className="hidden md:block">
+
+| Jika kamu ingin… | Lihat |
+| --- | --- |
+| Menggunakan Zcash dan mencari dompet | ZODL dan dompetnya adalah titik awal yang tepat |
+| Menjalankan node atau memahami perangkat lunak jaringan | Zcash Foundation dan node Zebra miliknya |
+| Mendanai proyek atau berkontribusi dengan bayaran | Zcash Community Grants |
+| Mengikuti riset dan masa depan protokol | Shielded Labs, Proyek Tachyon, dan Valar Group |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Untuk menggunakan Zcash dan mencari dompet**
+
+ZODL dan dompetnya adalah titik awal yang tepat.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Untuk menjalankan node atau memahami perangkat lunak jaringan**
+
+Zcash Foundation dan node Zebra miliknya.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Untuk mendanai proyek atau berkontribusi dengan bayaran**
+
+Zcash Community Grants.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Untuk mengikuti riset dan masa depan protokol**
+
+Shielded Labs, Proyek Tachyon, dan Valar Group.
+
+</div>
+
+</div>
 
 ## Terus belajar
 
-Wiki ini ada untuk membantumu mendalami lebih jauh, jadi langkah terbaik selanjutnya adalah terus membacanya. Beberapa topik lanjutan yang bagus untuk pendatang baru:
+Wiki ini dibuat untuk membantumu mempelajari lebih dalam, jadi langkah terbaik selanjutnya adalah terus membacanya. Berikut beberapa topik lanjutan yang cocok bagi pendatang baru:
 
-- [Apa itu ZEC dan Zcash](https://zechub.wiki/start-here/what-is-zec-and-zcash) untuk dasar-dasar jaringan dan koin ini
-- [Panduan Pengguna Baru](https://zechub.wiki/start-here/new-user-guide) untuk panduan pertama saat menggunakan Zcash
-- [Pool Terlindungi](https://zechub.wiki/using-zcash/shielded-pools) tentang bagaimana Zcash menjaga privasi transaksi
-- [Turnstile](https://zechub.wiki/zcash-tech/the-turnstile) tentang bagaimana pasokan koin tetap dapat diverifikasi
-- [Ironwood](https://zechub.wiki/zcash-tech/ironwood) untuk pool terlindungi yang menjadi tujuan migrasi jaringan
-- [Peningkatan Jaringan](https://zechub.wiki/start-here/network-upgrades) tentang bagaimana Zcash berubah seiring waktu
-- [zk-SNARKs](https://zechub.wiki/zcash-tech/zk-snarks) untuk kriptografi di balik privasi
+- [Apa itu ZEC dan Zcash](/start-here/what-is-zec-and-zcash) untuk mempelajari dasar-dasar jaringan dan koinnya
+- [Panduan Pengguna Baru](/start-here/new-user-guide) untuk panduan awal menggunakan Zcash
+- [Pool Terlindungi](/using-zcash/shielded-pools) untuk memahami cara Zcash menjaga privasi transaksi
+- [Turnstile](/zcash-tech/the-turnstile) untuk memahami cara pasokan koin tetap dapat diverifikasi
+- [Ironwood](/zcash-tech/ironwood) untuk mempelajari pool terlindungi yang menjadi tujuan migrasi jaringan
+- [Peningkatan Jaringan](/start-here/network-upgrades) untuk memahami perubahan Zcash dari waktu ke waktu
+- [zk-SNARKs](/zcash-tech/zk-snarks) untuk mempelajari kriptografi di balik privasi
 
-Setiap halaman memiliki tautan ke informasi lebih lanjut, sehingga kamu dapat mengikuti alur pembahasannya sejauh yang kamu inginkan.
-
-<br/>
+Setiap halaman memiliki tautan ke bacaan lainnya, jadi kamu bisa mengikuti topiknya sedalam yang kamu mau.
 
 ## Kesalahpahaman umum
 
-- Zcash tidak dimiliki atau dikendalikan oleh satu perusahaan tunggal, tidak ada satu organisasi pun yang dapat mengubah atau menghentikan jaringan secara mandiri
-- Perselisihan tahun 2026 tidak memengaruhi jaringan, dana, atau privasi, itu adalah ketidaksepakatan organisasional, dan protokol tetap berjalan normal selama masa tersebut
-- Tim yang meninggalkan Electric Coin Company tidak mengakhiri Zcash, pekerjaan tersebut berpindah ke organisasi independen baru
-- Memiliki banyak organisasi adalah sebuah kekuatan, bukan kelemahan, hal ini menghilangkan single point of failure dan menjaga proyek tetap tangguh
-- Memegang atau mempromosikan ZEC tidak sama dengan membangun Zcash, investor dan evangelist adalah bagian dari komunitas tetapi berbeda dari tim yang mengembangkan protokol
-
-<br/>
-
-## Halaman terkait
-
-- [ZODL](https://zechub.wiki/zcash-organizations/zodl) - lab pengembangan yang dibentuk oleh tim Electric Coin Company sebelumnya
-- [Sovright](https://zechub.wiki/zcash-organizations/sovright) - organisasi nirlaba yang dibentuk oleh mantan anggota dewan Bootstrap
-- [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation) - pengelola protokol dan Zebra node
-- [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs) - riset dan keberlanjutan protokol
-- [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company) - perusahaan yang meluncurkan Zcash pada tahun 2016
-- [Obscura Labs](https://zechub.wiki/zcash-organizations/obscura-labs) - infrastruktur dan adopsi di seluruh Afrika dan pasar berkembang
-- [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants) - pendanaan untuk kontributor independen
+- Zcash tidak dimiliki atau dikendalikan oleh satu perusahaan pun; tidak ada satu organisasi yang dapat mengubah atau menghentikan jaringan sendirian
+- Perselisihan pada 2026 tidak memengaruhi jaringan, dana, atau privasi; itu adalah perselisihan organisasi, dan protokol tetap berjalan normal selama periode tersebut
+- Kepergian tim dari Electric Coin Company tidak mengakhiri Zcash; pekerjaan berlanjut di organisasi independen yang baru
+- Keberadaan banyak organisasi adalah kekuatan, bukan kelemahan; hal ini menghilangkan titik kegagalan tunggal dan menjaga ketahanan proyek
+- Memiliki atau mempromosikan ZEC tidak sama dengan membangun Zcash; investor dan pendukungnya adalah bagian dari komunitas, tetapi berbeda dari tim yang mengembangkan protokol

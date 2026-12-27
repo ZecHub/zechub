@@ -1,32 +1,15 @@
-# Protokol Atestasi ZAP1
+# ZAP1 Protokol Attestasi
 
-ZAP1 adalah protokol atestasi sumber terbuka untuk Zcash. Protokol ini menulis peristiwa siklus hidup terstruktur ke dalam pohon Merkle BLAKE2b dan menambatkan root pohon tersebut secara on-chain melalui memo terlindungi Orchard. Proof dapat diverifikasi secara publik. Data peristiwa tetap terjaga privasinya.
+ZAP1 memungkinkan aplikasi membuktikan bahwa sesuatu telah terjadi, seperti deployment, pembayaran, atau transfer, tanpa memublikasikan detailnya. Peristiwa di-hash ke dalam pohon Merkle, dan hanya root pohon yang ditulis ke Zcash, di dalam memo terlindungi. Siapa pun yang memegang proof dapat memeriksanya terhadap chain. Data peristiwa tetap privat.
+
+> **Status:** ZAP1 adalah proyek open-source pihak ketiga, bukan standar Zcash yang telah diterima. Draf ZIP-nya, [PR #1243](https://github.com/zcash/zips/pull/1243), masih terbuka untuk ditinjau pada November 2026.
 
 ## Cara kerjanya
 
-Operator mendaftarkan jenis event (deployment, pembayaran, transfer, dll.) dan mengirimkannya ke instansi ZAP1. Setiap event menghasilkan leaf hash menggunakan BLAKE2b-256 yang terpisah secara domain. Leaf terakumulasi dalam sebuah Merkle tree. Ketika ambang batas tercapai, root tree tersebut dikodekan sebagai memo ZAP1:09 dan ditambatkan ke Zcash dalam sebuah transaksi terlindungi.
-
-Siapa pun yang memiliki leaf hash dapat memverifikasi jalur lengkap dari leaf ke root hingga anchor on-chain, tanpa perlu mempercayai operator.
-
-## Properti utama
-
-- **Agnostik terhadap aplikasi**: setiap operator Zcash dapat menentukan jenis event dan string personalisasi mereka sendiri
-- **Menjaga privasi**: payload event di-hash sebelum dilakukan anchoring. Hanya hash yang masuk ke on-chain.
-- **Dapat diverifikasi secara independen**: verifikasi hanya memerlukan bundle proof dan akses ke chain. Tidak memerlukan kepercayaan pada operator.
-- **Kompatibel dengan ZIP 302**: ZAP1 sedang menuju ke arah ZIP 302 partType untuk payload atestasi
-
-## Apa yang tersedia
-
-- Implementasi referensi (Rust, lisensi MIT)
-- SDK Verifikasi di crates.io (Rust + 83KB WASM)
-- SDK JavaScript di npm
-- Decoder memo universal (mengidentifikasi ZAP1, ZIP 302 TVLV, teks, biner, dan memo kosong)
-- Kit kepatuhan dengan 29 pemeriksaan API dan 14 pemeriksaan protokol
-- Desain penandatanganan ambang batas 2-dari-3 FROST untuk penyiaran anchor multi-pihak
-- Draft PR #1243 ZIP sedang dalam peninjauan
-- 4 anchor mainnet dengan 14 leaves per Maret 2026
-
-## Arsitektur
+1. **Daftarkan jenis peristiwa.** Operator menentukan peristiwa yang ingin dipantau (deployment, pembayaran, transfer) dan mengirimkannya ke instans ZAP1 miliknya sendiri.
+2. **Hash setiap peristiwa.** Setiap peristiwa menjadi daun, yang di-hash dengan BLAKE2b-256 yang dipisahkan domainnya, lalu daun ditambahkan ke pohon Merkle.
+3. **Tambatkan root.** Saat ambang batas tercapai, root dikodekan sebagai memo `ZAP1:09` dan dikirim dalam transaksi Orchard terlindungi.
+4. **Verifikasi.** Siapa pun yang memiliki hash daun dapat menelusuri jalur dari daun ke root hingga tambatan on-chain, tanpa memercayai operator.
 
 ```
 Your app  -->  ZAP1 API  -->  Merkle tree  -->  Zcash anchor
@@ -35,14 +18,33 @@ Your app  -->  ZAP1 API  -->  Merkle tree  -->  Zcash anchor
           (DEPLOYMENT, etc)                    (ZAP1:09:{root})
 ```
 
-Setiap operator menjalankan instansi ZAP1 mereka sendiri dengan kunci, pohon Merkle, dan anchor milik mereka sendiri. Tidak ada status bersama antar operator.
+Setiap operator menjalankan instansnya sendiri, dengan kunci, pohon, dan tambatannya sendiri. Tidak ada yang dibagikan antaroperator.
 
-## Tempat untuk mempelajari lebih lanjut
+## Properti utama
 
-- Sumber: [github.com/Frontier-Compute/zap1](https://github.com/Frontier-Compute/zap1)
-- SDK Verifikasi: [crates.io/crates/zap1-verify](https://crates.io/crates/zap1-verify)
-- Decoder memo: [crates.io/crates/zcash-memo-decode](https://crates.io/crates/zcash-memo-decode)
-- Spesifikasi protokol: [ONCHAIN_PROTOCOL.md](https://github.com/Frontier-Compute/zap1/blob/main/ONCHAIN_PROTOCOL.md)
-- ZIP draf: [PR #1243](https://github.com/zcash/zips/pull/1243)
-- API Live: [pay.frontiercompute.io/protocol/info](https://pay.frontiercompute.io/protocol/info)
-- Panduan operator: [OPERATOR_GUIDE.md](https://github.com/Frontier-Compute/zap1/blob/main/OPERATOR_GUIDE.md)
+- **Agnostik terhadap aplikasi:** operator Zcash mana pun dapat menentukan jenis peristiwa dan string personalisasinya sendiri.
+- **Menjaga privasi:** payload peristiwa di-hash terlebih dahulu, sehingga hanya hash yang mencapai chain.
+- **Dapat diverifikasi secara independen:** untuk memeriksa proof, Anda hanya memerlukan bundel proof dan akses ke chain, tanpa memerlukan apa pun dari operator.
+- **Mengarah ke ZIP 302:** memo `ZAP1:09` saat ini adalah format transisi. Tujuan yang dinyatakan adalah mendaftarkan attestasi sebagai jenis payload [ZIP 302](https://zips.z.cash/zip-0302) setelah ZIP tersebut difinalisasi.
+
+## Yang tersedia
+
+| Komponen | Detail |
+|---|---|
+| Implementasi referensi | Rust, berlisensi MIT |
+| SDK verifikasi | Crate Rust di crates.io, dengan build WASM |
+| SDK JavaScript | Dipublikasikan di npm |
+| Dekoder memo | Mengidentifikasi memo ZAP1, ZIP 302 TVLV, teks, biner, dan kosong |
+| Kit kesesuaian | 29 pemeriksaan API dan 14 pemeriksaan protokol |
+| Penambatan multipihak | Desain penandatanganan ambang batas 2-dari-3 FROST untuk menyiarkan tambatan |
+
+Per Maret 2026, proyek ini mencatat 4 tambatan mainnet yang mencakup 14 daun. Angka-angka ini berasal dari tanggal tersebut. Periksa repositori proyek untuk angka terbaru.
+
+## Sumber daya
+
+- [Kode sumber](https://github.com/Frontier-Compute/zap1)
+- [Spesifikasi protokol](https://github.com/Frontier-Compute/zap1/blob/main/ONCHAIN_PROTOCOL.md)
+- [Panduan operator](https://github.com/Frontier-Compute/zap1/blob/main/OPERATOR_GUIDE.md)
+- [SDK verifikasi (`zap1-verify`)](https://crates.io/crates/zap1-verify)
+- [Dekoder memo (`zcash-memo-decode`)](https://crates.io/crates/zcash-memo-decode)
+- [ZIP draf, PR #1243](https://github.com/zcash/zips/pull/1243)

@@ -120,11 +120,9 @@ Jifunze Zaidi katika: <br /> 1. [THORChain Dira](https://thorchain.org/vision) <
 
 ## Itifaki ya Templar
 
-Itifaki ya [Templar](https://www.templarfi.org/) ni itifaki ya DeFi inayolenga kutengeneza suluhisho za kifedha zinazohifadhi faragha.
+[Templar Itifaki](https://app.templarfi.org/) ni itifaki ya ukopeshaji yenye dhamana ya ziada [overcollateralized] kwenye NEAR. Kila soko ni mkataba mahiri [smart contract] uliotengwa na usiobadilika unaounganisha rasilimali moja ya dhamana [collateral asset] na rasilimali moja ya kukopa [borrow asset]. Dhamana inayoshikiliwa kwenye minyororo mingine hufika NEAR kupitia [NEAR Intents](https://docs.near.org/chain-abstraction/intents/overview).
 
-Kwa kuunganisha dhana za DeFi na teknolojia ya faragha ya blockchain, Itifaki ya Templar inalenga kuunda programu za kifedha ambazo zinabaki wazi huku zikilinda data nyeti ya watumiaji.
-
-Kwa mfumo ikolojia wa Zcash, mbinu hii inaendana na dira ya kuendeleza fedha zinazohifadhi faragha kwa msingi wa teknolojia ya maarifa sifuri [zero-knowledge]. Muunganisho wa teknolojia ya faragha na DeFi huwezesha uundaji wa huduma za kifedha zilizo salama zaidi, za faragha zaidi, na zinazowalenga watumiaji.
+Kwa mfumo ikolojia wa Zcash, Templar inaorodhesha soko linalokubali ZEC (kupitia NEAR Intents) kama dhamana [collateral] ili kukopa USDC kwenye Stellar. Hii inawawezesha wamiliki wa ZEC kukopa kwa kutumia nafasi yao kama dhamana bila kuiuza. Angalia viwango vya sasa vya dhamana na vyanzo vya oracle katika vigezo vya hatari vya [Templar](https://docs.templarfi.org/guide/risk-parameters.html) kabla ya kuitumia, na kumbuka kwamba nafasi za ukopeshaji zinaweza kufilisiwa ikiwa thamani ya dhamana itashuka.
 
 Jifunze Zaidi katika : [Templar Protocol Jifunze](https://docs.templarfi.org/guide/)
 

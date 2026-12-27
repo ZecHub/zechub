@@ -4,22 +4,27 @@
 
 # Zcash Media
 
-"Nosso papel neste esforço colaborativo é educar, inspirar e entusiasmar os Zcashers atuais e futuros, construindo uma base de apoiadores que rivalize com os maiores projetos e vá além."
+Zcash Media é um canal independente de vídeos educativos sobre Zcash. Publica vídeos em estilo documentário e vídeos explicativos que apresentam Zcash, sua história e sua tecnologia a iniciantes, céticos e pessoas que já usam o protocolo.
 
+## Sobre o canal
 
-## Contexto
+- **Quem o produz.** Zcash Media foi criado pela 37 Laines, uma equipe de produção cinematográfica, e é independente dos canais de Zcash Foundation e Electric Coin Company.
+- **Como foi financiado.** As primeiras produções foram pagas por [Subsídios da Comunidade Zcash](/zcash-organizations/zcash-community-grants): dois subsídios que totalizaram US$420,000, aprovados em abril de 2022.
+- **Onde assistir.** Em YouTube e em Odysee, para os primeiros lançamentos.
 
-Produzidos por [37 LAINES](https://www.37laines.com/) para o bem público, os vídeos educativos da Zcash Media tratam de Zcash e cripto. A iniciativa é financiada pelo programa [Zcash Community Grants](https://x.com/ZcashCommGrants) e se tornou um participante importante no ecossistema Zcash.
+## O que aborda
 
-## Vídeos
+- A história do dinheiro, as origens das criptomoedas e a importância do dinheiro digital privado.
+- A cerimônia de configuração confiável de 2016 e Powers of Tau.
+- Halo e a atualização de rede NU5. Para ver os detalhes técnicos, consulte [NU5](/zcash-tech/nu5) e [Halo](/zcash-tech/halo).
+- Entrevistas com figuras do mundo das criptomoedas.
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=e8-nsKxIHdk9YGY2&amp;list=PLCBF_Zq-SbAL19zav5LPfNzXNPNP9IOeb"
-    title="Zcash Media Playlist"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+## Assista
+
+<iframe src="https://www.youtube.com/embed/videoseries?list=PLCBF_Zq-SbAL19zav5LPfNzXNPNP9IOeb" title="playlist do Zcash Media"></iframe>
+
+## Fontes
+
+- [Canal do YouTube da Zcash Media](https://forum.zcashcommunity.com/t/zcash-media-youtube-channel/40984): a proposta no Fórum da Comunidade Zcash
+- [Zcash Community Grants aprova subsídios para conteúdo educativo sobre Zcash](https://rss.globenewswire.com/news-release/2022/04/25/2428313/0/en/Zcash-Community-Grants-Committee-Approves-Two-Grants-Totalling-420-000-for-the-Production-and-Distribution-of-Educational-Zcash-Content.html)
+- [Subsídios da Comunidade Zcash](/zcash-organizations/zcash-community-grants)

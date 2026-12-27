@@ -9,7 +9,7 @@
 > **Pubblico:** principianti. Diamo per scontata solo l'aritmetica ordinaria di scuola (addizioni, moltiplicazioni, divisioni). Nessuna conoscenza preliminare di crittografia o matematica superiore.
 > **Cosa ti porterai via:** una comprensione intuitiva e corretta dei campi finiti, del perché i crittografi li usano e di dove compaiono dentro Zcash.
 
-In [Articolo 0](article-0-shielded-transaction.md) abbiamo incontrato cinque personaggi: la nota, il commitment, l'albero dei commitment delle note, il nullifier e la prova a conoscenza zero. Abbiamo lasciato un filo sospeso: *da dove vengono in realtà tutte le chiavi e le ricette segrete?* Vengono dai numeri. Ma non dai numeri ordinari con cui sei cresciuto. Vengono da un sistema numerico speciale e autosufficiente chiamato **campo finito**, e quasi ogni pezzo di crittografia in Zcash è costruito sopra di esso.
+In [Articolo 0](../article-0/article-0-shielded-transaction) abbiamo incontrato cinque personaggi: la nota, il commitment, l'albero dei commitment delle note, il nullifier e la prova a conoscenza zero. Abbiamo lasciato un filo sospeso: *da dove vengono in realtà tutte le chiavi e le ricette segrete?* Vengono dai numeri. Ma non dai numeri ordinari con cui sei cresciuto. Vengono da un sistema numerico speciale e autosufficiente chiamato **campo finito**, e quasi ogni pezzo di crittografia in Zcash è costruito sopra di esso.
 
 Questo articolo si guadagna quell'idea poco a poco. Come promesso, prima l'intuizione. Niente formule finché non si ripagano da sole.
 

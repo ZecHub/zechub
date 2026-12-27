@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Sito web: https://github.com/firoorg/FiroDEX-Desktop
 - Descrizione: App desktop per atomic swap. Non più mantenuta: Firo ha archiviato il repository FiroDEX-Desktop e l'ultima versione è la 0.8.2-beta (febbraio 2025).
@@ -118,3 +118,21 @@ ___
 
 - Sito web: https://zcashto.cash/
 - Descrizione: Conversione non-custodial da ZEC a valuta fiat tramite Peer. Invia ZEC schermati e ricevi pagamenti in app di pagamento quotidiane come Venmo, Cash App, Revolut, Zelle, Chime e Monzo in oltre 100 aree geografiche. Non è richiesto alcun account CEX; l'escrow si completa dopo la prova del pagamento in valuta fiat.
+
+___
+
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- Sito web: https://swap.shieldz.cash/swap/btc-to-zec
+- Descrizione: Scambi cross-chain non-custodial (senza custodia di terzi) in entrata e in uscita da ZEC. Ogni preventivo mette in competizione NEAR Intents e Maya Protocol e mostra tutti i percorsi prima dell'invio. Nessun account; la commissione dello 0,15% è indicata nel preventivo. ZEC viene inviato a un indirizzo trasparente (t1, t3 o tex1), quindi schermalo nel tuo portafoglio in seguito.
+
+___
+
+### Unpair
+
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
+
+- Sito web: https://unpair.xyz
+- Descrizione: Scambia qualsiasi asset con un altro attraverso la pool schermata di Zcash. Scegli chi detiene ZEC tra i due passaggi: un portafoglio monouso nel tuo browser, il server di Unpair oppure il tuo portafoglio Zcash. Nessun account. Open source.

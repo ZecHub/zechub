@@ -1,137 +1,322 @@
-# Bí Zcash ṣe wà ní ètò-ìpínlẹ̀ rẹ̀
+# Bí a ṣe ṣètò Zcash
 
-## TL;DR
 
-- Zcash kìí ṣe ilé-iṣẹ́ kan ló kọ ó, àwọn àjọ tó dá wà tí kò sí ẹnìkan nínú wọn ni wọ́n kó o jọ èyí sì ní apá ọ̀tọ̀ọ̀tọ̣ lára iṣẹ́ náà.
-- Fun julọ ti awọn oniwe-itan meji ajo asiwaju idagbasoke, ni Electric Coin Company ati Zcash Foundation
-- Ní January 2026 gbogbo ẹgbẹ́ Electric Coin Company fiṣẹ̀ sílẹ̀ lẹ́yìn àríyànjiyàn nípa ìṣàkóso, àti ètò ìsálú ayé tún ṣe sí àwọn ẹgbẹ́ aládé tí ó dá dúró bíi mélòó kan.
-- Loni awọn ilana, awọn node software, apamọwọ, iwadii, scaling, ati owo ti wa ni mu nipa lọtọ ẹgbẹ
-- Kò sí àjọ kan ṣoṣo tó ń ṣàkóso Zcash, àkànṣe ìsọfúnni ni ó wà ní ṣíṣí sílẹ̀ tí kò sì gba àṣẹ kankan. Ó sì máa ń ṣiṣẹ́ bó ṣe yẹ nígbà gbogbo lákòókò yípadà yìí.
+## Ní ṣókí
 
-<br/>
+- A kò kọ́ Zcash láti ọwọ́ ilé-iṣẹ́ kan ṣoṣo; ọ̀pọ̀lọpọ̀ àjọ olómìnira ló kọ́ ọ, tí ọ̀kọ̀ọ̀kan sì ní apá iṣẹ́ tirẹ̀
+- Fún ọ̀pọ̀ jù lọ nínú ìtàn rẹ̀, àjọ méjì ló darí ìdàgbàsókè, ìyẹn Electric Coin Company àti Zcash Foundation
+- Ní Oṣù Kínní 2026, gbogbo ẹgbẹ́ Electric Coin Company fi ipò sílẹ̀ lẹ́yìn àríyànjiyàn nípa Ìṣàkóso, ètò àyíká náà sì tún ṣètò ara rẹ̀ sí ọ̀pọ̀ ẹgbẹ́ olómìnira
+- Lónìí, àwọn ẹgbẹ́ ọ̀tọ̀ọ̀tọ̀ ló ń bójú tó ìlànà, sọ́fítíwè nódù, Àpò Owó, ìwádìí, Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì (scaling), àti owó ìnáwó
+- Kò sí àjọ kan ṣoṣo tó ń ṣàkóso Zcash; orísun rẹ̀ ṣí sílẹ̀, ó sì jẹ́ Láìnílò àṣẹ (permissionless), ó sì ń ṣiṣẹ́ déédéé ní gbogbo ìyípadà
 
-## Ta ni èyí wà fún?
+## Ta ni èyí wúlò fún
 
-- Àwọn tí wọ́n ṣẹ̀ṣẹ̀ dé ń gbìyànjú láti mọ ẹni tó ṣe Zcash àti àwọn tó máa ń tọ́jú rẹ̀.
-- Ẹnikẹni ti o ba dàrú nipa ọpọlọpọ awọn orukọ ajọṣepọ ninu eto ilolupo eda abemi.
-- Àwọn olùkópa tí ó ń pinnu ẹni ti wọn yóò bá ṣiṣẹ́ tàbí ibi tí wọ́n á rán àbá kan lọ.
-
-<br/>
+- Àwọn ẹni tuntun tí wọ́n fẹ́ mọ ẹni tó ń kọ́ àti tọ́jú Zcash ní ti gidi
+- Ẹnikẹ́ni tí orúkọ ọ̀pọ̀ àjọ inú ètò àyíká náà dà rú
+- Àwọn olùkópa tó ń pinnu ẹni tí wọn yóò bá ṣiṣẹ́ tàbí ibi tí wọn yóò fi àbá ránṣẹ́
 
 ## Ìdí tí èyí fi ṣe pàtàkì
 
-Ifá pé ó yé ewéko náà á mú kí gbogbo nǹkan rọrùn. Ó sọ fún ọ ẹni tí ń tọ́jú kóòdì tó o gbára lé, ta ni láti súnmọ́ fún owó ìrànwọ́ àti ti ó jẹ̀bi apá kan nínú nẹtiwòrìkì tí ìwọ bìkítà nípa rẹ. O tún fi hànkan lára àwọn agbára Zcash: nítorí iṣẹ́ náà pín sí orí àwùjọ aládàáni, kò si ibi ìkọlù kankan lè gba tàbí dá ètò náà dúró.
+Lílóye bí ètò náà ṣe rí mú kí gbogbo ohun yòókù rọrùn sí i. Ó sọ fún ọ ẹni tó ń tọ́jú kóòdù tí o gbẹ́kẹ̀ lé, ẹni tí o lè kàn sí fún Owó ìtìlẹ́yìn, àti ẹni tó ń bójú tó apá nẹ́tíwọ́ọ̀kì tó ṣe pàtàkì sí ọ. Ó tún ṣí ọ̀kan lára àwọn agbára Zcash tí kò ṣe é fojú rí payá: nítorí pé àwọn ẹgbẹ́ olómìnira ló ń pín iṣẹ́ náà láàárín ara wọn, kò sí ibi kan ṣoṣo tí ìṣòro bá ṣẹlẹ̀ sí lè mú tàbí dá iṣẹ́ náà dúró.
 
-Ojúewé yìí jẹ́ àwòrán ojú-ìpín. fún àjọ kọ̀ọ̀kan tí ó ti ní ojúewé kan tó kún lórí wiki, ẹ óò rí àlàyé ṣókí àti ìjápọ láti ka àwọn nǹkan mìíràn dípò kí a tún ohun tí wọ́n kọ níbẹ̀ sọ padà.
+Ojú ìwé yìí jẹ́ àwòrán ìtọ́sọ́nà. Fún gbogbo àjọ tó ti ní ojú ìwé kíkún lórí wiki yìí, wàá rí àlàyé kúkúrú àti ìjápọ̀ sí i, dípò àtúnsọ ohun tí a ti kọ síbẹ̀.
 
-<br/>
+## Bí ó ṣe ń ṣiṣẹ́ tẹ́lẹ̀
 
-## Bí ó ṣe máa ń ṣiṣẹ́ nígbà kan rí
+Fún ọ̀pọ̀ jù lọ nínú ìtàn Zcash, àjọ méjì ló ń darí ọ̀nà náà.
 
-Ní gbogbo ìgbà tí Zcash ti ń gbèrú, àjọ méjì ló wà nídìí rẹ̀.
+Electric Coin Company ṣe ìfilọ́lẹ̀ Zcash ní 2016, ó sì gba ọ̀pọ̀lọpọ̀ ẹgbẹ́ ìdàgbàsókè pàtàkì síṣẹ́. Bootstrap ló ń ṣàkóso rẹ̀, ìgbìmọ̀ àjọ àìní èrè tí a dá sílẹ̀ láti ṣe àtìlẹ́yìn fún Zcash. Zcash Foundation ń ṣiṣẹ́ lẹ́gbẹ̀ẹ́ rẹ̀ gẹ́gẹ́ bí àjọ àìní èrè olómìnira, ó sì dojúkọ ìtọju ìlànà àti kíkọ nódù olómìnira kan. Apá kan nínú èrè Búlọ́ọ̀kù (block) tí a yà sọ́tọ̀ fún ìdàgbàsókè ló ń náwó fún àwọn àjọ méjèèjì ní pàtàkì.
 
-The Electric Coin Company launched Zcash in 2016 and employed much of the core development team. It was overseen by Bootstrap, a nonprofit board created to support Zcash. The Zcash Foundation worked alongside it as an independent nonprofit, focused on stewardship of the protocol and on building an independent node. Both were funded largely by a portion of the block reward set aside for development.
+Ètò ọ̀wọ̀n méjì yìí dúró fún ọ̀pọ̀ ọdún, ṣùgbọ́n ó gbẹ́kẹ̀ lé owó ìnáwó tí wọ́n jọ pín àti pé àwọn àjọ méjèèjì yóò máa bá ara wọn mu. Bí owó ìnáwó ìdàgbàsókè ìpilẹ̀ ṣe ń yí padà, tí ọjọ́ iwájú rẹ̀ pẹ́ títí kò sì ṣe kedere mọ́, ìbéèrè nípa bí a ṣe máa sanwó fún iṣẹ́ tó ń lọ lọ́wọ́ túbọ̀ ń ṣe pàtàkì. Ìbéèrè nípa owó ìnáwó yìí wà lẹ́yìn ọ̀pọ̀lọpọ̀ ohun tó yí padà lẹ́yìn náà, ó sì jẹ́ ọ̀kan lára ìdí tí àwọn ẹgbẹ́ kan fi ń wá owó ìnáwó láti òde, tí àwọn mìíràn sì fi ń gbẹ́kẹ̀ lé Owó ìtìlẹ́yìn.
 
-This two-pillar structure held for years, but it depended on that shared funding and on the two organizations staying aligned. As the original development funding evolved and its long term future became less certain, the question of how to pay for ongoing work grew more pressing. That funding question sits in the background of much of what changed next, and it is part of why some teams now raise outside capital while others rely on grants.
+## Àtúnṣètò ọdún 2026
 
-<br/>
+Ní Oṣù Kínní 2026, ètò náà yí padà gidigidi. Ní ọjọ́ 7 Oṣù Kínní, olórí àgbà Electric Coin Company, Josh Swihart, kéde lórí X pé gbogbo ẹgbẹ́ ilé-iṣẹ́ náà ti fi ipò sílẹ̀.
 
-## Àtúntò ọdún 2026
+Bootstrap jẹ́ àjọ àìní èrè tí a dá sílẹ̀ ní 2020 láti ṣàkóso Electric Coin Company, tó ti di ẹ̀ka ilé-iṣẹ́ tí gbogbo rẹ̀ jẹ́ ti àjọ náà. Àìfohùnṣọ̀kan láàárín ẹgbẹ́ ilé-iṣẹ́ àti ìgbìmọ̀ yìí ń pọ̀ sí i bí àkókò ti ń lọ, ó sì kan ọ̀pọ̀ ọ̀ràn, títí kan ìtọ́sọ́nà àjọ náà, bí ó ṣe yẹ kí a ṣe náwó fún ìdàgbàsókè, àti ọjọ́ iwájú Àpò Owó Zashi, èyí tí ẹgbẹ́ náà fẹ́ kó lọ sí ilé-iṣẹ́ aládàáni kí wọ́n lè gba owó ìnáwó láti òde. Swihart ṣàpèjúwe ìjáde náà gẹ́gẹ́ bí ìyọkúrò níṣẹ́ tí a fipá múni, èyí tó jẹ́ ọ̀rọ̀ òfin kan tó túmọ̀ sí pé a yí àwọn ipò padà tó bẹ́ẹ̀ gẹ́ẹ́ tí fífi ipò sílẹ̀ fi dà bí ohun tí a fipá múni ṣe, ó sì sọ pé ọ̀pọ̀ jù lọ nínú ìgbìmọ̀ náà kò bá iṣẹ́ àyànfúnni Zcash mu mọ́.
 
-Ní January 2026, ètò náà yí padà pátápátá. ní 7 January, olórí ilé-iṣẹ́ Electric Coin Company Josh Swihart kéde lórí X pé gbogbo ẹgbẹ́ iléeṣẹ́ ti fi ipò sílẹ̀.
+Ó ṣe pàtàkì láti gbé ojú ìwòye ẹ̀gbẹ́ kejì yẹ̀ wò kí àlàyé náà lè ṣe déédéé. Bootstrap gbé ìjà náà kalẹ̀ gẹ́gẹ́ bí ọ̀ràn Ìṣàkóso àti ìbámu pẹ̀lú òfin àjọ àìní èrè. Olùdásílẹ̀ Zcash, Zooko Wilcox, gbèjà àwọn ọmọ ìgbìmọ̀ tí a dárúkọ nínú àríyànjiyàn náà ní gbangba, ó sọ pé òun ti bá wọn ṣiṣẹ́ fún ọ̀pọ̀ ọdún, ó sì kà wọ́n sí ènìyàn tó ní ìwà títọ́ gíga, nígbà tó sì ṣàlàyé pé òun kò gbé ẹ̀gbẹ́ kankan nínú àìfohùnṣọ̀kan náà.
 
-Bootstrap was a nonprofit created in 2020 to govern the Electric Coin Company, which had become a wholly owned subsidiary of it. The disagreement between the company team and this board built up over time and touched several issues, including the direction of the organization, how development should be funded, and the future of the Zashi wallet, which the team wanted to move into a private company to raise outside capital. Swihart described the departure as a constructive discharge, a legal term meaning conditions were changed so severely that resignation was effectively forced, and said a majority of the board had moved out of alignment with Zcash's mission.
+Ohun méjì kò sí nínú àríyànjiyàn náà. Kò sí ẹ̀sùn pé ẹnikẹ́ni ṣe ìwà ọ̀daràn, nítorí náà, èyí jẹ́ àìfohùnṣọ̀kan ilé-iṣẹ́ àti Ìṣàkóso, kì í ṣe ẹjọ́ òfin. Nẹ́tíwọ́ọ̀kì Zcash fúnra rẹ̀ kò sì kan rárá; orísun rẹ̀ ṣí sílẹ̀, ó jẹ́ Láìnílò àṣẹ, ó ní ààbò, ó sì ń ṣiṣẹ́ ní kíkún ní gbogbo àkókò náà. Swihart àti Wilcox tẹnu mọ́ kókó yìí fún àwọn olùlò.
 
-The other side of the account matters for fairness. Bootstrap framed the conflict as a matter of governance and nonprofit legal compliance. Zcash's founder, Zooko Wilcox, publicly defended the board members named in the dispute, saying he had worked with them for many years and regarded them as people of high integrity, while making clear he was not taking a side on the disagreement itself.
+Ohun tó tẹ̀lé e ni àtúnṣètò dípò ìwópalẹ̀. Ẹgbẹ́ ilé-iṣẹ́ tẹ́lẹ̀ dá ZODL sílẹ̀ nígbà tó yá ní 2026, àwọn ọmọ ìgbìmọ̀ Bootstrap mẹ́ta tẹ́lẹ̀ sì dá Sovright sílẹ̀ lọ́tọ̀. Ìdàgbàsókè wá di ètò tí a pín sí ọ̀pọ̀ ẹgbẹ́ olómìnira.
 
-Two things were not in dispute. No party alleged any criminal conduct, so this was a corporate and governance disagreement rather than a legal case. And the Zcash network itself was unaffected, it stayed open source, permissionless, secure, and fully operational throughout, a point both Swihart and Wilcox stressed to users.
+Àwọn gbólóhùn tí a ṣàlàyé níbí ni Josh Swihart (@jswihart) àti Zooko Wilcox (@zooko) sọ ní gbangba lórí X ní ọjọ́ 7 Oṣù Kínní 2026; a lè ka àwọn ìfìwéránṣẹ́ ìpilẹ̀ náà ní kíkún níbẹ̀.
 
-Ohun ti o tẹle ni atunṣe dipo idaamu. Ẹgbẹ ile-iṣẹ iṣaaju lọ lati ṣe agbekalẹ ZODL nigbamii ni 2026, ati lọtọ awọn ọmọ ẹgbẹ igbimọ Bootstrap mẹta tẹlẹ ṣẹda Sovright . Idagbasoke yanju sinu apẹrẹ pinpin diẹ sii kọja ọpọlọpọ awọn ẹgbẹ ominira.
+## Ta ló ń kọ́ Zcash lónìí
 
-Àwọn ìkéde tí a ṣàpèjúwe níbí yìí ni Josh Swihart (@jswihart) àti Zooko Wilcox (@zooko), ṣe láwùjọ lórí X, January 7, 2026, níbi ti ẹ lè ka gbogbo àwọn àkọlé náà.
+Lónìí, iṣẹ́ náà ti pín káàkiri àwọn àjọ olómìnira, tí ọ̀kọ̀ọ̀kan sì ní apá tó ṣe kedere tí ó ń bójú tó.
 
-<br/>
+### Àwọn àjọ méjì láti inú ìyapa ọdún 2026
 
-## Ta ló ń ṣe Zcash báyìí?
+<div className="hidden md:block">
 
-Lóde òní, àwọn àjọ tó wà ní òmìnira ló ń ṣe iṣẹ́ náà. Ẹnì kọ̀ọ̀kan wọn sì ni apá kan nínú rẹ̀.
+| Àjọ | Iṣẹ́ rẹ̀ | Ka sí i |
+| --- | --- | --- |
+| **ZODL** | Ilé-ìwádìí ìdàgbàsókè ṣíṣí sílẹ̀ Zcash, tí ẹgbẹ́ Electric Coin Company tẹ́lẹ̀ dá sílẹ̀, tí Josh Swihart sì ń darí. Ó gba owó tó ju mílíọ̀nù dọ́là mẹ́ẹ̀ẹ́dọ́gbọ̀n lọ lọ́wọ́ àwọn olùdókòwò òde, ó sì ń ṣiṣẹ́ lórí ìdàgbàsókè ìlànà pàtàkì, títí kan ètò ẹ̀rí Halo 2 tó ń fún àwọn Ìṣípò Owó Tí a dáàbò bò (shielded) tuntun jù lọ ti Zcash ní agbára, àti Àpò Owó ZODL, Àpò Owó fóònù alágbèéká tí a dáàbò bò láti ìbẹ̀rẹ̀, tí orúkọ rẹ̀ tẹ́lẹ̀ ń jẹ́ Zashi. | [ZODL](/zcash-organizations/zodl) |
+| **Sovright** | Àjọ àìní èrè tí àwọn ọmọ ìgbìmọ̀ Bootstrap mẹ́ta tẹ́lẹ̀ dá sílẹ̀. Ó dojúkọ Àwọn Irinṣẹ́ àti àtìlẹ́yìn fún ètò àyíká náà, ó sì ṣe Argos, irinṣẹ́ kan láti ran àwọn olùlò àkọ́kọ́ lọ́wọ́ láti gba owó wọn padà tí ó há sínú Àpò Owó àtijọ́ tí kò sí ẹni tó ń tọ́jú mọ́. | [Sovright](/zcash-organizations/sovright) |
 
-### Àwọn àjọ méjì láti ọdún 2026 pín ara wọn sí:
+</div>
 
-1. ZODL, awọn Zcash Open Development Lab , ti a da nipa tele Electric Coin Company egbe ati ki o dari nipasẹ Josh Swihart. O si gbe diẹ ẹ sii ju marun-mẹdogun milionu dọla lati ita oludokoowo ati iṣẹ lori mojuto ilana idagbasoke, pẹlu Halo 2 fi idi rẹ han eto ti agbara Zcash ká titun ni aabo owo sisanwo, ati lori awọn ZOLD apamọwọ, kan paapa mobile apamọwọ tẹlẹ pe Zashi Wo . [ZODL](https://zechub.wiki/zcash-organizations/zodl).
-2. Sovright jẹ ajọ ti ko ni èrè tí a dá sílẹ̀ láti ọwọ́ àwọn mẹ́ta tó wà nínú ìgbìmọ Bootstrap tẹ́lẹ̀. Ó ń darí sí ọ̀nà àti ìtìlẹ́yìn fún ètò àyíká, ó sì kọ Argos, ohun-èlò kan lati ran awọn olùlowó tete lọ́wọ́ kí wọ́n lè rí owó wọn padà ní inú apoti ìṣúra atijọ tí kò tọjú dáadáa. Wo [Sovright](https://zechub.wiki/zcash-organizations/sovright).
+<div className="md:hidden my-4 space-y-3">
 
-### Ìtọ́jú Àlàkalẹ̀, ìwádìí àti ẹ̀rọ-ìmọ̀ ọ̀nà (node software)
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-3. Zcash Foundation n ṣetọju Zebra, awọn Rust node ti o di asopọ akọkọ ti nẹtiwọki bi olugbo zcashd alabara ṣe fẹyìntì. O tun jẹ alabojuto agbari GitHub Zcash, oju opo wẹẹbu z.cash ati akọọlẹ Zcash pataki lori X, ati alabaṣepọ pẹlu ZecHub lati ṣe iranlọwọ iṣakoso diẹ ninu awọn ohun-ini wọnyẹn Wo . [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation).
-4. Shielded Labs is an independent, donation-funded nonprofit based in Switzerland. It focuses on research and long term sustainability, including the network sustainability mechanism that funds future development and the Crosslink work on adding proof of stake finality to Zcash, and it funded the security audit that discovered the Orchard pool vulnerability in 2026. See [Àwọn Ilé Iṣẹ́ Ààbò](https://zechub.wiki/zcash-organizations/shielded-labs).
-5. The Electric Coin Company remains part of the history as the organization that created and launched Zcash in 2016. See [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company).
+**ZODL**
 
-### Àtúnṣe àti ìdìkọ̀rọ̀-ìmọ́ra (cryptography)
+Ilé-ìwádìí ìdàgbàsókè ṣíṣí sílẹ̀ Zcash, tí ẹgbẹ́ Electric Coin Company tẹ́lẹ̀ dá sílẹ̀, tí Josh Swihart sì ń darí. Ó gba owó tó ju mílíọ̀nù dọ́là mẹ́ẹ̀ẹ́dọ́gbọ̀n lọ lọ́wọ́ àwọn olùdókòwò òde, ó sì ń ṣiṣẹ́ lórí ìdàgbàsókè ìlànà pàtàkì, títí kan ètò ẹ̀rí Halo 2 tó ń fún àwọn Ìṣípò Owó Tí a dáàbò bò tuntun jù lọ ti Zcash ní agbára, àti Àpò Owó ZODL, Àpò Owó fóònù alágbèéká tí a dáàbò bò láti ìbẹ̀rẹ̀, tí orúkọ rẹ̀ tẹ́lẹ̀ ń jẹ́ Zashi.
 
-6. Project Tachyon jẹ igbiyanju titoju ti o ni itọsọna nipasẹ cryptographer Sean Bowe. O dabaa ọna tuntun fun awọn apamọwọ lati ṣepọ pẹlu blockchain, ti a pe ni iṣakojọpọ aifọkanbalẹ, eyiti o dinku awọn iṣowo ati bi ipa ẹgbẹ kan, gbe Zcash si aṣiri lẹhin-quantum . Atilẹba rẹ wa ninu iwe iroyin Bitcoin Bixby (Ohunkan) 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 Àkọlé àwòrán: The Blockchain Foundation for the Future of Digital Economy and Technology is working on this project to improve privacy in bitcoin's wallets by providing access to digital information via its cloud computing platform. [tachyon.z.cash (ì í ì ë ¤)](https://tachyon.z.cash/).
-7. The Valar Group is a cryptography research and engineering lab working on the Zcash protocol for private, post-quantum digital cash at scale. It collaborates closely with Project Tachyon on the scaling and quantum work. More on its work is at [ẹ̀ka àkànṣe.dev](https://valargroup.dev/).
+[ZODL](/zcash-organizations/zodl)
 
-### Àwọn àjọ àgbègbè àti ti ìlú
+</div>
 
-8. Obscura Labs jẹ ajọ ominira ti a forukọsilẹ ni Naijiria, o fojusi lori Afirika ati awọn ọja to n yọju, kọ ile-iṣẹ amayederun ati ọna gbigba. Wo [Obscura Labs](https://zechub.wiki/zcash-organizations/obscura-labs).
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-### Ẹ̀kọ́ ìwé kíkà
+**Sovright**
 
-9. ZecHub is a decentralized education hub for Zcash. Community members work together to create, validate, and promote content that helps people understand the ecosystem and learn how to participate, through tutorials, wiki documentation, a podcast, and a weekly newsletter. The wiki you are reading now is part of ZecHub, and the Zcash Foundation partners with it to help manage some community resources.
+Àjọ àìní èrè tí àwọn ọmọ ìgbìmọ̀ Bootstrap mẹ́ta tẹ́lẹ̀ dá sílẹ̀. Ó dojúkọ Àwọn Irinṣẹ́ àti àtìlẹ́yìn fún ètò àyíká náà, ó sì ṣe Argos, irinṣẹ́ kan láti ran àwọn olùlò àkọ́kọ́ lọ́wọ́ láti gba owó wọn padà tí ó há sínú Àpò Owó àtijọ́ tí kò sí ẹni tó ń tọ́jú mọ́.
 
-### Ìpèsè owó
+[Sovright](/zcash-organizations/sovright)
 
-10. Zcash Community Grants funds independent contributors and community projects from a portion of the block reward, spreading work across many teams beyond the core organizations. See [Awọn Ifunni Agbegbe Zcash](https://zechub.wiki/zcash-organizations/zcash-community-grants).
-11. Ẹgbẹ́ Ìdásílẹ̀ Àìléwu Owó-owo ń ṣe àtìlẹyìn fún ètò ìsálú ayé Zcash àti àwọn iṣẹ́ àwùjọ. Wo [Ìpilẹ̀ṣẹ́ Ààbò Olówó-Iṣuna](https://zechub.wiki/zcash-organizations/financial-privacy-foundation).
+</div>
 
-All of these organizations maintain open source repositories, so their work can be read, checked, and built on by anyone. And the organizations are not the whole story. Many significant contributions come from individuals and from contracted companies funded through grants, rather than from the core organizations alone. Alongside them sit wallet teams, regional communities, independent developers, and investors who hold and support ZEC without building the protocol. The list above is the backbone, not the full picture.
+</div>
 
-<br/>
+### Ìtọju ìlànà, ìwádìí, àti sọ́fítíwè nódù
 
-## Ibi tó yẹ kó o ti bẹ̀rẹ̀ sí í ṣe òṣìṣẹ́ tuntun ni.
+<div className="hidden md:block">
 
-Ìjọ wo ló ṣe pàtàkì sí ọ, ó sinmi lórí ohun tó o fẹ́ láti máa ṣe.
+| Àjọ | Iṣẹ́ rẹ̀ | Ka sí i |
+| --- | --- | --- |
+| **Zcash Foundation** | Ó ń tọ́jú Zebra, nódù Rust tó máa di nódù àkọ́kọ́ nẹ́tíwọ́ọ̀kì bí a ṣe ń fẹ̀yìntì kíláẹ́ntì zcashd àtijọ́. Ó tún ń bójú tó àjọ Zcash GitHub, ojú-òpó wẹ́ẹ̀bù z.cash, àti àkọọ́lẹ̀ Zcash àkọ́kọ́ lórí X, ó sì ń bá ZecHub ṣiṣẹ́ pọ̀ láti ṣèrànwọ́ láti ṣàkóso díẹ̀ lára àwọn ohun-ìní wọ̀nyẹn. | [Zcash Foundation](/zcash-organizations/zcash-foundation) |
+| **Shielded Labs** | Àjọ àìní èrè olómìnira kan tó wà ní Switzerland, tí àwọn ẹ̀bùn fi ń náwó fún. Ó dojúkọ ìwádìí àti ìdúróṣinṣin fún ọjọ́ iwájú pípẹ́, títí kan ètò ìdúróṣinṣin nẹ́tíwọ́ọ̀kì tó ń náwó fún ìdàgbàsókè ọjọ́ iwájú àti iṣẹ́ Crosslink lórí fífi ìparí proof of stake kún Zcash; ó sì náwó fún àyẹ̀wò ààbò tó ṣàwárí àbùkù ààbò nínú Púùlù Orchard ní 2026. | [Shielded Labs](/zcash-organizations/shielded-labs) |
+| **Electric Coin Company** | Ó ṣì jẹ́ apá kan nínú ìtàn gẹ́gẹ́ bí àjọ tó dá Zcash sílẹ̀ tó sì ṣe ìfilọ́lẹ̀ rẹ̀ ní 2016. | [Electric Coin Company](/zcash-organizations/electric-coin-company) |
 
-1. Lati lo Zcash, o nilo apamọwọ kan, nitorinaa ZODL ati apamọ rẹ jẹ aaye ibẹrẹ ti ara ẹni.
-2. To run a node or understand the network software, look to the Zcash Foundation and its Zebra node.
-3. Láti fi owó ṣètìlẹyìn fún iṣẹ́ kan tàbí láti ṣe ìtìlẹyìn iṣẹ́ tí a sanwó sí, wo Zcash Community Grants.
-4. Láti tẹ̀lé ìwádìí àti ọjọ́ iwájú ìlànà náà, ẹ tọ àwọn ilé-ìdánwò Shielded Labs, Àkànṣe Tachyon, àti Ẹgbẹ Valar.
+</div>
 
-<br/>
+<div className="md:hidden my-4 space-y-3">
 
-## Máa kẹ́kọ̀ọ́ nìṣó.
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-Wiki yìí wà láti ràn ọ́ lọ́wọ́ kí o lè túbọ̀ jinlẹ̀, nítorí náà ìgbésẹ̀ tó dára jùlọ ni pé kóo máa kà á. Àwọn àkòrí díẹ̀ tí ó dáa fún ẹni tuntun:
+**Zcash Foundation**
 
-- [Kí ni ZEC àti Zcash?](https://zechub.wiki/start-here/what-is-zec-and-zcash) fún àwọn ohun tí ó ṣe pàtàkì nínú ẹ̀rọ àti owó orí náà.
-- [Atọ́nà Olùṣàmúlò Tuntun](https://zechub.wiki/start-here/new-user-guide) fún ìrìn-àjò àkọ́kọ́ nípa lílo Zcash
-- [Àwọn Erékùṣù Tó Ń Wà Níbi Ààbò](https://zechub.wiki/using-zcash/shielded-pools) fún bí Zcash ṣe ń pa àwọn ìnáwó mọ́ ní àṣírí.
-- [Ìyípadà náà ni pé:](https://zechub.wiki/zcash-tech/the-turnstile) bí àwọn owó ẹyọ ṣe wà ní ìmúṣẹ.
-- [Ironwood](https://zechub.wiki/zcash-tech/ironwood) fún àgbá tí a fi ọ̀pá ìkọ́lé ṣe, ẹkùn náà ń ṣí lọ sí:
-- [Àwọn Àtúnṣe sí Ìpínlẹ̀ Nẹ́tàkì](https://zechub.wiki/start-here/network-upgrades) fún bí Zcash ṣe ń yí padà ní àkókò kan.
-- [àwọn zk-SNARKs](https://zechub.wiki/zcash-tech/zk-snarks) fún ẹ̀rọ ìkọwérọ́ tó wà lẹ́yìn ààbò.
+Ó ń tọ́jú Zebra, nódù Rust tó máa di nódù àkọ́kọ́ nẹ́tíwọ́ọ̀kì bí a ṣe ń fẹ̀yìntì kíláẹ́ntì zcashd àtijọ́. Ó tún ń bójú tó àjọ Zcash GitHub, ojú-òpó wẹ́ẹ̀bù z.cash, àti àkọọ́lẹ̀ Zcash àkọ́kọ́ lórí X, ó sì ń bá ZecHub ṣiṣẹ́ pọ̀ láti ṣèrànwọ́ láti ṣàkóso díẹ̀ lára àwọn ohun-ìní wọ̀nyẹn.
 
-Ojú ewé kọ̀ọ̀kan ní àwọn ìjápọ tó ń lọ sí i, nítorí náà o lè máa tẹ̀ lé ọ̀rọ̀ tí wọ́n sọ bóo ṣe fẹ́.
+[Zcash Foundation](/zcash-organizations/zcash-foundation)
 
-<br/>
+</div>
 
-## Àwọn èrò òdì tó wọ́pọ̀ nípa àwọn èèyàn
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-- Zcash kì í ṣe ohun ìní tàbí tí ó wà lábẹ́ àkóso àjọ kan ṣoṣo, kò sí ètò kankan tó lè yí ẹ̀rọ náà padà tàbí kó dá a dúró fúnra rẹ̀.
-- Àríyànjiyàn 2026 kò ní ipa lórí ẹ̀rọ, owó tàbí ìpamọ́ra. Ìdàgbàsókè ètò ni ó jẹ́ àti pé ìlànà náà ń ṣiṣẹ bó ṣe yẹ láàrín gbogbo àkókò tí a fi wà nínú ilé ìṣọ́ yìí.
-- The team leaving the Electric Coin Company did not end Zcash, the work moved to new independent organizations
-- Níní àwọn àjọ púpọ̀ jẹ́ okun, kìí ṣe àìlera. Ó ń mú ìkùdíẹ̀ káàtó kúrò ó sì máa ń jẹ́ kí iṣẹ́ náà dúró sán-ún
-- Ṣiṣakoso tabi igbega ZEC kii ṣe kanna bi kikọ Zcash, awọn oludokoowo ati awọn ajíhìnrere jẹ apakan ti agbegbe ṣugbọn o yatọ si awọn ẹgbẹ ti o dagbasoke ilana naa.
+**Shielded Labs**
 
-<br/>
+Àjọ àìní èrè olómìnira kan tó wà ní Switzerland, tí àwọn ẹ̀bùn fi ń náwó fún. Ó dojúkọ ìwádìí àti ìdúróṣinṣin fún ọjọ́ iwájú pípẹ́, títí kan ètò ìdúróṣinṣin nẹ́tíwọ́ọ̀kì tó ń náwó fún ìdàgbàsókè ọjọ́ iwájú àti iṣẹ́ Crosslink lórí fífi ìparí proof of stake kún Zcash; ó sì náwó fún àyẹ̀wò ààbò tó ṣàwárí àbùkù ààbò nínú Púùlù Orchard ní 2026.
 
-## Àwọn ojúewé tó ní í ṣe pẹ̀lú rẹ̀
+[Shielded Labs](/zcash-organizations/shielded-labs)
 
-- [ZODL](https://zechub.wiki/zcash-organizations/zodl) - ibi iṣẹ́ ìdàgbàsókè tí ẹgbẹ́ ti Electric Coin Company tẹ̀lẹ̀ dá sílẹ̀.
-- [Sovright](https://zechub.wiki/zcash-organizations/sovright) - àjọ tí kò ní èrè tó jẹ́ ti àwọn ọmọ ìgbìmọ̀ Bootstrap tẹ́lẹ̀ rí.
-- [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation) - olùṣakoso ìlànà àti Zebra node
-- [Àwọn Ilé Iṣẹ́ Ààbò](https://zechub.wiki/zcash-organizations/shielded-labs) - ìwádìí àti ìlànà tí kò lè yí padà
-- [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company) - ilé-iṣẹ́ tí ó ṣe ìfilọ̀ Zcash ní 2016
-- [Obscura Labs](https://zechub.wiki/zcash-organizations/obscura-labs) - ìsopọ̀ àti gbígba àwọn ìlànà náà sílò ní gbogbo Áfíríkà àtàwọn ọjà tó ń yọjú.
-- [Awọn Ifunni Agbegbe Zcash](https://zechub.wiki/zcash-organizations/zcash-community-grants) - ìfúnnilókun fún àwọn olùkópa tí kò dá wàhálà sílẹ̀
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Electric Coin Company**
+
+Ó ṣì jẹ́ apá kan nínú ìtàn gẹ́gẹ́ bí àjọ tó dá Zcash sílẹ̀ tó sì ṣe ìfilọ́lẹ̀ rẹ̀ ní 2016.
+
+[Electric Coin Company](/zcash-organizations/electric-coin-company)
+
+</div>
+
+</div>
+
+### Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì àti ìkọ̀kọ̀ ìkọ̀wé
+
+<div className="hidden md:block">
+
+| Àjọ | Iṣẹ́ rẹ̀ | Ka sí i |
+| --- | --- | --- |
+| **Project Tachyon** | Iṣẹ́ Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì tí onímọ̀ ìkọ̀kọ̀ ìkọ̀wé Sean Bowe ń darí. Ó dábàá ọ̀nà tuntun fún àwọn Àpò Owó láti bá blockchain mu, tí wọ́n pè ní ìmúṣiṣẹpọ̀ láìsí ìmọ̀, èyí tó ń dín ìwọ̀n àwọn Ìṣípò Owó kù, tó sì tún ń sún Zcash sí Àṣírí tó lè kojú ìṣirò quantum. | [tachyon.z.cash](https://tachyon.z.cash/) |
+| **Valar Group** | Ilé-ìwádìí àti iṣẹ́ ẹ̀rọ ìkọ̀kọ̀ ìkọ̀wé tó ń ṣiṣẹ́ lórí ìlànà Zcash fún owó oni-nọmba aládàáni tó lè ṣiṣẹ́ ní ìwọ̀n ńlá, tó sì lè kojú ìṣirò quantum. Ó ń fọwọ́sowọ́pọ̀ pẹ̀lú Project Tachyon lórí iṣẹ́ Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì àti ti quantum. | [valargroup.dev](https://valargroup.dev/) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Project Tachyon**
+
+Iṣẹ́ Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì tí onímọ̀ ìkọ̀kọ̀ ìkọ̀wé Sean Bowe ń darí. Ó dábàá ọ̀nà tuntun fún àwọn Àpò Owó láti bá blockchain mu, tí wọ́n pè ní ìmúṣiṣẹpọ̀ láìsí ìmọ̀, èyí tó ń dín ìwọ̀n àwọn Ìṣípò Owó kù, tó sì tún ń sún Zcash sí Àṣírí tó lè kojú ìṣirò quantum.
+
+[tachyon.z.cash](https://tachyon.z.cash/)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Valar Group**
+
+Ilé-ìwádìí àti iṣẹ́ ẹ̀rọ ìkọ̀kọ̀ ìkọ̀wé tó ń ṣiṣẹ́ lórí ìlànà Zcash fún owó oni-nọmba aládàáni tó lè ṣiṣẹ́ ní ìwọ̀n ńlá, tó sì lè kojú ìṣirò quantum. Ó ń fọwọ́sowọ́pọ̀ pẹ̀lú Project Tachyon lórí iṣẹ́ Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì àti ti quantum.
+
+[valargroup.dev](https://valargroup.dev/)
+
+</div>
+
+</div>
+
+### Àwọn àjọ agbègbè àti ti àwùjọ
+
+<div className="hidden md:block">
+
+| Àjọ | Iṣẹ́ rẹ̀ | Ka sí i |
+| --- | --- | --- |
+| **Obscura Labs** | Àjọ olómìnira kan tí a forúkọ sílẹ̀ ní Nàìjíríà, tó dojúkọ Áfíríkà àti àwọn ọjà tó ń yọjú, tó sì ń kọ́ àwọn ohun èlò ìpìlẹ̀ àti ọ̀nà ìtẹ́wọ́gbà. | [Obscura Labs](/zcash-organizations/obscura-labs) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Obscura Labs**
+
+Àjọ olómìnira kan tí a forúkọ sílẹ̀ ní Nàìjíríà, tó dojúkọ Áfíríkà àti àwọn ọjà tó ń yọjú, tó sì ń kọ́ àwọn ohun èlò ìpìlẹ̀ àti ọ̀nà ìtẹ́wọ́gbà.
+
+[Obscura Labs](/zcash-organizations/obscura-labs)
+
+</div>
+
+</div>
+
+### Ẹ̀kọ́
+
+<div className="hidden md:block">
+
+| Àjọ | Iṣẹ́ rẹ̀ | Ka sí i |
+| --- | --- | --- |
+| **ZecHub** | Ibùdó ẹ̀kọ́ Aláìní Olùṣàkóso Àárín (decentralized) fún Zcash. Àwọn ọmọ àwùjọ ń ṣiṣẹ́ pọ̀ láti ṣẹ̀dá, ṣàyẹ̀wò, àti gbé àkóónú lárugẹ tó ń ran ènìyàn lọ́wọ́ láti lóye ètò àyíká náà àti láti kọ́ bí a ṣe lè kópa, nípasẹ̀ àwọn ìtọ́sọ́nà, ìwé àkọsílẹ̀ wiki, adarọ-ìtàn, àti Ìwé ìròyìn ọ̀sọ̀ọ̀sẹ̀. Wiki tí o ń kà báyìí jẹ́ apá kan ZecHub, Zcash Foundation sì ń bá a ṣiṣẹ́ pọ̀ láti ṣèrànwọ́ láti ṣàkóso díẹ̀ lára àwọn ohun èlò àwùjọ. | [Kí ni ZecHub](/start-here/what-is-zechub) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**ZecHub**
+
+Ibùdó ẹ̀kọ́ Aláìní Olùṣàkóso Àárín fún Zcash. Àwọn ọmọ àwùjọ ń ṣiṣẹ́ pọ̀ láti ṣẹ̀dá, ṣàyẹ̀wò, àti gbé àkóónú lárugẹ tó ń ran ènìyàn lọ́wọ́ láti lóye ètò àyíká náà àti láti kọ́ bí a ṣe lè kópa, nípasẹ̀ àwọn ìtọ́sọ́nà, ìwé àkọsílẹ̀ wiki, adarọ-ìtàn, àti Ìwé ìròyìn ọ̀sọ̀ọ̀sẹ̀. Wiki tí o ń kà báyìí jẹ́ apá kan ZecHub, Zcash Foundation sì ń bá a ṣiṣẹ́ pọ̀ láti ṣèrànwọ́ láti ṣàkóso díẹ̀ lára àwọn ohun èlò àwùjọ.
+
+[Kí ni ZecHub](/start-here/what-is-zechub)
+
+</div>
+
+</div>
+
+### Owó ìnáwó
+
+<div className="hidden md:block">
+
+| Àjọ | Iṣẹ́ rẹ̀ | Ka sí i |
+| --- | --- | --- |
+| **Zcash Community Grants** | Ó ń pèsè owó fún àwọn olùkópa olómìnira àti àwọn iṣẹ́ àwùjọ láti inú apá kan èrè Búlọ́ọ̀kù, ó sì ń pín iṣẹ́ náà káàkiri ọ̀pọ̀ ẹgbẹ́ yàtọ̀ sí àwọn àjọ pàtàkì. | [Zcash Community Grants](/zcash-organizations/zcash-community-grants) |
+| **Financial Privacy Foundation** | Ó ń ṣe àtìlẹ́yìn fún ètò àyíká Zcash àti àwọn iṣẹ́ àwùjọ. | [Financial Privacy Foundation](/zcash-organizations/financial-privacy-foundation) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Zcash Community Grants**
+
+Ó ń pèsè owó fún àwọn olùkópa olómìnira àti àwọn iṣẹ́ àwùjọ láti inú apá kan èrè Búlọ́ọ̀kù, ó sì ń pín iṣẹ́ náà káàkiri ọ̀pọ̀ ẹgbẹ́ yàtọ̀ sí àwọn àjọ pàtàkì.
+
+[Zcash Community Grants](/zcash-organizations/zcash-community-grants)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Financial Privacy Foundation**
+
+Ó ń ṣe àtìlẹ́yìn fún ètò àyíká Zcash àti àwọn iṣẹ́ àwùjọ.
+
+[Financial Privacy Foundation](/zcash-organizations/financial-privacy-foundation)
+
+</div>
+
+</div>
+
+Gbogbo àwọn àjọ wọ̀nyí ń tọ́jú àwọn ibi ìpamọ́ kóòdù orísun-ṣíṣí, nítorí náà ẹnikẹ́ni lè ka iṣẹ́ wọn, ṣàyẹ̀wò rẹ̀, kí ó sì tẹ̀ síwájú láti gbé lé e. Àwọn àjọ náà kì í ṣe gbogbo àlàyé náà. Ọ̀pọ̀lọpọ̀ ìkópa tó ṣe pàtàkì wá láti ọ̀dọ̀ àwọn ènìyàn kọ̀ọ̀kan àti àwọn ilé-iṣẹ́ tí wọ́n gbà láti ṣe iṣẹ́, tí Owó ìtìlẹ́yìn sì ń náwó fún, kì í ṣe láti ọ̀dọ̀ àwọn àjọ pàtàkì nìkan. Lẹ́gbẹ̀ẹ́ wọn ni àwọn ẹgbẹ́ Àpò Owó, àwọn àwùjọ agbègbè, àwọn Olùdàgbàsókè Sọ́fítíwè olómìnira, àti àwọn olùdókòwò tó ní ZEC tí wọ́n sì ń ṣe àtìlẹ́yìn fún un láìkọ́ ìlànà náà. Àtòjọ tó wà lókè ni ẹ̀yìn gbùngbùn rẹ̀, kì í ṣe gbogbo àwòrán náà.
+
+## Ibi tí o lè ti bẹ̀rẹ̀ gẹ́gẹ́ bí ẹni tuntun
+
+Àjọ tó ṣe pàtàkì sí ọ sinmi lórí ohun tí o fẹ́ ṣe.
+
+<div className="hidden md:block">
+
+| Bí o bá fẹ́… | Wo ọ̀dọ̀ |
+| --- | --- |
+| Láti lo Zcash, o nílò Àpò Owó | ZODL àti Àpò Owó rẹ̀ jẹ́ ibi àdánidá láti bẹ̀rẹ̀ |
+| Láti ṣiṣẹ́ nódù tàbí lóye sọ́fítíwè nẹ́tíwọ́ọ̀kì | Zcash Foundation àti nódù Zebra rẹ̀ |
+| Láti náwó fún iṣẹ́ kan tàbí ṣe iṣẹ́ tí a sanwó fún | Zcash Community Grants |
+| Láti tẹ̀lé ìwádìí àti ọjọ́ iwájú ìlànà náà | Shielded Labs, Project Tachyon, àti Valar Group |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Láti lo Zcash, o nílò Àpò Owó**
+
+ZODL àti Àpò Owó rẹ̀ jẹ́ ibi àdánidá láti bẹ̀rẹ̀.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Láti ṣiṣẹ́ nódù tàbí lóye sọ́fítíwè nẹ́tíwọ́ọ̀kì**
+
+Zcash Foundation àti nódù Zebra rẹ̀.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Láti náwó fún iṣẹ́ kan tàbí ṣe iṣẹ́ tí a sanwó fún**
+
+Zcash Community Grants.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Láti tẹ̀lé ìwádìí àti ọjọ́ iwájú ìlànà náà**
+
+Shielded Labs, Project Tachyon, àti Valar Group.
+
+</div>
+
+</div>
+
+## Máa kẹ́kọ̀ọ́ sí i
+
+A dá wiki yìí sílẹ̀ láti ràn ọ́ lọ́wọ́ láti jinlẹ̀ sí i, nítorí náà ìgbésẹ̀ tó dára jù lọ lẹ́yìn èyí ni láti máa kà á sí i. Àwọn kókó díẹ̀ tó dára fún ẹni tuntun láti tẹ̀ síwájú sí ni:
+
+- [Kí ni ZEC àti Zcash](/start-here/what-is-zec-and-zcash) fún àwọn ìpìlẹ̀ nẹ́tíwọ́ọ̀kì àti owó náà
+- [Ìtọ́sọ́nà Olùlò Tuntun](/start-here/new-user-guide) fún ìrìn àkọ́kọ́ nípa lílo Zcash
+- [Àwọn Púùlù Tí a dáàbò bò](/using-zcash/shielded-pools) láti mọ bí Zcash ṣe ń pa àwọn Ìṣípò Owó mọ́ ní Àṣírí
+- [Turnstile](/zcash-tech/the-turnstile) láti mọ bí a ṣe ń rí i dájú pé a lè ṣàyẹ̀wò iye owó tó wà ní ìpèsè
+- [Ironwood](/zcash-tech/ironwood) fún Púùlù Tí a dáàbò bò tí nẹ́tíwọ́ọ̀kì ń lọ sí
+- [Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](/start-here/network-upgrades) láti mọ bí Zcash ṣe ń yí padà bí àkókò ti ń lọ
+- [zk-SNARKs](/zcash-tech/zk-snarks) fún ìkọ̀kọ̀ ìkọ̀wé tó wà lẹ́yìn Àṣírí náà
+
+Gbogbo ojú ìwé ní àwọn ìjápọ̀ sí àwọn míì, nítorí náà o lè máa tẹ̀lé ọ̀nà náà dé ibi tó bá wù ọ́.
+
+## Àwọn èrò àṣìṣe tó wọ́pọ̀
+
+- Kò sí ilé-iṣẹ́ kan ṣoṣo tó ni tàbí ṣàkóso Zcash; kò sí àjọ kan tó lè yí nẹ́tíwọ́ọ̀kì padà tàbí dá a dúró fúnra rẹ̀
+- Àríyànjiyàn ọdún 2026 kò kan nẹ́tíwọ́ọ̀kì, owó, tàbí Àṣírí; àìfohùnṣọ̀kan ètò àjọ ni, ìlànà náà sì ṣiṣẹ́ déédéé ní gbogbo àkókò náà
+- Kí ẹgbẹ́ náà fi Electric Coin Company sílẹ̀ kò túmọ̀ sí pé Zcash dópin; iṣẹ́ náà kó lọ sí àwọn àjọ olómìnira tuntun
+- Ọ̀pọ̀ àjọ jẹ́ agbára, kì í ṣe àìlera; èyí ń mú àwọn ibi ìkùnà ẹyọ kan ṣoṣo kúrò, ó sì ń jẹ́ kí iṣẹ́ náà lè fara da ìṣòro
+- Dídi ZEC mú tàbí gbígbé e lárugẹ kò dọ́gba pẹ̀lú kíkọ́ Zcash; àwọn olùdókòwò àti àwọn tó ń gbé e lárugẹ jẹ́ apá àwùjọ náà, ṣùgbọ́n wọn yàtọ̀ sí àwọn ẹgbẹ́ tó ń ṣe ìdàgbàsókè ìlànà naa

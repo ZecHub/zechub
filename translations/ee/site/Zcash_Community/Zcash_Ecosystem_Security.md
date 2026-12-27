@@ -14,7 +14,7 @@ Wode Zcash Ecosystem ƒe Dedienɔnɔ ƒe Kplɔla ƒe dɔa dzi to ZCG ga ƒe kpek
 
 ## ZCG Dedienɔnɔ kple Gbegbe ƒe Fiaɖuɖu ƒe Dɔwɔwɔ
 
-[ZCG Dedienɔnɔ kple Gbegbe ƒe Fiaɖuɖu ƒe Dɔwɔwɔ](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) na ɖoɖo si me woate ŋu akpɔ dedienɔnɔ ƒe gbegblẽwo ƒe nya ɖeɖe ɖeɖoɖo me le Zcash ecosystem blibo la me.
+[ZCG Dedienɔnɔ kple Gbegbe ƒe Fiaɖuɖu ƒe Dɔwɔwɔ](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) wu enu le May 26, 2026, kple eƒe gbe-gblẽ ƒe fetuɖoɖo hã. Nyaɖeɖe siwo woɖo ɖeɖoƒe la hafi, dziɖuɖoɖo siwo nɔ gbã la mele wo dzi. Dɔwɔwɔ si nye nudzɔdzɔ ƒe nyateƒeɖeɖe la le edzi, eye wòate ŋu aɖo gbe-gblẽ ƒe nya siwo woɖo le nyateƒe me le nɔnɔme ƒe dzɔtsoƒe ƒe kha siawo me. Kpɔ [ZCG ƒe enu-wuɖeɖe nya](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855) ta le nya geɖe nu.
 
 ## Dedienɔnɔ ƒe Nyitsotso Yeyeawo (2026)
 

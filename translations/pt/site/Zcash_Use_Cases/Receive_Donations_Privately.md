@@ -1,128 +1,60 @@
-# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Receba doações com privacidade usando Zcash
+# Receba doações com privacidade usando Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Iniciante - 5 min
-</span>
+<span>Iniciante - 5 min</span>
 
+Aceite doações sem divulgar seu saldo, seus apoiadores ou seu histórico. Na maioria das blockchains, qualquer pessoa que veja seu endereço pode consultar os três. Um endereço Zcash protegido os mantém privados. Este guia é para criadores, colaboradores de código aberto, comunidades e qualquer pessoa que esteja arrecadando apoio online.
 
-## TL;DR
+## Por que receber doações protegidas
 
-- Use um **endereço blindado (z)**
-- Nunca compartilhe publicamente um endereço transparente (t)
-- Incentive os doadores a enviar a partir de carteiras blindadas
-- Evite vincular sua identidade às transações
+Um endereço público para doações expõe seu saldo, quem enviou dinheiro a você e todos os pagamentos que você já recebeu. Isso deixa seus apoiadores à vista de todos e abre espaço para vigilância ou perseguição.
 
-<br/>
+As transações Zcash protegidas ocultam o remetente, o destinatário e o valor, para que você possa receber apoio sem expor seu grafo financeiro.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Para quem é este guia?
-- Criadores que aceitam doações
-- Colaboradores de código aberto
-- Comunidades que arrecadam fundos
-- Qualquer pessoa que queira receber apoio financeiro com privacidade
+## O que você precisa
 
-<br/>
+- Uma carteira que ofereça suporte a endereços protegidos, como Zodl ou Zingo!. Consulte [diretório de carteiras](/wallets) para saber mais.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> O problema
+## Como receber doações
 
-A maioria das criptomoedas expõe tudo:
-- O saldo da sua carteira
-- Quem enviou dinheiro para você
-- Todo o seu histórico de transações
+### Etapa 1: Crie um endereço protegido
 
-Isso cria riscos sérios:
-- Perda da privacidade financeira
-- Ataques direcionados ou vigilância
-- Exposição pública dos doadores
+Abra sua carteira e crie um endereço unificado com um receptor protegido. Os endereços unificados começam com `u1`. Os endereços protegidos mais antigos, que começam com `zs`, ainda funcionam, mas as novas carteiras usam endereços unificados.
 
-<br/>
+### Etapa 2: Publique apenas o endereço protegido
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Por que Zcash?
+Coloque-o no seu site, nos seus perfis sociais e na sua página de doações, como texto e como código QR. Nunca publique um endereço transparente, que começa com `t1` ou `t3`. Endereços transparentes mostram todos os pagamentos que você recebe.
 
-As transações blindadas do Zcash ocultam:
-- O endereço do remetente
-- O endereço do destinatário
-- O valor da transação
+### Etapa 3: Explique aos doadores como enviar
 
-Isso permite que você receba fundos **sem expor seu grafo financeiro**.
+Peça aos apoiadores que enviem de uma carteira protegida. Um doador que envia de um endereço transparente expõe o próprio endereço e o valor, embora seu saldo continue privado. Se puder, adicione uma breve observação à sua página, pois algumas corretoras só fazem saques de ZEC para endereços transparentes.
 
-<br/>
+### Etapa 4: Convide os doadores a incluir um memo opcional
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> O que você precisa
+Os doadores podem anexar um memo criptografado a um pagamento protegido, por exemplo, um nome ou uma mensagem. Diga que isso é opcional e que só você poderá lê-lo.
 
-- Uma carteira Zcash que suporte endereços blindados:
-  - Zodl
-  - Zingo!
-  - Outras carteiras compatíveis
+### Etapa 5: Mantenha seu endereço separado da sua identidade
 
-<br/>
+Não publique o endereço junto a dados pessoais que você queira manter separados. Use um endereço diferente para projetos ou comunidades sem relação entre si, para que um grupo de doadores não possa ser associado a outro.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Guia passo a passo
+## Erros comuns a evitar
 
-### Passo 1: Crie um endereço blindado
-Abra sua carteira e gere um **endereço z**.
-Ele geralmente começa com: `zs...`
+- **Compartilhar um endereço transparente.** Todos os pagamentos recebidos se tornam públicos.
+- **Publicar o endereço junto à sua identidade pessoal.** Isso permite que qualquer pessoa associe você à carteira.
+- **Reutilizar um endereço para causas sem relação entre si.** Isso conecta esses públicos.
+- **Ignorar remetentes transparentes.** O lado deles do pagamento é público, então explique aos doadores como enviar de forma protegida.
 
-
-### Passo 2: Compartilhe apenas seu endereço blindado
-
-- Publique seu endereço z em:
-  - Site
-  - Redes sociais
-  - Páginas de doação
-
-**NÃO compartilhe um endereço transparente (t).**
-
-### Passo 3: Oriente os doadores (opcional, mas recomendado)
-
-Incentive os doadores a:
-- Usar carteiras que suportem transações blindadas
-- Enviar a partir de pools blindadas (não transparentes)
-
-### Passo 4: Mantenha uma higiene básica de privacidade
-
-- Evite reutilizar o mesmo endereço em identidades não relacionadas
-- Não associe publicamente seu endereço à sua identidade pessoal, a menos que seja necessário
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Erros comuns a evitar
-
-- Compartilhar um endereço transparente (t)  
-- Publicar sua carteira junto com sua identidade pessoal  
-- Aceitar fundos de fontes transparentes sem blindá-los  
-- Reutilizar o mesmo endereço em vários contextos  
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Resultado
-
-Você pode:
-- Receber doações com privacidade
-- Proteger seus apoiadores
-- Evitar expor sua atividade financeira
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Relacionados
+## Relacionados
 
 - [O que um explorador de blocos pode ver](/zcash-tech/what-a-block-explorer-can-see)
 - [Carteiras](/wallets)
+- [Aceite doações privadas como uma organização sem fins lucrativos dos EUA](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)
 
-<br/>
+## Progresso
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progresso
+**Etapa 1 de 8**
 
-**Passo 1 de 6**
+Você aprendeu a receber fundos com privacidade.
 
-Você aprendeu como receber fundos com privacidade.
+## Próxima etapa
 
-<br/>
-
-## Próximo passo
-
-Continue sua jornada:
-
-- [Envie dinheiro sem vincular sua identidade](/zcash-use-cases/send-money-without-linking-identity)
-  
-<br/>
+- [Enviar dinheiro sem vincular sua identidade](/zcash-use-cases/send-money-without-linking-identity)

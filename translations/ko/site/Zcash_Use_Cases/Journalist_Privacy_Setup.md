@@ -1,139 +1,75 @@
-# <img src="/content-images/journalist-host-profession-interview-svg-2eb63ae5c9.svg" width="24" height="24" alt="기자 아이콘"/> Zcash를 이용한 기자 프라이버시 설정
+# Zcash를 활용한 기자 프라이버시 설정
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  초급 - 7분
-</span>
+<span>중급 - 8분</span>
 
-## 요약
+민감한 업무에 대한 결제(payment)를 주고받으면서 누가 누구에게 언제 얼마를 지급했는지 공개 기록을 남기지 않을 수 있습니다. 이 가이드는 기자, 조사관, 활동가와 결제 내역이 취재원이나 프로젝트를 노출할 수 있는 모든 분을 위한 안내입니다.
 
-- 모든 거래에 거래정보 보호 주소를 사용하세요
-- 지갑의 정체를 공개적으로 절대 노출하지 마세요
-- 추적 가능한 결제를 피하여 취재원을 보호하세요
-- 안전한 소통을 위해 메모를 신중하게 사용하세요
+> 거래정보 보호(shielded) Zcash는 블록체인(blockchain)에서 결제 세부 정보를 숨깁니다. 하지만 네트워크에서의 신원, 거래소(exchange)가 알고 있는 정보, 기기에 저장된 내용까지 숨겨 주지는 않습니다. 이 기능에 의존하기 전에 아래의 한계를 읽어 보세요.
 
-<br/>
+## 민감한 업무에서 투명한 암호화폐가 위험한 이유
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="사용자 아이콘"/> 대상
+투명(transparent) 블록체인에서는 누군가 주소(address) 하나만 알아내도 자금의 흐름을 추적할 수 있습니다. 누가 누구에게 언제 얼마를 지급했는지 알 수 있습니다. 기자의 경우, 이런 정보가 적대자를 취재원이나 프리랜서, 의뢰인으로 이끌 수 있습니다. 거래정보 보호 Zcash payments는 송신자, 수신자, 금액을 암호화하므로 체인을 관찰하는 사람은 이 정보를 전혀 알 수 없습니다.
 
-- 기자
-- 조사관
-- 활동가
-- 민감한 결제를 처리하는 고위험군
+## 거래정보 보호가 지켜 주지 못하는 것
 
-<br/>
+- **네트워크 위치.** 지갑(wallet)은 동기화를 위해 서버에 연결하며, 서버는 사용자의 IP 주소를 볼 수 있습니다. 지갑 트래픽을 Tor 또는 신뢰할 수 있는 VPN을 통해 라우팅하는 방법을 고려해 보세요.
+- **거래소 계정.** 신원을 확인하는 거래소는 사용자가 ZEC를 입금하거나 출금한 시점과 금액을 알 수 있습니다.
+- **기기.** 잠금 해제된 휴대전화나 컴퓨터, 또는 복구 문구에 접근할 수 있는 사람은 누구나 지갑을 볼 수 있습니다.
+- **오프체인에서 한 말.** 결제에 관해 게시하거나 공개적으로 확인하면 사용자의 신원이 결제와 연결됩니다.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="경고 아이콘"/> 문제점
+## 준비물
 
-기자는 다음과 같은 위험에 직면합니다.
-- 감시
-- 취재원 노출 위험
-- 적대 세력의 금융 추적
+- 거래정보 보호 Zcash를 지원하는 지갑. [지갑 디렉터리](/wallets)를 확인해 보세요.
+- 종단 간 암호화된 메신저와 같이 블록체인 밖에서 사용할 수 있는 안전한 통신 채널.
+- 강력한 암호로 보호되고 복구 문구가 암호화된 백업으로 저장된 기기.
 
-투명한 암호화폐를 사용하면 다음 정보가 드러날 수 있습니다.
-- 누가 기자에게 결제했는지
-- 기자가 누구에게 결제했는지
-- 언제, 얼마를 결제했는지
+## 설정 방법
 
-<br/>
+### 1단계: 전용 지갑 사용하기
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="도구 상자 아이콘"/> Zcash를 사용하는 이유
+민감한 업무에만 사용할 지갑을 따로 마련하세요. 개인 지출과 섞지 말고, 본인 이름과 연결된 지갑과도 자금을 주고받지 마세요.
 
+### 2단계: 거래정보 보호 주소로만 거래하기
 
-Zcash는 다음을 제공합니다.
-- 강력한 금융 프라이버시
-- 민감한 거래 보호
-- 기자와 취재원이 연결될 위험 감소
+거래정보 보호 수신자가 포함된 통합 주소를 사용하고, 거래정보 보호 주소에서 거래정보 보호 주소로 보내세요. 어느 한쪽이라도 투명 주소를 사용하는 거래는 금액을 공개 체인에 드러냅니다.
 
-<br/>
+### 3단계: 취재원에게 신중하게 결제하기
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="도구 상자 아이콘"/> 필요한 항목
+- 거래정보 보호 잔액에서 취재원의 거래정보 보호 주소로 보내세요.
+- 한 번의 결제가 다른 결제와 연결되지 않도록 사람마다 새 주소를 사용하세요.
+- 나중에 알아볼 수 있는 규칙적인 일정이나 금액은 피하세요.
 
-- 거래정보 보호 기능을 지원하는 Zcash 지갑
-- 안전한 소통 채널(블록체인 외부)
-- 철저한 보안 수칙 준수
+### 4단계: 메모는 중립적으로 작성하기
 
-<br/>
+메모(memo)는 암호화되지만, 수신자의 지갑이나 viewing key를 가진 사람은 누구나 읽을 수 있습니다. 메모에 이름, 위치 또는 민감한 세부 정보를 절대 적지 마세요. 메모가 필요하다면 중립적인 참조 문구를 사용하세요.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="단계 아이콘"/> 단계별 안내
+### 5단계: 보안 수칙을 잘 지키기
 
+- 지갑에 신원을 연결하지 마세요. 주소와 연결된 이름, 이메일, 사용자 이름을 사용하지 마세요.
+- 결제를 공개적으로 확인하거나 논의하지 마세요.
+- 결제 세부 정보는 블록체인이 아니라 안전한 통신 채널을 통해 합의하세요.
+- 복구 문구를 오프라인에 백업하고 기기와 떨어진 곳에 보관하세요.
 
-### 1단계: 전용 지갑 만들기
+## 흔히 저지르는 실수
 
-- 민감한 업무에만 사용할 지갑을 만드세요
-- 개인 거래와 섞지 마세요
+- **투명 주소 사용.** 금액과 거래 내역이 공개됩니다.
+- **여러 취재원에게 같은 주소 재사용.** 각 취재원에게 보낸 결제가 서로 연결됩니다.
+- **메모에 민감한 정보 입력.** 지갑에 접근할 수 있는 사람은 누구나 읽을 수 있습니다.
+- **지갑을 공개 신원과 연결.** 공개 게시물 하나로 프라이버시(privacy)가 무너질 수 있습니다.
+- **인증된 거래소에서 지갑에 바로 자금 넣기.** 거래소는 자금이 어디로 갔는지 알 수 있습니다.
 
-### 2단계: 거래정보 보호 주소만 사용하기
+## 관련 문서
 
-- 항상 z 주소를 사용해 거래하세요
-- 투명 거래는 일절 피하세요
+- [누가 내 Zcash payment를 볼 수 있나요?](/start-here/who-can-see-your-zcash-payment)
+- [신원을 연결하지 않고 송금하기](/zcash-use-cases/send-money-without-linking-identity)
+- [지갑](/wallets)
 
+## 진행 상황
 
-### 3단계: 취재원 결제 보호하기
+**8단계 중 8단계**
 
-취재원에게 결제할 때:
-- 거래정보 보호 거래(z → z)를 사용하세요
-- 예측 가능한 시간 패턴을 피하세요
-- 주소를 재사용하지 마세요
-
-
-### 4단계: 메모를 신중하게 사용하기
-
-- 메모에 민감한 정보를 절대 포함하지 마세요
-- 필요하다면 중립적이거나 암호화된 참조 내용을 사용하세요
-
-
-### 5단계: 보안 수칙 유지하기
-
-- 지갑을 본인의 신원과 연결하지 마세요
-- 거래 사실을 공개적으로 확인해 주지 마세요
-- 소통에 별도의 채널을 사용하세요
-
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="취소 아이콘"/> 피해야 할 흔한 실수
-
-- 투명 주소 사용
-- 취재원마다 같은 주소 재사용  
-- 메모에 민감한 데이터 포함  
-- 지갑을 공개된 신원과 연결  
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="완료 아이콘"/> 결과
-
-다음과 같은 효과를 얻을 수 있습니다.
-- 취재원 보호
-- 감시 위험 감소
-- 민감한 업무에서 금융 프라이버시 유지
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="연결 아이콘"/> 관련 항목
-
-- [누가 여러분의 Zcash 결제를 볼 수 있나요](/start-here/who-can-see-your-zcash-payment)
-- [신원과 연결하지 않고 송금하기](/zcash-use-cases/send-money-without-linking-identity)
-
- <br/>
-
-## <img src="/content-images/celebration-spark-svgrepo-com-bc98dec7c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="축하 아이콘"/> 완료
-
-**6단계 중 6단계 — 완료**
-
-Zcash 사용의 가장 고급 단계를 마쳤습니다.
-
-이제 다음 내용을 이해했습니다.
-- 프라이버시가 보호되는 거래
-- 신원 보호
-- 보안 수칙
-
-<br/> 
+권장 경로를 모두 완료했습니다. 실제 상황에서 Zcash를 프라이버시를 지키며 사용하는 방법을 익혔습니다.
 
 ## 다음 단계
 
-- [홈페이지로 이동](/)
-- [개발자 경로 살펴보기](/developers)
-- [ZecHub에 기여하기](/contribute/help-build-zechub)
-
-<br/>
+- [모든 사용 사례 살펴보기](/zcash-use-cases/about)

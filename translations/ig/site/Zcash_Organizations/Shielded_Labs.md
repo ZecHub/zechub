@@ -1,73 +1,77 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Shielded_Labs.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Ibe"/>
-</a>
+# Shielded Labs
 
-# <img src="/content-images/Shielded-labs-shield-white-2-27aef199ae.webp" alt="Shielded Labs logo" width="50"/> Shielded Labs
+**Shielded Labs** bụ otu nọọrọ onwe ya nke a na-akwado site n'onyinye, nke dị na Switzerland, na-agbakwụnye ikike injinia na nyocha na Zcash. Ebumnuche ya e kwuputara bụ iwulite ego nzuzo a na-apụghị ịkwụsị nke na-enye mmadụ ikike nnwere onwe na ikike ịchị onwe ya, na-elekwasị anya na ịdịgide ogologo oge, nchekwa na ikike ịgbasawanye nke netwọk ahụ.
 
-[Shielded Labs](https://shieldedlabs.net/) bụ òtù nkwado Zcash nọọrọ onwe ya, nke onyinye na-akwado, nke dị na Switzerland. Ebumnuche ya bụ iwulite ego nkeonwe a na-apụghị ịkwụsị akwụsị nke na-enye nnwere onwe mmadụ na ikike ịchị onwe ya ike, na-elekwasị anya n'ọrụ na-akwalite ịdịgide adịgide, nchekwa, na scaling [scaling] nke netwọk Zcash.
+<OrgLinks items='[{"label": "Website", "href": "https://shieldedlabs.net/"}, {"label": "Projects", "href": "https://shieldedlabs.net/projects/"}, {"label": "Team", "href": "https://shieldedlabs.net/team/"}, {"label": "GitHub", "href": "https://github.com/ShieldedLabs"}]' />
 
-Shielded Labs na-agbakwunye ikike injinịa nọọrọ onwe ya n'usoro ihe omume Zcash. Ọ bụghị akụkụ nke Electric Coin Company, Zcash Foundation, ma ọ bụ Zcash Community Grants, ma ọ na-akọwa onwe ya dịka òtù mbụ n'usoro ihe omume Zcash nke na-enwetabeghị ego ozugbo ma ọ bụ n'ụzọ na-apụtaghị ìhè site na Development Fund ma ọ bụ ụgwọ ọrụ block [block].
+## Nlele dị mkpirikpi
 
-## Ebumnuche na Ọrụ
+| | |
+|---|---|
+| **Ebe ọ dị** | Switzerland, e hiwere ya dị ka otu Switzerland |
+| **Ego e ji akwado ya** | Onyinye sitere n'aka ndị ji Zcash na ndị na-akwado ya |
+| **Ego Mmepe** | Ọ na-arụ ọrụ n'adabereghị na Ego Mmepe na ụgwọ ọrụ block |
+| **Mmekọrịta ya na ndị ọzọ** | Ọ bụghị akụkụ nke Electric Coin Company, Zcash Foundation ma ọ bụ Zcash Community Grants |
+| **Ihe ọ na-elekwasị anya** | Nnyocha protocol na injinia, kama ngwaahịa ndị e mepụtara maka ndị ahịa |
 
-Shielded Labs na-elekwasị anya n'ọrụ protocol na akụrụngwa nke pụrụ ime ka Zcash sie ike karị n'ime ogologo oge. Ihe ndị ọ na-ebipụta n'ihu ọha na-ekwusi ike na:
+## Ọrụ
 
-- Nnwere onwe mmadụ na Nzuzo [privacy] nke ego
-- Ego nkwado nọọrọ onwe ya na-abụghị nke Development Fund
-- Ịkwanyere ndị ji ZEC na ntinye echiche ndị ji coin ugwu
-- Ikike ndị ọrụ ịchị onwe ha na ikike ịchị onwe onye
-- Nrụpụta teknụzụ maka ịdịgide adịgide, nchekwa, na scaling
-- Isonye ndị ntinye aka Zcash ndị ọzọ
+| Ọrụ | Ihe ọ bụ |
+|---|---|
+| [Usoro Ime Ka Netwọk Dịgide Ogologo Oge](https://shieldedlabs.net/nsm/) | Mgbanwe ndị a tụrụ aro iji kwado ịdịgide ogologo oge nke oke mkpokọta Zcash nke ZEC 21 nde, gụnyere ịkụnye ego n'ọkụ n'afọ ofufo, usoro mwepụta ego na-agbanwe nwayọọ nwayọọ na ịkụnye ugwo n'ọkụ, nke akọwara na ZIP 233, 234 na 235 |
+| [Crosslink](https://shieldedlabs.net/crosslink-faq/) | Nkwalite consensus ngwakọ a tụrụ aro nke na-agbakwunye nkwenye ikpeazụ site na Mkpọchi ego dijitalụ na mmepụta block nke Zcash nke dabere na proof-of-work. Lee [Crosslink Protocol](/zcash-tech/crosslink-protocol) |
+| [Ugwo Na-agbanwe Agbanwe](https://shieldedlabs.net/fees/) | Ọrụ gbasara ugwo Azụmahia nke ahịa na-ekpebi, dabere na Azụmahia ndị yiri ya |
+| [Zero](https://shieldedlabs.net/zero/) | Ngwungwu sọftụwia akụrụngwa Zcash mepere emepe maka exchange, ọdọ mmiri ịgwụputa, ndị na-enye e-akpa ego [wallet] na otu ndị ọzọ |
+| [Ironwood](https://shieldedlabs.net/ironwood/) | Nkwalite netwọk na pool ọhụrụ nke nke e chebere echebe [shielded] nke weghachiri ịdị mma a pụrụ ịnwapụta nke mkpokọta ego na-ekesa mgbe adịghị ike Orchard gasịrị |
+| [Epoch](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/) | Nnyocha na injinia iji mepụta cryptography nchebe dị elu nke oge post-quantum maka Zcash |
 
-Òtù a na-enye aka site n'injinịa ozugbo, nyocha ọha, nkwado akụrụngwa, na ịhazi usoro ihe omume. Ọ na-edobekwa akụrụngwa ọha maka nyocha echiche Gọọmentị [governance] na ego ndị ji coin na-eduzi, na-enyere ndị otu obodo Zcash aka ịghọta mgbe na otú ha nwere ike isi sonye n'echiche Gọọmentị.
+Shielded Labs na-akwadokwa ndị na-arụ ọrụ node site n'inye akụrụngwa na-arụ ọrụ ogologo oge na nkwado dị elu nke ụlọ ọrụ.
 
-## Ọrụ Ndị Dị Ugbu a
+## Epoch
 
-Shielded Labs na-edepụta n'ihu ọha ọtụtụ ebe ọrụ na-arụ ọrụ:
+E kwuputara Epoch na 1 Ọktoba 2026. Ebumnuche ya bụ imepụta cryptography dị njikere maka iji n'ezie ma nwee nchekwa dị elu, nke ga-anọgide na-echekwa nchebe ka ikike ndị mwakpo na-agbanwe, gụnyere kọmputa quantum, mwakpo AI na-enyere aka na ndị iro sitere n'ọkwa steeti. Ọ na-eji nkwenye n'ụzọ nkịtị gosi na mmejuputa ya kwekọrọ na nhazi cryptography ahụ.
 
-- [Usoro Ịdịgide Adịgide nke Netwọk](https://shieldedlabs.net/nsm/) - Nhazi mgbanwe ndị a tụrụ aro iji kwado mmefu ego nchekwa ogologo oge nke Zcash ma na-echekwa oke nnyefe ZEC nke nde 21. Ọrụ NSM gụnyere ọkụ ZEC nke afọ ofufo, ime ka mwepụta dị nro, na atụmatụ ọkụ ugwo [fee] ndị akọwara na ZIP 233, 234, na 235.
-- [Crosslink](https://shieldedlabs.net/crosslink-faq/) - Network upgrade [network upgrade] consensus [consensus] ngwakọ a tụrụ aro nke ga-ejikọta mmepụta block proof-of-work nke Zcash na njedebe proof-of-stake, ka ndị ji ZEC wee nyere aka ichekwa netwọk ahụ ebe ndị na-egwụputa [miner] na-aga n'ihu na-emepụta block.
-- [Ugwo Na-agbanwe Agbanwe](https://shieldedlabs.net/fees/) - Nnyocha na ngwaọrụ maka ugwo Azụmahia [transaction] Zcash nke a pụrụ ịkọ amụma nke ọma, dịrị ndị ọrụ mfe, ma sie ike ka netwọk ahụ na-agbanwe.
-- [Zero](https://shieldedlabs.net/zero/) - Ngwugwu a kwadoro nke sọftụwia akụrụngwa Zcash mepere emepe maka exchange [exchange], pool [pool] ịgwụputa [mining], ndị na-enye e-akpa ego [wallet], na òtù ndị ọzọ dabere n'akụrụngwa Zcash.
-- [Ironwood](https://shieldedlabs.net/ironwood/) - Network upgrade na pool nke e chebere echebe [shielded] Zcash e kere na nzaghachi nye adịghị ike ịgha ego ụgha Orchard, nke e mere iji weghachite izi ezi a pụrụ ikwenye n'onwe ya nke nnyefe ego na-ekesa nke Zcash.
-- [Epoch](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/) - Ọrụ nyocha na injinịa ekwuputara na Ọktoba 2026 iji mepụta cryptography post-quantum dị njikere maka mmepụta, nke nwere mmesi obi ike dị elu maka Zcash, ma gbasaa nkwenye n'ụdị iwu nke akụkụ cryptographic dị mkpa. Ọrụ a na-achọ mmejuputa dị njikere maka mmepụta tupu ngwụcha 2027 nke pụrụ ịbụ ntọala network upgrade n'ọdịnihu. Ọ na-akwado Project Tachyon na mgbalị post-quantum ndị ọzọ n'ofe usoro ihe omume.
+Ndị ọkachamara cryptography atọ na-edu ya:
 
-## Epoch na otu cryptography
+- **Ulrich Haböck**, Onye Isi Ọkachamara Cryptography. Ọ rụrụ ọrụ mbụ dịka ọkachamara cryptography na StarkWare nakwa dịka ọkachamara cryptography etinyere n'ọrụ na Polygon Labs (Polygon Zero).
+- **Luke Edwards**, Injinia Cryptography. Ọ bụbu onye otu ndị injinia cryptography nke Aztec malite na 2022, ma n'oge na-adịbeghị anya bụrụ onye ndu teknụzụ.
+- **Suyash Bagad**, Injinia Cryptography. Ọ rụrụ ọrụ mbụ na Aztec, ebe ọ rụrụ ọrụ na ọba akwụkwọ cryptography Barretenberg na ezinụlọ usoro proof nke PLONK.
 
-N'Ọktoba 2026, Shielded Labs malitere Epoch, mgbalị pụrụ iche iji kwadebe Zcash maka ọdịnihu megide mgbakọ quantum, mwakpo AI na-enyere aka, na iyi egwu ndị ọzọ dị elu. Ọrụ a chọrọ iji dochie akụkụ cryptographic ndị quantum pụrụ imebi ma tinye nkwenye n'ụdị iwu n'akụkụ dị mkpa nke protocol.
+Usoro nke mbụ bụ nyocha na imewe: ịtụle nyocha dị adị, inyocha ihe owuwu ndị a ga-ahọrọ ma e jiri ha tụnyere ihe Zcash chọrọ gbasara nchekwa na arụmọrụ, na ide atụmatụ nhazi post-quantum doro anya, na-arụkọ ọrụ na [Project Tachyon](/zcash-tech/project-tachyon) na mbọ ndị ọzọ. Ebumnuche bụ inwe mmejuputa dị njikere maka iji n'ezie tupu ngwụcha 2027, nke nwere ike ịghọ ntọala maka nkwalite netwọk n'ọdịnihu. Shielded Labs kwuru na ọ kwesịrị inye opekata mpe bit nchekwa 128, dabere na echiche ole na ole ma ghọta nke ọma, ma nwee nkwenye n'ụzọ nkịtị.
 
-Epoch nwere otu cryptography mmadụ atọ na-edu ya:
+## Ironwood
 
-- **Ulrich Haböck** – Onye Isi Cryptographer (na mbụ na StarkWare; tupu ahụ na Polygon Zero). Ọkachamara na zero-knowledge [zero-knowledge] proof [proof] na cryptography post-quantum; onye dere arụmụka nyocha logUp na onye so dee akwụkwọ Circle STARKs.
-- **Luke Edwards** – Injinia Cryptography (na mbụ onye ndu teknụzụ nke otu injinịa cryptography na Aztec). O nwere PhD na Applied Mathematics site na University of Arizona.
-- **Suyash Bagad** – Injinia Cryptography (na mbụ na Aztec, na-arụ ọrụ na ọbá akwụkwọ Barretenberg na ezinụlọ PLONK nke usoro proof). O nwere akara BTech na MTech sitere na IIT Bombay; nyocha ya nke gụsịrị akwụkwọ lekwasịrị anya na proof nke nchekwa ego na-eche Nzuzo.
+N'afọ 2026, onye nyocha nchekwa Shielded Labs bụ Taylor Hornby chọpụtara adịghị ike dị egwu nke na-enye ohere ịmepụta mkpụrụ ego adịgboroja na pool nke nke e chebere echebe [shielded] nke Orchard. E doziri ya site na nkwalite netwọk mberede nke ZODL duziri.
 
-Nkeji 1 na-elekwasị anya n'ịmụ nyocha dị ugbu a, inyocha nhazi ndị a na-atụle megide ihe achọrọ maka nchekwa na arụmọrụ Zcash, na imepụta atụmatụ post-quantum doro anya. A na-atụ anya mmejuputa dị njikere maka mmepụta tupu ngwụcha 2027.
+[Ironwood](/zcash-tech/ironwood) weghachiri ntụkwasị obi nọọrọ onwe ya na mkpokọta ego na-ekesa. Ọ na-emepụta pool ọhụrụ nke nke e chebere echebe nke na-eji sekit Orchard e deziri nke ọma ma mechie pool Orchard mbụ, ka ego wee si na ya pụọ naanị site na turnstile dị adị nke Zcash. Project Tachyon, Valar Group na ZODL nyere aka kọwaa nhazi ya, dee iwu consensus ma mee nkwenye n'ụzọ nkịtị. Zcash Foundation tinyere Ironwood n'ọrụ na Zebra. Shielded Labs so na nchọpụta na idozi adịghị ike ahụ, imewe na nyocha azịza ya, na ịkwadebe gburugburu ebe obibi ahụ maka ịmalite ya.
 
-## Ntinye Aka Ironwood
+## Ozi gbasara Gọọmentị [governance]
 
-Na 2026, Shielded Labs rụrụ ọrụ dị mkpa na nzaghachi usoro ihe omume nye adịghị ike ịgha ego ụgha Orchard. Onye nchọpụta nchekwa Shielded Labs Taylor Hornby chọpụtara adịghị ike ahụ ma kpughee ya nye Open Development Lab (ZODL) nke Zcash, nke haziri mmezi mberede ya na ndị ntinye aka Zcash ndị ọzọ.
+Shielded Labs na-ebipụta [ibe gbasara Gọọmentị](https://shieldedlabs.net/governance/) nke na-enyocha ntuli aka gbasara protocol, itinye aka na ZCAP, ego ndị ji mkpụrụ ego na-eduzi, na e-akpa ego ndị na-akwado ịtụ vootu.
 
-Mgbe mmezi mberede ahụ gasịrị, obodo ahụ ka chọrọ ụzọ isi weghachite ntụkwasị obi nọọrọ onwe ya na nnyefe ego na-ekesa nke Zcash. Ironwood doziri nke a site n'ịmepụta pool ọhụrụ nke e chebere echebe site na circuit Orchard e mezie, na site n'ikpuchi pool mbụ Orchard ka ego wee si na ya pụọ naanị site na turnstile [turnstile]. Shielded Labs rụrụ ọrụ ọnụ na Project Tachyon, Valar Group, ZODL, na Zcash Foundation n'ichepụta, nyocha, na nkwadebe usoro ihe omume maka Ironwood.
+Zcash anaghị eji Gọọmentị on-chain akpaaka eme mgbanwe protocol. Ntuli aka na ntinye aka obodo bụ akara ndụmọdụ nke na-enye aka n'usoro e si enweta nkwenye n'ozuzu, ebughịkwa Shielded Labs n'obi ime ka akara ndị a dị mfe iso na inyocha. Lee [Ịtụ Vootu nke Ndị Ji Mkpụrụ Ego E Chebere Echebe](/zcash-tech/shielded-coinholder-voting) na [Nchịkọta Ego na Gọọmentị](/zcash-community/zcash-governance).
 
-Ọrụ a gosiri otu n'ime ọrụ isi Shielded Labs na Zcash: ịgbakwunye ikike mmepe protocol na nchekwa nọọrọ onwe ya n'èzí òtù mmepe mbụ Zcash.
+## Ego a na-eji akwado ya
 
-## Ọrụ Gọọmentị
+Shielded Labs na-enweta ego site n'onyinye. Ekwuputala onyinye abụọ n'ihu ọha:
 
-Shielded Labs na-ebipụtakwa ozi Gọọmentị maka ndị otu obodo Zcash. Ibe Gọọmentị ya na-enyocha nyocha echiche Gọọmentị protocol, isonye ZCAP, ego ndị ji coin na-eduzi, na e-akpa ego ntuli aka akwadoro. Nke a na-eme ka mkpebi Zcash dịrị ndị ji coin, ndị otu ZCAP, na ndị sonyere n'obodo sara mbara mfe ịgbaso.
+- Na 20 Jenụwarị 2026, Tyler na Cameron Winklevoss nyere 3,221 ZEC, nke bara ihe dị ka USD 1.2 nde n'oge ahụ, iji kwado Usoro Ime Ka Netwọk Dịgide Ogologo Oge, Crosslink na Ugwo Na-agbanwe Agbanwe. Ọ bụ onyinye nke abụọ ha; onyinye mbụ ha, na 2023, nyere aka guzobe ndị otu Crosslink ([The Block](https://www.theblock.co/news/ecosystems/2026-01-21-winklevoss-twins-donate-1-2m-in-zec-to-back-independent-zcash-development-386492)).
+- Na 6 Febụwarị 2026, Vitalik Buterin nyere Crosslink onyinye nke abụọ, iji nyere ya aka isi n'ụdị nnwale gaa n'ule netwọk na-adịgide adịgide nke nwere ihe mkpali, ma mesịa gaa n'ịdị njikere maka iji n'ezie.
 
-Zcash anaghị eji Gọọmentị on-chain [on-chain] akpaka maka mgbanwe protocol. Nnyocha echiche na ntinye obodo bụ ihe mgbaàmà ndụmọdụ na-abanye n'usoro consensus sara mbara na-enweghị ntakịrị nkwekọrịta. Ọrụ Gọọmentị Shielded Labs na-enyere aka ime ka ihe mgbaàmà ndị ahụ dịrị mfe inweta na mfe ikwenye.
+## Otú o si arụkọ ọrụ na ndị ọzọ
 
-## Akụrụngwa
+Shielded Labs na-ahọrọ ihe ndị ọ ga-ebute ụzọ n'onwe ya, na-agbaso usoro ZIP, ma kwuo na ya na ZODL na Zcash Foundation na-arụkọ ọrụ chiri anya.
 
-- [Weebụsaịtị Shielded Labs](https://shieldedlabs.net/)
-- [Ọrụ Shielded Labs](https://shieldedlabs.net/projects/)
-- [Usoro Ịdịgide Adịgide nke Netwọk](https://shieldedlabs.net/nsm/)
-- [Ajụjụ a Na-ajụkarị Crosslink](https://shieldedlabs.net/crosslink-faq/)
-- [Ugwo Na-agbanwe Agbanwe](https://shieldedlabs.net/fees/)
-- [Zero](https://shieldedlabs.net/zero/)
-- [Ironwood](https://shieldedlabs.net/ironwood/)
-- [Epoch: Cryptography Kwadebere Maka Ọdịnihu maka Zcash](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/)
-- [Otu](https://shieldedlabs.net/team/)
-- [Gọọmentị na nyocha echiche](https://shieldedlabs.net/governance/)
-- [Shielded Labs GitHub](https://github.com/ShieldedLabs)
+## Ibe ndị metụtara ya
+
+- [Crosslink Protocol](/zcash-tech/crosslink-protocol): imewe nkwenye ikpeazụ site na Mkpọchi ego dijitalụ nke Shielded Labs na-arụ ọrụ na ya
+- [Ironwood](/zcash-tech/ironwood): nkwalite ahụ weghachiri mkpokọta ego na-ekesa
+- [Project Tachyon](/zcash-tech/project-tachyon): mbọ scaling nke Epoch na-ahazi
+- [ZODL](/zcash-organizations/zodl) na [Zcash Foundation](/zcash-organizations/zcash-foundation): otu Shielded Labs na-arụkọ ọrụ na ha
+- [Obscura Labs](/zcash-organizations/obscura-labs): otu nọọrọ onwe ya dị na Naịjirịa, nke ọkwa ọkwa ya kelere Shielded Labs maka nkwado ya
+
+## Ebe e si nweta ozi
+
+- [Shielded Labs: ọrụ](https://shieldedlabs.net/projects/), [Epoch](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/) na [Ironwood](https://shieldedlabs.net/ironwood/)
+- [Shielded Labs: Otu Nọọrọ Onwe Ya, Nke Na-esighị na US](https://forum.zcashcommunity.com/t/shielded-labs-an-independent-non-us-organization/43855), Zcash Ogige Mkparịta Ụka
+- [Ụmụ ejima Winklevoss nyere $1.2M na ZEC iji kwado mmepe Zcash nọọrọ onwe ya](https://www.theblock.co/news/ecosystems/2026-01-21-winklevoss-twins-donate-1-2m-in-zec-to-back-independent-zcash-development-386492), The Block

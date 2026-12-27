@@ -7,10 +7,10 @@
 ## Kısaca
 
 - Kuantum bilgisayarlar gelecekte bir risk oluşturur çünkü bugün blokzincirlerde kullanılan bazı açık anahtarlı kriptografileri kırabilirler.
-- "Post-quantum", sıradan bilgisayarlarda çalışan ancak gelecekteki kuantum bilgisayarlardan gelecek saldırılara direnç gösterecek şekilde tasarlanmış kriptografi anlamına gelir.
+- “Post-quantum”, sıradan bilgisayarlarda çalışan ancak gelecekteki kuantum bilgisayarlardan gelecek saldırılara direnç gösterecek şekilde tasarlanmış kriptografi anlamına gelir.
 - Zcash bugün tam anlamıyla post-quantum değildir.
 - Shielded Zcash, gelecekteki saldırganların inceleyebileceği herkese açık işlem verisi miktarını azaltır, ancak shielded kullanım tam kuantum direnciyle aynı şey değildir.
-- Zcash, ZIP 2005 ve Project Tachyon gibi araştırmalar, ZIP'ler ve yükseltme önerileri aracılığıyla hazırlık yapmaktadır.
+- Zcash, ZIP 2005, Project Tachyon, şeffaf havuz için yakın vadeli **Bonsai** imza önerisi ve korumalı post-quantum kriptografi için uzun vadeli **Epoch** projesi gibi araştırmalar, ZIP'ler ve yükseltme önerileri aracılığıyla hazırlık yapmaktadır.
 - Güvenli bir post-quantum geçişi; fonları, gizliliği, cüzdanları, borsaları ve konsensüs kurallarını aynı anda korumalıdır.
 
 Nelerin Ironwood değiştiği ve her bir parçanın tarihli durumu için bkz. [Is Zcash Post-Quantum?](/zcash-tech/is-zcash-post-quantum).
@@ -126,6 +126,33 @@ Kurtarılabilirlik, tam post-quantum güvenlikle aynı şey değildir. Daha dard
 
 Yeni başlayanlar için bunu bir acil çıkış planı gibi düşünün. Tüm binayı değiştirmez, ancak eski kilit zayıflarsa insanların eski odadan güvenli bir şekilde çıkmasına yardımcı olur.
 
+Ironwood (NU6.3), köprü olarak kuantum saldırılarına karşı kurtarılabilir note’ları kullanıma sundu. Bu, daha uzun vadeli kuantum sonrası tasarımlar geliştirilirken eliptik eğri varsayımlarının güvenli olmaktan çıkması durumunda korumalı ZEC’ın çoğunluğunu elinde tutanlara bir kurtarma yolu sağlar.
+
+### Bonsai: NEAR-Dönem Kuantum Sonrası İmzalar for Şeffaf Havuz
+
+Aralık 2026’nın başlarında, Zakura (Project Tachyon ve Valar Group tarafından geliştirilen Zcash tam düğüm projesi) Zcash’ın şeffaf havuzu için özel olarak tasarlanmış, önerilen bir kuantum sonrası imza şeması olan **Bonsai**’ü tanıttı.
+
+Bonsai, SPHINCS ailesinin güvenli, 160 bitlik bir hash tabanlı imza çeşididir (teknik tanımlayıcı ZPQ-SHA2-160). NIST’in SLH-DSA standardındaki (FIPS 205) fikirlere dayanarak tasarlanmıştır, ancak parametreleri blokzincir kullanımına göre ayarlanmıştır. Temel özellikleri şunlardır:
+
+- Açık anahtar boyutu: 40 bayt
+- İmza boyutu: 7.812 bayt (karşılaştırılabilir bazı standartlaştırılmış parametre kümelerinin boyutunun yaklaşık yarısı)
+- Donanım cüzdanlarında ve mobil cihazlarda pratik imzalama performansı
+- İki profil: Günlük kullanıcılar ve donanım cüzdanları için uygun normal profil (anahtar başına yaklaşık milyonlarca imzayı destekler) ve borsalar, madencilik havuzları ve benzeri hizmetler için yüksek hacimli profil
+
+Zakura, Bonsai ürününü birkaç hafta içinde Zcash'ye ulaştırma hedefini açıkladı. Duyurunun yapıldığı gün, ekosistemdeki mühendisler ve kriptograflar arasında Aralık 2026'da Bonsai gibi SPHINCS tarzı bir şema devreye alma konusunda geniş bir konsensüs olduğu bildirildi.
+
+**Önemli durum notları**: Bonsai şu anda bir araştırma önerisidir. Aralık 2026 başı itibarıyla resmi bir güvenlik kanıtı, bağımsız dış incelemesi, ZIP veya etkinleştirme yüksekliği yoktur. Dağıtımdan sonra bile şeffaf sahiplerin fonlarını yeni Bonsai ile korumalı adreslere kendilerinin taşıması gerekir; ağ yükseltmesi mevcut şeffaf coinleri otomatik olarak korumaz.
+
+Bonsai, görece kısa bir zaman çizelgesinde şeffaf havuz riskini (eliptik eğri imzaları) ele alır. Korumalı işlemleri kapsamaz.
+
+### Epoch: Korumalı Zcash için Uzun Vadeli Kuantum Sonrası Kriptografi
+
+Ekim 2026’da Shielded Labs, Zcash için üretime hazır, yüksek güvenceli post-quantum kriptografi geliştirmeyi amaçlayan özel bir araştırma ve mühendislik projesi olan **Epoch**’i duyurdu.
+
+Epoch’ın amacı, Zcash’i kuantum hesaplamaya, giderek daha yetenekli yapay zekâya, gelişmiş bilgisayar korsanlarına ve düşmanca hükümetlere karşı geleceğe hazırlamaktır. Proje, 2027 sonuna kadar gizlilik ve sağlamlık için en az 128 bit güvenlik sağlayan, asgari ve iyi anlaşılmış varsayımlara dayanan ve biçimsel doğrulamayı içeren üretime hazır bir kriptografik uygulama geliştirmeyi hedefliyor. Diğer çalışmaları (Tachyon Projesi dâhil) tamamlaması ve kuantum zaman çizelgelerindeki belirsizliği Zcash kullanıcılarının fonları ve gizliliği açısından büyük ölçüde önemsiz hâle getirmesi amaçlanıyor.
+
+Epoch kriptografi ekibinde Ulrich Haböck (Baş Kriptograf), Luke Edwards ve Suyash Bagad yer alıyor.
+
 ### Project Tachyon Daha Büyük Protokol İyileştirmelerine Yöneliyor
 
 Project Tachyon, ölçek, senkronizasyon ve durum büyümesine odaklanan önerilen bir Zcash yükseltmesidir. Kamuya açık sitesinde, önerinin işlemleri küçültmeyi, doğrulayıcı durum büyümesini azaltmayı ve yan etki olarak tam post-quantum gizlilik elde etmeyi amaçladığı belirtiliyor.
@@ -147,6 +174,8 @@ Zcash'in sonunda kuantuma karşı savunmasız imza şemalarına dayanmayan bir h
 Bu; post-quantum imzalar, hibrit imzalar veya başka bir tasarım kullanabilir. Hibrit tasarım, geçiş döneminde hem klasik hem de post-quantum kontrollerini kullanır; böylece sistem yalnızca tek bir varsayıma dayanmaz.
 
 Zorluk boyut ve maliyettir. Post-quantum imzalar günümüz imzalarından daha büyük olabilir; bu da işlem boyutunu, bant genişliğini, ücretleri, mobil cüzdanları ve donanım cüzdanlarını etkiler.
+
+Bonsai, bu yaklaşımın şeffaf havuza uygulanmasının somut ve yakın vadeli bir örneğidir: donanım cüzdanlarında pratik imzalama ve zincir üstünde makul imza boyutları için tasarlanmış, karma tabanlı bir imza şeması.
 
 ### Yeni Adres ve Anahtar Formatları
 
@@ -181,7 +210,7 @@ Gelecekteki çalışmaların şunları gözden geçirmesi veya değiştirmesi ge
 - Merkle ağacı varsayımları
 - Note şifrelemesi ve viewing-key davranışı
 
-Bazı bileşenler ayarlanmış parametrelerle kabul edilebilir olabilir. Diğer bileşenler yeni tasarımlar gerektirebilir.
+Bazı bileşenler, parametreleri ayarlandığında kabul edilebilir olabilir. Diğer bileşenler için yeni tasarımlar gerekebilir. Epoch gibi projeler, korumalı alandaki bu uzun vadeli zorluklara odaklanıyor.
 
 ## Başlangıç Seviyesi Örnekler
 
@@ -242,7 +271,7 @@ Zcash için en zor kısım yalnızca coin'leri harcanabilir tutmak değildir. Zo
 
 Kuantum bilgisayarlar sonunda blokzincirlerde kullanılan bazı kriptografileri tehdit edebilir. Post-quantum kriptografi uzun vadeli cevaptır, ancak dikkatlice devreye alınmalıdır.
 
-Zcash bugün tam anlamıyla post-quantum değildir. Ancak Zcash'in faydalı güçlü yanları vardır: shielded işlemler herkese açık görünürlüğü azaltır, ağın kriptografik yükseltmeler konusunda bir geçmişi vardır ve ZIP 2005 ile Project Tachyon gibi güncel araştırmalar şimdiden gelecekteki kuantum risklerine yönelmiştir.
+Zcash bugün tamamen kuantum sonrası değildir. Ancak Zcash bazı önemli güçlü yönlere sahiptir: korumalı işlemler kamuya açık bilgileri azaltır, ağın kriptografik yükseltmeler konusunda geçmişi vardır ve ZIP 2005 / Ironwood kurtarılabilirlik, Bonsai şeffaf imza önerisi, Project Tachyon ve Epoch projesi dâhil olmak üzere güncel araştırmalar ve öneriler gelecekteki kuantum risklerini şimdiden ele almayı amaçlamaktadır.
 
 Yeni başlayanlar için ana fikir basittir: bugünkü gizlilik gelecekteki veri görünürlüğünü azaltır ve dikkatli yükseltmeler, kullanılabilirlikten ödün vermeden Zcash'in daha güçlü kuantum çağı güvenliğine doğru ilerlemesine yardımcı olabilir.
 
@@ -257,9 +286,11 @@ Yeni başlayanlar için ana fikir basittir: bugünkü gizlilik gelecekteki veri 
 
 ## Referanslar
 
-- [NIST: İlk nihai post-quantum şifreleme standartları](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
-- [NIST Post-Quantum Kriptografi Projesi](https://csrc.nist.gov/projects/post-quantum-cryptography)
-- [ZIP 2005: Orchard Quantum Recoverability](https://zips.z.cash/zip-2005)
-- [Project Tachyon](https://tachyon.z.cash/)
+- [NIST: İlk tamamlanmış kuantum sonrası Şifreleme standartları](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
+- [NIST Kuantum Sonrası Kriptografi Projesi](https://csrc.nist.gov/projects/post-quantum-cryptography)
+- [ZIP 2005: Orchard Kuantum Kurtarılabilirliği](https://zips.z.cash/zip-2005)
+- [Proje Tachyon](https://tachyon.z.cash/)
+- [Bonsai (Zakura önerisi)](https://bonsai.zakura.com/)
+- [Epoch: Zcash için Geleceğe Dayanıklı Kriptografi (Shielded Labs)](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/)
 - [Zcash Protokol Spesifikasyonu](https://zips.z.cash/protocol/protocol.pdf)
-- [Halo 2 Kitabı](https://zcash.github.io/halo2/)
+- [Halo 2. Kitap](https://zcash.github.io/halo2/)

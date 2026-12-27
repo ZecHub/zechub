@@ -9,7 +9,7 @@
 > **Hadhira:** wanaoanza ambao wamesoma Makala ya 0 hadi 5. Hapa ndipo kila kitu kinaunganishwa.
 > **Utakachobaki nacho:** muundo kamili na sahihi wa kiakili wa muamala wa faragha wa Zcash, wenye kila dhana kutoka katika mfululizo ikiwa mahali pake sahihi, na kila duara kutoka Makala ya 0 likiwa limefungwa.
 
-Tulianza, katika [Makala ya 0](article-0-shielded-transaction.md), kwa kitendawili na simulizi kuhusu bahasha zilizofungwa kwenye ubao wa umma. Kisha tulitumia makala tano kujenga sehemu zake: nyuga zenye kikomo, mikunjo duaradufu, commitment, miti ya Merkle, na mathibitisho ya maarifa sifuri [zero-knowledge proofs]. Sasa tunaziunganisha na kutazama malipo halisi ya faragha yakifanya kazi, mwanzo hadi mwisho.
+Tulianza, katika [Makala ya 0](../article-0/article-0-shielded-transaction), kwa kitendawili na simulizi kuhusu bahasha zilizofungwa kwenye ubao wa umma. Kisha tulitumia makala tano kujenga sehemu zake: nyuga zenye kikomo, mikunjo duaradufu, commitment, miti ya Merkle, na mathibitisho ya maarifa sifuri [zero-knowledge proofs]. Sasa tunaziunganisha na kutazama malipo halisi ya faragha yakifanya kazi, kuanzia mwanzo hadi mwisho.
 
 ---
 

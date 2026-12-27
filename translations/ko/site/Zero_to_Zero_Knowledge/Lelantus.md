@@ -1,129 +1,63 @@
-# Zero to Zero Knowledge: Lelantus 프로토콜
+# Zero to Zero Knowledge: 렐란투스 프로토콜
 
-**시리즈:** Zero to Zero Knowledge
+**시리즈:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-오늘은 **Lelantus**를 살펴보겠습니다!
+렐란투스는 2019년에 도입된 프라이버시 프로토콜입니다. Zerocoin을 기반으로 하며, Firo(구 Zcoin)에서 프라이버시를 보호하는 온체인 거래에 사용되었습니다. Firo는 이후 Lelantus V1.0을 종료하고 후속 프로토콜인 Spark를 채택했습니다. 이 페이지에서는 렐란투스의 기본 개념과 Firo가 이를 대체한 이유, 그리고 두 프로토콜이 Zcash와 어떻게 다른지 설명합니다.
 
-2019년에 출시된 이 프로토콜은 Zerocoin을 기반으로 합니다. **Firo** 통화(이전 명칭 Zcoin)에서 프라이버시를 보호하는 온체인 거래를 가능하게 하는 데 사용됩니다. 일부 면에서는 Zcash와 비슷하지만, 대부분의 측면에서 뚜렷이 다릅니다.
+## 상태
 
-![Lelantus intro](/content-images/Fsk18DgXsAEc0Ob-a8cd9a85d1.webp)
+| 프로토콜 | Firo 기준 상태 |
+|---|---|
+| Lelantus V1.0 | 종료되었습니다. 더 이상 새로 민트할 수 없습니다. 2024년 1월 18일 전에 소유한 코인의 상환 기간은 2025년 12월 20일경, 블록 1,223,500에서 종료되었습니다. |
+| Spark | 2024년 1월 18일부터 메인넷에서 운영 중입니다. 현재 Firo의 프라이버시 보호 거래 프로토콜입니다. |
 
----
+세부 정보와 날짜는 Firo의 공지에서 확인할 수 있습니다. [Spark is live](https://firo.org/2024/01/18/spark-is-live.html) 및 [Lelantus V1.0 redemption period closing](https://firo.org/2025/11/28/lelantus-v1-closing.html)을 참조하세요.
 
-## Zcash와 Firo 프로토콜의 기반
+## 기원
 
-- **Zcash** - **Zerocash** 프로토콜을 기반으로 합니다  
-- **Firo (Zcoin)** - **Zerocoin** 프로토콜을 기반으로 합니다
+Zcash와 Firo는 서로 다른 토대에서 출발했습니다. Zcash는 **Zerocash** 프로토콜과 zk-SNARKs을 기반으로 합니다. Firo는 **Zerocoin**을 기반으로 하며, 프라이버시 프로토콜은 다음과 같이 단계적으로 발전했습니다.
 
-![Zerocash vs Zerocoin comparison](/content-images/Fsk2Fk7WcAA81ty-92158edf6b.webp)
+1. **Zerocoin**: 최초 설계이며, 이후 건전성에 문제가 있음이 밝혀졌습니다.
+2. **Sigma**: 트러스트 셋업을 없앴지만, 고정된 액면가로만 민트할 수 있었습니다.
+3. **Lelantus**: 고정 액면가를 없앴습니다.
+4. **Spark**: 렐란투스의 후속 프로토콜로, 자체 주소와 모듈식 증명 설계를 갖추고 있습니다.
 
----
+## Sigma의 문제점
 
-## Firo 프라이버시 프로토콜의 진화
+Sigma 사용자는 고정된 액면가의 코인만 민트할 수 있었습니다. 이로 인해 익명성 집합이 액면가별로 나뉘어 각각의 집합이 더 작아졌습니다. 또한 민트와 이후 상환 사이의 타이밍 분석이 가능해졌으며, 지출 후 받은 거스름돈을 입력값과 연결할 수 있는 “오염된 거스름돈” 문제도 발생했습니다.
 
-Zcash와 마찬가지로, Firo는 익명 결제를 위해 거래정보 보호 주소를 사용합니다.
+## 렐란투스가 프라이버시를 개선한 방법
 
-**타임라인:**
-- **Zerocoin** - 건전성 증명이 깨졌습니다
-- **Sigma** - 고정 액면가 시스템
-- **Lelantus 1.0** - 올바른 보안 증명이 없었습니다
+렐란투스를 사용하면 사용자가 임의의 금액으로 코인을 민트해 하나의 더 큰 집합에 넣을 수 있습니다. 이에 따라 다음과 같은 효과가 있습니다.
 
-![Protocol evolution](/content-images/Fsk2NdaWAAAKVgH-f84ae27c48.webp)
+- 액면가별 익명성 집합을 없앱니다.
+- 민트와 상환 사이의 타이밍 공격을 줄입니다.
+- 일부만 상환해도 나머지 금액을 유지하고 금액을 숨기므로 오염된 거스름돈 문제를 없앱니다.
 
----
+## 핵심 개념
 
-## Sigma 프로토콜의 한계
+- **코인 커밋먼트.** 코인 커밋먼트는 코인의 일련번호와 금액을 이중으로 블라인드 처리하는 커밋먼트입니다. Zcash의 노트와 비슷한 역할을 합니다. 코인이 생성될 때 원장에 공개됩니다.
+- **베이스코인에서 제로코인으로.** 사용자는 투명한 “베이스코인”과 프라이버시를 보호하는 코인 사이를 이동합니다. Zcash와 마찬가지로 투명 거래는 명시적으로 선택할 수 있습니다.
+- **다중 항목 중 하나임을 증명하는 방식.** 지출자는 큰 집합에 있는 커밋먼트 중 하나가 자신의 것임을 증명하고, 잔액 확인에 필요한 값을 알아낼 수 있습니다. 이때 어떤 커밋먼트인지 공개하지 않으며 트러스트 셋업도 필요하지 않습니다. 이와 관련된 기법은 Monero의 연구에도 등장합니다([CryptoNote](/zero-to-zero-knowledge/cryptonote) 참조).
+- **Dandelion++.** Firo는 거래를 브로드캐스트하는 노드의 IP 주소를 숨깁니다. 스템 단계에서는 거래가 임의의 피어 한 곳으로 전달되고, 플러프 단계에서는 일반적인 가십 전파 방식으로 전환되므로 발신지를 추적하기 어렵습니다.
 
-Zcoin/Firo의 이전 버전에서 사용된 Σ (Sigma) 프로토콜에는 큰 한계가 있었습니다. 사용자는 고정 액면가로만 민팅할 수 있었습니다.
+## Spark: 후속 프로토콜
 
-이로 인해 익명성 집합이 작아졌고, 민팅과 상환 작업 사이에 타이밍 공격이 발생할 가능성이 생겼습니다(또한 “오염된 거스름돈” 문제도 있었습니다).
+Spark는 발신자, 수신자, 금액을 숨기도록 설계되었습니다. Firo에 따르면, Spark는 하나의 복잡한 회로 대신 각각 특정 속성을 다루는 모듈식 영지식 증명 집합을 사용하며 트러스트 셋업이 필요하지 않습니다. Spark는 투명한 Firo 주소와 별도의 자체 주소 형식을 사용합니다.
 
-![Sigma denominations](/content-images/Fsk2fxfWcAMUBDo-333a8f9df3.webp)
+2026년 8월, Firo는 여러 입력값을 사용하는 Spark 지출에 영향을 주는 취약점을 공개하고 완화 방안을 발표했습니다. 해당 보고서가 게시된 시점에는 문제가 여전히 해결 중이었으므로, 자세한 내용과 후속 상황은 [Firo의 보고서](https://firo.org/2026/08/13/spark-vulnerability-mitigated.html)를 참조하세요.
 
----
+## Zcash와의 비교
 
-## Lelantus가 프라이버시를 개선하는 방법
+| | Firo(Lelantus, 현재는 Spark) | Zcash 거래정보 보호 구역 |
+|---|---|---|
+| 기반 | Zerocoin 계보 | Zerocash 계보 |
+| 증명 시스템 | 다중 항목 중 하나임을 증명하는 방식 및 기타 영지식 증명. 트러스트 셋업 없음 | zk-SNARKs(Orchard는 트러스트 셋업이 필요 없는 Halo 2를 사용합니다) |
+| 숨김 대상 집합 | 대규모 코인 집합 | 거래정보 보호 구역의 모든 노트 |
+| 투명 거래 | 선택 사항이며 명시적으로 선택 | 선택 사항이며 명시적으로 선택 |
 
-**Lelantus**는 하나의 더 큰 집합에서 민팅할 수 있게 하여 고정 액면가 문제를 해결합니다.
+## 더 읽을거리
 
-주요 이점:
-- 고정 액면가에 따른 익명성 집합을 없앱니다
-- 소각과 상환 사이의 타이밍 공격을 줄입니다
-- 오염된 거스름돈 문제를 없앱니다
-
-**한계**: 현재 집합 크기는 **65,000 코인**으로 제한됩니다.
-
-![Lelantus advantages](/content-images/Fsk2wK3X0AA6MEe-06f29b3621.webp)
-
----
-
-## 코인 커밋먼트
-
-**코인 커밋먼트(coin commitment)**는 코인 일련번호와 코인 가치를 인코딩하는 이중 블라인드 커밋먼트입니다.
-
-이는 Zcash의 **노트(Notes)**와 비슷한 방식으로 작동합니다.
-
-코인이 생성될 때(민팅 또는 지출 거래를 통해) 코인 커밋먼트가 원장에 게시되고 저장됩니다.
-
-![Coin commitment diagram](/content-images/Fsk3AWNX0AIHya8-0ed01a73c1.webp)
-
----
-
-## 베이스코인 < - > Zerocoin 모델
-
-Lelantus는 전통적인 **베이스코인 < - > Zerocoin** 모델을 사용합니다.
-
-**중요한 특징**: 이제 잔액과 금액을 숨긴 채 일부만 상환하고 나머지를 보유할 수 있습니다.
-
-Zcash와 마찬가지로, 투명 거래는 사용자가 명시적으로 선택해야 합니다.
-
-![Lelantus flow](/content-images/Fsk3HrjXgAMgqmX-4d727febf5.webp)
-
----
-
-## 다중 후보 중 하나 증명
-
-Lelantus는 입력의 출처를 공개하지 않고, 트러스트 셋업 없이 잔액을 증명하는 데 필요한 입력값을 추출하기 위해 **다중 후보 중 하나 증명(One-of-Many Proofs)**을 활용합니다.
-
-이 증명은 **Triptych**에서도 사용됩니다(CryptoNote 스레드에서 언급했습니다).
-
-![One-of-Many Proofs](/content-images/Fsk3Z0nWIAAPD4k-b76f087018.webp)
-
----
-
-## 네트워크 계층 프라이버시: Dandelion++
-
-Firo 노드는 Zcash의 Magicbean과 동일한 네트워크 매직 값을 사용합니다.
-
-Monero와 마찬가지로, Firo는 거래를 전파하는 노드의 IP 주소를 난독화해 프라이버시를 강화하는 **Dandelion++**를 구현했습니다.
-
-**Dandelion++ 단계:**
-- **줄기 단계** - 거래를 모든 피어가 아닌 무작위 노드 1개에 전달합니다
-- **솜털 단계** - 무작위로 시작한 뒤 일반 가십 모드로 전환됩니다
-
-이로 인해 네트워크 분석을 통해 거래의 출처를 추적하기가 훨씬 어려워집니다.
-
-![Dandelion++ explanation](/content-images/Fsk4A8VWcAU84MR-538b054cab.webp)
-
----
-
-## 향후 계획: Lelantus-Spark
-
-**Lelantus-Spark**(2023년 후반 출시 예정)는 **ZIP-32 스타일 파생 방식**과 다각화 주소를 사용해 사용자가 선택할 수 있는 2단계 가시성을 도입합니다.
-
-또한 다음 기능을 지원합니다.
-- 다중 서명
-- 사용자 정의 기밀 자산
-
-이러한 기능은 Zcash Shielded Assets와 유사합니다.
-
-![Lelantus-Spark announcement](/content-images/Fsk4jXeXsAACQ3h-b53294b16e.webp)
-
----
-
-**원본 스레드 작성자: ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1641902859800150017
-
----
-
-*이 페이지는 ZecHub 위키를 위해 원본 Zero to Zero Knowledge 스레드를 바탕으로 작성되었습니다.*
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): 전체 시리즈
+- [거래정보 보호 구역](/using-zcash/shielded-pools): Zcash의 풀이 작동하는 방식
+- [Firo 기술](https://firo.org/about/tech/): Firo의 프로토콜에 대한 자체 설명

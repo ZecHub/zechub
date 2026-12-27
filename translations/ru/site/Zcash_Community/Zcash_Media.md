@@ -1,15 +1,15 @@
 <a href="https://github.com/Zechub/zechub/edit/main/site/Zcash_Community/Zcash_Media.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Zcash Media
 
-«Наша роль в этих совместных усилиях — обучать, вдохновлять и воодушевлять нынешних и будущих участников сообщества Zcash, создавая базу сторонников, способную соперничать с крупнейшими проектами и даже превосходить их».
+«Наша роль в этой совместной работе — просвещать, вдохновлять и увлекать нынешних и будущих участников сообщества Zcash, чтобы собрать вокруг проекта столько же сторонников, сколько у крупнейших проектов, и даже больше».
 
 
-## Предыстория
+## О проекте
 
-Созданные [37 LAINES](https://www.37laines.com/) на благо общества, образовательные видео Zcash Media полностью посвящены Zcash и криптовалютам. Проект финансируется программой [Zcash Community Grants](https://x.com/ZcashCommGrants) и стал важным участником экосистемы Zcash.
+Команда [37 LAINES](https://www.37laines.com/) создаёт на благо общества образовательные видео Zcash Media, посвящённые Zcash и криптовалютам. Проект получает финансирование по программе [Zcash Community Grants](https://x.com/ZcashCommGrants) и стал важным участником экосистемы Zcash.
 
 ## Видео
 
@@ -17,9 +17,10 @@
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/videoseries?si=e8-nsKxIHdk9YGY2&amp;list=PLCBF_Zq-SbAL19zav5LPfNzXNPNP9IOeb"
-    title="Плейлист Zcash Media"
+    title="Zcash Media Playlist"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
+    

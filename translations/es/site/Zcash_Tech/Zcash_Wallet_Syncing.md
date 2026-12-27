@@ -1,95 +1,135 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Zcash_Wallet_Syncing.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Editar página"/>
 </a>
 
-# Zcash Sincronización de billeteras [Wallet Syncing]
+# Sincronización de billeteras de Zcash
 
-## TL;DR
+> La sincronización permite que una billetera encuentre sus propios fondos blindados. Es lenta porque Zcash no puede dejar que un servidor haga la búsqueda, así que cada billetera tiene que hacer parte del trabajo por su cuenta.
 
-* Debido a que las transacciones blindadas [shielded] de Zcash ocultan sus detalles, un servidor no puede simplemente consultar el saldo de una billetera como puede hacerlo con monedas transparentes [transparent] como Bitcoin o Ethereum.
-* Las billeteras ligeras descargan pequeños «bloques compactos» [compact blocks] de un servidor especializado (lightwalletd) y descifran por sí mismas los datos pertinentes con sus claves privadas.
-* Descifrar y procesar esos bloques lleva tiempo, por lo que las billeteras usan métodos de sincronización más rápidos para permitirte usar tus fondos antes.
-* Enfoques destacados: Warp Sync (YWallet), gasto antes de la sincronización [Spend-before-sync] (Zcash Mobile Wallet SDK V2), Blaze Sync (Zecwallet) y el DAGSync propuesto.
-* Estos métodos generalmente intercambian memoria adicional o capacidad de procesamiento por una sincronización más rápida.
+## En resumen
 
-## Explicación principal
+- Un servidor no puede consultar un saldo blindado como lo hace con Bitcoin, porque las transacciones blindadas ocultan sus detalles.
+- Las billeteras ligeras descargan bloques compactos pequeños de un servidor como lightwalletd y descifran localmente los datos pertinentes con sus claves.
+- Descifrar y procesar esos bloques lleva tiempo, así que las billeteras usan estrategias más rápidas para que puedas gastar antes.
+- La mayoría de estas estrategias intercambian memoria o capacidad de procesamiento adicional por velocidad.
 
-### Cómo funciona la sincronización de Zcash
+## Por qué es difícil sincronizar
 
-Zcash usa pruebas zero-knowledge [proofs] para proteger los detalles de las transacciones frente a partes no autorizadas. Esta privacidad [privacy] dificulta la sincronización de las billeteras ligeras porque no almacenan toda la blockchain localmente y, en su lugar, dependen de un servidor para obtener la información necesaria. Con Bitcoin o Ethereum, los servidores pueden indexar la blockchain y devolver rápidamente los datos de la cuenta. Pero con Zcash, el servidor no puede ver los detalles de las transacciones. Entonces, ¿cómo puede una billetera ligera sincronizar su saldo e historial sin descargar y descifrar por sí misma toda la blockchain?
+Zcash usa pruebas zero-knowledge para ocultar los detalles de las transacciones a quienes no participan en ellas. Imagina la red como una enorme sala de correo llena de cajas cerradas. Con una moneda transparente, el empleado puede leer las etiquetas y decirte cuáles cajas son tuyas. Con Zcash, las etiquetas están ocultas, así que tu billetera tiene que tomar sus claves y probar discretamente las cajas por su cuenta.
 
-Zcash resuelve este problema combinando varios enfoques. Cuenta con un servidor especializado, lightwalletd, que filtra los datos de un nodo completo [full node] y conserva solo lo necesario para identificar transacciones. Estos datos se denominan bloques compactos y son mucho más pequeños que los bloques originales. Las billeteras ligeras primero descargan estos bloques compactos del servidor lightwalletd y luego los descifran con sus claves privadas.
+Una billetera ligera no almacena toda la blockchain. Depende de un servidor, pero este no puede ver los detalles de las transacciones, así que no puede responder «¿cuál es mi saldo?». Zcash resuelve esto dividiendo el trabajo:
 
-Incluso descifrar y procesar estos bloques compactos puede llevar un tiempo considerable, especialmente cuando hay muchas transacciones por bloque. Por ello, las billeteras usan distintos métodos para acelerar la sincronización y permitirte usar tus fondos lo antes posible.
+1. **Bloques compactos.** Un servidor como lightwalletd toma datos de un nodo completo y conserva solo lo que una billetera necesita para identificar sus transacciones. Estos bloques compactos son mucho más pequeños que los bloques completos.
+2. **Descifrado local.** La billetera descarga los bloques compactos e intenta descifrar cada salida blindada con sus propias claves. Las que se descifran son sus pagos. Esto se llama descifrado de prueba.
+3. **Contabilidad local.** Para gastar una nota, la billetera también conserva un testigo, una prueba de que la nota está en el árbol de compromisos. Mantener los testigos actualizados forma parte del trabajo de sincronización.
 
-## Visual / Analogía
+<div className="my-5 mx-auto" style={{ maxWidth: 640 }}><img src="/content-images/wallet-sync-merkle-tree.svg" alt="Un árbol Merkle: ocho transacciones se hashean individualmente y luego de dos en dos, hasta llegar a un único hash raíz" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
-Imagina la blockchain como una enorme sala de correo llena de cajas cerradas. Con una moneda transparente, el empleado de la sala de correo puede leer las etiquetas y decirte al instante qué cajas son tuyas. Con Zcash, las etiquetas están ocultas — por lo que tu billetera debe tomar sus claves y revisar discretamente las cajas por sí misma para encontrar las que puede abrir. Los métodos de sincronización siguientes son distintas estrategias para revisar esas cajas más rápido.
+Incluso los bloques compactos llevan tiempo para procesarse, sobre todo cuando contienen muchas transacciones. Cada método que se describe a continuación ofrece una forma distinta de reducir esa espera. Consulta [Nodos Lightwallet](/zcash-tech/lightwallet-nodes) para conocer el lado del servidor.
 
-## Análisis detallado
+## Resumen de los enfoques
 
-### Warp Sync
+| Enfoque | Idea principal | Dónde aparece | Estado |
+|---|---|---|---|
+| Exploración no lineal y gasto antes de sincronizar | Explorar primero los rangos con mayor probabilidad de contener notas que se puedan gastar | Zcash Android SDK (función inestable), Zingo's [Pepper Sync](/zcash-tech/pepper-sync) | Pepper Sync está publicado; según su README, la función del SDK seguía en desarrollo |
+| Slipstream | Descarga paralela de bloques, árbol de compromisos disperso y persistencia diferida | Publicado por Znewco, la empresa detrás de Zodl (AGPL-3.0) | Publicado; las pruebas de rendimiento son autoinformadas |
+| Warp Sync | Descifrado de prueba reimplementado, actualizaciones de testigos más económicas y filtro de spam del lado del servidor | Ywallet y Zkool («Warp Sync 2») | Ywallet ya no recibe mantenimiento; las afirmaciones de Zkool son propias |
+| Blaze Sync | Explorar hacia atrás desde el bloque más reciente y ejecutar las etapas de sincronización en paralelo | Zecwallet | Histórico: su responsable dejó el proyecto en 2022 |
+| DAGSync | Seguir la cadena de gastos desde notas conocidas hasta las notas sin gastar actuales | Propuesta de Jack Grigg (str4d), julio de 2022 | Propuesta; no se ha confirmado su lanzamiento |
+| Recuperación no observable | Obtener solo tus propios datos y ocultar qué solicitaste | [PIR](/zcash-tech/private-information-retrieval), [Tachyon](/zcash-tech/project-tachyon), OMR | Investigación |
 
-Warp sync es una función de YWallet que omite los pasos intermedios de descifrar y procesar cada bloque compacto, saltando directamente al resultado final.
+## Gasto antes de sincronizar y exploración no lineal
 
-Para hacerlo, utiliza matemáticas y criptografía para calcular el resultado final sin recorrer cada paso.
+El gasto antes de sincronizar permite gastar fondos poco después de abrir la billetera, sin esperar a que termine una sincronización completa. Funciona al explorar los bloques en un orden no lineal. En lugar de procesar la red desde el bloque más antiguo hasta el más reciente, la billetera explora varios rangos; por lo general, busca transacciones recientes mientras se siguen descargando los bloques más antiguos. Si encuentra una nota reciente sin gastar, puedes gastarla de inmediato. El costo es un poco más de memoria y capacidad de procesamiento.
 
-Warp sync puede procesar miles de bloques por segundo, mucho más rápido que el método de sincronización habitual. Esto significa que los usuarios de YWallet pueden disfrutar de un rendimiento rápido y fluido, incluso con cientos de miles de transacciones y notas [notes] recibidas en sus cuentas.
+El README del SDK Zcash Android incluye un algoritmo «Gasto antes de sincronizar» entre sus funciones inestables, indica que su procesador de bloques compactos procesa bloques del servidor lightwalletd en orden no lineal y dice que la función aún está en desarrollo. El mismo README incluye un aviso de fin de soporte que identifica la versión 4.0.0 como la versión final del SDK, así que comprueba qué SDK usa tu billetera.
 
-Además de esta técnica de omisión de pasos, YWallet puede procesar varios bloques simultáneamente, distribuyendo la carga entre el hardware disponible para hacer el proceso aún más rápido.
+Zingo's [Pepper Sync](/zcash-tech/pepper-sync) es una implementación publicada de esta idea. Su paquete asigna prioridades a los rangos de bloques y explora primero los de mayor prioridad; además, permite pausar y reanudar el proceso.
 
-Lee más sobre [Warp Sync](https://ywallet.app/warp/)
+## Slipstream
 
-> Warp sync se describe aquí como una técnica de sincronización. Ywallet ya no recibe mantenimiento y no se actualizará para Ironwood, por lo que no es una billetera que se deba instalar hoy.
+Slipstream es un motor de sincronización de código abierto para billeteras ligeras Zcash, escrito en Rust y mantenido por Znewco, Inc. (Zcash Open Development Lab) en la organización zodl-inc de GitHub. Deja la criptografía y la lógica de la billetera a los paquetes librustzcash sin modificar y se encarga de la coordinación: descarga paralela de bloques, árbol de compromisos disperso, persistencia diferida, seguimiento de la punta y política de transporte Tor. Su README indica que genera la misma base de datos de billetera que la ruta de referencia.
 
-### Gasto antes de la sincronización
+El README incluye pruebas de rendimiento de una billetera en cuatro dispositivos. En una MacBook Pro con chip M4, informa una sincronización de unos 20 segundos, frente a los 22 minutos y 30 segundos del SDK de referencia; en un iPad de 2016, informa 4 minutos y 43 segundos, frente a 1 hora y 4 minutos. Son mediciones del propio proyecto, no pruebas independientes, y dependen de la billetera y el dispositivo. El proyecto tiene licencia AGPL-3.0-only y ofrece licencias comerciales.
 
-El gasto antes de la sincronización es una nueva función de Zcash Mobile Wallet SDK V2 que permite a los usuarios gastar fondos instantáneamente al abrir su billetera, sin esperar a que finalice la sincronización completa de la billetera. Esta función acelera el descubrimiento del saldo disponible para gastar de la billetera y mejora la experiencia de usuario.
+Por separado, un boletín ZecHub del 25 de junio de 2026 informó que Zodl 3.6.0 sincroniza las billeteras nuevas desde la punta actual de la red y omite la exploración innecesaria.
 
-El gasto antes de la sincronización funciona mediante un algoritmo de sincronización de bloques compactos que procesa bloques del servidor lightwalletd en un orden no lineal. Esto significa que, en lugar de esperar a que un bloque se procese por completo antes de continuar, las billeteras pueden usar un poco más de memoria y capacidad de procesamiento para examinar diferentes secciones de la blockchain. Por lo general, examina distintos rangos, buscando transacciones más recientes mientras se descargan y procesan los bloques más antiguos. Si se descubre una nota reciente sin gastar, estará disponible de inmediato.
+## Warp Sync
 
-<a href="">
-    <img src="/content-images/363d08df-b7b7-461b-a386-251d9ad702ca-a857cd8385.webp" alt="" width="140" height="150"/>
-</a>
+Warp es un motor de sincronización del desarrollador de Ywallet, Hanh. Se anunció en acceso anticipado en el foro comunitario Zcash el 6 de septiembre de 2024 para reemplazar el motor de Ywallet. Según esas publicaciones, reimplementó el descifrado de prueba, dejó de enviar y hashear compromisos de notas basura solo para actualizar los testigos y usa un filtro de spam del lado del servidor que descarta transacciones con más de 32 salidas. También divide los rangos de bloques extensos en secciones más pequeñas.
 
-### Blaze Sync
+En la prueba del propio autor, sincronizó una billetera desde la activación de Sapling en unos 5 minutos en una Mac Air M1 con un servidor local, frente a 1 hora y 26 minutos sin el filtro de spam. Un usuario del foro informó que tardó unos 8 minutos en una Intel i7 con un servidor remoto. En esa prueba, el filtro también descartó por error 7 transacciones, lo que muestra el costo de filtrar. Estas cifras son del desarrollador y de un usuario; no son pruebas de rendimiento independientes. Consulta el [hilo del foro](https://forum.zcashcommunity.com/t/warp-the-next-engine-for-ywallet/48722) y [Warp Sync](https://ywallet.app/warp/).
 
-Desarrollado por el equipo de Zecwallet, Blaze sync es un algoritmo de sincronización para billeteras ligeras que examina la blockchain hacia atrás, comenzando por el bloque más alto y reciente y retrocediendo.
+> Ywallet ya no recibe mantenimiento y no se actualizará para Ironwood, así que no es una billetera para instalar hoy. Su sucesor es Zkool, que se describe como sucesor de Ywallet y dice sincronizar con «Warp Sync 2». Esa afirmación sobre la velocidad proviene de sus desarrolladores.
 
-Esto permite a la billetera encontrar notas gastadas antes que las recibidas, mientras pone a disposición notas previamente no gastadas sin esperar a que finalice el proceso completo de sincronización.
+## Blaze Sync
 
-Además, utiliza Out-of-Order Sync desacoplando entre sí los componentes de la sincronización — descargar bloques, realizar descifrados de prueba y actualizar testigos — y procesándolos en paralelo. Esto requiere más recursos de memoria y CPU, pero aumenta la velocidad de sincronización en X5.
+Desarrollado por el equipo de Zecwallet, Blaze Sync exploraba la blockchain hacia atrás, empezando por el bloque más reciente. Así, la billetera podía encontrar las notas gastadas antes que las recibidas y habilitar para gastar las notas sin gastar sin esperar a que terminara la sincronización completa. También desacoplaba las etapas de sincronización (descarga de bloques, descifrado de prueba y actualización de testigos) y las ejecutaba en paralelo, lo que requería más memoria y CPU a cambio de velocidad. Es una solución histórica: en mayo de 2022, el responsable de Zecwallet anunció que dejaría el proyecto y dijo que la billetera quedaría obsoleta durante los seis meses siguientes si ningún equipo nuevo se hacía cargo ([hilo del foro](https://forum.zcashcommunity.com/t/future-of-zecwallet/41681)). En junio de 2022 apareció un fork comunitario en la organización zingolabs.
 
-### DAGSync
+## DAGSync
 
-DAGSync es un algoritmo de sincronización propuesto que busca mejorar la experiencia de usuario de las billeteras blindadas de Zcash al acelerar la sincronización.
+DAGSync es un algoritmo de sincronización de billeteras propuesto por Jack Grigg (str4d) el 20 de julio de 2022. Las transacciones de una billetera forman un grafo acíclico dirigido (DAG): los fondos fluyen desde las transacciones de origen, pasan por los gastos y llegan a las notas sin gastar. En lugar de explorar la red de forma lineal, DAGSync sigue esa cadena de gastos desde las notas conocidas hasta las notas sin gastar actuales de la billetera, mediante el descifrado dirigido. El objetivo es ofrecer antes un límite inferior del saldo que se pueda gastar y completar el saldo más adelante. Cuando se publicó, la entrada indicaba que el equipo central de ECC trabajaba en implementarlo en los paquetes Zcash Rust. La entrada no dice si se lanzó, y esta página no pudo confirmarlo. Consulta la [entrada original](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/).
 
-Utiliza un [Grafo Acíclico Dirigido (DAG)](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/) para representar las dependencias entre notas, testigos y anuladores [nullifiers] en una billetera de Zcash.
+<div className="my-5 mx-auto" style={{ maxWidth: 380 }}><img src="/content-images/wallet-sync-dag.svg" alt="Un grafo acíclico dirigido con cinco nodos, de la a a la e, cuyas flechas solo apuntan hacia adelante y nunca regresan a un nodo" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
-Un DAG es una estructura de datos que consta de nodos [nodes] y aristas, donde cada arista tiene una dirección que indica una relación entre dos nodos. Un DAG no tiene ciclos, lo que significa que no hay forma de comenzar desde un nodo y seguir las aristas de regreso al mismo nodo.
+## ¿Los bloques de 25 segundos ralentizan la sincronización?
 
-<a href="">
-    <img src="/content-images/eee7e08d-5c98-4c88-a48e-12f7a92a195f-316493530f.webp" alt="" width="110" height="230"/>
-</a>
+NU7 redujo el tiempo objetivo por bloque de 75 a 25 segundos, así que las billeteras ven tres veces más bloques. Una prueba comunitaria publicada para la propuesta de 25 segundos midió el tiempo de exploración con el SDK Swift de Zodl (v0.18.1-beta) en un simulador de iPhone 17, usando un lightwalletd simulado con transacciones reales de la red principal. Con la misma cantidad de acciones Orchard, triplicar la cantidad de bloques aumentó el tiempo de exploración en unos 18 milisegundos (aproximadamente un 2 %), y el autor concluyó que el costo de exploración depende de la cantidad de acciones, no de la cantidad de bloques. El autor coescribió la propuesta, hizo la prueba en un simulador y no en un dispositivo real, y no midió el tiempo de descarga, así que considera este un resultado limitado ([HackMD](https://hackmd.io/@FK8-oLpkSJ6U-VQEemQY7A/HkqDYuy2bg)).
 
-## Implicaciones prácticas
+## Más allá de una exploración más rápida
 
-Curiosamente, todos estos mecanismos buscan abordar las preguntas planteadas por Zcash Security en su publicación sobre [Mensajería privada escalable](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/) y su relación con los sistemas de pago privados. Algunos incluso dan el paso adicional de descargar todos los datos de memo de los servidores, excepto los datos exclusivos de una dirección [address], aumentando la privacidad a costa de algunos recursos adicionales.
+Una exploración más rápida sigue haciendo que la billetera procese muchos datos. Hay dos líneas de trabajo que intentan evitarlo.
 
-Además, Zcash Foundation ha estado analizando otras alternativas para mejorar el rendimiento de las billeteras ligeras. Ese es el caso de [Recuperación de mensajes inconsciente (OMR)](https://zfnd.org/oblivious-message-retrieval/), una construcción que la fundación ha estado estudiando «para determinar si ofrece una posible solución a los recientes problemas de rendimiento que han afectado a los usuarios de billeteras de Zcash».
+- **Recuperación no observable.** Zcash Foundation ha estudiado [Oblivious Message Retrieval (OMR)](https://zfnd.org/oblivious-message-retrieval/) para determinar si podría resolver los problemas de rendimiento recientes que afectan a los usuarios de billeteras. [La recuperación privada de información](/zcash-tech/private-information-retrieval) permite que una billetera obtenga un elemento sin que el servidor sepa cuál.
+- **Trasladar los detalles del pago fuera de la red.** [El proyecto Tachyon](/zcash-tech/project-tachyon) es una propuesta para dejar de usar la blockchain para entregar secretos de pago, de modo que las billeteras no tengan que recurrir al descifrado de prueba. Aún no está activo.
+
+La publicación de Zcash Security sobre [mensajería privada escalable](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/) plantea el mismo problema. Algunas billeteras también descargan todos los datos de memo, salvo los que pertenecen a una dirección; esto mejora la privacidad a costa de recursos adicionales.
 
 ## Errores comunes
 
-**Suponer que el servidor lightwalletd conoce tu saldo.** El servidor solo entrega bloques compactos; tu billetera los descifra e interpreta localmente con tus propias claves.
+- **Suponer que el servidor conoce tu saldo.** Solo entrega bloques compactos. Tu billetera los descifra e interpreta localmente con tus propias claves.
+- **Detener la sincronización demasiado pronto.** Algunos métodos permiten gastar los fondos recientes antes de que termine la sincronización, pero el historial antiguo y las notas pueden seguir procesándose.
+- **Comparar la sincronización de Zcash con la sincronización de una red transparente.** Un proceso más lento puede ser el costo de preservar la privacidad. La billetera realiza un trabajo que un servidor de monedas públicas haría al leer abiertamente tu cuenta.
 
-**Detener la sincronización demasiado pronto.** Algunos métodos ponen a disposición fondos recientes que se pueden gastar antes de que se complete una sincronización total, pero el historial y las notas más antiguas pueden seguir en proceso.
+## Preguntas frecuentes
 
-**Comparar directamente la sincronización de Zcash con la sincronización de una red transparente.** Una ruta más lenta puede ser el costo de preservar la privacidad, no un defecto — la billetera está realizando un trabajo que, de otro modo, haría un servidor de moneda pública al leer abiertamente tu cuenta.
+<FaqItem q="¿Por qué tarda tanto en sincronizarse mi billetera?">
 
+La billetera tiene que intentar descifrar por sí misma las salidas blindadas, y el esfuerzo depende del tamaño de la red, no de cuántos pagos recibiste. Una billetera que estuvo cerrada durante un tiempo tiene más trabajo pendiente.
+
+</FaqItem>
+
+<FaqItem q="¿El servidor conoce mi saldo cuando sincronizo?">
+
+No. El servidor envía bloques compactos y no ve qué salidas se descifran en tu billetera. En la página [Nodos Lightwallet](/zcash-tech/lightwallet-nodes) se explica qué más puede observar un servidor de billeteras ligeras.
+
+</FaqItem>
+
+<FaqItem q="¿Puedo gastar antes de que termine la sincronización?">
+
+En las billeteras que exploran de forma no lineal, sí, con las notas que la billetera ya encontró. El historial antiguo puede seguir cargándose.
+
+</FaqItem>
+
+<FaqItem q="¿La sincronización será más rápida?">
+
+Varios equipos trabajan en ello y algunos publican pruebas de rendimiento, pero esas cifras provienen de los propios proyectos. Los enfoques que evitan por completo la exploración, como la recuperación no observable y Tachyon, son investigaciones o propuestas y aún no están activos.
+
+</FaqItem>
 
 ## Páginas relacionadas
 
-- [Nodos de Lightwallet](/zcash-tech/lightwallet-nodes) — la infraestructura de lightwalletd de la que dependen las billeteras ligeras.
-- [Claves de visualización](/zcash-tech/viewing-keys) — las claves que usan las billeteras para detectar y descifrar sus propias notas.
-- [Pepper Sync](/zcash-tech/pepper-sync) — otro enfoque para la sincronización de billeteras de Zcash.
-- [FROST](/zcash-tech/frost) — autoridad de firma distribuida para ZEC blindado.
+- [Nodos Lightwallet](/zcash-tech/lightwallet-nodes) - la infraestructura lightwalletd de la que dependen las billeteras ligeras
+- [Claves de visualización](/zcash-tech/viewing-keys) - las claves que usan las billeteras para detectar y descifrar sus propias notas
+- [Pepper Sync](/zcash-tech/pepper-sync) - el motor de sincronización de Zingo, con exploración no lineal
+- [Recuperación privada de información](/zcash-tech/private-information-retrieval) - obtener datos sin revelar qué solicitaste
+- [El proyecto Tachyon](/zcash-tech/project-tachyon) - una propuesta para eliminar el descifrado de prueba
+- [Altura de nacimiento de la billetera](/using-zcash/wallet-birthday-height) - el bloque desde el que una billetera empieza a explorar al restaurarla
+- [FROST](/zcash-tech/frost) - autoridad de firma distribuida para ZEC blindadas
+
+## Recursos
+
+- [Slipstream sobre GitHub](https://github.com/zodl-inc/slipstream)
+- [DAGSync: billeteras Zcash con reconocimiento de grafos](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/)
+- [Recuperación de mensajes no observable](https://zfnd.org/oblivious-message-retrieval/)
+- [El dinero privado escalable necesita mensajería privada escalable](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/)

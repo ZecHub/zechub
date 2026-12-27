@@ -101,7 +101,7 @@ EU 회원국마다 규제 환경이 달라 원활한 통합이 어려우며, 분
 
 CBDC라는 미지의 영역에 발을 들이는 분들에게 자료는 나침반이 되어 줍니다.
 1. 국제결제은행([BIS](https://www.bis.org/search?keywords=cbdc))
-2. 국제통화기금([IMF](https://web.archive.org/web/20260708111341/https://www.imf.org/en/about))
+2. 국제통화기금([IMF](https://www.imf.org/en/about))
 3. 연구 논문([paper](https://papers.ssrn.com/searchresults.cfm?term=CBDC))
 4. 학술지([journal](https://www.bis.org/publ/work976.pdf))
 5. C.E.I 기사([Article](https://cei.org/blog/central-banks-are-watching-lets-watch-them-back/))

@@ -4,145 +4,87 @@
 
 # Halo
 
+Halo nye mɔ si wòato aka ɖe edzi be nuɖoɖo (computation) wòwɔ nyuie, eye wòŋlɔ nuŋɔŋlɔ (data) siwo le eme la ɖe go o, eye hiã be woawɔ gaɖoɖo aɖe si me nyawo le ɣaɣla (secret) la o, hafi woaɖo eƒe ɖoɖo. Sean Bowe ke eŋu le Electric Coin Company, eye eƒe dɔwɔwɔ ƒe ɖoɖo si wozãna le dɔ me, Halo 2, nye ɖaseɖigbalɛ ƒe ɖoɖo si wozãna le Zcash ƒe Orchard ɣaɣla gaƒuƒoƒo me.
+
 ## TL;DR
 
-Halo nye zero-knowledge ɖaseɖigbalɛ [proof] (ZKP) ƒe ɖoɖo si me mɔ̃ ƒe ɖoɖo xexlẽnuwo [trusted setup] mele o, eye wòte ŋu wɔ ɖaseɖigbalɛwo ƒe wo nɔewo me gbugbɔ ƒoƒo, si Sean Bowe kpɔ le Electric Coin Co. Eɖe mɔ̃ ƒe ɖoɖo xexlẽnuwo ƒe hiahiã ɖa, eye ewɔe be ɖaseɖigbalɛwo ƒe wo nɔewo me gbugbɔ ƒoƒo nanye nusi wòate ŋu wɔ, si nye Zcash ƒe nu ƒe dziyiyi [scaling] kple dedienyenye ƒe mɔɖoɖo si le fifia ƒe gɔmeɖoƒe.
+- Halo nye zero-knowledge ɖaseɖigbalɛ ƒe ɖoɖo (zk-SNARK), si me hiã mɔ̃ ƒe ɖoɖo xexlẽnuwo o, eye wò kplɔa recursion.
+- Sean Bowe ke eŋu ([Halo ƒe agbalẽ](https://eprint.iacr.org/2019/1021.pdf)); Halo 2 nye Rust ƒe dɔwɔwɔ ɖoɖo.
+- Zcash zãna Halo 2 le Orchard gaƒuƒoƒo me, si wowɔ dɔ le kplim le NU5 ŋkeke May 31, 2022 (woate ŋu asubɔ le eŋu ko tso Ironwood, NU6.3).
+- Woɖe eƒe ŋɔŋlɔwo ɖa le [MIT kple Apache 2.0](https://github.com/zcash/halo2#readme) ƒe ŋɔŋlɔdzɔdzɔ me.
 
-- **Nu si wònye:** zk-SNARK ƒe ɖoɖo si me gbugbɔ ƒoƒo wɔa dɔ nyuie, eye mɔ̃ ƒe ɖoɖo xexlẽnuwo ƒe vɔsa mele o.
-- **Nu ka ta wòle vevie:** Zcash ƒe Orchard ɣaɣla [shielded] gaƒuƒoƒo [pool], si wɔ dɔ kple NU5 le 2022 me, zãa Halo 2 — nyadzɔdzɔ me dɔwɔwɔ si wotsɔ gɔmeɖeɖe sia wɔe.
-- **Nɔnɔme vevi:** "Toxic waste" aɖeke metsɔ tso vɔsa ƒe mɔɖoɖowɔwɔwo me o, eye ɖaseɖigbalɛwo ate ŋu aɖo ɖase kple ɖaseɖigbalɛ bubu siwo menye woƒe xexlẽme o.
-- **Mɔ̃ na ame be wòazã:** Halo 2 nye dɔwɔnu si ƒe teƒe ŋuti nya le ame sia ame ƒe asi me le [MIT kple Apache 2.0](https://github.com/zcash/halo2#readme) te, eyata ame sia ame le ekosystem me ate ŋu atu ɖe edzi.
+## Nu si dzɔ le 2026
 
----
+Halo 2 kple eƒe ŋgɔgbe ƒe nuŋlɔɖoɖo ƒe dedie ƒe dzɔdzɔme si gbɔ̃ le 2026. Le May 29, dɔdzikpɔlaawo ke dɔwɔwɔ ƒe ɖoɖo ƒe vodada aɖe le Orchard circuit me: nu si wòle be woaɖo ɖe eme la menɔ eme o le gadget si wɔa variable-base scalar multiplication (CVE-2026-54496) me. Le nuŋɔŋlɔ me la, ekema ɖaseɖigbalɛ wɔla si me dzɔ o la ate ŋu awɔ ɖaseɖigbalɛ si dzi woate ŋu axɔe be enye nyateƒe, eye esia ate ŋu ade asi nuwo ŋu alo aɖe nuwo le Orchard gaƒuƒoƒo me. Vodada la nɔ eme tso esime NU5 wòwɔ dɔ le le 2022. Eŋu kpɔɖeŋu aɖeke mele be woɖe asi le eŋu kpɔ o.
 
-## Gɔmeɖeɖe Vevi
+- **June 2:** soft fork si wɔ kɔkɔe la ɖe asi le Orchard gaɖoɖowo ŋu.
+- **June 3:** [NU6.2](/zcash-tech/nu6-2) ɖo circuit la (`halo2_gadgets` 0.5.0 kple `orchard` 0.14.0) eye wòŋlɔ Orchard ƒe dɔwɔwɔ gɔme.
+- **July 28:** [Ironwood (NU6.3)](/zcash-tech/ironwood) kɔ gaƒuƒoƒo yeye aɖe ɖe eme, eye Orchard zu si woate ŋu asubɔ le eŋu ko.
 
-Halo nye zero-knowledge ɖaseɖigbalɛ ƒe ɖoɖo si me mɔ̃ ƒe ɖoɖo xexlẽnuwo mele o, eye wòte ŋu wɔ wo nɔewo me gbugbɔ ƒoƒo, si Sean Bowe kpɔ le Electric Coin Co. Eɖe mɔ̃ ƒe ɖoɖo xexlẽnuwo ɖa eye ena be Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] ƒe nu ƒe dziyiyi nanɔ sɔ gbɔ. Halo nye zero-knowledge ɖaseɖigbalɛ ƒe ɖoɖo gbãtɔ si me dɔwɔwɔ nyuie kple wo nɔewo me gbugbɔ ƒoƒo le — ame geɖe bua be enye sayensi ƒe dɔkpɔkpɔ gã aɖe.
+Nu si woɖe ɖe go le nyatakakadzraɖoɖo la me la ɖe nu si wòle be woaɖo ɖe eme la ƒe gbegblẽɖeɖe le circuit gadget ɖeka me. Edi be gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe la ɖe nu vɔ̃ siwo ate ŋu adzɔ la ƒe kpɔɖeŋu ɖe anyi, elabena ekpea nu siwo ate ŋu ado go le gaƒuƒoƒo aɖe me. Le July 2026 me, zkSecurity ɖe [audit of the fixed code](https://reports.zksecurity.xyz/reports/zcash-orchard/) ɖa (orchard 0.14.0 kple halo2_gadgets 0.5.0), si Tachyon Foundation bia, eye eƒe nyatakakadzraɖoɖo la gblɔ be nu siwo wòkpɔ la menɔa anyi na Orchard protocol si wozãna fifia ƒe dedie o.
 
-![halo](/content-images/_unavailable.svg "halo")
+## Nu ka ta wòle be Halo na wò
 
-### Akpa eveawo
+### Mɔ̃ ƒe ɖoɖo xexlẽnuwo mele eme o
 
-- **Polynomial Commitment Scheme.** Ena be ame si dea adzɔgbeɖeɖe [commitment] te polynomial aɖe ate ŋu adee te kple agbalẽkpa kpuie aɖe, si ame si le kpɔɖeŋu wɔm ate ŋu azã atsɔ akpɔ polynomial si wode adzɔgbeɖeɖe te la ƒe xexlẽme siwo wogblɔe la ƒe nyateƒe.
-- **Polynomial Interactive Oracle Proof.** Ame si le kpɔɖeŋu wɔm bia be ame si dea ɖase fia (algorithm aɖe) naʋu adzɔgbeɖeɖeawo katã le teƒe siwo wòtsɔe, kple polynomial adzɔgbeɖeɖe ƒe ɖoɖo la, eye wokpɔe be sɔsɔme le wo dome nyateƒetɔ.
+Zcash gaƒuƒoƒowo siwo va do ŋgɔ la zã ɖaseɖigbalɛ ƒe ɖoɖowo (BCTV14 na Sprout, Groth16 na Sapling) siwo bia be woawɔ gaɖoɖo ɖeka be woaɖo parameter siwo le mɔ gbogboa dzi. Ne woɖe asi le ŋkuɖoɖo si le parameter mawo me la, si woyɔna be "toxic waste", la dzi kpɔ, ame aɖe ate ŋu awɔ ɖaseɖigbalɛ siwo me nyateƒe mele o. Woawɔ gaɖoɖowo la kple ŋudzedze, gake wobia be amewo katã nɔ axɔe se be woɖe ŋkuɖoɖo la ɖa.
 
-### Mɔ̃ ƒe ɖoɖo xexlẽnuwo mele o
+Halo ɖea gaɖoɖo sia ɖa. Gaɖoɖo alo ŋkuɖoɖo aɖeke mele eme o, eya ta nu aɖeke mele si wòle be woaɖe ɖa o, eye hiã be woaxɔ ŋudzedze le eŋu le mɔ yeye siwo adze egome la me o.
 
-zk-SNARK ƒe tutuwo aɖewo, abe Groth16 ene, hia mɔ̃ ƒe ɖoɖo xexlẽnuwo be woawɔ woƒe ame katã ƒe parameterwo, si woyɔna be common reference string (CRS). Woma CRS la na ɖasefiawo kple ɖasekpɔlawo; menye ɣaɣla si wòle be wòatsrɔ̃ o. Ele be woaɖe ɣaɣla ƒe titina nu si tututu ma ƒe wɔwɔ hea, si woyɔna be "toxic waste", ɖa. Dedie multi-party computation [secure multi-party computation] ate ŋu ama mɔ̃ sia nava dze ame geɖewo dome: Ceremonia la nye dedie ne ame ɖeka le hã le eƒe katãwo dome de asi protocol la me eye wòatsrɔ̃ eƒe ɣaɣla ƒe kpekpeɖeŋu. Kpɔ ECC ƒe [ame katã ƒe parameterwo kple toxic waste ƒe gɔmeɖeɖe](https://zodl.com/snark-parameters/).
+### Recursion
 
-Zcash ƒe Sprout kple Sapling ɣaɣla gaƒuƒoƒowo zã mɔ̃ ƒe ɖoɖo xexlẽnuwo [trusted-setup] ƒe ɖaseɖigbalɛ ƒe ɖoɖowo, BCTV14 kple Groth16 le woƒe ɖeɖe me. Woƒe dukɔ ƒe parameterwo [public parameters] gale afɔku hã be woatsɔ awɔ ɖaseɖigbalɛ kple akpɔe. Nɔnɔme si ƒe amegã le nye be, ɖoɖo ƒe nyagbe nuwo [secret setup material] wɔe ɖe asi mea, si ate ŋu ana ɖaseɖigbalɛ siwo menye nyateƒe o nadzɔ; CRS ŋutɔ ƒe tata afia wɔwɔ le mɔ̃ me eye mena nyagbe nuwo ma ƒe ɖeɖe o.
+Recursive ɖaseɖigbalɛ ƒe ɖoɖo kplɔnu gblɔ be ɖaseɖigbalɛ ɖeka ate ŋu aɖe ɖaseɖigbalɛ bubuwo ƒe nyateƒe afia, eya ta dɔ siwo woɖo ƒe akpa gã aɖe la nɔa ɖaseɖigbalɛ sue ɖeka me, si wò kɔkɔ na woakpɔe. Hafi Halo, esia bia mɔ̃ ƒe ɖoɖo xexlẽnuwo alo kɔmputa ƒe dɔwɔwɔ geɖe.
 
-Halo ƒoa recursive ɖaseɖigbalɛ ƒe ɖoɖo kple polynomial adzɔgbeɖeɖe ƒe ɖoɖo si tso inner product ƒe argument me. Eƒe dukɔ ƒe parameterwo mehia mɔ̃ ƒe ɖoɖo xexlẽnuwo ƒe vɔsa alo ɣaɣla setup trapdoor ƒe tsrɔ̃. [Halo 2 ƒe agbalẽ la gblɔ dukɔ ƒe group parameterwo siawo ŋuti](https://zcash.github.io/halo2/background/pc-ipa.html#setup). Esia to vɔsa me wodzi structured reference string si ate ŋu woatrɔe la gbɔ.
+Halo ƒe mɔ̃ si wòle vevie la nye **nested amortization** (nested amortization): Etsɔa dɔwɔwɔ ƒe ɖoɖo siwo wòle be woawɔ le nu gbegblẽwo me la ƒe akpa geɖe ƒoa ƒu edziedzi le elliptic curves ƒe tsatsakewo me, ale be ɖaseɖigbalɛwo ate ŋu ase woawo ŋutɔwo ƒe nya nu le mɔ si sesẽ o me.
 
-Ɖoɖo sia ƒe hiãhiãɖeɖe le ɖa be woagatsɔ ɣaɣla nu siwo wozã le vɔsa me ƒe tsrɔ̃tsrɔ̃ akɔ ɖe Halo ƒe ɖaseɖigbalɛwo ŋu o. Menye ɖase be Sprout alo Sapling ƒe vɔsa si do ŋgɔ la mekpɔ nu vɔ̃ aɖeke o, eye menana ɖase be protocol ƒe tɔtrɔ siwo va emegbe la katã le dedie o. Ɖaseɖigbalɛ siwo le wo ŋutɔ dzi [recursive proofs] dea ɖase ɖe akɔnta siwo wode ɖe woƒe sɛkuitiwo me la ŋu, le ɖaseɖigbalɛ ƒe ɖoɖo la ƒe dzitsinya me. Sɛkuiti siwo le ete kple wɔnana siwo le ete la gale vevie; ECC ƒe [Halo 2 ƒe ɖoɖo ƒe gɔmeɖeɖe](https://zodl.com/technical-explainer-halo-on-zcash/) gblɔ kpuie be afɔɖeɖe yeye alo ɖoɖo ƒe vodada yeyewo ƒe afɔku le eme.
+Mɔ si wòato akpɔe: stamp yeye ɖesiaɖe ɖea stamp ƒe akpa si le eŋgɔ la katã ƒe nyateƒe afia, eya ta ne wòkpɔ stamp mamlɛtɔ la ko la, ekema wòaxɔ akpa la katã se.
 
-[Sean Bowe ƒe gɔmeɖeɖe le Dystopia Labs](https://www.youtube.com/watch?v=KdkVTEHUxgo)
+## Ale si Halo 2 wɔa dɔ
 
----
+Halo 2 tsɔa Halo ƒe susu la wɔa ezu Rust ƒe library si woate ŋu azã, si wòwɔ kple akpa etɔ̃:
 
-## Nɔnɔmetata / Ɖeɖeŋu
+1. **Polynomial commitment scheme** (inner product argument). Enaa mɔ ɖaseɖigbalɛ wɔla be wòawɔ adzɔgbeɖeɖe na polynomial kple xexlẽ sue aɖe, eye le megbe la, wòate ŋu aɖe afia nu si polynomial la ɖea ɖe go le teƒe siwo verifier la tia.
+2. **PLONK-style ɖaseɖigbalɛ ƒe ɖoɖo.** Enɛa mɔ nyɔlaawo be woawɔ dɔwɔwɔ siwo dzɔa edzi na nu si app la hiã.
+3. **Accumulation scheme.** Wotsɔa ɖaseɖigbalɛ yeye ɖesiaɖe kpena nu si woyɔna be accumulator la, eye kpeɖeŋu ɖesiaɖe ɖoa nya ɖe teƒe si nɔ ŋgɔ la ŋu. Ne woakpɔ accumulator si le fifia la, ekema woakpɔ ɖaseɖigbalɛ siwo nɔ ŋgɔ la katã le nuŋɔŋlɔ me.
 
-### Notary ƒe ɖoɖonu
+![Halo puzzle: how repeated proofs collapse into one](/content-images/Halo-puzzle-03-1024x517-e034023d10.webp)
 
-Bu ɖe zk-SNARK si le mɔ̃ me abe agbalẽ si woɖe asi na ene: xexlẽdzesi ɖeka, kpekpeɖeŋu ɖeka, wowu. Fifia, bu ɖe eŋu be ele na wò be nàɖe ɖase be agbalẽ akpe wu ene nyateƒe. Ne recursion mele o la, ame si le kpekpeɖeŋu le dzrom la anɔ be yeakpɔ xexlẽdzesi ɖe sia ɖe.
+![Accumulation: each new proof folds into the accumulator that carries all earlier checks](/content-images/l4HrYgE-1ea7bc32f7.webp)
 
-Halo trɔa agbalẽ si wokpɔ ɖeŋu la ɖe dzesi aɖe dzi le agbalẽ *si kplɔe ɖo* la ŋu, va se ɣeyiɣi si agbalẽwo katã ƒe ƒuƒoƒe la va ƒo ɖe agbalẽ ɖeka kple dzesi ɖeka me. Agbalẽ mamlɛtɔ ƒe kpɔɖeŋu wɔwɔ ko hia be woaxɔ ɖoɖonu blibo la dzi ase — eye esi le vevie ŋutɔ nye be Halo ƒe notary (ɖasefia ƒe ɖoɖo) wɔa eya ŋutɔ ƒe dzesiwo mekpɔa hia be authority si le gota naɖo eƒe seal ɖo o.
+## Teƒe siwo wozãna Halo
 
-### Nu ka ta mɔ̃ ƒe ɖoɖo xexlẽnuwo ƒe ɖeɖa le vevie
+**Zcash.** Orchard ɣaɣla gaƒuƒoƒo zãna Halo 2. [Project Tachyon](/zcash-tech/project-tachyon) tsɔa proof-carrying data, mɔ si Halo ƒe recursion wɔe be woate ŋu azã, tu dɔ ɖe eŋu, be yeana verification dzi ayii.
 
-Le mɔ̃ ƒe ɖoɖo xexlẽnuwo [trusted setup] tsã me la, "seal" si ame kata ate ŋu akpɔ (CRS) tsoa vɔsa aɖe me. Ele be ame siwo va le vɔsa la me nagbã woƒe nudzɔdzɔ ƒe akpa ɣaɣla siwo li le dome, eye woade mɔ na ame sia ame nakpɔ parameter siwo le wazi. Halo ƒe mɔ meɖo vɔsa la kple eƒe ɖoɖo ɣaɣla ƒe trapdoor o. Eya meɖe be mele be woaɣlɔlã zãlawo ƒe gazazãsafuiwo o, alo be woatsi ɖaseɖigbalɛ [proof] ƒe ɖoɖo siwo woɖe asi le kple eƒe dɔwɔwɔ kpɔ o.
+**Dɔwɔƒewo bubuwo.** Halo 2 nye nuŋɔŋlɔ si wòɖe ɖa le MIT kple Apache 2.0 me, eya ta ame sia ame ate ŋu atu nu ɖe eŋu. Le 2021 me, Electric Coin Company ɖe nya ɖe go be yeawɔ dɔ ɖeka kple Protocol Labs, Filecoin Foundation kple Ethereum Foundation be woakpɔ Halo ƒe nyatakakadzraɖoɖo kple dɔwɔwɔ ([announcement](https://electriccoin.co/blog/ethereum-zcash-filecoin-collab/)). Page sia meŋlɔ dɔwɔƒe siwo zãna fifia o.
 
----
+## Vodada siwo wɔna zi geɖe
 
-## Nya Kpɔtɔ
-
-### Gbugbɔ ɖaseɖigbalɛwo
-
-Gbugbɔ ɖaseɖigbalɛ ƒe ƒoƒo nana be ɖaseɖigbalɛ ɖeka naɖo ɖase tso ɖaseɖigbalɛ bubu siwo menye woƒe xexlẽme o ƒe nyateƒe ŋu, eye wòna xexlẽme (kple nyatakakawo) gã aɖe va ƒo ɖe kpuie me. Esia le vevie na nu ƒe dziyiyi, elabena ena be network la nadze edzi le akpa geɖe me, esi ame siwo le akpa aɖewo me hã ate ŋu axɔ network ƒe akpa si lia la ƒe blibonyenye dzi ase.
-
-Hafi Halo va la, gbugbɔ ɖaseɖigbalɛ ƒe ƒoƒo wɔwɔ bia xexlẽme ƒe ga gã aɖe kple mɔ̃ ƒe ɖoɖo xexlẽnuwo. Nusiwo kpɔ wo la ƒe vevi aɖe nye mɔ aɖe si woyɔna be **nested amortization**: gbugbɔ ƒoƒo si zã polynomial adzɔgbeɖeɖe ƒe ɖoɖo si wotu ɖe inner product argument dzi, si wɔ dɔwɔwɔ nyuie ŋutɔ eye wòle mɔ̃ ƒe ɖoɖo xexlẽnuwo ƒe hiahiã ɖam.
-
-[Halo ƒe agbalẽ](https://eprint.iacr.org/2019/1021.pdf) ɖe polynomial adzɔgbeɖeɖe ƒe ɖoɖo sia me blibo eye ekpɔ be ƒoƒo ƒe mɔ yeye aɖe le eme. Mɔ la na be ɖaseɖigbalɛ geɖe siwo ame vovovo wɔ le wo ŋutɔwo me la ƒe kpɔɖeŋu nawɔ kaba abe ɖaseɖigbalɛ ɖeka ƒe kpɔɖeŋu ene. Ne wòli eya ɖeŋu ko hã la, ena mɔ nyuitɔ wu zk-SNARKs si wozã le Zcash tsã.
-
-### Halo 2
-
-Halo 2 nye zk-SNARK ƒe dɔwɔwɔ si wɔa dɔ nyuie ŋutɔ, si wòŋlɔ le Rust me, eye wòɖea mɔ̃ ƒe ɖoɖo xexlẽnuwo ƒe hiahiã ɖa, esi wòle teƒe ɖom na nu ƒe dziyiyi le Zcash me.
-
-<a href="">
-    <img src="/content-images/Halo-puzzle-03-1024x517-e034023d10.webp" alt="" width="500" height="300"/>
-</a>
-
-Eme le mɔ sia ƒe gɔmeɖeɖe gãtɔ aɖe si woyɔna be **accumulation scheme**. Ɖoɖoɖo sia fia ale si nested amortization wɔa dɔe nyateƒe: to ɖaseɖigbalɛwo ƒoƒo kpe ɖe nu si woyɔna be **accumulator** ŋu, afi si ɖaseɖigbalɛ sia sia ƒe nya tso accumulator ƒe nɔnɔme si do ŋgɔ ŋu la, woate ŋu akpɔ ɖaseɖigbalɛ siwo katã va yi la ɖeŋu (to induction) to accumulator ƒe nɔnɔme si le fifia ƒe kpɔɖeŋu wɔwɔ ko.
-
-<a href="">
-    <img src="/content-images/l4HrYgE-1ea7bc32f7.webp" alt="" width="500" height="300"/>
-</a>
-
-Le ɣeyiɣi ma ke me la, ha geɖe bubu hã le Polynomial IOPs siwo wɔ dɔ nyuie wu Sonic (si wozã le Halo 1) ƒe kpɔkpɔm, abe Marlin ene. Protocol si wɔ dɔ nyuie wu wo katã nye PLONK, si naa ablɔɖe gã aɖe le dɔwɔwɔ nyuie ƒe dɔwɔwɔwo ƒe ɖoɖo me, si dze ɖe dɔwɔwɔ ƒe hiahiãwo ŋu, eye wòna prover ƒe ɣeyiɣi nanye nyuitɔ 5× wu Sonic.
-
-[PLONK ƒe nukpɔkpɔ blibo](https://www.youtube.com/watch?v=P1JeN30RdwQ)
-
-### Halo le ekosystem gã la me
-
-Electric Coin Company wɔ ɖeka kple Protocol Labs, Filecoin Foundation, kple Ethereum Foundation be woakpɔ Halo R&D ɖa, si me wòle ale si woate ŋu azã technology la le woƒe network vovovowo me hã. Ɖekaɖeka sia ƒe ta nye be wòana nu ƒe dziyiyi, ɖekawɔwɔ, kple ɣaɣla [privacy] nanye nyuitɔ le ekosystemwo katã me kple Web 3.0 ta.
-
-Tsɔ kpe ɖe eŋu la, Halo 2 le [MIT kple Apache 2.0 ƒe dɔwɔnu si ƒe teƒe ŋuti nya le ame sia ame ƒe asi me ƒe mɔ̃wo te](https://github.com/zcash/halo2#readme), si fia be ame sia ame le ekosystem me ate ŋu atsɔ ɖasefia ƒe ɖoɖo la awɔ dɔ.
-
-**Filecoin.** Tso eƒe dɔwɔwɔ gɔmedzedze me la, halo2 library la me va zã le dɔwɔwɔwo abe zkEVM ene me, eye ƒome siwo ate ŋu akpe Halo 2 ɖe ɖasefia ƒe ɖoɖo la me na Filecoin Virtual Machine hã li. Filecoin hia spacetime ƒe ɖasewo kple replication ƒe ɖasewo geɖe siwo xɔa ga; Halo 2 le vevie ŋutɔ le space ƒe zazã ƒoƒo kple network la ƒe nu ƒe dziyiyi nyuitɔ wɔwɔ me. [Filecoin Foundation ƒe video kple Zooko](https://www.youtube.com/watch?v=t4XOdagc9xw). Eanye nyuitɔ na ekosystem eveawo hã ne Filecoin ƒe storage fexexewo ate ŋu woawɔ wo le ZEC me, si ana ɣaɣla ma ke na storage ƒe nuƒoƒo abe esi le Zcash ƒe ɣaɣla transfers me ene — si me wòle filewo ƒe ɣaɣlaŋlɔŋlɔ [encryption] le Filecoin storage me kple mobile clients ƒe kpekpeɖeŋu be woatsɔ media akpe ɖe Zcash ƒe nya kpui [memo] si woŋlɔ ɣaɣlaŋlɔŋlɔe ŋu. [ECC × Filecoin ƒe blog ƒe nyatia](https://electriccoin.co/blog/ethereum-zcash-filecoin-collab/)
-
-**Ethereum.** Wole Halo 2 ƒe ɖaseɖigbalɛ aɖe na Verifiable Delay Function (VDF) si wɔa dɔ nyuie ƒe wɔm. VDF nye crypto ƒe nu gɔmedzedze aɖe si ƒe zã nyawo [use case] geɖe li, si me wòle randomness si wòate ŋu awɔ dɔ sia sia na mɔ̃ŋlɔ ƒe dɔwɔwɔwo kple ŋgɔɖola ƒe tiatia le Proof of Stake me. ECC, Filecoin Foundation, Protocol Labs, kple Ethereum Foundation hã le dɔ wɔm kple [SupraNational](https://www.supranational.net/), ame si wɔa dɔ kple hardware-accelerated cryptography, be woakpɔ GPU kple ASIC ƒe dɔwɔwɔ na VDF la ɖa. [Privacy and Scaling Explorations group](https://appliedzkp.org/) le mɔ bubuwo si Halo 2 ƒe ɖaseɖigbalɛwo ate ŋu ana ɣaɣla kple nu ƒe dziyiyi nanye nyuitɔ na Ethereum la tom.
-
-### Dɔwɔwɔ bubu siwo zã Halo
-
-- [Anoma](https://anoma.net/blog/hash-functions-in-plonkup) — ɖɔli ɖɔli [swap] ƒe protocol si me ɣaɣla le, si wɔa dɔ le ɖoɖonu geɖewo me
-- [Orbis](https://docs.orbisprotocol.com/orbis/technology/halo-2) — L2 zkRollup le Cardano dzi
-- [DarkFi](https://dark.fi/book/arch/arch.html) — L1 zkEVM blockchain si me ɣaɣla le
-- [Scroll](https://scroll.mirror.xyz/nDAbJbSIJdQIWqp9kn8J0MVS4s6pYBwHmK7keidQs-k) — L2 zkRollup le Ethereum dzi
-
----
-
-## Nu Siwo Wòfia Le Dɔwɔwɔ Me
-
-**Na Zcash ŋutɔ**
-
-- Orchard ƒe ɣaɣla gaƒuƒoƒo, si wɔ dɔ kple NU5, nye ɖaseɖigbalɛ ƒe ɖoɖo yeye sia ƒe dɔwɔwɔ le Zcash network la me. Woɖoe ɖe gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe [turnstile] ƒe ɖoɖo ma ke si wozã le Sprout kple Sapling dome la te, be woaɖe ɣaɣla gaƒuƒoƒo tsãwo ɖa zi ɖe zi.
-- Le NU5 (2022 ƒe titina) megbe la, gbugbɔ ɖaseɖigbalɛwo ƒe tsɔtsɔ ge ɖe eme zu nusi wòate ŋu wɔ, eye ɣaɣla ƒe nyonyo geɖe va kplɔe ɖo — si le vevie wu katã nye 'Actions' ƒe gɔmedzedze si tsɔ teƒe na inputs/outputs, si gbɔna gaɖoɖo ƒe metadata ƒe home.
-- Mɔ̃ ƒe ɖoɖo xexlẽnuwo ƒe ɖeɖa ɖea afɔku si le system blibo me, si mele be woagbugbɔ awɔe na protocol ƒe yayra gã sia sia o.
-
-**Na nudzɔdzɔ ƒe tɔwo kple dɔwɔlawo**
-
-- Gbugbɔ ɖaseɖigbalɛ ƒe ƒoƒo ate ŋu afɔ xexlẽme si menye woƒe xexlẽme o ɖe kpuie me, awɔ distributed systems siwo woate ŋu akpɔ ɖeŋu, eye wòana Layer 1 ƒe ŋusẽ nasɔ gbɔ na ɣaɣla dzesi ŋɔŋlɔ blibo [full node] ƒe dɔwɔlawo — si le vevie na extensionwo abe Zcash Shielded Assets kple Zcash ƒe mɔɖoɖo siwo dzudzɔ ɣeyiɣi me ene.
-
----
-
-## Vodada Siwo Dzɔa Zã
-
-| Nusi ame geɖe xɔe se | Nusi nye nyateƒe |
+| Nusi amewo buna | Nusi le eme nyateƒe |
 | --- | --- |
-| "Halo nye yayra si gbɔna la si Zcash le lala ɖe." | Orchard, si le mainnet dzi tso NU5 (2022) me, le Halo 2 dzi xoxo. |
-| "Mɔ̃ ƒe ɖoɖo xexlẽnuwo mele o fia be parameters aɖeke mele o." | Halo gale zã public parameters. Menye be woahĩa vɔsa aɖe si me wòle be ame siwo va eme la axɔe dzi ase be woatsrɔ secret setup material la o. |
-| "Halo 2 kple Halo ƒe agbalẽ nye nu ma ke." | [agbalẽ](https://eprint.iacr.org/2019/1021.pdf) la ɖe polynomial adzɔgbeɖeɖe ƒe ɖoɖo kple nested amortization me; Halo 2 nye nyadzɔdzɔ me Rust ƒe dɔwɔwɔ si me accumulation scheme kple PLONKish arithmetisation le. |
-| "Gbugbɔ ƒoƒo kpena ɖe gaɖoɖowo ƒuƒoƒe [block] ƒe kpɔɖeŋu wɔwɔ ƒe nu ƒe dziyiyi ko ŋu." | Gbugbɔ ƒoƒo hã fɔa application ƒe xexlẽme ɖe kpuie me — kpɔ Filecoin ƒe spacetime/replication ƒe ɖasewo kple VDF ƒe dɔwɔwɔ na Ethereum. |
+| "Halo nye upgrade si ava le ŋgɔ si Zcash le lalam." | Orchard zãna le Halo 2 me tso NU5 le 2022. |
+| "Orchard ƒe vodada si dzɔ le 2026 la nye gbegblẽ aɖe le Halo ŋutɔ me." | Nyatakakadzraɖoɖo la gblɔ be circuit Orchard ƒe gadget ɖeka me nu si wòle be woaɖo ɖe eme la meɖo eme o. Woɖo eŋu le NU6.2, eye eŋu kpɔɖeŋu aɖeke mele be woɖe asi le eŋu kpɔ o. |
+| "Halo 2 kple Halo ƒe agbalẽa nye nu ɖeka." | Agbalẽa ɖea nested amortization gɔme. Halo 2 nye Rust ƒe dɔwɔwɔ ɖoɖo, si kpe accumulation scheme kple PLONK-style xexlẽnuwɔwɔ. |
 
----
+## Page siwo sɔ kple esia
 
-## Axɔ Ƒe Axa Siwo Kplɔe Ɖo
+- [zk-SNARKs](/zcash-tech/zk-snarks): technology si le agbo gã me, si Halo le eme
+- [NU6.2](/zcash-tech/nu6-2) kple [Ironwood](/zcash-tech/ironwood): nu si woɖo kple gaƒuƒoƒo yeye siwo va le megbe na Orchard ƒe vodada
+- [The Turnstile](/zcash-tech/the-turnstile): ale si nuwo tsɔa mɔ le gaƒuƒoƒowo dome le kpɔkpɔ ƒe teƒe
+- [Project Tachyon](/zcash-tech/project-tachyon): dziyiyi ƒe dɔwɔwɔ siwo tu ɖe proof-carrying data dzi
+- [Zcash ɣaɣla Assets](/zcash-tech/zcash-shielded-assets): Orchard ƒe nu si wowɔ kpee
 
-- [zk-SNARKs](/zcash-tech/zk-snarks) — technology ƒe akpa gã si Halo le eme
-- [Halo (research paper)](https://eprint.iacr.org/2019/1021.pdf) — ŋlɔŋlɔ gbãtɔ
-- [Ironwood](/zcash-tech/ironwood) kple [The Turnstile](/zcash-tech/the-turnstile) — ale si ɣaɣla gaƒuƒoƒowo wɔa migration esi tsãtɔwo le ɖeɖem ɖa
-- [Zcash Shielded Assets](/zcash-tech/zcash-shielded-assets) — extension si kpena ɖe eŋu tso gbugbɔ ɖaseɖigbalɛwo me
-- [Zebra Full Node](/zcash-tech/zebra-full-node) — ɣaɣla dzesi ŋɔŋlɔ ƒe dɔwɔwɔ si kpɔa ɖasewo ɖeŋu le ɖoɖonu [chain] dzi
+## Nusɔsrɔ̃ siwo akpe ɖe ŋuwò
 
-## Nusrɔ̃ Ɖe Edzi
+- [Technical explainer: Halo le Zcash](https://electriccoin.co/blog/technical-explainer-halo-on-zcash/) ŋu
+- [Sean Bowe ƒe explainer le Dystopia Labs](https://www.youtube.com/watch?v=KdkVTEHUxgo)
+- [Nuŋɔŋlɔ si ɖea ZKP kple Halo 2 gɔme, Hanh Huynh Huu](https://www.youtube.com/watch?v=jDHWJLjQ9oA)
+- [Halo 2 kple Daira kple str4d, ZK Podcast](https://www.youtube.com/watch?v=-lZH8T5i-K4)
+- [PLONK ƒe ŋutinyagblɔɖe](https://www.youtube.com/watch?v=P1JeN30RdwQ)
 
-- [ZKP kple Halo 2 ƒe gɔmeɖeɖe — Hanh Huynh Huu](https://www.youtube.com/watch?v=jDHWJLjQ9oA)
-- [Halo 2 kple Daira & Str4d — ZK Podcast](https://www.youtube.com/watch?v=-lZH8T5i-K4)
-- [Technical explainer blog](https://electriccoin.co/blog/technical-explainer-halo-on-zcash/)
-- [Halo 2 Community Showcase — Ying Tong @ Zcon3](https://www.youtube.com/watch?v=JJi2TT2Ahp0)
+**Dokumentasi**
 
-**Dokumentewo**
-
-- [Halo 2 ƒe nuŋkɔwo](https://github.com/mhchia/awesome-halo2)
-- [Halo 2 ƒe docs](https://zcash.github.io/halo2/)
-- [Halo 2 GitHub](https://github.com/zcash/halo2)
+- [Halo 2 ƒe agbalẽ](https://zcash.github.io/halo2/)
+- [Halo 2 le GitHub](https://github.com/zcash/halo2)
+- [Halo 2 ƒe mɔnukpɔkpɔwo](https://github.com/mhchia/awesome-halo2)
+- [Security advisory GHSA-2x4w-pxqw-58v9](https://github.com/zcash/orchard/releases/tag/0.14.0), le orchard 0.14.0 ƒe release notes me
+- [Zcash ƒe kpɔkpɔ: Orchard](https://reports.zksecurity.xyz/reports/zcash-orchard/), zkSecurity, July 2026

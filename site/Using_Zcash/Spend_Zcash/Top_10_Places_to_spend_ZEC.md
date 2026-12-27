@@ -362,3 +362,13 @@ u10wuf4pauet00u3n4sp7l0jjer28stp5l8q3peq4ffrpvhfm0zn8up3xwewy64fyeps6r6ctv3yfmwv
 Delivery service | Take away | Reservations.
 
 📍 Madrid - Spain
+
+## Paying for AI credits and gift cards through a third party
+
+To add credits to OpenRouter or [Venice AI](https://checkout.rozo.ai/services/venice), create a crypto payment link in your account, paste it into [ROZO Checkout](https://checkout.rozo.ai/zec), and select ZEC. ROZO quotes the amount in ZEC and pays the service in USDC. [Watch an OpenRouter top-up with ZEC](https://youtu.be/jcuecUCiOBs).
+
+**Privacy:** For a transparent payment, ROZO provides a one-time `t1` address. The amount and time are public even if you send from a shielded balance. When the [shielded option](https://forum.zcashcommunity.com/t/pay-openrouter-and-venice-ai-with-zec/58192/9) is available, it provides a fresh Unified Address. Check that your wallet is making a shielded payment. The service can still link the credits to your account.
+
+**OpenAI gift cards (US only).** You can [buy an OpenAI gift card with ZEC](https://youtu.be/y-TijLXQ3G8) through [ROZO Chat](https://rozo.ai/chat). To [redeem it](https://checkout.rozo.ai/blog/pay-codex-with-crypto#who-can-redeem-an-openai-gift-card), you must be in the United States and use a US ChatGPT account billed in USD.
+
+**Other gift cards.** Netflix, Steam, and Spotify gift cards may also be available outside the US, depending on your country or region. Before paying, check that the card can be redeemed in your account’s region.

@@ -1,157 +1,164 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Zakura_Node.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı düzenle"/>
 </a>
 
 # Zakura Düğümü
 
-Zakura, ölçeklenebilirlik için geliştirilmiş, Zcash için ücretsiz ve açık kaynaklı bir tam düğüm uygulamasıdır. [Zebra](Zebra_Full_Node.md)'dan çatallanmış ve **Valar Group** ile **Project Tachyon** iş birliğiyle geliştirilmiş olan Zakura, önemli ölçüde daha hızlı senkronizasyon, yerel blok budama ve eski `zcashd` araçları için bir uyumluluk katmanı sunar. 1.0.0 sürümü 15 Temmuz 2026'da yayınlandı. O tarihten bu yana sürümler hızlı aralıklarla yayımlandı: 1.7.0 (22 Ekim 2026) Mainnet'te NU7'ı etkinleştirdi ve bunu kasım ayında 1.8 serisi izledi.
+Zakura, ölçeklenebilirlik için geliştirilmiş, Zcash için ücretsiz ve açık kaynaklı bir tam düğüm uygulamasıdır. [Zebra](/zcash-tech/zebra-full-node) temel alınarak çatallanan ve **Valar Group** ile **Project Tachyon** arasındaki iş birliğiyle geliştirilen Zakura, çok daha hızlı eşitleme, yerel blok budama ve eski `zcashd` araçları için bir uyumluluk katmanı sunar. 1.0.0 sürümü 15 Temmuz 2026'da yayımlandı; 1.7.0 sürümüne (22 Ekim 2026) ise NU7 desteği eklendi. Yeni sürümler sık yayımlandığından güncel sürüm için [Zakura sürümlerini](https://github.com/zakura-core/zakura/releases) kontrol edin. O tarihten bu yana sürümler hızlı bir şekilde yayımlandı: 1.7.0 (22 Ekim 2026), NU7 özelliğini Ana Ağ'da etkinleştirdi ve 1.8 serisi de kasım ayında yayımlandı.
 
 ---
 
 ## Kısaca
 
-- Zakura, **konsensüs uyumlu bir Zcash tam düğümüdür** — Zebra ve zcashd'e alternatif olup Zebra'dan çatallanmıştır.
-- Blok zinciri senkronizasyonu Zebra'dan yaklaşık **5× daha hızlıdır**; anlık görüntüyle önyükleme **2 dakikanın altında** tamamlanır.
-- **Yerel blok budama**, operatörlerin çok daha az disk alanıyla tam düğüm çalıştırmasını sağlar (tam bir Zebra düğümü için 300 GB'a kıyasla budanmış anlık görüntü yaklaşık 11 GB).
-- Bir **zcashd RPC uyumluluk modu**, mevcut cüzdanların ve entegrasyonların değişiklik yapılmadan çalışmasını sağlar.
-- **Deneysel bir P2P taşıma katmanı** (varsayılan olarak devre dışıdır), DoS'a dayanıklı gossip ile 500 ms'nin altında blok yayılımını hedefler.
-- 2026 ortasında etkinleştirilen Zcash ağ yükseltmesi Ironwood (NU6.3) ile uyumludur.
-- **NU7** yönergelerini izler: Zakura 1.7.0, bu özelliği Mainnet'te etkinleştiren sürümdür. Her sürüm, yayımlandıktan birkaç hafta sonra destek sonu bloğunda çalışmayı da durdurur; bu nedenle düzenli olarak yükseltme yapmayı planlayın (aşağıdaki Çalıştırmadan Önce bölümüne bakın).
-- **Zakura Common** (v1.3.0, Ağustos 2026), cüzdanların özel işlemler oluşturmak için kullandığı kriptografiyi hızlandırır: Zakura kıyaslamalarına göre birçok durumda 3 saniyenin üzerindeki süreyi 200 ms'nin altına indirir.
-- **Sean Bowe** (Zcash kurucu ortağı, Project Tachyon) ve **Dev Ojha** (Valar Group) tarafından yönetilmektedir.
+- Zakura, Zebra temel alınarak çatallanan, Rust ile yazılmış ve onunla konsensüs uyumluluğuna sahip bir Zcash tam düğümdür.
+- NU7, 6 Kasım 2026'da etkinleştirildi. Ana Ağ düğümlerinde Zakura 1.7.0 veya üzeri ya da Zebra 7.0.0 veya üzeri sürümün yüklü olması gerekiyordu.
+- Projenin kendi verilerine göre yerel blok budama ve yayımlanan anlık görüntüler, disk kullanımını ve eşitleme süresini azaltıyor.
+- İsteğe bağlı bir uyumluluk kipi, eski zcashd RPC arayüzünü yeniden sunuyor.
+- Deneysel P2P aktarımı varsayılan olarak kapalıdır ve henüz üretim kullanımı için yeterince sağlamlaştırılmamıştır.
 
 ---
 
 ## Zakura Nedir?
 
-Zakura, ölçekli kullanımda üretime hazır olacak şekilde sıfırdan tasarlanmış bir Zcash tam düğümüdür. Zebra ile konsensüs uyumluluğunu paylaşsa da — yani aynı Zcash protokol kurallarını doğrulayıp takip etse de — Zakura, bir Zcash tam düğümü çalıştırmanın önündeki engeli azaltmayı amaçlayan önemli mühendislik iyileştirmeleri sunar.
+Zakura, ölçekli üretim kullanımı için en başından itibaren tasarlanmış bir Zcash tam düğümdür. Zebra ile konsensüs uyumluluğunu paylaşır; yani aynı Zcash protokol kurallarını doğrular ve izler. Ancak Zakura, Zcash tam düğüm çalıştırmanın önündeki engelleri azaltmayı amaçlayan önemli mühendislik iyileştirmeleri sunar.
 
-Proje, **Project Tachyon** (Zcash'in ilk kriptografi mühendislerinden biri olan Sean Bowe liderliğinde) ve **Valar Group**'un (Dev Ojha liderliğinde) ortak çalışmasıdır. Birlikte yeni nesil Zcash protokol iyileştirmelerine odaklanırlar ve Zakura bu çalışma için referans düğüm görevi görür.
+Proje, **Project Tachyon** (Zcash'ın özgün kriptografi mühendislerinden biri olan Sean Bowe liderliğinde) ile **Valar Group** (Dev Ojha liderliğinde) arasındaki ortak bir çalışmadır. Ekipler birlikte yeni nesil Zcash protokol iyileştirmelerine odaklanıyor ve Zakura bu çalışmalar için referans düğüm görevi görüyor.
 
 ---
 
 ## Temel Özellikler
 
-### 5× Daha Hızlı Zincir Senkronizasyonu
+### 5 Kat Daha Hızlı Zincir Eşitlemesi
 
-Zakura, Zebra ile karşılaştırıldığında yaklaşık 5× daha hızlı blok zinciri senkronizasyonu sağlar. Bu, düğümü hızlıca başlatması veya kesinti sonrası toparlanması gereken operatörler için onu önemli ölçüde daha pratik hâle getirir.
+Zakura, Zebra'e kıyasla blokzincir eşitlemesini yaklaşık 5 kat daha hızlı gerçekleştirir. Bu sayede, bir düğümü hızla çalıştırması veya kesinti sonrasında yeniden devreye alması gereken operatörler için çok daha kullanışlıdır.
 
-### Anlık Görüntüyle Önyükleme
+### Anlık Görüntülerle Başlatma
 
-Zakura, ilk senkronizasyon süresini önemli ölçüde azaltan önceden oluşturulmuş zincir anlık görüntüleri yayınlar:
+Zakura, ilk eşitleme süresini kısaltan önceden oluşturulmuş Zincir anlık görüntüleri yayımlar. Aşağıdaki süreler projenin kendi verileridir:
 
-| Bootstrap Yöntem | Süre |
+| Bootstrap Yöntemi | Süre |
 |-----------------|------|
 | Arşiv anlık görüntüsü | ~37 dakika |
-| Budanmış anlık görüntü | **2 dakikanın altında** |
-| Zebra (tam senkronizasyon) | ~20 saat |
+| Budanmış anlık görüntü | **2 dakikadan kısa** |
+| Zebra (tam eşitleme) | ~20 saat |
 
-Budanmış anlık görüntüler yaklaşık **11 GB** boyutundadır ve genesis'ten senkronizasyona kıyasla **680× daha hızlı** düğüm önyüklemesi sağlar.
+Budanmış anlık görüntüler yaklaşık **11 GB** boyutundadır ve düğümün başlangıçta yüklenmesini, ilk bloktan eşitlemeye kıyasla **680 kat hızlandırır**.
 
 ### Yerel Blok Budama
 
-Zakura, düğüm operatörlerinin ne kadar zincir geçmişini saklayacağını belirlemesine olanak tanıyan yapılandırılabilir blok budamayı destekler. Bu, sınırlı depolama alanına sahip donanımlarda tam düğüm çalıştırmayı pratik hâle getirir — tam geçmiş zincirine ihtiyaç duymayan doğrulayıcılar, geliştiriciler ve altyapı sağlayıcıları için kullanışlıdır.
+Zakura, yapılandırılabilir blok budamayı destekler ve düğüm operatörlerinin saklanacak Zincir geçmişi miktarını belirlemesine olanak tanır. Böylece, depolama alanı kısıtlı donanımlarda tam düğüm çalıştırmak mümkün olur. Bu özellik, Zincir geçmişinin tamamına ihtiyaç duymayan doğrulayıcılar, geliştiriciler ve altyapı sağlayıcıları için kullanışlıdır.
 
-### zcashd RPC Uyumluluk Modu
+### zcashd RPC Uyumluluk Kipi
 
-Zakura, eski `zcashd` JSON-RPC arayüzünü yeniden üreten bir uyumluluk modu içerir. `zcashd` RPC'lerine dayanan mevcut cüzdanlar, borsalar ve entegrasyonlar, kod değişikliği gerektirmeden Zakura'e geçebilir.
+Zakura, eski `zcashd` JSON-RPC arayüzünü yeniden sunan bir uyumluluk kipi içerir. `zcashd` RPC'lerine bağlı mevcut cüzdanlar, borsalar ve entegrasyonlar, kod değişikliği gerektirmeden Zakura'e geçebilir.
 
-### Deneysel P2P Taşıma Katmanı
+### Deneysel P2P Aktarım Katmanı
 
-Zakura, şu anda **varsayılan olarak devre dışı** olan yeni nesil bir eşler arası taşıma katmanıyla gelir. Etkinleştirildiğinde hedefleri şunlardır:
+Zakura, şu anda **varsayılan olarak kapalı** olan yeni nesil bir eşler arası aktarım katmanıyla birlikte gelir. Etkinleştirildiğinde şu hedeflere odaklanır:
 
-- Ağ genelinde 500 ms'nin altında en kötü durum blok yayılımı
+- Ağ genelinde en kötü durumlarda bile 500 ms'nin altında blok yayılımı
 - Daha verimli işlem aktarımı için mempool birleştirme
-- Ağ dayanıklılığını artırmak için DoS'a dayanıklı gossip protokolü
 
-Bu katman, Project Tachyon kapsamında geliştirilen gelecekteki Zcash ağ düzeyi iyileştirmelerinin bir ön izlemesini temsil eder.
+README, bu katmanda bilinen hizmet engelleme saldırısı riskleri olduğunu ve henüz üretim kullanımı için yeterince sağlamlaştırılmadığını belirtiyor. 1.7.0 sürümünde, Zakura tarafından yönetilen QUIC aktarımına (`zakura-quic`) geçildi. Önceki sürümler bu aktarıma yalnızca eski Zcash protokolü üzerinden bağlanır.
 
-### Ironwood (NU6.3) ile Uyumlu
+Bu katman, Project Tachyon kapsamında geliştirilmekte olan gelecekteki Zcash ağ düzeyi iyileştirmelerinin bir ön izlemesidir.
 
-Zakura, 2026 ortasında Zcash ana ağında etkinleştirilen Ironwood ağ yükseltmesiyle (NU6.3) tamamen uyumludur.
+### NU7 ve Ironwood
 
-### NU7
+Zakura, 28 Temmuz 2026'da ana ağda etkinleştirilen Ironwood (NU6.3) ile uyumludur. 22 Ekim 2026'da yayımlanan 1.7.0 sürümü, NU7 özelliğini 3.543.405. blokta ana ağda etkinleştirir. Sürüm notlarına göre eski sürümler, NU7 öncesinde özellikle durdurulur ve eski zcashd uyumlu yan servisler NU7 etkinleştirildiğinde Zincir'i izlemeyi bırakır. Önceki sürüm serisi için ana ağ desteğinin sona ereceği blok 3.640.098'dir; bu tarihin 4 Aralık 2026 (UTC) olması tahmin edilmektedir.
 
-Zakura 22 Ekim 2026'da yayımlanan 1.7.0 sürümü, Mainnet'te NU7 özelliğini etkinleştiren sürümdür ([sürüm notları](https://github.com/zakura-core/zakura/releases/tag/v1.7.0)). Bir düğümün yükseltmeden sonra zinciri takip edebilmesi için 1.7.0 veya daha yeni bir sürüm kullanması gerekir. [NU7](NU7.md) yükseltmenin neleri değiştirdiğini ele alıyor.
+#### 1.7.0 Sürümüne Yükseltme
+
+Sürüm notlarında, düğümün başlatılmasını engelleyebilecek değişiklikler listelenmiştir. Yükseltmeden önce bunları kontrol edin:
+
+- `[network.zakura]` altındaki `nat_traversal = true` ve `qlog_dir` artık başlangıçta hataya neden oluyor. `nat_traversal` değerini false olarak ayarlayın veya bu ayarı kaldırın.
+- `tracing.endpoint_addr` kaldırıldı. Bunun yerine, başlangıçtan önce `tracing.filter` ayarını yapın.
+- Hafta, ay veya yıl cinsinden süreler kabul edilmez. Süreleri gün veya daha küçük birimlerle belirtin.
+- Yapılandırma bölümleri olarak kullanılan `rpc = []` gibi TOML dizileri kabul edilmez.
+- Günlük hedefleri `iroh` değerinden `zakura_quic` değerine değişiyor; bu nedenle izleme filtrelerinizi güncelleyin.
+- Budanmış veritabanları artık şeffaf adres ve harcayan dizinlerini saklamaz. Bu durumda adres bakiyesi, UTXO ve geçmiş sorguları açık bir kullanılamıyor hatası döndürür. Veritabanı yükseltmesi yerinde yapılır ve eski ikili dosyalar yükseltilmiş durumu açamaz.
+
+Kaynak: [Zakura 1.7.0 sürüm notları](https://github.com/zakura-core/zakura/releases/tag/v1.7.0).
 
 ---
 
 ## Zakura Common: Daha Hızlı Cüzdan Kriptografisi
 
-Ağustos 2026'da Zakura ekibi, Zcash cüzdanlarının ve düğümlerinin dayandığı kriptografi kütüphanelerinin hızlandırılmış çatallarından oluşan Zakura Common'i yayınladı. Zakura, 1.3.0 sürümünde yeni yığına geçti ve Vizor Wallet bunu entegre eden ilk cüzdanlar arasında yer aldı.
+Ağustos 2026'da Zakura ekibi, Zcash cüzdanlarının ve düğümlerinin kullandığı kriptografi kitaplıklarının hızlandırılmış çatallarından oluşan Zakura Common'ı yayımladı. Zakura, 1.3.0 sürümünde yeni teknoloji yığınına geçti ve Vizor Wallet, bunu entegre eden ilk cüzdanlar arasında yer alıyor.
 
 ![Private Zcash payment: zk-SNARK verification 4 to 8 times faster, transaction building from over 3 seconds to under 200 ms, proof generation over 14 times faster on mobile, hashing 21 times faster, trial decryption 1.5 times faster, and open source libraries that need no protocol upgrade](/content-images/zakuracommonspeedups.webp)
 
-Zakura'in kendi kıyaslamalarına göre:
+Zakura'ın kendi kıyaslama sonuçlarına göre:
 
 | İşlem | Hızlanma |
 |--|--|
-| Mobilde kanıt oluşturma | 14×'den fazla (masaüstünde: 5×'den fazla) |
-| Sinsemilla hashing | 21×'den fazla |
-| zk-SNARK doğrulaması | 4–8× |
-| Deneme amaçlı şifre çözme | 1,5×'den fazla |
+| Mobil cihazda kanıt oluşturma | 14 kattan fazla (masaüstünde: 5 kattan fazla) |
+| Sinsemilla karma işlemi | 21 kattan fazla |
+| zk-SNARK doğrulaması | 4–8 kat |
+| Deneme amaçlı şifre çözme | 1,5 kattan fazla |
 
-Kullanıcılar için en görünür değişiklik bekleme süresidir. Özel bir işlem oluşturmak, bir cüzdanın eskiden üç saniyeden fazla zamanını alırdı. Zakura Common ile birçok durumda 200 ms'nin altında sürebilir. Bu, ağın işlemi onaylaması için gereken süre değil, cihazınızın işlemi hazırlamak için harcadığı süredir.
+Kullanıcıların en çok fark edeceği değişiklik bekleme süresidir. Eskiden özel bir işlem oluşturmak bir cüzdanda 3 saniyeden uzun sürüyordu. Zakura Common ile bu süre çoğu durumda 200 ms'nin altına inebilir. Bu, ağın işlemi onaylama süresi değil, cihazınızın işlemi hazırlamak için harcadığı süredir.
 
 
 ---
 
-## Zakura'ın Diğer Zcash Düğümleriyle İlişkisi
+## Zakura Diğer Zcash Düğümleriyle Nasıl Karşılaştırılır?
+
+Aşağıdaki karşılaştırma, Zakura projesinin düğümlere ilişkin kendi açıklamasını temel alır.
 
 | | zcashd | Zebra | Zakura |
 |--|--------|-------|--------|
-| Dil | C++ (Bitcoin'den çatallanmıştır) | Rust | Rust (Zebra'ten çatallanmıştır) |
-| Durum | Kullanımdan kaldırıldı | Etkin | Etkin (v1.0.0 Tem 2026; v1.8.8 Kas 2026) |
-| Eşitleme hızı | Temel | ~1× | ~5× daha hızlı |
+| Dil | C++ (Bitcoin'dan çatallanmıştır) | Rust | Rust (Zebra temel alınarak çatallanmıştır) |
+| Durum | Kullanımdan kaldırıldı | Aktif | Aktif (v1.0.0 Tem 2026; v1.8.8 Kas 2026) |
+| Eşitleme hızı | Başlangıç düzeyi | Referans | Neredeyse 5 kat daha hızlı (proje verisi) |
 | Blok budama | Hayır | Hayır | Evet |
-| zcashd RPC uyumluluğu | Yerel | Kısmi | Evet (uyumluluk modu) |
-| Anlık görüntüyle önyükleme | Hayır | Hayır | Evet (2 dakikadan kısa) |
+| Anlık görüntüyle başlatma | Hayır | Hayır | Evet (2 dakikadan kısa) |
 | Deneysel P2P | Hayır | Hayır | Evet (isteğe bağlı) |
 
 ---
 
 ## Başlarken
 
-İndirme seçenekleri, anlık görüntüler ve yapılandırma belgeleri şurada mevcuttur:
+İndirme seçenekleri, anlık görüntüler ve yapılandırma belgelerine şuradan ulaşabilirsiniz:
 
 - **İndirme ve kurulum kılavuzu:** [zakura.com/download](https://zakura.com/download/)
 - **Zincir anlık görüntüleri:** [zakura.com/snapshots](https://zakura.com/snapshots/)
-- **Kaynak kod:** [github.com/zakura-core/zakura](https://github.com/zakura-core/zakura)
+- **Kaynak kodu:** [github.com/zakura-core/zakura](https://github.com/zakura-core/zakura)
 - **Sürüm notları:** [github.com/zakura-core/zakura/releases](https://github.com/zakura-core/zakura/releases)
 
-### Hafif Cüzdanlara Hizmet Verme
+### Hafif Cüzdanlara Hizmet Sunma
 
-Zakura bir hafif cüzdan sunucusu değildir. Zodl (eski adıyla Zashi) gibi hafif cüzdanların kullandığı gRPC protokolü olan `CompactTxStreamer`'i uygulamaz; bu nedenle bir cüzdan doğrudan `zakurad`'e bağlanamaz. Hafif cüzdanlara hizmet vermek için önünde şunlardan birini çalıştırın:
+Zakura, hafif cüzdan sunucusu değildir. Hafif cüzdanların kullandığı gRPC protokolü olan `CompactTxStreamer`'i uygulamaz; dolayısıyla Zodl (eski adıyla Zashi) gibi bir cüzdan doğrudan `zakurad`'e bağlanamaz. Hafif cüzdanlara hizmet sunmak için önünde aşağıdakilerden birini çalıştırın:
 
-- [Zaino](Zaino.md) (tercih edilen)
-- [lightwalletd](Lightwallet_Nodes.md)
-- [Ztreamer](https://github.com/zcashlabs/ztreamer), Zcash Labs'⩓ indeksleyicisi ve hafif cüzdan sunucusu; zinciri Zakura düğümünden, kendi sürecine gömülü olarak ya da JSON-RPC üzerinden uzaktaki bir düğümden okur
+- [Zaino](/zcash-tech/zaino) (tercih edilen)
+- [lightwalletd](/zcash-tech/lightwallet-nodes)
+- [Ztreamer](https://github.com/zcashlabs/ztreamer), Zcash Labs'in dizinleyicisi ve hafif cüzdan sunucusu. Bu sunucu, Zincir verilerini kendi sürecine gömülü bir Zakura düğümünden veya JSON-RPC üzerinden uzaktaki bir düğümden okur.
 
-Zakura’ın kendi indeksleyici gRPC’si (`indexer_listen_addr` `[rpc]` bölümünde, varsayılan olarak kapalı) ayrı bir arayüzdür: kendi çalıştırdığınız güvenilir yazılımlar için blok, bellek havuzu ve zincir ucu akışları sunar; hafif cüzdan protokolü değildir. Şifrelenmemiş iletişime yalnızca döngüsel geri bildirim adresinde izin verilir; diğer tüm adresler karşılıklı TLS gerektirir ([yapılandırma başvurusu](https://github.com/zakura-core/zakura/blob/v1.8.7/crates/zakura-rpc/src/config/rpc.rs)).
+Zakura'in kendi dizinleyici gRPC'si (`[rpc]` bölümündeki `indexer_listen_addr`, varsayılan olarak kapalı) ayrı bir arayüzdür: Kendi çalıştırdığınız güvenilir yazılımlar için blok, mempool ve Zincir ucu akışları sunar; hafif cüzdan protokolü değildir. Düz metin bağlantılara yalnızca döngüsel geri besleme adresinde izin verilir; diğer tüm adresler için karşılıklı TLS gerekir ([yapılandırma başvurusu](https://github.com/zakura-core/zakura/blob/v1.8.7/crates/zakura-rpc/src/config/rpc.rs)).
 
 ### Çalıştırmadan Önce
 
-Operatörlerin gözden kaçırdığı 1.8 sürüm notlarından birkaç madde:
+1.8 sürüm notlarında operatörlerin gözünden kaçabilen birkaç konu yer alıyor:
 
-- **Sürümlerin süresi dolar.** Her Zakura sürümünün bir destek sonu blok yüksekliği vardır ve bu sürümü çalıştıran bir Mainnet düğümü o blokta durur. 1.8.x sürümleri için “Mainnet’te 3.643.309 numaralı bloğa kadar desteklenir; bu tarih yaklaşık 3 Aralık 2026’dır” ifadesi kullanılır ve yükseltme uyarıları yaklaşık üç gün önce gösterilir ([v1.8.8](https://github.com/zakura-core/zakura/releases/tag/v1.8.8)). Bu tarihten önce en yeni sürümü kontrol edin ve yükseltme planınız yoksa betiklerde veya dağıtım şablonlarında eski bir sürümü sabitlemeyin.
-- **1.8.0 sürümünden itibaren x86-64 CPU gereksinimi.** Sürüm ikilileri ve Docker imajları BMI2/ADX yönergelerini kullanır; bu da Intel Broadwell, AMD Zen veya daha yeni bir işlemci gerektiği anlamına gelir. Daha eski bir işlemcide `zakurad`, eksik uzantıların adını belirten bir hatayla başlangıçta kapanır. Bu makinelerde çalıştırmak için `--features portable` ile kaynaktan derleyin ([v1.8.0](https://github.com/zakura-core/zakura/releases/tag/v1.8.0)).
-- **Eski oluşturulmuş yapılandırmalar ve yerel P2P.** `zakurad generate` eskiden `peer_memory_budget_bytes = 8589934592` (8 GiB) yazıyordu. 1.8.3 sürümünden beri bu değer, yerel P2P bağlantı sayısını yaklaşık yarıya düşürüyor; 4 GiB veya daha azı ise yerel P2P çalıştıran bir düğümün başlamasını engelliyor. `[network.zakura] peer_memory_budget_bytes` değerini en az 15 GiB’ye yükseltin veya yeni 15 GiB varsayılanını kullanmak için satırı silin ([v1.8.3](https://github.com/zakura-core/zakura/releases/tag/v1.8.3)).
-- **Durum araçları `zakurad` içine taşındı.** 1.8.3 sürümünden beri bağımsız `zakura-prune-state` ve `zakura-rollback-state` ikilileri, Docker dahil olmak üzere artık dağıtılmıyor. Bunun yerine `zakurad prune-state` ve `zakurad rollback-state` kullanın. Aynı bağımsız değişkenleri alırlar ancak `zakura.toml` yüklerler; bu nedenle belirli bir durum dizinini belirtmek için `--cache-dir` değerini geçin.
+- **Sürümlerin kullanım süresi dolar.** Her Zakura sürümünün desteğinin sona ereceği bir blok yüksekliği vardır ve o sürümü çalıştıran Ana Ağ düğümü bu blokta durur. 1.8.x sürümleri için “3.643.309. blokta, yaklaşık 3 Aralık 2026'da Ana Ağ desteği sona erecek” deniyor; yükseltme uyarıları yaklaşık 3 gün öncesinde başlıyor ([v1.8.8](https://github.com/zakura-core/zakura/releases/tag/v1.8.8)). Bu tarihten önce en yeni sürümü kontrol edin ve yükseltme planınız yoksa betiklerde veya dağıtım şablonlarında eski bir sürüme sabitlenmeyin.
+- **1.8.0'dan itibaren x86-64 CPU gerekir.** Sürüm ikili dosyaları ve Docker imajları BMI2/ADX yönergelerini kullanır; bu da Intel Broadwell, AMD Zen veya daha yeni bir işlemci gerektiği anlamına gelir. Daha eski işlemcilerde `zakurad`, eksik uzantıları belirten bir hatayla başlangıçta kapanır. Bu makinelerde çalıştırmak için `--features portable` ile kaynak kodundan derleyin ([v1.8.0](https://github.com/zakura-core/zakura/releases/tag/v1.8.0)).
+- **Eski oluşturulmuş yapılandırmalar ve yerel P2P.** `zakurad generate` daha önce `peer_memory_budget_bytes = 8589934592` (8 GiB) değerini yazıyordu. 1.8.3'ten bu yana bu değer, yerel P2P bağlantı sayısının yaklaşık yarıya düşmesine neden oluyor; 4 GiB veya daha az bellek ise yerel P2P çalıştıran bir düğümün başlatılmasına izin vermiyor. `[network.zakura] peer_memory_budget_bytes` değerini en az 15 GiB olarak artırın veya yeni 15 GiB varsayılanını kullanmak için satırı silin ([v1.8.3](https://github.com/zakura-core/zakura/releases/tag/v1.8.3)).
+- **Durum araçları `zakurad` içine taşındı.** 1.8.3'ten bu yana bağımsız `zakura-prune-state` ve `zakura-rollback-state` ikili dosyaları, Docker içindekiler de dahil olmak üzere artık dağıtılmıyor. Bunun yerine `zakurad prune-state` ve `zakurad rollback-state` kullanın. Aynı bağımsız değişkenleri alırlar ancak `zakura.toml` yüklerler; bu nedenle belirli bir durum dizinini belirtmek için `--cache-dir` kullanın.
 
 ---
 
 ## İlgili Sayfalar
 
-- [Zebra Tam Düğüm](Zebra_Full_Node.md) — Zakura'ın çatallandığı üst kaynak Zcash tam düğümü
-- [Zaino Dizinleyici](Zaino.md) — Zebra ve Zakura ile uyumlu Rust tabanlı bir dizinleyici
-- [Tam Düğümler](Full_Nodes.md) — Zcash tam düğüm seçeneklerine genel bakış
+- [Zebra Tam Düğüm](Zebra_Full_Node.md) — yukarı akıştaki Zcash tam düğüm Zakura bu projeden çatallanmıştır
+- [Zaino Dizinleyici](Zaino.md) — Zebra doğrulayıcısından Zincir verilerini okuyan, Rust tabanlı bir dizinleyici
+- [Tam Düğümler](/zcash-tech/full-nodes) — Zcash tam düğüm seçeneklerine genel bakış
 - [Hafif Cüzdan Düğümleri](Lightwallet_Nodes.md) — hafif istemci alternatifleri
 
 ## Kaynaklar
 
-- [Zakura Tanıtımı — duyuru](https://zakura.com/announcements/introducing-zakura/)
+- [Zakura Tanıtımı](https://zakura.com/announcements/introducing-zakura/) — duyuru
 - [Zakura GitHub](https://github.com/zakura-core/zakura)
-- [Zakura Web sitesi](https://zakura.com/)
-- [X/Twitter'da Zakura](https://x.com/ZakuraZcash)
+- [Zakura Web Sitesi](https://zakura.com/)
+- [Zakura X/Twitter](https://x.com/ZakuraZcash) hesabında
 - [Project Tachyon](https://electriccoin.co/blog/)
 - [Zakura Common duyurusu](https://zakura.com/announcements/zakura-common/)

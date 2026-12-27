@@ -1,148 +1,169 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/NU6.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Modifica Pagina"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # NU6
 
-> NU6 è stato attivato sulla mainnet di Zcash al blocco 2,726,400 (23 novembre 2024 UTC).
+NU6 è entrato in funzione sulla mainnet di Zcash al blocco 2,726,400 (23 novembre 2024 UTC).
 
-Cosa imparerai: come Zcash continua a finanziare il proprio sviluppo dopo un halving, perché ha accantonato una riserva che non sapeva ancora come spendere e come ha reso esattamente prevedibile l’offerta totale di ZEC.
+> **Resoconto storico.** Questa pagina descrive NU6 così com’era al momento della sua attivazione, il 23 novembre 2024. Gli aggiornamenti successivi della rete potrebbero aver modificato queste regole. Per lo stato attuale, consulta [Aggiornamenti della rete](/start-here/network-upgrades).
 
-NU6 è un [aggiornamento di rete](../start-here/network-upgrades) di Zcash, distribuito tramite [ZIP 253](https://zips.z.cash/zip-0253), che si è attivato sulla mainnet nel novembre 2024 al blocco 2,726,400. È un aggiornamento monetario e di [finanziamento dello sviluppo](../start-here/development-fund): ha mantenuto una quota del sussidio di blocco destinata allo sviluppo oltre l’halving del novembre 2024, ha istituito una riserva nel protocollo per un futuro utilizzo deciso dalla comunità e ha reso più rigoroso il modo in cui viene conteggiato il nuovo ZEC. NU6 è stato sostenuto sia da Electric Coin Company sia dalla Zcash Foundation.
-
-Perché è importante. Il [Development Fund](../zcash-tech/canopy) di Zcash era previsto in scadenza intorno all’halving del novembre 2024, il secondo nella sua storia. NU6 ha mantenuto quel finanziamento, ma invece di assegnare ogni moneta a destinatari fissi, ne ha riservata una quota all’interno del protocollo così che la comunità potesse decidere in seguito cosa farne. Ha anche chiuso un discreto vuoto contabile, così l’ammontare totale di ZEC che esisterà mai ora può essere previsto con esattezza.
+NU6 è un aggiornamento Zcash [aggiornamento della rete](../start-here/network-upgrades), distribuito da [ZIP 253](https://zips.z.cash/zip-0253), attivato sulla mainnet nel novembre 2024 al blocco 2,726,400. È un aggiornamento monetario e [finanziamento dello sviluppo](../start-here/development-fund): ha mantenuto una quota del sussidio per blocco destinata allo sviluppo anche dopo l’halving di novembre 2024, ha istituito una riserva nel protocollo per un uso futuro deciso dalla comunità e ha reso più rigoroso il conteggio dei nuovi ZEC. NU6 ha ricevuto il sostegno sia di Electric Coin Company sia di Zcash Foundation.
 
 ## In breve
 
-- NU6 è stato attivato sulla mainnet al blocco 2.726.400 (23 novembre 2024 UTC), distribuito tramite ZIP 253.
-- Ha mantenuto il 20% del sussidio di blocco destinato allo sviluppo dopo l'halving del novembre 2024: l'8% a Zcash Community Grants (ZCG) e il 12% nel nuovo Deferred Dev Fund Lockbox (ZIP 2001).
-- Il lockbox è una riserva interna al protocollo senza un destinatario autorizzato a spenderla: NU6 ha lasciato volutamente aperta la questione della governance, a cui ha poi risposto NU6.1 (2025).
-- ZIP 236 ora richiede che ogni transazione coinbase sia esattamente in pareggio, così i miner non possono più richiedere meno del dovuto e bruciare per errore ZEC. L'offerta totale futura diventa esattamente prevedibile.
-- Saldi, privacy e regole delle transazioni restano invariati: NU6 è un aggiornamento che riguarda il finanziamento e la contabilità.
+| | |
+|---|---|
+| **Attivazione** | Blocco 2,726,400 della mainnet, 23 novembre 2024 (UTC) |
+| **Distribuito da** | [ZIP 253](https://zips.z.cash/zip-0253) |
+| **ID del ramo di consenso** | c8e71055 |
+| **Finanziamento dello sviluppo** | 20% del sussidio per blocco, suddiviso tra l’8% a Zcash Community Grants e il 12% al Lockbox del Fondo di sviluppo differito ([ZIP 1015](https://zips.z.cash/zip-1015), [ZIP 2001](https://zips.z.cash/zip-2001)) |
+| **Contabilità dell’offerta** | Coinbase deve essere esattamente in pareggio, quindi non è possibile bruciare ZEC non richiedendoli per intero ([ZIP 236](https://zips.z.cash/zip-0236)) |
+| **Sostenuto da** | Electric Coin Company e Zcash Foundation |
+| **Sostituito da** | Il modello NU6.1 (ZIP 1016), il 24 novembre 2025 |
+
+## Perché è importante
+
+Il [Fondo per lo sviluppo](../zcash-tech/canopy) di Zcash doveva terminare intorno all’halving di novembre 2024, il secondo nella sua storia. NU6 ha mantenuto il finanziamento, ma invece di assegnare tutte le monete a destinatari fissi, ne ha riservato una quota all’interno del protocollo, affinché la comunità potesse decidere in seguito come utilizzarla. Ha inoltre colmato una discrepanza contabile poco evidente, così ora è possibile prevedere con esattezza la quantità totale di ZEC che esisterà.
 
 ## Analogia visiva
 
-Pensa a NU6 come a una famiglia che ha sempre pagato una paghetta fissa ai suoi costruttori e sa che i pagamenti sono destinati a finire. Invece di interrompere i pagamenti, NU6 divide la paghetta: una parte continua ad andare al comitato dei finanziamenti della comunità e un'altra finisce in una cassaforte di famiglia di cui non è ancora stata annunciata alcuna combinazione. La cassaforte tiene da parte il denaro finché la famiglia non si accorderà sulle regole per aprirla: quell'accordo è NU6.1.
-
+Immagina NU6 come una famiglia che versa un’indennità fissa ai propri costruttori e sa che i pagamenti sono programmati per terminare. Invece di interromperli, NU6 suddivide l’indennità: una parte continua ad andare al comitato delle sovvenzioni della comunità e un’altra finisce in una cassaforte di famiglia, per la quale non è ancora stata annunciata alcuna combinazione. Il denaro resta accantonato nella cassaforte finché la famiglia non concorda in seguito le regole per aprirla: quell’accordo è NU6.1.
 ## Cosa ha cambiato NU6
 
-NU6 ha continuato a destinare il 20% del sussidio di blocco al finanziamento dello sviluppo dopo l’halving del novembre 2024, una regola definita in [ZIP 1015](https://zips.z.cash/zip-1015). Ha diviso quel 20% in due parti.
+NU6 ha continuato a destinare il 20% del sussidio del blocco ai finanziamenti per lo sviluppo dopo l'halving di novembre 2024, secondo una regola definita in [ZIP 1015](https://zips.z.cash/zip-1015). Ha suddiviso quel 20% in due parti.
 
-1. L’8% del sussidio di blocco va a Zcash Community Grants (ZCG), che finanzia lavori realizzati dalla e per la comunità.
-2. Il 12% confluisce in un nuovo lockbox nel protocollo, conservato per un futuro utilizzo deciso dalla comunità.
+1. L'8% del sussidio del blocco va a Zcash Community Grants (ZCG), che finanzia il lavoro svolto dalla comunità e a suo beneficio.
+2. Il 12% confluisce in un nuovo lockbox all'interno del protocollo, accantonato per un uso futuro deciso dalla comunità.
 
-Il resto del sussidio di blocco, più le commissioni di transazione, va ai miner che proteggono la rete. NU6 ha anche aggiornato le regole esistenti dei funding stream e del dev fund (ZIP 207 e ZIP 214) per adattarle a questa nuova struttura.
+Il resto del sussidio del blocco, insieme alle commissioni di transazione, va ai miner che proteggono la rete. NU6 ha inoltre aggiornato le regole esistenti sui flussi di finanziamento e sul fondo di sviluppo (ZIP 207 e ZIP 214) per adeguarle a questa nuova struttura.
 
-![Suddivisione del development fund di NU6: il 20 percento del sussidio di blocco va allo sviluppo, con l’8 percento a Zcash Community Grants e il 12 percento nel Deferred Dev Fund Lockbox](/content-images/nu6-dev-fund-split-08bc73e317.webp)
+![Ripartizione del fondo per lo sviluppo NU6: il 20% della ricompensa del blocco è destinato allo sviluppo, con l’8% a Zcash Community Grants e il 12% al Deferred Dev Fund Lockbox](/content-images/nu6-dev-fund-split-08bc73e317.webp)
 
 ## Il lockbox differito
 
-La quota del 12% è la nuova idea introdotta da NU6. Invece di essere pagato a un indirizzo destinatario, quel valore viene depositato direttamente in una pool nel protocollo chiamata Deferred Dev Fund Lockbox, definita in [ZIP 2001](https://zips.z.cash/zip-2001).
+La quota del 12% è la nuova idea introdotta da NU6. Invece di essere versato a un indirizzo destinatario, tale valore viene depositato direttamente in un pool all'interno del protocollo, chiamato Deferred Dev Fund Lockbox, definito in [ZIP 2001](https://zips.z.cash/zip-2001).
 
-1. Il lockbox è un nuovo tipo di funding stream (DEFERRED_POOL), in cui il valore della ricompensa di blocco confluisce nel protocollo stesso, non a una persona o organizzazione.
-2. La rete lo tiene traccia come saldo di una propria pool di valori della chain, allo stesso modo in cui tiene traccia dei saldi delle pool schermate.
-3. NU6 ha creato il lockbox intenzionalmente ma ha lasciato aperta la domanda più difficile: chi controlla quei fondi e come vengono rilasciati?
+1. Il lockbox è un nuovo tipo di flusso di finanziamento (DEFERRED_POOL), in cui il valore delle ricompense dei blocchi confluisce nel protocollo stesso, non a una persona o a un'organizzazione.
+2. La rete lo tiene traccia come saldo di un pool di valore della chain a sé stante, allo stesso modo in cui tiene traccia dei saldi dei pool schermati.
+3. NU6 ha creato intenzionalmente il lockbox, ma ha lasciato aperta la questione più difficile: chi controlla quei fondi e come vengono rilasciati?
 
-A questa domanda è stata data risposta in seguito da [NU6.1](../zcash-tech/nu6-1), che ha definito la governance: ha continuato il flusso dell’8% del sussidio di blocco verso Zcash Community Grants e ha indirizzato un flusso del 12% in un fondo controllato dai detentori di monete alimentato dal lockbox.
+La risposta è arrivata in seguito con [NU6.1](../zcash-tech/nu6-1), che ha stabilito la governance: ha mantenuto il flusso dell'8% del sussidio del blocco verso Zcash Community Grants e ha indirizzato un flusso del 12% verso un fondo controllato dai detentori di monete e alimentato dal lockbox.
 
 ## Far quadrare i conti
 
-NU6 ha anche colmato una lacuna contabile nel modo in cui vengono creati nuovi ZEC, definita nella [ZIP 236](https://zips.z.cash/zip-0236). Le transazioni Coinbase sono le transazioni speciali che distribuiscono i nuovi ZEC e le commissioni di ogni blocco.
+NU6 ha inoltre colmato una lacuna contabile nel modo in cui viene creato nuovo ZEC, definito in [ZIP 236](https://zips.z.cash/zip-0236). Le transazioni Coinbase sono le transazioni speciali che distribuiscono a ogni blocco il nuovo ZEC e le commissioni.
 
-1. Prima di NU6, una transazione coinbase doveva solo non reclamare più di quanto le spettasse. Un miner poteva reclamare meno del sussidio completo, bruciando silenziosamente quel ZEC.
-2. Dopo NU6, una transazione coinbase deve essere esattamente in equilibrio: il valore totale in uscita deve essere uguale al sussidio del miner più le commissioni, né più né meno.
-3. Poiché i miner non possono più reclamare meno del dovuto e bruciare accidentalmente ZEC, l’ammontare totale di ZEC che esisterà mai ora può essere previsto con esattezza.
+1. Prima di NU6, una transazione coinbase doveva soltanto non richiedere più di quanto le spettasse. Un miner poteva richiedere meno dell'intero sussidio, bruciando silenziosamente quel ZEC.
+2. Dopo NU6, una transazione coinbase deve quadrare esattamente: il valore totale degli output deve essere uguale al sussidio del miner più le commissioni, né più né meno.
+3. Poiché i miner non possono più richiedere meno del dovuto e bruciare accidentalmente ZEC, ora è possibile prevedere con esattezza la quantità totale di ZEC che esisterà.
 
-![Bilanciamento del coinbase prima e dopo NU6: prima, il coinbase poteva rivendicare meno ZEC del dovuto e bruciarli, così l'offerta non era esattamente prevedibile. Dopo, il coinbase deve bilanciare esattamente, così l'emissione è esattamente prevedibile](/content-images/nu6-coinbase-balance-0fa2394799.webp)
-
+![Bilanciamento della transazione coinbase prima e dopo NU6: prima, la coinbase poteva richiedere una quantità inferiore e bruciare ZEC, quindi l’offerta non era esattamente prevedibile. Dopo, la coinbase deve essere bilanciata esattamente, quindi l’emissione è esattamente prevedibile.](/content-images/nu6-coinbase-balance-0fa2394799.webp)
 ## Come si è evoluto il finanziamento
 
-NU6 è un capitolo di una storia più lunga su come Zcash finanzia se stesso.
+NU6 è un capitolo di una storia più lunga su come Zcash si finanzia.
 
-1. Canopy (2020) ha concluso la founders reward originaria e ha creato il [development fund](../start-here/development-fund).
-2. NU6 (novembre 2024) ha ristrutturato quel finanziamento dopo il secondo halving e ha istituito il Deferred Dev Fund Lockbox, riservando una quota dell’emissione per futuri grant decisi dalla comunità.
-3. NU6.1 (2025) ha risposto alla domanda lasciata aperta da NU6, cioè chi controlla i fondi riservati, continuando a destinare l’8% del sussidio di blocco a Zcash Community Grants e indirizzando il 12% in un fondo controllato dai detentori di monete alimentato dal lockbox.
+1. Canopy (2020) ha concluso la ricompensa originale dei fondatori e ha creato [fondo per lo sviluppo](../start-here/development-fund).
+2. NU6 (novembre 2024) ha ristrutturato quel finanziamento dopo il secondo halving e ha istituito il Deferred Dev Fund Lockbox, riservando una quota dell’emissione per future sovvenzioni decise dalla comunità.
+3. NU6.1 (2025) ha risposto alla domanda lasciata aperta da NU6, ovvero chi controlla i fondi riservati, continuando a destinare l’8% del sussidio per blocco a Zcash Community Grants e indirizzando il 12% a un fondo controllato dai detentori di coin e alimentato dal lockbox.
 
-![Come si è evoluto il finanziamento di Zcash: Canopy ha creato il development fund, NU6 ha istituito il lockbox e NU6.1 ha stabilito le regole su chi lo controlla](/content-images/nu6-funding-timeline-2427db58c0.webp)
+![Come si è evoluto il finanziamento di Zcash: Canopy ha creato il fondo per lo sviluppo, NU6 ha istituito il lockbox e NU6.1 ha stabilito le regole su chi lo controlla](/content-images/nu6-funding-timeline-2427db58c0.webp)
 
 ## Errori comuni
 
-- **Pensare che NU6 abbia cambiato la politica monetaria.** Il programma di emissione e la tempistica dell'halving non sono stati toccati; NU6 ha cambiato chi riceve una parte del sussidio, non quanti nuovi ZEC vengono emessi.
-- **Confondere il lockbox con un portafoglio di una fondazione.** Il Deferred Dev Fund Lockbox è una value pool della chain tracciata dal consenso, non un indirizzo da cui qualcuno possa spendere.
-- **Presumere che NU6.1 e NU6 siano lo stesso aggiornamento.** NU6 ha creato la riserva; NU6.1 ha deciso chi la controlla: l'8% a ZCG e il 12% a un fondo controllato dai detentori di monete.
-- **Credere che la regola del saldo esatto (ZIP 236) modifichi le monete degli utenti.** Vincola le transazioni coinbase, cioè i pagamenti dell'emissione per ogni blocco, non i saldi esistenti né le transazioni ordinarie.
-- **Considerare nuova la quota del 20% per lo sviluppo.** Il finanziamento allo sviluppo del 20% esiste da Canopy; NU6 lo ha prolungato oltre l'halving e lo ha diviso in 8% a ZCG e 12% al lockbox.
+- **Pensare che NU6 abbia modificato la politica monetaria.** Il programma di emissione e la tempistica degli halving sono rimasti invariati; NU6 ha modificato chi riceve una quota del sussidio, non la quantità di nuovi ZEC emessi.
+- **Confondere il lockbox con un wallet di una fondazione.** Il Deferred Dev Fund Lockbox è un pool di valore on-chain tracciato tramite il consenso, non un indirizzo da cui chiunque possa spendere.
+- **Supporre che NU6.1 e NU6 siano lo stesso aggiornamento.** NU6 ha creato la riserva; NU6.1 ha deciso chi la controlla: l’8% a ZCG e il 12% a un fondo controllato dai detentori di coin.
+- **Credere che la regola del saldo esatto (ZIP 236) modifichi le coin degli utenti.** Vincola le transazioni coinbase — i pagamenti delle emissioni per blocco — non i saldi esistenti o le transazioni ordinarie.
+- **Considerare nuova la quota del 20% destinata allo sviluppo.** Il finanziamento dello sviluppo al 20% esisteva già da Canopy; NU6 lo ha mantenuto dopo l’halving, suddividendolo in 8% ZCG / 12% lockbox.
+
+
+## Stato attuale del finanziamento
+
+La ripartizione di NU6 è stata sostituita dal modello [NU6.1](/zcash-tech/nu6-1) ([ZIP 1016](https://zips.z.cash/zip-1016)): l’8% del sussidio per blocco a Zcash Community Grants e il 12% a un fondo controllato dai detentori di coin e alimentato dal lockbox. Secondo la pagina NU6.1, queste regole resteranno in vigore fino al terzo halving di Zcash.
+
+Il modello è ancora oggetto di dibattito. Nell’ottobre 2026, una bozza di proposta ZIP ha proposto di reindirizzare il flusso dell’8% Zcash Community Grants al Network Sustainability Mechanism (ZIP 237). Al 27 ottobre 2026 era ancora in discussione e non era stata presa alcuna decisione ([Unchained](https://unchainedcrypto.com/zcash-developers-split-over-where-grants-programs-8-block-share-should-go/)).
 
 ## Glossario
 
 | Termine | Significato in parole semplici |
 |---|---|
-| Block subsidy | Il nuovo ZEC creato con ogni blocco che viene minato |
-| Coinbase transaction | La transazione speciale che distribuisce il sussidio e le commissioni di un blocco |
-| Deferred Dev Fund Lockbox | Una riserva nel protocollo che conserva una quota dell’emissione per un futuro utilizzo deciso dalla comunità |
-| Zcash Community Grants (ZCG) | Un comitato che finanzia lavori realizzati dalla e per la comunità di Zcash |
-| Consensus branch id | L’identificatore che i nodi usano per capire quali regole di aggiornamento segue un blocco |
-| Network upgrade (NU) | Una modifica coordinata alle regole di consenso di Zcash, attivata a una determinata altezza di blocco |
+| Sussidio per blocco | I nuovi ZEC creati con ogni blocco minato |
+| Transazione Coinbase | La transazione speciale che distribuisce il sussidio e le commissioni di un blocco |
+| Deferred Dev Fund Lockbox | Una riserva integrata nel protocollo che custodisce una quota dell’emissione per usi futuri decisi dalla comunità |
+| Zcash Community Grants (ZCG) | Un comitato che finanzia attività svolte dalla e per la comunità Zcash |
+| ID del ramo di consenso | L’identificatore usato dai nodi per riconoscere le regole dell’aggiornamento seguite da un blocco |
+| Aggiornamento di rete (NU) | Una modifica coordinata alle regole di consenso di Zcash, attivata a una determinata altezza di blocco |
+## Domande frequenti
 
-## FAQ
+<FaqItem q="Does NU6 change my ZEC or my privacy?">
 
-NU6 cambia il mio ZEC o la mia privacy? No. NU6 riguarda il modo in cui viene finanziato lo sviluppo e il modo in cui viene conteggiata l’emissione, non le tue transazioni o la tua privacy. I tuoi fondi e le tue transazioni schermate non subiscono effetti.
+No. NU6 riguarda il finanziamento dello sviluppo e il conteggio dell’emissione, non le tue transazioni o la tua privacy. I tuoi fondi e le transazioni schermate non ne risentono.
 
-Da dove arriva il finanziamento? Dal sussidio di blocco, il nuovo ZEC emesso man mano che i blocchi vengono minati. Una quota del 20% viene indirizzata allo sviluppo invece di andare interamente ai miner.
+</FaqItem>
 
-A cosa serve il lockbox? Riserva una quota dell’emissione all’interno del protocollo così che la comunità possa decidere in seguito come usarla. NU6 ha accantonato la riserva e NU6.1 ha stabilito le regole su chi la controlla.
+<FaqItem q="Where does the funding come from?">
 
-La regola del bilanciamento esatto cambia le mie monete? No. Richiede solo che la transazione coinbase di ciascun blocco distribuisca esattamente quanto le spetta. Influisce sulla contabilità della nuova emissione, non sui saldi esistenti.
+Dal sussidio per blocco viene emesso il nuovo ZEC man mano che vengono minati i blocchi. Una quota del 20% viene destinata allo sviluppo invece di essere assegnata interamente ai miner.
 
-Cosa definisce tecnicamente NU6? NU6 è distribuito tramite ZIP 253, che ne stabilisce l’attivazione sulla mainnet al blocco 2,726,400 e il suo consensus branch id. Le modifiche al consenso stesse derivano da ZIP 236, ZIP 1015 e ZIP 2001, con ZIP 207 e ZIP 214 aggiornati per adattarsi.
+</FaqItem>
 
-In cosa NU6 è diverso da NU6.1? NU6 ha ristrutturato il finanziamento e ha creato il lockbox. NU6.1 ha deciso chi controlla i fondi del lockbox e come viene suddivisa la quota riservata.
+<FaqItem q="What is the lockbox for?">
+
+Riserva una quota dell’emissione all’interno del protocollo, in modo che la community possa decidere in seguito come utilizzarla. NU6 ha accantonato la riserva e NU6.1 ha stabilito le regole su chi la controlla.
+
+</FaqItem>
+
+<FaqItem q="Does the exact-balance rule change my coins?">
+
+No. Richiede solo che la transazione coinbase di ogni blocco distribuisca esattamente quanto le spetta. Riguarda il conteggio delle nuove emissioni, non i saldi esistenti.
+
+</FaqItem>
+
+<FaqItem q="What technically defines NU6?">
+
+NU6 viene implementato tramite ZIP 253, che stabilisce l’attivazione sulla mainnet al blocco 2,726,400 e il suo ID del ramo di consenso. Le modifiche al consenso vere e proprie derivano da ZIP 236, ZIP 1015 e ZIP 2001, con ZIP 207 e ZIP 214 aggiornati per adeguarsi.
+
+</FaqItem>
+
+<FaqItem q="How is NU6 different from NU6.1?">
+
+NU6 ha ristrutturato il finanziamento e creato la lockbox. NU6.1 ha deciso chi controlla i fondi della lockbox e come suddividere la quota riservata.
+
+</FaqItem>
 
 ## Verifica la tua comprensione
 
-NU6 ha istituito il Deferred Dev Fund Lockbox ma non ha detto chi lo controlla. Perché un aggiornamento dovrebbe creare una riserva e lasciare deliberatamente la sua governance a più tardi?
+**NU6 ha istituito la lockbox del Deferred Dev Fund, ma non ha specificato chi la controlla. Perché un aggiornamento avrebbe creato una riserva, lasciandone deliberatamente la governance a una fase successiva?**
 
-<details>
-<summary>Risposta</summary>
+La creazione della riserva ha garantito che una quota dell’emissione venisse accantonata all’interno del protocollo invece di essere corrisposta a destinatari prestabiliti. Decidere chi controlla quei fondi e come vengono distribuiti è una questione di governance più complessa. NU6 ha lasciato deliberatamente la questione in sospeso e NU6.1 ha fornito una risposta: l’8% del sussidio per blocco continua a essere destinato a Zcash Community Grants, mentre il 12% va a un fondo controllato dai detentori di monete e alimentato dalla lockbox.
 
-Creare la riserva ha fissato il fatto che una quota dell’emissione sarebbe stata accantonata all’interno del protocollo invece di essere pagata a destinatari fissi. Decidere chi controlla quei fondi e come vengono rilasciati è una questione di governance più difficile. NU6 ha deliberatamente lasciato aperta questa domanda, e NU6.1 le ha dato risposta: l’8% del sussidio di blocco continua ad andare a Zcash Community Grants e il 12% va a un fondo controllato dai detentori di monete alimentato dal lockbox.
-</details>
+## Risorse
 
-### Risorse
+- [ZIP 253: Distribuzione dell'aggiornamento della rete NU6](https://zips.z.cash/zip-0253)
+- [ZIP 236: I blocchi dovrebbero bilanciarsi esattamente](https://zips.z.cash/zip-0236)
+- [ZIP 1015: Allocazione del sussidio per blocco per il finanziamento non diretto dello sviluppo](https://zips.z.cash/zip-1015)
+- [ZIP 2001: Flussi di finanziamento del Lockbox](https://zips.z.cash/zip-2001)
+- [Aggiornamento della rete 6 (NU6)](https://z.cash/upgrade/nu6/)
 
-[ZIP 253: Distribuzione del Network Upgrade NU6](https://zips.z.cash/zip-0253)
+## Vedi anche
 
-[ZIP 236: I blocchi dovrebbero essere esattamente in equilibrio](https://zips.z.cash/zip-0236)
-
-[ZIP 1015: Allocazione del sussidio di blocco per il finanziamento dello sviluppo non diretto](https://zips.z.cash/zip-1015)
-
-[ZIP 2001: Funding stream del lockbox](https://zips.z.cash/zip-2001)
-
-[Network Upgrade 6 (NU6)](https://z.cash/upgrade/nu6/)
-
-### Vedi anche
-
-[Aggiornamenti di rete di Zcash](../start-here/network-upgrades)
-
-[Development Fund](../start-here/development-fund)
-
-[Politica monetaria di Zcash](../start-here/zcash-monetary-policy)
-
-[NU6.1](../zcash-tech/nu6-1)
-
-[NU6.2](../zcash-tech/nu6-2)
-
-[Che cosa sono ZEC e Zcash](../start-here/what-is-zec-and-zcash)
-
----
+- [Aggiornamenti della rete Zcash](../start-here/network-upgrades)
+- [Fondo per lo sviluppo](../start-here/development-fund)
+- [Politica monetaria di Zcash](../start-here/zcash-monetary-policy)
+- [NU6.1](../zcash-tech/nu6-1)
+- [NU6.2](../zcash-tech/nu6-2)
+- [Cosa sono ZEC e Zcash](../start-here/what-is-zec-and-zcash)
 
 ## Pagine correlate
 
 | Pagina | Perché è correlata |
 |---|---|
-| [Canopy](./Canopy.md) | ha creato il fondo di sviluppo che NU6 ha ristrutturato |
-| [NU6.1](./NU6_1.md) | ha deciso chi controlla i fondi del lockbox |
-| [NU6.2](./NU6_2.md) | l'aggiornamento di riparazione d'emergenza Orchard della stessa serie |
-| [Fondo di sviluppo](../start-here/development-fund) | la storia dei finanziamenti dietro la quota del 20% |
+| [Canopy](./Canopy.md) | ha creato il fondo per lo sviluppo che NU6 ha ristrutturato |
+| [NU6.1](./NU6_1.md) | ha deciso chi controlla i fondi della lockbox |
+| [NU6.2](./NU6_2.md) | l’aggiornamento Orchard per la riparazione di emergenza nella stessa serie |
+| [Fondo per lo sviluppo](../start-here/development-fund) | la storia del finanziamento alla base della quota del 20% |
+
+---
 
 Serie: [Indice degli aggiornamenti di rete](../start-here/network-upgrades) · Precedente: [NU5](../zcash-tech/nu5) · Successivo: [NU6.1](../zcash-tech/nu6-1)

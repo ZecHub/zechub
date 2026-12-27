@@ -1,11 +1,11 @@
-# Екрановані розсилки
+# Захищена розсилка
 
 
 ## Налаштування
 
- * Вузол Zebrad запущений і повністю синхронізований, RPC увімкнені та налаштовані на використання cookies
+ * Zebrad вузол, що працює й повністю синхронізований, з увімкненими RPC та налаштуванням використання cookies
  * zainod повністю синхронізований
- * Zallet налаштований для запуску RPC
+ * Zallet налаштований для роботи з RPC
 
 
 ### Запуск Zallet
@@ -72,13 +72,13 @@ bind = ["127.0.0.1:8237"]
 
 `chmod +x toCurl.sh`
 
-змініть правильний порт RPC zebrad (8232) і додайте ім’я користувача та пароль з cookie zebrad
+змініть правильний порт RPC zebrad (8232) і вкажіть ім’я користувача та пароль із cookie zebrad
 
 
 `__cookie__:yourpasswordhere`
 
 
-### Тестування RPC
+### Перевірка RPC
 
 `./target/release/zallet -c /home/zktails/.zallet/zallet.toml rpc help`
 
@@ -107,15 +107,15 @@ z_recoveraccounts
 z_sendmany
 z_viewtransaction
 ```
-Примітка: переконайтеся, що у вас є копія виконуваного файлу zallet у теці, де ви запускаєте скрипт
+Примітка: переконайтеся, що у вас є копія виконуваного файлу zallet у папці, з якої ви запускаєте скрипт
 
 ### Запуск скриптів
 
 `chmod +x ascii2hex hex2ascii shieldNewsletter.sh txBuilderFromFile.sh toCurl.sh`
 
-Оновіть daoAddress.md, додавши UA, які ви хочете використовувати
+Оновіть daoAddress.md, указавши UA, які хочете використовувати
 
-Відкрийте txBuilderFromFile.sh і оновіть змінну "from", вказавши поповнену UA, яка є у вашому гаманці zallet
+Відкрийте txBuilderFromFile.sh і оновіть змінну "from", указавши профінансований UA у вашому гаманці zallet
 
 Потім,
 

@@ -2,101 +2,100 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Igodo nlele [Viewing Keys]
+# Igodo nlele
 
-Adreesị akpa ego nke e chebere echebe na-enye gị ohere ịzụmahia ebe ị na-ekpughe ntakịrị o kwere mee na Zcash blockchain. Ya mere, gịnị na-eme mgbe ọ dị gị mkpa igosi otu akụkụ kpọmkwem ihe ị nwere, ma ọ bụ ihe ị zitere? Viewing key na-enye ohere ịgụ na-enweghị inye ikike imefu ego. Viewing keys adịlarị maka Sprout; Sapling gbakwụnyere ikike dịka ịchọpụta mgbe e mefuru note anataara. [ZIP 310](https://zips.z.cash/zip-0310) bụ edemede ozi mbụ nke na-edepụta njirimara nchekwa nke Sapling viewing keys, ọ bụghị network upgrade webatara viewing keys.
+Adreesị nke e chebere echebe na-enye gị ohere ịme Azụmahia [transaction] ma kpughee naanị ntakịrị ihe o kwere mee na Zcash blockchain. Gịnị na-eme mgbe *ịchọrọ* igosi otu onye ihe ị nwere, ma ọ bụ ihe i zitere? Igodo nlele na-enye ohere ịgụ ihe n’ejighị ikike imefu ya. Igodo nlele dịlarị maka Sprout; Sapling gbakwunyere ikike dịka ịchọpụta mgbe e mefuru note natara. [ZIP 310](https://zips.z.cash/zip-0310) bụ akwụkwọ nkọwa nke na-edekọ àgwà nchekwa nke igodo nlele Sapling, ọ bụghị nkwalite ahụ webatara igodo nlele.
 
-Viewing key bụ ngwá ọrụ maka Mpughe ahọpụtara [selective disclosure]: ị na-ahọrọ onye ga-ahụ ihe, ọ dịghịkwa mgbe ị na-enyefe ikike imefu ego iji mee ya.
+Igodo nlele bụ ngwá ọrụ maka Mpughe ahọpụtara: ị na-ahọrọ onye ga-ahụ ihe, ị naghị enyefekwa onye ahụ ikike imefu ego.
 
-## Nchịkọta ngwa ngwa
+## Na nkenke
 
-Viewing key na-enye ohere **ịgụ naanị** n'ihe omume nke Adreesị akpa ego nke e chebere echebe Zcash ma ọ bụ akaụntụ: onye ọbụla ji ya nwere ike ịhụ Azụmahia na-abata (na, maka full viewing keys, Azụmahia na-apụ), mana ọ nweghị mgbe ọ ga-enwe ike imefu ego.
-
-- **Ihe ọ bụ:** ngwá ọrụ Mpughe ahọpụtara nke pool ndị e chebere echebe, nke ikike ya dị iche dabere na pool na ụdị key. [ZIP 310](https://zips.z.cash/zip-0310) na-akọwa ihe Sapling full viewing key na-ekpughe na ozi nke a na-ekwe nkwa, nke ekwenyebeghị, nke akọwaghị, ma ọ bụ nke ekpughebeghị.
-- **Ihe ọ na-enye:** ịchọpụta nkwụnye ego (`uivk…` incoming keys) ma ọ bụ ọhụhụ zuru ezu nke ihe na-abata/na-apụ maka akaụntụ (`uview…` unified full viewing keys), yana legacy Sapling `zxviews…` keys.
-- **Ihe ọ naghị enye:** ikike imefu ego. Ọ nweghị ihe onye ji viewing key mee nwere ike ibugharị ego.
-- **Ebe ọ na-arụ ọrụ taa:** mbupụ/mwebata na [Zallet](https://github.com/zcash/zallet) (v0.1.0-beta.2+, `z_exportviewingkey` / `z_importviewingkey`) yana akaụntụ watch-only n'ime e-akpa ego dịka Zkool; lee ibe [Wallets](/using-zcash/wallets) maka matriks nkwado dị ugbu a.
-- **Iwu isi mkpịsị aka:** họrọ key kacha warara nke na-aza ajụjụ a jụrụ, ma cheta na key e nyefere enweghị ike ịweghachi — naanị ibugharị ego nwere ike ime ka ọ kwụsị ịdị mkpa.
+- Igodo nlele na-enye ohere **ịgụ naanị** akaụntụ nke e chebere echebe. Onye ji ya nwere ike ịhụ ihe ndị na-eme, ma ọ gaghị enwe ike imefu ego.
+- Igodo zuru ezu (UFVK) na-egosi Azụmahia ndị na-abata na ndị na-apụ. Igodo na-abata (UIVK) na-egosi naanị ndị na-abata.
+- A pụghị iweghachite igodo i nyefere mmadụ. Kekọrịta naanị igodo kacha nta nke ga-aza ajụjụ ahụ.
+- Ị nwere ike mbupụ na ibubata igodo site na [Zallet](https://github.com/zcash/zallet) (v0.1.0-beta.2 ma ọ bụ nke ọhụrụ) na akaụntụ a na-ele naanị na e-akpa ego dịka Zkool. Lee [e-akpa ego](/using-zcash/wallets) maka nkwado dị ugbu a.
 
 ---
 
-## Gịnị mere eji viewing key?
+## Gịnị mere eji eji igodo nlele?
 
-Ihe Electric Coin Company dere gbasara isiokwu a na-akọwa ọnọdụ ndị na-emekarị, ha ka bụkwa ndị a na-ahụkarị taa:
+Ihe Electric Coin Company dere banyere isiokwu a depụtara ọnọdụ ndị a na-ahụkarị, ha ka bụkwa ndị a na-ahụkarị taa:
 
-- **Exchange na-ele nkwụnye ego anya.** Exchange ahụ na-ebunye incoming viewing key n'elu node nchọpụta nke jikọtara na ịntanetị ka ọ nwee ike ịhụ nkwụnye ego ndị ahịa na Adreesị akpa ego nke e chebere echebe, ebe Igodo ego na-anọ na hardware nke na-adịghị emetụ network aka.
-- **Onye nlekọta ego na-egosi ihe o ji.** Onye nlekọta ego ahụ na-enye onye nyocha full viewing key maka Adreesị akpa ego ọ bụla nke e chebere echebe. Onye nyocha ahụ nwere ike nyochaa nguzo ego ndị ahụ ma lelee ọrụ gara aga gaa na si na adreesị ndị ahụ apụta, ma ọ nweghị ihe ọzọ ọ pụrụ ime.
-- **Nyocha kwesịrị ekwesị maka onye mmekọ.** Ebe exchange chọrọ inyocha akụkọ nke e chebere echebe nke onye ahịa dịka akụkụ nke nyocha siri ike, ọ nwere ike ịrịọ viewing key kama ego ahụ.
+- **Exchange na-enyocha ego a na-etinye.** Exchange na-etinye igodo nlele na-abata n’ime node nchọpụta nke jikọtara na ịntanetị ka o wee chọpụta ego ndị ahịa tinyere na Adreesị akpa ego nke e chebere echebe, ebe igodo imefu ego na-anọ n’ime ngwaike na-adịghị emetụ netwọk aka.
+- **Onye na-elekọta ego na-egosi ihe onwunwe ya.** Onye na-elekọta ego na-enye onye nyocha igodo nlele zuru ezu maka Adreesị akpa ego nke e chebere echebe nke ọ bụla. Onye nyocha nwere ike ịlele nguzozi ndị ahụ ma nyochaa ihe ndị gara aga banye na Adreesị ndị ahụ ma pụọ na ha, ọ dịghịkwa ihe ọzọ ọ ga-eme.
+- **Nyocha kwesịrị ekwesị gbasara onye gị na ya na-emekọ ihe.** Mgbe exchange chọrọ inyocha akụkọ ihe mere eme nke onye ahịa gbasara ego e chebere echebe dịka akụkụ nke nyocha kwesịrị ekwesị ka ukwuu, ọ nwere ike ịrịọ maka igodo nlele kama ịrịọ maka ego ahụ.
 
-## Ihe viewing key na-ekpughe na ihe ọ naghị ekpughe
+## Ihe igodo nlele na-egosi na ihe ọ naghị egosi
 
-E nwere ihe karịrị otu ụdị key, ọdịiche dị n'etiti ha na-ekpebi ókè ihe ị na-enye.
+E nwere ihe karịrị otu ụdị igodo, ihe dị iche n’etiti ha na-ekpebi ole ka ị ga-ekpughe.
 
-| Key | Prefix | Ihe ọ na-enye |
+| Igodo | Mmalite | Ihe ọ na-enye ohere |
 |---|---|---|
-| Unified full viewing key (UFVK) | `uview…` | Na-ahụ Azụmahia na-abata **na** na-apụ maka pool ọ bụla dị n'akaụntụ |
-| Unified incoming viewing key (UIVK) | `uivk…` | Na-ahụ naanị Azụmahia na-abata, maka pool ọ bụla dị n'akaụntụ |
-| Sapling extended full viewing key | `zxviews…` | Na-ahụ ihe omume Sapling na-abata na na-apụ maka adreesị nke key ahụ |
+| Igodo nlele zuru ezu jikọtara ọnụ (UFVK) | `uview…` | Na-egosi Azụmahia ndị na-abata **na** ndị na-apụ maka pool niile dị na akaụntụ ahụ |
+| Igodo nlele na-abata jikọtara ọnụ (UIVK) | `uivk…` | Na-egosi naanị Azụmahia ndị na-abata, maka pool niile dị na akaụntụ ahụ |
+| Igodo nlele zuru ezu agbatịkwuru Sapling | `zxviews…` | Na-egosi ihe omume Sapling na-abata na ndị na-apụ maka Adreesị igodo ahụ |
 
-Ọ nweghị nke ndị a nwere ike imefu ego. Ha niile bụ ndị na-adịgide adịgide n'ụzọ dị mkpa: key ị nyefegoro enweghị ike ịweghachi, naanị ibugharị ego gaa n'akaụntụ nke akụkụ ọzọ enweghị keys ya pụrụ ime ka ọ ghara ịdị irè.
+Ọ dịghị nke ọ bụla n’ime ndị a nwere ike imefu ego. Ha niile na-adịgide adịgide n’ụzọ dị mkpa: a pụghị iweghachite igodo i nyefere mmadụ; naanị ihe ị nwere ike ime bụ ịhapụ ya n’azụ site n’ibugharị ego gaa na akaụntụ nke onye nke ọzọ enweghị igodo ya.
 
-E nwere ọnyà mkpughe abụọ kwesịrị ịma tupu ịkekọrịta ihe ọbụla.
+Otu ihe egwu gbasara ikpughe ihe kwesịrị ịma tupu gị ekekọrịta ihe ọ bụla.
 
-**Incoming apụtaghị warara.** Unified incoming viewing key metụtara akaụntụ dum, ọ bụghị naanị otu adreesị a jụrụ gị maka ya. Ịbupụ UIVK maka otu Adreesị akpa ego Sapling ka na-enye ọhụhụ nke ihe na-abata n'ofe pool ọ bụla dị n'akaụntụ ahụ, ya mere ọ na-ekpughe karịa adreesị ọ kpọrọ aha. [Zallet Book](https://zcash.github.io/zallet/zcashd/json_rpc.html) na-ekwu nke a hoo haa.
+**Ihe na-abata apụtaghị na ọ dị warara.** Igodo nlele na-abata jikọtara ọnụ metụtara akaụntụ ahụ dum, ọ bụghị naanị otu Adreesị a jụrụ gị maka ya. Mbupụ UIVK maka otu Adreesị Sapling ka na-enye ohere ịhụ ihe ndị na-abata n’ofe pool niile dị na akaụntụ ahụ, ya mere ọ na-ekpughe ihe karịrị Adreesị o kwuru aha ya. [Zallet Book](https://zcash.github.io/zallet/zcashd/json_rpc.html) kwuru nke a n’ụzọ doro anya.
 
-**Adreesị e bipụtara ekpugheela incoming viewing key ya nye onye iro n'ọdịnihu.** [ZIP 326](https://zips.z.cash/zip-0326) na-ekwu na onye iro nwere quantum computer nwere ike ịweghachi incoming viewing key site n'adreesị diversified e bipụtara, nke ga-ekwe omume n'ụzọ iweghachite nullifier key na-adịghị ekwe omume. Ibipụta adreesị abụghị otu ihe na ibipụta viewing key taa, mana ha abụọ na-adịwanye nso n'ime ogologo oge.
+## Igodo nlele mgbe Ironwood gasịrị
 
-## Viewing keys mgbe Ironwood gasịrị
+NU6.3 webatara pool nke e chebere echebe Ironwood ma mee ka pool Orchard bụrụ naanị maka imefu ego, ya mere ego na-esi n’otu gaa na nke ọzọ ka oge na-aga. Lee [Ironwood](/zcash-tech/ironwood) na [Usoro turnstile](/zcash-tech/the-turnstile) maka nkọwa gbasara nkwalite ahụ.
 
-NU6.3 webatara Ironwood pool nke e chebere echebe ma mee Orchard pool ka ọ bụrụ nke a pụrụ iji naanị mee mmefu, yabụ ego na-akwaga site n'otu gaa n'ọzọ ka oge na-aga. Lee [Ironwood](/zcash-tech/ironwood) na [The turnstile](/zcash-tech/the-turnstile) maka upgrade ahụ n'onwe ya.
+**Igodo nlele e nyere tupu Ironwood ka na-arụ ọrụ mgbe ego gafesịrị.** ZIP 326 kwuru na onye nnata, na igodo nlele na-abata ya kwekọrọ, metụtara *protocol* Orchard, ọ bụghị pool: otu igodo nlele na-abata ahụ na-anwale imeghe ederede nzuzo nke note dị na pool Orchard na Ironwood. Zallet na-eme ya n’ụzọ ahụ, na-akọwa note Ironwood dị ka nke Orchard ma na-anwale imeghe ha site na igodo nlele Orchard nke akaụntụ ahụ, n’okpuru mpaghara izo ederede note Ironwood.
 
-**Viewing key ewepụtara tupu Ironwood ka na-arụ ọrụ mgbe mbugharị gasịrị.** ZIP 326 na-akọwa na receiver, yana incoming viewing key kwekọrọ na ya, metụtara Orchard *protocol* kama pool: otu incoming viewing key ahụ na-anwale-nzobe ederede ma Orchard-pool ma Ironwood-pool note ciphertexts. Zallet na-emejuputa ya otú ahụ, na-akọwa Ironwood notes dị ka ndị Orchard nwere ọdịdị ma na-eji Orchard viewing keys nke akaụntụ anwale-nzobe ederede ha n'okpuru mpaghara nzobe note Ironwood.
+Ihe atọ ga-esi na nke a pụta maka onye ọ bụla ji ma ọ bụ nye igodo:
 
-Nsonaazụ atọ maka onye ọbụla ji ma ọ bụ na-enye key:
+1. **Ego fọdụrụ na-agafe n’etiti pool, onye na-ekiri ya ahụkwa ka nke a si eme.** [ZIP 318](https://zips.z.cash/zip-0318) kọwara mbugharị dịka usoro Azụmahia nta, nke e mere ka ha yie ibe ha n’ụma, site na Orchard-gaa-Ironwood, nke a na-agbasa n’usoro oge ahaziri n’amaghị ama; nke ọ bụla na-emefu otu note Orchard ma wepụta otu mmepụta Ironwood nke nwere nha ọkọlọtọ. Onye nyocha na-eji viewing key ele ihe na-ahụ ka ihe ndị e jidere na-agbanwe site n’otu pool gaa na nke ọzọ n’usoro, ka oge na-aga, ọ bụghị n’otu mbugharị. E-akpa ego nwere ike iji data chain wughachi ọganihu mbugharị nke ya site na viewing key ya.
+2. **Nzọụkwụ ọ bụla nke mbugharị na-ekpughe uru ọ na-ebufe.** Nke a bụ ihe dị n’ime ịgafe turnstile, ọ bụkwa ya na-eme ka e nwee ike inyocha mbugharị ahụ. Ịkewa ego fọdụrụ n’ime nha ọkọlọtọ pụtara na ọ dịghị otu Azụmahia ga-ekpughe ego fọdụrụ n’ime pool Orchard niile.
+3. **Akaụntụ e mepụtara mgbe Ironwood gasịrị nwere ike nweta igodo ha n’ụzọ dị iche.** [ZIP 2005](https://zips.z.cash/zip-2005) (Ironwood Iweghachite n’Ọnọdụ Kọmpụta Kwọntọm) na-agbakwunye ọkọlọtọ `use_qsk` nke na-agbanwe otu e si enweta igodo ndị na-abata, ndị na-apụ na ndị na-ahọrọ ụzọ dị iche iche; ya mere, igodo `use_qsk = true` bụ n’ezie igodo dị iche. Ọkọlọtọ a anaghị ekpebi ma note nwere ike iweghachite ya site n’ọnọdụ kọmpụta kwọntọm: note niile dị na pool Ironwood nwere ike, ebe note ndị dị na pool Orchard enweghị ike. E-akpa ego nke na-eweghachi data site na mkpụrụokwu nzuzo amaghị uru ahụ, ọ ga-anwale ha abụọ. ZIP 326 chọrọ ka ọkọlọtọ ahụ bụrụ otu n’akaụntụ niile ma machibido imepụta igodo `use_qsk = true` tupu NU6.3 arụ ọrụ na Mainnet. Ya mere, igodo e si na akaụntụ dị adị tupu Ironwood bupụ bụ igodo `use_qsk = false`, ọ na-anọgidekwa na-arụ ọrụ nke ọma maka akaụntụ ahụ. Echela na igodo e si n’otu akaụntụ bupụ na-akọwa akaụntụ ọzọ.
 
-1. **Nguzo ego na-agagharị n'etiti pools, onye na-ekiri na-ahụkwa ka nke a na-eme.** [ZIP 318](https://zips.z.cash/zip-0318) na-akọwa mbugharị dị ka usoro Azụmahia nta Orchard-gaa-Ironwood nwere ụma ịdị otu, nke a na-agbasa n'usoro oge e mere random, nke ọ bụla na-emefu otu note Orchard ma mepụta otu output Ironwood nke canonical denomination. Onye nyocha ji viewing key na-ekiri na-ahụ ihe o ji na-esi n'otu pool aga n'ọzọ n'usoro nzọụkwụ n'ime ọtụtụ izu, ọ bụghị n'otu mbugharị. E-akpa ego nwere ike iji viewing keys ya rụgharịa ọganihu mbugharị nke ya site na data chain.
-2. **Nzọụkwụ mbugharị ọ bụla na-ekpughe uru ọ na-ebuga.** Nke a dị n'ime ịgafe turnstile, ọ bụkwa ihe na-eme ka mbugharị ahụ bụrụ nke a pụrụ inyocha. Ikewa nguzo ego n'ime canonical denominations pụtara na ọ nweghị otu Azụmahia na-ekpughe nguzo ego pool Orchard dum.
-3. **Akaụntụ e kere mgbe Ironwood gasịrị nwere ike isi n'ụzọ dị iche nweta keys ha.** [ZIP 2005](https://zips.z.cash/zip-2005) na-agbakwunye flag `use_qsk` maka keys quantum-recoverable, ọ na-agbanwekwa ka esi enweta incoming, outgoing na diversifier keys, yabụ keys `use_qsk = true` bụ keys dị iche n'ezie. ZIP 326 chọrọ ka flag ahụ bụrụ otu n'ofe akaụntụ ma machibido ịmepụta keys `use_qsk = true` tupu NU6.3 amalite na Mainnet. Ya mere, key e bubatara n'akaụntụ dị tupu Ironwood bụ key `use_qsk = false`, ma ọ ka ziri ezi maka akaụntụ ahụ. Echela na key ewepụtara n'otu akaụntụ na-akọwa akaụntụ ọzọ.
+## Igodo nlele na hardware wallet
 
-## Ịbupụ viewing key
+Ịbanye aka n’ụzọ oyi dabere n’otu nkewa a. Hardware wallet na-ebupụ igodo nlele (UFVK, ma ọ bụ FVK Orchard na Ledger) gaa na ngwa enyemaka, nke ji ya nyochaa akaụntụ ahụ ma kwadebe Azụmahia. Igodo imefu ego na-anọ n’ime ngwaọrụ ahụ. Ngwa enyemaka ahụ nwere ike ịhụ ihe niile ị na-eme na akaụntụ nke e chebere echebe, ya mere were ya dịka onye ọ bụla ọzọ ji igodo. Lee [Ịbanye aka n’ụzọ oyi maka ego e chebere echebe](/zcash-tech/shielded-cold-signing).
+
+## Mbupụ igodo nlele
 
 ### Zallet
 
-[Zallet](https://github.com/zcash/zallet) bụ e-akpa ego full-node dochiri e-akpa ego dị n'ime zcashd. Mbupụ na mwebata viewing-key bịara na **v0.1.0-beta.2 (28 Julaị 2026)**, yabụ buru ụzọ lelee version gị; builds ndị tupu ya enweghị methods ndị a. Argument ọ bụla dị mgbe aha method gasịrị ga-abụrịrị JSON ziri ezi, nke pụtara na string values na-edobe double quotes nke ha. [Zallet Quick Reference Guide](/using-zcash/zallet-quick-reference-guide) na-akọwa usoro command n'ozuzu.
+[Zallet](https://github.com/zcash/zallet) bụ e-akpa ego full node nọchiri nke dị n’ime zcashd. Ikike ibupụ na ibubata igodo nlele bịara na **v0.1.0-beta.2 (28 Julaị 2026)**, ya mere buru ụzọ lelee ụdị ị na-eji; ụdị ndị gara aga enweghị usoro ndị a. Arụmụka ọ bụla na-esochi aha usoro ahụ ga-abụ JSON ziri ezi, nke pụtara na ụkpụrụ ederede ga-edobe akara nhota abụọ nke ha. [Zallet Ntuziaka ntụaka ngwa ngwa](/using-zcash/zallet-quick-reference-guide) na-akọwa ụdị iwu izugbe.
 
-Depụta ihe e-akpa ego ji:
+Depụta ihe e-akpa ego ahụ nwere:
 
 ```bash
 zallet rpc listaddresses
 ```
 
-Bupụ unified full viewing key nke akaụntụ site n'inye unified address:
+Bupụ igodo nlele zuru ezu jikọtara ọnụ nke akaụntụ ahụ site n’itinye Adreesị jikọtara ọnụ:
 
 ```bash
 zallet rpc z_exportviewingkey '"<unified address>"'
 ```
 
-Bupụ unified incoming viewing key nke akaụntụ kama, jiri argument nhọrọ `ivk`:
+Kama nke ahụ, bupụ igodo nlele na-abata jikọtara ọnụ nke akaụntụ ahụ, jiri arụmụka nhọrọ `ivk`:
 
 ```bash
 zallet rpc z_exportviewingkey '"<unified address>"' true
 ```
 
-Ịnye adreesị Sapling na-eweghachite extended full viewing key Sapling nke akaụntụ ahụ (`zxviews…`), kwekọrọ n'omume ochie nke zcashd. E nwere oke abụọ edere: a na-ajụ adreesị Sprout, na enweghị ike ibupụ extended full viewing key Sapling n'akaụntụ e bubatara n'onwe ya dị ka view-only, n'ihi na e-akpa ego enweghị ike ịrụgharịa ya. Ụdị `ivk` na-arụ ọrụ maka akaụntụ view-only e bubatara.
+Itinye Adreesị Sapling ga-ewepụta igodo nlele zuru ezu agbatịkwuru Sapling nke akaụntụ ahụ (`zxviews…`), dịka omume ochie zcashd. E nwere ihe abụọ amachibidoro dịka e dekọrọ: a na-ajụ Adreesị Sprout, a pụghịkwa ibupụ igodo nlele zuru ezu agbatịkwuru Sapling n’akaụntụ e bubatara n’onwe ya dịka nke a na-ele naanị, n’ihi na e-akpa ego ahụ enweghị ike iwughachi ya. Ụdị `ivk` na-arụ ọrụ maka akaụntụ e bubatara nke a na-ele naanị.
 
-### E-akpa ego na-ebupụ viewing keys site na interface nke ha
+### E-akpa ego na-ebupụ igodo nlele site na ihu nke ha
 
-Ibe [Wallets](/using-zcash/wallets) na-enyocha nkwado viewing-key na njikere Ironwood maka e-akpa ego ọ bụla. N'oge a na-ede ihe, e-akpa ego depụtara ma nkwado viewing-key na **Ironwood: Ready** gụnyere ZODL, Zingo!, Zkool, Cake, Zallet, zecd na Nozy. Lelee ibe ahụ kama ibe a tupu ịdabere na e-akpa ego ọ bụla, n'ihi na njikere na-agbanwe.
+Ibe [E-akpa ego](/using-zcash/wallets) na-edekọ nkwado igodo nlele na njikere Ironwood nke e-akpa ego ọ bụla. N’oge a na-ede ihe a, e-akpa ego ndị depụtara ma nkwado igodo nlele ma **Ironwood: Dị Njikere** gụnyere ZODL, Zingo!, Zkool, Cake, Zallet, zecd na Nozy. Lelee ibe ahụ kama nke a tupu ịdabere n’otu e-akpa ego, n’ihi na njikere na-agbanwe.
 
-## Ịwebata viewing key dịka akaụntụ watch-only
+## Ibubata igodo nlele dịka akaụntụ a na-ele naanị
 
 ### Zkool
 
-[Zkool](https://github.com/hhanh00/zkool2) bụ nhọrọ kacha agbanwe agbanwe ebe a, n'ihi na ọ na-anabata unified keys yana legacy ones. README ya na-edepụta akaụntụ view-only e kere site na **unified viewing key** ma ọ bụ **Sapling extended viewing key**, tinyere legacy shielded extended keys e bubatara site na zcashd. Tinye akaụntụ ọhụrụ, họrọ ụzọ view-only, ma mado key `uview…` ma ọ bụ `zxviews…`; akaụntụ ahụ ga-emekọrịta ma kọọ nguzo ego na akụkọ na-enweghị ikike imefu ego.
+[Zkool](https://github.com/hhanh00/zkool2) bụ nhọrọ kacha mgbanwe ebe a, n’ihi na ọ na-anabata igodo jikọtara ọnụ yana nke ochie. README ya na-akọwa akaụntụ a na-ele naanị nke e mepụtara site na **igodo nlele jikọtara ọnụ** ma ọ bụ **igodo nlele agbatịkwuru Sapling**, tinyere igodo agbatịkwuru ochie nke e chebere echebe nke e si na zcashd bupụ. Tinye akaụntụ ọhụrụ, họrọ nhọrọ nke a na-ele naanị, tinye igodo `uview…` ma ọ bụ `zxviews…`; akaụntụ ahụ ga-emekọrịta ma gosipụta nguzozi na akụkọ ihe mere eme n’enweghị ikike imefu ego.
 
-Nkwado protocol Ironwood na mbugharị Orchard-gaa-Ironwood batara na Zkool 6.24.0 (20 Julaị 2026), ma 6.26.1 (2 Ọgọọst 2026) doziri nchọpụta Azụmahia Ironwood na mempool. Ebe ọ bụ na NU7 arụgoro ọrụ na Mainnet (block 3,543,405), jiri [6.35.0](https://github.com/hhanh00/zkool2/releases/tag/zkool-v6.35.0) (25 Ọktoba 2026) ma ọ bụ nke mechara: ọ bụ mwepụta Zkool mbụ e wuru na ịdị elu mmegharị Mainnet NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)).
+Nkwado protocol Ironwood na ịkwaga ego site na Orchard gaa na Ironwood bịara na Zkool 6.24.0 (20 Julaị 2026), ụdị 6.26.1 (2 Ọgọst 2026) mezikwara nchọpụta Azụmahia Ironwood na mempool. Ebe ọ bụ na NU7 arụ ọrụ na Mainnet (block 3,543,405), jiri [6.35.0](https://github.com/hhanh00/zkool2/releases/tag/zkool-v6.35.0) (25 Ọktoba 2026) ma ọ bụ nke ọhụrụ: ọ bụ ụdị Zkool mbụ e wuru na ogo mmalite Mainnet NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)).
 
-6.35.0 na-anabatakwa **igodo nlele mbata jikọtara ọnụ** (unified incoming viewing keys). Tinye igodo `uivk…` ebe a na-etinye igodo ọ bụla, Zkool emee akaụntụ nke mbata naanị: ọ na-egosi ihe akaụntụ mbụ na-enweta, gụnyere memo, ma ọ dịghị ihe ọ na-eziga ([zkool2#1348](https://github.com/hhanh00/zkool2/pull/1348)). Igodo mbata enweghị ike ịhụ mmefu, ya mere nguzozi akaụntụ ahụ bụ mkpokọta ihe a natara, ọ bụghị ihe fọdụrụ, akaụntụ ahụ enweghịkwa ike imefu. Zkool nwekwara ike mbupụ UIVK nke akaụntụ ([zkool2#1347](https://github.com/hhanh00/zkool2/pull/1347)).
+6.35.0 na-anabatakwa **igodo nlele na-abata jikọtara ọnụ**. Tinye igodo `uivk…` n’ebe a na-etinyekarị igodo ọ bụla, Zkool ga-emepụta akaụntụ nke na-abata naanị: ọ na-egosi ihe akaụntụ mbụ natara, tinyere memo, ma ọ dịghị ihe o zipụrụ ([zkool2#1348](https://github.com/hhanh00/zkool2/pull/1348)). Igodo na-abata enweghị ike ịhụ ihe e mefuru, ya mere nguzozi akaụntụ ahụ bụ mkpokọta ihe a natara, ọ bụghị ihe fọdụrụ, akaụntụ ahụ enweghịkwa ike imefu ego. Zkool nwekwara ike ibupụ UIVK nke akaụntụ ([zkool2#1347](https://github.com/hhanh00/zkool2/pull/1347)).
 
 ### Zallet
 
@@ -104,89 +103,82 @@ Nkwado protocol Ironwood na mbugharị Orchard-gaa-Ironwood batara na Zkool 6.24
 zallet rpc z_importviewingkey '"<zxviews… key>"' '"whenkeyisnew"' 0
 ```
 
-Argument nke abụọ bụ iwu rescan: `"whenkeyisnew"` (ndabara), `"yes"` ma ọ bụ `"no"`. Nke atọ bụ elu block a ga-esi rescan. Zallet na-ebubata key ahụ dị ka akaụntụ view-only ma na-enyocha Azụmahia na-abata na na-apụ maka adreesị ya na-enweghị ikike imefu ego.
+Arụmụka nke abụọ bụ iwu nyocha ọzọ: `"whenkeyisnew"` (nke a na-eji na mbụ), `"yes"` ma ọ bụ `"no"`. Nke atọ bụ ogo block a ga-amalite nyocha ọzọ na ya. Zallet na-ebubata igodo ahụ dịka akaụntụ a na-ele naanị ma na-edekọ Azụmahia ndị na-abata na ndị na-apụ maka Adreesị ya n’enweghị ikike imefu ego.
 
-**Zallet na-ebubata naanị Sapling extended full viewing keys.** Ọ gaghị ebubata unified full viewing key `uview…`, n'agbanyeghị na ọ nwere ike ibupụ otu. Iji nye ohere ịgụ akaụntụ unified dum, bupụ UFVK site na Zallet ma bubata ya n'ime e-akpa ego na-anabata unified keys, dịka Zkool.
+**Zallet na-ebubata naanị igodo nlele zuru ezu agbatịkwuru Sapling.** Ọ gaghị ebubata igodo nlele zuru ezu jikọtara ọnụ `uview…`, n’agbanyeghị na ọ nwere ike ibupụ otu. Iji nye mmadụ ohere ịgụ akaụntụ jikọtara ọnụ dum, bupụ UFVK ahụ site na Zallet ma bubata ya n’ime e-akpa ego na-anabata igodo jikọtara ọnụ, dịka Zkool.
 
-Iji gbanwee key e bubatara ka ọ bụrụ faịlụ akụkọ Azụmahia zuru ezu, nwere txids, ugwo na memos, lee [Exporting Transaction History from a Viewing Key](/guides/viewing-key-transaction-export).
+Iji mee ka igodo e bubatara bụrụ faịlụ akụkọ Azụmahia zuru ezu, nke nwere txid, ugwo na memo, lee [Mbupụ akụkọ ihe mere eme nke Azụmahia site na Viewing Key](/guides/viewing-key-transaction-export).
 
 ## Ihe gbanwere, na ihe ị ga-akwụsị ịchọ
 
-Ọ bụrụ na ị gbasoro version ochie nke ibe a, ma ọ bụ ntụgharị asụsụ ya, ụzọ atọ anaghịzi arụ ọrụ.
+Ọ bụrụ na i sooro ụdị ibe a gara aga, ma ọ bụ ntụgharị ya, ụzọ atọ anaghịzi arụ ọrụ.
 
-- **`zcash-cli z_exportviewingkey` na `z_importviewingkey`.** zcashd ruru nkwụsị njedebe nkwado ya na 18 Julaị 2026 ma ọ naghịzi arụ ọrụ. Methods ndị nwere otu aha nke Zallet bụ ndị dochiri ya; lee [migration guide](/guides/migration-guide-zcashd-to-zebrad-zallet).
-- **Nduzi Ywallet.** Ibe Wallets na-akara Ywallet dịka **Ironwood: Not Ready**, yabụ ọ bụghị e-akpa ego a ga-atụnye ndị mmadụ aka maka viewing keys nke oge Ironwood. Zkool, sitere n'aka otu onye mmepụta, na-anabata otu ụdị keys ahụ ma akara ya bụ Ready.
-- **zcashblockexplorer.com/vk.** Ọrụ ahụ na-eweghachite HTTP 503 yana certificate na-adịghị irè, e wepụwokwa ya kama dochie ya. Ịmado viewing key n'ime weebụsaịtị na-enye onye na-agba weebụsaịtị ahụ akụkọ Azụmahia gị dum, nke bụ mgbe niile nhọrọ kacha esighi ike n'ime atọ dị n'ibe ochie ahụ. Kama nke ahụ, bubata key ahụ n'ime e-akpa ego ị na-agba.
+- **`zcash-cli z_exportviewingkey` na `z_importviewingkey`.** zcashd kwụsịrị ọrụ mgbe nkwado ya gwụrụ na 18 Julaị 2026, ọ naghịkwa arụ ọrụ ọzọ. Usoro ndị Zallet nwere otu aha ahụ bụ ndị nọchiri ya; lee [ntuziaka ịkwaga](/guides/migration-guide-zcashd-to-zebrad-zallet).
+- **Ntuziaka Ywallet.** Ywallet akwụsịla ịnata mmelite, Zkool nọchirikwa ya; ọ na-anabata ụdị igodo ndị ahụ. Ibe E-akpa ego na-egosi na Ywallet **Ironwood: Adịghị Njikere**, ya mere tụọ ndị mmadụ aka na Zkool kama.
+- **zcashblockexplorer.com/vk.** Ọrụ ahụ na-eweghachi HTTP 503 yana asambodo na-ezighi ezi, e wepụla ya kama ịchọta onye ga-anọchi ya. Idozi igodo nlele n’ime weebụsaịtị na-enyefe akụkọ Azụmahia gị dum n’aka onye ọ bụla na-arụ weebụsaịtị ahụ, nke bụ nhọrọ kacha adịghị nchebe n’ime atọ ndị dị n’ibe ochie ahụ. Kama nke ahụ, bubata igodo ahụ n’ime e-akpa ego ị na-arụ.
 
-## Ihe ngosi / Ntụnyere
+## Nlereanya / Ntụnyere
 
 ### Windo onye nyocha
 
-Chee maka akaụntụ nke e chebere echebe dịka ụlọ nchekwa n'ụlọ akụ:
+Were akaụntụ nke e chebere echebe dịka ime ụlọ nchekwa dị n’ụlọ akụ:
 
-- **Igodo ego** bụ igodo ụlọ ahụ. Onye ọbụla ji ya nwere ike imeghe igbe ma wepụta ihe dị n'ime ha.
-- **Viewing key** bụ windo onye nyocha na-ele n'ime ụlọ ahụ. Onye nyocha nwere ike ile igbe ọ bụla ka ọ na-abanye ma na-apụ, gụọ labels, ma debe ledger — mana windo ahụ enweghị handle. Onye na-ele n'ime ya enweghị ike ibugharị ihe ọbụla dị n'ime ụlọ ahụ.
+- **Igodo imefu ego** bụ igodo ime ụlọ ahụ. Onye ọ bụla ji ya nwere ike imepe igbe ma wepụ ihe dị n’ime ha.
+- **Igodo nlele** bụ windo onye nyocha si na ya eleba anya n’ime ụlọ ahụ. Onye nyocha nwere ike ịhụ igbe ọ bụla a na-ebuba na nke a na-ebupụ, gụọ ihe e dere na ha, ma debe ndekọ — ma windo ahụ enweghị aka imeghe. Onye na-ele anya na ya enweghị ike ịkwaga ihe ọ bụla dị n’ime ụlọ ahụ.
 
-### Ihe windo ahụ enweghị ike igosi
+### Ihe windo ahụ na-apụghị igosi
 
-Windo ahụ na-eche ụlọ ahụ ihu, ọ bụghị ụwa dị n'èzí ya. Ọ na-egosi ọrụ e chebere echebe nke akaụntụ a na-ele anya; ọ naghị eme onye na-ekiri ya onye na-ekiri blockchain dum, ọ naghịkwa ekwe ka ọ jikọta ọrụ akaụntụ ahụ na akụkọ Oha nke onye ọzọ. Ma n'ihi na a wụnyere windo ahụ n'ogo akaụntụ, inye mmadụ oghere nlele maka otu igbe nkwụnye ego (otu adreesị) ka na-enye ya ọhụhụ nke ihe na-abata n'ime ụlọ dum — nke ahụ kpọmkwem bụ ihe mere iwu key kacha warara ji dị.
+Windo ahụ chere ihu n’ime ụlọ ahụ, ọ bụghị n’ụwa dị n’èzí. Ọ na-egosi ihe ndị akaụntụ a na-enyocha na-eme n’ebe e chebere echebe; ọ naghị eme ka onye na-ekiri ya bụrụ onye na-ahụ blockchain niile, ọ naghịkwa ekwe ka onye ahụ jikọta ihe akaụntụ ahụ na-eme na akụkọ ihe mere eme onye ọzọ nke na-echeghị nchebe. Ebe a na-etinye windo ahụ n’ogo akaụntụ, inye mmadụ oghere ile anya maka otu igbe ego (otu Adreesị) ka na-enye ya ohere ịhụ ihe niile na-abata n’ime ụlọ ahụ — nke a bụkwa kpọmkwem ihe mere e ji nwee iwu gbasara iji igodo kacha warara.
 
-### Ihe mere ị na-enweghị ike iweghachi windo ahụ
+## Nkọwa miri emi
 
-Viewing key bụ mpempe ozi, ọ bụghị ndenye ikike. Ozugbo e depụtachara ya, ọ na-adị ruo mgbe ego hapụrụ akaụntụ ọ na-ele. Ngwọta bara uru bụ ntụgharị: bugharịa nguzo ego gaa n'akaụntụ ọhụrụ nke akụkụ ọzọ enwetaghị keys ya, windo ochie ahụ ga-eche ụlọ efu ihu.
+### Nnwale imeghe: otu nlele si arụ ọrụ
 
-## Nnyocha miri emi
+Azụmahia nke e chebere echebe ọ bụla na-ezo ederede plaintext nke note ya maka onye nnata e zubere. E-akpa ego ji igodo nlele na-eme **nnwale imeghe**: maka Azụmahia ọ bụla ọ hụrụ na chain, ọ na-anwa iji igodo ahụ mepee ederede nzuzo nke note. Ihe mepere na-ekpughe ọnụ ahịa note ahụ, diversifier onye nnata na memo. Mgbalị na-emezughị na-efu ihe dịka nke mezuru, n’ihi na usoro dị ọnụ ahịa, nkwekọrịta igodo, na-eme tupu e-akpa ego amata ma note ahụ ọ bụ nke ya; ya mere ọnụ ahịa nyocha na-arị elu maka igodo ọ bụla e-akpa ego na-enyocha (lee [Ịchọpụta ego e kwụrụ n’ụzọ e chebere echebe](Detecting_Shielded_Payments.md)). Nke a bụ ihe mere otu igodo nlele na-abata ji na-arụ ọrụ n’ofe pool Orchard na Ironwood — [ZIP 326](https://zips.z.cash/zip-0326) ji metụta onye nnata na *protocol* Orchard, ya mere ederede nzuzo note Ironwood bụ nke Orchard ma a na-anwale imeghe ha site na igodo nlele Orchard nke akaụntụ ahụ, n’okpuru mpaghara izo ederede note Ironwood.
 
-### Trial decryption: otu ikiri si arụ ọrụ n'ezie
+### Zuru ezu na na-abata: ihe usoro inweta igodo na-ekpebi
 
-Azụmahia ọ bụla nke e chebere echebe na-ezo note plaintexts ya nye onye e bu n’obi ịnata ha. E-akpa ego ji viewing key na-eme **trial decryption**: maka Azụmahia ọ bụla ọ hụrụ na chain, ọ na-anwa iwepụ nzobe note ciphertexts site na key ahụ. Ihe gara nke ọma na-ekpughe uru note ahụ, diversifier onye nata ya na memo. Ihe na-adịghị aga nke ọma na-efu ihe fọrọ nke nta ka hà ka ihe gara nke ọma, n’ihi na nzọụkwụ dị oke ọnụ, nkwekọrịta igodo, na-eme tupu e-akpa ego amata ma note ahụ ọ bụ nke ya; ya mere, ụgwọ nyocha na-abawanye na igodo ọ bụla e-akpa ego na-enyocha (lee [Ịchọpụta ịkwụ ụgwọ ndị e chebere echebe](Detecting_Shielded_Payments.md)). Nke a bụ ihe mere otu incoming viewing key ji nọgide na-arụ ọrụ n’ofe pools Orchard na Ironwood — [ZIP 326](https://zips.z.cash/zip-0326) na-ejikọta receiver na Orchard *protocol*, ya mere note ciphertexts Ironwood nwere ọdịdị Orchard ma jiri viewing keys Orchard nke akaụntụ anwale nzobe ha n’okpuru ngalaba nzobe note Ironwood.
+Igodo nlele **zuru ezu** nwere ike inweta ikike ịhụ ihe na-apụ, nke na-eme ka onye nyocha nwee ike iwughachi akụkụ *onye zitere* nke nnyefe ozugbo e mepere Azụmahia ahụ. Igodo **na-abata** na-akwụsị tupu ebe ahụ kpachapụrụ anya: ọ na-achọpụta ma mepee note ndị na-abata, ma ọ pụghị iwughachi njikọ nke ndị na-apụ. Usoro inweta otu ikike site na nke ọzọ na-aga naanị otu ụzọ — a na-enweta igodo na-abata *site na* igodo zuru ezu, ọ bụghịkwa n’ụzọ ọzọ — nke a na-eme ka “na-abata naanị” bụrụ mmachi n’ezie, ọ bụghị naanị nkwa. Ọkọlọtọ `use_qsk` sitere na [ZIP 2005](https://zips.z.cash/zip-2005) na-agbanwe usoro inweta igodo ahụ n’onwe ya, ya mere igodo `use_qsk = true` bụ ezinụlọ igodo dị iche, ọ bụghị ụdị mgbanwe nke nke ochie.
 
-### Full megide incoming: ihe derivation na-ekpebi
+## Ihe ọ pụtara n’omume
 
-Viewing key **zuru ezu** nwere ike isi na ya nweta ikike outgoing-viewing, nke bụ ihe na-eme ka onye nyocha rụgharịa akụkụ *onye zitere* nke mbufe ozugbo ewepụrụ nzobe Azụmahia ahụ. Viewing key **incoming** na-akwụsị n'ebumnuche: ọ na-achọpụta ma na-ewepụ nzobe notes na-abata mana enweghị ike ịrụgharịa njikọ na-apụ. Derivation dị n'etiti ikike ndị a bụ otu ụzọ — a na-enweta incoming key *site na* full key, ọ dịghị mgbe ọ bụ n'ụzọ ọzọ — nke bụ ihe na-eme “incoming only” ka ọ bụrụ mbenata n'ezie kama nkwa. Flag `use_qsk` sitere na [ZIP 2005](https://zips.z.cash/zip-2005) na-agbanwe derivation ahụ n'onwe ya, yabụ keys quantum-recoverable bụ ezinụlọ key dị iche kpamkpam, ọ bụghị ụdị nke ochie.
+- **Maka exchange na ndị na-ahazi ịkwụ ụgwọ:** tinye igodo nlele na-abata nke akaụntụ ahụ (ma ọ bụ UFVK maka ịhụ ihe niile) n’ime node nchọpụta ma jikọta ego ndị ahịa tinyere na-akpaghị aka, dịka ị ga-eme na Adreesị Oha — ma igodo imefu ego onye ahịa anaghị ahapụ ebe nchekwa oyi.
+- **Maka ndị nyocha na ihe akaebe nke ihe onwunwe:** igodo nlele zuru ezu na-eme ka “tụkwasị anyị obi” ghọọ “nyochaa nke a”: nguzozi na akụkọ Azụmahia zuru ezu maka akaụntụ a na-enyocha, n’enweghị ike imetụ ha aka. Jikọta ya na [Nkọwa gbasara ịkwụ ụgwọ](/zcash-tech/payment-disclosures) maka ihe akaebe otu oge gbasara otu ịkwụ ụgwọ.
+- **Maka nyocha kwesịrị ekwesị:** nye onye gị na ya na-emekọ ihe igodo maka akaụntụ metụtara ọrụ ahụ, ọ bụghị e-akpa ego gị dum. Ọ bụrụ na mmekọrịta ahụ akwụsị, gbanwee akaụntụ ahụ.
+- **Maka ịhọrọ ngwá ọrụ:** Zallet na-ebupụ UFVK ma na-ebubata igodo nlele zuru ezu agbatịkwuru Sapling; Zkool na-anabata igodo jikọtara ọnụ na nke ochie dịka akaụntụ a na-ele naanị. Lelee ibe [E-akpa ego](/using-zcash/wallets) maka tebụl njikere Ironwood dị ugbu a tupu ịhọrọ otu e-akpa ego dịka ọkọlọtọ.
+- **Ọnụ ahịa ikpughe ihe na-adịgide adịgide:** onye ọ bụla ọzọ ji igodo bụ akara kredit Nzuzo na-adịgide adịgide nke ị na-apụghị imechi. Nye igodo maka mmekọrịta ọ bụla, machie ha n’otu akaụntụ, ma debe ndekọ onye ji ihe.
 
-### Ihe mbugharị dị ka nye onye na-ekiri
+## Mmejọ ndị a na-emekarị
 
-Ebe ọ bụ na mbugharị [ZIP 318](https://zips.z.cash/zip-0318) bụ usoro random nke Azụmahia nta Orchard-gaa-Ironwood nwere ụma ịdị otu, onye na-ekiri ji key ahụ na-ahụ steepụ: ọtụtụ nzọụkwụ uru canonical-denomination kama otu nnukwu mmali. Ọ nweghị otu nzọụkwụ na-ekpughe nguzo ego dum a na-ebuga, mana *usoro ahụ* na-adị mfe ịmata — nke bụ mgbanwe a tụrụ anya ya maka turnstile a pụrụ inyocha.
-
-## Mmetụta bara uru
-
-- **Maka exchanges na ndị nhazi payment:** bunye incoming viewing key nke akaụntụ (ma ọ bụ UFVK maka mkpuchi zuru ezu) n'elu node nchọpụta ma mezie nkwụnye ego ndị ahịa na akpaka, dịka ị ga-esi mee ya na Adreesị akpa ego Oha — mana Igodo ego onye ahịa ahụ anaghị apụ na nchekwa oyi.
-- **Maka ndị nyocha na proof-of-reserves:** full viewing key na-agbanwe “tukwasị anyị obi” ka ọ bụrụ “nyochaa nke a”: nguzo ego na akụkọ Azụmahia zuru ezu maka akaụntụ a na-ele, na-enweghị ikike ọbụla imetụ ha aka. Jikọta ya na [Payment disclosures](/zcash-tech/payment-disclosures) maka proofs otu ugboro gbasara otu payment.
-- **Maka nyocha kwesịrị ekwesị:** nye onye mmekọ key maka akaụntụ metụtara mmekọrịta ahụ, ọ bụghị e-akpa ego gị dum. Ọ bụrụ na mmekọrịta ahụ akwụsị, tụgharịa akaụntụ ahụ.
-- **Maka nhọrọ ngwá ọrụ:** Zallet na-ebupụ UFVKs ma na-ebubata Sapling extended full viewing keys; Zkool na-anabata unified na legacy keys dịka akaụntụ watch-only. Lelee ibe [Wallets](/using-zcash/wallets) maka matriks njikere Ironwood dị ugbu a tupu ịhazi otu e-akpa ego dịka ọkọlọtọ.
-- **Ọnụ mkpughe na-adịgide adịgide:** onye ọ bụla ọzọ ji key bụ akara kredit Nzuzo na-adịgide adịgide nke ị na-enweghị ike imechi. Nye keys kwa-mmekọrịta, mee ka ha metụta otu akaụntụ, ma detuo onye ji ihe.
-
-## Njehie a na-ahụkarị
-
-| Nkwenkwe a na-ahụkarị | Ihe bụ eziokwu n'ezie |
+| Ihe ndị mmadụ na-echekarị | Ihe bụ eziokwu |
 | --- | --- |
-| "Viewing key nwere ike imefu ego ma ọ bụrụ na ọ dapụ." | Ọ nweghị ike. Viewing keys enweghị ikike imefu ego; ihe kacha njọ ntapu nwere ike ime bụ ikpughe akụkọ. |
-| "Enwere m ike ịkagbu viewing key ma emechaa." | Ị nweghị ike. Key e nyefere na-arụ ọrụ ruo mgbe ego kwagara n'akaụntụ nke akụkụ ọzọ enweghị keys ya. |
-| "Ịbupụ UIVK maka otu adreesị na-egosi naanị adreesị ahụ." | Viewing keys metụtara akaụntụ. UIVK na-egosi ọrụ na-abata maka pool ọ bụla dị n'akaụntụ ahụ. |
-| "`zcash-cli z_exportviewingkey` ka na-arụ ọrụ." | Mba. zcashd ruru nkwụsị njedebe nkwado ya na 18 Julaị 2026; jiri Zallet's `z_exportviewingkey` / `z_importviewingkey` kama. |
-| "Ịmado viewing key n'ime ngwá ọrụ weebụ dị nchebe n'ihi na ọ bụ naanị ịgụ." | Ịgụ naanị ka pụtara na e nyefere onye na-agba saịtị ahụ akụkọ Azụmahia gị dum maka akaụntụ ahụ. Bubata key ahụ n'ime e-akpa ego ị na-agba. |
-| "Zallet nwere ike ibubata viewing key ọ bụla Zallet nwere ike ibupụ." | Mba. Zallet na-ebubata naanị Sapling extended full viewing keys; unified `uview…` keys ga-aga n'ime e-akpa ego na-anabata unified keys, dịka Zkool. |
+| “Igodo nlele nwere ike imefu ego ahụ ma ọ bụrụ na ọ daa n’aka onye ọzọ.” | Ọ gaghị eme ya. Igodo nlele enweghị ikike imefu ego; ihe kacha njọ nwere ike ime ma ọ daa n’aka onye ọzọ bụ ikpughe akụkọ ihe mere eme. |
+| “Enwere m ike kagbuo igodo nlele ma emechaa.” | Ị pụghị. Igodo i nyefere mmadụ na-arụ ọrụ ruo mgbe ego ahụ kwagara na akaụntụ onye nke ọzọ enweghị igodo ya. |
+| “Ịbupụ UIVK maka otu Adreesị na-egosi naanị Adreesị ahụ.” | Igodo nlele metụtara akaụntụ. UIVK na-egosi ihe na-abata maka pool niile dị na akaụntụ ahụ. |
+| “`zcash-cli z_exportviewingkey` ka na-arụ ọrụ.” | Mba. zcashd kwụsịrị ọrụ mgbe nkwado ya gwụrụ na 18 Julaị 2026; jiri Zallet `z_exportviewingkey` / `z_importviewingkey` kama. |
+| “Idozi igodo nlele n’ime ngwá ọrụ weebụ adịghị ize ndụ n’ihi na ọ bụ naanị maka ịgụ.” | Ịgụ naanị ka pụtara na ị na-enyefe akụkọ Azụmahia gị dum maka akaụntụ ahụ n’aka onye ọ bụla na-arụ saịtị ahụ. Bubata igodo ahụ n’ime e-akpa ego ị na-arụ. |
+| “Zallet nwere ike ibubata igodo nlele ọ bụla Zallet nwere ike ibupụ.” | Mba. Zallet na-ebubata naanị igodo nlele zuru ezu agbatịkwuru Sapling; igodo `uview…` jikọtara ọnụ ga-abanye n’e-akpa ego na-anabata igodo jikọtara ọnụ, dịka Zkool. |
 
 ## Ibe ndị metụtara ya
 
-- [Payment Disclosures](/zcash-tech/payment-disclosures) — igosi nkọwa ahọpụtara nke otu payment na-enweghị inye ohere na-aga n'ihu n'akaụntụ
-- [Unified Addresses](/zcash-tech/unified-addresses) — oyi akwa adreesị nke na-ebu receivers viewing-key
-- [Ironwood](/zcash-tech/ironwood) — pool nke e chebere echebe NU6.3 nke Orchard na-akwaga n'ime ya
-- [The Turnstile](/zcash-tech/the-turnstile) — usoro mbugharị Orchard-gaa-Ironwood ndị na-ekiri nwere ike ile
-- [Wallets](/using-zcash/wallets) — ndekọ zuru ezu nke e-akpa ego, nkwado viewing-key na njikere Ironwood
-- [Exporting Transaction History from a Viewing Key](/guides/viewing-key-transaction-export) — ịgbanwe key e bubatara ka ọ bụrụ faịlụ akụkọ txid/ugwo/memo zuru ezu
+- [Nkọwa gbasara ịkwụ ụgwọ](/zcash-tech/payment-disclosures) — igosi nkọwa ahọpụtara nke otu ịkwụ ụgwọ n’enyeghị ohere na-aga n’ihu n’akaụntụ
+- [Adreesị jikọtara ọnụ](/zcash-tech/unified-addresses) — ọkwa Adreesị nke na-ebu ndị nnata igodo nlele
+- [Ironwood](/zcash-tech/ironwood) — pool nke e chebere echebe NU6.3 nke Orchard na-akwaga ego n’ime ya
+- [Turnstile](/zcash-tech/the-turnstile) — usoro ịkwaga ego site na Orchard gaa na Ironwood nke ndị na-ekiri nwere ike ịhụ
+- [Ịbanye aka n’ụzọ oyi maka ego e chebere echebe](/zcash-tech/shielded-cold-signing) — etu hardware wallet si ekekọrịta igodo nlele ma debe igodo imefu ego
+- [E-akpa ego](/using-zcash/wallets) — ndekọ e-akpa ego niile, nkwado igodo nlele na njikere Ironwood
+- [Mbupụ akụkọ ihe mere eme nke Azụmahia site na Viewing Key](/guides/viewing-key-transaction-export) — ime ka igodo e bubatara bụrụ faịlụ akụkọ txid/ugwo/memo zuru ezu
 
-## Akụrụngwa
+## Ihe enyemaka
 
-Jiri viewing keys naanị mgbe ọ dị mkpa, ma họrọ key kacha warara nke na-aza ajụjụ a jụrụ.
+Jiri igodo nlele naanị mgbe ọ dị mkpa, họrọkwa igodo kacha warara nke ga-aza ajụjụ a jụrụ.
 
-- [Payment disclosures](/zcash-tech/payment-disclosures) - igosi nkọwa ahọpụtara nke otu payment na-enweghị inye ohere na-aga n'ihu n'akaụntụ
-- [ZIP 326: Nsonaazụ NU6.3 maka e-akpa ego](https://zips.z.cash/zip-0326) — otu viewing keys si arụ ọrụ n'ofe pools Orchard na Ironwood
-- [ZIP 229: Ụdị Azụmahia Version 6](https://zips.z.cash/zip-0229) — na-akọwa pools Orchard na Ironwood
-- [ZIP 310](https://zips.z.cash/zip-0310) — nkọwapụta viewing key
-- [Zallet changelog](https://github.com/zcash/zallet/blob/main/CHANGELOG.md) — release nke gbakwunyere RPC method ọ bụla
-- [Zkool README](https://github.com/hhanh00/zkool2/blob/main/README.md) — ụdị akaụntụ na key akwadoro
-- [ECC, Ịkọwa Viewing Keys](https://electriccoin.co/blog/explaining-viewing-keys/)
-- [ECC, Mpughe ahọpụtara na Viewing Keys](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
-- [ECC, Zcash Viewing Key Ngosi Vidio](https://www.youtube.com/watch?v=NXjK_Ms7D5U&t=199s)
+- [Nkọwa gbasara ịkwụ ụgwọ](/zcash-tech/payment-disclosures) - igosi nkọwa ahọpụtara nke otu ịkwụ ụgwọ n’enyeghị ohere na-aga n’ihu n’akaụntụ
+- [ZIP 326: NU6.3 Ihe ọ pụtara nye e-akpa ego](https://zips.z.cash/zip-0326) — etu igodo nlele si arụ ọrụ n’ofe pool Orchard na Ironwood
+- [ZIP 318: Ịkwaga ego site na Orchard gaa na Ironwood](https://zips.z.cash/zip-0318) — etu e-akpa ego si akwaga ego Orchard nke ya, na ihe igodo nlele nwere ike ịmata
+- [ZIP 310](https://zips.z.cash/zip-0310) — nkọwapụta igodo nlele
+- [Zallet ndekọ mgbanwe](https://github.com/zcash/zallet/blob/main/CHANGELOG.md) — ụdị wepụtara usoro RPC ọ bụla
+- [Zkool README](https://github.com/hhanh00/zkool2/blob/main/README.md) — ụdị akaụntụ na igodo akwadoro
+- [ECC, Nkọwa gbasara igodo nlele](https://electriccoin.co/blog/explaining-viewing-keys/)
+- [ECC, Mpughe ahọpụtara na igodo nlele](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
+- [ECC, Zcash Viewing Key Ihe ngosi vidio](https://www.youtube.com/watch?v=NXjK_Ms7D5U&t=199s)

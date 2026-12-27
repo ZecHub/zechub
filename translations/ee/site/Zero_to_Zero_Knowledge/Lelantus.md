@@ -1,129 +1,63 @@
 # Zero to Zero Knowledge: Lelantus Protocol
 
-**Ƒoƒo:** Zero to Zero Knowledge
+**Series:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Egbe míele **Lelantus** kpɔm!
+Lelantus nye mɔ̃ ɣaɣla a do wɔna le 2019. Wò tu ɖe Zerocoin dzi eye Firo (si woyɔna xoxo be Zcoin) zãe na gaɖoɖowo ɣaɣla ɖe ɖoɖonu dzi. Firo ɖe Lelantus V1.0 ɖa le megbe, eye wò ɖo Spark, si nye eƒe nɔvi yeye la, teƒe. Axawo ɖeŋu ɖe Lelantus ƒe susuwo, nu ka ta Firo ɖe eƒe teƒe, eye ale si wo kple Zcash to vovo la ŋuti.
 
-Wodo go le 2019 me, eye mɔɖa sia tso Zerocoin dzi. Wozãa esia le **Firo** ga ƒe ƒomea me (xoxo Zcoin) be woawɔ ɣaɣla [privacy] ɖoɖonu dzi [on-chain] gaɖoɖo [transaction]wo. Ele abe Zcash ene le mɔ aɖewo nu, gake wòto vovo le eƒe akpa geɖewo me.
+## Nɔnɔme
 
-![Lelantus intro](/content-images/Fsk18DgXsAEc0Ob-a8cd9a85d1.webp)
+| Mɔ̃ | Nɔnɔme, le Firo nu |
+|---|---|
+| Lelantus V1.0 | Wodze eƒe zãzã nu. Womegale ŋu be woaɖe ga yeye vɛ o. Ga siwo nye ameawo tɔ hafi 18 January 2024 ƒe ɖoɖoƒe la, woƒe ŋuɖoɖo ƒe ɣeyiɣi va nu le gaɖoɖowo ƒuƒoƒe 1,223,500, le 20 December 2025 ƒe ɣeyiɣi. |
+| Spark | Ewɔa dɔ le mainnet dzi tso 18 January 2024. Eganye Firo ƒe mɔ̃ si wò zãna na gaɖoɖo ɣaɣla. |
 
----
+Nuŋlɔɖi kple ŋkekewo le Firo ƒe gbeɖeɖewo me: [Spark le dɔ wɔm](https://firo.org/2024/01/18/spark-is-live.html) kple [Lelantus V1.0 ƒe ŋuɖoɖo ƒe ɣeyiɣi nana nu](https://firo.org/2025/11/28/lelantus-v1-closing.html).
 
-## Zcash kple Firo Ƒe Mɔɖa Ƒe Gɔmeɖoƒewo
+## Afisi wò tso
 
-- **Zcash** - Wotu eƒe mɔɖa ɖe **Zerocash** dzi  
-- **Firo (Zcoin)** - Wotu eƒe mɔɖa ɖe **Zerocoin** dzi
+Zcash kple Firo dze egɔme tso teƒe vovovowo. Zcash tu ɖe **Zerocash** mɔ̃ kple zk-SNARKs dzi. Firo tu ɖe **Zerocoin** dzi, eye eƒe mɔ̃wo siwo tsɔna ɣaɣla la va ɖo mɔ vovovowo me:
 
-![Zerocash vs Zerocoin comparison](/content-images/Fsk2Fk7WcAA81ty-92158edf6b.webp)
+1. **Zerocoin**: Nɔnɔmetata gbãtɔ; woɖe le megbe be eƒe nyateƒeɖiɖi me kɔ. 
+2. **Sigma**: Eɖe mɔ̃ ƒe ɖoɖo xexlẽnuwo ɖa, gake wòeɖe mɔ na gaɖeɖe siwo ƒe asixɔxɔ ɖo ɖoɖo pɛ.
+3. **Lelantus**: Eɖe asixɔxɔ ɖoɖo pɛwo ɖa.
+4. **Spark**: Lelantus ƒe nɔvi yeye, si le gaɖoƒe ƒe dzesiwo kple ɖaseɖigbalɛ ƒe mɔ̃ siwo wɔa dɔ le akpa vovovowo me.
 
----
+## Nu si dzi Sigma meɖo o
 
-## Firo Ƒe ɣaɣla Mɔɖawo ƒe Dzidzime
+Sigma zãlaawo ate ŋu aɖe ga siwo ƒe asixɔxɔ ɖo ɖoɖo pɛ ko. Esia ma ɣaɣla ƒe ame siwo ate ŋu azã ga la le asixɔxɔ ɖoɖo pɛ nu, eye wòwɔ ɖoɖo siawo sue. Eya wɔ mɔ na ŋkekea ŋu dzodzro le gaɖeɖe kple eƒe ŋuɖoɖo le megbe dome, kple "tainted change" ƒe kuxi, si nye be wòate ŋu akpɔ ga si le ŋuɖoɖo me la ƒe dzɔtsoƒe le ga si wotsɔ de eme la dzi.
 
-Abe Zcash ene, Firo zãa ɣaɣla [shielded] gaɖoƒe ƒe dzesi [address]wo be wòawɔ fexexe [payment] si me ame ƒe ŋkɔ menye.
+## Ale si Lelantus ɖe ɣaɣla ŋu
 
-**Ɣeyiɣi ƒe ƒoƒo:**
-- **Zerocoin** - Ɖaseɖigbalɛ [proof] ƒe ŋusẽ gbã
-- **Sigma** - Ga ƒe ƒome si wode asi ɖo
-- **Lelantus 1.0** - Menye dzidzɔ ɖaseɖigbalɛwo o
+Lelantus ɖea mɔ na zãlaawo be woaɖe ga siwo ƒe asixɔxɔ sia asixɔxɔ vɛ le gaƒuƒoƒo ɖeka si lolo, si:
 
-![Protocol evolution](/content-images/Fsk2NdaWAAAKVgH-f84ae27c48.webp)
+- ɖea gaɖeɖe ƒe asixɔxɔ ɖoɖo pɛwo ƒe ɣaɣla ƒuƒoƒo ɖa,
+- tsɔa ŋkekea ŋu dzodzro ƒe aʋaɖaƒewo ɖe gaɖeɖe kple ŋuɖoɖo dome,
+- ɖea tainted-change ƒe kuxi ɖa, elabena ŋuɖoɖo ƒe akpa aɖewo ŋutɔ ɖea ga si susɔ kple eƒe asixɔxɔwo ɣaɣla.
 
----
+## Susu tsitotsito
 
-## Sigma Protocol ƒe Kpɔɖeŋuwo
+- **Gaɖoɖo ƒe adzɔgbeɖeɖewo.** Gaɖoɖo ƒe adzɔgbeɖeɖe nye adzɔgbeɖeɖe si ɣaɣla zi eve, le gaɖoɖo la ƒe serial number kple eƒe asixɔxɔ ŋu. Ewɔa dɔ abe didienu ene le Zcash me. Wonae ɖe akɔnta ŋu le gaɖoɖo la ƒe ɖoɖonu dzi ne woda gaɖoɖo la.
+- **Basecoin to zerocoin.** Zãlaawo tsɔa wo ɖokuiwo tso nuwo ƒe ʋuʋuɖi "basecoin" me yi gaɣaɣla me. Abe si le Zcash ene, gaɖoɖowo siwo nuwo ƒe ʋuʋuɖi la, woɖoa wo ŋu kple susu.
+- **Ame ɖeka le ame geɖe dome ƒe ɖaseɖigbalɛwo.** Esiawo ɖea mɔ na ame si doa ga be wòafia be adzɔgbeɖeɖe ɖeka le ƒuƒoƒo gã aɖe me nye eya tɔ, eye wòxɔ asixɔxɔ siwo hiã be woakpɔ gaɖoɖo la ƒe ɖoɖo, negbe be wòɖe adzɔgbeɖeɖe sia afia, eye mɔ̃ ƒe ɖoɖo xexlẽnuwo mehiã o. Dɔwɔwɔ si sɔ le dzodzro me le Monero ƒe nyatakakawo me (kpɔ [CryptoNote](/zero-to-zero-knowledge/cryptonote)).
+- **Dandelion++.** Firo ɣaɣla ɣaɖoƒe ƒe dzesi si le ɣaɣla dzesi ŋɔŋlɔ si dɔa gaɖoɖo la ɖe anyi. Le stem ƒe akpa me la, gaɖoɖo la yi ƒuƒoƒoŋutsu ɖeka si wòtia le alea me; le fluff ƒe akpa me la, etrɔna yi gossip si zãna le tɔtrɔ me, eye esia wɔna be eƒe dzɔtsoƒe nɔna sesẽ be woakpɔ.
 
-Σ (Sigma) mɔɖa si wonɔ zãm le Zcoin/Firo ƒe version xoxoawo me la, exɔ kpɔɖeŋu gã aɖe: Ezɔla be zazãlawo nɔa ŋu tsɔa ga ƒe ƒome si wode asi ɖo ko wɔa mint.
+## Spark: nɔvi yeye
 
-Esia wɔ be ame siwo ŋu woate ŋu aɖe asi le wo dzi la ƒe hae sue, eye wɔ mɔ na ɣeyiɣi ƒe attackwo le mint kple redeem ƒe dɔwɔwɔwo dome (kpe ɖe "ga si wogbɔ ɖe agbagba me" ƒe kuxi la ŋu).
+Wɔ Spark ɖe mɔ be wòɣaɣla dɔla, xɔla kple asixɔxɔ la. Le Firo nu, ezã zero-knowledge ɖaseɖigbalɛwo ƒe akpa vovovo, siwo dometɔ ɖesiaɖe ɖoa nyatakaka aɖe ŋu, ke menye ɖaseɖigbalɛ siwo ƒo ƒu le circuit ɖeka me o, eye mɔ̃ ƒe ɖoɖo xexlẽnuwo mehiã na wò o. Spark le eƒe gaɖoƒe ƒe dzesi ƒe nɔnɔme si vovoa ɖe nuwo ƒe ʋuʋuɖi Firo ƒe gaɖoƒe ƒe dzesiwo gbɔ.
 
-![Sigma denominations](/content-images/Fsk2fxfWcAMUBDo-333a8f9df3.webp)
+Le August 2026, Firo ɖe dɔwɔwɔ ƒe ŋutinya aɖe ɖe go si le Spark ƒe gaɖoɖo si tsɔa ga geɖe doa ɖe eme la ŋu, eye wòɖe mɔ si wotsɔe ɖo ŋu. Xlẽ [Firoƒe ŋuɖoɖo](https://firo.org/2026/08/13/spark-vulnerability-mitigated.html) be nànya nuŋlɔɖi la kple nusi wɔ le megbe, elabena wòle eŋu dɔ wɔm le esime wotsɔe ɖe go.
 
----
+## Ale si wò to vovo kple Zcash
 
-## Ale Si Lelantus Naa ɣaɣla Nyɔ Nu Wu
+| | Firo (Lelantus, fifia Spark) | Zcash ɣaɣla ƒe gaƒuƒoƒowo |
+|---|---|---|
+| Teƒe si wò dze tso | Zerocoin ƒe dzɔtsoƒe | Zerocash ƒe dzɔtsoƒe |
+| ɖaseɖigbalɛ ƒe mɔ̃ | Ame ɖeka le ame geɖe dome kple zero-knowledge ɖaseɖigbalɛ bubuwo; mɔ̃ ƒe ɖoɖo xexlẽnuwo mele eme o | zk-SNARKs (Orchard zãa Halo 2, si mɔ̃ ƒe ɖoɖo xexlẽnuwo mele eme o) |
+| Ƒuƒoƒo si ɣaɣla | Gaɖoɖo ƒe ƒuƒoƒo gã | Didienu ɖesiaɖe le gaƒuƒoƒo ɣaɣla la me |
+| Gaɖoɖo siwo nuwo ƒe ʋuʋuɖi | Wòate ŋu atia, wòtrɔa asi le eŋu | Wòate ŋu atia, wòtrɔa asi le eŋu |
 
-**Lelantus** ɖe fixed denomination ƒe kuxi sia ɖa, to mɔ na mintwo tso ƒuƒo gã ɖeka me.
+## Nuxlɔ̃ame bubuwo
 
-Nɔnɔme veviwo:
-- Eɖea fixed denomination ƒe ame siwo ŋu woate ŋu aɖe asi le wo dzi ƒe ƒuƒowo ɖa
-- Enɔa ɣeyiɣi ƒe attackwo le burn/redeem dome ɖe anyigba
-- Eɖea ga si wogbɔ ɖe agbagba me ƒe kuxi la ɖa
-
-**Kpɔɖeŋu**: Ƒuƒo la ƒe lolome ƒe sedzidzɔ fifia le **65,000 coins**.
-
-![Lelantus advantages](/content-images/Fsk2wK3X0AA6MEe-06f29b3621.webp)
-
----
-
-## Ga ƒe Adzɔgbeɖeɖewo
-
-**Ga ƒe adzɔgbeɖeɖe [commitment]** nye adzɔgbeɖeɖe si wogbe ɣa le mɔ eve me, si me ga ƒe serial number kple ga la ƒe asime le.
-
-Esiawo wɔa dɔ abe **Didienuwo [Notes]** le Zcash me ene.
-
-Woaɖe ga ƒe adzɔgbeɖeɖe la ɖe go eye wowɔa eƒe nudzraɖoƒe le ledger la dzi ne wowɔ ga la (to Mint alo Spend gaɖoɖowo me).
-
-![Coin commitment diagram](/content-images/Fsk3AWNX0AIHya8-0ed01a73c1.webp)
-
----
-
-## Basecoin < - > Zerocoin Ƒe Model
-
-Lelantus zãa **basecoin < - > zerocoin** ƒe model xoxo la.
-
-**Nɔnɔme vevi**: Fifia, amewo ate ŋu axɔ ga ƒe akpa aɖe azɔ, eye ga si gblẽ la kple eƒe asimewo nanɔ ɣa.
-
-Abe Zcash ene, ele be zazãla la natia nuwo ƒe ʋuʋuɖi [transparent] gaɖoɖowo kple asi.
-
-![Lelantus flow](/content-images/Fsk3HrjXgAMgqmX-4d727febf5.webp)
-
----
-
-## One-of-Many Ɖaseɖigbalɛwo
-
-Lelantus zãa **One-of-Many Ɖaseɖigbalɛwo [Proofs]** be wòaxɔ input ƒe asime siwo hiã be woaɖe balance ƒe ɖaseɖigbalɛ, esi wometsɔ inputwo ƒe tsoƒewo ɖe fia o — eye womehia mɔ̃ ƒe ɖoɖo xexlẽnuwo [trusted setup] o.
-
-Wozãa ɖaseɖigbalɛ siawo hã le **Triptych** me (si míegblɔ le míatɔ CryptoNote thread me).
-
-![One-of-Many Proofs](/content-images/Fsk3Z0nWIAAPD4k-b76f087018.webp)
-
----
-
-## Network Layer Ƒe ɣaɣla: Dandelion++
-
-Firo ƒe ɣaɣla dzesi ŋɔŋlɔwo [nodes] zãa Network Magic ma ke abe Zcash ƒe Magicbean ene.
-
-Abe Monero ene, Firo wɔ **Dandelion++** be wòatsɔ ɣaɣla akpe ɖe eŋu to gaɖoɖo ƒe broadcaster la ƒe IP address ƒe tsitretsitretso me.
-
-**Dandelion++ ƒe akpaewo:**
-- **Stem phase** - Wotsɔa gaɖoɖo la ɖe ɣaɣla dzesi ŋɔŋlɔ maɖe ko gbɔ le ale si wotsɔe ɖe peerwo katã gbɔ o
-- **Fluff phase** - Wodzea egɔme le mɔ aɖe nu ko, eye emegbe wotsɔa eɖokui yina gossip mode gbɔ
-
-Esia naa be gaɖoɖo aɖe ƒe tsoƒe dzi ƒe didi to network analysis me nakpe ŋu na ame ŋutɔ.
-
-![Dandelion++ explanation](/content-images/Fsk4A8VWcAU84MR-538b054cab.webp)
-
----
-
-## Etsɔƒe: Lelantus-Spark
-
-**Lelantus-Spark** (si wode asi be woawɔ le 2023 ƒe megbe) atsɔ mɔ eve na ame be wòatia nusi wòadi be woakpɔ, to **ZIP-32 style derivation** kple gaɖoƒe ƒe dzesi vovovowo me.
-
-Etsɔ akpeɖeŋu hã akpe ɖe eŋu na:
-- Multisig
-- User Defined Confidential Assets
-
-Nɔnɔme siawo sɔ kple Zcash Shielded Assets.
-
-![Lelantus-Spark announcement](/content-images/Fsk4jXeXsAACQ3h-b53294b16e.webp)
-
----
-
-**Thread Gbãtɔ Tso ZecHub (@ZecHub) Gbɔ**  
-https://x.com/ZecHub/status/1641902859800150017
-
----
-
-*Wowɔ axa sia tso Zero to Zero Knowledge ƒe thread gbãtɔ la me na ZecHub wiki la.*
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): Nyawo ƒe ƒuƒoƒo blibo la
+- [Gaƒuƒoƒo ɣaɣla](/using-zcash/shielded-pools): Ale si Zcash ƒe gaƒuƒoƒowo wɔa dɔ
+- [Firo mɔ̃](https://firo.org/about/tech/): Firo ƒe ɖoɖo si wòtsɔ ɖe eƒe mɔ̃wo ŋu

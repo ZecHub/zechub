@@ -1,128 +1,68 @@
-# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="Freelancer icon"/> Usanidi wa Faragha [Privacy] kwa Wafanyakazi Huru kwa kutumia Zcash
+# Usanidi wa Faragha [privacy] kwa Wafanyakazi Huru kupitia Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Mwanzo - dakika 6
-</span>
+<span>Kwa wanaoanza - dakika 6</span>
 
-## Kwa Ufupi
+Pokea malipo [payments] katika ZEC bila kutangaza mapato yako, orodha ya wateja wako au historia ya malipo yako. Kwenye blockchain ya uwazi [transparent], mtu yeyote anayejua anwani [address] yako anaweza kuona mambo hayo yote matatu. Kwa malipo ya faragha [shielded payments], wewe tu na mtu anayekulipa mnaweza kuona maelezo hayo.
 
-- Pokea malipo [payments] kupitia anwani za faragha [shielded]
-- Tenganisha utambulisho kwa kila mteja (ikiwa inahitajika)
-- Tumia jumbe [memos] kwa ufuatiliaji wa ndani
-- Weka mapato yako yawe ya faragha
+Mwongozo huu ni kwa wafanyakazi huru, wakandarasi na wafanyakazi wa mbali wanaolipwa kwa sarafu za kidijitali na wanaotaka kuweka fedha zao kuwa za faragha.
 
+## Kwa nini faragha ni muhimu unapotoza kwa sarafu za kidijitali
 
-<br/>
+Anwani ya umma hufanya kazi kama daftari la wazi. Mteja, mshindani au mtu usiyemjua anaweza kusoma kiasi unachopata, wateja wanaokulipa na mara ngapi wanakulipa. Hilo hudhoofisha nafasi yako unapojadiliana kuhusu viwango vya malipo, na huunganisha maisha yako ya kikazi na historia ya pochi [wallet] yako.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Hii ni kwa ajili ya nani?
+Miamala ya faragha Zcash payments huficha mtumaji, mpokeaji na kiasi, kwa hiyo kila mteja huona tu malipo aliyofanya.
 
-- Wafanyakazi huru na wakandarasi
-- Wafanyakazi wa mbali wanaolipwa kwa sarafu za kidijitali
-- Wataalamu wanaothamini faragha
+## Unachohitaji
 
-<br/>
+- Pochi inayotumia miamala ya faragha Zcash na jumbe [memos]. Tazama [orodha ya pochi](/wallets).
+- Uelewa wa msingi wa anwani za faragha na anwani zilizounganishwa [unified addresses]. [Mwongozo wa anwani](/using-zcash/unified-addresses) unaeleza jambo hilo.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Tatizo
+## Jinsi ya kupokea malipo
 
-Wafanyakazi huru wanaotumia sarafu za kidijitali za uwazi [transparent] hufichua:
-- Mapato yao
-- Wateja wao
-- Historia yao ya kifedha
+### Hatua ya 1: Unda anwani ya faragha ya kupokea malipo
 
-Hii inaweza kusababisha:
-- Kupoteza uwezo wa kujadiliana
-- Hatari za faragha
-- Kuonekana kusikotakiwa
-  
+Tengeneza anwani iliyounganishwa inayojumuisha kipokezi cha faragha. Ikiwa pochi yako inaweza kuunda anwani kadhaa kutoka kwenye akaunti ileile, tengeneza moja kwa kila mteja.
 
-<br/>
+### Hatua ya 2: Ishiriki kwa faragha
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Kwa nini Zcash?
+Mtumie mteja anwani hiyo kwenye ankara yako au kwa ujumbe wa moja kwa moja. Usiichapishe kwenye tovuti yako ya kazi, wasifu wako wa mitandao ya kijamii au mazungumzo ya umma, kwa sababu hapo itaunganishwa na jina lako.
 
-Zcash hukuruhusu:
-- Kupokea malipo kwa faragha
-- Kuficha mapato yako
-- Kulinda mahusiano na wateja
+### Hatua ya 3: Kubalianeni kuhusu kiasi
 
-<br/>
+ZEC hubadilika bei, kwa hiyo kubalianeni kuhusu kiasi kabla ya kutuma ankara. Kubalianeni kuhusu bei katika sarafu unayotumia kwa kawaida, bainisha kiasi cha ZEC kinacholingana nayo siku ya ankara, na taja kiwango cha ubadilishaji ulichotumia.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Unachohitaji
+### Hatua ya 4: Fuatilia malipo kwa kutumia jumbe
 
-- Pochi [wallet] ya Zcash yenye uwezo wa kutumia jumbe
-- Uelewa wa msingi wa anwani za faragha
+Mwombe mteja aandike nambari ya ankara kwenye ujumbe. Ujumbe huo husimbwa kwa njia fiche, kwa hiyo wewe na mteja pekee mnaweza kuusoma. Ujumbe ni hiari kwa mtumaji, kwa hiyo linganisha malipo pia kwa kutumia anwani ya mteja na kiasi.
 
+### Hatua ya 5: Watenganishe wateja
 
-<br/>
+Tumia anwani tofauti kwa kila mteja. Ikiwa baadhi ya wateja hawapaswi kuunganishwa, wape pochi tofauti. Hilo huwazuia wateja wasijue kuhusu kila mmoja na huweka kumbukumbu zako katika mpangilio mzuri.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Mwongozo wa Hatua kwa Hatua
+### Hatua ya 6: Hifadhi kumbukumbu zako
 
-### Hatua ya 1: Unda Anwani ya Malipo
+Malipo unayopokea kwa kawaida huhesabiwa kuwa mapato, na huenda ukadaiwa kodi juu yake katika nchi yako. Hifadhi tarehe ya kila malipo, kiasi cha ZEC na thamani yake wakati huo. Ufunguo wa kutazama humwezesha mhasibu wako kusoma malipo yanayoingia pekee, na hauwezi kutumia fedha zako. Tazama [Kuhifadhi kumbukumbu za ZEC za faragha](/zcash-use-cases/keeping-records-with-shielded-zec) ili kujua jinsi ya kuusanidi.
 
-Tengeneza anwani ya faragha (z).
+## Makosa ya Kawaida ya Kuepuka
 
-Kwa hiari:
-- Tumia anwani tofauti kwa wateja tofauti
+- **Kupokea malipo kwenye anwani ya uwazi.** Kiasi na historia huwa wazi kwa umma.
+- **Kutumia anwani moja kwa kila mteja.** Hilo huwaunganisha wateja wako na kufanya iwe vigumu kutofautisha malipo.
+- **Kuchapisha anwani yako pamoja na jina lako.** Mtu yeyote anaweza kukuunganisha na anwani hiyo.
+- **Kuacha kuweka rejeleo la ankara.** Bila hilo, ni vigumu kulinganisha malipo na kazi uliyowasilisha.
+- **Kusahau kumbukumbu zako.** Faragha haimaanishi kutofuatilia; bado unahitaji vitabu safi vya hesabu.
 
-
-### Hatua ya 2: Shiriki Anwani na Mteja
-
-Tuma anwani yako ya z moja kwa moja kwa mteja wako.
-
-Epuka:
-- Kuichapisha hadharani ikiwa si lazima
-
-### Hatua ya 3: Tumia Jumbe kwa Ufuatiliaji
-
-Unapopokea malipo:
-- Waombe wateja wajumuishe ujumbe (kwa mfano, kitambulisho cha ankara)
-
-Hii hukusaidia:
-- Kufuatilia malipo bila kufichua data hadharani
-
-
-### Hatua ya 4: Dumisha Utengano wa Utambulisho
-
-Ikiwa inahitajika:
-- Tumia pochi au anwani tofauti kwa kila mteja
-- Epuka kuunganisha utambulisho pamoja
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Makosa ya Kawaida ya Kuepuka
-
-- Kutumia anwani za uwazi kwa malipo  
-- Kutumia tena anwani ileile kwa wateja wote  
-- Kuunganisha pochi hadharani na utambulisho  
-- Kutofuatilia malipo (kunakosababisha mkanganyiko)
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Matokeo
-
-Unaweza:
-- Kupokea malipo kwa faragha
-- Kulinda data ya mapato yako
-- Kudumisha unyumbufu wa kitaaluma
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Yanayohusiana
+## Zinazohusiana
 
 - [Pochi](/wallets)
+- [Kuhifadhi kumbukumbu za ZEC za faragha](/zcash-use-cases/keeping-records-with-shielded-zec)
+- [Nani anaweza kuona Zcash payment zako za ](/start-here/who-can-see-your-zcash-payment)
 
-<br/>
+## Maendeleo
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Maendeleo
+**Hatua ya 3 kati ya 8**
 
-**Hatua ya 3 kati ya 6**
-
-Sasa unaelewa jinsi ya kupokea mapato kwa faragha.
-
-<br/>
+Sasa unajua jinsi ya kupokea mapato kwa faragha.
 
 ## Hatua Inayofuata
 
 - [Kubali Malipo kama Mfanyabiashara](/zcash-use-cases/accept-payments-as-a-merchant)
-<br/>

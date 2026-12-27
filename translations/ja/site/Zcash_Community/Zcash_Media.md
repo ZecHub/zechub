@@ -2,24 +2,29 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash メディア
+# Zcashメディア
 
-「この協働的な取り組みにおける私たちの役割は、現在および将来のZcashユーザーを教育し、刺激を与え、熱意を高めることで、最大規模のプロジェクトに匹敵し、それを超える支援者基盤を築くことです。」
+Zcashメディアは、Zcashについて学べる独立した教育動画チャンネルです。ドキュメンタリー風の動画や解説動画を公開し、初心者や懐疑的な人、すでに利用している人に向けて、Zcashの概要や歴史、技術を紹介しています。
 
+## チャンネルについて
 
-## 背景
+- **制作元。** Zcashメディアは、映像制作チームの37 Lainesによって制作されました。Zcash FoundationやElectric Coin Companyのチャンネルとは別のチャンネルです。
+- **資金調達方法。** 最初の作品は[Zcash Community Grants](/zcash-organizations/zcash-community-grants)によって資金提供されました。2022年4月に承認された、総額420,000米ドルの2件の助成金（grant）です。
+- **視聴方法。** YouTubeで視聴できます。また、初期の作品はOdyseeでも視聴できます。
 
-公益のために[37 LAINES](https://www.37laines.com/)が制作したZcash メディアの教育動画（educational videos）は、Zcashと暗号資産に関するものです。これは[Zcash Community Grants](https://x.com/ZcashCommGrants)プログラムによって資金提供されており、Zcashエコシステム（ecosystem）において重要な存在となっています。
+## 取り上げる内容
 
-## 動画
+- お金の歴史、暗号資産（cryptocurrency）の起源、そしてプライベートなデジタルマネーが重要である理由。
+- 2016年のトラステッドセットアップ（trusted setup）の式典とPowers of Tau。
+- HaloとNU5ネットワークアップグレード（network upgrade）。技術的な詳細については、[NU5](/zcash-tech/nu5)および[Halo](/zcash-tech/halo)をご覧ください。
+- 暗号資産業界の著名人へのインタビュー。
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=e8-nsKxIHdk9YGY2&amp;list=PLCBF_Zq-SbAL19zav5LPfNzXNPNP9IOeb"
-    title="Zcash メディアの再生リスト"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+## 視聴する
+
+<iframe src="https://www.youtube.com/embed/videoseries?list=PLCBF_Zq-SbAL19zav5LPfNzXNPNP9IOeb" title="Zcashメディアの再生リスト"></iframe>
+
+## 出典
+
+- [ZcashメディアYouTubeチャンネル](https://forum.zcashcommunity.com/t/zcash-media-youtube-channel/40984)：Zcashコミュニティフォーラムでの提案
+- [Zcash Community Grantsが教育Zcashコンテンツへの助成金を承認](https://rss.globenewswire.com/news-release/2022/04/25/2428313/0/en/Zcash-Community-Grants-Committee-Approves-Two-Grants-Totalling-420-000-for-the-Production-and-Distribution-of-Educational-Zcash-Content.html)
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants)

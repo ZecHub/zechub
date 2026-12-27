@@ -120,11 +120,9 @@ Mụtakwuo na: <br /> 1. [THORChain Vision](https://thorchain.org/vision) <br />
 
 ## Protocol Templar
 
-Protocol [Templar](https://www.templarfi.org/) bụ protocol DeFi lekwasịrị anya n'ịzụlite ngwọta ego na-echekwa Nzuzo.
+[Templar Usoro](https://app.templarfi.org/) bụ protocol mgbazinye ego nke nkwa ya karịrị akarị na NEAR. Ahịa ọ bụla bụ smart contract kewapụrụ iche, nke a na-agaghị agbanwe agbanwe, nke jikọtara otu akụ nkwa na otu akụ mgbazinye. Nkwa a na-edobe na chain ndị ọzọ na-erute NEAR site na [NEAR Intents](https://docs.near.org/chain-abstraction/intents/overview).
 
-Site n'ijikọta echiche DeFi na teknụzụ Nzuzo blockchain, Protocol Templar chọrọ imepụta ngwa ego na-anọgide na-emeghe ebe ha na-echekwa data nzuzo ndị ọrụ.
-
-Maka gburugburu Zcash, usoro a kwekọrọ n'ọhụụ nke ịzụlite ego na-echekwa Nzuzo dabere na teknụzụ zero-knowledge. Njikọta teknụzụ Nzuzo na DeFi na-eme ka e nwee ike ịmepụta ọrụ ego ka nchebe, nzuzo, ma lekwasị anya n'onye ọrụ.
+Maka usoro gburugburu ebe obibi Zcash, Templar depụtara ahịa na-anabata ZEC (site na NEAR Intents) dịka nkwa iji gbazite USDC na Stellar. Nke a na-eme ka ndị ji ZEC nwee ike ibiri ego megide ọnọdụ ha n’ereghị ya. Lelee oke nkwa ugbu a na isi mmalite oracle na [Templarparamita ihe ize ndụ](https://docs.templarfi.org/guide/risk-parameters.html) tupu i jiri ya, ma mara na enwere ike ịkwụsị ọnọdụ mgbazinye ma ọ bụrụ na uru nkwa ada.
 
 Mụtakwuo na : [Templar Protocol Mụta](https://docs.templarfi.org/guide/)
 

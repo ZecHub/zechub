@@ -91,6 +91,11 @@ node link-health/check-links.mjs --offline          # routes, relative links and
 node link-health/check-links.mjs --concurrency 20   # more parallel requests
 ```
 
+`--concurrency` must be a positive safe integer (default: 8). Invalid values
+exit with an error before making requests or writing reports, rather than
+silently skipping checks. Run the offline, stubbed CLI regression tests with
+`node --test link-health/concurrency.test.mjs`.
+
 Outputs `link-health.json` for machines and `link-health.md` for the issue body.
 
 Run from the repository root. `--root <dir>` narrows the scanned Markdown files;

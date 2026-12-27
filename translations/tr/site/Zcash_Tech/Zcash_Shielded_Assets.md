@@ -1,146 +1,157 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Zcash_Shielded_Assets.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı düzenle"/>
 </a>
-<a href="">
-    <img src="/content-images/image-2023-11-18-160742427-658dda69c0.webp" alt="" width="800" height="500"/>
-</a>
+# Zcash Korumalı Varlıklar
 
-# Zcash Shielded Assets
+## Özet
 
-## Kısaca
+Zcash Korumalı Varlıklar (Shielded Assets, ZSA), ZEC dışındaki varlıkların — stablecoin’lerin, yönetişim token’larının veya özel olarak oluşturulan herhangi bir varlığın — göndericisi, alıcısı ve tutarı gizli kalacak şekilde Zcash’ın korumalı havuzunda yer almasını sağlayacak, önerilen bir protokol uzantısıdır.
 
-Zcash Shielded Assets (ZSA), **ZEC dışındaki** varlıkların — stablecoin'ler, yönetişim token'ları veya herhangi bir özel varlık — Zcash'in shielded havuzu içinde yer almasını sağlayacak, göndericinin, alıcının ve miktarın gizli tutulduğu önerilen bir protokol uzantısıdır.
-
-- **Nedir:** ERC-20 tarzı özel varlıklar, ancak varsayılan olarak shielded.
-- **Kim geliştiriyor:** [QEDIT](https://qed-it.com/), Zcash Foundation hibesi kapsamında, Electric Coin Company ile iş birliği içinde.
-- **Nasıl tanımlanıyor:** [ZIP 226](https://zips.z.cash/zip-0226) (transfer ve burn) ile birlikte [ZIP 227](https://zips.z.cash/zip-0227) (ihraç).
-- **Durum:** mainnet'te aktif değil ve Network Upgrade 7'nin (NU7) bir parçası değil. [ZIP 259](https://zips.z.cash/zip-0259), NU7'ün devreye aldığı her şeyi listelemesine rağmen ZIP 226 veya ZIP 227'yi içermez ve ZSA için herhangi bir etkinleştirme tarihi belirlenmemiştir.
-- **Ücretler:** taşınan varlık ne olursa olsun her zaman ZEC ile ödenir.
+- **Nedir:** Varsayılan olarak korumalı ERC-20 tarzı özel varlıklar.
+- **Kim geliştiriyor:** [QEDIT](https://qed-it.com/), Zcash Foundation’tan alınan bir hibe kapsamında, Electric Coin Company ile iş birliği içinde.
+- **Nasıl tanımlanıyor:** [ZIP 226](https://zips.z.cash/zip-0226) (transfer ve yakma) ile birlikte [ZIP 227](https://zips.z.cash/zip-0227) (ihrac).
+- **Durum:** Ana ağda henüz kullanıma açılmadı. NU7, ZSA’lar olmadan 6 Kasım 2026’da etkinleştirildi: [ZIP 259](https://zips.z.cash/zip-0259), NU7’ın kullanıma sunduğu her şeyi listeler ve ZIP 226’yı veya ZIP 227’yi içermez. ZSA’lar için herhangi bir etkinleştirme tarihi belirlenmedi.
+- **Ücretler:** Taşınan varlık ne olursa olsun, ücretler her zaman ZEC ile ödenir.
 
 ---
 
 ## Temel Açıklama
 
-Zcash Shielded Assets (ZSA), Zcash protokolüne önerilen ve Zcash zinciri üzerinde özel varlıkların oluşturulmasını, transfer edilmesini ve burn edilmesini mümkün kılacak bir iyileştirmedir.
+Zcash Korumalı Varlıklar (Shielded Assets) (ZSA), Zcash protokolüne önerilen bir iyileştirmedir ve Zcash Zinciri üzerinde özel varlıkların oluşturulmasını, aktarılmasını ve yakılmasını mümkün kılar.
 
-Eğer Ethereum blokzincirindeki [ERC-20](https://ethereum.org/en/developers/docs/standards/tokens/erc-20/) token standardına aşinaysanız, ZSA'lar Zcash için neyse ERC-20 token'ları da Ethereum için odur.
+Ethereum blokzincirindeki [ERC-20](https://ethereum.org/en/developers/docs/standards/tokens/erc-20/) token standardını biliyorsanız, ZSA’ların Zcash ile ilişkisi, ERC-20 token’larının Ethereum ile ilişkisine benzer.
 
-Zcash Shielded Assets, Zcash blokzinciri üzerinde özel token'ların oluşturulmasını mümkün kılarak [ZEC](/guides/using-zec-privately) dışındaki token'ların da Zcash blokzincirindeki shielded işlemlerin anonimliğinden ve gizliliğinden faydalanmasına olanak tanıyacaktır.
+Zcash Korumalı Varlıklar, Zcash blokzincirinde özel token’ların oluşturulmasını sağlayarak [ZEC](/guides/using-zec-privately) dışındaki token’ların da Zcash blokzincirindeki korumalı işlemlerin anonimlik ve gizlilik özelliklerinden yararlanmasına olanak tanır.
 
-ZSA'ların başlıca potansiyel kullanım alanlarından biri, Zcash protokolü üzerinde stablecoin ihraç etmektir. Stablecoin'ler, değerini ABD Doları veya Euro gibi itibari para birimlerine sabitleyen kripto paralardır. Günümüzde en yaygın dolaşımdaki stablecoin'lerin bazıları [USDC](https://www.circle.com/en/usdc) ve [Dai](https://docs.makerdao.com/) gibi ERC-20 token'larıdır.
+ZSA’ların önemli bir potansiyel kullanım alanı, Zcash protokolünde stablecoin ihraç etmek olacaktır. Stablecoin’ler, değerlerini ABD doları veya avro gibi itibari bir para birimine sabitleyen kripto para birimleridir. Günümüzde en yaygın dolaşımdaki stablecoin’lerden bazıları, [USDC](https://www.circle.com/en/usdc) ve [Dai](https://docs.makerdao.com/) gibi ERC-20 token’larıdır.
 
-ZSA'ların bir başka potansiyel kullanım alanı ise yönetişim token'larının ihraç edilmesidir. Örneğin, ZecHub (bu wiki'nin yayıncısı) bir Decentralized Autonomous Organization (DAO)'dur ve tekliflerle yönetişim kararlarında oylama yapmak üzere üyelerine bir ZSA oluşturup ihraç edebilir.
+ZSA’ların bir başka potansiyel kullanım alanı da yönetişim token’ları ihraç etmektir. Örneğin, ZecHub (bu wiki’yi yayımlayan kuruluş) Merkeziyetsiz Otonom Bir Kuruluştur (DAO) ve üyelerinin öneriler ile yönetişim kararlarında oy kullanması için bir ZSA oluşturup onlara ihraç edebilir.
 
-ZSA'lar, [QEDIT](https://qed-it.com/) tarafından, [Zcash Foundation](/zcash-organizations/zcash-foundation) tarafından sağlanan büyük bir hibe kapsamında, [Electric Coin Company](/zcash-organizations/electric-coin-company) ile iş birliği içinde geliştirilmektedir. Bu proje hâlen aktif olarak geliştirildiği için güncellemeler Zcash forumundaki [bu başlıkta](https://forum.zcashcommunity.com/t/grant-update-zcash-shielded-assets-monthly-updates/41153) paylaşılmaktadır. QEDIT tarafından yapılan [ZSA hibe başvurusu](https://zcashgrants.org/gallery/25215916-53ea-4041-a3b2-6d00c487917d/33106640/) Zcash Foundation hibe sitesinde mevcuttur.
+ZSA’lar, [Zcash Foundation](/zcash-organizations/zcash-foundation)’tan alınan büyük bir hibe kapsamında, [Electric Coin Company](/zcash-organizations/electric-coin-company) ile iş birliği içinde [QEDIT](https://qed-it.com/) tarafından geliştiriliyor. Proje hâlâ geliştirme aşamasında. Güncellemeler Zcash forumunda, [önceki aylık başlıkta](https://forum.zcashcommunity.com/t/grant-update-zcash-shielded-assets-monthly-updates/41153) ve daha yeni olan [OrchardZSA Sonlandırma](https://forum.zcashcommunity.com/t/orchardzsa-finalization/53732) başlığında yayımlanıyor. QEDIT tarafından sunulan [ZSA hibe başvurusuna](https://zcashgrants.org/gallery/25215916-53ea-4041-a3b2-6d00c487917d/33106640/) Zcash Foundation hibe web sitesinden ulaşabilirsiniz.
 
 ---
 
-## Görsel / Analoji
+## Görsel Anlatım / Benzetme
 
 ### Mühürlü zarf
 
-Bir Zcash shielded işlemini, herkese açık bir posta kutusuna bırakılmış sade, mühürlü bir zarf olarak düşünün. Herkes bir zarfın postalandığını görebilir. Kimsenin onu kimin gönderdiğini, kimin aldığını ya da içinde ne olduğunu görmesi mümkün değildir — ve her zarf diğerlerinin hepsiyle tamamen aynı görünür.
+Zcash korumalı bir işlemi, halka açık bir posta kutusuna atılan sade, mühürlü bir zarf gibi düşünün. Herkes bir zarfın postaya verildiğini görebilir. Ancak kimse zarfı kimin gönderdiğini, kimin aldığını veya içinde ne olduğunu göremez — üstelik tüm zarflar birbirinin aynısı görünür.
 
 Bugün Zcash ağındaki bir zarf yalnızca tek bir şey taşıyabilir: ZEC.
 
-ZSA zarfı değiştirmez. **İçine ne konulmasına izin verildiğini** değiştirir. ZSA sonrasında aynı mühürlü zarf bir stablecoin, bir DAO yönetişim token'ı veya bir şirket sadakat puanı taşıyabilir — ve dışarıdan bakıldığında yine ağdaki diğer tüm zarflarla tamamen aynı görünür.
+ZSA zarfı değiştirmez. **Zarfın içine nelerin konabileceğini** değiştirir. ZSA’dan sonra aynı mühürlü zarf bir stablecoin, bir DAO yönetişim token’ı veya bir şirketin sadakat puanını taşıyabilir; dışarıdan bakıldığında ise ağdaki diğer tüm zarflarla tıpatıp aynı görünür.
 
-Aklınızda tutmaya değer bir ayrıntı var: **posta ücreti her zaman ZEC ile ödenir**, zarfın içinde ne olursa olsun.
+Aklınızda tutmanız gereken bir ayrıntı var: Zarfın içinde ne olursa olsun **posta ücreti her zaman ZEC ile ödenir**.
 
-### Dışarıdan bir gözlemci ne görebilir
+### Dışarıdan bakan biri neleri görebilir?
 
-| Bir gözlemci şunları görebilir... | Ethereum üzerindeki ERC-20 | Zcash üzerindeki ZSA |
+| Bir gözlemci şunları görebilir... | Ethereum’da ERC-20 | Zcash üzerinde ZSA |
 | --- | --- | --- |
-| Kimin gönderdiğini | Herkese açık | Shielded |
-| Kimin aldığını | Herkese açık | Shielded |
-| Ne kadar taşındığını | Herkese açık | Shielded |
-| Bireysel bakiyeler | Herkese açık | Shielded |
-| Varlığın toplam arzı | Herkese açık | **Herkese açık — bilinçli olarak** |
-| Ücretin hangi para birimiyle ödendiği | ETH | ZEC |
+| Kimin gönderdiği | Herkese açık | Korumalı |
+| Kimin aldığı | Herkese açık | Korumalı |
+| Ne kadar taşındığı | Herkese açık | Korumalı |
+| Bireysel bakiyeler | Herkese açık | Korumalı |
+| Varlığın toplam arzı | Herkese açık | **Herkese açık — bilerek** |
+| Ücretin ödendiği para birimi | ETH | ZEC |
 
-### Arz satırı neden bir hata değil
+### Arz satırı neden bir hata değil?
 
-Tablonun en alt iki satırı, ZSA'nın ilginçleştiği yerdir.
+Tablonun son iki satırı, ZSA’yı ilginç kılan noktadır.
 
-ZIP 227, her varlığın dolaşımdaki arzının zincir üzerinde takip edilebilmesi için **ihracı bilerek şeffaf** tutar. Bireysel varlıklar ve bireysel ödemeler gizli kalır; var olan toplam token sayısı gizli kalmaz.
+ZIP 227, her varlığın dolaşımdaki arzının zincir üstünde izlenebilmesi için **ihracın şeffaf olmasını** bilerek sağlar. Bireysel varlıklar ve bireysel ödemeler gizli kalır; ancak mevcut token’ların toplam sayısı gizli değildir.
 
-Bir stablecoin ihraççısı için bu birleşim bir taviz değil, tam da amacın kendisidir. Rezervler, kamuya açık şekilde doğrulanabilir bir arzla denetlenebilirken, token'ı fiilen kullanan kişiler bakiyelerini ve ödemelerini kendilerine saklar.
+Stablecoin ihraççıları için bu birleşim bir taviz değil, tam da istenen şeydir. Rezervler, herkesin doğrulayabileceği bir arzla karşılaştırılarak denetlenebilirken token’ı kullanan kişiler bakiyelerini ve ödemelerini gizli tutabilir.
 
-### Tek varlık, tek kimlik
+### Her varlığa tek bir kimlik
 
-Her varlık, ihraççının issuance key'i ile varlığın metinsel açıklamasından türetilen benzersiz bir **Asset Identifier** alır. İki farklı ihraççı aynı tanımlayıcıyı üretemez ve bir varlığı mint etmek ya da değiştirmek, ihraççısından kriptografik yetkilendirme gerektirir. Zarf benzetmesiyle: herkes bir zarf postalayabilir, ancak yalnızca belirli bir varlığa sahip olan darphane ondan daha fazlasını basabilir.
+Her varlığa, ihraççının ihraç anahtarı ile varlığın metin açıklamasından türetilen benzersiz bir **Varlık Tanımlayıcısı** verilir. Farklı iki ihraççı aynı tanımlayıcıyı üretemez ve bir varlığın basılması veya değiştirilmesi için ihraççısının kriptografik yetkilendirmesi gerekir. Zarf benzetmesiyle: Herkes bir zarf gönderebilir, ancak belirli bir varlığa sahip olan darphane yalnızca kendisi o varlıktan daha fazla basabilir.
 
 ---
 
-## Derinlemesine İnceleme
+## Ayrıntılı İnceleme
 
-### Zebra üzerinde ZSA demosu
+### Zebra Üzerinde ZSA Demosu
 
-[![Video Küçük Görseli](/content-images/hqdefault-3ae84de424.webp)](https://youtu.be/1MZMGC9ViyA)
+<div className="my-5 w-full max-w-[720px]">
+<iframe src="https://www.youtube.com/embed/1MZMGC9ViyA" title="Zebra üzerinde ZSA demosu" className="w-full aspect-video"></iframe>
+</div>
 
 **Demoyu kendiniz çalıştırın!**
 
 zcash-tx-tool deposunu klonlayın: [https://github.com/QED-it/zcash_tx_tool](https://github.com/QED-it/zcash_tx_tool)
 
-### Zcash Improvement Proposal'lar (ZIP'ler)
+### Zcash İyileştirme Önerileri (ZIP’ler)
 
-- [ZIP 226](https://zips.z.cash/zip-0226): Zcash Shielded Assets'in Transferi ve Burn Edilmesi
-- [ZIP 227](https://zips.z.cash/zip-0227): Zcash Shielded Assets'in İhracı
-- [ZIP 230](https://zips.z.cash/zip-0230): Sürüm 6 İşlem Formatı
+- [ZIP 226](https://zips.z.cash/zip-0226): Zcash Korumalı Varlıkların Transferi ve Yakılması
+- [ZIP 227](https://zips.z.cash/zip-0227): Zcash Korumalı Varlıkların İhracı
+- [ZIP 230](https://zips.z.cash/zip-0230): 6. Sürüm İşlem Biçimi
 
-> **ZIP 230 hakkında not:** ZIP 230 daha sonra geri çekilmiştir ve devreye alınmayacaktır. İşlem sürüm 6 artık [ZIP 229](https://zips.z.cash/zip-0229) tarafından tanımlanmaktadır. Ayrıntılar için [ZIP 230](https://zips.z.cash/zip-0230) sayfasının üst kısmındaki duyuruya bakın.
+> **ZIP 230 hakkında not:** ZIP 230 daha sonra geri çekildi ve kullanıma sunulmayacak. 6. sürüm işlem biçimi artık [ZIP 229](https://zips.z.cash/zip-0229) ile tanımlanıyor. [ZIP 230](https://zips.z.cash/zip-0230) sayfasının üst kısmındaki duyuruya bakın.
 
-ZIP 226, özel varlıkların transferini ve burn edilmesini taşıyan Orchard protokolünün bir uzantısı olan OrchardZSA protokolünü tanımlar. ZIP 227 ise bu varlıkların ilk etapta nasıl oluşturulduğunu tanımlar ve yalnızca ZIP 226 ile birlikte uygulanmalıdır.
+ZIP 226, özel varlıkların transferini ve yakılmasını sağlayan OrchardZSA protokolünü — Orchard protokolünün bir uzantısını — tanımlar. ZIP 227, bu varlıkların nasıl oluşturulacağını tanımlar ve yalnızca ZIP 226 ile birlikte uygulanmalıdır.
 
-### ZSA Hibe Teklifi
+### Projenin durumu
 
-Shielded Assets (ZSA/UDA) için ZSA teklifi, Zcash blokzinciri üzerinde genel amaçlı shielded varlıklar inşa etmek üzere [QEDIT](https://qed-it.com/) ekibi tarafından sunulmuştur. Bunlar genellikle User Defined Assets (UDA) veya Zcash Shielded Assets (ZSA) olarak anılır.
+[OrchardZSA Sonlandırma](https://forum.zcashcommunity.com/t/orchardzsa-finalization/53732) hibe başlığından:
 
-Bu teklifle [QEDIT](https://qed-it.com/) ekibi, DeFi'ı Zcash ekosistemine getirmeyi ve aynı zamanda mevcut DeFi ekosistemi içinde en iyi gizlilik teknolojisinin kullanımını mümkün kılmayı planlamaktadır. Bir anket çalışmasında ekip sordu ve topluluk da [genel amaçlı shielded varlıkların (ZSA/UDA) şu anda en çok talep edilen özellik olduğunu](https://twitter.com/BenarrochDaniel/status/1428327864034791429) söyledi.
+| Tarih | Güncelleme |
+|---|---|
+| 22 Aralık 2025 | Zcash Community Grants öneriyi onayladı ve aylık güncelleme istedi |
+| 2 Şubat 2026 | Ekip, tek düğümlü test ağının özellik bakımından tamamlandığını; ihraç, transfer, yakma ve sonlandırma işlevlerini kapsadığını belirtti |
+| Mart-Nisan 2026 | Orchard değişikliklerinin kod incelemesi devam etti ve ECC incelemecisinin yorumları yanıtlandı |
 
-Bu teklifler teknik olarak [Zcash Improvement Proposal (ZIP)](https://zips.z.cash/zip-0000) spesifikasyonuna uygundur ve ZIP 226 ile ZIP 227'de tanımlanmıştır.
+Bu başlıktaki en son güncelleme 1 Nisan 2026 tarihli. Güncellemede herhangi bir etkinleştirme tarihi belirtilmiyor ve OrchardZSA’ın Ironwood ile nasıl bir ilişkisi olduğu açıklanmıyor. Orchard, 28 Temmuz 2026’dan beri yalnızca harcamaya açık; bu nedenle herhangi bir plana güvenmeden önce başlıkta daha yeni güncellemeler olup olmadığını kontrol edin.
 
-1. [ZIP 226](https://zips.z.cash/zip-0226): Zcash Shielded Assets'in Transferi ve Burn Edilmesi
-2. [ZIP 227](https://zips.z.cash/zip-0227): Zcash Shielded Assets'in İhracı
+### ZSA Hibe Önerisi
 
----
+Korumalı Varlıklar (ZSA/UDA) için ZSA önerisi, [QEDIT](https://qed-it.com/) ekibi tarafından Zcash blokzincirinde genel amaçlı korumalı varlıklar oluşturmak üzere sunuldu. Bunlar genellikle Kullanıcı Tanımlı Varlıklar (UDA) veya Zcash Korumalı Varlıklar (ZSA) olarak adlandırılır.
 
-## Pratik Sonuçlar
+Bu öneriyle [QEDIT](https://qed-it.com/) ekibi, Zcash ekosistemine DeFi’yi getirmeyi ve aynı zamanda mevcut DeFi ekosistemi içinde en iyi gizlilik teknolojisinin kullanılmasını sağlamayı planlıyor. Ekip bir anket düzenleyerek topluluğa sordu; topluluk da [genel amaçlı korumalı varlıkların (ZSA/UDA) şu anda en çok talep edilen özellik olduğunu](https://twitter.com/BenarrochDaniel/status/1428327864034791429) belirtti.
 
-**Eğer ZEC tutuyor veya kullanıyorsanız**
+Bu öneriler, teknik açıdan [Zcash İyileştirme Önerisi (ZIP)](https://zips.z.cash/zip-0000) spesifikasyonuna uygundur ve ZIP 226 ile ZIP 227’de tanımlanmıştır.
 
-- ZSA'lar Orchard'ın bir uzantısı ("OrchardZSA") olarak tanımlanmıştır; bu nedenle ZEC'in hâlihazırda kullandığı shielded altyapıyı paylaşırlar. Cüzdanınızın, bunları tutabilmesi veya gönderebilmesi için açıkça ZSA desteğine sahip olması gerekir.
-- Her zaman elinizin altında biraz ZEC bulundurmanız gerekir. Bir ZSA'nın ihraç ve transfer ücretleri, varlığın kendisiyle değil ZEC ile ödenir.
-- Mevcut ZEC işlemlerinizle ilgili hiçbir şey değişmez.
-
-**Potansiyel bir ihraççıysanız — bir stablecoin, bir DAO, bir şirket**
-
-- Bir varlığın ihraç edilmesi, issuance key'e bağlı kriptografik yetkilendirme gerektirir; dolayısıyla yalnızca siz kendi varlığınızı mint edebilir veya özelliklerini değiştirebilirsiniz.
-- Kullanıcılarınızın bakiyeleri ve transferleri herkese açık değilken varlığınızın dolaşımdaki arzı kamuya açık şekilde denetlenebilir. Düzenlemeye tabi bir ihraççı için genellikle tam olarak gereken kombinasyon budur.
-- Tek bir ihraç işlemi aynı anda birden fazla varlık oluşturabilir.
-
-**Ekosistem için**
-
-- Her ZSA ücreti ZEC cinsinden belirlendiği için, Zcash üzerinde gelecekte ihraç edilecek herhangi bir varlıktaki faaliyet, ZEC'in kendisine de talep yaratır.
+1. [ZIP 226](https://zips.z.cash/zip-0226): Zcash Korumalı Varlıkların Transferi ve Yakılması
+2. [ZIP 227](https://zips.z.cash/zip-0227): Zcash Korumalı Varlıkların İhracı
 
 ---
 
-## Yaygın Hatalar
+## Pratik Etkiler
 
-| Yaygın inanış | Gerçekte durum nedir |
+**ZEC tutuyorsanız veya kullanıyorsanız**
+
+- ZSA’lar Orchard’ın bir uzantısı (“OrchardZSA”) olarak tanımlanır; dolayısıyla ZEC’ın hâlihazırda kullandığı korumalı altyapıyı paylaşırlar. Cüzdanınızın ZSA’ları tutabilmesi veya gönderebilmesi için açıkça ZSA desteği sunması gerekir.
+- Elinizde her zaman bir miktar ZEC bulundurmanız gerekir. ZSA ihraç etme ve transfer etme ücretleri, varlığın kendisiyle değil, ZEC ile ödenir.
+- Mevcut ZEC işlemlerinizde herhangi bir değişiklik olmaz.
+
+**Potansiyel bir ihraççıysanız — stablecoin, DAO veya şirket**
+
+- Bir varlığın ihracı, ihraç anahtarına bağlı kriptografik yetkilendirme gerektirir; bu nedenle kendi varlığınızı basabilecek veya özelliklerini değiştirebilecek tek taraf siz olursunuz.
+- Kullanıcılarınızın bakiyeleri ve transferleri gizli kalırken varlığınızın dolaşımdaki arzı herkes tarafından denetlenebilir. Düzenlemelere tabi bir ihraççı için gereken birleşim genellikle tam olarak budur.
+- Tek bir ihraç işlemiyle aynı anda birden fazla varlık oluşturulabilir.
+
+**Ekosistem açısından**
+
+- Her ZSA ücreti ZEC cinsinden belirlendiğinden Zcash üzerinde gelecekte ihraç edilecek herhangi bir varlığa yönelik etkinlik, doğrudan ZEC talebi yaratır.
+
+---
+
+## Sık Yapılan Hatalar
+
+| Yaygın kanı | Gerçekte olan |
 | --- | --- |
-| "ZSA'lar bugün Zcash üzerinde aktif." | Hayır. ZSA, [ZIP 259](https://zips.z.cash/zip-0259) tarafından ZIP 226 veya ZIP 227 olmaksızın tanımlanan Network Upgrade 7'nin (NU7) bir parçası değildir ve hâlâ inceleme ile test aşamasındadır. |
-| "ZSA, Zcash'e akıllı sözleşmeler getiriyor." | ZSA, varlıkların ihraç edilmesini, transfer edilmesini ve yakılmasını tanımlar. Genel amaçlı, programlanabilir bir sözleşme katmanı değildir. |
-| "ZSA ücretlerini ZSA token'ının kendisiyle ödeyebilirsiniz." | Ücretler ZEC ile ödenir. |
-| "Shielded ise token arzı da gizli olmalı." | ZIP 227, her varlığın arzının kamuya açık şekilde takip edilebilmesi için ihracı bilerek şeffaf kılar. Bakiyeler ve transferler gizli kalır; arz gizli kalmaz. |
-| "ZIP 230, güncel sürüm 6 işlem formatıdır." | ZIP 230 geri çekilmiştir. Sürüm 6 artık ZIP 229 tarafından tanımlanmaktadır. |
+| “ZSAs bugün Zcash üzerinde kullanıma açık.” | Değil. NU7, ZSA’lar olmadan 6 Kasım 2026’da etkinleştirildi: [ZIP 259](https://zips.z.cash/zip-0259), ZIP 226 veya ZIP 227 olmadan NU7’ı tanımlar. Çalışmalar hâlâ inceleme ve test aşamasındadır. |
+| “ZSA, Zcash’a akıllı sözleşmeler getiriyor.” | ZSA, varlıkların ihracını, transferini ve yakılmasını tanımlar. Genel amaçlı, programlanabilir bir sözleşme katmanı değildir. |
+| “ZSA ücretlerini ZSA token’ının kendisiyle ödeyebilirsiniz.” | Ücretler ZEC ile ödenir. |
+| “Bir token korumalıysa arzı da gizli olmalı.” | ZIP 227, her varlığın arzının herkes tarafından izlenebilmesi için ihracı bilerek şeffaf tutar. Bakiyeler ve transferler gizli kalır; arz ise kalmaz. |
+| “ZIP 230, güncel 6. sürüm işlem biçimidir.” | ZIP 230 geri çekildi. 6. sürüm artık ZIP 229 ile tanımlanıyor. |
 
 ---
 
 ## İlgili Sayfalar
 
-- [Halo](/zcash-tech/halo) — ZSA'nın genişlettiği protokol olan Orchard'ın arkasındaki ispat sistemi
-- [zk-SNARKs](/zcash-tech/zk-snarks) — korumalı bir transferin ifşa edilmeden doğrulanmasını sağlayan zero-knowledge ispatları
-- [Shielded Pools](/using-zcash/shielded-pools) — ZSA'ların ZEC ile birlikte bulunacağı yer
-- [Transactions](/using-zcash/transactions) — bir Zcash işleminin nasıl oluşturulduğu
-- [Zebra Full Node](/zcash-tech/zebra-full-node) — yukarıdaki ZSA demosunda kullanılan düğüm uygulaması
+- [Halo](/zcash-tech/halo) — ZSA’nın genişlettiği protokol olan Orchard’ın arkasındaki kanıtlama sistemi
+- [Ironwood](/zcash-tech/ironwood) — 2026’da yeni fonlar için Orchard’ın yerini alan korumalı havuz
+- [zk-SNARKs](/zcash-tech/zk-snarks) — korumalı bir transferin ifşa edilmeden doğrulanmasını sağlayan sıfır bilgi kanıtları
+- [Korumalı Havuzlar](/using-zcash/shielded-pools) — ZSA’ların ZEC ile birlikte yer alacağı havuzlar
+- [İşlemler](/using-zcash/transactions) — Bir Zcash işleminin nasıl oluşturulduğu
+- [Zebra Tam Düğüm](/zcash-tech/zebra-full-node) — Yukarıdaki ZSA demosunda kullanılan düğüm uygulaması

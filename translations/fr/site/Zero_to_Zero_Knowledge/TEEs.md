@@ -1,126 +1,62 @@
-# Zero to Zero Knowledge : environnements d'exécution de confiance (TEE)
+# Zero to Zero Knowledge : environnements d’exécution de confiance (TEE)
 
-**Série :** Zero to Zero Knowledge
+**Série :** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Zero to Zero Knowledge est de retour avec un nouveau sujet !  
-Cette semaine, nous explorons les **environnements d'exécution de confiance (TEE)** : comment ils sont utilisés dans les privacy coins et d'autres applications blockchain.
+Un environnement d’exécution de confiance (TEE) est une zone protégée d’un processeur où le code peut traiter des données que le reste de la machine, y compris son propriétaire et son système d’exploitation, ne peut pas lire. Certaines blockchains utilisent des TEE pour assurer la confidentialité. Zcash n’en utilise pas : il s’appuie sur des preuves à divulgation nulle de connaissance. Cette page explique le fonctionnement des TEE, leur utilisation dans les blockchains et les compromis qu’ils impliquent.
 
-![Introduction aux environnements d'exécution de confiance](/content-images/Fquj-h2WcAIgSnL-b80c8614cd.webp)
+## Pourquoi les blockchains et les TEE sont associés
 
----
+Ces deux technologies ont des atouts opposés :
 
-## TEE et blockchains : des propriétés complémentaires
+| | Blockchain | TEE |
+|---|---|---|
+| Disponibilité et persistance de l’état | Oui | Non : un enclave ne conserve pas son propre état |
+| Vérification publique de l’ensemble de l’état | Oui | Non |
+| Calcul intensif et privé | Limitée | Oui |
 
-Les blockchains et les TEE ont des forces très complémentaires :
+Une conception qui les combine peut effectuer des calculs privés dans des enclaves, tandis que la chaîne conserve l’état et l’enregistrement public.
 
-- **Les blockchains** garantissent la disponibilité et la persistance de l'état, et permettent la vérification publique de l'ensemble de l'état, mais leur puissance de calcul est limitée.  
-- **Les TEE** peuvent effectuer des tâches de calcul intensives de manière confidentielle, mais ne disposent pas de persistance native de l'état.
+## Fonctionnement d’un TEE
 
-Ensemble, ils permettent de créer de puissants systèmes préservant la confidentialité.
+- **Enclave.** Le code et les données contenus dans l’enclave sont chiffrés en mémoire et déchiffrés uniquement à l’intérieur du processeur.
+- **Attestation à distance.** L’enclave peut prouver à un tiers qu’il s’agit bien d’un matériel sécurisé authentique, que l’application attendue est en cours d’exécution et qu’elle n’a pas été altérée. L’attestation repose sur des clés privées détenues par le matériel, qui ne peuvent pas être lues de l’extérieur.
+- **Scellement des données.** Comme une enclave ne dispose pas de stockage persistant, elle chiffre les données avec une clé dérivée du CPU avant de les stocker à l’extérieur. Seul le même système peut les desceller.
 
----
+## Exemples dans les blockchains
 
-## Secret Network : une confidentialité alimentée par les TEE
+**Secret Network** est une chaîne basée sur le SDK Cosmos dont les validateurs exécutent des enclaves Intel SGX. Les transactions sont traitées dans les enclaves et les données ne sont déchiffrées qu’à l’intérieur de celles-ci, ce qui permet aux contrats de traiter des entrées, des sorties et un état chiffrés. Une graine de chiffrement du consensus est conservée dans le TEE de chaque validateur, et les contrats utilisent des clés de chiffrement uniques.
 
-**Secret Network** s'appuie sur la technologie TEE (plus précisément Intel SGX) pour effectuer des calculs sur des entrées, des sorties et un état chiffrés.
+**Oasis Network** propose des contrats intelligents confidentiels via son ParaTime Sapphire. Les données chiffrées entrent dans le TEE avec le contrat, y sont déchiffrées et traitées, puis sont rechiffrées avant d’en sortir.
 
-Chaque nœud validateur fonctionne avec des puces Intel SGX. Les couches de consensus et de calcul sont combinées :
+## TEE et clés de validation
 
-- Les transactions sont traitées à l'intérieur d'enclaves sécurisées.  
-- Les données ne sont déchiffrées qu'**à l'intérieur du TEE**.
+Les validateurs en preuve d’enjeu doivent garder leurs clés de signature secrètes, rester en ligne et éviter de signer des messages contradictoires, ce qui peut entraîner une pénalité. Un TEE peut détenir et utiliser ces clés sans les exposer en texte clair, ce qui explique en partie la présence des TEE dans les conceptions en preuve d’enjeu.
 
-Cela diffère de Zcash, qui utilise des **preuves à divulgation nulle de connaissance** pour assurer la confidentialité. Dans Zcash, les transactions protégées sont diffusées et validées publiquement sans qu'aucune donnée supplémentaire ne soit révélée au réseau. Les actifs protégés de Zcash suivent le même principe.
+## Limites et risques
 
-![Diagramme TEE de Secret Network](/content-images/FqulPjNX0AEfjRp-c7085732a2.webp)
+La confidentialité qui repose sur un TEE dépend de la confiance accordée au fabricant de la puce et au matériel. Cette confiance a été mise à l’épreuve :
 
-Pour une explication détaillée de la mise en œuvre des TEE sur Secret Network, lisez cet excellent article de @l_woetzel :  
-https://carter-woetzel.medium.com/secret-network-tees-lets-talk-fud-vulnerability-33ca94b6df38
+- **Canaux auxiliaires et attaques physiques.** Des chercheurs ont extrait à plusieurs reprises des secrets de TEE. En octobre 2025, l’attaque *TEE.Fail* a montré qu’avec un dispositif personnalisé placé entre le processeur et la mémoire DDR5, un attaquant ayant un accès physique pouvait extraire des clés de Intel SGX et TDX, ainsi que d’AMD SEV-SNP. Les clés d’attestation extraites peuvent permettre à un attaquant d’usurper l’identité d’un matériel sécurisé authentique. Consultez [le compte rendu de The Hacker News](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html).
+- **Position des fabricants.** Intel et AMD ont déclaré que les attaques physiques ne font pas partie des menaces contre lesquelles ces produits protègent. Les chercheurs n’ont signalé aucun signe d’utilisation de ces attaques dans la nature.
+- **Conséquences.** Un TEE est surtout efficace contre les attaquants à distance. Un opérateur de nœud ayant un accès physique à la machine représente un modèle de menace différent.
 
----
+## Comparaison avec Zcash
 
-## Comment Secret Network sécurise les clés et l'état
+| | Confidentialité basée sur un TEE | Pools protégés de Zcash |
+|---|---|---|
+| Origine de la confidentialité | Isolation matérielle | Preuves à divulgation nulle de connaissance |
+| Ce à quoi vous devez faire confiance | Au fabricant de la puce, à l’attestation et à la sécurité physique des nœuds | À la cryptographie et à l’implémentation du protocole |
+| Données visibles par les validateurs | Déchiffrées dans les enclaves | Inaccessibles : les validateurs vérifient uniquement les preuves |
+| Conséquences d’une défaillance du matériel | Les données peuvent être exposées | Sans objet |
 
-- La **graine de chiffrement de consensus** du réseau est stockée dans le TEE de chaque validateur.  
-- Les contrats utilisent des clés de chiffrement uniques et infalsifiables.  
-- Les contrats secrets s'exécutent sur le module de calcul du SDK Cosmos, mais prennent en charge des entrées, des sorties et un état chiffrés.
+Dans Zcash, les transactions protégées sont diffusées et vérifiées publiquement, et la preuve ne révèle rien d’autre que leur validité. Les actifs protégés de Zcash suivent le même modèle.
 
----
+## Zcash et la preuve d’enjeu
 
-## Attestation à distance
+Les recherches de Zcash sur la preuve d’enjeu ont donné naissance à [Crosslink](/zcash-tech/crosslink-protocol), un protocole hybride proposé qui ajoute une couche de finalité en preuve d’enjeu à la chaîne de preuve de travail de Zcash. Consultez cette page pour en savoir plus sur la conception et son état d’avancement.
 
-L'**attestation à distance** est le processus permettant de prouver qu'une enclave s'exécute dans un environnement matériel sécurisé authentique.
+## Pour aller plus loin
 
-Elle permet à une partie distante de vérifier :
-- Que la bonne application est en cours d'exécution  
-- Que l'application n'a pas été altérée  
-- Qu'elle s'exécute de manière sécurisée à l'intérieur d'une enclave Intel SGX
-
-![Explication de l'attestation à distance](/content-images/FqumRjoWwAAeT-M-6eff73af4d.webp)
-
-Les enclaves contiennent également des clés privées de signature et d'attestation inaccessibles depuis l'extérieur.
-
-![Protection des clés par l'enclave](/content-images/Fqumv83XoAQq-MO-47c3ab77e0.webp)
-
----
-
-## Scellement des données
-
-Les enclaves étant sans état, les données doivent parfois être stockées à l'extérieur, dans une mémoire non fiable.  
-
-Le **scellement des données** chiffre les données à l'intérieur de l'enclave à l'aide d'une clé dérivée du processeur. Le bloc chiffré ne peut être descellé que sur le **même système**.
-
-![Diagramme du scellement des données](/content-images/FqunBwyWYAA-TR3-933c2b0e6f.webp)
-
----
-
-## Oasis Network
-
-**Oasis Network** utilise également les TEE par l'intermédiaire de ses ParaTimes confidentiels (p. ex. Sapphire et Cipher).
-
-Les données chiffrées entrent dans le TEE avec le contrat intelligent. Elles y sont déchiffrées, traitées, puis chiffrées à nouveau avant de quitter l'enclave.
-
-![Flux TEE d'Oasis Network](/content-images/FqunJRDXwAMt4Ob-0e7969c7a8.webp)
-
----
-
-## Les TEE dans les réseaux en preuve d'enjeu
-
-De nombreuses blockchains en preuve d'enjeu (dont Secret et Oasis) utilisent **Tendermint** comme cadre de consensus.
-
-Pour les validateurs PoS :
-- Les clés doivent être gérées de manière sécurisée et ne jamais être exposées en clair.  
-- Les validateurs doivent rester en ligne (des pénalités s'appliquent en cas d'indisponibilité).  
-- La signature de messages contradictoires peut entraîner un slashing.
-
-**Les TEE** sont idéaux pour générer et utiliser les clés des validateurs de manière sécurisée.
-
-![Tendermint et sécurité PoS](/content-images/Fqun0HEX0AAooxW-7f6163ae1e.webp)
-
----
-
-## Zcash et la recherche sur la preuve d'enjeu
-
-Zcash étudie activement une migration vers la preuve d'enjeu.
-
-- Lisez la recherche : https://electriccoin.co/blog/zcash-proof-of-stake-research/  
-- Regardez cet extrait d'un Community Call Zcash Foundation qui explique les différentes conceptions PoS et leurs implications en matière de confidentialité :
-  
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/22a-ROcb3AQ"
-    title="PoS designs"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
----
-
-**Fil original de ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1633579659282587651
-
----
-
-*Cette page a été compilée à partir du fil Zero to Zero Knowledge original pour le wiki ZecHub.*
+- [Crosslink Protocole](/zcash-tech/crosslink-protocol)
+- [The Hacker News : attaque par canal auxiliaire TEE.Fail](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge) : la série complète

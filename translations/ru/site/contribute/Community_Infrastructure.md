@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/contribute/Community_Infrastructure.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 # Структура инфраструктуры сообщества ZecHub
@@ -18,11 +18,13 @@
 
 - [Книга Zebra](https://zebra.zfnd.org)
 
+- [Zakura](https://github.com/zakura-core/zakura)
+
 - [Документация Akash Network](https://akash.network/docs/)
 
 - [Настройка Zebrad в Akash Network](https://zechub.wiki/guides/akash-network-zebra#content)
 
-- [Объяснение платёжных запросов Zcash (видео)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
+- [Zcash Payment Requests Explained (видео)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
 
 - [Спецификация ZIP-321](https://zips.z.cash/zip-0321)
 

@@ -1,113 +1,63 @@
-# <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" alt="Journalist icon"/> Kimliğinizi Bağlantılandırmadan Para Gönderin
+# Kimliğinizi Bağlamadan Para Gönderin
 
-<span className="inline-flex items-center gap-[6px]"><span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>Orta Seviye - 7 dk</span>
+<span>Orta Seviye - 7 dk</span>
 
-## TL;DR
+ZEC'ı, ödemeyi size bağlayan kamuya açık bir iz bırakmadan gönderin. Çoğu blokzincirde (blockchain), bir ödeme cüzdanınızı, geçmişinizi ve kimlerle işlem yaptığınızı açığa çıkarır; bu da izlenebilir bir finansal grafik oluşturur. Korumalı (shielded) Zcash payments bu bağlantıyı koparır. Bu kılavuz, gözetim riskiyle karşı karşıya olan kişiler de dâhil olmak üzere hassas ödemeler gönderen herkes içindir.
 
-- Her zaman **shielded adres** üzerinden gönderin
-- Doğrudan t'den t'ye işlemlerden kaçının
-- Kimlikler arasındaki bağlantılanabilirliği kırın
-- Zamanlama ve örüntülere dikkat edin
+## Korumalı gönderim bağlantıyı neden koparır?
 
-<br/>
+Şeffaf (transparent) bir ödeme, göndereni, alıcıyı ve tutarı herkese açık hâle getirir; böylece herkes adresinizi bir ödemeden diğerine kadar takip edebilir. Korumalı bir ödeme bu üçünü de gizler ve Zincir üzerindeki bir gözlemci bunu diğer faaliyetlerinizle ilişkilendiremez.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Bu kimler için?
+Zincir üzerindeki gizlilik (privacy) yine de nasıl davrandığınıza bağlıdır. Ödeme gizli olsa bile zamanlama, adresleri yeniden kullanma ve herkese açık paylaşımlar sizinle bağlantı kurulmasına yol açabilir.
 
-- Hassas ödemeler gönderen herkes
-- Gizliliğe önem veren kullanıcılar
-- Gözetim riski altında faaliyet gösteren kişiler
+## Gerekenler
 
-<br/>
+- Korumalı işlemleri (transactions) ve birleşik adresleri (unified addresses) destekleyen bir cüzdan. [cüzdan dizinine](/wallets) bakın.
+- Alıcının, tercihen korumalı bir alıcı içeren birleşik adresi.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Sorun
+## Nasıl gönderilir?
 
-Kripto göndermek çoğu zaman şunları açığa çıkarır:
-- Cüzdan kimliğiniz
-- İşlem geçmişiniz
-- Kimlerle etkileşim kurduğunuz
+### Adım 1: Fonlarınızın nerede olduğunu kontrol edin
 
-Bu, **izlenebilir bir finansal grafik** oluşturur.
+Cüzdanınızı açın ve bakiyelerinize göz atın. ZEC şeffaf bir adreste bulunuyorsa, önce korumalı hâle getirin. Fonları korumalı havuza (pool) taşımak, şeffaf tarafta görünür; bu yüzden bunu bir kez ve tek bir işlemde yapın, başkalarının fark edebileceği bir düzen içinde yapmayın.
 
-<br/>
+### Adım 2: Korumalı adresten korumalı adrese gönderin
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Neden Zcash?
+Korumalı bakiyenizden alıcının korumalı adresine gönderin. Ödemeyle ilgili hiçbir şey herkese açık olmaz. Alıcı size yalnızca şeffaf bir adres verirse, tutar ve bu adres herkese açık hâle gelir; bu yüzden korumalı bir adres isteyin. ZEC havuzlara bölünmüşse ve ödemenin havuzlar arasında geçmesi gerekiyorsa, [turnike](/zcash-tech/the-turnstile) açıklamasında belirtildiği gibi tutar da herkese açık hâle gelebilir.
 
+### Adım 3: Kimliğinizi bağlamayın
 
-Zcash, shielded işlemler kullanarak **tamamen özel transferler** sağlar.
+- Ödemeleri herkese açık şekilde duyurmayın veya onaylamayın.
+- Farklı kişilerle veya bağlamlarda aynı adresi yeniden kullanmayın.
+- Adreslerinizi adınızla veya hesaplarınızla ilişkilendirmeyin.
 
-Bu şunları bozar:
-- Adres bağlantılanabilirliği
-- Herkese açık işlem takibi
+### Adım 4: Zamanlamaya ve düzenlere dikkat edin
 
-<br/>
+Tutarlar gizli olsa bile gözlemciler meta verilerden bilgi edinebilir. Büyük bir ödeme aldıktan hemen sonra gönderim yapmaktan ve sizi tanınabilir kılan düzenli zamanlamalardan veya yuvarlak tutarlardan kaçının.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> İhtiyacınız Olanlar
+### Adım 5: Ağ katmanına dikkat edin
 
-- Shielded işlemleri destekleyen bir cüzdan
-- z-adresleri hakkında temel bilgi
+Zincir IP adresinizi göstermez, ancak cüzdanınızın sunucu bağlantısı gösterebilir. Bu sizin için önemliyse Tor veya güvendiğiniz bir VPN üzerinden bağlanın ve bir borsanın yatırdığınız ve çektiğiniz tutarları bildiğini unutmayın.
 
-<br/>
+## Kaçınılması Gereken Yaygın Hatalar
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Adım Adım Rehber
+- **Şeffaf bir adresten gönderim yapmak.** Gönderen, alıcı ve tutar herkese açık hâle gelir.
+- **Adresleri farklı kişilerle yeniden kullanmak.** Ayrı ilişkileri birbirine bağlar.
+- **Ödemeleri herkese açık şekilde onaylamak.** Tek bir paylaşım sizi bir işlemle ilişkilendirebilir.
+- **Meta verileri göz ardı etmek.** Zamanlama, sıklık ve tutarlar kimliğinizi açığa çıkarabilir.
 
-### Adım 1: Fonların Shielded Olduğundan Emin Olun
+## İlgili
 
-Eğer fonlarınız transparent bir adresteyse:
-- Önce onları bir shielded adrese taşıyın
-
-
-### Adım 2: Shielded'dan Shielded'a Gönderin
-Her zaman `z to z` işlemini tercih edin
-
-Bu, maksimum gizlilik sağlar.
-
-
-### Adım 3: Kimlik Bağlantısını Önleyin
-
-Şunları YAPMAYIN:
-- İşlemleri herkese açık şekilde duyurmak
-- Aynı adresi farklı bağlamlarda yeniden kullanmak
-- Adresleri bilinen kimliklerle ilişkilendirmek
-
-### Adım 4: Zamanlama Örüntülerini Dikkate Alın
-
-İleri seviye ipucu:
-- Büyük miktarlar aldıktan hemen sonra göndermekten kaçının
-- Mümkün olduğunda öngörülebilir örüntüleri kırın
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Kaçınılması Gereken Yaygın Hatalar
-
-- Doğrudan transparent adreslerden göndermek  
-- Adresleri birden fazla kişi arasında yeniden kullanmak  
-- İşlemleri herkese açık şekilde doğrulamak  
-- Meta verileri göz ardı etmek (zamanlama, sıklık)
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Sonuç
-
-Şunları yapabilirsiniz:
-- Fonları özel olarak göndermek
-- Kimliğinizin bağlantılandırılmasını önlemek
-- İzlenebilirliği azaltmak
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> İlgili
 - [Bir Blok Gezgini Neleri Görebilir](/zcash-tech/what-a-block-explorer-can-see)
+- [Turnike](/zcash-tech/the-turnstile)
+- [Bağışları Gizlilik İçinde Alın](/zcash-use-cases/receive-donations-privately)
 
-<br/>
+## İlerleme
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> İlerleme
+**8 adımdan 2. adım**
 
-**6 adımın 2. adımı**
-
-Artık kimliğinizi açığa çıkarmadan fonları özel şekilde gönderebilirsiniz.
-
-<br/>
+Artık kimliğinizi açığa çıkarmadan özel olarak fon gönderebilirsiniz.
 
 ## Sonraki Adım
 
-- [Serbest Çalışanlar için Gizlilik Kurulumu](/zcash-use-cases/freelance-privacy-setup)
+- [Serbest Çalışanlar İçin Gizlilik Ayarları](/zcash-use-cases/freelance-privacy-setup)

@@ -62,6 +62,7 @@ ZODL ist eine selbstverwahrte mobile Wallet, die für private Zcash-Transaktione
 - **Verschlüsselte Nachrichten:** Privatsphäre auf Zcash-Niveau für abgeschirmte Memos neben oder unabhängig von Transaktionen
 - **Unified Address:** Vereinfachte Adressverwaltung über transparente, Sapling- und Orchard-Pools hinweg
 - **Tor-Unterstützung:** Verbesserte Privatsphäre auf Netzwerkebene für die Übertragung von Transaktionen
+- **Private Verbindung (OHTTP):** Seit Android 3.20.0 werden Anfragen an den Wallet-Server standardmäßig über ein [Oblivious HTTP](/zcash-tech/oblivious-http)-Relay geleitet, sodass die Server von ZODL deine IP-Adresse nicht sehen.
 
 **Datenschutz-Zusagen:**
 - Kein Tracking von Wallet-Aktivitäten, Transaktionsverlauf oder Nutzerverhalten

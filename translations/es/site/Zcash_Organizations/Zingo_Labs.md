@@ -1,41 +1,62 @@
-#  <img src="/content-images/e38b13a9-d410-426a-a1e6-2dde105d56c4-6b8154e5ae.webp" alt="Alt Text" width="50"/> ZingoLabs
+# Zingo Labs
 
-[Sitio web oficial](https://zingolabs.org/) - [GitHub](https://github.com/zingolabs) - [X/Twitter](https://x.com/ZingoLabs) - [Instagram](https://www.instagram.com/zingolabesp/)
+**Zingo Labs** es un equipo de código abierto que desarrolla software Zcash para billeteras e infraestructura. Crea la billetera **Zingo** para móviles y computadoras de escritorio, la biblioteca de billetera **Zingolib** y **Zaino**, un indexador que proporciona servicios a billeteras y exploradores de bloques desde un nodo Zebra.
 
-ZingoLabs es un equipo de visionarios dedicado a mejorar la experiencia humana. Creemos que la tecnología debe beneficiar a la humanidad y que prosperamos mediante interacciones consensuadas. Estamos identificando los patrones que hacen esto posible.
+<OrgLinks items='[{"label": "Website", "href": "https://zingolabs.org/"}, {"label": "GitHub", "href": "https://github.com/zingolabs"}, {"label": "X", "href": "https://x.com/ZingoLabs"}]' />
 
-Zingo Lab Cyan opera como una DAO blindada [Shielded DAO]. Guardamos nuestros fondos en una tesorería [treasury] donde cada miembro tiene claves de visualización [viewing key]. Los fondos se gastan desde la tesorería cuando los miembros votan a favor de una propuesta.
+## De un vistazo
 
-## Proyectos
+| | |
+|---|---|
+| **Productos** | billetera Zingo (móvil y de escritorio), Zingolib, Zaino, zingo-cli |
+| **Otros proyectos** | Trabajo en el stack Z3, ZeWIF, ZExCavator, Chasqui, zcash-local-net |
+| **Financiación** | Zcash Community Grants y otros fondos del ecosistema |
+| **Colabora con** | Zcash Foundation, Shielded Labs, Blockchain Commons, Nym |
 
-### Zingo! Billetera [Wallet] ([GitHub](https://github.com/zingolabs/zingo-mobile))
-Zingo Billetera es una billetera [wallet] Zcash con todas las funciones diseñada para ser fácil de usar, aunque incluye algunas funciones avanzadas para usuarios más experimentados. Admite pools [pools] transparentes [transparent], Sapling y Ironwood, cuenta con una libreta de direcciones para pagos [payments] recurrentes y está disponible en varios idiomas. Fue la primera billetera en admitir Orchard e implementar formatos NU5.
+## Billetera Zingo
 
-Una de las principales características de Zingo! es su capacidad para utilizar el campo Memo [Memo field] para ofrecer información valiosa sobre tus transacciones [transactions].
+Zingo es una billetera Zcash para Android, iOS y computadoras de escritorio. Está basada en Zingolib y tiene una libreta de direcciones, memos protegidos y varios idiomas. Las descargas están en [zingolabs.org](https://zingolabs.org/).
 
-Zingo 3.0 para móviles (31 de octubre de 2026) es compatible con NU7 y añade swaps cross-chain integrados a través de SwapKit. La aplicación para PC incluye swaps de SwapKit desde la versión 2.0.26 y compatibilidad con NU7 en Mainnet desde la versión 2.0.27.
+- **Ironwood.** Zingo incorporó compatibilidad con Ironwood cuando se activó la actualización de la red el 28 de julio de 2026. Los fondos que envíes se depositan en Ironwood y el cambio permanece en Orchard. El lanzamiento para iOS se retrasó durante la revisión de Apple. Zingo dijo que esa versión aún no incluía privacidad de mixnet Nym.
+- **Zingo 3.0 (31 de octubre).** La aplicación móvil añadió compatibilidad con NU7 y una pestaña Swap con cotizaciones, depósitos, seguimiento en tiempo real e historial, vinculada al explorador SwapKit. También rediseñó las pantallas principales.
 
-Zingo! está disponible para dispositivos móviles y PC. Encontrarás todas las descargas [aquí](https://zingolabs.org/)
+Para ver cómo se compara con otras billeteras, consulta [lista de monederos](/wallets). Descarga siempre la aplicación desde el sitio oficial o las páginas de las tiendas y lee las notas de la versión antes de actualizarla.
 
-### Zingolib ([GitHub](https://github.com/zingolabs/zingolib))
-Una API y una aplicación de prueba que expone funcionalidades de Zcash para el uso por parte de aplicaciones. Zingolib proporciona tanto una biblioteca para zingo-mobile como una aplicación cli incluida llamada zingo-cli, una billetera ligera [light wallet] de línea de comandos que se comunica con un indexador de cadena como [Zaino](/zcash-tech/zaino).
+## Zingolib y zingo-cli
 
-### Indexador Zaino ([GitHub](https://github.com/zingolabs/zaino))
-Zaino es un indexador Rust para la blockchain [blockchain] Zcash, desarrollado por el equipo Zingo. Es el indexador de la [pila Z3](/zcash-tech/z3-stack): indexa datos de la cadena [chain] procedentes de un validador [Zebra](/zcash-tech/zebra-full-node) y presta servicio a billeteras, exploradores y otros clientes. Es la vía sucesora de lightwalletd.
+**Zingolib** es la biblioteca Rust en la que se basa Zingo. Expone funciones de billetera para otras aplicaciones, y **zingo-cli** es una billetera ligera de línea de comandos que se comunica con un indexador como Zaino. Consulta [Tutorial de Zingolib y Zaino](/guides/zingolib-and-zaino-tutorial).
 
-Zaino ofrece funciones esenciales tanto para clientes ligeros [light clients], como billeteras y aplicaciones que no requieren el historial completo de la blockchain, como para clientes completos o billeteras. También admite exploradores de bloques [block explorers], otorgando acceso tanto a la blockchain finalizada como a la mejor cadena no finalizada y al mempool gestionado por un validador completo [full validator] Zebra.
+## Zaino
 
-`zcashd` alcanzó su detención de fin de soporte [End-of-Support halt] el 18 de julio de 2026 en el bloque [block] 3,417,100 y no admite Ironwood (NU6.3). Zaino lee un validador Zebra.
+**Zaino** es un indexador Rust de la cadena de bloques Zcash. Lee los datos de la cadena de un validador [Zebra](/zcash-tech/zebra-full-node) y proporciona servicios a billeteras, exploradores y otros clientes, incluida la cadena finalizada y el mempool. Forma parte de [Pila Z3](/zcash-tech/z3-stack) y es la ruta de reemplazo de lightwalletd, ya que el soporte de zcashd terminó el 18 de julio de 2026. Consulta [Zaino](/zcash-tech/zaino).
 
-###  ZLN (zcash-local-net) ([GitHub](https://github.com/zingolabs/infrastructure/tree/dev/zcash_local_net))
+Zaino ha recibido financiación a través de Zcash Community Grants. Una subvención de mantenimiento de un año propuesta en mayo de 2026 se aplazó en junio de 2026 hasta que Zaino esté listo para su uso en producción. Consulta las notas de la versión del proyecto para conocer su estado actual.
 
-Un conjunto de utilidades que inicia y administra procesos Zcash. Esto se utiliza para pruebas de integración en el desarrollo de:
-- clientes ligeros
-- indexadores
-- validadores
+## Otros proyectos
 
-Su objetivo es ofrecer un entorno de pruebas muy adaptable y sólido para nodos centrales [core nodes] (validadores) como Zebra, indexadores como Zaino y billeteras de clientes ligeros como zingo-cli.
+| Proyecto | Qué es |
+|---|---|
+| Z3 | El esfuerzo para reemplazar zcashd por Zebra, Zaino y Zallet. El equipo Zingo dice que dedica la mayor parte de su tiempo de desarrollo Rust a este proyecto |
+| ZeWIF | Un formato de intercambio de billeteras, desarrollado junto con Blockchain Commons |
+| ZExCavator | Un proyecto de recuperación de archivos de billetera antiguos, iniciado por James Katz junto con la comunidad Zcash Brasil. Sigue en curso. Para la recuperación, consulta [Recuperación de fondos](/using-zcash/recovering-funds) |
+| Chasqui | Un proyecto que compila y depura estadísticas de Zcash |
+| zcash-local-net | Herramientas para iniciar y gestionar nodos Zcash, indexadores y clientes ligeros para pruebas de integración |
 
-La pila predeterminada que inicia es Zebrad, zainod y zcash-devtool. Los procesos heredados `zcashd` y lightwalletd se encuentran detrás de una función `legacy-stack` no compatible y está previsto eliminarlos.
+## Hackfest en Roma
 
-Además de proporcionar herramientas [tools] para iniciar, almacenar en caché y cargar datos de la cadena Zcash (para mainnet, testnet y regtest), zcash-local-net se utiliza desde la suite de pruebas de Zaino para evaluar los servicios RPC de Lightwallet alojados en Zaino (consulta la documentación de pruebas [Zaino](https://github.com/zingolabs/zaino/blob/dev/docs/testing.md)).
+Un premio Zcash Community Grants aprobado en febrero de 2026 financió un hackfest Zingo Labs de dos semanas en Roma en mayo. Según la publicación de seguimiento, los participantes integraron la mixnet Nym en Zingolib, para que las billeteras basadas en Zingolib puedan enviar transacciones a la red a través de Nym, y asistieron a Zcash Dev Summit, ZKProof y Eurocrypt.
+
+## Páginas relacionadas
+
+- [Zaino](/zcash-tech/zaino): detalles sobre el indexador
+- [Pila Z3](/zcash-tech/z3-stack): Zebra, Zaino y Zallet
+- [Fundación Zcash](/zcash-organizations/zcash-foundation): mantiene Zebra y colabora con Zingo Labs en Zaino
+- [Subvenciones comunitarias de Zcash](/zcash-organizations/zcash-community-grants): financia proyectos Zingo Labs
+- [Recuperar fondos](/using-zcash/recovering-funds): herramientas para billeteras antiguas
+
+## Fuentes
+
+- [Ironwood en Zingo](https://forum.zcashcommunity.com/t/ironwood-in-zingo/56833), Zcash Community Forum, 28 de julio de 2026
+- [Lanzamiento de Zingo 3.0.0](https://github.com/zingolabs/zingo-mobile/releases/tag/zingo-3.0.0-324), GitHub
+- [Zingo Labs: Zcash por cualquiera para todos](https://forum.zcashcommunity.com/t/zingo-labs-zcash-by-anyone-for-everyone/50698), Zcash Community Forum
+- [Hackfest de Zingo Labs, propuesta de subvención](https://forum.zcashcommunity.com/t/zingo-labs-hackfest-grant-proposal/54602) y [Zaino desencadenado](https://forum.zcashcommunity.com/t/zaino-unchained/55849), Zcash Community Forum

@@ -2,90 +2,183 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Ta Ló Lè Rí Owó Tí Ẹ Fi Zcash San?
+# Ta Ni Ó Lè Rí Zcash Payment?
 
-## TL;DR
+## Ohun kan ṣoṣo tí o yẹ kí o kọ́kọ́ lóye
 
-- Zcash fún ọ ní oríṣi adirẹsi méjì: ìlàjú (`t`) ati ti a fi ààbò bo (`z` or `u`).
-- Bí iye tí àwọn èèyàn ń rí ṣe máa dá lórí irú owó tó o bá san.
-- Ìdáwó tí a fi ààbò sí ìdàgbàsókè nìkan ló ń bo ẹni tó rán an, olùtọ́jú rẹ̀ àti iye owó náà.
-- Adirẹsi ti a fi pamọ kii ṣe bọtini kan. O jẹ eto kekere ti awọn bọtini, ati pe o le pin ** wiwọle kika nikan laisi fifun agbara lati lo**.
-- A kò lè gba kókó ìwòye padà lẹ́yìn tí o bá ti pín in.
+Lórí ọ̀pọ̀ blockchain, kò sí àṣàyàn kankan láti ṣe. Ohun gbogbo tí o bá fi ránṣẹ́ máa ń jẹ́ gbangba, títí láé, fún ẹnikẹ́ni tó bá wò ó.
 
----
+Zcash fún ọ ní àṣàyàn dípò rẹ̀. O máa ṣe àṣàyàn yẹn lẹ́ẹ̀mejì: **ìgbà kan nígbà tí o bá yan Àdírẹ́sì (address) tí o fẹ́ fi ránṣẹ́ sí, àti ìgbà kejì nígbà tí o bá pinnu ẹni tó máa gba kọ́kọ́rọ́ láti ka ìtàn ìṣe rẹ.**
 
-## Ohun kan ṣoṣo tó yẹ kóo kọ́kọ́ lóye ni pé:
-
-Ní orí ọ̀pọ̀lọpọ̀ àwọn ẹyọ ìdìpọ̀ kò sí yíyàn láti ṣe. Gbogbo ohun tí o bá fi ránṣẹ́ ni ó wà ní gbangba, títí láé fún ẹnikẹ́ni tó ba wo.
-
-Zcash fún ọ ní àyè láti yan. Ààyè yìí ni a ṣe lẹ́ẹ̀mejì: **ìgbà kan tí o bá yàn adirẹsi ti wàá fi ránṣẹ́ sí, àti ìgbà kejì nígbà tóo bá pinnu ẹni tí yóò gba kókó láti ka ìtàn rẹ.**
-
-Àwòrán tó wà nísàlẹ̀ yìí ṣàpèjúwe méjèèjì.
+Àwòrán tó wà ní ìsàlẹ̀ ṣàlàyé àwọn méjèèjì.
 
 ![Zcash key types and what a block explorer can see for each of the four transaction paths](/content-images/who-can-see-your-zcash-payment-04d41ac960.webp)
 
 ---
 
-## Àkójọ: adirẹsi wo ni mo fẹ́?
+## Àṣàyàn kìíní: Àdírẹ́sì wo
 
-Gbogbo ìsanwó Zcash máa ń lọ láàárín àdírésì méjì, àti pé olúkúlùkù lè jẹ́ èyí tí ó ṣe kedere tàbí ti a fi ààbò bo. Èyí fúnni ní ọ̀nà mẹrin, àti wípé gbogbo wọn ló ń tú iye kan tó yàtọ̀ síra jáde.
+Gbogbo Ìṣípò Owó (transaction) Zcash payment máa ń lọ láàárín Àdírẹ́sì méjì, ọ̀kọ̀ọ̀kan wọn sì lè jẹ́ Gbangba (transparent) tàbí Tí a dáàbò bò (shielded). Èyí fún wa ní ọ̀nà mẹ́rin, ọ̀kọ̀ọ̀kan wọn sì máa ń tú iye ìsọfúnni tó yàtọ̀ síta.
 
-Àpẹẹrẹ náà rọrùn ju bí ó ṣe rí lọ: **ohun tí o bá fọwọ́ kan àdírẹ̀sì tó jẹ kedere yóò di ti gbogbo ènìyàn.** Ìsanwó tí kò kúrò nínú àgbá ìpamọ́ ní gbogbo ìgbà kì í fi ohunkóhun hàn yàtọ̀ sí owó ọjà.
+<div className="hidden md:block">
 
-Eyi ṣe pataki julọ nigbati o ba yọ kuro lati paṣipaarọ kan. Ọpọlọpọ awọn paṣiparọ nikan firanṣẹ si adirẹsi ṣiṣi, nitorinaa yiyọkuro jẹ gbangba. Ṣafipamọ owo funrararẹ ni kete ti wọn de, ṣaaju ki o to lo wọn.
+| Láti | Sí | Olùránṣẹ́ | Olùgbà | Iye |
+| --- | --- | --- | --- | --- |
+| Gbangba | Gbangba | Gbangba | Gbangba | Gbangba |
+| Gbangba | Tí a dáàbò bò | Gbangba | Farasin | Gbangba |
+| Tí a dáàbò bò | Gbangba | Farasin | Gbangba | Gbangba |
+| Tí a dáàbò bò | Tí a dáàbò bò | Farasin | Farasin | Farasin |
 
-Fún àlàyé tó jinlẹ̀ síi nípa ohun tí olùwádìí kan kà, wo: [Ohun tí olùwádìí àdúgbò lè rí](/zcash-tech/what-a-block-explorer-can-see).
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Láti Gbangba sí Gbangba**
+
+Olùránṣẹ́: Gbangba
+
+Olùgbà: Gbangba
+
+Iye: Gbangba
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Láti Gbangba sí Tí a dáàbò bò**
+
+Olùránṣẹ́: Gbangba
+
+Olùgbà: Farasin
+
+Iye: Gbangba
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Láti Tí a dáàbò bò sí Gbangba**
+
+Olùránṣẹ́: Farasin
+
+Olùgbà: Gbangba
+
+Iye: Gbangba
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Láti Tí a dáàbò bò sí Tí a dáàbò bò**
+
+Olùránṣẹ́: Farasin
+
+Olùgbà: Farasin
+
+Iye: Farasin
+
+</div>
+
+</div>
+
+Owó Nẹ́tíwọ́ọ̀kì (fee) máa ń jẹ́ gbangba ní gbogbo ọ̀ràn.
+
+Àpẹẹrẹ náà rọrùn ju bí ó ṣe rí lọ: **ohunkóhun tó bá kan Àdírẹ́sì Gbangba máa ń di gbangba.** Ìsanwó (payment) tó bá dúró sínú Púùlù (pool) tí a dáàbò bò ní gbogbo ọ̀nà, kò tú ohunkóhun síta àfi owó nẹ́tíwọ́ọ̀kì.
+
+Èyí ṣe pàtàkì jù lọ nígbà tí o bá ń yọ owó kúrò ní Pẹpẹ Pàṣípààrọ̀ kan. Ọ̀pọ̀ Pẹpẹ Pàṣípààrọ̀ máa ń fi owó ránṣẹ́ sí àwọn Àdírẹ́sì Gbangba nìkan, nítorí náà, ìyọkúrò náà máa ń jẹ́ gbangba. Dáàbò bo owó náà fúnra rẹ ní kété tí ó bá dé, kí o tó ná a.
+
+Fún àlàyé jíjinlẹ̀ sí i nípa ohun tí olùṣàwárí Búlọ́ọ̀kù (block explorer) lè kà gan-an, wo [Ohun tí olùṣàwárí Búlọ́ọ̀kù lè rí](/zcash-tech/what-a-block-explorer-can-see).
 
 ---
 
-## Àṣàyàn kejì: ta ló máa gba kókó kan?
+## Àṣàyàn kejì: Ta ni yóò gba kọ́kọ́rọ́
 
-ìpamọ́ tí o kò lè mú kúrò kìí ṣe ohun tó wúlò. nígbà míì, ó pọn dandan kí o fi nǹkan kan hàn fún akápò tàbí olùṣirò owó tàbí ilé-iṣẹ́ ànáwó. zcash máa ń bójú tó èyí láì béèrè pé kóo sọ agbára náà nù. bí àpẹẹrẹ: ní báyìí a ti rí i nínú ìwé ìròyìn wa pe àwọn èèyàn ò mọ̀ nípa Zcash rárá àti rárá nítorí wọn kì í fẹ́ láti jẹ́ ẹni pàtàkì lójú rẹ.
+Àṣírí (privacy) tí o kò lè ṣí payá láé kò wúlò. Nígbà míì, o nílò láti fi ohun kan hàn sí akọ̀wé ìṣúná, olùṣàyẹ̀wò, tàbí ọ́fíìsì owó orí. Zcash ń bójú tó èyí láì béèrè pé kí o fi agbára ìṣàkóso rẹ sílẹ̀.
 
-**Key ìnáwó.** Ó rí gbogbo nǹkan, ó sì ń gbé owó lọ. Owo yìí ni o wà pẹ̀lú rẹ kò sí ẹni tí a jọ pín in fún ìdí kankan.
+<div className="hidden md:block">
 
-**Key ìwoye kikun (Full Viewing Key).** Ka-nikan. Ó ńfi ìgbòkègbodò tí ó wọlé àti èyí tó jáde hàn, ṣùgbọ́n kò lè ná zatoshi kan ṣoṣo. Èyí ni ohun ti o fi lé olùṣirò tàbí akápọ̀ lọ́wọ́.
+| Kọ́kọ́rọ́ | Ohun tí ó lè ṣe | Ta ni ó máa gbà á |
+| --- | --- | --- |
+| **Spending key** | Ó lè rí ohun gbogbo, ó sì lè gbé owó. Èyí ni owó náà. | Kò sí ẹnikẹ́ni. Ó máa wà lọ́dọ̀ rẹ, a kì í sì í pín in pẹ̀lú ẹnikẹ́ni, láìka ìdí sí. |
+| **Full Viewing Key** | Kíkà nìkan ni. Ó ń fi ìṣe owó tí ń wọlé àti èyí tí ń jáde, àti ìwọ̀ntúnwọ̀nsì hàn, ṣùgbọ́n kò lè ná zatoshi kan ṣoṣo. | Olùṣàyẹ̀wò tàbí akọ̀wé ìṣúná. |
+| **Incoming Viewing Key** | Ó ní ààlà tóóró sí i: ó ń fi àwọn ìsanwó tó ń dé nìkan hàn. | Pẹpẹ Pàṣípààrọ̀ tàbí oníṣòwò tó nílò láti fìdí rẹ̀ múlẹ̀ pé owó ìfipamọ́ ti dé, nígbà tí spending key ṣì wà lórí ẹ̀rọ tí kò so mọ́ Íńtánẹ́ẹ̀tì rárá. |
 
-** Incoming Viewing Key.** Ìkángun síi: ó ńfi ìsanwó tí o ti dé hàn. Àdàkọ tàbí oníṣòwò lè fi èyí ranṣẹ láti jẹ́rìí pé owó-ìṣura rẹ wọlé, nígbàtí kókó ìnájà wà lórí ẹ̀rọ tó kò ní fọwọ́ kan ayélujára rí.
+</div>
 
-Ọ̀nà tó o gbà ṣe é ló máa pinnu bóyá kókó náà jẹ́ èyí tí kò ní láárí tàbí òdìkejì, kì í ṣe kí wọ́n fi ibi tó bá ti fẹ̀ jù lọ hàn ọ́.
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Spending key**
+
+Ó lè rí ohun gbogbo, ó sì lè gbé owó. Èyí ni owó náà.
+
+*Ta ni ó máa gbà á:* Kò sí ẹnikẹ́ni. Ó máa wà lọ́dọ̀ rẹ, a kì í sì í pín in pẹ̀lú ẹnikẹ́ni, láìka ìdí sí.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Full Viewing Key**
+
+Kíkà nìkan ni. Ó ń fi ìṣe owó tí ń wọlé àti èyí tí ń jáde, àti ìwọ̀ntúnwọ̀nsì hàn, ṣùgbọ́n kò lè ná zatoshi kan ṣoṣo.
+
+*Ta ni ó máa gbà á:* Olùṣàyẹ̀wò tàbí akọ̀wé ìṣúná.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Incoming Viewing Key**
+
+Ó ní ààlà tóóró sí i: ó ń fi àwọn ìsanwó tó ń dé nìkan hàn.
+
+*Ta ni ó máa gbà á:* Pẹpẹ Pàṣípààrọ̀ tàbí oníṣòwò tó nílò láti fìdí rẹ̀ múlẹ̀ pé owó ìfipamọ́ ti dé, nígbà tí spending key ṣì wà lórí ẹ̀rọ tí kò so mọ́ Íńtánẹ́ẹ̀tì rárá.
+
+</div>
+
+</div>
+
+Ìtòlẹ́sẹẹsẹ náà ṣe pàtàkì. Fúnni ní kọ́kọ́rọ́ tó ní ààlà tóóró jù lọ tí yóò ṣe iṣẹ́ náà, kì í ṣe èyí tó ní ààyè tó gbòòrò jù lọ tí o bá ní lọ́wọ́.
 
 ---
 
-## Apá tí àwọn tó ṣẹ̀ṣẹ̀ ń kópa nínú eré náà gbàgbé ni.
+## Ohun tí àwọn olùbẹ̀rẹ̀ máa ń gbàgbé
 
-**Kò sí ìlépa láti wo nǹkan.** Kò sí "undo share" button. Ẹnìkan tó bá ti ní í, ó lè ka àdírésì náà títí tí yóò fi wà láàyè. Bí o bá nílò láti gé àyè gbà á kúrò, ìwọ̀n owó rẹ lọ sí adirẹsi tuntun kan.
+**A kò lè fagilé viewing key.** Kò sí bọ́tìnì “fagilé pínpín”. Tí ẹnikẹ́ni bá ti ní in lọ́wọ́, ó lè ka Àdírẹ́sì yẹn ní gbogbo ìgbà tí ó bá wà. Tí o bá nílò láti gé ààyè náà kúrò, o gbé owó rẹ sí Àdírẹ́sì tuntun.
 
-**Àwọn owó tó ń wọlé máa ń hàn gbangba kódà bí a bá ṣe ìsanwó tí kò ní ààbò kankan.** Iye náà wà láìsí ẹni tó mọ̀ ọ́n; kì í sì í ṣe pé àwọn èèyàn ò mọ̀ ọ́n.
+**Owó nẹ́tíwọ́ọ̀kì máa ń jẹ́ gbangba kódà nínú ìsanwó tí a dáàbò bò pátápátá.** Iye náà fara sin; owó nẹ́tíwọ́ọ̀kì kò fara sin.
 
-**Public is permanent.** Ohun yòówù tí ẹ̀ka náà bá fi hàn lónìí, yóò tún ṣe bẹ́ẹ̀ ní ogún ọdún sígbà tá a wà yìí. Ṣíṣe ìpinnu láti pa owó kan mọ́ *lẹ́yìn tóo ti rán an ni kì í ṣe ohun téèyàn lè ṣe.
-
----
-
-## Máa fi ohun tó o kọ́ sílò.
-
-- Lo apamọwọ ti o ni aabo nipasẹ aiyipada, gẹgẹ bi: [ZODL (ì í ì)](https://zodl.com) or [Zingo!](https://www.zingolabs.org/).
-- Ṣọ́ àwọn owó tó bá ti dé láti ibi ìnáwó, kí wọ́n tó ná an.
-- Sanwó sí àwọn àdírésì tí a fi ààbò bo nígbàkigbà tí olùgbágbà bá ti gba ọ̀kan.
-- Ṣaaju ki o to pin bọtini wiwo kan, beere eyi ti awọn bọtini jẹ kekere ọkan pe dahun ibeere ti a npe ni.
+**Ohun tó bá jẹ́ gbangba máa wà títí láé.** Ohunkóhun tí chain bá fi hàn lónìí, yóò tún fi hàn ní ogún ọdún. O kò lè pinnu láti dáàbò bo ìsanwó kan *lẹ́yìn* tí o ti rán an.
 
 ---
 
-## Àwọn Owó-ìṣúnná owó
+## Fi sí ìṣe
 
-- [Ṣàlàyé àwọn kókó ìwòran (Electric Coin Company)](https://electriccoin.co/blog/explaining-viewing-keys/)
-- [Àkọsílẹ̀ àyànfẹ́ àti àwọn kókó ìwòran (Electric Coin Company)](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
-- [ZIP 310: Àwọn kókó ìwòran](https://zips.z.cash/zip-0310)
-- [Bí ẹ̀rọ Zcash ṣe ń ṣiṣẹ́](https://z.cash/technology/)
-
-## Àwọn ojúewé tó ní í ṣe pẹ̀lú rẹ̀
-
-- [Àwọn ohun tí ó ṣe pàtàkì nípa Zcash](/start-here/what-is-zec-and-zcash)
-- [Atọ́nà oníṣe tuntun Zcash](/start-here/new-user-guide)
-- [Ohun tí olùwádìí àdúgbò lè rí](/zcash-tech/what-a-block-explorer-can-see)
-- [Àwọn kókó ìwòran](/zcash-tech/viewing-keys)
-- [Àwọn Àdéhùn Ìṣirò](/using-zcash/transactions)
+- Lo Àpò Owó (wallet) tí ó máa ń dáàbò bo owó láìpẹ̀yà, bíi [ZODL](https://zodl.com) tàbí [Zingo!](https://www.zingolabs.org/).
+- Dáàbò bo owó ní kété tí ó bá dé láti Pẹpẹ Pàṣípààrọ̀, kí o tó ná a.
+- Fi owó ránṣẹ́ sí Àdírẹ́sì tí a dáàbò bò ní gbogbo ìgbà tí olùgbà bá lè lò ó.
+- Kí o tó pín viewing key, béèrè lọ́wọ́ ara rẹ pé: “Kọ́kọ́rọ́ wo tó ní ààlà tóóró jù lọ ló lè dáhùn ìbéèrè tí a béèrè?”
 
 ---
 
-*Bí o bá fẹ́ fi kún tàbí dá àtúnṣe sí ojúewé wiki yìí, jọ̀wọ́ lọ sí abala: [ZecHub GitHub repo (ìkójọ àwọn ìsọfúnni)](https://github.com/ZecHub/zechub) kí o sì fi ohun kan ránṣẹ́.*
+## Àwọn ohun èlò
+
+- [Àlàyé nípa viewing key (Electric Coin Company)](https://electriccoin.co/blog/explaining-viewing-keys/)
+- [Ìṣàfihàn Àṣàyàn (selective disclosure) àti viewing key (Electric Coin Company)](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
+- [ZIP 310: Viewing key](https://zips.z.cash/zip-0310)
+- [Bí ìmọ̀ ẹ̀rọ Zcash ṣe ń ṣiṣẹ́](https://z.cash/technology/)
+
+## Àwọn ojú ìwé tó jọ mọ́ ọn
+
+- [Zcash àwọn ìpìlẹ̀](/start-here/what-is-zec-and-zcash)
+- [Zcash ìtọ́sọ́nà fún àwọn olùlò tuntun](/start-here/new-user-guide)
+- [Ohun tí olùṣàwárí Búlọ́ọ̀kù lè rí](/zcash-tech/what-a-block-explorer-can-see)
+- [Viewing key](/zcash-tech/viewing-keys)
+- [Àwọn Ìṣípò Owó](/using-zcash/transactions)
+
+---
+
+*Tí o bá fẹ́ láti fi àtúnṣe kún ojú ìwé wiki yìí tàbí dábàá àtúnṣe, jọ̀wọ́ lọ sí ibi ìpamọ́ [ZecHub GitHub repo](https://github.com/ZecHub/zechub) kí o sì fi pull request ránṣẹ́.*

@@ -1,128 +1,60 @@
-# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Ricevere donazioni in privato con Zcash
+# Ricevi donazioni in privato con Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Principiante - 5 min
-</span>
+<span>Principiante - 5 min</span>
 
+Accetta donazioni senza rendere pubblico il tuo saldo, i tuoi sostenitori o la tua cronologia. Sulla maggior parte delle blockchain, chiunque veda il tuo indirizzo può leggere tutte e tre queste informazioni. Un indirizzo schermato Zcash le mantiene private. Questa guida è rivolta a creator, collaboratori di progetti open source, community e chiunque raccolga sostegno online.
 
-## In sintesi
+## Perché scegliere donazioni schermate
 
-- Usa un **indirizzo schermato (z)**
-- Non condividere mai pubblicamente un indirizzo trasparente (t)
-- Incoraggia i donatori a inviare da portafogli schermati
-- Evita di collegare la tua identità alle transazioni
+Un indirizzo pubblico per le donazioni espone il tuo saldo, chi ti ha inviato denaro e ogni pagamento che hai mai ricevuto. Questo rende visibili pubblicamente i tuoi sostenitori e invita alla sorveglianza o a prenderli di mira.
 
-<br/>
+Le transazioni schermate Zcash nascondono il mittente, il destinatario e l’importo, così puoi ricevere sostegno senza esporre la tua rete finanziaria.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> A chi è rivolto?
-- Creator che accettano donazioni
-- Contributori open-source
-- Comunità che raccolgono fondi
-- Chiunque desideri un sostegno finanziario privato
+## Cosa ti serve
 
-<br/>
+- Un wallet che supporti gli indirizzi schermati, come Zodl o Zingo!. Consulta [Elenco dei portafogli](/wallets) per saperne di più.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Il problema
+## Come ricevere donazioni
 
-La maggior parte delle criptovalute espone tutto:
-- Il saldo del tuo portafoglio
-- Chi ti ha inviato denaro
-- L'intera cronologia delle tue transazioni
+### Passaggio 1: Crea un indirizzo schermato
 
-Questo crea rischi seri:
-- Perdita della privacy finanziaria
-- Essere presi di mira o sorvegliati
-- Esposizione pubblica dei donatori
+Apri il wallet e crea un indirizzo unificato con un ricevitore schermato. Gli indirizzi unificati iniziano con `u1`. I vecchi indirizzi schermati che iniziano con `zs` funzionano ancora, ma i nuovi wallet usano indirizzi unificati.
 
-<br/>
+### Passaggio 2: Pubblica solo l’indirizzo schermato
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Perché Zcash?
+Inseriscilo sul tuo sito web, sui tuoi profili social e sulla pagina delle donazioni, sia come testo sia come codice QR. Non pubblicare mai un indirizzo trasparente, che inizia con `t1` o `t3`. Gli indirizzi trasparenti mostrano ogni pagamento che ricevi.
 
-Le transazioni schermate di Zcash nascondono:
-- L'indirizzo del mittente
-- L'indirizzo del destinatario
-- L'importo della transazione
+### Passaggio 3: Spiega ai donatori come inviare
 
-Questo ti permette di ricevere fondi **senza esporre il tuo grafo finanziario**.
+Chiedi ai sostenitori di inviare fondi da un wallet schermato. Un donatore che invia da un indirizzo trasparente espone il proprio indirizzo e l’importo, anche se il tuo saldo rimane privato. Se puoi, aggiungi una breve nota alla tua pagina, perché alcuni exchange prelevano ZEC solo verso indirizzi trasparenti.
 
-<br/>
+### Passaggio 4: Invita ad aggiungere facoltativamente un memo
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Cosa ti serve
+I donatori possono allegare un memo cifrato a un pagamento schermato, per esempio un nome o un messaggio. Specifica che è facoltativo e che solo tu puoi leggerlo.
 
-- Un portafoglio di Zcash che supporta gli indirizzi schermati:
-  - Zodl
-  - Zingo!
-  - Altri portafogli supportati
+### Passaggio 5: Tieni separato il tuo indirizzo dalla tua identità
 
-<br/>
+Non pubblicare l’indirizzo accanto a dettagli personali che vuoi mantenere separati. Usa un indirizzo distinto per progetti o community non correlati, così un gruppo di donatori non può essere collegato a un altro.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Guida passo passo
+## Errori comuni da evitare
 
-### Passo 1: crea un indirizzo schermato
-Apri il tuo portafoglio e genera un **indirizzo z**.
-Di solito inizia con: `zs...`
+- **Condividere un indirizzo trasparente.** Tutti i pagamenti in entrata diventano pubblici.
+- **Pubblicare l’indirizzo accanto alla tua identità personale.** Chiunque può collegarti al wallet.
+- **Riutilizzare un solo indirizzo per cause non correlate.** Collega tra loro quei gruppi di sostenitori.
+- **Ignorare i mittenti trasparenti.** La loro parte del pagamento è pubblica, quindi spiega ai donatori come inviare fondi in modo schermato.
 
+## Contenuti correlati
 
-### Passo 2: condividi solo il tuo indirizzo schermato
-
-- Pubblica il tuo indirizzo z su:
-  - Sito web
-  - Social media
-  - Pagine di donazione
-
-**NON condividere un indirizzo trasparente (t).**
-
-### Passo 3: guida i donatori (opzionale ma consigliato)
-
-Incoraggia i donatori a:
-- Usa portafogli che supportano le transazioni schermate
-- Invia dalle pool schermate (non trasparenti)
-
-### Passo 4: mantieni un'igiene di base della privacy
-
-- Evita di riutilizzare lo stesso indirizzo tra identità non correlate
-- Non associare pubblicamente il tuo indirizzo alla tua identità personale se non necessario
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Errori comuni da evitare
-
-- Condividere un indirizzo trasparente (t)  
-- Pubblica il tuo portafoglio insieme alla tua identità personale  
-- Accettare fondi da fonti trasparenti senza schermarli  
-- Riutilizzare lo stesso indirizzo in più contesti  
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Risultato
-
-Puoi:
-- Ricevere donazioni in privato
-- Proteggere i tuoi sostenitori
-- Evitare di esporre la tua attività finanziaria
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Correlati
-
-- [Cosa può vedere un block explorer](/zcash-tech/what-a-block-explorer-can-see)
+- [Cosa può vedere un esploratore di blocchi](/zcash-tech/what-a-block-explorer-can-see)
 - [Portafogli](/wallets)
+- [Accettare donazioni private come organizzazione non profit statunitense](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)
 
-<br/>
+## Progresso
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progresso
+**Passaggio 1 di 8**
 
-**Passo 1 di 6**
+Hai imparato a ricevere fondi in privato.
 
-Hai imparato come ricevere fondi in privato.
+## Prossimo passaggio
 
-<br/>
-
-## Passo successivo
-
-Continua il tuo percorso:
-
-- [Inviare denaro senza collegare l'identità](/zcash-use-cases/send-money-without-linking-identity)
-  
-<br/>
+- [Invia denaro senza collegare l'identità](/zcash-use-cases/send-money-without-linking-identity)

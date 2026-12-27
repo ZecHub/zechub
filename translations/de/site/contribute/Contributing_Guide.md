@@ -129,7 +129,7 @@ Manchmal sind unsere Informationen in der Dokumentation nicht ganz korrekt. Das 
 
 #### ZecHub Wiki - defekter Link behoben
 
-Wenn du feststellst, dass ein Link defekt ist oder etwas Wichtiges falsch geschrieben wurde, gehe bitte zur Fußzeile des Dokuments (die auf die entsprechende GitHub-Seite verlinkt) und schlage die Änderung über einen PR vor.
+Wenn du feststellst, dass ein Link defekt ist oder etwas Wichtiges falsch geschrieben wurde, gehe bitte zur Fußzeile des Dokuments (die auf die entsprechende GitHub-Seite verlinkt) und schlage die Änderung per PR vor.
 
 #### Newsletter - neue Ausgabe
 

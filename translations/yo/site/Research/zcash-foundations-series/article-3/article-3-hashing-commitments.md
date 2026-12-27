@@ -6,10 +6,10 @@
 ### Bó o ṣe lè pa àṣírí rẹ mọ́ láwùjọ láì parọ́ nípa rẹ̀
 
 > **Series:** *Zcash from First Principles* . **Article 3 . Hashing and Commitments** Àwọn Àlàkalẹ̀ àti Ìpínwó
-> A tẹ̀lé [Àpilẹ̀kọ 1 (àwọn pápá tí ó ní òpin) ](article-1-finite-fields.md) àti [Àpilẹ̀kọ 2 (àwọn ìyí elliptic)](article-2-elliptic-curves.md), ṣùgbọ́n èrò inú fúnra rẹ̀ ló máa ń dá ṣe é.
-> ** Ohun tí ẹ ó fi sílẹ̀ pẹ̀lú:** òye tó ṣe kedere nípa àwọn iṣẹ́ hash, ohun tí "fipamọ́" àti "ìdìmú" túmọ̀ sí gan-an, àti bí Zcash ṣe ń kọ àwọn àdéhùn àkọsílẹ̀ tí ó so gbogbo ìsanwó àdáni mọ́lẹ̀.
+> **Àwọn olùgbọ́:** àwọn tuntun. A tẹ̀lé [Àpilẹ̀kọ 1 (àwọn pápá tí ó ní òpin)](../article-1/article-1-finite-fields) àti [Àpilẹ̀kọ 2 (àwọn ìyí elliptic)](../article-2/article-2-elliptic-curves), ṣùgbọ́n èrò inú fúnra rẹ̀ ṣeé lóye.
+> **Ohun tí ìwọ yóò kúrò pẹ̀lú:** òye tó ṣe kedere nípa àwọn iṣẹ́ hash, ohun tí “fífi pamọ́” àti “dídì mọ́lẹ̀” túmọ̀ sí gan-an, àti bí Zcash ṣe ń kọ àwọn commitment Ẹyọ-owó tó so gbogbo Ìsanwó àdáni mọ́lẹ̀.
 
-Ni [Abala 0](article-0-shielded-transaction.md) we described a "magic sealed envelope": something you can pin to a public board that proves an envelope exists while hiding what's inside, and which you can never swap out later. We promised to explain how such a thing is possible. This is that article. We need two ingredients: **hash functions** and **commitments**.
+Nínú [Abala 0](../article-0/article-0-shielded-transaction), a ṣàlàyé “àpò ìwé àdììtú tí a fi èdìdì dì”: ohun kan tí o lè so mọ́ pátákó gbogbogbòò, tó ń fi proof hàn pé àpò ìwé kan wà níbẹ̀, nígbà tó ń fi ohun tó wà nínú rẹ̀ pamọ́, tí o kò sì lè swap rẹ̀ mọ́ lẹ́yìn náà. A ṣèlérí láti ṣàlàyé bí irú nǹkan bẹ́ẹ̀ ṣe ṣeé ṣe. Èyí ni àpilẹ̀kọ náà. A nílò èròjà méjì: **ìṣẹ́ hash** àti **commitments**.
 
 ---
 
@@ -182,6 +182,6 @@ Níwọ̀n ìgbà tí àbájáde méjì péré ti wà, ọ̀rẹ́ rẹ lè ṣe
 
 ### Kí ló tún ń bọ̀?
 
-Àpilẹ̀kọ kẹrin: A ní àràádọ́ta ọ̀kẹ́ àwọn àdéhùn tí ó ń kóra jọ. Àpilẹ̀kọ 4 fi hàn bí Zcash ṣe ń ṣètò wọn sínú igi kan tí ẹ̀rí ìsàlẹ̀ rẹ̀ díẹ̀ dúró fún gbogbo ìtàn, àti bí o ṣe lè fi hàn pé nótì rẹ wà nínú igi náà láìfi èyí tí ó wà hàn. Èyí ni ojúlówó ìrísí "àpótí àkọsílẹ̀" ti Àpínlẹ̀ 0.
+Àpilẹ̀kọ kẹrin . Merkle igi: A ní àràádọ́ta ọ̀kẹ́ commitment tí ń kóra jọ báyìí. Àpilẹ̀kọ 4 fi hàn bí Zcash ṣe ń ṣètò wọn sínú igi kan ṣoṣo, tí àmì ìka ọwọ́ gbòǹgbò kékeré rẹ̀ dúró fún gbogbo ìtàn, àti bí o ṣe lè fi hàn pé Ẹyọ-owó rẹ wà nínú igi náà láìṣí èyí tó jẹ́ payá. Èyí ni ìrísí gidi “pátákó gbogbogbòò” ti Àpilẹ̀kọ 0.
 
 * Apá kan nínú àwọn* Zcash láti Àwọn Ìlànà Àkọ́kọ́ *series fún [ZecHub](https://zechub.org)Àdàkọ CC BY-SA 4.0.*

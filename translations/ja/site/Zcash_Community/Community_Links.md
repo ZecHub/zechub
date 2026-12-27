@@ -65,7 +65,7 @@ ZcashはXで活発なグローバルプレゼンスを持っています。フ�
 - [Zcash Arabia](https://x.com/ZcashArabia) - アラビア語話者のコミュニティ
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - ナイジェリアのコミュニティ
 - [ruZcash](https://x.com/ruZCASH) - ロシア語話者のZcashコミュニティ
-- [Zcash Korea](https://x.com/zcash_korea) - 韓国のコミュニティ
+- [Zcash Korea](https://x.com/zcashkorea) - 韓国のコミュニティ
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - 南アフリカおよび東アフリカ
 - [genzcash](https://x.com/genzcash) - 若者に焦点を当てたZcashコミュニティ
 
@@ -76,5 +76,5 @@ ZcashはXで活発なグローバルプレゼンスを持っています。フ�
 - [Zcash コミュニティウェブサイト](https://www.zcashcommunity.com/)
 - [ZecHub ウィキ](https://zechub.wiki)
 - [Zcash 助成金ハブ](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [Zcash グローバルアンバサダー](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - このウィキにあるプログラム概要（zcashambassadors.comはオフラインです）
+- [Zcash グローバルアンバサダー](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - このウィキにあるプログラム概要
 - [ZEC Bounties](https://bounties.zechub.wiki/)

@@ -6,15 +6,15 @@ Ojú ìwé yìí ṣàlàyé ZIP 218 láti inú ìwé tirẹ̀: ohun tí ó yíp
 
 ## Ẹ̀yà kúkúrú náà
 
-| | Lónìí | Lẹ́yìn ZIP 218 |
+| | Ṣáájú NU7 | Lẹ́yìn ZIP 218 (NU7) |
 |---|---|---|
-| Ààyè àfojúsùn dídín | Awọn aaya 75 | ìṣẹ́jú-àáyá 25 |
-| Àwọn bulọọki fún ọjọ́ kan | 1,152 | 3,456 |
-| Ìrànlọ́wọ́ Àkọsílẹ̀ (àkókò ìdajì ìdajì lọ́wọ́lọ́wọ́) | 1.5625 ZEC | 0.52083333 ZEC |
-| ZEC tuntun fun ọjọ kan | yiyipada | yiyipada |
-| Àárín ìdajì àkókò | Àwọn búlọ́ọ̀kù 1,680,000 | Àwọn búlọ́ọ̀kì 5,040,000 |
-| Àwọn ààlà lórí àwọn ìgbésẹ̀ ààbò fún gbogbo búlọ́ọ̀kì | kò sí (ààlà iwọn 2 MB nìkan) | Lapapọ 330, pẹlu awọn ideri fun adagun-odo kọọkan |
-| Àkójọpọ̀ iṣẹ́ Orchard (àwọn ìṣòwò ìgbésẹ̀ méjì) | nípa 2.9 fún ìṣẹ́jú-àáyá kan | nípa 6.6 fún ìṣẹ́jú-àáyá kan |
+| Àkókò àfojúsùn láàárín àwọn Búlọ́ọ̀kù | 75 ìṣẹ́jú-àáyá | 25 ìṣẹ́jú-àáyá |
+| Iye àwọn Búlọ́ọ̀kù fún ọjọ́ kan | 1,152 | 3,456 |
+| Ìrànlọ́wọ́ Búlọ́ọ̀kù (àkókò halving lọ́wọ́lọ́wọ́) | 1.5625 ZEC | 0.52083333 ZEC |
+| ZEC tuntun fún ọjọ́ kan | kò yípadà | kò yípadà |
+| Àárín àkókò halving | 1,680,000 Búlọ́ọ̀kù | 5,040,000 Búlọ́ọ̀kù |
+| Ààlà lórí àwọn ìgbésẹ̀ Tí a dáàbò bò fún Búlọ́ọ̀kù kọ̀ọ̀kan | kò sí (ààlà ìwọ̀n 2 MB nìkan) | 330 lápapọ̀, pẹ̀lú ààlà fún Púùlù kọ̀ọ̀kan |
+| Iye àwọn Orchard tí a lè ṣe (Ìṣípò Owó tó ní ìgbésẹ̀ 2) | ní àfojúsùn 2.9 fún ìṣẹ́jú-àáyá kan | ní àfojúsùn 6.6 fún ìṣẹ́jú-àáyá kan |
 
 ![ZIP 218 cuts block target spacing from 75 seconds to 25, tripling daily blocks from 1,152 to 3,456, while dividing the per-block subsidy by the same factor of three from 1.5625 to 0.52083333 ZEC, so daily issuance stays at 1,800 ZEC and the halving interval stretches from 1,680,000 to 5,040,000 blocks to hold halving dates fixed](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Zcash_Tech/assets/nu7-block-timing.png)
 
@@ -22,7 +22,7 @@ Ojú ìwé yìí ṣàlàyé ZIP 218 láti inú ìwé tirẹ̀: ohun tí ó yíp
 
 ## Kí nìdí tí o fi ń yí àkókò ìdènà padà
 
-Àfojúsùn pàtàkì ni **àkókò ìdúró díẹ̀**. Lónìí, ìsanwó kan dúró fún ìṣẹ́jú àádọ́rin mẹ́ẹ̀ẹ́dọ́gbọ̀n ní àròpín fún ìjẹ́rìí àkọ́kọ́ rẹ̀, ohunkóhun tí nẹ́tíwọ́ọ̀kì náà bá wúwo sí. Ní ìṣẹ́jú àáyá mẹ́ẹ̀ẹ́dọ́gbọ̀n tí ó dín sí ìṣẹ́jú àáyá mẹ́ẹ̀ẹ́dọ́gbọ̀n ní àròpín. ZIP náà pe àwọn ìsanwó ibi títà ọjà, àwọn ìdókòwò pàṣípààrọ̀ àti àwọn afárá oní-ẹgbẹ́ gẹ́gẹ́ bí àwọn lílò tí ó ní ìtumọ̀ jùlọ.
+Àfojúsùn pàtàkì ni **àkókò ìdúró díẹ̀**. Ṣáájú NU7, ìsanwó kan máa ń dúró fún 75 ìṣẹ́jú àáyá ní àròpín kí ó tó gba ìjẹ́rìí àkọ́kọ́, láìka bí nẹ́tíwọ́ọ̀kì náà ṣe kún tó. Ní 25 ìṣẹ́jú àáyá, èyí dín sí 25 ìṣẹ́jú àáyá ní àròpín. ZIP náà tọ́ka sí àwọn ìsanwó níbi títà ọjà, àwọn ìdókòwò sí Pẹpẹ Pàṣípààrọ̀ àti àwọn afárá blockchain (ìrìnṣẹ́ tó ń gbé dúkìá kọjá láàrin blockchain méjì) gẹ́gẹ́ bí àwọn lílò tí èyí kàn jù lọ.
 
 Àwọn kókó méjì láti inú ZIP náà yẹ kí a fi sọ́kàn:
 
@@ -99,19 +99,19 @@ Lẹ́yìn tí a bá ti mú un ṣiṣẹ́ tán, àkókò ìdènà yóò gba à
 
 Àwọn búlọ́ọ̀kì tó yára kò ní ọ̀fẹ́. Búlọ́ọ̀kì tó ti bàjẹ́ jẹ́ búlọ́ọ̀kì tó wúlò tó máa ń pàdánù ìdíje láti wà nínú ẹ̀wọ̀n náà nítorí pé búlọ́ọ̀kì mìíràn ló kọ́kọ́ dé ọ̀dọ̀ nẹ́tíwọ́ọ̀kì náà. Bí àlàfo tó wà láàárín àwọn búlọ́ọ̀kì náà bá ṣe kúrú tó, bẹ́ẹ̀ náà ni èyí ṣe máa ń ṣẹlẹ̀ nígbà gbogbo, ZIP náà sì máa ń so ìwọ̀n tó ti bàjẹ́ mọ́ ìdàgbàsókè dídínà, àkókò ìfìdí múlẹ̀ àti ewu ìwakùsà.
 
-- **Lónìí:** nípa 0.4%, èyí tí àwọn àkọsílẹ̀ ZIP lè dín iye tí ó wà ní ìsàlẹ̀ kù nítorí pé agbára hash wà nínú àwọn adágún omi.
-- **Ìròyìn ní ìṣẹ́jú-àáyá 25:** nípa 3.26%, tí a gbé kalẹ̀ lórí àwọn ìdádúró ìdàgbàsókè Zcash tí a wọ̀n.
-- **Ìdánwò Devnet:** Àwọn nódù Zebra 99 tí a pín káàkiri ní agbègbè tí wọ́n ń ṣe àwọn búlọ́ọ̀kù 2 MB ní gbogbo àyè ìṣẹ́jú-àáyá 25 wọn ìwọ̀n pípẹ́ 4.86% àti ìwọ̀n fọ́ọ̀kì 0.37%. Ìtúnṣe kan ṣoṣo tí a nílò ni ìṣètò TCP. Nítorí pé devnet yẹn ti di aláìsí ìṣọ̀kan ju mainnet ti òní lọ, ZIP náà kà wọ́n sí àwọn nọ́mbà tí ó sún mọ́ àwọn nọ́mbà tí ó burú jùlọ.
-- **Àmì ìtọ́kasí:** ZIP náà lo ìwọ̀n ìtàn ẹ̀rí iṣẹ́ Ethereum ti 5.4% gẹ́gẹ́ bí ààlà ààbò rẹ̀. Àwọn nọ́mbà devnet méjèèjì wà ní ìsàlẹ̀ rẹ̀.
+- **Ṣáájú NU7:** nípa 0.4%, èyí tí àwọn àkọsílẹ̀ ZIP lè dín iye gidi kù nítorí pé agbára hash wà nínú àwọn Púùlù.
+- **Ní ìṣẹ́jú-àáyá 25 ní ìmọ̀ ẹ̀rọ:** nípa 3.26%, tí a gbé kalẹ̀ lórí àwọn ìdádúró ìtànkálẹ̀ Zcash tí a wọ̀n.
+- **Ìdánwò Devnet:** 99 nódù Zebra tí a pín káàkiri ní agbègbè tí wọ́n ń ṣe àwọn Búlọ́ọ̀kù 2 MB ní gbogbo àyè ìṣẹ́jú-àáyá 25 wọn ìwọ̀n Búlọ́ọ̀kù tó ti pẹ́ 4.86% àti ìwọ̀n fọ́ọ̀kì 0.37%. Ìtúnṣe kan ṣoṣo tí a nílò ni ìṣètò TCP. Nítorí pé devnet yẹn ti di Aláìní Olùṣàkóso Àárín ju mainnet òde òní lọ, ZIP ka àwọn wọ̀nyí sí àwọn nọ́mbà tó sún mọ́ àwọn nọ́mbà tó burú jùlọ.
+- **Àmì ìtọ́kasí:** ZIP lo ìwọ̀n Búlọ́ọ̀kù tó ti pẹ́ nínú ẹ̀rí iṣẹ́ ìtàn Ethereum, 5.4%, gẹ́gẹ́ bí ààlà ààbò rẹ̀. Àwọn nọ́mbà devnet méjèèjì wà ní ìsàlẹ̀ rẹ̀.
 
 Awọn iye owo kekere meji lo wa pelu. Awọn apamọwọ ina gba nipa 200 KB diẹ sii fun ọjọ kan ti awọn akọle bulọọki kekere. Ati nitori pe awọn bulọọki pupọ ni ilọpo mẹta, node kikun ti ko ti wa ni offline ni awọn bulọọki diẹ sii lati ṣe ilana nigbati o ba de, botilẹjẹpe bulọọki kọọkan din owo lati jẹrisi. ZIP naa gba mejeeji.
 
 ## Ipo ati Ago
 
-- **ZIP:** A gbero. Awọn oniwun Dev Ojha ati Evan Forbes; a ṣẹda ni ọjọ 13 Oṣu Kẹta ọdun 2026.
-- **Ìdìbò olùní owó:** ti parí ní ọjọ́ kẹrìnlá oṣù kẹsàn-án ọdún 2026, pẹ̀lú ìtìlẹ́yìn 99.9%. Ìdìbò náà fi hàn pé ó wù ú; kò yí àwọn òfin ìfohùnṣọ̀kan padà fúnra rẹ̀.
-- **Àkókò Ìlànà:** Nínú ìkéde Zcash Community Forum ní ọjọ́ kẹtàdínlógún oṣù kẹsàn-án, àwọn àjọ ìdàgbàsókè gbà láti parí ìtòlẹ́sẹẹsẹ kódì náà ní ọjọ́ ọgbọ̀n oṣù kẹsàn-án, NU7 lórí testnet ní ọjọ́ kẹfà oṣù kẹwàá, àti ìpinnu ìkẹyìn ní ọjọ́ ogún oṣù kẹwàá. Gíga ìṣiṣẹ́ mainnet ti wà ní 3,543,405 báyìí ([ZIP 259](https://zips.z.cash/zip-0259)), ti a pinnu fun nnkan bi 5 Oṣù Kọkànlá 2026.
-- **Imuse:** a tọ́pasẹ̀ rẹ̀ nínú Zebra ([#11440](https://github.com/ZcashFoundation/zebra/issues/11440)) àti ní Zakura ([PR #1066](https://github.com/zakura-core/zakura/pull/1066)).
+- **ZIP ipò:** A gbero. Àwọn oníwun Dev Ojha àti Evan Forbes; a ṣẹ̀dá rẹ̀ ní 13 Oṣù Kẹta 2026.
+- **Ìdìbò àwọn olùní owó:** Ó parí ní 14 Oṣù Kẹsàn-án 2026, pẹ̀lú ìtìlẹ́yìn 99.9%. Ìdìbò náà fi ààyò hàn; kò yí àwọn òfin Ìfohùnṣọ̀kan padà fúnra rẹ̀.
+- **Àkókò Ìlànà:** Nínú ìkéde Zcash Community Forum ní 17 Oṣù Kẹsàn-án, àwọn àjọ ìdàgbàsókè gbà láti parí kóòdù náà ní 30 Oṣù Kẹsàn-án, NU7 lórí testnet ní 6 Oṣù Kẹwàá, àti láti ṣe ìpinnu ìkẹyìn ní 20 Oṣù Kẹwàá. NU7 ti ṣiṣẹ́ lórí mainnet ní gíga 3,543,405 ([ZIP 259](https://zips.z.cash/zip-0259)) ní 6 Oṣù Kọkànlá 2026 (UTC), nítorí náà ìfojúsùn ìṣẹ́jú-àáyá 25 ti bẹ̀rẹ̀ sí í ṣiṣẹ́.
+- **Ìmúṣẹ:** A ń tọ́pasẹ̀ rẹ̀ nínú Zebra ([#11440](https://github.com/ZcashFoundation/zebra/issues/11440)) àti nínú Zakura ([PR #1066](https://github.com/zakura-core/zakura/pull/1066)).
 
 ## Kí ni èyí túmọ̀ sí fún ọ
 

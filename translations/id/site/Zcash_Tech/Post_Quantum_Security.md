@@ -6,11 +6,11 @@
 
 ## Ringkasan Singkat (TL;DR)
 
-- Komputer kuantum adalah risiko di masa depan karena mereka dapat mematahkan beberapa kriptografi kunci publik yang digunakan oleh blockchain saat ini.
-- "Post-quantum" berarti kriptografi yang berjalan pada komputer biasa tetapi dirancang untuk menahan serangan dari komputer kuantum di masa depan.
+- Komputer kuantum merupakan risiko di masa depan karena dapat mematahkan beberapa kriptografi kunci publik yang digunakan oleh blockchain saat ini.
+- "Post-quantum" berarti kriptografi yang berjalan pada komputer biasa, tetapi dirancang untuk menahan serangan dari komputer kuantum di masa depan.
 - Zcash belum sepenuhnya post-quantum saat ini.
-- Zcash terlindungi mengurangi jumlah data transaksi publik yang dapat dipelajari oleh penyerang di masa depan, tetapi penggunaan terlindungi tidak sama dengan ketahanan kuantum penuh.
-- Zcash sedang bersiap melalui penelitian, ZIP, dan proposal peningkatan jaringan seperti ZIP 2005 dan Project Tachyon.
+- Zcash terlindungi mengurangi jumlah data transaksi publik yang dapat dipelajari oleh penyerang di masa depan, tetapi penggunaan fitur terlindungi tidak sama dengan ketahanan kuantum penuh.
+- Zcash sedang bersiap melalui penelitian, ZIP, dan proposal peningkatan jaringan seperti ZIP 2005, Project Tachyon, proposal tanda tangan **Bonsai** untuk pool transparan dalam waktu dekat, dan proyek **Epoch** jangka panjang untuk kriptografi pascakuantum pada pool terlindungi.
 - Migrasi post-quantum yang aman harus melindungi dana, privasi, dompet, exchange, dan aturan konsensus secara bersamaan.
 
 Untuk melihat apa yang diubah oleh Ironwood dan status tanggal dari setiap bagian, lihat [Apakah Zcash Pasca-Quantum?](/zcash-tech/is-zcash-post-quantum).
@@ -126,6 +126,33 @@ Kemampuan pemulihan tidak sama dengan keamanan pasca-kuantum penuh. Hal ini lebi
 
 Bagi pemula, anggaplah ini sebagai rencana pintu keluar darurat. Ini tidak menggantikan seluruh bangunan, tetapi membantu orang-orang meninggalkan ruangan lama dengan aman jika kunci lama menjadi lemah.
 
+Ironwood (NU6.3) menghadirkan catatan yang dapat dipulihkan dengan komputasi kuantum sebagai jembatan. Ini memberi pemegang sebagian besar ZEC terlindungi jalur pemulihan jika asumsi kurva eliptik menjadi tidak aman, sementara desain pascakuantum jangka panjang dikembangkan.
+
+### Bonsai: Tanda Tangan Pasca-Kuantum Jangka NEAR untuk Pool Transparan
+
+Pada awal Desember 2026, Zakura (proyek full node Zcash yang dikembangkan oleh Project Tachyon dan Valar Group) memperkenalkan **Bonsai**, skema tanda tangan pascakuantum yang diusulkan khusus untuk pool transparan milik Zcash.
+
+Bonsai adalah varian aman 160-bit dari keluarga tanda tangan berbasis hash SPHINCS (pengidentifikasi teknis ZPQ-SHA2-160). Varian ini dirancang berdasarkan gagasan dalam standar SLH-DSA milik NIST (FIPS 205), tetapi dengan parameter yang disesuaikan untuk penggunaan blockchain. Properti utama mencakup:
+
+- Ukuran public key: 40 byte
+- Ukuran tanda tangan: 7.812 byte (kira-kira setengah ukuran beberapa set parameter standar yang sebanding)
+- Kinerja penandatanganan yang praktis pada hardware wallet dan perangkat seluler
+- Dua profil: profil reguler yang cocok untuk pengguna sehari-hari dan hardware wallet (mendukung sekitar jutaan tanda tangan per kunci) serta profil volume tinggi untuk exchange, pool penambangan, dan layanan serupa
+
+Zakura menyatakan tujuan untuk merilis Bonsai ke Zcash dalam hitungan minggu. Pada hari pengumuman tersebut, dilaporkan bahwa ada konsensus luas di antara para engineer dan ahli kriptografi di seluruh ekosistem untuk menerapkan skema bergaya SPHINCS seperti Bonsai pada Desember 2026.
+
+**Catatan status penting**: Bonsai saat ini merupakan proposal penelitian. Hingga awal Desember 2026, proposal ini belum memiliki proof keamanan formal, belum menjalani tinjauan eksternal independen, belum memiliki ZIP, dan belum memiliki ketinggian aktivasi. Bahkan setelah diterapkan, pemegang koin transparan perlu memindahkan dana sendiri ke alamat baru yang diamankan dengan Bonsai; peningkatan ini tidak secara otomatis melindungi koin transparan yang sudah ada.
+
+Bonsai membahas risiko pool transparan (tanda tangan kurva eliptik) dalam jangka waktu yang relatif singkat. Ini tidak mencakup transaksi terlindungi.
+
+### Epoch: Kriptografi Pascakuantum Jangka Panjang untuk Zcash Terlindungi
+
+Pada Oktober 2026, Shielded Labs mengumumkan **Epoch**, proyek riset dan rekayasa khusus untuk mengembangkan kriptografi post-quantum siap produksi dengan tingkat jaminan tinggi untuk Zcash.
+
+Epoch bertujuan membuat Zcash tetap aman menghadapi komputasi kuantum, AI yang semakin cakap, peretas canggih, dan pemerintah yang bersikap bermusuhan. Proyek ini menargetkan implementasi kriptografi siap produksi pada akhir 2027 yang memberikan keamanan setidaknya 128 bit untuk kerahasiaan dan soundness, mengandalkan asumsi yang minimal dan dipahami dengan baik, serta mencakup verifikasi formal. Proyek ini dimaksudkan untuk melengkapi upaya lain (termasuk Project Tachyon) dan membuat ketidakpastian jadwal hadirnya komputasi kuantum sebagian besar tidak relevan bagi dana dan privasi pengguna Zcash.
+
+Tim kriptografi Epoch mencakup Ulrich Haböck (Chief Cryptographer), Luke Edwards, dan Suyash Bagad.
+
 ### Proyek Tachyon Menatap Peningkatan Protokol yang Lebih Besar
 
 Proyek Tachyon adalah usulan Zcash yang berfokus pada skalabilitas, sinkronisasi, dan pertumbuhan state. Situs publiknya menyatakan bahwa proposal ini bertujuan untuk memperkecil transaksi, mengurangi pertumbuhan state validator, dan mendapatkan privasi post-quantum penuh sebagai efek sampingnya.
@@ -147,6 +174,8 @@ Zcash pada akhirnya mungkin memerlukan otorisasi pengeluaran yang tidak bergantu
 Ini dapat menggunakan tanda tangan post-quantum, tanda tangan hibrida, atau desain lainnya. Desain hibrida menggunakan pemeriksaan klasik dan post-quantum selama masa transisi, sehingga sistem tidak bergantung pada hanya satu asumsi.
 
 Tantangannya adalah ukuran dan biaya. Signature pasca-kuantum dapat lebih besar daripada signature saat ini, yang memengaruhi ukuran transaksi, bandwidth, biaya, dompet seluler, dan dompet hardware.
+
+Bonsai adalah contoh konkret dalam waktu dekat dari penerapan pendekatan ini pada pool transparan: skema tanda tangan berbasis hash yang dirancang agar praktis digunakan untuk penandatanganan di hardware wallet dan agar ukuran tanda tangannya wajar di blockchain.
 
 ### Format Alamat dan Kunci Baru
 
@@ -181,7 +210,7 @@ Pekerjaan di masa mendatang mungkin perlu meninjau atau mengganti:
 - Asumsi Merkle tree
 - Enkripsi note dan perilaku viewing-key
 
-Beberapa komponen mungkin dapat diterima dengan parameter yang disesuaikan. Komponen lainnya mungkin memerlukan desain baru.
+Beberapa komponen mungkin dapat digunakan dengan parameter yang disesuaikan. Komponen lain mungkin memerlukan desain baru. Proyek seperti Epoch berfokus pada tantangan jangka panjang terkait privasi transaksi terlindungi.
 
 ## Contoh Pemula
 
@@ -242,7 +271,7 @@ Untuk Zcash, bagian tersulit bukan hanya menjaga agar koin dapat dibelanjakan. B
 
 Komputer kuantum pada akhirnya dapat mengancam beberapa kriptografi yang digunakan oleh blockchain. Kriptografi pasca-kuantum adalah jawaban jangka panjang, namun hal tersebut harus diterapkan dengan hati-hati.
 
-Zcash belum sepenuhnya post-quantum saat ini. Namun, Zcash memiliki kekuatan yang bermanfaat: transaksi terlindungi mengurangi paparan publik, jaringan ini memiliki sejarah peningkatan kriptografi, dan penelitian saat ini seperti ZIP 2005 dan Project Tachyon sudah ditujukan untuk risiko quantum di masa depan.
+Zcash belum sepenuhnya post-quantum saat ini. Namun, Zcash memiliki keunggulan yang bermanfaat: transaksi terlindungi mengurangi paparan publik, jaringan ini memiliki sejarah peningkatan kriptografi, dan riset serta proposal saat ini—termasuk pemulihan ZIP 2005 / Ironwood, proposal tanda tangan transparan Bonsai, Project Tachyon, dan proyek Epoch—sudah ditujukan untuk menghadapi risiko kuantum di masa depan.
 
 Bagi pemula, ide utamanya sederhana: privasi saat ini mengurangi paparan data di masa depan, dan peningkatan yang cermat dapat membantu Zcash bergerak menuju keamanan era kuantum yang lebih kuat tanpa mengorbankan kegunaan.
 
@@ -257,9 +286,11 @@ Bagi pemula, ide utamanya sederhana: privasi saat ini mengurangi paparan data di
 
 ## Referensi
 
-- [NIST: Standar enkripsi post-quantum pertama yang difinalisasi](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
-- [Proyek Kriptografi Post-Quantum NIST](https://csrc.nist.gov/projects/post-quantum-cryptography)
-- [ZIP 2005: Orchard Pemulihan Quantum](https://zips.z.cash/zip-2005)
+- [NIST: Standar enkripsi pascakuantum pertama yang difinalisasi](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
+- [Proyek Kriptografi Pascakuantum NIST](https://csrc.nist.gov/projects/post-quantum-cryptography)
+- [ZIP 2005: Orchard Kemampuan Pemulihan Kuantum](https://zips.z.cash/zip-2005)
 - [Proyek Tachyon](https://tachyon.z.cash/)
+- [Bonsai (Zakura proposal)](https://bonsai.zakura.com/)
+- [Epoch: Kriptografi Tahan Masa Depan untuk Zcash (Shielded Labs)](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/)
 - [Zcash Spesifikasi Protokol](https://zips.z.cash/protocol/protocol.pdf)
-- [Halo 2 Buku](https://zcash.github.io/halo2/)
+- [Halo Buku 2](https://zcash.github.io/halo2/)

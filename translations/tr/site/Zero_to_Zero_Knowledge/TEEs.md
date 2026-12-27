@@ -1,126 +1,62 @@
-# Zero to Zero Knowledge: Trusted Execution Environments (TEEs)
+# Zero to Zero Knowledge: Güvenilir Yürütme Ortamları (Trusted Execution Environments, TEEs)
 
-**Seri:** Zero to Zero Knowledge
+**Seri:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Zero to Zero Knowledge yeni bir konuyla geri döndü!  
-Bu hafta **Trusted Execution Environments (TEEs)** kavramını inceliyoruz - gizlilik coin'lerinde ve diğer blockchain uygulamalarında nasıl kullanıldıklarını.
+Güvenilir Yürütme Ortamı (TEE), işlemcinin kodun; sahibinin ve işletim sisteminin de dâhil olduğu makinenin geri kalanının okuyamadığı veriler üzerinde çalışabildiği korumalı bir alanıdır. Bazı blokzincirler gizlilik sağlamak için TEE'leri kullanır. Zcash ise kullanmaz: sıfır bilgi (zero-knowledge) kanıtlarına dayanır. Bu sayfada TEE'lerin nasıl çalıştığı, blokzincirlerin bunları nerelerde kullandığı ve aradaki ödünleşimler açıklanmaktadır.
 
-![Trusted Execution Environments giriş](/content-images/Fquj-h2WcAIgSnL-b80c8614cd.webp)
+## Blokzincirler ve TEE'ler neden bir arada kullanılır?
 
----
+Bu iki teknolojinin güçlü yönleri birbirinin tersidir:
 
-## TEE'ler ve Blockchain'ler: Tamamlayıcı Özellikler
+| | Blokzincir | TEE |
+|---|---|---|
+| Kullanılabilirlik ve durumun kalıcı olması | Evet | Hayır: Bir enklav (enclave) kendi durumunu saklamaz |
+| Tüm durumun herkese açık olarak doğrulanması | Evet | Hayır |
+| Özel ve yoğun hesaplama | Sınırlı | Evet |
 
-Blockchain'lerin ve TEE'lerin birbirini çok iyi tamamlayan güçlü yönleri vardır:
+İkisini birleştiren bir tasarımda, Zincir durumu ve herkese açık kaydı korurken özel hesaplama enklavların içinde yürütülebilir.
 
-- **Blockchain'ler** erişilebilirliği, durumun kalıcılığını garanti eder ve tüm durumun kamuya açık şekilde doğrulanmasına imkân tanır - ancak hesaplama güçleri sınırlıdır.  
-- **TEE'ler** yoğun hesaplama gerektiren görevleri özel şekilde gerçekleştirebilir - ancak yerleşik durum kalıcılığından yoksundur.
+## TEE nasıl çalışır?
 
-Birlikte güçlü, gizliliği koruyan sistemler oluşturabilirler.
+- **Enklav.** Enklavın içindeki kod ve veriler bellekte şifrelenir ve yalnızca işlemcinin içinde şifresi çözülür.
+- **Uzaktan doğrulama.** Enklav, uzaktaki bir tarafa gerçek güvenli donanım olduğunu, beklenen uygulamanın çalıştığını ve kurcalanmadığını kanıtlayabilir. Uzaktan doğrulama, donanımın tuttuğu ve dışarıdan okunamayan özel anahtarlara dayanır.
+- **Veri mühürleme.** Enklavın kalıcı depolama alanı olmadığından, verileri dışarıda saklamadan önce CPU'dan türetilen bir anahtarla şifreler. Verilerin mührünü yalnızca aynı sistem açabilir.
 
----
+## Blokzincirlerdeki örnekler
 
-## Secret Network: TEE Destekli Gizlilik
+**Secret Network**, doğrulayıcıları Intel SGX enklavlarını çalıştıran, Cosmos SDK tabanlı bir Zincirdir. İşlemler enklavların içinde işlenir ve verilerin şifresi yalnızca orada çözülür; böylece akıllı sözleşmeler şifrelenmiş girdiler, çıktılar ve durum üzerinde çalışabilir. Konsensüs Şifreleme tohumu her doğrulayıcının TEE'sinde tutulur ve akıllı sözleşmeler benzersiz Şifreleme anahtarları kullanır.
 
-**Secret Network**, şifrelenmiş girdiler, çıktılar ve durum üzerinde hesaplama yapmak için TEE teknolojisinden (özellikle Intel SGX) yararlanır.
+**Oasis Network**, Sapphire ParaTime aracılığıyla gizli akıllı sözleşmeler sunar. Şifrelenmiş veriler sözleşmeyle birlikte TEE'ye girer, orada şifresi çözülüp işlenir ve TEE'den çıkmadan önce yeniden şifrelenir.
 
-Her doğrulayıcı düğüm Intel SGX çipleri çalıştırır. Konsensüs ve hesaplama katmanları birleştirilmiştir:
+## TEE'ler ve doğrulayıcı anahtarları
 
-- İşlemler güvenli enclave'lerin içinde işlenir.  
-- Veriler yalnızca **TEE içinde** çözülür.
+Proof-of-stake doğrulayıcıları imzalama anahtarlarını gizli tutmalı, çevrimiçi kalmalı ve çelişkili mesajları imzalamaktan kaçınmalıdır; aksi hâlde stake'leri kesilebilir. TEE, bu anahtarları açık metin olarak ifşa etmeden tutup kullanabilir; TEE'lerin proof-of-stake tasarımlarında yer almasının nedenlerinden biri budur.
 
-Bu, gizlilik için **zero-knowledge proofs** kullanan Zcash'ten farklıdır. Zcash'te shielded işlemler yayınlanır ve ağın geri kalanına ek veri açıklanmadan herkese açık şekilde doğrulanır. Zcash Shielded Assets de aynı ilkeyi takip eder.
+## Sınırlamalar ve riskler
 
-![Secret Network TEE diyagramı](/content-images/FqulPjNX0AEfjRp-c7085732a2.webp)
+TEE'ye dayanan gizlilik, çip üreticisine ve donanıma güvenmeye bağlıdır. Bu güven sınanmıştır:
 
-TEE'lerin Secret Network üzerinde nasıl uygulandığına dair ayrıntılı bir açıklama için, @l_woetzel tarafından yazılan bu mükemmel makaleyi okuyun:  
-https://carter-woetzel.medium.com/secret-network-tees-lets-talk-fud-vulnerability-33ca94b6df38
+- **Yan kanal ve fiziksel saldırılar.** Araştırmacılar TEE'lerden defalarca gizli bilgileri çıkarmıştır. Ekim 2025'te *TEE.Fail* saldırısı, işlemci ile DDR5 bellek arasına özel bir cihaz yerleştirildiğinde fiziksel erişimi olan bir saldırganın Intel SGX ve TDX'den, ayrıca AMD SEV-SNP'den anahtarları çıkarabileceğini gösterdi. Çıkarılan uzaktan doğrulama anahtarları, saldırganların kendilerini gerçek güvenli donanım gibi tanıtmalarına olanak sağlayabilir. [The Hacker News haberi](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html)ne bakın.
+- **Üreticilerin tutumu.** Intel ve AMD, fiziksel saldırıların bu ürünlerin koruma kapsamı dışında olduğunu belirtti. Araştırmacılar, bu saldırıların gerçek dünyada kullanıldığına dair herhangi bir kanıta rastlamadıklarını bildirdi.
+- **Bunun anlamı.** TEE'ler en çok uzaktaki saldırganlara karşı etkilidir. Makineye fiziksel erişimi olan bir düğüm işletmecisi, farklı bir tehdit modelidir.
 
----
+## Zcash ile karşılaştırma
 
-## Secret Network Anahtarları ve Durumu Nasıl Güvenceye Alır
+| | TEE tabanlı gizlilik | Zcash korumalı havuzları |
+|---|---|---|
+| Gizliliğin kaynağı | Donanım yalıtımı | Sıfır bilgi kanıtları |
+| Güvenmeniz gerekenler | Çip üreticisi, uzaktan doğrulama ve düğümlerin fiziksel güvenliği | Kriptografi ve protokol uygulaması |
+| Doğrulayıcıların görebildiği veriler | Enklavların içinde şifresi çözülür | Erişilemez: Doğrulayıcılar yalnızca kanıtları kontrol eder |
+| Donanım bozulursa | Veriler açığa çıkabilir | Uygulanamaz |
 
-- Ağın **konsensüs şifreleme tohumu**, her doğrulayıcının TEE'si içinde saklanır.  
-- Sözleşmeler benzersiz ve taklit edilemez şifreleme anahtarları kullanır.  
-- Secret sözleşmeleri Cosmos SDK hesaplama modülü üzerinde çalışır ancak şifrelenmiş girdileri/çıktıları ve durumu destekler.
+Zcash'te korumalı işlemler yayımlanır ve herkese açık olarak kontrol edilir; kanıt, geçerlilik dışında hiçbir şeyi açığa çıkarmaz. Zcash Shielded Assets da aynı modeli izler.
 
----
+## Zcash ve proof-of-stake
 
-## Remote Attestation
+Zcash'in proof-of-stake araştırmaları, [Crosslink](/zcash-tech/crosslink-protocol) adlı, Zcash'in proof-of-work Zincirine proof-of-stake kesinlik katmanı ekleyen hibrit bir protokol önerisiyle sonuçlandı. Tasarım ve güncel durumu için bu sayfaya bakın.
 
-**Remote Attestation**, bir enclave'in gerçek ve güvenli bir donanım ortamında çalıştığını kanıtlama sürecidir.
+## Daha fazla okuma
 
-Uzak bir tarafın şunları doğrulamasına olanak tanır:
-- Doğru uygulamanın çalıştığını  
-- Uygulamanın kurcalanmadığını  
-- Intel SGX enclave'i içinde güvenli şekilde yürütüldüğünü
-
-![Remote Attestation açıklaması](/content-images/FqumRjoWwAAeT-M-6eff73af4d.webp)
-
-Enclave'ler ayrıca dışarıdan erişilemeyen özel imzalama ve attestation anahtarları da içerir.
-
-![Enclave anahtar koruması](/content-images/Fqumv83XoAQq-MO-47c3ab77e0.webp)
-
----
-
-## Data Sealing
-
-Enclave'ler durumsuz olduğu için, verilerin bazen dışarıda, güvenilmeyen bellekte saklanması gerekir.  
-
-**Data Sealing**, enclave içindeki verileri CPU'dan türetilen bir anahtar kullanarak şifreler. Şifrelenmiş blok yalnızca **aynı sistemde** yeniden açılabilir.
-
-![Data Sealing diyagramı](/content-images/FqunBwyWYAA-TR3-933c2b0e6f.webp)
-
----
-
-## Oasis Network
-
-**Oasis Network** de gizli ParaTime'ı (ör. Sapphire ve Cipher) aracılığıyla TEE'leri kullanır.
-
-Şifrelenmiş veriler akıllı sözleşmeyle birlikte TEE'ye girer. Enclave'den çıkmadan önce çözülür, işlenir ve yeniden şifrelenir.
-
-![Oasis Network TEE akışı](/content-images/FqunJRDXwAMt4Ob-0e7969c7a8.webp)
-
----
-
-## Proof-of-Stake Ağlarında TEE'ler
-
-Birçok Proof-of-Stake blockchain'i (Secret ve Oasis dahil) konsensüs çerçevesi olarak **Tendermint** kullanır.
-
-PoS doğrulayıcıları için:
-- Anahtarlar güvenli şekilde yönetilmeli ve asla düz metin olarak açığa çıkmamalıdır.  
-- Doğrulayıcılar çevrimiçi kalmalıdır (kesinti cezaları uygulanır).  
-- Çelişkili mesajları imzalamak slashing ile sonuçlanabilir.
-
-**TEE'ler**, doğrulayıcı anahtarlarını güvenli şekilde üretmek ve kullanmak için idealdir.
-
-![Tendermint ve PoS güvenliği](/content-images/Fqun0HEX0AAooxW-7f6163ae1e.webp)
-
----
-
-## Zcash ve Proof-of-Stake Araştırması
-
-Zcash, Proof-of-Stake'e geçişi aktif olarak araştırıyor.
-
-- Araştırmayı okuyun: https://electriccoin.co/blog/zcash-proof-of-stake-research/  
-- Farklı PoS tasarımlarını ve bunların gizlilik üzerindeki etkilerini açıklayan bu Zcash Foundation Community Call bölümünü izleyin:
-  
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/22a-ROcb3AQ"
-    title="PoS tasarımları"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
----
-
-**ZecHub (@ZecHub) tarafından hazırlanan orijinal konu dizisi**  
-https://x.com/ZecHub/status/1633579659282587651
-
----
-
-*Bu sayfa, ZecHub wiki'si için orijinal Zero to Zero Knowledge konu dizisinden derlenmiştir.*
+- [Crosslink Protokolü](/zcash-tech/crosslink-protocol)
+- [The Hacker News: TEE.Fail yan kanal saldırısı](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): serinin tamamı

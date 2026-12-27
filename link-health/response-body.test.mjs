@@ -18,19 +18,21 @@ const checkExternal = new Function(
     "; return checkExternal;",
 )(1000);
 
-for (const [status, expected] of [
-  [200, { state: "ok", status: 200 }],
-  [404, { state: "broken", status: 404 }],
-  [302, { state: "redirect", status: 302, to: "/destination" }],
+for (const [headStatus, status, expected] of [
+  [405, 200, { state: "ok", status: 200 }],
+  [405, 404, { state: "broken", status: 404 }],
+  [405, 302, { state: "redirect", status: 302, to: "/destination" }],
+  [404, 200, { state: "ok", status: 200 }],
+  [404, 404, { state: "broken", status: 404 }],
 ]) {
-  test(`GET ${status}: keep classification and close unfinished response`, async () => {
+  test(`HEAD ${headStatus}, GET ${status}: classify and close unfinished response`, async () => {
     const methods = [];
     let resolveClosed;
     const closed = new Promise((resolve) => { resolveClosed = resolve; });
     const server = createServer((req, res) => {
       methods.push(req.method);
       if (req.method === "HEAD") {
-        res.writeHead(405);
+        res.writeHead(headStatus);
         res.end();
         return;
       }

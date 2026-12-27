@@ -1,115 +1,169 @@
-# Unified Address (ZIP-316) múlẹ̀
+# Àwọn Àdírẹ́sì Apapọ [Unified Addresses]
 
-*Ìtọ́sọ́nà ẹ̀kọ́ ni èyí, kìí ṣe ìwé ìṣàyẹ̀wò tàbí ìwé ìsanwó àdàkọ-lẹ́ẹ̀kan. Ó ṣàlàyé bí a ṣe ṣètò Unified Address kí o lè lóye ohun tí àwọn ilé ìkàwé tí a ń tọ́jú ń ṣe lábẹ́ ààbò. Fún ohunkóhun tí ó bá ń ṣàkóso owó gidi, fi sí ojú ìwé náà [Ìlànà ZIP-316](https://zips.z.cash/zip-0316) àti àwọn ìṣe tí a so pọ̀ mọ́ wọn ní ìsàlẹ̀ yìí
+> Àdírẹ́sì kan tó ní ọ̀pọ̀ ọ̀nà láti sanwó fún ọ. Àpò Owó rẹ àti ti olùránṣẹ́ máa ń yan èyí tó dára jù lọ láìsí ìsapá.
+
+## Ní ṣókí
+
+- Àdírẹ́sì Apapọ (UA) kan so ọ̀pọ̀ olùgbà pọ̀, bíi ti Tí a dáàbò bò àti ti Gbangba, sínú ọ̀rọ̀ kan ṣoṣo.
+- Àpò Owó olùránṣẹ́ máa ń yan olùgbà tó dáàbò bò jù lọ tí ó lè lò. Ìtòlẹ́sẹẹsẹ náà ni Orchard, lẹ́yìn náà Sapling, lẹ́yìn náà ti Gbangba.
+- UA gbọ́dọ̀ ní ó kéré tán olùgbà Tí a dáàbò bò kan (ZIP 316, àtúnṣe 0).
+- Àwọn UA Mainnet bẹ̀rẹ̀ pẹ̀lú `u1`. Àtúnṣe àkọ́kọ́ ti ZIP lè yí èyí padà, nítorí náà ṣàyẹ̀wò ZIP bí o bá gbẹ́kẹ̀ lé àwọn ìṣáájú yìí.
+
+## Ìdí tí ó fi wà
+
+Ṣáájú àwọn UA, àwọn ènìyàn ní láti yan láàárín àwọn Àdírẹ́sì Gbangba, Sapling àti Orchard, àwọn olùránṣẹ́ sì ní láti mọ Púùlù tí olùgbà ń lò. UA mú kí ìyàn náà parí: o pín Àdírẹ́sì kan ṣoṣo, a sì lè fi àwọn irú olùgbà tuntun kún un lọ́jọ́ iwájú láìsí pé a fúnni ní irú Àdírẹ́sì tuntun.
+
+## Ipò ZIP 316
+
+| Àtúnṣe | Ipò | Ìṣáájú Àdírẹ́sì Mainnet |
+|---|---|---|
+| Àtúnṣe 0 | Ó ń ṣiṣẹ́ | `u1` (HRP `u`) |
+| Àtúnṣe 1 | A ti yọ ọ́ kúrò | Kò sí ní lílò |
+| Àtúnṣe 2 | Àkọ́kọ́ | `zu` fún àwọn Tí a dáàbò bò nìkan, `tu` fún àwọn Àdírẹ́sì tó ní olùgbà Gbangba |
+
+A kò tíì gba Àtúnṣe 2. Nínú àkọ́kọ́ náà, Àdírẹ́sì `zu` kò lè ní àwọn olùgbà Gbangba, èyí sì ń jẹ́ kí àwọn ènìyàn lè mọ̀ nípa ìrísí rẹ̀ bóyá Àdírẹ́sì kan lè tú ìwífún jáde lórí-chain. Ó tún yí àwọn ìṣáájú viewing key padà sí `uvf` àti `uvi`. Títí tí a ó fi gbà á, gbogbo ohun tó wà nísàlẹ̀ ṣàlàyé àtúnṣe 0.
+
+## Kí ni nípa Ironwood?
+
+ZIP 316 kò ṣe àlàyé olùgbà Ironwood ọ̀tọ̀. Gẹ́gẹ́ bí ìtọ́sọ́nà [ZODL sí Ironwood](https://support.zodl.com/article/56-what-is-the-ironwood-shielded-pool) ti sọ, owó rẹ tó ti wà tí a dáàbò bò yóò dúró ní Orchard títí tí o yóò fi gbé e kúrò níbẹ̀, láìsí ìyípadà sí àwọn Àdírẹ́sì rẹ. Wo [Ironwood](/zcash-tech/ironwood).
+
+## Fún àwọn Olùdàgbàsókè Sọ́fítíwè: bí a ṣe ṣètò UA
+*Èyí jẹ́ ìtọ́sọ́nà ẹ̀kọ́, kì í ṣe ohun èlò ìtúmọ̀ kóòdù tàbí ilé-ìkàwé ìsanwó tí a ṣe tán fún dídàkọ àti lílò. Ó ṣàlàyé bí a ṣe ṣètò Àdírẹ́sì Apapọ kí o lè lóye ohun tí àwọn ilé-ìkàwé tí a ń tọ́jú ń ṣe ní abẹ́lẹ̀. Fún ohunkóhun tó ń bójú tó owó gidi, tẹ̀lé ìlànà pàtó [ZIP-316](https://zips.z.cash/zip-0316) àti àwọn ìmúlò òṣìṣẹ́ tí a so mọ́ ọn ní ìsàlẹ̀.*
+
+### Àwòrán gbogbogbò
+
+Àdírẹ́sì Apapọ (UA) jẹ́ ọ̀rọ̀ Àdírẹ́sì kan ṣoṣo tó ní olùgbà kan tàbí jù bẹ́ẹ̀ lọ: **Gbangba**, **Sapling** tàbí **Orchard**. Àpò Owó tó ń sanwó ló ń yan èyí tó dára jù lọ nínú àwọn tí ó lè lò.
+
+Ronú nípa UA gẹ́gẹ́ bí àpò tí a fi èdìdì dì, tó ní ọ̀pọ̀ káàdì tí a kọ orúkọ sí. Káàdì kọ̀ọ̀kan dúró fún ọ̀nà ọ̀tọ̀ láti kàn sí ọ. Láti ṣàyẹ̀wò Àdírẹ́sì kan, ohun èlò kan gbọ́dọ̀:
+
+1. **Ṣí àpò náà:** Tú ọ̀rọ̀ náà kóòdù.
+2. **Yí àwọn ohun inú rẹ̀ padà sí ipò tó tọ́:** Ṣàtúnṣe ìdàrú tí ń dáàbò bò ó (**F4Jumble**).
+3. **Ka káàdì kọ̀ọ̀kan:** Yọ àwọn olùgbà kọ̀ọ̀kan jáde.
+4. **Fipá mú àwọn òfin ìlànà ṣiṣẹ́:** Foju kọ tàbí kọ àwọn ohun tó wà nínú rẹ̀ gẹ́gẹ́ bí àgbègbè typecode wọn ṣe sọ.
 
 ---
 
-## Àwòrán ńlá náà
+### Ìdí tí “kíkàn tú Bech32m kóòdù” kò fi tó
 
-Unified Address (UA) jẹ́ okùn àdírẹ́sì kan ṣoṣo tí ó ní ọ̀pọ̀lọpọ̀ irú olùgbà: **Àfihàn**, **Sapling**, **Orchard**, tàbí àpapọ̀ kan. Àpò ìsanwó náà máa ń yan àkójọ olùgbà tó dára jùlọ tí ó ń ṣètìlẹ́yìn fún láìfọwọ́sí.
+UA ń lo ìṣàfihàn ọ̀rọ̀ Bech32m, ṣùgbọ́n títú Bech32m kóòdù nìkan kò ṣí àwọn olùgbà tó ṣeé lò payá.
 
-Ronú nípa UA gẹ́gẹ́ bí àpòòwé tí a fi èdìdì dì tí ó ní àwọn káàdì tí a fi èdìdì dì. Káàdì kọ̀ọ̀kan dúró fún ọ̀nà ọ̀tọ̀ọ̀tọ̀ láti kàn sí ọ. Láti ṣàyẹ̀wò àdírẹ́sì kan, ìbéèrè gbọ́dọ̀:
+ZIP-316 mọ̀ọ́mọ̀ da ẹrù payload rú nípa lílo **F4Jumble** kí ó tó ṣe ìṣàfihàn. ZIP sọ àwọn góńgó méjì fún F4Jumble: àtakò tó sún mọ́ ìkọlù second-preimage àti àìṣeéyípadà láìrí. Ní ìṣe, èyí mú kí ó ṣòro láti yí apá kan Àdírẹ́sì padà nígbà tí ìṣáájú àti ìparí rẹ̀ ṣì dà bí ohun tó bófin mu.
 
-1. **Ṣí àpò ìwé náà:** Ṣí ìkọ̀wé náà padà.
-2. **Ṣí àwọn ohun tó wà nínú rẹ̀ pa dànù:** Ṣe àtúnṣe ìdènà ààbò náà (**F4Jumble**).
-3. **Ka káàdì kọ̀ọ̀kan:** Yọ àwọn olùgbà kọ̀ọ̀kan.
-4. **Fi àwọn òfin ìlànà múlẹ̀:** Fojú fo tàbí kọ àwọn ìtẹ̀síwájú gẹ́gẹ́ bí ìwọ̀n ìrísí wọn.
+> **Òfin pàtàkì:** Ààbò lọ́wọ́ ìyípadà tí a kò rí máa ń ṣiṣẹ́ kìkì tí ohun èlò rẹ bá ṣe gbogbo ìlànà títú-kóòdù àti ìmúdájú. Títú-kóòdù apá kan máa ń mú ààbò kúrò, ó sì ń fi gbogbo ewu sílẹ̀.
 
 ---
 
-## Kí nìdí tí "kan ṣe àtúnṣe Bech32m" kò fi tó
+### Ìlànà títú-kóòdù, ìgbésẹ̀ lẹ́yìn ìgbésẹ̀
 
-UA kan lo koodu Bech32m, ṣugbọn koodu Bech32m nikan ko ṣafihan awọn olugba ti o wulo.
+### Ìgbésẹ̀ 1: Tú Bech32m kóòdù, kí o sì ṣàyẹ̀wò nẹ́tíwọ́ọ̀kì
+- **Apá tí ènìyàn lè kà (HRP):** `u` ń fi Mainnet hàn; `utest` ń fi testnet hàn. *(Àwọn UA Mainnet bẹ̀rẹ̀ pẹ̀lú `u1`, níbi tí `1` ti jẹ́ àmì ìyàsọ́tọ̀ Bech32. Èyí ni àtúnṣe 0 ti ZIP; àtúnṣe àkọ́kọ́ 2 ń lo àwọn ìṣáájú mìíràn.)*
+- **Ààlà gígùn:** Bech32m bóṣewa ń fi ààlà ọ̀rọ̀ 90 sílẹ̀. Àwọn UA sábà máa ń kọjá ààlà yìí, nítorí náà a gbọ́dọ̀ pa àyẹ̀wò gígùn bóṣewa inú decoder.
+- Yí àwọn ọ̀rọ̀ Bech32m 5-bit padà sí àwọn bááìtì 8-bit bóṣewa.
 
-ZIP-316 mọ̀ọ́mọ̀ máa ń fi **F4Jumble** ṣe àkójọpọ̀ àwọn ohun tí a ń san án padà kí ó tó di pé a fi koodu sí i. F4Jumble máa ń rí i dájú pé yíyípadà ohun kikọ kan ṣoṣo nínú àdírẹ́sì náà yóò yí àbájáde tí a ti yí padà pátápátá. Èyí yóò dènà kíkọlù àìlèṣe àdírẹ́sì níbi tí olùkọlù bá ń yí àwọn baiti padà láàárín àdírẹ́sì kan nígbà tí ó ń fi ìṣáájú àti àfikún sílẹ̀ tí ó ń wò bí ẹni pé ó wúlò.
+### Ìgbésẹ̀ 2: Ṣí F4Jumble padà
+F4Jumble jẹ́ nẹ́tíwọ́ọ̀kì Feistel oní-yípo 4 tí a kọ́ sórí BLAKE2b:
+- **Gígùn apá òsì:** `min(64, floor(length / 2))` bááìtì. Ààlà bááìtì 64 bá ìwọ̀n àbájáde tó pọ̀ jù lọ ti BLAKE2b mu. Apá ọ̀tún ní gbogbo payload tó kù.
+- **Àwọn iṣẹ́ hash:** Ó ń yí G àti H padà, ó sì ń lo àwọn àmì personalization tí a ti ṣètò tẹ́lẹ̀ (`UA_F4Jumble_G` àti `UA_F4Jumble_H`).
+- **Ìtòlẹ́sẹẹsẹ yípo:** Ìṣàfihàn síwájú ń ṣiṣẹ́ G(0) → H(0) → G(1) → H(1). Yíyí rẹ̀ padà (láti tú ìdàrú kúrò) ń ṣiṣẹ́ H(1) → G(1) → H(0) → G(0).
+- **Àyẹ̀wò ààlà:** Kọ àwọn ìṣàwọlé tí kò bá ààlà ìwọ̀n payload ZIP-316 mu.
 
-> **Òfin pàtàkì:** Ààbò ìyípadà nìkan ni ó máa ń ṣiṣẹ́ bí ohun èlò rẹ bá ṣe gbogbo ìyípadà àti ìfọwọ́sowọ́pọ̀. Ìyípadà díẹ̀ máa ń mú ààbò kúrò nígbà tí ó bá ń pa gbogbo ewu mọ́.
+### Ìgbésẹ̀ 3: Yọ padding kúrò, kí o sì ṣàyẹ̀wò HRP
+Kí ó tó da ìdàrú sí i, encoder máa ń fi bááìtì 16 kún un tí ó ní HRP nínú, tí a sì fi òdo kún títí yóò fi pé.
+- Yọ bááìtì 16 tó wà ní ìparí kúrò lẹ́yìn tí o bá ti tú ìdàrú náà.
+- Jẹ́rìí sí i pé HRP tí a fi sínú rẹ̀ bá nẹ́tíwọ́ọ̀kì tí a retí mu (`u` tàbí `utest`). Èyí ń dènà kí a má ṣe gba àwọn Àdírẹ́sì testnet lórí Mainnet láìmọ̀.
 
----
+### Ìgbésẹ̀ 4: Yọ àwọn olùgbà jáde
+Payload tó ṣẹ́ kù ní àwọn ohun àkọsílẹ̀ `(typecode, length, content)`, níbi tí a ti fi typecode àti gígùn pamọ́ gẹ́gẹ́ bí nọ́ńbà compact-size (bááìtì kan fún àwọn iye kékeré). Àwọn typecode olùgbà tí a mọ̀:
 
-## Opo ọna kika, ni igbese nipa igbese
-
-### Igbesẹ 1: Ṣe iyipada Bech32m ki o ṣayẹwo nẹtiwọọki naa
-- **Apá tí ènìyàn lè kà (HRP):** `u` ṣe idanimọ mainnet; `utest` *(Awọn UA Mainnet bẹrẹ pẹlu `u1`, níbi tí `1` ni ìpínyà Bech32.)*
-- **Ààlà gígùn:** Ààlà Bech32m boṣewa ń fi ààlà 90-wẹ́ẹ̀lì múlẹ̀. Àwọn UA sábà máa ń kọjá ààlà yìí, nítorí náà, a gbọ́dọ̀ pa àwọn àyẹ̀wò gígùn boṣewa mọ́ nínú decoder náà.
-- Ṣe àyípadà àwọn ọ̀rọ̀ Bech32m 5-bit padà sí àwọn baiti 8-bit boṣewa.
-
-### Igbesẹ 2: Yipada F4Jumble
-F4Jumble jẹ́ nẹ́tíwọ́ọ̀kì Feistel onígun mẹ́rin tí a kọ́ sórí BLAKE2b:
-- **Gígùn ààbọ̀ apá òsì:** `min(64, floor(length / 2))` Àwọn baiti. Orí 64 baiti bá iwọn ìjáde tó pọ̀ jùlọ ti BLAKE2b mu. Ìdajì ọ̀tún ní ẹrù tó kù nínú.
-- **Awọn iṣẹ Hash:** Yipada G ati H nipa lilo awọn aami iyasọtọ ti o wa titi (`UA_F4Jumble_G` àti `UA_F4Jumble_H`).
-- **Ìṣètò yíká:** Ìṣàfihàn síwájú ń ṣiṣẹ́ G(0) → H(0) → G(1) → H(1). Ìyípadà (ìṣàtúnṣe) ń ṣiṣẹ́ H(1) → G(1) → H(0) → G(0).
-- **Ṣayẹ̀wò ààyè:** Kọ́ àwọn ìtẹ̀jáde tí ó wà níta ààlà ìwọ̀n ẹrù ZIP-316.
-
-### Igbesẹ 3: Yọ ideri kuro ki o si jẹrisi HRP
-Kí ó tó bẹ̀rẹ̀ sí í lo ìkọ̀wé náà, ó fi àwọn báàtì 16 tí ó ní HRP kún un, tí a fi àwọn òdo kún un.
-- Yọ awọn baiti 16 ikẹhin kuro lẹhin ti o ba ti yọ awọn nkan kuro.
-- Rí i dájú pé HRP tí a fi sínú rẹ̀ bá nẹ́tíwọ́ọ̀kì tí a retí mu (`u` or `utest`Èyí kò ní jẹ́ kí a gba àdírẹ́sì testnet láìròtẹ́lẹ̀ lórí mainnet.
-
-### Igbese 4: Yọ awọn olugba kuro
-Ẹrù iṣẹ́ tó kù ní `(typecode, length, content)` àwọn ìtẹ̀wọlé, níbi tí a ti tọ́jú irú koodu àti gígùn gẹ́gẹ́ bí àwọn nọ́ńbà oníwọ̀n kékeré (byte kan fún àwọn ìwọ̀n kékeré). Àwọn irú koodu olugba tí a mọ̀:
-
-| Kóòdù irú | Irú olùgbà       | Gígùn akoonu |
+| Typecode | Irú olùgbà          | Gígùn àkóónú |
 | :------- | :------------------ | :------------- |
-| `0x00`   | Àwòrán tí ó hàn gbangba (P2PKH) | 20 baiti       |
-| `0x01`   | Àṣírí (P2SH)  | 20 baiti       |
-| `0x02`   | Sapling             | 43 baiti       |
-| `0x03`   | Orchard             | 43 baiti       |
+| `0x00`   | Gbangba (P2PKH) | bááìtì 20       |
+| `0x01`   | Gbangba (P2SH)  | bááìtì 20       |
+| `0x02`   | Sapling             | bááìtì 43       |
+| `0x03`   | Orchard             | bááìtì 43       |
 
-Yàtọ̀ sí ìwọ̀nyí, ZIP-316 ní àwọn ìpele méjì míràn fún ìbáramu síwájú:
+Yàtọ̀ sí àwọn wọ̀nyí, ZIP-316 ya àgbègbè méjì mìíràn sọ́tọ̀ fún ìbámu pẹ̀lú ọjọ́ iwájú:
 
-- **`0xC0`–`0xDF` (ìwé-ìròyìn tí kò gbọ́dọ̀ yé):** àwọn oníbàárà gbọ́dọ̀ fojú fo àwọn ohun èlò ìròyìn tí wọn kò mọ̀ ní agbègbè yìí.
-- **`0xE0` àti `0xE1` (a yàn láti mọ iye metadata tí ó yẹ kí ó yéni):** ìforúkọsílẹ̀ ZIP-316 lọ́wọ́lọ́wọ́ yàn ìwọ̀nyí láti kojú gíga àti àkókò tí ó yẹ kí ó parí. Àwọn oníbàárà gbọ́dọ̀ lóye àwọn nǹkan wọ̀nyí tàbí kí wọ́n kọ̀ àdírẹ́sì náà sílẹ̀.
-- **`0xE2`–`0xFC` (ìmọ̀ tí a kò yàn fún àwọn ìwádìí tí ó yẹ kí a lóye):** àwọn oníbàárà gbọ́dọ̀ kọ àdírẹ́sì náà sílẹ̀ tí wọ́n bá rí ohun tí a kò mọ̀ ní agbègbè yìí.
+- **`0xC0`–`0xDF` (metadata tí kì í ṣe MUST-understand):** àwọn olùlò gbọ́dọ̀ foju kọ àwọn ohun metadata tí wọn kò mọ̀ nínú àgbègbè yìí.
+- **`0xE0` àti `0xE1` (metadata ìparí tí a yàn fún MUST-understand):** ìforúkọsílẹ̀ ZIP-316 lọ́wọ́lọ́wọ́ yàn àwọn wọ̀nyí fún gíga àti àkókò ìparí Àdírẹ́sì. Àwọn olùlò gbọ́dọ̀ lóye àwọn ohun wọ̀nyí tàbí kí wọ́n kọ Àdírẹ́sì náà.
+- **`0xE2`–`0xFC` (metadata MUST-understand tí a kò tíì yàn):** àwọn olùlò gbọ́dọ̀ kọ Àdírẹ́sì náà bí wọ́n bá pàdé ohun kan nínú àgbègbè yìí tí wọn kò mọ̀.
 
-Fún àwọn irú olùgbà tí a mọ̀, rí i dájú pé gígùn tí a fi àmì sí bá gígùn àkóónú tí irú náà sọ mu. Fún àwọn ohun èlò metadata, lo gígùn ìwọ̀n kékeré wọn láti mọ gígùn àkóónú náà. Kọ̀ àwọn ìtẹ̀jáde tí a gé tàbí èyíkéyìí àwọn baiti tí ó tẹ̀lé e.
+Fún àwọn irú olùgbà tí a mọ̀, jẹ́rìí sí i pé gígùn tí a fi kóòdù bá gígùn àkóónú tí a pàtó fún irú náà mu. Fún àwọn ohun metadata, lo gígùn compact-size tí a fi kóòdù sí láti mọ gígùn àkóónú náà. Kọ àwọn ohun àkọsílẹ̀ tí a gé kúrú tàbí bááìtì àfikún èyíkéyìí tó bá tẹ̀lé e.
 
-**Àṣẹ olugba tí a fẹ́ràn jùlọ.** Nígbà tí àdírẹ́sì kan bá ti ṣàyẹ̀wò dáadáa, àpò owó tàbí irinṣẹ́ ìsanwó yẹ kí ó yan olugba tí ó dára jùlọ ní ìtòlẹ́sẹẹsẹ yìí: Orchard, lẹ́yìn náà Sapling, lẹ́yìn náà ó ṣe kedere.
-
----
-
-## Àwọn òfin ìkọ̀sílẹ̀ ZIP-316 tó pọndandan
-
-**Ṣíṣe àtúnṣe àtúnṣe láìsí àṣeyọrí kò mú kí àdírẹ́sì kan wúlò.** Àwọn àpò Zcash tí ìjọba ń lò kò gbọ́dọ̀ kọ àdírẹ́sì tí ó rú àwọn òfin wọ̀nyí rárá. Àwọn irinṣẹ́ wẹ́ẹ̀bù gbọ́dọ̀ kọ̀ wọ́n sílẹ̀ láti dènà ìkùnà ìsanwó:
-
-- **Àwọn olugba tí kò ní ààbò:** Àdírẹ́sì náà **gbọ́dọ̀** ní ó kéré tán Sapling tàbí Orchard kan. UA tí ó ní àwọn olugba tí ó hàn gbangba nìkan kò wúlò lábẹ́ ZIP-316.
-- **Àwọn àmì ìrísí méjì:** Irú olùgbà kọ̀ọ̀kan lè fara hàn ní ẹ̀ẹ̀kan náà.
-- **Àwọn àmì ìrísí tí a kò ṣe àtòjọ:** Àwọn olùgbà gbọ́dọ̀ farahàn ní ìtòlẹ́sẹẹsẹ àmì ìrísí tí ó ga sókè gan-an.
-- **Àwọn olugba tí ó ń tako ara wọn:** UA kan lè ní P2PKH tàbí P2SH, ṣùgbọ́n **kì í ṣe méjèèjì**.
-- **Àwọn ìtẹ̀síwájú tàbí ìbòjú tí kò báradé:** Àwọn ìṣáájú nẹ́tíwọ́ọ̀kì tí kò báradé, àwọn ẹrù ìsanwó tí a gé kúrú, tàbí àìbáramu gígùn gbọ́dọ̀ fa ìkọ̀sílẹ̀ lẹ́sẹ̀kẹsẹ̀.
-- **Àwọn àmì ìkọ̀wé tí a kò mọ̀:** Àwọn oníbàárà gbọ́dọ̀ fojú fo àwọn ohun tí a kò mọ̀ àyàfi àwọn ohun tí ó wà nínú ìpele metadata tí a gbọ́dọ̀ lóye (`0xE0`–`0xFC`), èyí tí wọ́n gbọ́dọ̀ kọ̀ nígbà tí wọn kò bá dá wọn mọ̀. Nínú ìforúkọsílẹ̀ lọ́wọ́lọ́wọ́, `0xE0` àti `0xE1` ni a yàn fun awọn iru ipari, lakoko ti o `0xE2`–`0xFC` a kò yàn wọ́n fún ara wọn. Fúnra ẹni, kọ àdírẹ́sì èyíkéyìí tí ó bá rú òfin ìjẹ́wọ́ tí a gbé kalẹ̀ lókè yìí sílẹ̀, títí kan ohun tí a béèrè fún olùgbà Sapling tàbí Orchard.
+**Ìtòlẹ́sẹẹsẹ olùgbà tí a fẹ́ràn.** Tí Àdírẹ́sì kan bá tú kóòdù rẹ̀ ní àṣeyọrí, Àpò Owó tàbí ohun èlò ìsanwó gbọ́dọ̀ yan olùgbà tó dára jù lọ ní ìtòlẹ́sẹẹsẹ yìí: Orchard, lẹ́yìn náà Sapling, lẹ́yìn náà ti Gbangba.
 
 ---
 
-## Awọn iṣe ti o dara julọ fun awọn oluṣe idagbasoke
+### Àwọn òfin dandan fún kíkọ ZIP-316
 
-- **Fi àwọn olugba tí a ti ṣàtúnṣe wéra, kìí ṣe àwọn okùn tí a kò fi bẹ́ẹ̀ ṣe.** Ṣíṣàtúnṣe àdírẹ́sì ṣáájú kí o tó ṣàyẹ̀wò ìbáradọ́gba.
-- **Lo awọn ile-ikawe ti a tọju fun ohunkohun ti o ba n ṣakoso owo.** Ko awọn apoti Rust ti oṣiṣẹ jọ (bii `zcash_address`) sí WebAssembly dípò gbígbé àwọn dekoder JavaScript àṣà.
-- **Ṣọ́ra pẹ̀lú àwọn àtúnsọ tí a fi ọwọ́ kọ.** Tí o bá kọ ọ̀kan láti kọ́, kà á sí iṣẹ́ ìwádìí kan kí o sì dán an wò pẹ̀lú àwọn ìwádìí tí ó wà ní ìsàlẹ̀ kí o tó gbẹ́kẹ̀lé ohunkóhun.
+**Títú-kóòdù ní àṣeyọrí kò túmọ̀ sí pé Àdírẹ́sì kan bófin mu.** Àwọn Àpò Owó Zcash òṣìṣẹ́ máa ń kọ àwọn Àdírẹ́sì tó rú àwọn òfin wọ̀nyí pátápátá. Àwọn ohun èlò wẹ́ẹ̀bù náà gbọ́dọ̀ kọ wọ́n láti dènà ìkùnà ìsanwó:
 
----
-
-## Àwọn ìlànà ìṣàpẹẹrẹ àti àwọn ìmúṣẹ ìtọ́kasí
-
-- **[ZIP-316: Àwọn Àdírẹ́sì Ìṣọ̀kan àti Àwọn Kọ́kọ́rọ́ Wíwo](https://zips.z.cash/zip-0316)**
-- **[àpótí àdírẹ́sì zcash (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/zcash_address)**
-- **[àpótí f4jumble (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/f4jumble)**
-- **Awọn aṣoju idanwo osise:**
-  - [Àwọn ẹ̀rọ ìdánwò F4Jumble](https://github.com/zcash/librustzcash/blob/main/components/f4jumble/src/test_vectors.rs)
-  - [Àwọn ẹ̀rọ ìdánwò Unified Address](https://github.com/zcash/librustzcash/blob/main/components/zcash_address/src/kind/unified/address/test_vectors.rs)
+- **Àìsí àwọn olùgbà Tí a dáàbò bò:** Àdírẹ́sì náà **gbọdọ̀** ní ó kéré tán olùgbà Sapling tàbí Orchard kan. UA tó ní àwọn olùgbà Gbangba nìkan kò bófin mu lábẹ́ ZIP-316.
+- **Typecode àdáwòkọ:** Irú olùgbà kọ̀ọ̀kan kò gbọ́dọ̀ farahàn ju ẹ̀ẹ̀kan lọ.
+- **Typecode tí kò tẹ̀lé ìtòlẹ́sẹẹsẹ:** Àwọn olùgbà gbọ́dọ̀ farahàn ní ìtòlẹ́sẹẹsẹ typecode tó ń gòkè lọ ní gbogbo ìgbà.
+- **Àwọn olùgbà Gbangba tó ń tako ara wọn:** UA lè ní P2PKH tàbí P2SH, ṣùgbọ́n **kò gbọdọ̀ ní àwọn méjèèjì pọ̀**.
+- **Àwọn ohun àkọsílẹ̀ tàbí padding tí kò tọ́:** Àwọn ìṣáájú nẹ́tíwọ́ọ̀kì tí kò bá ara wọn mu, àwọn payload tí a gé kúrú, tàbí àwọn gígùn tí kò bá ara wọn mu gbọ́dọ̀ fa kíkọ lẹ́sẹ̀kẹsẹ̀.
+- **Typecode tí a kò mọ̀:** Àwọn olùlò gbọ́dọ̀ foju kọ àwọn ohun tí a kò mọ̀, àyàfi àwọn ohun tó wà nínú àgbègbè metadata MUST-understand (`0xE0`–`0xFC`), èyí tí wọ́n gbọ́dọ̀ kọ bí wọn kò bá mọ̀ ọ́n. Nínú ìforúkọsílẹ̀ lọ́wọ́lọ́wọ́, a ti yàn `0xE0` àti `0xE1` gẹ́gẹ́ bí irú ìparí, nígbà tí `0xE2`–`0xFC` kò tíì yàn. Láìka èyí sí, kọ Àdírẹ́sì èyíkéyìí tó bá kùnà láti tẹ̀lé àwọn òfin dandan fún bófin mu lókè, títí kan ohun tí ó béèrè fún olùgbà Sapling tàbí Orchard.
 
 ---
 
-## Ìwé Àlàyé
+### Àwọn ìṣe tó dára jù lọ fún àwọn Olùdàgbàsókè Sọ́fítíwè
 
-| Àkókò ìgba | Ìtumọ̀ |
+- **Fi àwọn olùgbà tí a tú jáde wé ara wọn, kì í ṣe àwọn ọ̀rọ̀ àìtúmọ̀ tí kò tíì yí padà.** Tú àwọn Àdírẹ́sì kóòdù kọ́kọ́ kí o tó ṣàyẹ̀wò bóyá wọ́n dọ́gba.
+- **Lo àwọn ilé-ìkàwé tí a ń tọ́jú fún ohunkóhun tó ń bójú tó owó.** Kó àwọn crate Rust òṣìṣẹ́ (bíi `zcash_address`) jọ sí WebAssembly dípò kí o ṣe ìmúlò decoder JavaScript tí a ṣe fúnra rẹ.
+- **Ṣọ́ra pẹ̀lú àwọn parser tí a fi ọwọ́ kọ.** Bí o bá kọ ọ̀kan láti kọ́ ẹ̀kọ́, kà á sí iṣẹ́ ìkẹ́kọ̀ọ́, kí o sì dán an wò pẹ̀lú àwọn àpẹẹrẹ òṣìṣẹ́ tó wà ní ìsàlẹ̀ kí o tó gbẹ́kẹ̀ lé e fún ohunkóhun.
+
+---
+
+### Àwọn ìlànà pàtó òṣìṣẹ́ àti àwọn ìmúlò ìtọ́kasí
+
+- **[ZIP-316: Àwọn Àdírẹ́sì Apapọ àti Viewing Keys](https://zips.z.cash/zip-0316)**
+- **[zcash_address crate (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/zcash_address)**
+- **[f4jumble crate (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/f4jumble)**
+- **Àwọn àpẹẹrẹ ìdánwò òṣìṣẹ́:**
+  - [Àwọn àpẹẹrẹ ìdánwò F4Jumble](https://github.com/zcash/librustzcash/blob/main/components/f4jumble/src/test_vectors.rs)
+  - [Àwọn àpẹẹrẹ ìdánwò Àdírẹ́sì Apapọ](https://github.com/zcash/librustzcash/blob/main/components/zcash_address/src/kind/unified/address/test_vectors.rs)
+
+---
+
+## Àwọn ìbéèrè tí a sábà máa ń béèrè
+
+<FaqItem q="Ṣé mo nílò Àdírẹ́sì tuntun lẹ́yìn Ironwood?">
+
+Rárá. ZODL sọ pé àwọn Àdírẹ́sì tó ti wà kò ní yí padà.
+
+</FaqItem>
+
+<FaqItem q="Ṣé UA lè ní olùgbà Gbangba nìkan?">
+
+Kì í ṣe lábẹ́ àtúnṣe 0. Ó gbọ́dọ̀ ní ó kéré tán olùgbà Sapling tàbí Orchard kan, UA tó ní àwọn olùgbà Gbangba nìkan kò sì bófin mu.
+
+</FaqItem>
+
+<FaqItem q="Ṣé Àdírẹ́sì u1 mi yóò dá iṣẹ́ dúró bí a bá gba àtúnṣe 2?">
+
+ZIP kò sọ bẹ́ẹ̀. Àtúnṣe 2 jẹ́ àkọ́kọ́, nítorí náà kò tíì sí ohun tó yí padà. Tẹ̀lé ZIP àti àwọn àkọsílẹ̀ ìtújáde ti Àpò Owó rẹ.
+
+</FaqItem>
+
+<FaqItem q="Ṣé mo lè tú UA kóòdù pẹ̀lú decoder Bech32m lásán?">
+
+Rárá. A da payload rú pẹ̀lú F4Jumble kí a tó ṣe ìṣàfihàn, nítorí náà o nílò gbogbo ìlànà ZIP 316. Lo ilé-ìkàwé tí a ń tọ́jú fún ohunkóhun tó ń bójú tó owó.
+
+</FaqItem>
+
+---
+
+## Àkójọ ọ̀rọ̀
+
+| Ọ̀rọ̀ | Ìtumọ̀ |
 | :----------------------- | :-------------------------------------------------------------------- |
-| **Unified Address (UA)** | Okùn àdírẹ́sì kan ṣoṣo tí ó ń so àwọn adágún olùgbàpọ̀ pọ̀. |
-| **Receiver** | Irú ibi tí a ń lọ láti san owó pàtó (tí ó hàn gbangba, Sapling, tàbí Orchard). |
-| **Bech32m** | Ètò ìṣàkójọ ọ̀rọ̀ tí a lò fún àwọn okùn UA. |
-| **HRP** | Apá tàbí ìṣáájú nẹ́tíwọ́ọ̀kì tí ènìyàn lè kà (`u` or `utest`). |
-| **F4Jumble** | Algorithm ìdènà tí a lè yípadà tí ó ń rí i dájú pé àdírẹ́sì náà jẹ́ òótọ́. |
-| **Typecode** | Nọ́mbà nínú ìtẹ̀wé kọ̀ọ̀kan tó ń ṣàlàyé irú olùgbà nínú ẹrù iṣẹ́. |
-| **Malleability** | Àtúnṣe àìgbàṣẹ ti àwọn baiti àdírẹ́sì láìsí ìwádìí. |
+| **Àdírẹ́sì Apapọ (UA)** | Ọ̀rọ̀ Àdírẹ́sì kan ṣoṣo tó so ọ̀pọ̀ Púùlù olùgbà pọ̀. |
+| **Olùgbà** | Irú ibi tí a ti ń fi ìsanwó ránṣẹ́ (Gbangba, Sapling, tàbí Orchard). |
+| **Bech32m** | Ọ̀nà ìṣàfihàn ọ̀rọ̀ tí a ń lò fún àwọn ọ̀rọ̀ UA. |
+| **HRP** | Apá tí ènìyàn lè kà tàbí ìṣáájú nẹ́tíwọ́ọ̀kì (`u` tàbí `utest`). |
+| **F4Jumble** | Algoridimu ìdàrú tí a lè yí padà, tó ń rí sí i pé Àdírẹ́sì dúró ṣinṣin. |
+| **Typecode** | Nọ́ńbà inú ohun àkọsílẹ̀ kọ̀ọ̀kan tó ń sọ irú olùgbà tó wà nínú payload. |
+| **Malleability** | Ṣíṣe àtúnṣe sí àwọn bááìtì Àdírẹ́sì láìsí àṣẹ, láìjẹ́ pé a rí i. |
 
-Wo tun: [Àwọn Kọ́kọ́rọ́ Wíwo](./Viewing_Keys.md)
+Wo pẹ̀lú: [Àwọn Viewing Keys](/zcash-tech/viewing-keys) · [Ironwood](/zcash-tech/ironwood) · [Ohun tí olùṣàwárí Búlọ́ọ̀kù lè rí lórí Zcash](/zcash-tech/what-a-block-explorer-can-see)

@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/guides/Visualizing_Zcash_Addresses.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 
@@ -14,7 +14,7 @@ UA предназначены для объединения *любого* ти�
 
 На сегодняшний день используются три основных типа адресов. К ним относятся:
 
-* transparent
+* прозрачные адреса
 
 ![img1](/content-images/219261771-a9957ec3-2841-4073-9cfd-1db9d6-574fc930f0.webp)
 
@@ -33,22 +33,22 @@ UA предназначены для объединения *любого* ти�
 * `zs1cpf4prtmnqpg6x2ngcrwelu9a39z9l9lqukq9fwagnaqrknk34a7n3szwxpjuxfjdxkuzykel53` имеет длину 78 символов
 * `u1ckeydud0996ftppqrnpdsqyeq4e57qcyjr4raht4dc8j3njuyj3gmm9yk7hq9k88cdkqfuqusgpcpjfhwu3plm2vrd32g8du78kzkm5un357r4vkhz4vhxd4yfl8zvszk99cmsc89qv4trd7jzkcs8h6lukzgy25j8cv76p0g603nrrg6yt6cxsh2v8rmkasskd69ylfyphhjyv0cxs` имеет длину 213 символов
 
-Второе, что стоит заметить, — это префикс каждой строки адреса: transparent начинаются с *t*, sapling — с *zs*, а UA — с *u1*.
+Второе, что стоит заметить, — это префикс каждой строки адреса: прозрачные адреса начинаются с *t*, sapling — с *zs*, а UA — с *u1*.
 
 Важно отметить:
 
 #### "Orchard payment addresses do not have a stand-alone string encoding. Instead, we define "unified addresses" that can bundle together addresses of different types, including Orchard. Unified addresses have a Human-Readable Part of "u" on Mainnet, i.e. they will have the prefix "u1". "
 
-## Получатели Unified Address
+## Компоненты унифицированного адреса для получения средств
 
-Как обсуждается [здесь](https://medium.com/@hanh425/transaction-privacy-78f80f9f175e), можно создавать UA с разными получателями — с некоторой комбинацией типов адресов transparent, sapling и orchard.
+Как обсуждается [здесь](https://medium.com/@hanh425/transaction-privacy-78f80f9f175e), можно создавать UA с разными получателями — с некоторой комбинацией прозрачных адресов и адресов Sapling и Orchard.
 Помимо полного UA, вот наиболее распространённые варианты, которые можно встретить на практике:
 
-* transparent + sapling
+* прозрачные адреса + Sapling
 
 ![img4](/content-images/219267475-38ad1419-0aac-4205-b18e-687328-46b8f12f80.webp)
 
-* transparent + orchard
+* прозрачные адреса + Orchard
 
 
 ![img5](/content-images/219267496-90db21ff-f4e1-4a50-8f2a-1a71d9-7423486eb5.webp)

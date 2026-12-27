@@ -14,15 +14,17 @@
 
 - [راهنمای توسعه‌دهنده‌ی ZecHub](https://zechub.wiki/developers)
 
-- [مستندات Readthedocs Zcash](https://zcash.readthedocs.io/en/latest/)
+- [Zcash Readthedocs](https://zcash.readthedocs.io/en/latest/)
 
 - [کتاب Zebra](https://zebra.zfnd.org)
+
+- [Zakura](https://github.com/zakura-core/zakura)
 
 - [مستندات Akash Network](https://akash.network/docs/)
 
 - [راه‌اندازی Zebrad روی Akash Network](https://zechub.wiki/guides/akash-network-zebra#content)
 
-- [توضیح درخواست‌های پرداخت Zcash (ویدیو)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
+- [Zcash Paymentتوضیح درخواست‌ها (ویدئو)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
 
 - [مشخصات ZIP-321](https://zips.z.cash/zip-0321)
 

@@ -1,56 +1,58 @@
 [![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Secure_Messengers.md)
 
-# Àwọn Ońṣẹ́ Ààbò
+# Àwọn Ojiṣẹ́ Ààbò (Secure Messengers)
 
-## Ìfipamọ́ láti òpin sí òpin
+Ojiṣẹ́ ààbò máa ń jẹ́ kí àwọn tó wà nínú ìjíròrò nìkan ló lè ka ohun tó wà nínú rẹ̀. Ojú-ewé yìí ṣàlàyé ohun tí Ìṣàmìpamọ́ láti ìbẹ̀rẹ̀ dé òpin (end-to-end encryption) (E2EE) ń fún ọ, ibi tí ààlà rẹ̀ wà, àti ọ̀nà mẹ́rin láti fi ránṣẹ́ pẹ̀lú Àṣírí (privacy), títí kan fífi àwọn ìfiránṣẹ́ tí a fi Ìṣàmìpamọ́ ṣe ránṣẹ́ pẹ̀lú Zcash fúnra rẹ̀.
 
-Nítorí àwọn ìránṣẹ́ ààbò, ìfipamọ́ láti òpin dé òpin wà láti jẹ́ ọ̀nà ààbò tí ó ń pa ìjíròrò mọ́. Bí àwọn ìránṣẹ́ ṣe ń lọ láti ẹ̀rọ kan sí òmíràn, kò sí ẹnikẹ́ni, títí kan ohun èlò ìbánisọ̀rọ̀ tí o ń fi ìránṣẹ́ ránṣẹ́ sí, àti àwọn ẹni-kẹta kò ní lè ka àwọn ìránṣẹ́ tí ó yẹ. Ní àfikún, ọ̀pọ̀lọpọ̀ àwọn olùpèsè iṣẹ́ ìránṣẹ́ tuntun àti olókìkí bíi Facebook, Whatsapp, àti Zoom ti ń lo ìmọ̀ ẹ̀rọ ìfipamọ́ láti òpin dé òpin. 
+## Ohun tí Ìṣàmìpamọ́ láti ìbẹ̀rẹ̀ dé òpin ń ṣe
 
-## Àwọn ìdí tí ó fi ṣe pàtàkì fún E2EE?
+Pẹ̀lú E2EE, a máa ń fi Ìṣàmìpamọ́ ṣe àwọn ìfiránṣẹ́ lórí ẹ̀rọ olùránṣẹ́, a sì máa ń tú Ìṣàmìpamọ́ náà kúrò lórí ẹ̀rọ olùgbà nìkan. Olùpèsè ohun èlò náà àti ẹnikẹ́ni tó ń ṣọ́ Nẹ́tíwọ́ọ̀kì (network) lè gbé ìfiránṣẹ́ náà dé ibi tó ń lọ, ṣùgbọ́n wọn kò lè kà á.
 
-Fún àǹfààní tó ga jù, ìmọ̀ ẹ̀rọ ìpamọ́ láti ìbẹ̀rẹ̀ dé òpin kó ipa pàtàkì nínú àwọn ipò tí ààbò dátà ṣe pàtàkì, títí kan àwọn ilé iṣẹ́ ìṣúná owó, ìbánisọ̀rọ̀, àti ìtọ́jú ìlera, ṣùgbọ́n kò mọ sí i. Ó ń jẹ́ kí àwọn àjọ máa tẹ̀lé ìpamọ́ dátà, àwọn ìlànà ààbò àti òfin láìsí ìṣòro.
+- **Àṣírí.** Olùgbà tí a pinnu fún un nìkan ló lè ka ohun tó wà nínú ìfiránṣẹ́ náà, kódà ilé-iṣẹ́ tó ń ṣiṣẹ́ iṣẹ́ náà kò lè kà á.
+- **Ààbò.** Àwọn dátà tí a bá dá dúró kò ṣeé kà bí wọ́n ṣe ń rìn àti lórí àwọn ẹ̀rọ olupèsè, àyàfi tí ẹnìkan bá ní àwọn kọ́kọ́rọ́ náà.
+- **Ìṣàkóso.** Ìwọ ló ń pinnu ẹni tó ní àwọn ìfiránṣẹ́, fáìlì àti kọ́kọ́rọ́ rẹ.
 
-**Ìpamọ́ Dátà**: Pẹ̀lú ìfọwọ́sowọ́pọ̀ láti òpin dé òpin, a sọ pé ẹni tí a fẹ́ gba ìránṣẹ́ tàbí dátà nìkan ló lè wọlé kí ó sì yí i padà. Èyí túmọ̀ sí wípé kódà olùpèsè iṣẹ́ ìránṣẹ́, bíi Facebook àti WhatsApp, kò lè ka àkóónú náà. Ìpele ìpamọ́ dátà yìí ṣe pàtàkì fún àwọn olùlò àti àwọn àjọ tí kò fẹ́ kí a tú àṣírí ìwífún nípa ìkọ̀kọ̀, ó lè jẹ́ ìṣòwò owó, ìbánisọ̀rọ̀ ìṣòwò, tàbí ìfọ̀rọ̀wérọ̀ ìkọ̀kọ̀ tí ó jẹ́ ti ìwọlé tí a kò fún ní àṣẹ.
+> **Mọ ààlà rẹ̀.** E2EE ń dáàbò bo ohun tó wà nínú ìfiránṣẹ́, kì í ṣe gbogbo ohun tó yí i ká. Ó ṣeé ṣe kí olupèsè ṣì rí ẹni tó ń bá ẹni sọ̀rọ̀, ìgbà tí wọ́n ń sọ̀rọ̀ àti ibi tí wọ́n wà, ó sinmi lórí ohun èlò náà. Kò tún dáàbò bo fóònù tí wọ́n ti gbogun ti, tàbí àwọn ìfiránṣẹ́ tí a fi pamọ́ sínú àfikún àtìlẹ́yìn tí kò ní ààbò. Yan ohun èlò kan nípa ohun tí ó ń fi pamọ́, kì í ṣe nítorí ọ̀rọ̀ “tí a fi Ìṣàmìpamọ́ ṣe” nìkan.
 
-**Ààbò Dátà**: Ìpele tó lágbára yìí ti ìmọ̀ ẹ̀rọ gba ààyè láti dáàbò bo dátà kúrò lọ́wọ́ àwọn ìrúfin tó lè ṣẹlẹ̀ kódà nígbà tí ó bá ṣì wà ní ọ̀nà tàbí ní ìsinmi.
-Bí dátà ṣe ń rìn kiri lórí àwọn olupin tàbí ìkànnì ayélujára, wọ́n máa ń dojúkọ ọ̀pọ̀lọpọ̀ nǹkan tó máa ń mú kí ó ṣeé ṣe láti dènà nípasẹ̀ wíwọlé láìgbàṣẹ, bíi àwọn olùgbéjáde. Pẹ̀lú ìmọ̀ ẹ̀rọ ìpamọ́ láti òpin dé òpin, a lè dá dátà tí a gbé kalẹ̀ ṣùgbọ́n, ó ṣì wà láìṣeé kà níwọ̀n ìgbà tí olùránṣẹ́ tàbí olùgbà kò bá ní kọ́kọ́rọ́ ìpamọ́ náà. Èyí lè dín ìpele àti ìrúfin dátà kù nígbà tí ó ń rí i dájú pé ìbánisọ̀rọ̀ ẹnìkọ̀ọ̀kan àti àjọ wà ní ààbò.
+## Àwọn Àṣàyàn Ní Ìfiwéra (Options compared)
 
-**Ìgbẹ́kẹ̀lé àti Ìṣàkóso Olùlò**: Pẹ̀lú ìfọwọ́sowọ́pọ̀ láti òpin dé òpin, àwọn ènìyàn àti àjọ ní agbára láti bá ara wọn sọ̀rọ̀ láìsí ìfọ̀rọ̀wérọ̀ nítorí wọ́n mọ̀ pé àwọn ìránṣẹ́ wọn, fáìlì, àti àwọn ìwífún pàtàkì mìíràn ni a pa mọ́ kúrò lọ́wọ́ ìwọ̀lé tí a kò fún ní àṣẹ. Bákan náà, ìmọ̀ ẹ̀rọ náà ń ran àwọn ènìyàn àti àjọ lọ́wọ́ láti dáàbò bo àwọn ènìyàn àti àwọn àjọ lọ́wọ́ ìfiranṣẹ́ ìjọba àti ìṣọ́.
+| Àṣàyàn | Ṣé àkọọ́lẹ̀ nílò? | Ohun tó dára fún | Ohun tó yẹ kí o mọ̀ |
+| --- | --- | --- | --- |
+| Zcash Àwọn Ọ̀rọ̀ Ìfiránṣẹ́ tí a fi Ìṣàmìpamọ́ ṣe | Àpò Owó (wallet) Zcash kan | Àwọn ọ̀rọ̀ àṣírí kúkúrú tí a fi ránṣẹ́ pẹ̀lú Ìsanwó (payment) Tí a dáàbò bò (shielded) | 512 bytes fún Ìṣípò Owó (transaction) kọ̀ọ̀kan, Owó Nẹ́tíwọ́ọ̀kì (fee) kékeré, ìfiránṣẹ́ máa ń gba ó kéré tán Búlọ́ọ̀kù (block) kan kí ó tó dé |
+| Signal | Nọ́mbà fóònù láti forúkọ sílẹ̀ | Ìjíròrò àti ìpè àṣírí ojoojúmọ́ | Ó jẹ́ ọ̀fẹ́; orúkọ olùlò jẹ́ kí o má ṣe pín nọ́mbà rẹ pẹ̀lú àwọn ẹni tí o bá ń bá sọ̀rọ̀ |
+| Bison Relay | Kò sí | Ìfiránṣẹ́ láìsí àkọọ́lẹ̀, pẹ̀lú dátà ìtọ́pinpin tó kéré jù | A san Owó Nẹ́tíwọ́ọ̀kì fún gbogbo ìfiránṣẹ́ lórí Decred Lightning Network |
+| Session | Kò sí (kò nílò fóònù tàbí ímeèlì) | Ìjíròrò pẹ̀lú dátà ìtọ́pinpin tó kéré àti ìdarípasẹ̀ oníbọ́ọ̀lù | Ìṣòro ìpèsè owó ní 2026; wo àkíyèsí tó wà ní ìsàlẹ̀ |
 
-### Àwọn Ońṣẹ́ Ààbò Tó Gbajúmọ̀
+## Àwọn Ọ̀rọ̀ Ìfiránṣẹ́ Tí a fi Ìṣàmìpamọ́ ṣe Zcash
 
-**Zcash Encrypted Memos**
-
-Àwọn àpò owó Zcash Desktop & Mobile ní ẹ̀yà ara tí a kọ́ sínú rẹ̀ tí ó ń jẹ́ kí àwọn olùlò fi àwọn ìránṣẹ́ tí a fi àmì sí pẹ̀lú àwọn ìṣòwò tí a fi ààbò ìkọ̀kọ̀ ránṣẹ́. Ìwọ̀n àkọsílẹ̀/ìránṣẹ́ lè gùn tó 512 baiti fún ìṣòwò kọ̀ọ̀kan pẹ̀lú owó ìṣòwò tí ó kéré sí 1 US senti. Nítorí ọ̀nà tí a gbà ń rí àwọn ìṣòwò ìpamọ́ àti àkókò dídínà nẹ́tíwọ́ọ̀kì náà, àwọn ìránṣẹ́ lè gba tó ìṣẹ́jú kan tàbí jù bẹ́ẹ̀ lọ láti gbà. 
-
-Gbìyànjú rẹ̀: https://z.cash/wallets 
+Àwọn Àpò Owó Zcash ti kọ̀ǹpútà ojú-iṣẹ́ àti fóònù lè fi ìfiránṣẹ́ tí a fi Ìṣàmìpamọ́ ṣe ránṣẹ́ pẹ̀lú Ìṣípò Owó tí a dáàbò bò. Ọ̀rọ̀ Ìfiránṣẹ́ náà lè tó 512 bytes, Owó Nẹ́tíwọ́ọ̀kì rẹ̀ sì kéré ju sẹ́ǹtì 1 ti owó Amẹ́ríkà lọ. Nítorí bí a ṣe ń ṣàwárí àwọn Ìṣípò Owó tí a dáàbò bò àti bí a ṣe ń ṣe àwọn Búlọ́ọ̀kù lọ́pọ̀ ìgbà, ó lè gba ìṣẹ́jú kan tàbí jù bẹ́ẹ̀ lọ kí ìfiránṣẹ́ tó dé.
 
 ![Zcash Encrypted Memos](/content-images/Zcash-1177103374-7bca37eb4d.webp)
 
-**Ohun elo ifihan agbara**
+Gba Àpò Owó kan ní [z.cash/wallets](https://z.cash/wallets).
+
+## Signal
+
+Signal jẹ́ ohun èlò ìfiránṣẹ́ ọ̀fẹ́ tí ó rọrùn láti lò, tí ó sì ní Ìṣàmìpamọ́ láti ìbẹ̀rẹ̀ dé òpin. Kò nílò ìrírí tẹ́lẹ̀, ó sì jẹ́ àṣàyàn tó dára jù fún ọ̀pọ̀ ènìyàn tó fẹ́ ìjíròrò àti ìpè àṣírí.
 
 ![Signal App](/content-images/signal-app-logo-scaled-454032876-81b24a0421.webp)
 
-Olùránṣẹ́ ìkọ̀kọ̀ Signal jẹ́ àpù ìránṣẹ́ tó ní ààbò pẹ̀lú ìpamọ́ dátà tó ga jùlọ. Àpù ìránṣẹ́ ìkọ̀kọ̀ Signal jẹ́ ọ̀fẹ́ àti pé ó rọrùn láti lò, àwọn olùlò kò nílò ìrírí tẹ́lẹ̀. Àpù Signal ní ìmọ̀ ẹ̀rọ ìkọ̀kọ̀ láti òpin dé òpin tí ó ń rí i dájú pé ìbánisọ̀rọ̀ rẹ jẹ́ àṣírí pátápátá. Ẹnikẹ́ni tó bá fẹ́ fi àwọn ìránṣẹ́ ìkọ̀kọ̀ ránṣẹ́ ní ààbò yẹ kí ó ronú nípa lílo àpù ìránṣẹ́ ìkọ̀kọ̀ Signal nítorí pé yóò dín àwọn ìṣòro ààbò lórí ìkànnì ayélujára àti ìtẹ̀síwájú dátà rẹ kù ní pàtàkì.
+[Ṣe igbàsílẹ̀ Signal](https://signal.org/download/)
 
-Gbìyànjú rẹ̀: [https://signal.org/download/](https://signal.org/download/)
+## Bison Relay
 
-**BisonRelay**
+Bison Relay bẹ̀rẹ̀ iṣẹ́ ní 2022, kò sì nílò àkọọ́lẹ̀. A máa ń san owó fún gbogbo ìfiránṣẹ́ tí a bá fi ránṣẹ́ tàbí gbà lórí Decred Lightning Network lọ́tọ̀ọ̀tọ̀. Ète rẹ̀ ni láti mú àwọn àkọọ́lẹ̀ kúrò, láti dín dátà ìtọ́pinpin kù dé ìwọ̀n tó kéré jù, àti láti mú kí ó ṣòro láti fi ìdènà sí ìfiránṣẹ́.
 
 ![Bison Relay](/content-images/ogimg-v1-1000556235-9390372d1e.webp)
 
-Ohun èlò Bison Relay ti bẹ̀rẹ̀ ní ọdún 2022. Bison Relay kò sinmi lórí àwọn olùlò tí wọ́n ní àkọọ́lẹ̀ - Ó yani lẹ́nu gan-an! Níbí, gbogbo ìránṣẹ́ tí a bá fi ránṣẹ́ àti tí a bá gbà ni a máa ń san owó fún lọ́kọ̀ọ̀kan lórí Decred Lightning Network. Ète kan ṣoṣo tí ohun èlò yìí ń lò ni láti mú àìní àkọọ́lẹ̀ kúrò pátápátá, kí ó sì dín àwọn ìsọfúnni tí a lè lò kù. Ní ọwọ́ kejì ẹ̀wẹ̀, Bison Relay dá ọ̀nà tí a ń gbà ṣe ìfòfindè dúró. 
+[Ṣe igbàsílẹ̀ Bison Relay](https://bisonrelay.org/download)
 
-Gbìyànjú rẹ̀: [https://bisonrelay.org/download](https://bisonrelay.org/download)
+## Session
 
-**Ohun elo Igba Ipade**
+Session jẹ́ ohun èlò ìfiránṣẹ́ tó ní Ìṣàmìpamọ́ láti ìbẹ̀rẹ̀ dé òpin, tí a ṣe láti dín dátà ìtọ́pinpin tó ní ìmọ̀lára kù dé ìwọ̀n tó kéré jù. O lè dá àkọọ́lẹ̀ sílẹ̀ láìsí nọ́mbà fóònù tàbí àdírẹ́sì ímeèlì, àwọn ìfiránṣẹ́ sì máa ń rìn gba Nẹ́tíwọ́ọ̀kì ìdarípasẹ̀ oníbọ́ọ̀lù kọjá, nítorí náà kò sí ẹ̀rọ olupèsè àárín gbùngbùn tó rí àdírẹ́sì IP rẹ pẹ̀lú àwọn ìfiránṣẹ́ rẹ.
 
 ![Session App](/content-images/logo-black-9e799f2b06.webp)
 
-Tí o kò bá tíì mọ ohun tí Session app jẹ́, má ṣe dààmú! Èyí ni díẹ̀ lára àwọn ìránṣẹ́ ìkọ̀kọ̀ tí wọ́n ń jà láti òpin dé òpin. A ṣe app náà láti dín àwọn data tí ó ṣe pàtàkì kù. A ṣe app session app fún àwọn ènìyàn tí wọ́n fẹ́ ìpamọ́ pátápátá, àti òmìnira kúrò nínú gbogbo irú ìṣọ́ra. Lórí ohun èlò Session, àwọn olùlò lè ṣẹ̀dá àkọọ́lẹ̀ láìsí àwọn nọ́ńbà fóònù tàbí àdírẹ́sì ìmeeli, èyí tí ó túmọ̀ sí wípé kò sí ẹni tí a mọ̀ rárá. Àwọn olùlò lè fi àwọn ìránṣẹ́ ránṣẹ́ láìsí ewu nípasẹ̀ nẹ́tíwọ́ọ̀kì wọn láìsí àmì kankan, nítorí náà, kò sí ohun tí yóò yọ jáde.
+> **Ipò.** Ní Oṣù Kẹrin 2026, Session Technology Foundation sọ pé àwọn òṣìṣẹ́ tí wọ́n ń sanwó fún ti dá iṣẹ́ dúró, àti pé owó ẹ̀bùn yóò bo àwọn iṣẹ́ pàtàkì nìkan títí di 8 Oṣù Keje 2026, èyí tó fi àwọn olùyọ̀ǹda sílẹ̀ láti máa bójú tó ohun èlò náà ([It's FOSS](https://itsfoss.com/news/session-call-for-donations/)). Ní Oṣù Kẹwa 2026, ó ṣe àgbéjáde ìlànà Protocol v2, èyí tó fi ààbò fún àwọn ìfiránṣẹ́ ọjọ́ iwájú àti Ìṣàmìpamọ́ tó lè fara da ìṣirò quantum kún un, ṣùgbọ́n wọn kò tíì ṣe ìtújáde v2 ní kíkún ([CyberInsider](https://cyberinsider.com/session-implements-quantum-resistant-encryption-in-protocol-v2/)). Ṣàyẹ̀wò ipò iṣẹ́ náà lọ́wọ́lọ́wọ́ kí o tó gbẹ́kẹ̀ lé e.
 
-Gbìyànjú rẹ̀: [https://getsession.org](https://getsession.org)
-
-## Àkótán
-
-Ìfọwọ́sowọ́pọ̀ láti ìbẹ̀rẹ̀ dé òpin ṣe pàtàkì nítorí pé ó ń mú ààbò ìpamọ́ tó lágbára wá, ó ń mú ààbò dátà lágbára sí i, ó sì ń jẹ́ kí àwọn olùlò lè fi gbogbo agbára wọn lé ìwífún wọn bí wọ́n ṣe ń rìnrìn àjò lórí àwọn nẹ́tíwọ́ọ̀kì àti ẹ̀rọ, èyí sì ń yanjú àwọn àníyàn pàtàkì ní àkókò oní-nọ́ńbà.
+[Gba Session](https://getsession.org)

@@ -1,103 +1,77 @@
-# Subsídios retroativos direcionados pelos detentores de moedas
+# Subsídios Retroativos Direcionados pelos Detentores de Moedas
 
-O **Programa de subsídios retroativos direcionados pelos detentores de moedas** financia trabalhos já concluídos que geraram valor verificável para o ecossistema Zcash.
+O **programa de Subsídios Retroativos Direcionados pelos Detentores de Moedas Program** paga por trabalhos já realizados. As pessoas que detêm ZEC votam em cada solicitação, e o dinheiro vem do Fundo Controlado pelos Detentores de Moedas, uma das duas fontes de financiamento criadas por [ZIP 1016](https://zips.z.cash/zip-1016).
 
-Ele usa recursos do **Fundo controlado pelos detentores de moedas** (12% das recompensas de bloco + aporte inicial do Deferred Dev Fund Lockbox), criado pela ZIP 1016 e ativado no NU6.1 (novembro de 2025). 
+## Como o programa é financiado
 
-O programa funciona trimestralmente até o 3º halving (~2028). Os fundos ficam em multisig sob a guarda das organizações detentoras de chaves (por exemplo, Shielded Labs, FPF).
+ZIP 1016 entrou em vigor com [NU6.1](/zcash-tech/nu6-1) em novembro de 2025. Ele divide o financiamento do desenvolvimento no subsídio por bloco entre duas fontes, e ambas funcionam até o terceiro halving de Zcash, em 2028.
 
----
+| Fonte | Parcela do subsídio por bloco | Quem decide | Para que se destina |
+|---|---|---|---|
+| [Subsídios da Comunidade Zcash](/zcash-organizations/zcash-community-grants) | 8% | O comitê ZCG | Trabalho Proposto, pago conforme marcos |
+| Fundo Controlado pelos Detentores de Moedas | 12% | Detentores de ZEC, por votação | Trabalho já concluído |
 
-Os subsídios são **apenas retroativos**: recompensam contribuições passadas (por exemplo, desenvolvimento, integrações, construção de comunidade). Trabalhos futuros devem se candidatar ao Zcash Community Grants (ZCG, 8% das recompensas).
+O Fundo Controlado pelos Detentores de Moedas começou com as moedas acumuladas no Cofre de Bloqueio do Fundo de Desenvolvimento Diferido (veja [Fundo de Desenvolvimento](/start-here/development-fund)). Seu dinheiro fica em uma carteira multisig sob a guarda de **Organizações Detentoras de Chaves**, que são legalmente obrigadas a executar o que os detentores de moedas aprovarem. ZIP 1016 não as identifica, então os anúncios de cada rodada são o lugar certo para verificar quem está atuando no momento. A [Fundação de Privacidade Financeira](/zcash-organizations/financial-privacy-foundation) conduz o processo de solicitação: recebe as inscrições e os relatórios, publica um resumo antes de cada votação e realiza as verificações KYC.
 
----
+## O que se qualifica
 
-## Candidaturas elegíveis
+- **Somente trabalhos concluídos.** O programa não financia trabalhos propostos ou em andamento. O trabalho deve estar concluído e ser publicamente verificável no momento do envio da solicitação.
+- **Qualquer pessoa pode se inscrever.** Você pode solicitar financiamento para seu próprio trabalho ou indicar outra pessoa, empresa ou projeto.
+- **Não há limite máximo fixo.** O programa não estabelece um valor máximo para as solicitações.
+- **Não há critérios de pontuação.** Cada detentor de moedas decide se o trabalho valeu o pagamento. Links para código, relatórios, números de uso ou outras evidências públicas facilitam essa decisão.
+- **Está buscando financiamento para trabalhos futuros?** Inscreva-se em [Subsídios da Comunidade Zcash](/zcash-organizations/zcash-community-grants). Uma proposta rejeitada pelos detentores de moedas também pode passar pelo modelo de marcos de ZCG.
 
-**Foco**:
+## Como se inscrever
 
-Trabalho concluído e publicamente verificável que beneficie o Zcash (privacidade, adoção, ferramentas, segurança).
+1. **Preencha o modelo de proposta em GitHub.** Ele é o modelo de solicitação de subsídio na plataforma de issues do repositório de subsídios para detentores de moedas da Financial Privacy Foundation.
+2. **Publique a proposta no Zcash Community Forum.** Copie-a em um novo tópico na categoria Community Grants, na seção Retroactive Grants, para que a comunidade possa comentar.
+3. **Envie a proposta antes do prazo da rodada.** Cada rodada anuncia sua própria chamada para propostas e o prazo no fórum.
+4. **Responda às perguntas durante o período de análise.**
 
-**Critérios** (avaliados pelos detentores de moedas):
+Dois pontos práticos:
 
-  - Impacto demonstrado e valor entregue.
-  - Alinhamento com os valores do Zcash (privacidade, descentralização).
-  - Evidências transparentes (código, relatórios, métricas).
+- As solicitações são expressas em USD, mas pagas em ZEC protegido, então o valor que você recebe pode variar com a taxa de câmbio.
+- Subsídios acima de USD 50,000 exigem uma verificação KYC pela Financial Privacy Foundation antes do pagamento.
 
+## Cronograma de uma rodada
 
-**Sem restrições**: 
+| Etapa | O que acontece |
+|---|---|
+| Chamada para propostas | O fórum anuncia a rodada com o prazo de envio. |
+| Análise | As solicitações ficam abertas para análise da comunidade por pelo menos 30 dias, e um resumo é publicado antes do início da votação. |
+| Votação | Os detentores de ZEC votam em cada proposta. Rodadas recentes mantiveram a votação aberta por cerca de duas semanas. |
+| Pagamento | As Organizações Detentoras de Chaves assinam os pagamentos dos subsídios aprovados, a menos que haja um veto. |
 
-Qualquer pessoa (indivíduos, equipes, organizações) pode se candidatar ou ser indicada.
+## Como funciona a votação
 
-**Propostas concorrentes**: 
+- Cada proposta tem sua própria votação de Sim/Não.
+- Um voto só é válido se pelo menos **420,000 ZEC**, cerca de 2% da oferta final, participar.
+- Uma **maioria simples** aprova uma proposta.
+- Os votos são independentes, então as mesmas moedas podem ser usadas em todas as votações.
+- Se propostas concorrerem pelo mesmo financiamento, cada uma recebe uma votação separada, e vence a proposta aprovada que tiver mais ZEC comprometidos.
+- Os detentores de moedas não são obrigados a financiar nada. Eles podem deixar o dinheiro sem uso.
 
-São votadas separadamente; vence a que tiver maior apoio em ZEC.
+Para saber como funcionam as votações privadas ponderadas por participação de ZEC protegido, veja [Votação de detentores de moedas protegidas](/zcash-tech/shielded-coinholder-voting).
 
-**Veto possível**: 
+## Veto das Organizações Detentoras de Chaves
 
-Pelos detentores de chaves, em caso de questões legais ou danos aos usuários/à comunidade (raro e com justificativa).
+As Organizações Detentoras de Chaves podem bloquear um subsídio aprovado pelos detentores de moedas em dois casos:
 
-## Como enviar uma candidatura
+- qualquer uma delas declara que financiá-lo violaria suas obrigações legais ou de prestação de contas, ou
+- duas ou mais delas declaram uma objeção de princípio.
 
-**Prepare a proposta**:
+Elas não podem reverter uma rejeição: uma proposta rejeitada pelos detentores de moedas continua rejeitada.
 
-- Descreva o trabalho concluído, o impacto e as evidências (links, entregas).
-- Especifique o valor solicitado (equivalente em ZEC/USD) e a justificativa.
-- Inclua o endereço de pagamento e um contato.
+## Páginas relacionadas
 
+- [Subsídios da Comunidade Zcash](/zcash-organizations/zcash-community-grants): financiamento para trabalhos propostos
+- [Fundação de Privacidade Financeira](/zcash-organizations/financial-privacy-foundation): conduz o processo de solicitação
+- [Laboratórios Zcash](/zcash-organizations/zcash-labs): busca reembolso por meio deste programa para trabalhos que financia por conta própria
+- [Fundo de Desenvolvimento](/start-here/development-fund): de onde vêm as fontes de financiamento
 
-**Envie**:
+## Fontes
 
-
-- Publique no Fórum da Comunidade Zcash (forum.zcashcommunity.com), na seção Grants.
-- Título: "[Subsídio retroativo] - [Nome do projeto]".
-- Use um formato markdown claro.
-
-
-**Prazo**:
-
-
-- Trimestral; anunciado no fórum/X (por exemplo, Q4 2025: 12 de outubro de 2025, 23h59 UTC).
-- Envios atrasados: reenvie na próxima rodada ou candidate-se ao ZCG.
-
-
-**Participe**:
-
-Responda às perguntas da comunidade durante a revisão de 30 dias.
-
-#### note: Administrado pela FPF (conformidade, comunicação); as propostas são compiladas no GitHub para dar visibilidade.
-
-## Processo de votação e periodicidade
-
-**Periodicidade trimestral** (por exemplo, Q4 2025, Q1 2026):
-
-**Prazo de envio**: 
-
-Meados do trimestre (anunciado).
-
-**Revisão de 30 dias**: 
-
-Começa após o prazo; discussão/feedback nos tópicos do fórum (geralmente é criado um tópico de resumo).
-
-**Período de votação**: 
-
-Segue a revisão (por exemplo, ~1-2 semanas em novembro para o Q4).
-
-**Resultados e desembolso**: 
-
-Logo em seguida; os subsídios aprovados são pagos conforme os termos (KYC para valores acima de $50k).
-
-**Votação**:
-
-  - Os detentores de moedas votam com seus saldos em ZEC (sem bloqueio; o pool Orchard é elegível).
-  - Mecanismo: consulta descentralizada (por exemplo, por meio de autoridades de votação).
-  - **Aprovação**: quórum de pelo menos 420.000 ZEC + maioria simples de votos "sim".
-  - Votos independentes; as moedas podem ser reutilizadas em várias propostas.
-  - Resultados públicos e transparentes.
-
-
-#### note: **Rodada atual (em 5 de janeiro de 2026)**: Q4 2025 concluído (votação em novembro); os envios do Q1 2026 devem começar em breve. Acompanhe o fórum para ver os anúncios.
-
-## Últimas atualizações: 
-
-Confira a [Zcash seção Grants do Fórum da Comunidade](https://forum.zcashcommunity.com/c/grants/32). O processo pode mudar conforme o feedback da comunidade.
+- [ZIP 1016: Modelo de Financiamento da Comunidade e dos Detentores de Moedas](https://zips.z.cash/zip-1016)
+- [NU6.1: Programa de Subsídios Retroativos Direcionados pelos Detentores de Moedas](https://forum.zcashcommunity.com/t/nu6-1-coinholder-directed-retroactive-grants-program/51713), publicação sobre o desenho do programa no Zcash Community Forum
+- [Chamada para Propostas: Programa de Subsídios Retroativos Direcionados pelos Detentores de Moedas — 3º trimestre](https://forum.zcashcommunity.com/t/call-for-proposals-coinholder-directed-retroactive-grants-program-q3/56885), exemplo de anúncio de uma rodada
+- [Fórum da Comunidade Zcash](https://forum.zcashcommunity.com/), onde cada rodada é anunciada

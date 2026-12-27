@@ -65,7 +65,7 @@ Zcash ina uwepo hai wa kimataifa kwenye X. Akaunti muhimu za kufuatilia:
 - [Zcash Arabia](https://x.com/ZcashArabia) - Jumuiya inayozungumza Kiarabu
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - Jumuiya ya Nigeria
 - [ruZcash](https://x.com/ruZCASH) - Jumuiya ya Zcash inayozungumza Kirusi
-- [Zcash Korea](https://x.com/zcash_korea) - Jumuiya ya Korea
+- [Zcash Korea](https://x.com/zcashkorea) - Jumuiya ya Korea
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - Afrika Kusini na Afrika Mashariki
 - [genzcash](https://x.com/genzcash) - Jumuiya ya Zcash inayolenga vijana
 
@@ -76,5 +76,5 @@ Zcash ina uwepo hai wa kimataifa kwenye X. Akaunti muhimu za kufuatilia:
 - [Tovuti ya Jumuiya ya Zcash](https://www.zcashcommunity.com/)
 - [ZecHub Wiki](https://zechub.wiki)
 - [Kitovu cha Ruzuku cha Zcash](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [Mabalozi wa Kimataifa wa Zcash](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - Muhtasari wa programu kwenye wiki hii (zcashambassadors.com haipo mtandaoni)
+- [Mabalozi wa Kimataifa wa Zcash](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - Muhtasari wa programu kwenye wiki hii
 - [ZEC Bounties](https://bounties.zechub.wiki/)

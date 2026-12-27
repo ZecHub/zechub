@@ -1,205 +1,252 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Payment_Processors.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Ṣàtúnṣe Ojúewé"/>
 </a>
 
-# Àwọn Ẹ̀rọ Ìṣiṣẹ́ Ètò Owó-ìsan Zcash
+# Zcash Payment Àwọn Olùṣiṣẹ́ Ìsanwó
 
-Awọn ọna lati gba ZEC gẹgẹbi oniṣowo, ti a ṣe afiwe lẹgbẹẹ. Gbogbo titẹsi ni o ṣayẹwo pẹlu aaye ati API olupese naa lori ** 29 Keje 2026** .
+Àwọn ọ̀nà láti gba ZEC gẹ́gẹ́ bí oníṣòwò, tí a fi wé ara wọn ní ẹ̀gbẹ́gbẹ́. A ṣàyẹ̀wò gbogbo àkọsílẹ̀ nípasẹ̀ ojúlé àti API olùpèsè fúnra rẹ̀ ní **29 July 2026**, àfi Zcash Payment Service, tí a fi kún un ní **1 November 2026**, àti PetraPay, tí a fi kún un ní **9 December 2026**.
 
-Atilẹyin fun awọn ohun-ini aṣiri yipada nigbagbogbo, nitorina ila kọọkan ni ọjọ idanwo tirẹ. Ti o ba n ka eyi lẹhin osu diẹ, ṣayẹwo aaye ti olupese ṣaaju ki o to ṣepọ.
+Ìtìlẹ́yìn fún àwọn ohun ìní Àṣírí máa ń yípadà lọ́pọ̀ ìgbà, nítorí náà ọjọ́ ìmúdájú tirẹ̀ wà lórí ìlà kọ̀ọ̀kan. Tí o bá ń ka èyí ní oṣù mélòó kan lẹ́yìn náà, ṣàyẹ̀wò ojúlé olùpèsè kí o tó ṣepọ̀ mọ́ ọn.
 
 <div class="processor-table">
 
-| Isise ero isise | Ààbò | ZEC tí a dáàbò bò | Olùgbàlejò ara-ẹni | Owo Oniṣowo | Àwọn agbègbè / KYC | Ti jẹ́rìí sí i |
+| Olùṣiṣẹ́ Ìsanwó | Ìtọ́jú | Tí a dáàbò bò ZEC | Ṣiṣẹ́ lórí olupin tirẹ | Owó oníṣòwò | Àwọn agbègbè / KYC | A fìdí rẹ̀ múlẹ̀ |
 |:--|:--|:--|:--|:--|:--|:--|
-| [CipherPay](https://www.cipherpay.app) | Àìsí ìtọ́jú | Bẹ́ẹ̀ni, Orchard nípasẹ̀ Àwọn Àdírẹ́sì Ìṣọ̀kan | Bẹ́ẹ̀ni, orísun ṣíṣí sílẹ̀ | 1% fun isanwo kan, ọfẹ ti o ba jẹ pe o gbalejo funrararẹ | Ko si KYC, awọn agbegbe ko ti sọ | 2026-07-29 |
-| [Olùpèsè BTPay](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) | Kì í ṣe ti àkóso, kọ́kọ́rọ́ ìwò nìkan | Bẹ́ẹ̀ni, a dáàbò bò ó nìkan (Sapling, Orchard, UA) | Bẹ́ẹ̀ni, orísun ṣíṣí sílẹ̀ | Kò sí, ìwọ nìkan ni o san owó nẹ́tíwọ́ọ̀kì nìkan | Àgbáyé, kò sí KYC | 2026-07-29 |
-| [ZGo](https://zgo.cash/) | Àìsí ìtọ́jú | Bẹ́ẹ̀ni, Sapling àti Orchard | Rárá, iṣẹ́ tí a gbàlejò | Ìpàdé tí a ti san tẹ́lẹ̀, a kò tẹ̀ ẹ́ jáde iye owó rẹ̀ | Ko si KYC ti a sọ, awọn agbegbe ko ti sọ | 2026-07-29 |
-| [Flexa](https://flexa.co/) | Oníbàárà ń tọ́jú ara rẹ̀, oníṣòwò sì ń yanjú ìṣòro owó fiat | A ko fi owo pamọ fun onibara, apa gbigba ko si ni akọsilẹ | No | 1% fun isanwo kan | Orílẹ̀-èdè Amẹ́ríkà àti orílẹ̀-èdè SEPA mẹ́tàdínlógójì, ZEC ní EU kò tíì jẹ́rìí sí i | 2026-07-29 |
-| [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) | Àìsí ìtọ́jú nípasẹ̀ àìyípadà | Rárá, àdírẹ́sì tí ó ṣe kedere nìkan | No | 0.5%, tabi 1% pẹlu iyipada | Àgbáyé àyàfi níbi tí a ti kà á léèwọ̀, kò sí KYC láti bẹ̀rẹ̀ | 2026-07-29 |
-| [Plisio (ìlú)](https://plisio.net/accept-zcash) | Custodial, despite marketing | Not documented | No | 0.5% API, 1.5% white label | No KYC to receive | 2026-07-29 |
-| [Owó Binance Pay](https://pay.binance.com/en) | Custodial, off-chain | No, shielded deposits rejected | No | Free wallet to wallet, 0.8% payouts | Geo-restricted, ZEC delisted in FR, ES, IT, PL | 2026-07-29 |
+| [CipherPay](https://www.cipherpay.app) | Kì í ṣe ti olùtọ́jú | Bẹ́ẹ̀ni, Orchard nípasẹ̀ Unified Addresses | Bẹ́ẹ̀ni, orísun rẹ̀ ṣí sílẹ̀ | 1% fún ìsanwó kọ̀ọ̀kan, ọ̀fẹ́ tí o bá gbàlejò rẹ̀ fúnra rẹ | Kò sí KYC, a kò sọ agbègbè | 2026-07-29 |
+| [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) | Kì í ṣe ti olùtọ́jú, viewing key nìkan | Bẹ́ẹ̀ni, ohun tí a dáàbò bò nìkan (Sapling, Orchard, UA) | Bẹ́ẹ̀ni, orísun rẹ̀ ṣí sílẹ̀ | Kò sí, ìwọ nìkan ni o san Owó Nẹ́tíwọ́ọ̀kì | Kárí ayé, kò sí KYC | 2026-07-29 |
+| [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service) | Kì í ṣe ti olùtọ́jú, incoming viewing key nìkan | Bẹ́ẹ̀ni, ohun tí a dáàbò bò nìkan (Sapling àti Orchard) | Bẹ́ẹ̀ni, gbígbàlejò fúnra rẹ̀ nìkan, orísun rẹ̀ ṣí sílẹ̀ | Kò sí, ìwọ nìkan ni o san Owó Nẹ́tíwọ́ọ̀kì | Kò sí àkọọ́lẹ̀, kò sí KYC | 2026-11-01 |
+| [PetraPay](https://www.petrapay.xyz) | Kì í ṣe ti olùtọ́jú | Bẹ́ẹ̀ni, Orchard nìkan, Àdírẹ́sì tuntun fún ìsanwó kọ̀ọ̀kan | Bẹ́ẹ̀ni, orísun rẹ̀ ṣí sílẹ̀ (MIT) | Kò sí owó oníṣòwò, iye tí oníbàárà rí ní àfojúsùn rẹ̀ ní owó swap | Kò sí àkọọ́lẹ̀, kò sí KYC | 2026-12-09 |
+| [ZGo](https://zgo.cash/) | Kì í ṣe ti olùtọ́jú | Bẹ́ẹ̀ni, Sapling àti Orchard | Rárá, iṣẹ́ tí a gbàlejò | Ìgbà iṣẹ́ tí a ti sanwó tẹ́lẹ̀, a kò tẹ iye owó jáde | A kò sọ pé KYC wà, a kò sọ agbègbè | 2026-07-29 |
+| [Flexa](https://flexa.co/) | Oníbàárà ló pa owó rẹ̀ mọ́, oníṣòwò sì gba ìsanwó ní owó ìjọba | Oníbàárà ń ná owó tí a dáàbò bò, a kò ṣàlàyé apá tí ń gbà á | Rárá | 1% fún ìsanwó kọ̀ọ̀kan | US àti àwọn orílẹ̀-èdè 37 SEPA, ZEC ní EU kò tíì jẹ́rìí | 2026-07-29 |
+| [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) | Kì í ṣe ti olùtọ́jú ní ìbẹ̀rẹ̀ | Rárá, Àdírẹ́sì Gbangba nìkan | Rárá | 0.5%, tàbí 1% pẹ̀lú ìyípadà owó | Kárí ayé àyàfi níbi tí a ti fòfin de, kò sí KYC láti bẹ̀rẹ̀ | 2026-07-29 |
+| Plisio — ìsanwó ti dá dúró, ojúlé kò sí | Ti olùtọ́jú, bó tilẹ̀ jẹ́ pé ìpolówó sọ bẹ́ẹ̀ | A kò ṣàkọsílẹ̀ | Rárá | 0.5% API, 1.5% white label | Kò sí KYC láti gba owó | 2026-07-29 |
+| [Binance Pay](https://pay.binance.com/en) | Ti olùtọ́jú, off-chain | Rárá, a kọ àwọn owó tí a fi sílẹ̀ ní ààyè tí a dáàbò bò | Rárá | Àpò Owó sí Àpò Owó ọ̀fẹ́, 0.8% fún ìsanwó jáde | A dín agbègbè kù, ZEC kò sí mọ́ ní FR, ES, IT, PL | 2026-07-29 |
 
 </div>
 
-### Ohun tí àwọn òpó náà túmọ̀ sí ni pé:
+### Ìtumọ̀ àwọn ọwọ̀n
 
-**Ìkáàbò** ni bóyá ẹ̀rọ náà ní ZEC rẹ. tí kò bá sí ìkáàbò túmọ̀ si pé ó lọ sínú àpò-ìpamọ́ tóo ń darí.
+**Ìtọ́jú** túmọ̀ sí bóyá olùṣiṣẹ́ ìsanwó náà di ZEC rẹ mú. Kì í ṣe ti olùtọ́jú túmọ̀ sí pé ó lọ sí Àpò Owó tí ìwọ ń ṣàkóso.
 
-**Shielded ZEC** ni boya o le sanwo sinu adagun-odo ti a fi bo. Transparent nikan tumọ si iye ati awọn adirẹsi jẹ gbangba lori blockchain naa.
+**Tí a dáàbò bò ZEC** túmọ̀ sí bóyá a lè sanwó sí ọ sínú Púùlù tí a dáàbò bò. Gbangba nìkan túmọ̀ sí pé iye owó àti Àdírẹ́sì Kírípítò wà ní gbangba lórí blockchain.
 
-** Self-host** ni boya o le ṣiṣe awọn software ara rẹ, pẹlu ko si ile ise ninu arin.
+**Ṣiṣẹ́ lórí olupin tirẹ** túmọ̀ sí bóyá o lè ṣiṣẹ́ sọ́fítíwè náà fúnra rẹ, láìsí ilé-iṣẹ́ kankan láàárín.
 
-**Owó oníṣòwò** kò ní àwọn owó ẹ̀rọ Zcash, tí ẹnìkan ń san nínú gbogbo ọ̀ràn.
+**Owó oníṣòwò** kò ní Zcash Owó Nẹ́tíwọ́ọ̀kì, tí ẹnì kan máa ń san ní gbogbo ọ̀ràn.
 
-Níbi tí olùpèsè kò bá ti tẹ nǹkan kan jáde, àkọsílẹ̀ náà sọ pé "kò wí" tàbí "kì í ṣe ìwé-ìwé", dípò kí ó máa rò. Èyí kì í ṣe ohun tó jọ "bẹ́ẹ̀ kọ́".
+Níbi tí olùpèsè kò ti tẹ ìsọfúnni kan jáde, àkọọ́lẹ̀ náà máa sọ pé “a kò sọ” tàbí “a kò ṣàkọsílẹ̀,” dípò kí a máa ṣe àfojúsùn. Èyí kò túmọ̀ sí “kò sí.”
 
-### Èwo ni kó o yàn?
+### Èwo ni o yẹ kí o yan
 
-Fun aṣiri ati iṣakoso ti o pọ julọ, lo ** BTCPay Server** tabi a-ara ẹni ni alejo gbigba ** CipherPay. Awọn mejeeji jẹ aabo, orisun ṣiṣi, ko si awọn owo fun ọ.
+Fún Àṣírí àti ìṣàkóso tó pọ̀ jù, lo **BTCPay Server**, **CipherPay** tí o gbàlejò fúnra rẹ, tàbí **Zcash Payment Service** tí o bá lè fi díẹ̀ koodu kún ojúlé rẹ. Gbogbo wọn ni a dáàbò bò, orísun wọn ṣí sílẹ̀, wọn kò sì di owó kankan mú fún ọ.
 
-Tó o bá fẹ́ gba owó ní ilé ìtajà dípò orí ayélujára, lo **Flexa**.
+Fún gbígba ìsanwó ní ṣọ́ọ̀bù dípò lórí ayélujára, lo **Flexa**.
 
-Fun ẹnu-ọna ti o gbalejo nibiti awọn sisanwo ṣiṣanwọle ṣe itẹlọrun, lo ** NOWPayments** tabi ** Plisio.
+Fún ẹnu-ọ̀nà ìsanwó tí a gbàlejò tí ìsanwó Gbangba bá ṣeé gbà, lo **NOWPayments**. **Plisio** ti dá ìsanwó dúró, ojúlé rẹ̀ kò sì ṣí mọ́ (wo ìkéde tó ní ọjọ́ tó wà nínú àkọọ́lẹ̀ rẹ̀ ní ìsàlẹ̀), nítorí náà má ṣe yàn án.
 
-ìkìlọ̀ kan tó yẹ kí a tún sọ: olùṣiṣẹ́ tí ó jẹ́ aláyọjú nìkan máa ń tẹ iye owó àti àdírẹ́sì gbogbo àsanwó jáde lórí ẹ̀rọ-ìpínlẹ̀. pẹlú àwọn oníṣẹ́ ìṣọ́ ti kò ní alábòójútó, o fi kókó wíwo rẹ sílẹ̀ fún ilé iṣẹ́ náà láti rí i bí wọ́n bá ṣe san án bó tilẹ̀ jẹ pé wọn ò lè ná an. gbígbé ara ẹni ni ọ̀nà kan ṣoṣo lati yàgò fún èyí.
+Ohun kan tí ó yẹ kí a tún sọ ni pé: olùṣiṣẹ́ ìsanwó tí Gbangba nìkan ni ń tẹ gbogbo iye ìsanwó àti Àdírẹ́sì Kírípítò jáde ní gbangba lórí blockchain. Pẹ̀lú olùṣiṣẹ́ ìsanwó kankan tí a gbàlejò tí kì í ṣe ti olùtọ́jú, o máa fún un ní viewing key rẹ, nítorí náà ilé-iṣẹ́ náà lè rí ìsanwó rẹ bó tilẹ̀ jẹ́ pé kò lè ná wọn. Gbigbàlejò fúnra rẹ ni ọ̀nà kan ṣoṣo láti yẹra fún èyí.
 
 <div class="processor-note">
 
-** ìkìlọ̀ iṣẹ́ ZGo, 29 July 2026.** Ìsọlẹyìn ZGo ní api.zgo.cash dá HTTP 503 padà lórí gbogbo àwọn àlàfo nígbà tí ojúewé yìí ń yẹra wò. Àkànṣe náà kò ti jáwọ́ àti olùtọjú rẹ̀ wà nínú ìgbòkègbodò láwùjọ oṣù yìí, ṣùgbọ́n rí i dájú pé ètò náà n ṣiṣẹ kí o tó gbára lé e.
+**Ìkìlọ̀ iṣẹ́ ZGo, 29 July 2026.** Backend ZGo tó wà ní api.zgo.cash dá HTTP 503 padà lórí gbogbo endpoint nígbà tí a ń ṣàyẹ̀wò ojúewé yìí. A kò kọ iṣẹ́ náà sílẹ̀, olùtọ́jú rẹ̀ sì ń ṣiṣẹ́ láàárín àwùjọ ní oṣù yìí, ṣùgbọ́n jẹ́rìí pé iṣẹ́ náà ń ṣiṣẹ́ kí o tó gbẹ́kẹ̀ lé e.
 
 </div>
 
 ---
 
 ## [CipherPay](https://www.cipherpay.app) <img src="/content-images/cipherpay-mark.png" alt="CipherPay logo" class="processor-logo" />
-- **Irú ìtìlẹyìn**: Aṣọ́ (Orchard, nípasẹ̀ Adirẹsi Àjọṣe)
-- Àpèjúwe: Gbígba Zcash ní ìṣẹ́jú, Kò sí ààbò, kò si oníbàárà kankan tí ó mọ̀ nípa rẹ̀, kò sì sí alákọ̀wé.
-- ** URL**: ì í ë ¤ì 'ë¦¬í ̧ê° [CipherPay](https://www.cipherpay.app)
+- **Irú Ìtìlẹ́yìn**: Tí a dáàbò bò (Orchard, nípasẹ̀ Unified Addresses)
+- **Àpèjúwe**: Gba Zcash láàárín ìṣẹ́jú díẹ̀, Kì í ṣe ti olùtọ́jú, Kò sí dátà olùrà, Kò sí alárinà.
+- **URL**: [CipherPay](https://www.cipherpay.app)
 <img src="/content-images/cipherpay-mark.png" alt="CipherPay logo" width="200" hidden />
 
-O fún CipherPay ní kókó tí o lè rí nìkan, kí owó náà sì lọ sí àpamọ́ rẹ kò fi gba àwọn ìnáwó kankan. Ó máa ń lo àdírésì tuntun fún gbogbo ìwé-ìwé ọ̀fẹ́.
+O fún CipherPay ní viewing key tí a lè fi wò nìkan, nítorí náà ìsanwó máa ń lọ tààrà sí Àpò Owó tirẹ, kò sì di owó kankan mú. Ó máa ń lo Àdírẹ́sì tuntun fún invoice kọ̀ọ̀kan.
 
-Orchard only. There is no Sapling or transparent support, even though the repository README mentions Sapling.
+Orchard nìkan. Kò sí Sapling tàbí ìtìlẹ́yìn Gbangba, bí ó tilẹ̀ jẹ́ pé README ibi ìpamọ́ koodu mẹ́nuba Sapling.
 
-O jẹ 1% fun isanwo, ati pe ko si nkankan ti o ba ṣiṣẹ ni ara rẹ. Gbogbo ohun naa wa ni orisun ṣiṣi, bi Rust alakomeji pẹlu SQLite tabi gẹgẹbi aworan Docker. Ko si KYC, ati awọn olutaja ko nilo akọọlẹ kan.
+Ó jẹ́ 1% fún ìsanwó kọ̀ọ̀kan, kò sì ná ohunkóhun rárá tí o bá ṣiṣẹ́ rẹ fúnra rẹ. Gbogbo rẹ̀ jẹ́ orísun ṣíṣí, gẹ́gẹ́ bí binary Rust pẹ̀lú SQLite tàbí gẹ́gẹ́ bí àwòrán Docker. Kò sí KYC, àwọn olùrà kò sì nílò àkọọ́lẹ̀.
 
-Àwọn ìsowọ́pọ̀ náà ní Shopify, WooCommerce, REST API kan, àtìlẹyìn tí a gbalejo, àwọn ìjápọ̀ owó-sanwó àti QR ẹni.
+Àwọn ìṣọ̀kan rẹ̀ bo Shopify, WooCommerce, REST API, ìsanwó tí a gbàlejò, àwọn ìjápọ̀ ìsanwó àti QR fún ìsanwó ojúkojú.
 
-ohun méjì láti gbé yẹ̀ wò. ó ti jáde ní oṣù kejì ọdún 2026 kò sì sí àyẹ̀wò ìpamọ́ tí a tẹ̀ jáde. àti lórí ipele onílé, òsìsẹ́ ń mú kókó wíwo rẹ lọ́wọ́ kí ó lè rí àwọn owó ọ̀fẹ́ rẹ. gbígbé ara ẹni kúrò nínú èyí. iye owo tó wà lábẹ́ ìdènà náà jẹ́ ìkẹyìn pẹ̀lú, nítorí náà èrè padà nílò pé kí olùrajà fún ẹ ní àdírẹ́sì kan. bí o bá ṣe é ni, ìwọ yóò gba gbogbo owó yìí láìṣe ohunkóhun mìíràn ju dídáwó sílẹ̀ lọ. ṣùgbọ́n nígbàtí wọ́n bá fi kọǹpútà ránṣẹ
+Ohun méjì ló yẹ kí o ronú lé lórí. A ṣe ìfilọ́lẹ̀ rẹ̀ ní February 2026, kò sì sí àyẹ̀wò ààbò tí a tẹ jáde. Ní ipele tí a gbàlejò, olùṣiṣẹ́ ni ó di viewing key rẹ mú, nítorí náà ó lè rí ìsanwó rẹ. Gbigbàlejò fúnra rẹ máa ń mú ìṣòro yẹn kúrò. Ìsanwó tí a dáàbò bò tún máa ń parí tán, nítorí náà fún ìsanpadà, olùrà gbọ́dọ̀ fún ọ ní Àdírẹ́sì kan.
 
-** Àtúnyẹ̀wò ìkẹyìn:** 2026-07-29
+**Ìjẹ́rìí tó kẹ́yìn:** 2026-07-29
 
 ---
 
 ## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) <img src="/content-images/btcpay-mark.png" alt="BTCPay Server logo" class="processor-logo" />
-- **Irú ìtìlẹyìn**: Aṣọ́ nìkan (Sapling, Orchard, Unified Address)
-- **Àpèjúwe**: BTCPay Server jẹ àlẹmọ̀ ìmọ, ti ara-gbalejo cryptocurrency owo isise.
-- ** URL**: ì í ë ¤ì 'ë¦¬í ̧ê° [BTCPay Olùpèsè](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
+- **Irú Ìtìlẹ́yìn**: Tí a dáàbò bò nìkan (Sapling, Orchard, Unified Address)
+- **Àpèjúwe**: BTCPay Server jẹ́ olùṣiṣẹ́ ìsanwó cryptocurrency orísun ṣíṣí tí a gbàlejò fúnra ẹni.
+- **URL**: [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
 <img src="/content-images/btcpay-mark.png" alt="BTCPay Server logo" width="200" hidden />
 
-Àṣàyàn tó lágbára jùlọ lórí ìpamọ́. Ìsọ̀rí àpò-ìwé rẹ jẹ wíwo nìkan, kò sì ní irúgbìn tàbí kókó àṣírí kankan, nítorí náà kódà àwọn olùgbàrá tí wọ́n ti ṣe jàǹbá ò lè ná owó yín.
+Èyí ni àṣàyàn tó lágbára jù lọ nípa ìtọ́jú. Backend Àpò Owó rẹ̀ kì í ṣe ohun tí a lè ná, kò sì di seed tàbí kọ́kọ́rọ́ aṣírí mú, nítorí náà bí ẹnì kan bá ti gba olupin náà, kò lè ná owó rẹ.
 
-Aṣọ́ nìkan, tó bo Sapling, Orchard àti Adirẹsi Àjọpọ̀. Kò sí ààbò tí ó ṣe kedere, nítorí náà má ṣètò ní ìtòsí ẹyọ kan.
+Tí a dáàbò bò nìkan, ó bo Sapling, Orchard àti Unified Addresses. Kò sí àṣàyàn àtìlẹ́yìn Gbangba, nítorí náà má ṣe gbèrò pé ó wà.
 
-Lati fi sori ẹrọ o nilo btcpay-zcash Docker forklift lori feat/zec ẹka, pẹlu a wiwo bọtini okeere lati apamọwọ bi Zkool tabi Zingo. Nipa aiyipada ti o sọrọ si lightwalletd latọna jijin, tabi o le ṣiṣe Zebra ati lightwallettd ara rẹ.
+Láti fi í sórí ẹrọ, o nílò ẹ̀ka btcpay-zcash Docker lórí ẹ̀ka feat/zec, pẹ̀lú viewing key tí a kó jáde láti inú Àpò Owó bíi Zkool tàbí Zingo. Ní ìbẹ̀rẹ̀, ó máa ń bá lightwalletd tó jìnnà sọ̀rọ̀, tàbí o lè ṣiṣẹ́ Zebra àti lightwalletd fúnra rẹ.
 
-Ìdánwò kan láti mọ̀ nípa: àfikún náà ńlo apamọwọ Zcash kan fún gbogbo ilé ìtajà lórí ẹyọ, nítorí náà má ṣe fi ṣiṣẹ́ ní orí àwọn ohun-èlò tí a pín. Àwòrán owó onílé-ìjàtà ni wọ́n ti n ṣiṣẹ́ lé e lọ́wọ́ báyìí.
+Ààlà kan ni pé: plugin náà máa ń lo Àpò Owó Zcash kan ṣoṣo fún gbogbo ṣọ́ọ̀bù tó wà lórí àpẹẹrẹ kan, nítorí náà má ṣe ṣiṣẹ́ rẹ lórí olupin tí ẹlòmíràn tún ń lò. Wọ́n ń ṣiṣẹ́ lórí Àpò Owó lọ́tọ̀ọ̀tọ̀ fún ṣọ́ọ̀bù kọ̀ọ̀kan.
 
-Kò sí owó fún ẹ̀rọ náà fúnra rẹ. O sanwó ìsopọ́ Zcash àti ohunkóhun tí ó jẹ mọ́ àtìléyìn ilé-ìtura yín.
+Sọ́fítíwè náà fúnra rẹ̀ kò ní owó. O san Owó Nẹ́tíwọ́ọ̀kì Zcash àti iye owó gbígbàlejò rẹ.
 
-** Àtúnyẹ̀wò ìkẹyìn:** 2026-07-29
+**Ìjẹ́rìí tó kẹ́yìn:** 2026-07-29
+
+---
+
+## [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
+- **Irú Ìtìlẹ́yìn**: Tí a dáàbò bò nìkan (Sapling àti Orchard)
+- **Àpèjúwe**: Olùṣiṣẹ́ Zcash payment ọ̀fẹ́ tí a gbàlejò fúnra rẹ fún àwọn oníṣòwò lórí ayélujára, tí a ń ṣiṣẹ́ gẹ́gẹ́ bí àpótí Docker tàbí tí a fi sínú app gẹ́gẹ́ bí crate Rust.
+- **URL**: [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
+
+Olùṣiṣẹ́ MIT ọ̀fẹ́, orísun rẹ̀ ṣí sílẹ̀, Andrew Arnott ló ṣe é, ó sì ti ń lò ó fún ìsanwó gidi nínú app tirẹ̀.
+
+Incoming viewing key (UIVK) nìkan ni ó máa ń di mú. Ó lè rí ìsanwó tó dé ṣùgbọ́n kò lè ná wọn, nítorí náà bí ẹnì kan bá ti gba olupin náà, kò lè gbé owó rẹ kúrò. Kọ́kọ́rọ́ náà wà lórí olupin tirẹ, nítorí náà kò sí ilé-iṣẹ́ tó lè rí ìsanwó rẹ pẹ̀lú.
+
+Checkout kọ̀ọ̀kan máa ń gba Unified Address tuntun pẹ̀lú àwọn receiver Sapling àti Orchard, láìsí receiver Gbangba. Ìsanwó máa ń lọ tààrà sí Àpò Owó tirẹ.
+
+Kò sí owó, àkọọ́lẹ̀ tàbí ìwọ̀n lílò. O san Owó Nẹ́tíwọ́ọ̀kì Zcash àti owó gbígbàlejò rẹ.
+
+A gbàlejò rẹ fúnra rẹ nìkan: àpótí Docker kan, tàbí crate Rust kan nínú app tí o ti ń ṣiṣẹ́ tẹ́lẹ̀. Ó ka chain láti inú olupin lightwalletd tí o yàn, nítorí náà o kò nílò Nódù Kíkún.
+
+Ṣíṣe é tán nílò koodu, kì í ṣe plugin. Ojúlé rẹ máa ń béèrè àdírẹ́sì ìsanwó àti koodu QR lọ́wọ́ iṣẹ́ náà nígbà checkout, iṣẹ́ náà sì máa ń sọ fún ojúlé rẹ nígbà tí owó bá dé nípasẹ̀ àwọn webhook tí a ti fọwọ́ sí. Client npm kan wà fún àwọn backend JavaScript àti TypeScript, àti [demo store](https://github.com/nerdcash/zcash-payment-demo-store) orísun ṣíṣí kan tí o lè ṣe àfarawé. Kò sí plugin Shopify tàbí WooCommerce, nítorí náà o nílò láti ṣàkóso koodu ojúlé rẹ, tàbí Olùdàgbàsókè Sọ́fítíwè tó lè ṣe é.
+
+Ohun tó yẹ kí o ronú lé lórí. Ó ṣì jẹ́ tuntun: ibi ìpamọ́ koodu rẹ̀ bẹ̀rẹ̀ ní June 2026, client npm wà ní ẹ̀dà 0.1, kò tíì sí ìtújáde tí a fi àmì sí, kò sì sí àyẹ̀wò ààbò tí a tẹ jáde. API rẹ̀ kò ní ìwọlé tirẹ̀, nítorí náà fi í sí nẹ́tíwọ́ọ̀kì aládàáni, má sì ṣí i sí ayélujára láé. Bákan náà, bí ó ti rí pẹ̀lú gbogbo ìsanwó tí a dáàbò bò, fún ìsanpadà, olùrà gbọ́dọ̀ fún ọ ní Àdírẹ́sì kan.
+
+**Ìjẹ́rìí tó kẹ́yìn:** 2026-11-01
+
+---
+
+## [PetraPay](https://www.petrapay.xyz)
+- **Irú Ìtìlẹ́yìn**: Tí a dáàbò bò nìkan (Orchard)
+- **Àpèjúwe**: Ẹnu-ọ̀nà ìsanwó tí kì í ṣe ti olùtọ́jú, níbi tí àwọn oníbàárà ti lè san owó pẹ̀lú token tó lé ní 190, oníṣòwò sì gba ZEC tí a dáàbò bò.
+- **URL**: [PetraPay](https://www.petrapay.xyz)
+
+Àwọn oníbàárà lè san pẹ̀lú USDC, ETH, SOL, BTC tàbí token mìíràn, swap NEAR Intents sì ń fi ZEC tí a dáàbò bò ránṣẹ́ sí Àpò Owó tirẹ. Àwọn oníbàárà tún lè san ZEC tí a dáàbò bò tààrà pẹ̀lú QR ZIP-321. PetraPay sọ pé kò di owó tàbí kọ́kọ́rọ́ mú láé, àwọn ìwé ìtọ́sọ́nà rẹ̀ àti koodu (MIT) orísun ṣíṣí sì fìdí èyí múlẹ̀.
+
+O fún un ní àkójọpọ̀ Unified Addresses láti inú Àpò Owó rẹ, invoice tàbí checkout kọ̀ọ̀kan sì máa ń lo tuntun kan. Kò béèrè viewing key láé. Ó gba àwọn Àdírẹ́sì tó ní receiver Orchard nìkan, ó sì kọ àwọn ti Sapling nìkan àti àwọn Gbangba.
+
+O lè ta ọjà nípasẹ̀ invoice, àwọn ìjápọ̀ ìsanwó tí a lè tún lò, checkout tí a gbàlejò, bọ́tìnì npm “San pẹ̀lú PetraPay”, REST API pẹ̀lú àwọn webhook tí a fọwọ́ sí, tàbí app títà ní ibi ìtajà Android kan tó lè tẹ ìwé-ẹ̀rí jáde. Àwọn àkọọ́lẹ̀ jẹ́ àwọn kọ́kọ́rọ́ tí a mú jáde láti inú ọ̀rọ̀-ìkọ̀kọ̀ ọ̀rọ̀ 12 tí a tọ́jú sínú browser, nítorí náà kò sí ímeèlì, ọ̀rọ̀ aṣínà tàbí KYC. O tún lè ṣiṣẹ́ àpẹẹrẹ tirẹ.
+
+Oníṣòwò máa ń gba iye gangan tí a sọ fún checkout. A fi owó swap àti Owó Nẹ́tíwọ́ọ̀kì sínú àfojúsùn tí oníbàárà rí, àpẹẹrẹ tí a gbàlejò sì lè fi owó iṣẹ́ kun un, èyí tí a máa fi hàn nínú àfojúsùn náà.
+
+Ohun tó yẹ kí o ronú lé lórí. Ó ṣì jẹ́ tuntun: ibi ìpamọ́ koodu rẹ̀ bẹ̀rẹ̀ ní September 2026, package npm sì wà ní ẹ̀dà 0.1.0. Apá swap náà hàn ní gbangba lórí chain ti ẹni tó sanwó àti lórí olùṣàwárí NEAR Intents, ṣùgbọ́n olùgbà tí a dáàbò bò tí a sì lò lẹ́ẹ̀kan ṣoṣo máa ń dènà kí a tó so àwọn ìsanwó rẹ pọ̀. README rẹ̀ sọ pé a ṣàyẹ̀wò ìsanwó Orchard pẹ̀lú àfojúsùn gidi, ṣùgbọ́n wọn kò tíì ṣe ìsanwó láti ìbẹ̀rẹ̀ dé òpin pẹ̀lú owó tí a fi sílẹ̀. Kò sí àyẹ̀wò ààbò tí a tẹ jáde. Bákan náà, bí ó ti rí pẹ̀lú gbogbo ìsanwó tí a dáàbò bò, fún ìsanpadà, olùrà gbọ́dọ̀ fún ọ ní Àdírẹ́sì kan.
+
+**Ìjẹ́rìí tó kẹ́yìn:** 2026-12-09
 
 ---
 
 ## [ZGo](https://zgo.cash/) <img src="/content-images/zgo-prp2-497679039b.webp" alt="ZGo logo" class="processor-logo" />
-- **Support Type**: Shielded (Sapling and Orchard)
-- **Àpèjúwe**: ZGo jẹ́ ètò ìsanwó orí ẹ̀rọ tí ó ń lọ tààrà láti ọ̀dọ̀ oníbàárà rẹ sí ìwọ, láìsí ẹnikẹta tó wà nídìí.
-- ** URL**: ì í ë ¤ì 'ë¦¬í ̧ê° [ZGo](https://zgo.cash/)
+- **Irú Ìtìlẹ́yìn**: Tí a dáàbò bò (Sapling àti Orchard)
+- **Àpèjúwe**: ZGo jẹ́ pèẹpẹ ìsanwó ẹ̀rọ itanna tó ń lọ tààrà láti ọ̀dọ̀ oníbàárà sí ọ, láìsí ẹnikẹ́ta kankan.
+- **URL**: [ZGo](https://zgo.cash/)
 <img src="/content-images/zgo-prp2-497679039b.webp" alt="ZGo logo" width="200" hidden />
 
-A till o ṣiṣe ni a aṣàwákiri, ki kan laptop, tabulẹti tabi foonu di awọn owo. nibẹ jẹ tun ohun WooCommerce afikun ati REST API. ti wa ni itumọ nipasẹ Vergara Technologies ati fifun nipa Zcash Community Grants, pẹlu awọn gbigbe lati zcashd to Zebra .
+Ibi ìsanwó tí o ń ṣiṣẹ́ nínú browser ni, nítorí náà kọ̀ǹpútà alágbèéká, tablet tàbí fóònù lè di ibi tí a ti ń sanwó. Plugin WooCommerce àti REST API tún wà. Vergara Technologies ló kọ́ ọ, Zcash Community Grants sì ni ó pèsè owó ìnáwó, títí kan ìyípadà láti zcashd sí Zebra.
 
-Owó náà á wá máa lọ látọ̀dọ̀ oníbàárà rẹ, ó sì máa wà ní àpamọ́ra. Kò séèyàn tó lè ṣe bẹ́ẹ̀.
+Owó máa ń lọ láti ọ̀dọ̀ oníbàárà tààrà sí Àpò Owó rẹ, láìsí ẹnikẹ́ni láàárín.
 
-Shielded, covering Sapling and Orchard through Unified Addresses, and it follows ZIP 321. No current source says it handles transparent addresses, so this page no longer claims that it does.
+A ti dáàbò bò ó, ó sì bo Sapling àti Orchard nípasẹ̀ Unified Addresses, ó sì tẹ̀lé ZIP 321. Kò sí orísun tó wà lọ́wọ́lọ́wọ́ tó sọ pé ó lè lo àwọn Àdírẹ́sì Gbangba, nítorí náà ojúewé yìí kò tún sọ bẹ́ẹ̀ mọ́.
 
-O ko le ṣe adani ara rẹ. ZGo nṣiṣẹ awọn amayederun Zcash fun ọ ati pe o tẹjade itọsọna iṣafihan kankan. orisun naa jẹ gbangba lori olupin Git ti olutọju, botilẹjẹpe eniyan daakọ GitLab nigbagbogbo rii ni digi 2022 kan.
+O kò lè gbàlejò rẹ fúnra rẹ ní ti gidi. ZGo ló ń ṣiṣẹ́ amáyédẹrùn Zcash fún ọ, kò sì tẹ ìtọ́sọ́nà fífi sori ẹrọ jáde. Orísun koodu náà wà ní gbangba lórí Git server ti olùtọ́jú fúnra rẹ̀, bó tilẹ̀ jẹ́ pé ẹ̀dà GitLab tí ọ̀pọ̀ ènìyàn sábà máa ń rí jẹ́ àwòkọ àtijọ́ ti 2022.
 
-Kò sí ìnáwó kankan. ZGo ń ta àwọn ìpàdé tí wọ́n ti san owó fún tẹ̀lẹ̀, ó sì nílò àpérò Pro fun WooCommerce, ṣùgbọ́n ojúewé iye owo kò ṣeé dé nísinsìnyí, nítorí náà a ò sọ iye kan lórí rẹ̀.
+Kò tún jẹ́ ọ̀fẹ́. ZGo ń ta àwọn ìgbà iṣẹ́ tí a ti sanwó tẹ́lẹ̀, ó sì nílò ìgbà iṣẹ́ Pro fún WooCommerce, ṣùgbọ́n ojúewé iye owó kò sí lọ́wọ́lọ́wọ́, nítorí náà a kò sọ iye kankan níbí.
 
-** Àtúnyẹ̀wò ìkẹyìn:** 2026-07-29
+**Ìjẹ́rìí tó kẹ́yìn:** 2026-07-29
 
 ---
 
 ## [Flexa](https://flexa.co/) <img src="/content-images/flexa-mark.png" alt="Flexa logo" class="processor-logo" />
-- **Irú ìtìlẹyìn**: Àwọn oníbàárà ń náwó láìsí ààbò, àwọn tó gba owó náà kò ní ìwé-ìwé kankan.
-- **Àpèjúwe**: Flexa jẹ́ àkànṣe ìsanwó tí ó ń jé kí àwọn oníbàárà ná owó orí, títí kan Zcash ní ilé-ìtajà láti inú apamọwọ ti ara ẹni.
-- ** URL**: ì í ë ¤ì 'ë¦¬í ̧ê° [Flexa](https://flexa.co/)
+- **Irú Ìtìlẹ́yìn**: Oníbàárà ń ná owó tí a dáàbò bò, a kò ṣàkọsílẹ̀ apá tí ń gbà á
+- **Àpèjúwe**: Flexa jẹ́ nẹ́tíwọ́ọ̀kì ìsanwó tó jẹ́ kí àwọn oníbàárà ná àwọn ohun ìní ẹ̀rọ, títí kan Zcash, ní àwọn ibi títà ọjà láti inú Àpò Owó tí wọ́n ń ṣàkóso fúnra wọn.
+- **URL**: [Flexa](https://flexa.co/)
 <img src="/content-images/flexa-mark.png" alt="Flexa logo" width="200" hidden />
 
-Flexa kìí ṣe àyè ìsanwó, nítorí náà kì í se pàṣípààrọ̀ fún àwọn yòókù níbí. Olówò ṣí apamọwọ tí ó jẹ́ kí Flexa ṣiṣẹ bí Zodl, fi kóòdì ìgbà kan hàn, ilé-ìtajà sì ṣàyẹ̀wò rẹ̀. Kò sí ìwé owó ZEC àti kò sí ohun èlò e-commerce kankan.
+Flexa kì í ṣe ẹnu-ọ̀nà checkout, nítorí náà kì í ṣe swap fún àwọn yòókù níbí. Oníbàárà ṣí Àpò Owó tó ṣeé lò pẹ̀lú Flexa bíi Zodl, ó fi koodu ìgbà kan ṣoṣo hàn, ṣọ́ọ̀bù náà sì ṣàyẹ̀wò rẹ̀. Kò sí invoice ZEC tàbí plugin e-commerce.
 
-The customer keeps their own coins until the moment they pay. You as the merchant never receive ZEC. Flexa settles with you in the currency you choose, so the crypto side is handled by them.
+Oníbàárà pa owó tirẹ̀ mọ́ títí di àkókò tí ó fi sanwó. Ìwọ gẹ́gẹ́ bí oníṣòwò kì í gba ZEC rárá. Flexa ń sanwó fún ọ ní owó tí o yàn, nítorí náà àwọn ọ̀ràn cryptocurrency wà lọ́wọ́ wọn.
 
-Flexa's own announcement describes the Zcash integration as paying with shielded ZEC. Ohun ti adirẹsi iru gba to Flexa ni ko si ibi kan wa atejade.
+Ìkéde ti Flexa fúnra rẹ̀ ṣàpèjúwe ìṣọ̀kan Zcash gẹ́gẹ́ bí sísanwó pẹ̀lú ZEC tí a dáàbò bò. A kò tẹ irú Àdírẹ́sì tí Flexa ń gba owó sí jáde ní ibikíbi.
 
-Owó náà jẹ 1% fún ìsanwó kan, tí a fi àyípadà àti ìṣọ́ sí láìṣe pé ó ní owó tó ń wọlé.
+Owó náà jẹ́ 1% fún ìsanwó kọ̀ọ̀kan, ó sì ní ìyípadà owó àti ìtọ́jú láìsí owó àfikún.
 
-O ṣiṣẹ ni Amẹrika ati, lati Oṣu Keje ọdun 2026, ni awọn orilẹ-ede 37 SEPA ati agbegbe. Boya ZEC le ṣee lo paapaa ni Yuroopu ko sọ.
+Ó ń ṣiṣẹ́ ní United States àti, láti July 2026, ní àwọn orílẹ̀-èdè àti agbègbè SEPA 37. A kò sọ bóyá a lè ná ZEC pàtó ní Europe.
 
-** Àtúnyẹ̀wò ìkẹyìn:** 2026-07-29
+**Ìjẹ́rìí tó kẹ́yìn:** 2026-07-29
 
 ---
 
 ## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) <img src="/content-images/nowpayments-wordmark.png" alt="NOWPayments logo" class="processor-logo processor-logo-wide" />
-- **Irú ìtìlẹyìn**: Ìríjú nìkan ni.
-- **Àpèjúwe**: NOWPayments jẹ́ ẹnu ọ̀nà ìsanwó crypto tí ó fún àwọn oníṣòwò láàyè láti gba owó Zcash àti ọrẹ ni rọọrun.
-- ** URL**: ì í ë ¤ì 'ë¦¬í ̧ê° [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
+- **Irú Ìtìlẹ́yìn**: Gbangba nìkan
+- **Àpèjúwe**: NOWPayments jẹ́ ẹnu-ọ̀nà ìsanwó crypto tó jẹ́ kí àwọn oníṣòwò gba Zcash payments àti ọrẹ ní ìrọ̀rùn.
+- **URL**: [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
 <img src="/content-images/nowpayments-wordmark.png" alt="NOWPayments logo" width="200" hidden />
 
-Ko si atilẹyin aabo. iwe aṣẹ wọn sọ fun ọ lati ṣeto adirẹsi ṣiṣanwọle kan fun Zcash, ati pe ZEC nikan ni owo ti wọn yan ọna yẹn. gbogbo isanwo ti o gba jẹ gbangba lori blockchain.
+Kò sí ìtìlẹ́yìn fún ohun tí a dáàbò bò. Ìwé ìtọ́sọ́nà wọn sọ fún ọ láti ṣètò Àdírẹ́sì Gbangba fún Zcash, ZEC sì ni owó ẹyọ kan ṣoṣo tí wọ́n sọ ní pàtó ní ọ̀nà yẹn. Gbogbo ìsanwó tí o bá gba wà ní gbangba lórí blockchain.
 
-Ko si ààbò nípasẹ̀ ìpilẹ̀ṣẹ. FAQ wọn sọ pé àwọn kò fi owó pamọ́ àti wípé wọn kì í kókó ìdánilójú mọ́ rárá. Àṣedégbé àbò wà láìsí ìdí, nítorí náà ṣayẹwo ètò àkọsílẹ̀ rẹ bí o bá fẹ láti dá ara ẹ lójú.
+Kì í ṣe ti olùtọ́jú ní ìbẹ̀rẹ̀. FAQ wọn sọ pé wọn kì í tọ́jú owó, wọn kì í sì di kọ́kọ́rọ́ aṣírí mú láé. Ìwọ̀ntúnwọ̀nsì ìtọ́jú àṣàyàn wà, nítorí náà ṣàyẹ̀wò ètò àkọọ́lẹ̀ rẹ bí o bá fẹ́ dájú.
 
-Fees are 0.5% for a straight payment, or 1% for multi-currency, fixed-rate, or "fee paid by user" payments, with network fees on top.
+Owó jẹ́ 0.5% fún ìsanwó tààrà, tàbí 1% fún owó púpọ̀, iye tí a dì mú, tàbí ìsanwó tí “olùlò san owó”, pẹ̀lú Owó Nẹ́tíwọ́ọ̀kì lórí rẹ̀.
 
-O ko nilo KYC lati bẹrẹ gbigba crypto, nikan lati yọ owo fiat.
+Ó wà káàkiri àgbáyé àyàfi níbi tí òfin ti fòfin de. O kò nílò KYC láti bẹ̀rẹ̀ gbígba cryptocurrency, ṣùgbọ́n o nílò rẹ̀ láti yọ owó ìjọba jáde.
 
-** Àtúnyẹ̀wò ìkẹyìn:** 2026-07-29
+**Ìjẹ́rìí tó kẹ́yìn:** 2026-07-29
 
 ---
 
-## [Plisio](https://plisio.net/accept-zcash) <img src="/content-images/plisio-wordmark.png" alt="Plisio logo" class="processor-logo processor-logo-wide" />
-- **Irú ìtìlẹyìn**: Òróró (kò sí àkọsílẹ̀)
-- **Àpèjúwe**: Plisio jẹ́ ìlẹ̀kùn owó-ìṣírò tí ó ń fún àwọn ilé iṣẹ́ láyè láti gba owo Zcash.
-- ** URL**: ì í ë ¤ì 'ë¦¬í ̧ê° [Plisio (ìlú)](https://plisio.net/accept-zcash)
+## Plisio <img src="/content-images/plisio-wordmark.png" alt="Plisio logo" class="processor-logo processor-logo-wide" />
+
+> **Ojúlé kò sí — a ṣàyẹ̀wò rẹ̀ ní 16 December 2026.** plisio.net kò tún fara hàn nínú DNS, nítorí náà a ti yọ àwọn ìjápọ̀ sí i kúrò lójúewé yìí. Nígbà tí a ṣàyẹ̀wò ojúlé náà gbẹ̀yìn, ní 12 November 2026, ojúewé ìbẹ̀rẹ̀ rẹ̀ sọ pé ìsanwó tó ń wọlé àti tó ń jáde ti dá dúró fún ìgbà díẹ̀ nígbà tí iṣẹ́ ìmúpadàbọ̀sípò ń lọ lọ́wọ́. Má ṣe fi owó ránṣẹ́ sí Plisio àyàfi tí ojúlé olùpèsè bá tún wà, tí ó sì jẹ́rìí pé ìsanwó ti tún bẹ̀rẹ̀. A ṣe àtúnyẹ̀wò àwọn àlàyé owó, ìtọ́jú àti ìtìlẹ́yìn Àdírẹ́sì tó wà ní ìsàlẹ̀ gbẹ̀yìn ní 29 July 2026, a kò sì tún jẹ́rìí wọn.
+
+- **Irú Ìtìlẹ́yìn**: Gbangba (a kò ṣàkọsílẹ̀)
+- **Àpèjúwe**: Plisio jẹ́ ẹnu-ọ̀nà ìsanwó cryptocurrency tó ti ṣe àkójọ ìtìlẹ́yìn Zcash. Ṣíṣe ìsanwó ti dá dúró, ojúlé náà kò sì sí lọ́wọ́lọ́wọ́; wo ìkéde tó ní ọjọ́ tó wà lókè.
+- **URL**: plisio.net (kò sí lọ́wọ́lọ́wọ́)
 <img src="/content-images/plisio-wordmark.png" alt="Plisio logo" width="200" hidden />
 
-Ṣe itọju rẹ bi iṣọra. Titaja Plisio pe ni kii ṣe idaduro, ṣugbọn awọn oju-iwe iranlọwọ tirẹ ṣalaye awọn iwontunwonsi ti o wa lori pẹpẹ, ibi ipamọ tutu ati ilana yiyọ kuro kan. Ibeere naa ko le jẹrisi.
+Ka a sí ti olùtọ́jú. Ìpolówó Plisio pè é ní èyí tí kì í ṣe ti olùtọ́jú, ṣùgbọ́n àwọn ojúewé ìrànlọ́wọ́ tirẹ̀ ṣàpèjúwe ìwọ̀ntúnwọ̀nsì tí a tọ́jú lórí pèẹpẹ, ibi ìpamọ́ tútù àti ìlànà yíyọ owó. A kò lè fìdí àsọyé pé kì í ṣe ti olùtọ́jú múlẹ̀.
 
-Plisio kò sọ irú àdírésì Zcash tí ó ń lò, nítorí náà rò pé ó jẹ́ àlàfo títí ẹnìkan yóò fi fìdí rẹ̀ múlẹ̀.
+Plisio kò sọ irú Àdírẹ́sì Zcash tí ó ń lò rí, nítorí náà gbà pé Gbangba ni títí ẹnì kan yóò fi jẹ́rìí òdìkejì.
 
-Àpò owó náà jẹ́ ọ̀fẹ́, ẹnu òpó àti API ná 0.5%, White Label sì ń tà 1.5%. White Label ni orúkọ tuntun ti iṣẹ wọn tí wọ́n gbà sílé, kì í ṣe ìkóra-ẹni.
+Àpò Owó náà jẹ́ ọ̀fẹ́, ẹnu-ọ̀nà àti API sì jẹ́ 0.5%, White Label sì jẹ́ 1.5%. White Label jẹ́ àtúnṣe orúkọ iṣẹ́ tí wọ́n gbàlejò, kì í ṣe gbígbàlejò fúnra rẹ.
 
-O kò nílò KYC láti gba owó, a ò sì tẹ àkọsílẹ̀ àwọn orílẹ̀-èdè tí òfin ti fòfin dè jáde.
+O kò nílò KYC láti gba ìsanwó, a kò sì tẹ àkójọ àwọn orílẹ̀-èdè tí a dín kù jáde.
 
-** Àtúnyẹ̀wò ìkẹyìn:** 2026-07-29
+**Ìjẹ́rìí tó kẹ́yìn:** 2026-07-29
 
 ---
 
 ## [Binance Pay](https://pay.binance.com/en) <img src="/content-images/binancepay-mark.png" alt="Binance Pay logo" class="processor-logo" />
-- **Irú ìtìlẹyìn**: Àwọn àpò tí ó ní òó-òun nìkan ni a kọ sílẹ̀, àwọn àpò tó wà lábẹ́ ìdènà.
-- **Àpèjúwe**: Binance Pay jẹ́ ìkànnì tí ó ń sanwó owó-ìpamọ̀ tó n ṣe àtìlẹyìn fún àwọn sisan Zcash.
-- ** URL**: ì í ë ¤ì 'ë¦¬í ̧ê° [Owó Binance Pay](https://pay.binance.com/en)
+- **Irú Ìtìlẹ́yìn**: Gbangba nìkan, a kọ àwọn owó tí a fi ránṣẹ́ láti ibi tí a dáàbò bò
+- **Àpèjúwe**: Binance Pay jẹ́ pèẹpẹ ìsanwó cryptocurrency tó ń ṣe àtìlẹ́yìn fún Zcash payments.
+- **URL**: [Binance Pay](https://pay.binance.com/en)
 <img src="/content-images/binancepay-mark.png" alt="Binance Pay logo" width="200" hidden />
 
-Binance kọ ZEC ti a firanṣẹ lati awọn adirẹsi aabo. Idaduro yẹn ni idi ti wọn fi ṣẹda awọn adiresi TEX.
+Binance kọ ZEC tí a fi ránṣẹ́ láti àwọn Àdírẹ́sì tí a dáàbò bò. Ìkọ̀ yẹn ni ìdí tí a fi dá àwọn Àdírẹ́sì TEX sílẹ̀.
 
-O jẹ ohun ti o ni aabo patapata. Awọn sisanwo n gbe kuro-agbegbe laarin awọn apamọwọ Binance Pay, ati pe o nilo akọọlẹ Binance kan ti a ṣayẹwo.
+Ó jẹ́ ti olùtọ́jú pátápátá. Ìsanwó máa ń lọ off-chain láàárín Àpò Owó Binance Pay, o sì nílò àkọọ́lẹ̀ Binance tí a ti jẹ́rìí.
 
-Awọn gbigbe owo-owo si apamọwọ jẹ ọfẹ, awọn sisanwo oniṣowo ni idiyele 0.8% ti o pari ni 5 USD, ati pe awọn oniṣọnà Eto Mini san 1%.
+Ìfiranṣẹ́ láti Àpò Owó sí Àpò Owó jẹ́ ọ̀fẹ́, ìsanwó oníṣòwò jáde jẹ́ 0.8% tí ààlà rẹ̀ jẹ́ 5 USD, àwọn oníṣòwò Mini Program sì san 1%.
 
-Check availability where you are before depending on it. Binance Pay is not offered in some countries and industries, ZEC has been delisted for users in France, Spain, Italy and Poland since 2023, and service in the EEA has been disrupted under MiCA.
+Ṣàyẹ̀wò bóyá iṣẹ́ náà wà níbi tí o wà kí o tó gbẹ́kẹ̀ lé e. Binance Pay kò sí ní àwọn orílẹ̀-èdè àti ilé-iṣẹ́ kan, ZEC kò sì sí fún àwọn olùlò ní France, Spain, Italy àti Poland láti ọdún 2023, iṣẹ́ ní EEA sì ti ní ìdàrúdàpọ̀ lábẹ́ MiCA.
 
-** Àtúnyẹ̀wò ìkẹyìn:** 2026-07-29
+**Ìjẹ́rìí tó kẹ́yìn:** 2026-07-29
 
 ---
 
-### Kò gba ZEC mọ́.
+### Kò tún gba ZEC mọ́
 
-Àwọn méjèèjì ni a ti ṣe àkọsílẹ̀ wọn níbí tẹ́lẹ̀. A ṣayẹwo àwọn oníṣẹ owó tí ó wà nínú ìsọfúnni fún ẹnìkọ̀ọ̀kan lọ́jọ́ 29 July 2026 àti pé Zcash kò sí mọ́ lára àwọn méjì náà.
+A ti ṣe àkójọ àwọn méjèèjì yìí níbí tẹ́lẹ̀. A ṣàyẹ̀wò àkójọ owó ẹyọ tí olùpèsè kọ̀ọ̀kan ní lórí ayélujára ní 29 July 2026, Zcash kò sì sí mọ́ nínú àwọn méjèèjì.
 
-**CoinPayments** kò ṣe àkójọ ZEC nínú àtòkọ owó v2 rẹ̀, tàbí àwọn orúkọ tí ó wà ní ìpilẹ̀ṣẹ̀ wọn, tabi API ti wọ́n fi ń ṣàmúlò owó gidi. Àkójọ ohun tó jẹ mọ́ Zcash báyìí tún darí sí ojúewé àkọlé náà.
+**CoinPayments** kò ṣe àkójọ ZEC nínú àkójọ owó ẹyọ v2 rẹ̀, àkójọ àtijọ́ rẹ̀, tàbí API owó ẹyọ rẹ̀ tó wà lórí ayélujára, àpilẹ̀kọ Zcash rẹ̀ sì ń darí sí ojúewé ìbẹ̀rẹ̀ báyìí.
 
-**CoinGate** kò ṣe àkójọ ZEC ní ojúewé owó tí ó ń tẹ̀lé rẹ tàbí nínú API tó wà fún gbogbo ènìyàn. Kò sí ìfilọ́lẹ̀, nítorí náà ìdí àti ọjọ́ a ò mọ̀.
+**CoinGate** kò ṣe àkójọ ZEC lórí ojúewé owó ẹyọ tí ó ń ṣe àtìlẹ́yìn fún tàbí nínú API gbogbogbò rẹ̀. A kò kéde pé a ti yọ ọ́ kúrò, nítorí náà a kò mọ ìdí àti ọjọ́ rẹ̀.
 
-Bí èyíkéyìí nínú wọn bá mú Zcash padà, tún un kúnlẹ̀ pẹ̀lú ọjọ́ tí a ṣẹ̀ṣẹ̀ ṣètẹríba.
+Tí ọ̀kan nínú wọn bá tún mú Zcash padà, fi í kún un lẹ́ẹ̀kansi pẹ̀lú ọjọ́ ìmúdájú tuntun.
 
-### Mímú kí ojúewé yìí ṣe pàtó
+### Ṣíṣe ojúewé yìí ní àtúnṣe tó péye
 
-Ìrànlọ́wọ́ owó ìdákọ̀kọ máa ń yí padà, nítorí náà ojúewé yìí dára bí àyèwò rẹ̀ tó kẹ́yìn. Nígbà tí o bá yẹ ẹ wò:
+Ìtìlẹ́yìn fún owó ìpamọ́ máa ń yípadà, nítorí náà bí a ṣe ṣàyẹ̀wò rẹ̀ gbẹ̀yìn ló pinnu bí ojúewé yìí ṣe pé tó. Nígbà tí o bá ń ṣe àtúnyẹ̀wò rẹ̀:
 
-1. Ṣayẹwo akojọ owo ti olupese tabi API. Awọn atokọ ẹgbẹ kẹta ko ni ọjọ fun awọn onise-iṣẹ mejeeji ti a yọ loke.
-2. Ṣayẹwo iru awọn adirẹsi Zcash wo ni o wa. "Ti ṣe atilẹyin fun Zcash" maa n tumọ si awọn adiresi ti ko le wọle nikan.
-3. Ṣe àtúnṣe ọjọ́ tí a ṣètẹríba nínú tábìlì àti ní abala ti olùpèsè náà.
+1. Ṣàyẹ̀wò àkójọ owó ẹyọ tàbí API ti olùpèsè fúnra rẹ̀. Àwọn àkójọ ẹnikẹta kò tíì ní ìsọfúnni tuntun fún àwọn olùṣiṣẹ́ ìsanwó méjèèjì tí a yọ kúrò lókè.
+2. Ṣàyẹ̀wò irú Àdírẹ́sì Zcash tí a ń ṣe àtìlẹ́yìn fún. “Ó ṣe àtìlẹ́yìn fún Zcash” sábà máa ń túmọ̀ sí Àdírẹ́sì Gbangba nìkan.
+3. Ṣe àtúnṣe ọjọ́ ìmúdájú nínú tábìlì àti nínú abala olùpèsè náà.

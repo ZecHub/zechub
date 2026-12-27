@@ -4,151 +4,92 @@
 
 # Zingo 2.0 - Pepper Sync
 
-## TL;DR
+Pepper Sync ni ẹ̀rọ ìṣiṣẹ́pọ̀ ti Àpò Owó (wallet) Zingo, tí Zingo Labs kọ́, tí a sì tẹ̀jáde rẹ̀ gẹ́gẹ́ bí crate pepper-sync Rust. Ó ń rí àwọn owó àti àwọn Ìṣípò Owó (transaction) rẹ tí a dáàbò bò (shielded) nípa ṣíṣàyẹ̀wò àwọn Búlọ́ọ̀kù (block), ṣùgbọ́n kì í ka chain láti ìbẹ̀rẹ̀ dé òpin. Ó ń ṣàyẹ̀wò ní ìtòlẹ́sẹẹsẹ pàtàkì, nítorí náà ohun tí ó ṣe pàtàkì fún ìná ni a kọ́kọ́ ṣe.
 
-* Pepper Sync ni ẹ̀rọ ìṣiṣẹ́pọ̀ tí a ṣe àgbékalẹ̀ rẹ̀ ní Zingo! 2.0, àpò Zcash tí Zingo Labs.
-* Ó ń lo ìsopọ̀ tí kò bára mu dípò kí ó máa ṣàyẹwò ẹrù náà ní àwọn àlàfo ńláńlá, nítorí náà owó rẹ àti ìṣòfò rẹ̀ á tètè fara hàn.
-* Ìlọsíwájú ni a fi pamọ ní pẹrẹu. Bí ìjápọ̀ bá já tàbí tí app náà ba pa, àfijọpọ yóò tún padà bẹ́ sílẹ̀ láti ibi tó ti dúró dípò kí ó máa dáwọ́lé.
-* O lè náwó kí ìfọwọ́sowọ̀pọ̀ náà tó parí.
-* Àwọn ìnáwó tí a fi ààbò ṣe máa ń wà ní àṣírí jálẹ̀ gbogbo ètò náà.
+<FaqGlance items='[{"label":"Ṣíṣàyẹ̀wò","text":"Kì í ṣe ìlà tààrà: àwọn ìwọ̀n Búlọ́ọ̀kù ní ipò pàtàkì, èyí tí ó ga jù ló kọ́kọ́"},{"label":"Náínì kí ìṣiṣẹ́pọ̀ tó parí","text":"Bẹ́ẹ̀ ni, fún àwọn Ẹyọ-owó (note) tí a ti ṣàyẹ̀wò tẹ́lẹ̀"},{"label":"Dúró àti tẹ̀síwájú","text":"Bẹ́ẹ̀ ni. A lè dá ìṣiṣẹ́pọ̀ dúró fún ìgbà díẹ̀, tẹ̀síwájú, tàbí dá a dúró pátápátá"},{"label":"Crate","text":"pepper-sync lórí docs.rs, MIT ìwé àṣẹ","href":"https://docs.rs/pepper-sync"}]'" />
 
-## Àlàyé Ìpilẹ̀ṣẹ̀
+> **Ní kúkúrú:** Pepper Sync ń ṣàyẹ̀wò àwọn Búlọ́ọ̀kù tí ó ṣe pàtàkì kọ́kọ́, ó ń jẹ́ kí o lè ná àwọn Ẹyọ-owó tí ó ti rí tẹ́lẹ̀, a sì lè dá a dúró fún ìgbà díẹ̀ kí a tún tẹ̀síwájú. Ìwé àlàyé crate kò fi kálámù ìyára kankan, bẹ́ẹ̀ ni ojú-ìwé yìí kò fi. A ṣe ìjẹ́rìí ìkẹyìn ní November 2026.
 
-Zingo 2.0 is the latest version of the Zingo! wallet, a lightweight, open-source wallet built for the Zcash community. The star of this release is Pepper Sync, a major upgrade that completely rethinks how wallets connect with the blockchain.
+## Bí ó ṣe ń ṣiṣẹ́
 
-Ni igba atijọ, isọdọkan le rilara irora ti o lọra pupọ, aṣiṣe-ara ẹni, ati awọn orisun agbara, nigbakan fi ipa mu awọn olumulo lati tun bẹrẹ lati ibẹrẹ. Pepper Sync yipada gbogbo iyẹn. O jẹ ki iṣọkan yara sii, rọọrun, igbẹkẹle diẹ sii, ati ibeere kekere lori ẹrọ rẹ, lakoko fifipamọ ni kikun asiri ti awọn iṣowo aabo.
+Àpò Owó ní láti ṣàyẹ̀wò gbogbo Búlọ́ọ̀kù fún àwọn Ìsanwó (payment) sí àwọn Àdírẹ́sì Kírípítò (address) rẹ̀. Pepper Sync ṣe ìyẹn ní ìgbésẹ̀ mẹ́fà, gẹ́gẹ́ bí ìwé àlàyé crate ṣe ṣàlàyé wọn:
 
-Bóyá o jẹ́ olùṣàmúlò tuntun tí ó ń dán Zcash wò fún ìgbà àkọ́kọ́, tàbí ọmọ ẹgbẹ́ aládàáni tó ti pẹ̀lú n ṣakoso ọpọ àpamọ́ owó aláàbò, Pepper Sync mú kí ìrírí náà túbọ̀ wúlò àti dídùn.
+1. **Ṣètò àwọn ìwọ̀n.** Àpò Owó ń tọpinpin àwọn ìwọ̀n Búlọ́ọ̀kù. Ó bẹ̀rẹ̀ pẹ̀lú ìwọ̀n kan láti ibi-ìga tí ó kẹ́yìn rẹ̀ + 1 títí dé ibi-ìga chain, ó sì ń pín àwọn ìwọ̀n, ó sì ń dà wọ́n pọ̀ bí ó ṣe ń lọ.
+2. **Ṣàyẹ̀wò fún àtúnṣètò.** Ẹ̀rọ náà tún ṣe ìjẹ́rìí àwọn Búlọ́ọ̀kù 10 àkọ́kọ́ lẹ́yìn ìga tí a ṣàyẹ̀wò kẹ́yìn. Bí ìsopọ̀ bá kùnà, ó ń ṣàyẹ̀wò àwọn Búlọ́ọ̀kù tí ó ti wà ṣáájú, ó sì ń yọ àwọn dátà Àpò Owó tí kò sí lórí chain mọ́.
+3. **Yan nípa ipò pàtàkì.** A ń tò àwọn ìwọ̀n ní ìtòlẹ́sẹẹsẹ: orí chain, ìjẹ́rìí, Ẹyọ-owó tí a rí, ìtàn, tí a ti ṣàyẹ̀wò. A sì ń ṣàyẹ̀wò ìwọ̀n tí ó ní ipò pàtàkì jù lọ nígbà gbogbo.
+4. **Mú wá kí o sì tú ìkọ̀kọ̀.** Ẹ̀rọ ìkójọ ń gbé àwọn Búlọ́ọ̀kù tí a kó pọ̀ jáde ní àwọn ìṣù tí ìwọ̀n àbájáde fi ààlà sí, èyí tí ó ń jẹ́ kí lílo ìrántí dúró ṣinṣin. Àwọn okùn iṣẹ́ ń gbìyànjú láti tú àwọn Ẹyọ-owó, wọ́n sì ń kọ́ àwọn Ìṣípò Owó ní àkókò kan náà.
+5. **Ṣàyẹ̀wò nípa shard.** Dátà subtree láti ọ̀dọ̀ ẹ̀rọ ìsìn (server) ń gbin àwọn igi Ẹyọ-owó ti Àpò Owó. A ń ṣètò ṣíṣàyẹ̀wò nípa shard, nítorí náà àwọn àbájáde tí a ti tú lè di èyí tí a lè ná kíákíá.
+6. **Ṣàwárí àwọn ìná.** Àwọn àwòrán nullifier àti outpoint ń fi hàn nígbà tí a bá ti ná àwọn Ẹyọ-owó rẹ. Nígbà tí a bá rí ọ̀kan, àwọn Búlọ́ọ̀kù tí ó yí i ká gòkè lọ sí ipò pàtàkì Ẹyọ-owó-tí-a-rí.
 
-### Àwọn ohun pàtàkì ti Pepper Sync
+<div className="my-5 mx-auto max-w-[420px]"><img src="/content-images/9b612cbd-f24d-4472-9b87-0f2c908bb368-eb34a722a2.webp" alt="Ìṣàn tí a ṣe rọrùn ti Pepper Sync" className="h-auto w-full rounded-lg border border-slate-200 dark:border-slate-700" /></div>
 
-Pepper Sync ṣe àtúnṣe sí àwọn ohun tó wà nínú rẹ̀:
+<details>
+<summary>Fi ìṣàn kíkún hàn</summary>
 
-- Ìmúṣiṣẹ́pọ̀ Tó Yára Gan-an - Wọléètì rẹ á ti wà ní sẹpé nínú ìṣẹ́jú dípò wákàtí.
-- Awọn imudojuiwọn Smart - A ṣe ilana data ni awọn ege kekere, yago fun kikun rescans.
-- Resilient to Interruptions - Bí ìsopọ̀ rẹ bá já, ìṣàdákọ́rọ̀ yóò tún padà bẹ̀rẹ̀ níbi tí ó ti dúró.
-- Ó rọrùn láti lò, ó sì gbéṣẹ́ - A ṣe é fún àwọn fóònù alágbèéká àti àwọn èlò míì tí kò fi bẹ́ẹ̀ gba agbára.
-- Ìdáhùn tó ṣe kedere - Àtúnṣe ìlọsíwájú ojú-ọjọ́ dín ìdàrúdàpò.
-- Ìpamọ́-ìdáàbòbò - Àwọn ìsòwò tí a fi ààlà ṣe máa ń jẹ́ àṣírí ní gbogbo ìgbà.
+<div className="my-5 mx-auto max-w-[420px]"><img src="/content-images/119c13ec-76be-42bd-b558-762d09275a1b-8ba7a18302.webp" alt="Ìṣàn kíkún ti Pepper Sync" className="h-auto w-full rounded-lg border border-slate-200 dark:border-slate-700" /></div>
 
-### Ohun tó dára ju ti ìṣáájú lọ ni
+</details>
 
-Awọn ẹya atijọ ti Zingo nigbagbogbo ṣe ibanujẹ awọn olumulo pẹlu akoko isọdọkan pipẹ, mimu aṣiṣe ṣiṣanwo ko han gbangba, ati lilo orisun agbara. Pepper Sync ṣatunṣe awọn iṣoro wọpọ wọnyi:
+Ìṣiṣẹ́pọ̀ àtijọ́, tí ó jẹ́ ìlà tààrà, dà bí kíkà ìwé gígùn láti ojú-ìwé kìíní kí o tó lè sọ ohunkóhun nípa rẹ̀. Pepper Sync ń tọpinpin àwọn ojú-ìwé tí a ti kà, ó ń ka àwọn orí tí ó pinnu ohun tí o lè ná kọ́kọ́, ó sì ń jẹ́ kí o ṣiṣẹ́ lórí wọn kí ojú-ìwé tí ó kẹ́yìn tó dé.
 
-| Ẹ̀yà ara            | Àwọn ẹ̀yà Zingo tí ó ti kọjá                | Zingo 2.0 pẹ̀lú Pepper Sync                   |
-| ------------------ | -------------------------------------- | -------------------------------------------- |
-| Iyara Ìmúṣiṣẹ́pọ̀         | Díẹ̀díẹ̀, pàápàá jùlọ nígbà tí a bá ṣe ètò àkọ́kọ́      | Ìmúṣiṣẹ́pọ̀ àkọ́kọ́ àti ìṣiṣẹ́pọ̀ tó ń lọ lọ́wọ́ yára púpọ̀ sí i         |
-| Ṣíṣe Àṣìṣe     | Àwọn ìdúró lẹ́ẹ̀kọ̀ọ̀kan àti àwọn ìkùnà tí kò ṣe kedere | Iduroṣinṣin ti o dara si pẹlu imularada laifọwọyi   |
-| Ìrírí Olùlò    | Ìṣiṣẹ́pọ̀ náà nímọ̀lára “àìlópin” sí àwọn tuntun        | Sihin, pẹlu ipo ti o han gbangba ati awọn imudojuiwọn |
-| Iṣẹ́ Ẹ̀rọ | Lilo giga CPU/iranti                  | Iṣapeye fun lilo awọn orisun ti o rọrun            |
+## Àwọn ètò
 
-Ní ṣókí: ìfiwéra-ìṣiṣẹ́pọ̀ ti wá yára báyìí, ó ṣeé gbára lé jù àti pé kò ṣòro láti lóye.
+- **Ipele iṣẹ́.** Low, Medium, High tàbí Maximum. Ó ń ṣètò iye àwọn àbájáde tí a ń kó wọlé lẹ́sẹ̀ẹ̀kan àti bí àwòrán nullifier ṣe lè tóbi tó. Ní Low àti Medium, àwòrán náà kì í gba orí chain nìkan.
+- **Àwárí Àdírẹ́sì Kírípítò Gbangba (transparent).** Ààlà àlàfo àti àwọn ìwọ̀n Àdírẹ́sì Kírípítò (òde, inú, àti ìdápadà tàbí àìpẹ́) ń ṣàkóso bí ẹ̀rọ ṣe ń wá àwọn Àdírẹ́sì Kírípítò Gbangba tó.
 
-## Ìran / Àfiwé
+## Àṣírí (privacy)
 
-ronú nípa àpò ìwé tí ó ti pẹ́ bíi kíkàwé tó gùn gan-an láti ojúewé kan, lóhùn rara, kó o to lè sọ ohunkóhun nípa rẹ̀. dúró ní ìdajì ọ̀nà, àti bẹ̀rẹ̀ padà láti ojúwé kìíní. Pepper Sync ka ìwé náà, ṣùgbọ́n yóò pa àmì àkọsílẹ̀ mọ́, á kọkọ kà àwọn orí tó ṣe pàtàkì fún ẹ, yóò sì jẹ́ kí ìwọ bá a sọ̀rọ̀ lórí ìtàn náà ṣáájú kí o tó parí ojúewè kẹyìn.
+Ìtú-ìkọ̀kọ̀ ìdánwò ń ṣẹlẹ̀ lórí ẹ̀rọ rẹ, nítorí náà àwọn kọ́kọ́rọ́ rẹ wà lọ́dọ̀ rẹ. Ṣíṣiṣẹ́pọ̀ ṣì ń bá ẹ̀rọ ìsìn Àpò Owó fúyẹ́wọ́ (light wallet) sọ̀rọ̀, tí ó lè rí àdírẹ́sì IP rẹ àti àkókò ìgbòkègbodò rẹ bí ó tilẹ̀ jẹ́ pé kò lè ka àwọn iye tàbí àwọn Ọ̀rọ̀ Ìfiránṣẹ́ (memo) tí a dáàbò bò. [Àwọn nódù (node) Lightwallet](/zcash-tech/lightwallet-nodes) ṣàlàyé èyí àti bí a ṣe lè dín in kù.
 
-Àmì ojúewé ni apá pàtàkì. Gbogbo àtúnṣe tó ti wà tẹ́lẹ̀ ń wo ìmúṣiṣẹ́pọ̀ tí ó dáwọ́ dúró bí iṣẹ́ tí a pàdánù; Pepper Sync ṣe é bíi ìdákẹ́sẹ̀.
+## Àwọn ìbéèrè tí ó wọ́pọ̀
 
-### Àwọn ìwé tó ń fi àwòrán hàn
+<FaqItem q="Ṣé mo lè ná kí ìṣiṣẹ́pọ̀ tó parí?">
 
-- Ìsọfúnni tó kún fún ìjìnlẹ̀ - Ó fi gbogbo ìgbésẹ̀ hàn. ![Detailed Flow](/content-images/119c13ec-76be-42bd-b558-762d09275a1b-8ba7a18302.webp)
+Bẹ́ẹ̀ ni, fún àwọn Ẹyọ-owó tí a ti ṣàyẹ̀wò tẹ́lẹ̀. Àwọn owó tí ó wà ní àwọn ìwọ̀n tí a ṣì ń dúró láti ṣàyẹ̀wò kò tíì sí lárọ̀ọ́wọ́tó.
 
-- Ìṣàn tí a mú rọrùn - Àwòran kíákíá fún àwọn oníṣe ojoojúmọ́. ![Simplified Flow](/content-images/9b612cbd-f24d-4472-9b87-0f2c908bb368-eb34a722a2.webp)
+</FaqItem>
 
-## Wọlé Lọ Jìnnà
+<FaqItem q="Kí ni yóò ṣẹlẹ̀ bí mo bá pa áàpù mọ́ tàbí tí ìsopọ̀ mi bá já?">
 
-### Bí Pepper Sync ṣe ń ṣiṣẹ́ (ìwòye tó rọrùn)
+Ìṣiṣẹ́pọ̀ kì í bẹ̀rẹ̀ padà láti ìbẹ̀rẹ̀. A lè dá ẹ̀rọ náà dúró fún ìgbà díẹ̀ kí a sì tẹ̀síwájú, Àpò Owó sì ń tọpinpin àwọn ìwọ̀n Búlọ́ọ̀kù tí ó ti ṣàyẹ̀wò.
 
-Dípò kí ó tún àdàkọ blockchain ṣe ní ìpele-ìpín, Pepper Sync ń ṣiṣẹ́ ni àwọn ìgbésẹ̀ kéékèèké tí a lè darí - nígbà gbogbo á máa pa ibi rẹ mọ́ bí o ti n lọ.
+</FaqItem>
 
-1. So pọ - Àpò-ìpamọ́ wọlé pẹ̀lú nẹtiwọọki.
-2. Gbigba Awọn bulọọki - A gba data silẹ ni ilọsiwaju.
-3. Ṣayẹwo - Awọn iṣowo ti wa ni idaniloju.
-4. Ṣakoso Awọn Akọsilẹ Aṣọ - Ìpamọ́ ti wa ni ipamọ ní gbogbo ìgbà.
-5. Àtúnṣe Ìṣòro - Wọ́léètì ń sọ̀tun ní ààbò.
-6. Fi Àṣeyọrí pamọ́ - Yóò dáwọ̀ dúró, yóò sì tún padà lọ láìṣe àbùkù.
-7. Ṣẹ́yìn - Wọléètì ti ṣetan láti ṣe ìnáwó.
+<FaqItem q="Báwo ni ìṣiṣẹ́pọ̀ àkọ́kọ́ ṣe máa gbà tó?">
 
-## Àwọn Ohun Tó Lè Yọrí sí Lóòótọ́
+Ó sinmi lórí ẹ̀rọ rẹ, ìsopọ̀ rẹ, ẹ̀rọ ìsìn àti ọjọ́ orí Àpò Owó. Ìwé àlàyé crate kò fi kálámù ìṣàn iṣẹ́ kankan, ojú-ìwé yìí sì kò ní ìwọ̀n ìdánwò, nítorí náà kò sí nọ́mbà kan tí a lè fa.
 
-### Àwọn wo ló ń jàǹfààní látinú Pepper Sync?
+</FaqItem>
 
-- Àwọn Olùloyè tuntun - Le ṣe ìsopọ̀ àwọn àpamọ́ owó láìní díẹ̀ lọ́kàn nítorí ìdádúró.
-- Awọn Olumulo Ojoojumọ - Iṣọkan ti o gbẹkẹle jẹ ki awọn sisanwo aabo wulo fun lilo ojoojumọ.
-- Awọn Olùgbéejáde & Àwọn Onídánwò - Àkókò ìsopọ̀ tí ó kúrú túmọ̀ sí àwọn ayẹyẹ ìdánwò tó yá.
-- Mobile & Light Devices - Zingo n ṣiṣẹ daradara paapaa lori ohun elo ti o ni opin.
+<FaqItem q="Ṣé Pepper Sync jẹ́ Àpò Owó?">
 
-### Ìdí tí ó fi ṣe pàtàkì fún Zcash
+Rárá. Òun ni ẹ̀rọ tí ó wà nínú Zingo. O ṣe ìgbékalẹ̀ Zingo, Pepper Sync sì ń ṣiṣẹ́ nísàlẹ̀ rẹ̀.
 
-Zcash ni a kọ si ayika awọn iṣowo ti o bo, ọkan ninu awọn irinṣẹ aṣiri to lagbara julọ ni cryptocurrency. Ṣugbọn asiri jẹ wulo nikan bi o ba wa wọle.
+</FaqItem>
 
-Pepper Sync ṣe iranlọwọ nipa:
+<FaqItem q="Ṣé ṣíṣàyẹ̀wò kíákíá ń yí ohun tí ẹ̀rọ ìsìn lè rí padà?">
 
-- Ṣíṣá àwọn ohun tó ń díwọ̀n wọlé - Àwọn olùlowó tuntun lè tètè bẹ̀rẹ̀.
-- Atilẹyin lilo ojoojumọ - Awọn adirẹsi ti o ni aabo di rọrun lati gbẹkẹle.
-- Ifilọlẹ idagbasoke eto-aye - Iriri apamọwọ ti o dara julọ n ṣe awakọ gbigba diẹ sii, awọn ohun elo ati iṣẹ.
+Rárá. Pepper Sync ń yí ìtòlẹ́sẹẹsẹ tí a fi ń ṣàyẹ̀wò àwọn Búlọ́ọ̀kù padà, kì í ṣe ohun tí ẹ̀rọ ìsìn ń kọ́ nípa ìsopọ̀ rẹ.
 
-Nípa mímú ìrírí àpò owó sunwọ̀n sí i, Pepper Sync ń fún gbogbo ètò ìsálú Zcash lókun.
+</FaqItem>
 
-### Bẹrẹ: gbígbé pẹlú Zingo 2.0
+## Bí a ṣe bẹ̀rẹ̀
 
-1. Ṣe igbasilẹ Iwe-owo naa - Gba ẹya ti o tọ lati oju-iwe [Zingo GitHub fifunni](https://github.com/zingolabs/zingolib)
-2. Ṣeto apamọwọ rẹ - ṣẹda tuntun kan tabi mu pada lati inu gbolohun ọrọ irugbin ti o wa tẹlẹ. [Zingo 2.0 pẹlu Zingo Labs](https://www.youtube.com/watch?v=FREwMzf_LlM)
-3. Jẹ ki Pepper Sync Ṣiṣẹ - Wo awọn afihan ilọsiwaju bi imudojuiwọn apamọwọ rẹ. [Pepper Synch Run](https://x.com/ZingoLabs/status/1961871338441724191)
-4. Bẹrẹ Lilo Zcash - Fi ati gba awọn ohun elo ti o ni aabo ZEC lẹsẹkẹsẹ bi isọdọkan ba pari.
-5. Rọ́ra nípa àwọn ìkórìíra - Bí app bá ti pa tàbí tí àjápò ba já, Pepper Sync yóò tún padà bẹ̀rẹ̀ nídàá.
+1. Gba Zingo láti àwọn ikanni ìjẹ́rìí [Zingo Labs](https://github.com/zingolabs).
+2. Ṣíṣe Àpò Owó tàbí mú ọ̀kan padà wá láti inú Ọ̀rọ̀ Ìmúpadàbọ̀ (seed phrase) rẹ. Zingo Labs ní [Zingo 2.0 fídíò](https://www.youtube.com/watch?v=FREwMzf_LlM) kan.
+3. Jẹ́ kí ìṣiṣẹ́pọ̀ àkọ́kọ́ ṣiṣẹ́. O lè wò ó nínú áàpù, gẹ́gẹ́ bí ó ti wà nínú [Zingo Labs pósítì](https://x.com/ZingoLabs/status/1961871338441724191) yìí.
+4. Fi ránṣẹ́ kí o sì gba ZEC tí a dáàbò bò nígbà tí a bá ti ṣàyẹ̀wò àwọn Ẹyọ-owó rẹ.
 
-## Àwọn Àṣìṣe Tó Máa Ń Ṣẹlẹ̀ Lóde Òní
+## Àwọn ojú-ìwé tí ó ní ìbáṣepọ̀
 
-**Tẹ́jú Pepper Sync gẹ́gẹ́ bí àpò owó ní ẹ̀tọ́ tirè rẹ**. Pepper sync ni ẹrọ ìsopọ nínú Zingo! àpò, kìí ṣe ohun èlò tó yàtọ̀ síra. O fi Zingo sori; Peppersync jẹ èyí tí ó ń ṣiṣẹ lábẹ́ rèé.
+- [Zcash Ìṣiṣẹ́pọ̀ Àpò Owó](/zcash-tech/zcash-wallet-syncing): bí ìṣiṣẹ́pọ̀ Àpò Owó ṣe ń ṣiṣẹ́ káàkiri ètò Zcash
+- [Àwọn nódù Lightwallet](/zcash-tech/lightwallet-nodes): àwọn ẹ̀rọ ìsìn tí Àpò Owó fúyẹ́wọ́ bí Zingo ń ṣiṣẹ́pọ̀ mọ́
+- [Zaino](/zcash-tech/zaino): ẹ̀rọ ìtọ́ka (indexer) tí ẹgbẹ́ Zingo ṣe
+- [Àwọn Àpò Owó](/using-zcash/wallets): ìtọ́kasí àwọn Àpò Owó Zcash
 
-** Ifá pé ìsínkálọ́pọ̀ tí ó yá jù túmọ̀ sí àṣírí tó rẹlẹ̀ ju**. Ìyára náà wá láti bí a ṣe ń mú data àdìpọ̀, bó o ti pàṣẹ fún un àti báa fi pamọ́ sínú ìṣàpamọ́, kì í ṣe láti ṣí àwọn ìmọ̀ síwájú síi payá. Àwọn ìdánwò dídènà wà ní aṣiri títí dé àsìkò kan.
+## Ìkẹ́kọ̀ọ́ síwájú
 
-**Ti o ba ro pe o gbọdọ wa ni ibamu daradara ṣaaju ki o to lo**. Ṣiṣowo ṣaaju iṣọkan ti pari jẹ ọkan ninu awọn ẹya akọle ti Pepper Sync, nitorinaa iwọ ko nilo lati duro fun apamọwọ naa lati de opin pqp.
-
-## FAQ - Àwọn ìbéèrè tí a sábà máa ń béèrè
-
-Q: Ṣe mo ní láti tún àyẹ̀wò ṣe nígbàkigbà tí mo bá ṣí apamọwọ náà?
-
-A: Rárá. Pepper Sync ń pa ìlọsíwájú mọ́, nítorí náà o máa ṣe àtúnṣe láti ibi tó kẹyìn nìkan ni.
-
-**Ibeere: Kí ló máa ṣẹlẹ̀ tí ayélujára mi bá jáwọ́?**
-
-A: Ṣiṣakojọpọ duro ati tẹsiwaju nigbamii laisi tun bẹrẹ.
-
-Q: Ṣé ìpamọ́ mi wà ní ààbò nígbà tí mo bá ń ṣe ìṣàmúlò?
-
-A: Bẹ́ẹ̀ ni. Àwọn ìnáwó tí a fi ààbò ṣe máa ń jẹ́ àṣírí pátápátá.
-
-Q: Bawo ni gun ti akọkọ isọdọkan gba? **
-
-Ìdáhùn: Lọ́pọ̀ ìgbà, ó máa ń tó ìṣẹ́jú dípò wákàtí. Ó sinmi lórí ohun èlò àti Íńtánẹ́ẹ̀tì tí o ní.
-
-Ìbéèrè: Ṣé mo lè lo àpò-ìpamọ́ kí ìfọwọ̀sopọ̀ tó parí?
-
-A: Bẹẹni. Pepper Sync ṣe atilẹyin inawo ṣaaju ki isọdọkan ti pari, nitorinaa o ko nilo lati duro fun apamọwọ naa lati de opin pqp.
-
-## Ìparí Ọ̀rọ̀
-
-Pẹlu Zingo 2.0 Pepper Sync, isọdọkan ko si ni aaye irora nla ti awọn apamọwọ aabo. O jẹ bayi iyara, iduroṣinṣin ati ore-olumulo, fifun idiwọ fun awọn tuntun ati ṣiṣe lilo ojoojumọ diẹ sii wulo.
-
-fún àwọn oníṣe, ó túmọ̀ sí dídúró tí kò tó nǹkan àti ìpamọ́sí púpọ̀. fún àwọn olùdàgbàsókè, ó tọ́ka sí ìpìlẹ̀ lílágbára láti kọlé lé lórí. fún ètò ìṣètò Zcash, ìgbésẹ̀ mìíràn ni èyí jẹ́ ní títúbọ̀ ṣe kí àdáwó-ààbò wà lárọ̀ọ́wọ́tó gbogbo ènìyàn.
-
-Zingo 2.0 pẹlu Pepper Sync kì í ṣe àtúnṣe lásán; ó jẹ ìyípadà síwájú fún ẹ̀rọ-ìpamọ́, tí a lè lò.
-
-## Àwọn ojúewé tó ní í ṣe pẹ̀lú rẹ̀
-
-- [Ìṣètò Ìpínwó Zcash](/zcash-tech/zcash-wallet-syncing)  bí ìfiwéra àpò ṣe ń ṣiṣẹ́ ní gbogbo ètò ìṣẹ̀dá Zcash.
-- [Àwọn Ìpín Lightwallet](/zcash-tech/lightwallet-nodes)  ìlé-iṣẹ́ tí àpò owó tó rọrùn bíi Zingo ń bá lò.
-- [Zaino](/zcash-tech/zaino)  àtòjọ ìsọfúnni tí ẹgbẹ́ Zingo ṣe.
-- [Àwọn àpamọ́wọ́n](/wallets)  gbogbo ìwé ìsọfúnni nípa àwọn àpò Zcash àti ohun tí wọ́n ní.
-
-## Mímọ Sí I
-
-- [Zingo! Àpamọ́ GitHub](https://github.com/zingolabs/zingolib)
-- [Ìjọ Ìjùmọ̀ Zcash](https://forum.zcashcommunity.com/)
-- Àwọn Ìkéde Ìjọba - [Ìwé Twitter Zingo Labs](https://twitter.com/ZingoLabs)
-
-___
-___
+- [ìwé àlàyé crate pepper-sync](https://docs.rs/pepper-sync)
+- [Zingo Labs àwọn ibi ìpamọ́ kóòdù](https://github.com/zingolabs)
+- [Zingo Labs lórí X](https://twitter.com/ZingoLabs)
+- [Zcash Fóòrùm Àwùjọ](https://forum.zcashcommunity.com/)

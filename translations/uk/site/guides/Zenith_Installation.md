@@ -1,4 +1,4 @@
-# Zenith: встановлення гаманця з повним вузлом через графічний інтерфейс  
+# Zenith: встановлення гаманця з графічним інтерфейсом для повного вузла
 
 ## Відеоурок
 
@@ -6,7 +6,7 @@
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/zu8nvr4FlXE"
-    title="Zenith: встановлення гаманця з повним вузлом і демонстрація"
+    title="Zenith Встановлення гаманця повного вузла та демонстрація"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -20,7 +20,7 @@
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/-gawirv0L_U"
-    title="Робота з RPC у Zebrad + Zenith"
+    title="Використання RPC із Zebrad + Zenith"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -43,7 +43,7 @@
 
 > cargo install --git https://github.com/ZcashFoundation/zebra --tag v7.0.0 zebrad
 
-Використовуйте Zebra версії 7.0.0 або новішої: NU7 активовано в Mainnet на блоці 3,543,405, і старіші версії `zebrad` не можуть відстежувати ланцюг після цієї висоти ([нотатки до випуску](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)). Наведена нижче версія Zenith (0.7.2.0-beta) застаріла: на момент написання найновішою є версія 0.13.0.0-beta (червень 2026 року, підтримка NU6.2). Перш ніж використовувати [Zenith, перевірте випуски](https://code.vergara.tech/Vergara_Tech/zenith/releases) на наявність версії з підтримкою NU7.
+Використовуйте Zebra версії 7.0.0 або новішої: NU7 активовано в Mainnet на блоці 3,543,405, і старіші версії `zebrad` не можуть слідувати за ланцюгом після цієї висоти ([примітки до випуску](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)). Версія Zenith нижче (0.7.2.0-beta) застаріла: найновіший випуск на момент написання — 0.13.0.0-beta (червень 2026 року, підтримка NU6.2). Перш ніж використовувати її в Mainnet, перегляньте [випуски Zenith](https://code.vergara.tech/Vergara_Tech/zenith/releases), щоб знайти версію з підтримкою NU7.
 
 > zebrad generate -o ~/.config/zebrad.toml
 
@@ -54,7 +54,7 @@
 
 > listen_addr = "127.0.0.1:8232"
 
-#### автоматичне використання кількох потоків ЦП
+#### автоматичне використання кількох потоків CPU
 
 parallel_cpu_threads = 0
 
@@ -62,7 +62,7 @@ enable_cookie_auth = false
 
 ## Встановлення Zenith
 
-**Завантажте tar.gz і розпакуйте в домашній каталог**
+**Завантажте tar.gz і розпакуйте його у свій домашній каталог**
 
 > wget https://code.vergara.tech/Vergara_Tech/zenith/archive/0.7.2.0-beta.tar.gz
 
@@ -94,7 +94,7 @@ enable_cookie_auth = false
 
 > nano configure
 
-**замініть triple на "aarch64-unknown-linux-gnu" в обох рядках.**
+**Змініть triple на "aarch64-unknown-linux-gnu" в обох рядках.**
 
 > nano Setup.hs
  
@@ -121,7 +121,7 @@ enable_cookie_auth = false
 
 ### Налаштування zenith.cfg
 
-nodeUser = ваше_ім'я_користувача
+nodeUser = yourusername
 
 nodePwd = superSecret
 
@@ -144,9 +144,9 @@ zebraPort = 8232
   
 > sudo raspi-config
 
-  **перейдіть до розділу advance і виберіть opengl => GL (Full KMS)**
+  **перейдіть до розширених налаштувань і виберіть opengl => GL (Full KMS)**
 
-  **перезавантажте пристрій**
+  **перезавантажте систему**
 
 
 
@@ -158,6 +158,6 @@ zebraPort = 8232
  або
  ./zenithserver
 
-## RPC-запити
+## RPC
 
 [інструкція](https://github.com/ZecHub/zechub/blob/main/site/tutorials/zenithserver/zenithBeta.md)

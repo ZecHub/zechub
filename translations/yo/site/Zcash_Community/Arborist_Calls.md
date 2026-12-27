@@ -1,58 +1,44 @@
 <a href="https://github.com/Zechub/zechub/edit/main/site/Zcash_Community/Arborist_Calls.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Ṣàtúnṣe Ojú-ìwé"/>
 </a>
 
 # Arborist Calls
 
-Awọn ipe Zcash Arborist Calls jẹ awọn ipade idagbasoke ilana loorekoore ti o dojukọ eto igbesoke nẹtiwọọki, iṣẹ imuse node adehun, awọn igbẹkẹle apamọwọ ati awọn amayederun, ati iwadii ilana.
+Arborist Calls jẹ́ àwọn ìpàdé ìdàgbàsókè ìlànà tó máa ń wáyé déédéé, tí Zcash Foundation ń gbàlejò. Wọ́n dojúkọ ètò Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì, iṣẹ́ ìmúṣẹ nódù Ìfohùnṣọ̀kan, àwọn ohun tó gbára lé Àpò Owó àti ètò ìpìlẹ̀, àti ìwádìí lórí ìlànà. Ẹnikẹ́ni lè tẹ̀lé ìjíròrò náà, a sì máa ń gbà sílẹ̀ gbogbo ìpàdé.
 
-Ojú ìwé Arborist Calls ni Zcash Foundation:
+<LinkButton href="/arborist-calls" label="Wá àkójọpọ̀ àwọn ìpàdé" emphasis="strong" />
 
-**[https://zfnd.org/arborist-calls/](https://zfnd.org/arborist-calls/)**
+<OrgLinks items='[{"label":"Ojú-ìwé Foundation","href":"https://zfnd.org/arborist-calls/"},{"label":"Meeting Ẹyọ-owó","href":"https://github.com/ZcashCommunityGrants/arboretum-notes"},{"label":"YouTube àkójọpọ̀ fídíò","href":"https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"},{"label":"Zcash R&D Discord","href":"https://discord.gg/xpzPR53xtU"},{"label":"Community àpéjọ","href":"https://forum.zcashcommunity.com/"}]' />
 
-<p>
-  <a
-    href="/arborist-calls"
-    className="inline-flex items-center rounded-lg bg-yellow-400 px-4 py-2 font-semibold text-black hover:bg-yellow-300"
-  >
-    Ṣe àwárí ibi ìpamọ́ ìpè náà
-  </a>
-</p>
+## Àwọn kókó tí àwọn ìpàdé ń jíròrò
 
-## Báwo ni a ṣe lè dara pọ̀ mọ́
+- Ètò àti ìmúrasílẹ̀ fún Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì
+- Àwọn ọ̀ràn ìmúṣẹ nódù Ìfohùnṣọ̀kan
+- Àwọn ohun tó gbára lé ètò ìpìlẹ̀ Àpò Owó, SDK àti lightwallet
+- Ìwádìí lórí ìlànà àti àwọn àbá tí a ṣí sílẹ̀
 
-Àwọn ìpè náà máa ń yípo láàárín àkókò méjì tí a ń lò lẹ́ẹ̀kan náà kí àwọn olùkópa ní àwọn agbègbè ọ̀tọ̀ọ̀tọ̀ lè kópa. Lo ojú ìwé Zcash Foundation tó jẹ́ ti ìjọba fún àwọn fáìlì kàlẹ́ńdà tó wà lọ́wọ́lọ́wọ́ àti àwọn ìjápọ̀ Zoom:
+## Àwọn fídíò àkọsílẹ̀
 
-- **15:00 UTC** àkókò ìforúkọsílẹ̀
+<VideoCarousel list="PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G" label="Àwọn fídíò àkọsílẹ̀ láti inú ikanni Zcash Foundation" compact="true" />
 
-Ojú ìwé Foundation ni orísun òtítọ́ fún àwọn ìjápọ̀ ìforúkọsílẹ̀, àwọn fáìlì kàlẹ́ńdà, àti wíwọlé sí ìpàdé nítorí pé àwọn ìjápọ̀ ìpàdé lè yípadà.
+## Bí o ṣe lè darapọ̀ mọ́ ọn
 
-## Àwọn Àkíyèsí, Àwọn Àkójọ Ìròyìn, àti Àwọn Ìgbàsílẹ̀
+Àwọn ìpàdé náà máa ń yí padà láàárín àkókò méjì tó máa ń wáyé déédéé, kí àwọn olùkópa láti onírúurú agbègbè lè kópa. Ọ̀kan nínú wọn wà ní **15:00 UTC**. Ojú-ìwé [Zcash Foundation ti Arborist Calls](https://zfnd.org/arborist-calls/) ni orísun ìsọfúnni tó péye fún àwọn fáìlì kàlẹ́ńdà, ìforúkọsílẹ̀ àti àwọn ìjápọ̀ ìpàdé, nítorí àwọn ìjápọ̀ wọ̀nyẹn lè yí padà.
 
-- Awọn eto ati iṣẹju ni kikun: [àwọn àkọsílẹ̀ arboretum](https://github.com/ZcashCommunityGrants/arboretum-notes)
-- Àkójọ ìwé tí a lè wá lórí wiki yìí: [Arborist Calls ìwé](/arborist-calls)
-- Àwọn ìgbàsílẹ̀ tuntun: [Àkójọ orin ipe Zcash Arborist](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G)
-- Ìjíròrò nípa ìwádìí àti ìdàgbàsókè Zcash: [Discord R&D Zcash](https://discord.gg/xpzPR53xtU)
-- Ìjíròrò gígùn: [Àpérò Àwùjọ Zcash](https://forum.zcashcommunity.com/)
+## Àwọn Ẹyọ-owó àti ètò ìpàdé
 
-## Àwọn wo ló yẹ kó wá síbẹ̀
+- [Ẹyọ-owó arboretum](https://github.com/ZcashCommunityGrants/arboretum-notes): àwọn ètò ìpàdé àti àkótán kíkún
+- [Arborist Calls àkójọpọ̀](/arborist-calls): àkójọ gbogbo ìpàdé tó ṣeé ṣe láti wá lórí wiki yìí, pẹ̀lú Ẹyọ-owó rẹ̀
+- [Zcash Àkójọpọ̀ fídíò Arborist Call](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G): àwọn fídíò àkọsílẹ̀ lórí YouTube
 
-Arborist Calls wulo fun:
+## Ta ló yẹ kí ó wá sí
 
-- Àwọn onímọ̀ ẹ̀rọ àti àwọn olùwádìí ìlànà
-- Àwọn olùgbékalẹ̀ ètò ìbánisọ̀rọ̀ Node, àpò owó, SDK, àti lightwallet
-- Àwọn olùgbà ẹ̀bùn tí iṣẹ́ wọn bá ìfohùnṣọ̀kan mu, àwọn àtúnṣe nẹ́tíwọ́ọ̀kì, tàbí ìgbẹ́kẹ̀lé ìlànà
-- Àwọn ọmọ ẹgbẹ́ àwùjọ tí wọ́n fẹ́ tẹ̀lé ìpinnu ìmọ̀-ẹ̀rọ ní gbangba
+- Àwọn onímọ̀ ẹ̀rọ ìlànà àti àwọn olùṣèwádìí
+- Àwọn Olùdàgbàsókè Sọ́fítíwè tó ń ṣiṣẹ́ lórí ètò ìpìlẹ̀ nódù, Àpò Owó, SDK àti lightwallet
+- Àwọn olùgbà Owó ìtìlẹ́yìn tí iṣẹ́ wọn kan Ìfohùnṣọ̀kan, Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì tàbí àwọn ohun tó gbára lé ìlànà
+- Àwọn ọmọ àwùjọ tó fẹ́ tẹ̀lé bí a ṣe ń ṣe àwọn ìpinnu ìmọ̀ ẹ̀rọ ní gbangba
 
-## Àkójọ orin
+## Darapọ̀ mọ́ ìjíròrò náà
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=lFFtNRmUsdmSQ1qM&list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"
-    title="Zcash Arborist Call Playlist"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+- [Zcash R&D Discord](https://discord.gg/xpzPR53xtU)
+- [Zcash Àpéjọ Àwùjọ](https://forum.zcashcommunity.com/) fún ìjíròrò tó ṣe kíkún

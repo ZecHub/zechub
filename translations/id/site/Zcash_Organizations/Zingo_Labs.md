@@ -1,41 +1,62 @@
-#  <img src="/content-images/e38b13a9-d410-426a-a1e6-2dde105d56c4-6b8154e5ae.webp" alt="Alt Text" width="50"/> ZingoLabs
+# Zingo Labs
 
-[Situs Web Resmi](https://zingolabs.org/) - [GitHub](https://github.com/zingolabs) - [X/Twitter](https://x.com/ZingoLabs) - [Instagram](https://www.instagram.com/zingolabesp/)
+**Zingo Labs** adalah tim open-source yang membangun perangkat lunak Zcash untuk dompet dan infrastruktur. Tim ini membuat dompet **Zingo** untuk perangkat seluler dan desktop, pustaka dompet **Zingolib**, serta **Zaino**, pengindeks yang menyediakan data bagi dompet dan penjelajah blockchain dari node Zebra.
 
-ZingoLabs adalah tim visioner yang berdedikasi untuk meningkatkan pengalaman manusia. Kami percaya bahwa teknologi harus bermanfaat bagi kemanusiaan dan bahwa kami berkembang melalui interaksi konsensual. Kami sedang mengidentifikasi pola yang memungkinkan hal ini.
+<OrgLinks items='[{"label": "Website", "href": "https://zingolabs.org/"}, {"label": "GitHub", "href": "https://github.com/zingolabs"}, {"label": "X", "href": "https://x.com/ZingoLabs"}]' />
 
-Zingo Lab Cyan beroperasi sebagai DAO Terlindungi. Kami menyimpan dana kami dalam treasury tempat setiap anggota memiliki viewing key. Dana dibelanjakan dari treasury ketika anggota memberikan suara mendukung sebuah proposal.
+## Sekilas
 
-## Proyek
+| | |
+|---|---|
+| **Produk** | Dompet Zingo (seluler dan desktop), Zingolib, Zaino, zingo-cli |
+| **Proyek lain** | Pengembangan stack Z3, ZeWIF, ZExCavator, Chasqui, zcash-local-net |
+| **Pendanaan** | Zcash Community Grants dan pendanaan ekosistem lainnya |
+| **Bekerja sama dengan** | Zcash Foundation, Shielded Labs, Blockchain Commons, Nym |
 
-### Dompet Zingo! ([GitHub](https://github.com/zingolabs/zingo-mobile))
-Dompet Zingo adalah dompet Zcash berfitur lengkap yang dirancang agar mudah digunakan, meskipun mencakup beberapa fitur lanjutan untuk pengguna yang lebih mahir. Dompet ini mendukung pool transparan, Sapling, dan Ironwood, memiliki buku alamat untuk pembayaran berulang, dan tersedia dalam berbagai bahasa. Ini adalah dompet pertama yang mendukung Orchard dan menerapkan format NU5.
+## Dompet Zingo
 
-Salah satu fitur utama Zingo! adalah kemampuannya menggunakan bidang Memo untuk menawarkan wawasan berharga tentang transaksi Anda.
+Zingo adalah dompet Zcash untuk Android, iOS, dan desktop. Dompet ini dibuat di atas Zingolib dan dilengkapi buku alamat, memo terlindungi, serta beberapa pilihan bahasa. Unduhan tersedia di [zingolabs.org](https://zingolabs.org/).
 
-Zingo 3.0 untuk perangkat seluler (31 Oktober 2026) mendukung NU7 dan menambahkan swap lintas blockchain bawaan melalui SwapKit. Aplikasi PC telah mendukung swap SwapKit sejak versi 2.0.26 dan dukungan NU7 Mainnet sejak 2.0.27.
+- **Ironwood.** Zingo merilis dukungan Ironwood saat peningkatan jaringan diaktifkan pada 28 Juli 2026. Dana yang Anda kirim masuk ke Ironwood, sedangkan uang kembalian tetap berada di Orchard. Rilis iOS tertunda dalam proses peninjauan Apple. Zingo menyatakan bahwa rilis tersebut belum menyertakan privasi mixnet Nym.
+- **Zingo 3.0 (31 Oktober).** Aplikasi seluler ini menambahkan dukungan untuk NU7 dan tab Swap dengan kuotasi, deposit, pelacakan langsung, dan riwayat yang terhubung ke SwapKit Explorer. Tampilan utama juga didesain ulang.
 
-Zingo! tersedia untuk perangkat seluler dan PC. Anda akan menemukan semua unduhan [di sini](https://zingolabs.org/)
+Untuk mengetahui perbandingannya dengan dompet lain, lihat [daftar dompet](/wallets). Selalu unduh aplikasi dari situs resmi atau halaman toko aplikasi, dan baca catatan rilis sebelum memperbarui aplikasi.
 
-### Zingolib ([GitHub](https://github.com/zingolabs/zingolib))
-API dan aplikasi uji yang menyediakan fungsionalitas zcash untuk digunakan aplikasi. Zingolib menyediakan library untuk zingo-mobile, serta aplikasi cli bawaan bernama zingo-cli, sebuah dompet ringan berbasis baris perintah yang berkomunikasi dengan pengindeks chain seperti [Zaino](/zcash-tech/zaino).
+## Zingolib dan zingo-cli
 
-### Pengindeks Zaino ([GitHub](https://github.com/zingolabs/zaino))
-Zaino adalah pengindeks Rust untuk blockchain Zcash, yang dikembangkan oleh tim Zingo. Ini adalah pengindeks dalam [stack Z3](/zcash-tech/z3-stack): pengindeks ini mengindeks data chain dari validator [Zebra](/zcash-tech/zebra-full-node) dan melayani dompet, penjelajah, serta klien lainnya. Ini merupakan jalur penerus lightwalletd.
+**Zingolib** adalah pustaka Rust yang mendukung Zingo. Pustaka ini menyediakan fungsi dompet untuk aplikasi lain, sedangkan **zingo-cli** adalah dompet light client baris perintah yang berkomunikasi dengan pengindeks seperti Zaino. Lihat [Zingolib dan Zaino tutorial](/guides/zingolib-and-zaino-tutorial).
 
-Zaino menawarkan fitur-fitur penting bagi light client, seperti dompet dan aplikasi yang tidak memerlukan seluruh riwayat blockchain, serta klien atau dompet penuh. Ini juga mendukung penjelajah blok, dengan memberikan akses ke blockchain yang telah difinalisasi dan chain terbaik yang belum difinalisasi serta mempool yang dikelola oleh full validator Zebra.
+## Zaino
 
-`zcashd` mencapai penghentian Akhir Dukungan pada 18 Juli 2026 di blok 3.417.100 dan tidak mendukung Ironwood (NU6.3). Zaino membaca validator Zebra.
+**Zaino** adalah pengindeks Rust untuk blockchain Zcash. Pengindeks ini membaca data chain dari validator [Zebra](/zcash-tech/zebra-full-node) dan menyediakannya untuk dompet, penjelajah, dan klien lain, termasuk chain yang telah difinalisasi dan mempool. Pengindeks ini merupakan bagian dari [stack Z3](/zcash-tech/z3-stack) dan menjadi jalur pengganti untuk lightwalletd, karena masa dukungan zcashd berakhir pada 18 Juli 2026. Lihat [Zaino](/zcash-tech/zaino).
 
-###  ZLN (zcash-local-net) ([GitHub](https://github.com/zingolabs/infrastructure/tree/dev/zcash_local_net))
+Pendanaan untuk Zaino berasal dari Zcash Community Grants. Hibah pemeliharaan selama satu tahun yang diusulkan pada Mei 2026 ditangguhkan pada Juni 2026 hingga Zaino siap digunakan di lingkungan produksi. Periksa catatan rilis proyek untuk mengetahui status terkini.
 
-Sekumpulan utilitas yang meluncurkan dan mengelola proses Zcash. Ini digunakan untuk pengujian integrasi dalam pengembangan:
-- light client
-- pengindeks
-- validator
+## Proyek lain
 
-Tujuannya adalah menawarkan lingkungan pengujian yang sangat adaptif dan tangguh untuk node inti (validator) seperti Zebra, pengindeks seperti Zaino, dan dompet light client seperti zingo-cli.
+| Proyek | Keterangan |
+|---|---|
+| Z3 | Upaya untuk menggantikan zcashd dengan Zebra, Zaino, dan Zallet. Tim Zingo menyatakan bahwa sebagian besar waktu pengembangan Rust mereka digunakan untuk proyek ini |
+| ZeWIF | Format interoperabilitas dompet yang dikembangkan bersama Blockchain Commons |
+| ZExCavator | Proyek pemulihan berkas dompet lama yang dimulai oleh James Katz bersama komunitas Zcash Brasil. Proyek ini masih dalam pengembangan. Untuk pemulihan, lihat [Memulihkan dana](/using-zcash/recovering-funds) |
+| Chasqui | Proyek yang mengumpulkan dan menyempurnakan statistik Zcash |
+| zcash-local-net | Alat untuk memulai dan mengelola node Zcash, pengindeks, dan light client untuk pengujian integrasi |
 
-Stack bawaan yang diluncurkannya adalah Zebrad, zainod, dan zcash-devtool. Proses lawas `zcashd` dan lightwalletd berada di balik fitur `legacy-stack` yang tidak didukung dan dijadwalkan untuk dihapus.
+## Hackfest di Roma
 
-Selain menyediakan alat untuk memulai, menyimpan cache, dan memuat data chain Zcash (untuk mainnet, testnet, dan regtest), zcash-local-net digunakan dari rangkaian pengujian Zaino untuk menilai layanan RPC Lightwallet yang dihosting di Zaino (lihat dokumentasi pengujian [Zaino](https://github.com/zingolabs/zaino/blob/dev/docs/testing.md)).
+Penghargaan Zcash Community Grants yang disetujui pada Februari 2026 mendanai hackfest Zingo Labs selama dua minggu di Roma pada Mei. Menurut tulisan tindak lanjutnya, peserta mengintegrasikan mixnet Nym ke dalam Zingolib, sehingga dompet berbasis Zingolib dapat mengirim transaksi ke jaringan melalui Nym, dan menghadiri Zcash Dev Summit, ZKProof, serta Eurocrypt.
+
+## Halaman terkait
+
+- [Zaino](/zcash-tech/zaino): detail tentang pengindeks
+- [stack Z3](/zcash-tech/z3-stack): Zebra, Zaino, dan Zallet
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): memelihara Zebra dan bekerja sama dengan Zingo Labs dalam Zaino
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): mendanai proyek Zingo Labs
+- [Memulihkan dana](/using-zcash/recovering-funds): alat untuk dompet lama
+
+## Sumber
+
+- [Ironwood di Zingo](https://forum.zcashcommunity.com/t/ironwood-in-zingo/56833), Forum Komunitas Zcash, 28 Juli 2026
+- Rilis [Zingo 3.0.0](https://github.com/zingolabs/zingo-mobile/releases/tag/zingo-3.0.0-324), GitHub
+- [Zingo Labs: Zcash oleh siapa saja, untuk semua orang](https://forum.zcashcommunity.com/t/zingo-labs-zcash-by-anyone-for-everyone/50698), Forum Komunitas Zcash
+- [Zingo Labs Hackfest, Proposal Hibah](https://forum.zcashcommunity.com/t/zingo-labs-hackfest-grant-proposal/54602), dan [Zaino Unchained](https://forum.zcashcommunity.com/t/zaino-unchained/55849), Forum Komunitas Zcash

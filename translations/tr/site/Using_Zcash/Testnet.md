@@ -1,78 +1,86 @@
-# Zcash Testneti
+# Zcash Testnet
 
-## Zcash Testneti Nedir?
+## Kısaca
 
-**Zcash Testneti**, gerçek Zcash ana ağına (Mainnet) paralel çalışan bir blokzincirdir; aynı protokolü, kuralları ve işlem mantığını birebir kopyalar - ancak iki temel farkla:
+- **Testnet**, yazılımları ve ağ yükseltmelerini para riske atmadan denemek için kullanılan, Mainnet ile aynı kurallara sahip ayrı bir Zcash blokzincirdir.
+- Coin’leri **TAZ** olarak adlandırılır. Bunların değeri yoktur ve ZEC ile takas edilemezler.
+- Ağ yükseltmeleri, Mainnet’te etkinleştirilmeden önce Testnet’te test edilir.
+- TAZ edinmek için bir Testnet cüzdanına veya düğümüne ve bir faucet’e ihtiyacınız vardır. [Zkool](/using-zcash/wallets) ve Zingo!, Cüzdanlar sayfasında Testnet desteğini listeler.
+- Gerçek ZEC’i bir Testnet adresine göndermeyin. İki ağ birbirinden ayrıdır.
 
-1. **Coinlerin gerçek parasal değeri yoktur** - bunlara ZEC değil, **TAZ** denir ve yalnızca test için kullanılırlar.  
-2. **Ağ yükseltmeleri, araçlar ve yazılımlar önce burada test edilir**; ardından gerçek Zcash blokzincirine dağıtılır.  
+## Zcash Testnet Nedir?
 
-Başka bir deyişle Testnet, geliştiricilerin, denetçilerin ve üreticilerin gerçek parayı riske atmadan fikirleri deneyebileceği bir **kum havuzu veya deneysel ortam** gibidir.
+**Zcash Testnet**, gerçek Zcash ana ağının (Mainnet) paralelindeki bir blokzincirdir; protokolü, kuralları ve işlem mantığını aynen yansıtır, ancak iki önemli farkı vardır:
+
+1. **Coin’lerin gerçek bir parasal değeri yoktur**; bunlara ZEC değil, **TAZ** denir ve yalnızca test amacıyla kullanılırlar.  
+2. **Ağ yükseltmeleri, araçlar ve yazılımlar**, gerçek Zcash blokzincirinde kullanıma sunulmadan önce ilk olarak burada test edilir.  
+
+Başka bir deyişle Testnet, geliştiricilerin, denetçilerin ve ürün geliştirenlerin gerçek parayı riske atmadan fikirleri deneyebileceği bir **deneme ortamı veya deneysel ortam** gibidir.
 
 
-## Testnet Neden Vardır?
+## Testnet Neden Var?
 
-Testnet, blokzincir geliştirme için kritik öneme sahiptir çünkü **Zcash gibi gerçek blokzincirler değiştirilemezdir** - işlemler ana ağda onaylandıktan sonra geri alınamazlar. Testnet, özellikleri Mainnet'e dağıtmadan önce denemek, test etmek ve hata ayıklamak için **güvenli bir kopya** sağlar.
+**Zcash gibi gerçek blokzincirler değiştirilemez** olduğundan Testnet, blokzincir geliştirme sürecinde çok önemlidir: Ana ağda işlemler onaylandıktan sonra geri alınamazlar. Testnet; özellikleri Mainnet’te kullanıma sunmadan önce denemek, test etmek ve hatalarını ayıklamak için **güvenli bir kopya** sağlar.
 
-### Testnet'in Kullanım Alanları
+### Testnet’in Kullanım Alanları
 
 #### 1. Yazılım Geliştirme ve Entegrasyon
 
-Cüzdanlar, borsalar, madencilik yazılımları veya gizlilik araçları geliştirenler bunları Testnet üzerinde güvenle test edebilir. Yapabilecekleri arasında şunlar bulunur:
+Cüzdan, borsa, madencilik yazılımı veya gizlilik araçları geliştiren geliştiriciler bunları Testnet’te güvenle test edebilir. Test edilebilecekler şunlardır:
 
 - İşlem gönderme ve alma  
-- Sıfır değerli TAZ coinlerle yeni bloklar kazma  
-- Kullanıcı arayüzleri ve API'ler oluşturma  
-- İşlem gizliliği özelliklerini test etme (şeffaf vs shielded)  
+- Sıfır değerli TAZ coin’leriyle yeni bloklar kazma  
+- Kullanıcı arayüzleri ve API’ler oluşturma  
+- İşlem gizliliği özelliklerini test etme (şeffaf ve korumalı)  
 
 **Örnek:**  
-[`zcash_tx_tool`](https://github.com/QED-it/zcash_tx_tool) gibi araçlar, işlem oluşturmak ve Zcash shielded varlık işlevlerini test etmek için Testnet'i kullanır.  
+[`zcash_tx_tool`](https://github.com/QED-it/zcash_tx_tool) gibi araçlar, işlem oluşturmak ve Zcash korumalı varlık işlevlerini test etmek için Testnet’i kullanır.  
 
-**Gerçek dünya senaryosu:**  
-Bir cüzdan geliştiricisi, yazılımını bir Testnet RPC uç noktasına bağlayıp tam yaşam döngüsünü simüle edebilir - adres oluşturma, shielded işlemler gönderme ve bakiyeleri doğrulama - ve bunu Mainnet'te canlıya çıkmadan önce yapabilir.
+**Gerçek yaşamdan bir örnek:**  
+Bir cüzdan geliştiricisi, yazılımını bir Testnet RPC uç noktasına bağlayarak Mainnet’te kullanıma sunmadan önce adres oluşturma, korumalı işlem gönderme ve bakiyeleri doğrulama gibi tüm süreci simüle edebilir.
 
 #### 2. Ağ Yükseltmelerini Test Etme
 
-Zcash, temel protokolünü periyodik olarak yükseltir (ör. NU6.1, NU6.2 ve Ironwood). Testnet, yeni yükseltmeleri **Mainnet'ten önce** etkinleştirir; böylece geliştiriciler ve topluluk hataları tespit edip düzeltebilir.
+Zcash, temel protokolünü düzenli olarak yükseltir (örneğin NU6.3, Ironwood ve NU7). Testnet, yeni yükseltmeleri **Mainnet’ten önce** etkinleştirerek geliştiricilerin ve topluluğun hataları belirleyip düzeltmesini sağlar.
 
 **Örnek:**  
-Yeni bir konsensüs kuralı veya işlem türü önce Testnet'e uygulanır. Başarılı testlerden sonra, önceden belirlenmiş bir blok yüksekliğinde Mainnet'te etkinleşir.
+Yeni bir konsensüs kuralı veya işlem türü önce Testnet’e eklenir. Testler başarıyla tamamlandıktan sonra önceden belirlenen bir blok yüksekliğinde Mainnet’te etkinleştirilir.
 
-#### 3. Node Uygulamalarını Test Etme
+#### 3. Düğüm Uygulamalarını Test Etme
 
-Zcash'in bakımı yapılan düğümü **Zebra**'dır (Zcash Foundation tarafından sürdürülen Rust tabanlı düğüm) ve bakımı yapılan cüzdan [Zallet](https://github.com/zcash/zallet)'tir. Orijinal düğüm uygulaması `zcashd`, 18 Temmuz 2026'da otomatik destek sonu durmasına ulaştı ve artık bakımı yapılmamaktadır - [zcashd'den Zebra ve Zallet'e geçiş kılavuzuna](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet) bakın. Testnet, finansal risk olmadan gerçek koşullarda düğümlerin test edilmesini sağlar.
+Zcash tarafından bakımı yapılan düğüm **Zebra**’dır (Zcash Foundation tarafından bakımı yapılan Rust tabanlı düğüm); bakımı yapılan cüzdan ise [Zallet](https://github.com/zcash/zallet)’dır. İlk düğüm uygulaması olan `zcashd`, 18 Temmuz 2026’da otomatik destek sonu durdurmasına ulaştı ve artık bakımı yapılmıyor. [zcashd’ten Zebra ve Zallet’ye geçiş kılavuzuna bakın](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet). Testnet, düğümlerin finansal risk olmadan gerçek koşullarda test edilmesini sağlar.
 
-Node geliştiricileri şunları yapabilir:
+Düğüm geliştiricileri şunları yapabilir:
 
 - Blok yayılımını doğrulama  
 - RPC arayüzlerini test etme  
-- Yük altında node davranışını gözlemleme  
-- Madencilik yazılımı etkileşimlerini test etme  
+- Düğümlerin yük altındaki davranışını gözlemleme  
+- Madencilik yazılımıyla etkileşimleri test etme  
 
 #### 4. Öğrenme ve Eğitim
 
-Yeni başlayanlar, Zcash özelliklerini; örneğin madencilik yapmayı, shielded işlemler oluşturmayı ve Unified Address kullanmayı öğrenebilir.  
-Topluluk eğitimleri ve belgeleri, **Testnet faucet'lerine, explorer'larına ve rehberlerine** erişim sağlar.
+Yeni başlayanlar, madencilik, korumalı işlemler oluşturma ve Birleşik Adresleri kullanma gibi Zcash özelliklerini öğrenebilir.  
+Topluluk eğitimleri ve belgeleri, **Testnet faucet’lerine, blok gezginlerine ve kılavuzlara** erişim sağlar.
 
 
-## Gerçek Testnet Kullanım Senaryoları
+## Testnet’in Gerçek Kullanım Alanları
 
-### 1. Geliştirici Testi (Cüzdan / Uygulama)
+### 1. Geliştirici Testleri (Cüzdan / Uygulama)
 
-- Zcash Testnet'e bağlanın  
-- Bir faucet'ten TAZ isteyin  
-- Shielded işlemler gönderin  
-- Gizliliği ve arayüz kararlılığını doğrulayın  
+- Zcash Testnet’e bağlanın  
+- Bir faucet’ten TAZ isteyin  
+- Korumalı işlemler gönderin  
+- Gizliliği ve kullanıcı arayüzünün kararlılığını doğrulayın  
 
-Hata olsa bile gerçek ZEC kaybedilmez.
+Hata yapılsa bile gerçek ZEC kaybedilmez.
 
-### 2. Borsa Entegrasyon Testi
+### 2. Borsa Entegrasyon Testleri
 
-- Bir Testnet node'u çalıştırın  
+- Bir Testnet düğümü çalıştırın  
 - İşlemleri işlemek için Zebrad JSON-RPC uç noktalarını kullanın  
-- Otomatik para yatırma/çekme mantığını test edin  
+- Otomatik yatırma ve çekme mantığını test edin  
 
-Bu, üretim kodunun güvenli olmasını sağlar ve finansal kaybı önler.
+Bu, üretim kodunun güvenli olmasını sağlar ve finansal kayıpları önler.
 
 ### 3. Madencilik Kurulumu Denemeleri
 
@@ -81,62 +89,64 @@ Bu, üretim kodunun güvenli olmasını sağlar ve finansal kaybı önler.
 - Madencilik ödüllerini gözlemleyin (yalnızca TAZ)  
 - Madencilik performansını ayarlayın  
 
-Mainnet'e geçerken kesinti veya kazanç kaybını önler.
+Mainnet’e geçerken kesintileri veya kazanç kaybını önler.
 
-### 4. Akademik / Protokol Araştırması
+### 4. Akademik Araştırma ve Protokol Araştırması
 
-Araştırmacılar, Testnet kullanarak **durumsuz doğrulama**, **sıfır bilgi ispatı optimizasyonu** veya diğer protokol deneyleri gibi yenilikleri test edebilir.  
-İleri düzey kullanıcılar ayrıca özelleştirilmiş deneyler için **özel Testnet'ler veya regtest ortamları** çalıştırabilir.
+Araştırmacılar, **durumsuz doğrulama**, **sıfır bilgi kanıtı optimizasyonu** veya diğer protokol deneyleri gibi yenilikleri Testnet’i kullanarak test edebilir.  
+İleri düzey kullanıcılar, özel deneyler için **özel Testnet’ler veya regtest ortamları** da çalıştırabilir.
 
 
-## Mainnet ve Testnet Arasındaki Temel Farklar
+## Mainnet ile Testnet Arasındaki Temel Farklar
 
 | Özellik               | Mainnet           | Testnet                  |
 |-----------------------|-----------------|--------------------------|
-| Coinlerin değeri      | Gerçek ZEC       | TAZ (parasal değeri yok) |
-| Risk                  | Finansal risk    | Test için güvenli        |
-| Protokol yükseltmeleri| Üretim           | Erken etkinleştirme      |
-| Madencilik ödülleri   | Gerçek ihraç     | Yalnızca test ödülü      |
-| Ağın kullanım amacı   | Canlı işlemler   | Test ve geliştirme       |
+| Coin’lerin değeri        | Gerçek ZEC         | TAZ (parasal değeri yoktur)  |
+| Risk                  | Finansal risk   | Testler için güvenli         |
+| Protokol yükseltmeleri     | Üretim ortamı       | Erken etkinleştirme         |
+| Madencilik ödülleri        | Gerçek ihraç    | Yalnızca test ödülü         |
+| Ağın kullanım amacı       | Canlı işlemler| Test ve geliştirme  |
 
 ## Yaygın Yanılgılar
 
-- **Testnet coinlerinin bir değeri vardır** -> Yanlış, TAZ'ın değeri sıfırdır.  
-- **Testnet coinlerini kaybetmek önemlidir** -> Yanlış, gerçek bir değer kaybolmaz.  
-- **Testnet ve Mainnet aynıdır** -> Yanlış, Testnet sık sık sıfırlanır ve Mainnet gibi ekonomik olarak güvence altında değildir.
+- **Testnet coin’lerinin değeri vardır** -> Yanlış, TAZ sıfır değerindedir.  
+- **Testnet coin’lerini kaybetmek önemlidir** -> Yanlış, gerçek bir değer kaybedilmez.  
+- **Testnet ile Mainnet aynıdır** -> Yanlış. Testnet sıfırlanabilir ve Mainnet gibi ekonomik güvenceye sahip değildir.
 
 ---
 
 ## TAZ Nedir?
 
-**TAZ**, Zcash coinlerinin Testnet sürümüdür:  
+**TAZ**, Zcash coin’lerinin Testnet sürümüdür:  
 
-- Gerçek para değildir; ZEC'e veya itibari paraya dönüştürülemez  
-- Test, geliştirme ve öğrenme için kullanılır  
-- Tüm Zcash kurallarına uyar: gönderilebilir, kazılabilir ve shielded adreslerde kullanılabilir  
-
-**Örnek:**  
-Bir geliştirici, gerçek ZEC'i riske atmadan bir cüzdan özelliğini test etmek için bir Testnet adresinden diğerine 100 TAZ gönderebilir.  
-
-TAZ'ı, **Zcash Testneti için "oyun parası"** gibi düşünebilirsiniz.
-
-
-## Faucet Nedir?
-
-Bir **faucet**, test için ücretsiz TAZ coin veren bir hizmettir:
-
-- Genellikle web siteleri veya API'lerdir  
-- Kullanıcılar bir Testnet adresi verir; faucet küçük miktarda TAZ gönderir  
-- TAZ'ı manuel olarak kazma gerekliliğini ortadan kaldırır  
+- Gerçek para değildir; ZEC veya itibari para ile takas edilemez  
+- Test, geliştirme ve öğrenme amacıyla kullanılır  
+- Tüm Zcash kurallarına uyar: gönderilebilir, kazılabilir ve korumalı adreslerde kullanılabilir  
 
 **Örnek:**  
-1. Bir Testnet faucet'ini ziyaret edin (ör. [fauzec.com](https://fauzec.com/) | [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz/))  
+Bir geliştirici, gerçek ZEC’i riske atmadan bir cüzdan özelliğini test etmek için bir Testnet adresinden diğerine 100 TAZ gönderebilir.  
+
+TAZ’i **Zcash Testnet için oyun parası** gibi düşünebilirsiniz.
+
+
+## Faucet’ler Nedir?
+
+**Faucet**, test amacıyla ücretsiz TAZ coin’i veren bir hizmettir:
+
+- Genellikle web siteleri veya API’lerdir  
+- Kullanıcılar bir Testnet adresi verir; faucet az miktarda TAZ gönderir  
+- TAZ’i elle kazma ihtiyacını ortadan kaldırır  
+
+**Örnek:**  
+1. Bir Testnet faucet’ini ziyaret edin (ör. [fauzec.com](https://fauzec.com/))  
 2. Testnet adresinizi girin  
-3. TAZ talep edin  
-4. Teste başlamak için TAZ'ı anında alın
+3. TAZ isteyin  
+4. İşlem onaylandıktan sonra TAZ alın ve test etmeye başlayın  
+
+Faucet’ler gelir ve gider. [Faucets](/using-zcash/faucets) sayfasında wiki’nin bildiği faucet’ler listelenir.
 
 **Neden önemlidir:**  
-- ZEC'i riske atmadan güvenli test  
+- ZEC’i riske atmadan güvenli test yapma  
 - Yeni başlayanlar ve geliştiriciler için erişilebilirlik  
 - Cüzdanlar, borsalar ve uygulamalar için hızlı prototipleme
 
@@ -146,19 +156,19 @@ Bir **faucet**, test için ücretsiz TAZ coin veren bir hizmettir:
 
 ### Zkool
 
-- İleri düzey Zcash kullanıcıları için çok hesaplı cüzdan  
-- Seed phrase'leri, viewing key'leri, şeffaf ve shielded adresleri destekler  
-- Mainnet, Testnet veya Regtest'e tam node'lar ya da lightwallet sunucuları üzerinden bağlanabilir
+- İleri düzey Zcash kullanıcılarına yönelik çok hesaplı cüzdan  
+- Kurtarma ifadelerini, görüntüleme anahtarlarını, şeffaf ve korumalı adresleri destekler  
+- Tam düğümler veya lightwallet sunucuları aracılığıyla Mainnet’e, Testnet’e ya da Regtest’e bağlanabilir
 
 ### Zingo!
 
-- Gizlilik ve sadeliğe odaklanan mobil cüzdan  
-- Shielded ve unified adresleri destekler  
-- Testnet protokollerini destekleyecek şekilde güncellenmiştir (NU6 Testnet dahil)
+- Gizlilik ve kullanım kolaylığına odaklanan mobil cüzdan  
+- Korumalı ve birleşik adresleri destekler  
+- Testnet desteğini [Wallets](/using-zcash/wallets) sayfasında listeler
 
-## Cüzdanlarda Testnet'i Etkinleştirme
+## Cüzdanlarda Testnet’i Etkinleştirme
 
-### Zkool Wallet
+### Zkool Cüzdan
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -172,11 +182,11 @@ Bir **faucet**, test için ücretsiz TAZ coin veren bir hizmettir:
 </div>
 
 **İpuçları:**  
-- Ağ değiştirirken cüzdan yeniden başlayabilir  
+- Ağlar arasında geçiş yaparken cüzdan yeniden başlayabilir  
 - Mainnet ZEC hesapları etkilenmez  
 - İstenirse bir Testnet lightwallet sunucusu kullanın
 
-### Zingo! Wallet
+### Zingo! Cüzdan
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -190,19 +200,26 @@ Bir **faucet**, test için ücretsiz TAZ coin veren bir hizmettir:
 </div>
 
 
-Etkinleştirildikten sonra cüzdanlar TAZ gönderip alabilir, shielded işlemleri test edebilir ve güvenli şekilde deneyler yapabilir.
+Etkinleştirildikten sonra cüzdanlar TAZ gönderebilir ve alabilir, korumalı işlemleri test edebilir ve güvenle denemeler yapabilir.
 
 
-## Testnet'i Etkinleştirdikten Sonra
+## Testnet’i Etkinleştirdikten Sonra
 
-- İşlemler Mainnet gibi çalışır ancak **sıfır değerli TAZ** ile  
-- Shielded işlemler, birden fazla adres ve gizlilik özellikleri test edilebilir  
-- Geliştiriciler gerçek ZEC'i riske atmadan hata ayıklayabilir ve özellikleri test edebilir
+- İşlemler Mainnet’teki gibi işler, ancak **TAZ sıfır değerindedir**  
+- Korumalı işlemler, birden çok adres ve gizlilik özellikleri test edilebilir  
+- Geliştiriciler gerçek ZEC’i riske atmadan hata ayıklayabilir ve özellikleri test edebilir
 
 
 ## Kısa Özet
 
-- **Zcash Testneti**, inşa etmek, test etmek ve deney yapmak için güvenli bir kum havuzu ortamıdır  
-- Kullanım alanları: geliştirici testi, node testi, borsa entegrasyonu, araştırma ve eğitim  
-- ZEC yerine **TAZ coinleri** kullanılır ve bunların gerçek bir değeri yoktur  
-- Özellikleri Mainnet'te canlıya almadan önce Testnet kritik öneme sahiptir
+- **Zcash Testnet**, geliştirme, test ve deneyler için güvenli bir deneme ortamıdır  
+- Kullanım alanları: geliştirici testleri, düğüm testleri, borsa entegrasyonu, araştırma ve eğitim  
+- **TAZ coin’leri** ZEC yerine kullanılır ve gerçek bir değeri yoktur  
+- Testnet, özellikleri Mainnet’te canlıya almadan önce kullanılması açısından önemlidir
+
+## İlgili sayfalar
+
+- [Faucets](/using-zcash/faucets): TAZ edinebileceğiniz yer
+- [Wallets](/using-zcash/wallets): Testnet desteği olan cüzdanlar
+- [Zebra Tam Düğüm](/zcash-tech/zebra-full-node): Testnet için çalıştırılacak düğüm
+- [Zcash Ağ Yükseltmeleri](/start-here/network-upgrades): Mainnet’ten önce test edilenler

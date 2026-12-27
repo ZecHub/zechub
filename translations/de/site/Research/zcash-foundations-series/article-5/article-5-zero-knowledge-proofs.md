@@ -9,7 +9,7 @@
 > **Zielgruppe:** Einsteiger. Wir greifen auf jeden früheren Artikel zurück (endliche Körper, Kurven, Commitments, Merkle-Bäume), aber jede Idee wird wieder aufgegriffen, sobald wir sie brauchen.
 > **Was du mitnimmst:** ein intuitives, korrektes Verständnis davon, was ein Zero-Knowledge-Proof ist, welche drei Garantien er bietet, wie beliebige Aussagen bewiesen werden und was Zcashs Sapling und Orchard antreibt.
 
-Dies ist der Artikel, auf den die ganze Serie hingearbeitet hat. Seit [Artikel 0](article-0-shielded-transaction.md) haben wir immer wieder gesagt, dass eine Zahlung „hinter einem Vorhang“ validiert wird, als korrekt bewiesen, ohne etwas preiszugeben. Ein Zero-Knowledge-Proof ist dieser Vorhang. Er ist das Element, das schließlich das Paradox auflöst, mit dem wir begonnen haben: *Wie kann die Öffentlichkeit eine Transaktion verifizieren, die sie nicht sehen darf?*
+Dies ist der Artikel, auf den die ganze Serie hingearbeitet hat. Seit [Artikel 0](../article-0/article-0-shielded-transaction) haben wir immer wieder gesagt, dass eine Zahlung „hinter einem Vorhang“ validiert wird, als korrekt bewiesen, ohne etwas preiszugeben. Ein Zero-Knowledge-Proof ist dieser Vorhang. Er ist das Element, das schließlich das Paradox auflöst, mit dem wir begonnen haben: *Wie kann die Öffentlichkeit eine Transaktion verifizieren, die sie nicht sehen darf?*
 
 ---
 
@@ -18,7 +18,7 @@ Dies ist der Artikel, auf den die ganze Serie hingearbeitet hat. Seit [Artikel 0
 Erinnere dich an den Widerspruch im Zentrum von Zcash:
 
 - Eine Blockchain ist vertrauenswürdig, weil sie **öffentlich verifizierbar** ist.
-- Zcash-Zahlungen sind **vollständig privat**: Beträge, Absender, Empfänger, alles verborgen.
+- Zcash payments sind **vollständig privat**: Beträge, Absender, Empfänger, alles verborgen.
 
 Das wirkt gegenseitig unvereinbar. Verifizierung scheint *Hinsehen* zu *erfordern*. Privatsphäre *verbietet* das Hinsehen. Wenn du beides nicht zusammenbringen kannst, kannst du kein privates Geld haben, dem irgendjemand vertraut.
 

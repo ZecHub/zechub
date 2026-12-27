@@ -1,60 +1,44 @@
 <a href="https://github.com/Zechub/zechub/edit/main/site/Zcash_Community/Arborist_Calls.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Arborist Calls
 
-Zcash Arborist Calls, ağ yükseltmesi planlamasına, konsensüs düğümü uygulama çalışmalarına, cüzdan ve altyapı bağımlılıklarına ve protokol araştırmalarına odaklanan, düzenli olarak yapılan protokol geliştirme toplantılarıdır.
+Arborist Calls, Zcash Foundation tarafından düzenlenen düzenli protokol geliştirme toplantılarıdır. Bu toplantılarda ağ yükseltmesi (network upgrade) planlaması, konsensüs düğümü (consensus node) uygulama çalışmaları, cüzdan ve altyapı bağımlılıkları ile protokol araştırmaları ele alınır. Herkes tartışmaları takip edebilir ve her toplantı kaydedilir.
 
-Resmî Arborist Calls sayfası Zcash Foundation tarafından sürdürülmektedir:
+<LinkButton href="/arborist-calls" label="Toplantı arşivinde ara" emphasis="strong" />
 
-**[https://zfnd.org/arborist-calls/](https://zfnd.org/arborist-calls/)**
+<OrgLinks items='[{"label":"Vakıf sayfası","href":"https://zfnd.org/arborist-calls/"},{"label":"Meeting notlar","href":"https://github.com/ZcashCommunityGrants/arboretum-notes"},{"label":"YouTube çalma listesi","href":"https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"},{"label":"Zcash Ar-Ge Discord","href":"https://discord.gg/xpzPR53xtU"},{"label":"Community forum","href":"https://forum.zcashcommunity.com/"}]' />
 
+## Toplantılarda ele alınan konular
 
-<p>
-  <a
-    href="/arborist-calls"
-    className="inline-flex items-center rounded-lg bg-yellow-400 px-4 py-2 font-semibold text-black hover:bg-yellow-300"
-  >
-    Görüşme arşivinde ara
-  </a>
-</p>
+- Ağ yükseltmesi planlaması ve dağıtım lojistiği
+- Konsensüs düğümü uygulama sorunları
+- Cüzdan, SDK ve hafif cüzdan (lightwallet) altyapısı bağımlılıkları
+- Protokol araştırmaları ve açık öneriler
 
-## Nasıl Katılabilirsiniz
+## Kayıtlar
 
-Çağrılar, farklı bölgelerdeki katkı sağlayıcıların katılabilmesi için dönüşümlü olarak iki düzenli zaman diliminde yapılır. Güncel takvim dosyaları ve Zoom bağlantıları için resmî Zcash Foundation sayfasını kullanın:
+<VideoCarousel list="PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G" label="Zcash Foundation kanalındaki kayıtlar" compact="true" />
 
-- **15:00 UTC** zaman dilimi
+## Nasıl katılabilirsiniz?
 
+Farklı bölgelerdeki katılımcıların toplantılara katılabilmesi için toplantılar iki düzenli saat dilimi arasında dönüşümlü olarak yapılır. Bu saatlerden biri **15:00 UTC**’dir. Takvim dosyaları, kayıt ve toplantı bağlantıları için doğru kaynak [Zcash Foundation’ın Arborist Calls sayfası](https://zfnd.org/arborist-calls/)dır; bu bağlantılar değişebilir.
 
-Toplantı bağlantıları değişebileceği için kayıt bağlantıları, takvim dosyaları ve toplantı erişimi konusunda Foundation sayfası kaynakların en güveniliridir.
+## Notlar ve gündemler
 
-## Notlar, Gündemler ve Kayıtlar
+- [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes): eksiksiz gündemler ve toplantı tutanakları
+- [Arborist Calls arşivi](/arborist-calls): Bu vikideki her toplantının notlarıyla birlikte aranabilir listesi
+- [Zcash Arborist Call çalma listesi](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G): YouTube üzerindeki kayıtlar
 
-- Tam gündemler ve toplantı tutanakları: [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes)
-- Bu vikide aranabilir arşiv: [Arborist Calls arşiv](/arborist-calls)
-- Yakın tarihli kayıtlar: [Zcash Arborist Call oynatma listesi](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G)
-- Zcash R&D tartışması: [Zcash R&D Discord](https://discord.gg/xpzPR53xtU)
-- Uzun soluklu tartışma: [Zcash Topluluk Forumu](https://forum.zcashcommunity.com/)
+## Kimler katılmalı?
 
-## Kimler Katılmalı
+- Protokol mühendisleri ve araştırmacılar
+- Düğüm, cüzdan, SDK ve hafif cüzdan altyapısı geliştiricileri
+- Çalışmaları konsensüsü, ağ yükseltmelerini veya protokol bağımlılıklarını ilgilendiren hibe alıcıları
+- Teknik karar alma süreçlerini herkese açık biçimde takip etmek isteyen topluluk üyeleri
 
-Arborist Calls şu kişiler için faydalıdır:
+## Tartışmaya katılın
 
-- Protokol mühendisleri ve araştırmacıları
-- Düğüm, cüzdan, SDK ve lightwallet altyapısı geliştiricileri
-- Çalışmaları konsensüs, ağ yükseltmeleri veya protokol bağımlılıklarıyla ilgili olan hibe alıcıları
-- Teknik karar alma süreçlerini kamuya açık şekilde takip etmek isteyen topluluk üyeleri
-
-## Oynatma Listesi
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=lFFtNRmUsdmSQ1qM&list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"
-    title="Zcash Arborist Call Oynatma Listesi"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+- [Zcash Ar-Ge Discord](https://discord.gg/xpzPR53xtU)
+- Uzun biçimli tartışmalar için [Zcash Topluluk Forumu](https://forum.zcashcommunity.com/)

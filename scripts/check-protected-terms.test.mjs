@@ -9,6 +9,34 @@ const script = readFileSync(new URL("./check-protected-terms.mjs", import.meta.u
 const forms = readFileSync(new URL("../translation/lib/term-forms.mjs", import.meta.url), "utf8");
 const scratch = mkdtempSync(join(tmpdir(), "zechub-terms path #% 中文-"));
 let sequence = 0;
+
+test("declared equivalent shape satisfies the gate (ZIP-317 ≡ ZIP 317)", () => {
+  const root = join(scratch, String(++sequence));
+  put(root, "scripts/check-protected-terms.mjs", script);
+  put(root, "translation/lib/term-forms.mjs", forms);
+  put(root, "translation/protected-terms.json", JSON.stringify({
+    preserveVerbatim: ["ZIP", "ZIP-317", "ZIP 317"],
+    equivalentForms: [["ZIP-317", "ZIP 317"]],
+  }));
+  put(root, "site/Guide name.md", "Use ZIP-317 fees.");
+  put(root, "translations/fr/site/Guide name.md", "Frais ZIP 317.");
+  const result = run(root);
+  assert.equal(result.status, 0, result.output);
+});
+test("an undeclared shape still fails (ZIP-317 vs ZIP 318)", () => {
+  const root = join(scratch, String(++sequence));
+  put(root, "scripts/check-protected-terms.mjs", script);
+  put(root, "translation/lib/term-forms.mjs", forms);
+  put(root, "translation/protected-terms.json", JSON.stringify({
+    preserveVerbatim: ["ZIP", "ZIP-317", "ZIP 317"],
+    equivalentForms: [["ZIP-317", "ZIP 317"]],
+  }));
+  put(root, "site/Guide name.md", "Use ZIP-317 fees.");
+  put(root, "translations/fr/site/Guide name.md", "Frais ZIP 318.");
+  const result = run(root);
+  assert.equal(result.status, 1, result.output);
+});
+
 after(() => {
   // Remove only the exact temporary directory created by this test process.
   assert.equal(realpathSync(dirname(scratch)), realpathSync(tmpdir()));

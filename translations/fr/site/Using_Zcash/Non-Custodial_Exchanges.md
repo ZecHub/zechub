@@ -94,6 +94,7 @@ Les conditions évoluent : lisez les versions en vigueur avant un échange impor
 - **Commencez par l'application que vous utilisez.** C'est votre principal interlocuteur. Les conditions de l'API 1Click indiquent qu'Intents Technology n'a aucune relation directe avec les utilisateurs des applications construites sur ce service.
 - **NEAR Intents :** les conditions et la politique de confidentialité sur near.com/terms et near.com/privacy, ainsi que les [conditions de l'API 1Click](https://docs.near-intents.org/security-compliance/terms-of-service) et la page [risques et conformité](https://docs.near-intents.org/security-compliance/risk-and-compliance).
 - **Suivi et assistance :** recherchez un échange sur l'[explorateur NEAR Intents](https://explorer.near-intents.org) ou posez votre question sur [NEAR Intents Telegram](https://t.me/near_intents).
+- **THORChain échanges et dépôts sur Omni bridge :** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) accepte un ID de transaction ou une adresse Zcash et indique ce qui s'est passé. Le service est gratuit, ne requiert aucune clé et est en lecture seule.
 - **Remboursements :** un échange échoué peut être renvoyé à l'adresse de remboursement que vous avez indiquée, mais les conditions de near.com précisent qu'un remboursement n'est pas garanti. Les conditions de 1Click précisent également que les demandes de récupération liées à des erreurs d'utilisateur inférieures à 300 USD ne sont pas prises en compte.
 
 Découvrons maintenant quelques exchanges non dépositaires accessibles qui facilitent le trading de Zcash. Ces plateformes vous offriront un moyen pratique d'acquérir davantage de Zcash.
@@ -116,12 +117,12 @@ Comme pour toute décision financière, les traders doivent évaluer soigneuseme
 ## Pages associées
 
 - [DEX](/using-zcash/dex) : les exchanges non dépositaires qui prennent en charge ZEC.
-- [Échanges centralisés](/using-zcash/centralized-swaps) : des services d'échange instantané qui fonctionnent sans compte d'exchange.
+- [Échanges centralisés](/using-zcash/centralized-swaps) : des services d’échange instantané qui fonctionnent sans compte d’exchange.
 - [Exchanges dépositaires](/using-zcash/custodial-exchanges) : les exchanges qui détiennent vos fonds sur un compte.
 - [Pools protégés](/using-zcash/shielded-pools) : là où vos ZEC deviennent confidentiels après un échange.
-- [Adresses unifiées](/using-zcash/unified-addresses) : l'adresse `u1` que la plupart des portefeuilles vous fournissent pour recevoir des ZEC.
+- [Adresses unifiées](/using-zcash/unified-addresses) : l’adresse `u1` que la plupart des portefeuilles vous fournissent pour recevoir des ZEC.
 - [Solana ZEC vers une adresse protégée](/using-zcash/solana-zec-to-shielded) : transférer des ZEC depuis Solana vers une adresse protégée.
 - [Utiliser ZEC en toute confidentialité](/guides/using-zec-privately) : que faire de vos ZEC une fois arrivés.
-- [Qui peut voir votre paiement Zcash](/start-here/who-can-see-your-zcash-payment) : ce qui reste visible de chaque côté d'un paiement.
+- [Qui peut voir votre Zcash Payment](/start-here/who-can-see-your-zcash-payment) : ce qui reste visible de chaque côté d’un paiement.
 
 **Dernière mise à jour :** octobre 2026

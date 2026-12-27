@@ -120,11 +120,9 @@ Saiba mais em: <br /> 1. [THORChain Vision](https://thorchain.org/vision) <br />
 
 ## Templar Protocol
 
-O [Templar Protocol](https://www.templarfi.org/) é um protocolo DeFi focado no desenvolvimento de soluções financeiras que preservam a privacidade.
+[Templar Protocol](https://app.templarfi.org/) é um protocolo de empréstimos supercolateralizado em NEAR. Cada mercado é um contrato inteligente isolado e imutável que combina um ativo de garantia com um ativo para empréstimo. A garantia mantida em outras chains chega a NEAR por meio de [NEAR Intents](https://docs.near.org/chain-abstraction/intents/overview).
 
-Ao combinar conceitos de DeFi com tecnologia de privacidade em blockchain, o Templar Protocol busca criar aplicações financeiras que continuem abertas e, ao mesmo tempo, protejam os dados sensíveis dos usuários.
-
-Para o ecossistema Zcash, essa abordagem está alinhada com a visão de desenvolver finanças que preservam a privacidade com base em tecnologia de conhecimento zero. A integração da tecnologia de privacidade com o DeFi permite criar serviços financeiros mais seguros, privados e orientados ao usuário.
+Para o ecossistema Zcash, Templar lista um mercado que aceita ZEC (via NEAR Intents) como garantia para tomar USDC emprestado na Stellar. Isso permite que os detentores de ZEC tomem empréstimos usando sua posição como garantia sem vendê-la. Verifique as proporções de garantia e as fontes de oráculo atuais nos [Templar parâmetros de risco](https://docs.templarfi.org/guide/risk-parameters.html) antes de usá-lo e observe que posições de empréstimo podem ser liquidadas se o valor da garantia cair.
 
 Saiba mais em: [Templar Protocol Learn](https://docs.templarfi.org/guide/)
 

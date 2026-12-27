@@ -18,6 +18,8 @@ The ZecHub bounty program is the paid path for this work: [ZEC Bounties](https:/
 
 - [The Zebra Book](https://zebra.zfnd.org)
 
+- [Zakura](https://github.com/zakura-core/zakura)
+
 - [Akash Network Docs](https://akash.network/docs/)
 
 - [Setting up Zebrad on Akash Network](https://zechub.wiki/guides/akash-network-zebra#content)

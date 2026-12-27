@@ -1,11 +1,10 @@
 [![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Namada_Protocol.md)
 
-# Namada 协议 [Protocol]
+# Namada 协议
 
-![Namada Logo](/content-images/logo-2067e2533d.webp)
+Namada 是一条为跨链、资产无关的隐私而构建的权益证明（proof-of-stake）Layer 1 blockchain。任何进入 Namada 的资产，无论是否为同质化资产，都可以通过一个共享的屏蔽池（shielded pool）转移，该 pool 使用了 Zcash 的 Sapling 设计的增强版本。
 
-
-## 什么是 Namada？
+> **状态。** Namada 的主网于 2024 年 12 月上线。下文所述与 Zcash 的联盟最初是 2023 年提出的一项提案。ZEC–NAM 屏蔽空投在 2025 年和 2026 年的 Zcash Community Forum 讨论帖中仍在制定细节，Zcash–Namada 桥也尚未确认已上线。在依赖其中任何一项之前，请查看 [forum](https://forum.zcashcommunity.com) 和 [namada.net](https://namada.net/blog)。
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -18,49 +17,45 @@
   />
 </div>
 
-Namada 协议作为一个基于权益证明 [proof-of-stake] 共识 [consensus] 的 Layer 1 平台，旨在提供跨链、资产无关的隐私 [privacy]。通过 Inter-Blockchain Communication (IBC) 协议，Namada 可与快速终局性链无缝集成，实现顺畅的互操作性。此外，Namada 与 Ethereum 建立了无需信任的双向桥 [bridge]，促进两个网络之间安全可靠的通信。
+## 隐私如何运作
 
-Namada 通过实施 Multi-Asset Shielded Pool (MASP) 电路的增强迭代版本，优先保障隐私。此升级版本使所有类型的资产，包括同质化和非同质化代币 [token]，都能像 Zcash 一样使用共享屏蔽 [shielded] 集。结果是，在 Namada 上转移受支持资产的行为因所涉及的高水平隐私而难以识别。Multi Asset Shielded Pool 电路的最新更新还支持屏蔽集奖励，这是一项突破性功能或激励措施，用于分配资源以推动将隐私作为公共产品。
-
-## Ethereum 桥 + IBC 兼容
-
-将 Ethereum 桥集成到 Namada 中，无需单独的协议，因为它成为 Namada 生态系统的组成部分。Namada 内的验证者负责在运行核心 Namada 协议的同时运行该桥。这些验证者在向 Namada 转移资产时也充当中继者，因此无需额外参与者。另一方面，向 Ethereum 转移资产时会有外部方参与，这些外部方被称为中继者，但他们不负责验证或保护该桥。
-
-![Ethereum Bridge Diagram](/content-images/image-0fd8f754ba.webp)
-
-Namada 协议还能够与任何支持 Inter-Blockchain Communication (IBC) 协议的快速终局性链无缝连接。在与 Ethereum 互操作方面，Namada 实施了一种专门且安全的 Ethereum 桥，以无需信任的方式运行。该桥经过精心设计，通过对所有桥连接实施流量控制，并将任何有故障的 Ethereum 转移视为可能导致削减处罚的严重违规行为，从而优先保障安全性。
-
-## 屏蔽集奖励
-
-在 [Namada 协议](https://namada.net/blog/what-is-namada)的最新更新中，持有屏蔽资产的用户会被激励积极参与共享屏蔽集。这通过集成更新后的 MASP 电路实现，该电路现已包含创新的 Convert Circuit。借助这一新功能，Namada 鼓励用户通过持有屏蔽资产来为共享屏蔽集作出贡献。
-
-在 Namada 中，屏蔽集被视为非排他性且非竞争性的公共产品。这意味着，随着越来越多的人使用屏蔽转移，每位参与者获得的隐私保障水平都会提高。该协议认识到，集体采用和参与对于增强所有用户隐私的重要性。因此，通过激励用户持有屏蔽资产并为共享屏蔽集作出贡献，Namada 培育了一个更强大、更稳健的隐私生态系统。
-
-## 屏蔽资产交易 [Transaction]
-
-MASP（[多资产屏蔽池 (Multi-Asset Shielded Pool)](https://docs.namada.net/users/shielded-accounts)）扩展了 Zcash 的 Sapling 电路，以支持原生资产和非原生资产的屏蔽转移。共享同一个 pool 并不意味着隐私与资产的使用情况无关。Namada 的文档解释说，同类资产共享一个匿名集，而公开的屏蔽和解除屏蔽模式仍可能暴露资产的来源。
+Namada 使用多资产屏蔽池（Multi-Asset Shielded Pool，MASP），这是 Zcash Sapling 电路的增强版本。每种受支持的资产，包括通过 ETH 桥接的 NFT、ATOM 和 NAM，都共享同一个屏蔽集，因此无论转移的是什么资产，屏蔽转账看起来都一样。
 
 ![Shielded Assets Transaction Diagram](/content-images/image-1-512c639d56.webp)
 
-例如，如果只有一个账户屏蔽 BTC，之后又将其提取到同一账户，那么即使资金在 MASP 内部私密转移，这些公开的进入点和退出点仍可能被关联起来。当更多账户屏蔽 BTC 时，之后的一笔提取则可能属于其中任何一个账户。真正起作用的是相关的参与情况和交易模式；仅凭共享 pool 的规模，并不能保证每种资产都获得同等的隐私。
+- **一个共享的集合。** 隐私不会在不同资产之间分割。交易量很小的代币与交易繁忙的代币享有同样的保护，而且用户越多，这个集合对所有人就越有利。
+- **适用于所有代币的zk-SNARKs。** Namada 通过 zk-SNARKs 私密地转移原生和非原生、同质化和非同质化代币，就像 Zcash 为 ZEC 提供的功能一样。
+- **屏蔽集奖励。** 更新后的 MASP 电路包含一个 Convert Circuit，用于奖励持有屏蔽资产的人。Namada 将屏蔽集视为非排他、反竞争的公共品，并以奖励的形式为隐私付费。
 
-## 更低的手续费 [Fees] 和快速交易
+阅读 Namada 的 [协议介绍](https://namada.net/blog/what-is-namada)，了解更多信息。
 
-Namada 结合两个关键要素来提供快速交易速度和终局性：快速证明生成以及现代拜占庭容错 (BFT) 共识。这两项功能使 Namada 能够实现与 Visa 相当的交易处理速率，Visa 是一个以高吞吐能力著称的支付 [payment] 网络。快速证明生成是指高效产生加密证明，以验证 Blockchain 上交易的正确性和完整性。通过采用先进技术和优化方法，Namada 协议将生成这些证明所需的计算开销降至最低，从而实现交易的快速验证和确认。
+## 连接到其他链
 
-此外，Namada 使用现代 BFT 共识算法，以确保整个网络中交易的完整性和一致性。这些共识机制使 Namada 能够就交易的顺序和有效性达成共识，并提供强有力的终局性保证。具备终局性后，交易被视为不可逆转，从而降低双重支付或交易回滚的风险。Namada 采用与 Anoma 类似的方法，后者是另一个以扩容 [scaling] 解决方案闻名的协议。Namada 采用分形实例，允许在主 blockchain 内创建嵌套链。这种分形结构通过将负载分布到多个实例上实现水平扩容，增强网络的整体容量和性能。
+- **IBC。** Namada 可连接到任何支持跨链通信（Inter-Blockchain Communication）协议的快速最终确定链。
+- **以太坊桥。** 无需信任的双向桥是协议本身的一部分，而非独立系统。Namada 验证者会在运行核心软件的同时运行该桥，并充当转入 Namada 的转账中继者。转往以太坊的转账则使用外部中继者，他们不承担验证或保护桥的责任。
+- **安全性。** 该桥会对每个连接实施流量控制；错误的以太坊转账则会被视为违规行为，并可能导致罚没。
 
-## Namada 与 Zcash 战略联盟
+![Ethereum Bridge Diagram](/content-images/image-0fd8f754ba.webp)
 
-根据可在 [Namada 协议博客](https://namada.net/blog/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash)找到的近期文章，Namada 协议背后的团队很高兴提出一项提案和征求意见稿 (RFC)，以建立 Namada 与 Zcash 资产、链和社区之间的战略联盟。
+## 速度和手续费
+
+Namada 将快速生成证明与现代拜占庭容错（Byzantine Fault Tolerant，BFT）共识相结合。成本更低的证明让屏蔽转账能够快速验证，而 BFT 共识则确保最终性：交易一经确认便不可逆，从而消除双重支付或回滚的风险。项目方表示，这使手续费更低、确认速度更快。
+
+## Namada 和 Zcash
+
+在 [关于战略联盟的 RFC](https://namada.net/blog/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash) 中，Namada 团队提出了围绕这两种资产、两条链和两个社区开展的 3 项合作：
+
+1. **设立拨款 pool**，为有利于 Zcash 和 Namada 的项目提供资金。
+2. **向 ZEC 持有者空投 NAM。**
+3. **在 Zcash 和 Namada 之间搭建一座尽量减少信任要求的桥。** ZEC 持有者（Zolders）随后可以在 Namada 上使用 ZEC，并通过该桥接入更广泛的 Cosmos 和以太坊生态系统。
 
 ![Namada-Zcash Strategic Alliance Diagram](/content-images/image-2-68804c60f3.webp)
 
-拟议的联盟包含三个主要要素。首先，将创建一个拨款 [grant] pool，为能同时惠及 Zcash 和 Namada 的项目提供资金。其次，将向 ZEC 持有者空投 NAM 代币。最后，计划建立一座连接 Zcash 和 Namada 的最小化信任桥。实施后，这座桥将使被称为 Zolders 的 ZEC 持有者能够在 Namada 上使用其 ZEC。此外，Zolders 将有机会通过 Namada 访问更广泛的 Cosmos 和 Ethereum 生态系统。您可以在 [Zcash 社区论坛](https://forum.zcashcommunity.com/t/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash/44372)了解有关战略联盟的更多信息。
+相关讨论仍在 [Zcash Community Forum](https://forum.zcashcommunity.com/t/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash/44372) 上继续。
 
-## 参考链接
+## 链接
 
-- [Namada 协议官方视频](https://www.youtube.com/watch?v=Wg_WtPdBig0)
-- [Namada 协议官方网站](https://namada.net/)
+- [Namada 官网](https://namada.net/)
 - [Namada 博客](https://namada.net/blog)
 - [Namada 文档](https://docs.namada.net/)
+- [官方视频：Namada–Zcash战略联盟](https://www.youtube.com/watch?v=Wg_WtPdBig0)

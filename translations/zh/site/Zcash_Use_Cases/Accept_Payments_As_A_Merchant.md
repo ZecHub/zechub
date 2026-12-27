@@ -1,139 +1,79 @@
-# <img src="/content-images/shopping-cart-free-15-svgrepo-com-991c5b52e9.svg" width="24" height="24" alt="finance icon"/> 作为商家使用 Zcash 接受支付
+# 使用 Zcash 作为商家接受支付
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  初学者 - 5 分钟
-</span>
+<span>入门 - 5 分钟</span>
 
-## TL;DR
+在你的商店接受 ZEC，无需公开你的收入、顾客的购买记录或订单历史。在透明的 blockchain 上，任何人都能查看这 3 项信息。屏蔽 [shielded] Zcash payment 不会透露付款人、收款人或金额，因此你的账目只属于你自己。
 
-- 使用屏蔽 [shielded] 地址 [address] 接受支付
-- 避免暴露客户交易 [transaction] 数据
-- 使用备忘录 [memo] 或链下系统追踪订单
-- 保持业务收入私密
+本指南适用于希望接受加密货币、又不想向公众暴露业务信息的网店、服务提供商和小型企业。
 
-<br/>
+## 为什么屏蔽支付适合商家
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> 这适合谁？
+公共 blockchain 会将每笔销售都变成公开信息。任何知道你支付地址的人都能追踪你的收入、最忙碌的日子和回头客，还能把顾客的购买记录与其钱包中的其他历史记录关联起来。
 
-- 在线商家
-- 服务提供商
-- 小型企业
-- 对加密货币友好的商店
+屏蔽 [shielded] Zcash payments 会加密发送方、接收方和金额。顾客可以对自己的购买记录保密，竞争对手也无法从链上查看你的收入。
 
-<br/>
+## 你需要准备什么
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> 问题所在
+- 支持屏蔽 [shielded] Zcash和统一地址的钱包 [wallet]。请参阅 [钱包目录](/wallets)。
+- 展示支付详情的方式：订单不多时可手动处理，店铺繁忙时则可使用支付处理商。
+- 将每笔支付与订单对应起来的简单方法。
 
-传统加密货币支付会暴露：
-- 客户购买行为
-- 商家收入
-- 交易历史
+## 如何收款
 
-这会导致：
-- 客户隐私 [privacy] 损失
-- 竞争情报泄露
-- 您可能不希望有的财务透明度
+### 步骤 1：选择支付流程
 
-<br/>
+如果每周只有几笔订单，使用钱包就足够了。对于网店，可使用能为你创建发票并核验支付的处理商。维基上列出的 [BTCPay Server Zcash 插件](/guides/btcpayserver-zcash-plugin)和[支付处理商](/payment-processors)都支持屏蔽支付。
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 为什么选择 Zcash？
+### 步骤 2：创建屏蔽收款地址
 
-Zcash 支持：
-- 私密的客户支付
-- 机密收入追踪
-- 保护业务活动
+生成一个包含屏蔽接收方的统一地址，并将其与透明地址分开。如果你的钱包可以为每笔订单创建一个新地址，就使用此功能。这样，每笔订单都有自己的地址，你无需额外工具就能区分不同支付。
 
+### 步骤 3：提供清晰的支付说明
 
-<br/>
+对于每笔订单，向顾客提供：
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 您需要什么
+- 地址的文本和二维码
+- ZEC中的确切金额，并注明报价有效时长
+- 订单参考信息（如果希望顾客添加备忘录 [memo]）
 
-- 支持屏蔽[shielded]交易[transactions]的 Zcash 钱包[wallet]
-- 简单的支付[payment]流程（手动或集成式）
-- 可选：订单跟踪系统
+### 步骤 4：将支付与订单对应起来
 
+按可靠性从高到低，使用以下方法之一：
 
-<br/>
+- 为每笔订单使用单独的地址
+- 为每笔订单设置独特的金额
+- 在备忘录中填写订单 ID，例如 Order #4821
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> 分步指南
+发送方无需添加备忘录，因此不要只依赖备忘录。
 
-### 第 1 步：设置支付地址
+### 步骤 5：确认支付
 
-- 生成一个屏蔽 (z) 地址
-- 使用此地址接收支付
+留意钱包或处理商收到的屏蔽支付，并将其与订单对应起来。Zcash大约每 75 秒产生一个区块 [block]。确定发货前需要多少次确认；对于金额较大的订单，可要求更多次确认。
 
+### 步骤 6：做好账目记录
 
-### 第 2 步：显示支付说明
+管理账目并不需要向他人公开你的账本。viewing key 可让会计师只读查看收到的支付，但无法动用你的资金。[账目记录指南](/zcash-use-cases/keeping-records-with-shielded-zec)介绍了如何进行设置。
 
-对于每笔交易：
-- 显示您的 z 地址
-- 提供支付金额
-- 可选地包含备忘录参考信息
+## 应避免的常见错误
 
-### 第 3 步：追踪订单
+- **在透明地址接受支付。** 金额和历史记录都会公开。
+- **在公开场合发布交易 [transaction] ID 或支付证明。** 分享证明可能会将顾客与某笔具体支付关联起来。
+- **将顾客身份与链上数据关联起来。** 请将订单详情保存在自己的系统中，而不是发布在公开平台上。
+- **只依赖备忘录。** 顾客可能会忘记填写，因此应同时使用每笔订单专属的地址或金额。
+- **将屏蔽收入转到透明地址。** 资金转移时，金额会暴露。
 
-使用：
-- 备忘录（例如，订单 ID）
-- 或链下追踪方式（数据库、电子表格）
-
-
-示例：
-- 订单 #4821
-
-
-### 第 4 步：确认支付
-
-- 监控传入的屏蔽交易
-- 将备忘录或金额与订单匹配
-
-
-### 第 5 步：保持良好的隐私习惯
-
-- 如有可能，避免公开重复使用地址
-- 不要暴露交易历史
-- 如有需要，为不同业务部门使用不同的钱包
-
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> 应避免的常见错误
-
-- 使用透明 [transparent] 地址进行支付  
-- 公开发布交易证明 [proof]  
-- 将客户身份与 blockchain 数据关联  
-- 未妥善追踪支付  
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> 结果
-
-您可以：
-- 私密地接受支付
-- 保护您的客户
-- 对业务数据保密
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> 相关内容
-
+## 相关内容
 
 - [钱包](/wallets)
-- [谁可以看到您的 Zcash 支付](/start-here/who-can-see-your-zcash-payment)
+- [支付处理商](/payment-processors)
+- [谁能看到你的 Zcash payment](/start-here/who-can-see-your-zcash-payment)
 
-<br/>
+## 进度
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> 进度
+**第 4 步，共 8 步**
 
-**第 4 步，共 6 步**
-
-您现在可以为业务运行私密支付流程。
-
-<br/>
+现在，你可以为业务开展私密支付流程了。
 
 ## 下一步
 
-- [运营私人社区金库 treasury](/zcash-use-cases/private-community-treasury)
-<br/>
+- [运行一个私密社区金库](/zcash-use-cases/private-community-treasury)
