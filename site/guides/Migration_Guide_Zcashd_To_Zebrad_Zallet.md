@@ -174,6 +174,12 @@ Back up `encryption-identity.txt`. Without it, the keys in the Zallet wallet can
 Once imported, Zallet will connect to your Zebrad node and rescan the blockchain.
 When synchronization completes, compare each balance with your own zcashd records. Funds on older Sapling addresses may not show; see the warning in step 6.
 
+To see the balances, add `bind = ["127.0.0.1:28232"]` under `[rpc]` in `zallet.toml` (if there is no `[rpc]` line, add one above `[[rpc.auth]]`) and start Zallet again. Then run this in a second terminal:
+
+```bash
+zallet -d /path/to/zallet/datadir rpc z_getbalances
+```
+
 You can verify your node's sync status by running:
 
 <div className="my-8 w-full max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-xl">
