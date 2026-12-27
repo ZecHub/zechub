@@ -200,7 +200,7 @@ A few things to know about the output:
 - `transactions` and `value_transfers` print plain text that looks a bit like JSON but isn't.
 - Amounts are in zatoshis (100,000,000 to 1 ZEC) and always positive. `kind` tells you the direction. For sends, `value` is what went to other people, without the fee.
 - The fee shows as "not available" when a transaction spends transparent funds that weren't yours. Only text memos are shown.
-- If the sync fails, the error goes to the terminal, not the file. Since zingolib 8.0.0 (zingo-cli 0.5.0) a failed command also exits with a non-zero code, but check the terminal before trusting `transactions.txt`.
+- If the sync fails, the error goes to the terminal, not the file. Don't rely on the exit code: with zingolib 8.0.0 a failed `--waitsync` still exits with 0 and leaves `transactions.txt` empty. Check the terminal before trusting the file.
 
 dismad's [zingoHelper](https://github.com/dismad/zingoHelper) has an `exportToJSON.sh` script that converts `transactions` to JSON. It was written before zingo-cli 6, is set up for testnet, marks some outgoing Sapling and transparent entries as placeholders, and needs GNU tools, so it won't run on stock macOS. Treat its output as a starting point and check the totals.
 
