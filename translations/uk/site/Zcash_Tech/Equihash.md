@@ -97,7 +97,7 @@ Equihash — це стійкий до обмеження пам’яті док�
 
 - **Квітень 2016 року:** у публікації Zcash Company [Чому Equihash?](https://zodl.com/why-equihash/) йшлося, що, на думку авторів, економічно вигідні ASIC «у найближчому майбутньому» малоймовірні, і що доказ виконання роботи можуть змінити знову, якщо в Equihash виявлять недолік.
 - **Листопад 2016 року:** в аналізі [Openwall](https://www.openwall.com/articles/Zcash-Equihash-Analysis) зазначалося, що Equihash стійкий до обмеження пам’яті, але не до послідовного доступу до пам’яті; автори очікували появи спеціального обладнання для майнінгу, «якщо/коли з’являться достатні стимули».
-- **Травень 2018 року:** Bitmain [оголосила](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) про Antminer Z9 mini — ASIC для Equihash, постачання якого мало розпочатися в червні. [Zcash Foundation](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/) заявила, що досліджуватиме стійкість до ASIC і підготує ZIP, якщо визнає це необхідним. Zcash Company [заявила](https://zodl.com/zcash-company-statement-on-asics/), що не висловлює технічної позиції, поки постачає Overwinter і Sapling, але розгляне оновлення, яке пройде процедуру ZIP.
+- **Травень 2018 року:** Bitmain [оголосила](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) про Antminer Z9 mini — ASIC для Equihash, постачання якого мало розпочатися в червні. [Zcash Foundation](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/) заявила, що досліджуватиме стійкість до ASIC і підготує ZIP, якщо визнає це необхідним. Zcash Company [заявила](https://zodl.com/zcash-company-statement-on-asics/), що не висловлює технічної позиції, поки постачає Overwinter і Sapling, але розгляне оновлення, яке пройде процедуру ZIP.
 - **Червень 2018 року:** на Zcon0 у Монреалі панель спільнотного управління під керівництвом Zcash Foundation проголосувала 45 проти 19 проти пріоритетності стійкості до ASIC і 38 проти 26 за дослідження довгострокових альтернатив ([CoinDesk](https://www.coindesk.com/tech/2018/06/28/zcash-votes-against-asic-resistance-in-boon-for-big-miners/)).
 - **Результат:** жодних змін. У чинній специфікації протоколу досі вказано n = 200 і k = 9. Інші монети, що повторно використовували параметри Zcash, ухвалили власні рішення: наприклад, Bitcoin Gold [оголосила в червні 2018 року](https://www.bitcoingold.org/equihash-btg-our-new-pow-algorithm/) про перехід на Equihash з n = 144 і k = 5.
 
@@ -177,7 +177,7 @@ Equihash — це стійкий до обмеження пам’яті док�
 
 [Bitmain: новітній криптовалютний ASIC може майнити Zcash (CoinDesk, травень 2018 року)](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)
 
-[Роль Zcash Foundation у дебатах щодо стійкості Zcash до ASIC (травень 2018 року, архів)](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)
+[Роль Zcash Foundation у дебатах щодо стійкості Zcash до ASIC (травень 2018 року, архів)](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)
 
 [Zcash: заява компанії щодо ASIC (травень 2018 року)](https://zodl.com/zcash-company-statement-on-asics/)
 

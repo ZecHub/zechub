@@ -150,3 +150,12 @@ ___
 
 - Weebụsaịtị: https://ghostswap.io/zcash-exchange/
 - Nkọwa: Mee Mgbawe ZEC na ihe karịrị 1,600+ mkpụrụ ego, gụnyere BTC, ETH, USDT na XMR. Ịmalite Mgbawe achọghị akaụntụ, email ma ọ bụ ibunye ID, mkpụrụ ego ahụ ga-aga ozugbo na e-akpa ego nke gị. Enwere mirror onion Tor.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- Website: https://zcashswap.app/
+- Description: Gbanwee coins karịrị 600 n’elu network karịrị 60, dịka BTC, ETH, SOL, USDT, USDC na XMR, gaa na ZEC ma ọ bụ site na ZEC, na-enweghị KYC na akaụntụ. Zipụ site na e-akpa ego ọ bụla gaa na Adreesị akpa ego nkwụnye ego a na-eji otu ugboro; ZEC ga-abata na Adreesị akpa ego Oha (t1) nke aka unu, nke na-ewekarị nkeji 1 ruo 20. Ndị nnọchi anya AI nwere ike ime otu Mgbawe ndị ahụ site na sava MCP ya.

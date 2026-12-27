@@ -34,7 +34,7 @@
 
 ### 첫 NU7 블록 살펴보기
 
-메인넷 높이 **3,543,405**에서 예정된 보조금은 0.52083333 ZEC였습니다. 블록 탐색기에는 코인베이스 출력으로 0.45953334 ZEC가, 발행 공급량 증가분으로 0.51903333 ZEC가 표시됩니다. 블록의 수수료와 자금 조달 흐름을 확인하면 세 수치를 모두 맞춰 볼 수 있습니다. ZEC 하나는 100,000,000자토시입니다. [블록 요약](https://api.blockchair.com/zcash/dashboards/block/3543405)
+메인넷 높이 **3,543,405**에서 예정된 보조금은 0.52083333 ZEC였습니다. 블록 탐색기에는 코인베이스 출력으로 0.45953334 ZEC가, 발행 공급량 증가분으로 0.51903333 ZEC가 표시됩니다. 블록의 수수료와 자금 조달 흐름을 확인하면 세 수치를 모두 맞춰 볼 수 있습니다. ZEC 하나는 100,000,000자토시입니다. [블록 요약](https://api.blockchair.com/zcash/dashboards/block/3543405) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3543406&limit=2))
 
 | 이 블록에서 일어난 일 | 자토시 |
 | --- | ---: |
@@ -45,9 +45,9 @@
 | 두 번째 코인베이스 출력: Zcash Community Grants 자금 조달 흐름 | 4,166,666 |
 | 개발 기금 잠금 상자에 적립된 보조금 | 6,249,999 |
 
-두 출력의 합은 **45,953,334자토시**입니다. 잠금 상자 금액은 합의 상태에 별도로 적립됩니다. 이 블록은 새로운 자토시 52,083,333개를 발행하고 이미 유통 중인 수수료 180,000자토시를 거둬들였습니다. 따라서 발행 공급량은 **51,903,333자토시** 증가했습니다. [Coinbase 출력](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) 및 [자금 조달 흐름 규칙](https://zips.z.cash/zip-0214)
+두 출력의 합은 **45,953,334자토시**입니다. 잠금 상자 금액은 합의 상태에 별도로 적립됩니다. 이 블록은 새로운 자토시 52,083,333개를 발행하고 이미 유통 중인 수수료 180,000자토시를 거둬들였습니다. 따라서 발행 공급량은 **51,903,333자토시** 증가했습니다. [Coinbase 출력](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) ([ZecBlock](https://api.zecblock.com/v1/transactions/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c)) 및 [자금 조달 흐름 규칙](https://zips.z.cash/zip-0214)
 
-결과를 확인하려면 디코딩된 블록을 열고 `chainSupply.valueDeltaZat`를 찾으세요. `valuePools`의 `lockbox` 항목에 `valueDeltaZat` 단위의 잠금 상자 증가량이 표시됩니다. 비교를 위해 블록 3,620,000에는 코인베이스 거래만 있었습니다. 수수료가 0이었고 발행 공급량은 52,083,333자토시만큼 전부 증가했습니다. [활성화 블록 디코딩](https://api.blockchair.com/zcash/raw/block/3543405) 및 [수수료가 0인 블록 디코딩](https://api.blockchair.com/zcash/raw/block/3620000)
+결과를 확인하려면 디코딩된 블록을 열고 `chainSupply.valueDeltaZat`를 찾으세요. `valuePools`의 `lockbox` 항목에 `valueDeltaZat` 단위의 잠금 상자 증가량이 표시됩니다. 비교를 위해 블록 3,620,000에는 코인베이스 거래만 있었습니다. 수수료가 0이었고 발행 공급량은 52,083,333자토시만큼 전부 증가했습니다. [활성화 블록 디코딩](https://api.blockchair.com/zcash/raw/block/3543405) 및 [수수료가 0인 블록 디코딩](https://api.blockchair.com/zcash/raw/block/3620000) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3620001&limit=2))
 
 ## 재발행은 어떻게 작동하나요 (ZIP 237)
 

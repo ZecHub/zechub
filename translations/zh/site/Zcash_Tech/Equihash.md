@@ -97,7 +97,7 @@ Zcash 区块头沿用 Bitcoin 的布局，并增加一个 commitment 字段、�
 
 - **2016 年 4 月：**Zcash Company 的文章[为什么是 Equihash？](https://zodl.com/why-equihash/)称，该公司认为在"可预见的未来"不太可能出现具成本效益的 ASIC；如果发现 Equihash 存在缺陷，也可能再次更改工作量证明。
 - **2016 年 11 月：**[Openwall 分析](https://www.openwall.com/articles/Zcash-Equihash-Analysis)指出，Equihash具有内存困难特性，但不具有顺序内存困难特性，并预计定制挖矿硬件会在"被认为有足够激励时／一旦出现足够激励时"问世。
-- **2018 年 5 月：**Bitmain [宣布](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)推出用于 Equihash 的 ASIC 蚂蚁矿机 Z9 mini，计划于 6 月发货。[Zcash Foundation](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)表示将研究抗 ASIC 能力，并在认为有必要时准备一项 ZIP。Zcash Company [表示](https://zodl.com/zcash-company-statement-on-asics/)，在发货 Overwinter 和 Sapling 期间不会采取技术立场，但会考虑通过 ZIP 流程的升级。
+- **2018 年 5 月：**Bitmain [宣布](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)推出用于 Equihash 的 ASIC 蚂蚁矿机 Z9 mini，计划于 6 月发货。[Zcash Foundation](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)表示将研究抗 ASIC 能力，并在认为有必要时准备一项 ZIP。Zcash Company [表示](https://zodl.com/zcash-company-statement-on-asics/)，在发货 Overwinter 和 Sapling 期间不会采取技术立场，但会考虑通过 ZIP 流程的升级。
 - **2018 年 6 月：**在蒙特利尔举行的 Zcon0 上，由 Zcash Foundation 主办的社区治理小组以 45 票对 19 票反对优先考虑抗 ASIC，并以 38 票对 26 票支持研究长期方案（[CoinDesk](https://www.coindesk.com/tech/2018/06/28/zcash-votes-against-asic-resistance-in-boon-for-big-miners/)）。
 - **结果：**没有变化。当前协议规范仍规定 n = 200 和 k = 9。其他复用了 Zcash 参数的币种做出了自己的选择：例如 Bitcoin Gold[于 2018 年 6 月宣布](https://www.bitcoingold.org/equihash-btg-our-new-pow-algorithm/)将改用 Equihash，参数为 n = 144 和 k = 5。
 
@@ -177,7 +177,7 @@ Zcash 区块头沿用 Bitcoin 的布局，并增加一个 commitment 字段、�
 
 [Bitmain 最新的加密货币 ASIC 可挖 Zcash（CoinDesk，2018 年 5 月）](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)
 
-[Zcash Foundation 在 Zcash 抗 ASIC 争论中的作用（2018 年 5 月，存档）](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)
+[Zcash Foundation 在 Zcash 抗 ASIC 争论中的作用（2018 年 5 月，存档）](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)
 
 [Zcash 公司关于 ASIC 的声明（2018 年 5 月）](https://zodl.com/zcash-company-statement-on-asics/)
 

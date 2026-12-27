@@ -2,23 +2,23 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash Nuɖoɖowo
+# Zcash Nyakpɔɖeɖewo
 
 
-Nuɖoɖo geɖewo li siwo kpeɖe nuwɔlaɖewo ŋu be woase Zcash gɔme.
+Nyakpɔɖeɖe geɖe li siwo kpeɖe amewo ŋu be woase Zcash gɔme.
 
-## Srɔ̃ eye nɔa kplim ɖe hadomea ŋu
+## Srɔ̃ eye nèkpɔa hame la yome
 
-Afika wòate ŋu atsɔ wɔ ɖe Zcash ŋu eye nàkpɔ ame siwo wɔa eŋu kple ame siwo zãa wò dzi.
+Afika nàte ŋu akpɔ gɔmedzedze le Zcash ŋu, eye nàkpɔ ame siwo wɔa dɔ le eŋu kple ame siwo zãa wo la yome.
 
 <div className="hidden md:block">
 
-| Nuɖoɖo | Nu ka enye |
+| Nyakpɔɖeɖe | Nu kae nye |
 | --- | --- |
-| **[Zcash Media](https://www.youtube.com/c/ZcashMedia)** | Dɔwɔƒe si le ɖokuibɔbɔ me, eye wòwɔa nufiafiŋɔŋlɔtsiwo tso Zcash ŋu. Wo video gbãtɔ, "Wɔe be woaɖo Bitcoin ƒe vodada gã ŋu, Nu ka nye Zcash (ZEC)?", nye nuɖoɖo nyui aɖe si na wòate ŋu ase Zcash gɔme. |
-| **[X (ŋkɔ xoxoa nye Twitter)](https://x.com)** | Esi wozãna ŋutɔe be woaƒo nu le Zcash hadomea me kple cryptocurrency ƒe nutatata bɔbɔe me la ƒe dzodzoƒe nye esia. Enye teƒe nyui aɖe si wòate ŋu akpɔ nu siwo katã dzɔna le Zcash ŋu, eye nàkplɔ hadomea me amesiwo wodea ŋgɔ la hã. Afisiae [agbalẽ](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) si ɖea akɔnta siwo wòle be nàkplɔ le sɔgbɔ la fiana. |
-| **[Zcash Community](https://www.zcashcommunity.com/)** | Wɔwɔƒe si hadomea kpɔa ta, eye wòɖea hadomea ƒe dɔwɔwɔ siwo doa Zcash ƒe ɖoɖo ŋusẽ la fiana. Enye mɔ nyui aɖe si wòate ŋu atsɔ wɔ ɖe Zcash hadomea ŋu, eye nàse eƒe ŋudɔwɔwɔ vovovowo abe ga ene gɔme. |
-| **[The Zcash Forum](https://forum.zcashcommunity.com/)** | Abe si wogblɔ le [nuŋlɔla yeye ƒe mɔfia](/start-here/new-user-guide) me ene la, Zcash forum nye teƒe nyui aɖe si wòate ŋu atsɔ awɔ nyabiase didiwo tso Zcash ƒe nya ŋu kple susu yeye siwo woɖo do ŋgɔ hã. Woɖoa susuwo ɖe forum la me zi ɖesiaɖe, ale be hadomea naɖo ŋku wo ŋu, awɔ ɖoɖo tso wo ŋu. |
+| **[Zcash Media](https://www.youtube.com/c/ZcashMedia)** | Dɔwɔƒe si le ɖokui si wɔa nufiafi ƒe documentarywo ku ɖe Zcash ŋu. Wo video gbãtɔ, "Built to Fix Bitcoin's Fatal Flaw, What is Zcash (ZEC)?", nye mɔnukpɔkpɔ nyui aɖe be nàse Zcash gɔme. |
+| **[X (formerly Twitter)](https://x.com)** | Nufiafiƒe si le etɔ̃a me na nuxlɔ̃amewo na Zcash hame la, eye ɖe cryptocurrency ƒe domenyɔ̃ si le vaster ŋu hã. Wòate ŋu akpɔ nusiwo katã dzɔna ku ɖe Zcash ŋu le afisia, eye nèkpɔa hame ƒe ŋkɔdɔdɔ amewo hã yome. Afisiae nye [document](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) si ɖee fia account gãtɔwo siwo wòle be nèkpɔ yome. |
+| **[Zcash Community](https://www.zcashcommunity.com/)** | Hame ƒe site si hame la ɖoa ŋu, eye wòɖea hame ƒe dɔwɔwɔ siwo kpe ɖe Zcash ƒe ecosystem ŋu fia. Esi wɔna be nànya Zcash hame la kple eƒe zãzã geɖe abe ga ene. |
+| **[The Zcash Forum](https://forum.zcashcommunity.com/)** | Abe si woŋlɔ le [new user guide](/start-here/new-user-guide) me ene la, Zcash forum nye teƒe nyui aɖe be woade dɔmedzoe ɖe nya siwo ku ɖe Zcash ŋu kple ɖoɖo yeye siwo woɖo do ŋgɔ hã ŋu. Woɖoa ɖoɖowo ɖe forum la me ɣesiaɣi, ale be hame la ate ŋu aɖo nya ŋu eye woaƒo nu tso wo ŋu. |
 
 </div>
 
@@ -28,15 +28,15 @@ Afika wòate ŋu atsɔ wɔ ɖe Zcash ŋu eye nàkpɔ ame siwo wɔa eŋu kple ame
 
 **[Zcash Media](https://www.youtube.com/c/ZcashMedia)**
 
-Dɔwɔƒe si le ɖokuibɔbɔ me, eye wòwɔa nufiafiŋɔŋlɔtsiwo tso Zcash ŋu. Wo video gbãtɔ, "Wɔe be woaɖo Bitcoin ƒe vodada gã ŋu, Nu ka nye Zcash (ZEC)?", nye nuɖoɖo nyui aɖe si na wòate ŋu ase Zcash gɔme.
+Dɔwɔƒe si le ɖokui si wɔa nufiafi ƒe documentarywo ku ɖe Zcash ŋu. Wo video gbãtɔ, "Built to Fix Bitcoin's Fatal Flaw, What is Zcash (ZEC)?", nye mɔnukpɔkpɔ nyui aɖe be nàse Zcash gɔme.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**[X (ŋkɔ xoxoa nye Twitter)](https://x.com)**
+**[X (formerly Twitter)](https://x.com)**
 
-Esi wozãna ŋutɔe be woaƒo nu le Zcash hadomea me kple cryptocurrency ƒe nutatata bɔbɔe me la ƒe dzodzoƒe nye esia. Enye teƒe nyui aɖe si wòate ŋu akpɔ nu siwo katã dzɔna le Zcash ŋu, eye nàkplɔ hadomea me amesiwo wodea ŋgɔ la hã. Afisiae [agbalẽ](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) si ɖea akɔnta siwo wòle be nàkplɔ le sɔgbɔ la fiana.
+Nufiafiƒe si le etɔ̃a me na nuxlɔ̃amewo na Zcash hame la, eye ɖe cryptocurrency ƒe domenyɔ̃ si le vaster ŋu hã. Wòate ŋu akpɔ nusiwo katã dzɔna ku ɖe Zcash ŋu le afisia, eye nèkpɔa hame ƒe ŋkɔdɔdɔ amewo hã yome. Afisiae nye [document](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) si ɖee fia account gãtɔwo siwo wòle be nèkpɔ yome.
 
 </div>
 
@@ -44,7 +44,7 @@ Esi wozãna ŋutɔe be woaƒo nu le Zcash hadomea me kple cryptocurrency ƒe nut
 
 **[Zcash Community](https://www.zcashcommunity.com/)**
 
-Wɔwɔƒe si hadomea kpɔa ta, eye wòɖea hadomea ƒe dɔwɔwɔ siwo doa Zcash ƒe ɖoɖo ŋusẽ la fiana. Enye mɔ nyui aɖe si wòate ŋu atsɔ wɔ ɖe Zcash hadomea ŋu, eye nàse eƒe ŋudɔwɔwɔ vovovowo abe ga ene gɔme.
+Hame ƒe site si hame la ɖoa ŋu, eye wòɖea hame ƒe dɔwɔwɔ siwo kpe ɖe Zcash ƒe ecosystem ŋu fia. Esi wɔna be nànya Zcash hame la kple eƒe zãzã geɖe abe ga ene.
 
 </div>
 
@@ -52,21 +52,21 @@ Wɔwɔƒe si hadomea kpɔa ta, eye wòɖea hadomea ƒe dɔwɔwɔ siwo doa Zcash 
 
 **[The Zcash Forum](https://forum.zcashcommunity.com/)**
 
-Abe si wogblɔ le [nuŋlɔla yeye ƒe mɔfia](/start-here/new-user-guide) me ene la, Zcash forum nye teƒe nyui aɖe si wòate ŋu atsɔ awɔ nyabiase didiwo tso Zcash ƒe nya ŋu kple susu yeye siwo woɖo do ŋgɔ hã. Woɖoa susuwo ɖe forum la me zi ɖesiaɖe, ale be hadomea naɖo ŋku wo ŋu, awɔ ɖoɖo tso wo ŋu.
+Abe si woŋlɔ le [new user guide](/start-here/new-user-guide) me ene la, Zcash forum nye teƒe nyui aɖe be woade dɔmedzoe ɖe nya siwo ku ɖe Zcash ŋu kple ɖoɖo yeye siwo woɖo do ŋgɔ hã ŋu. Woɖoa ɖoɖowo ɖe forum la me ɣesiaɣi, ale be hame la ate ŋu aɖo nya ŋu eye woaƒo nu tso wo ŋu.
 
 </div>
 
 </div>
 
-## Website official la
+## Website si le ŋgɔ
 
-Teƒe vevitɔ si wòate ŋu akpɔ Zcash ƒe nyawo kple agbalẽwo le.
+Nyakpɔɖeɖe siwo gbãtɔ le Zcash nyatakakawo kple ŋɔŋlɔwo ŋu.
 
 <div className="hidden md:block">
 
-| Nuɖoɖo | Nu ka enye |
+| Nyakpɔɖeɖe | Nu kae nye |
 | --- | --- |
-| **[Z.cash](https://z.cash/)** | Zcash ƒe website vevitɔ. Etsɔa nyawo kple agbalẽwo tso Zcash ŋu na zãla geɖewo, eye wòna zãla yeyeawo be woate ŋu ase mɔ̃ ƒe ɖoɖo ŋuɖoɖowo tso Zcash ŋu nyuie. |
+| **[Z.cash](https://z.cash/)** | Zcash ƒe website si nye eƒe dɔwɔƒe gãtɔ. Etsɔ nyatakakawo kple ŋɔŋlɔwo tso Zcash na zãla geɖe, eye wòna zãla yeye la mɔnukpɔkpɔ be woatsɔ dɔmedzoe aɖo kɔ ɖe mɔ̃dɔwɔwɔ me ku ɖe Zcash ŋu. |
 
 </div>
 
@@ -76,24 +76,24 @@ Teƒe vevitɔ si wòate ŋu akpɔ Zcash ƒe nyawo kple agbalẽwo le.
 
 **[Z.cash](https://z.cash/)**
 
-Zcash ƒe website vevitɔ. Etsɔa nyawo kple agbalẽwo tso Zcash ŋu na zãla geɖewo, eye wòna zãla yeyeawo be woate ŋu ase mɔ̃ ƒe ɖoɖo ŋuɖoɖowo tso Zcash ŋu nyuie.
+Zcash ƒe website si nye eƒe dɔwɔƒe gãtɔ. Etsɔ nyatakakawo kple ŋɔŋlɔwo tso Zcash na zãla geɖe, eye wòna zãla yeye la mɔnukpɔkpɔ be woatsɔ dɔmedzoe aɖo kɔ ɖe mɔ̃dɔwɔwɔ me ku ɖe Zcash ŋu.
 
 </div>
 
 </div>
 
-## Kɔda kple mɔ̃ ƒe ɖoɖoŋlɔ agbalẽwo
+## Kɔda kple mɔ̃dɔwɔwɔ ŋɔŋlɔwo
 
-Na mɔ̃ ƒe ɖoɖoŋlɔla kple ame sia ame si di be yease ale si Zcash wɔa dɔ ŋu nyuie.
+Na mɔ̃ ƒe ɖoɖoŋlɔlawo kple ame sia ame si di be yewoanya alesi Zcash wɔa dɔ ŋutɔ.
 
 <div className="hidden md:block">
 
-| Nuɖoɖo | Nu ka enye |
+| Nyakpɔɖeɖe | Nu kae nye |
 | --- | --- |
-| **[Zcash GitHub](https://github.com/zcash/zcash)** | Ðe wònya kɔdaŋlɔ eye wòdi be yease Zcash ƒe mɔ̃ ƒe ɖoɖoŋu ŋu nyuie? Zcash GitHub Repo nye agbalẽdɔwɔƒe na zcashd, esi nye Zcash ƒe ɣaɣla dzesi ŋɔŋlɔ ƒe dadaƒe. zcashd ƒe kpekpeɖeŋu ƒe ŋuɖoɖo nudzɔdzɔ ƒe ɖoɖo wɔ esia ƒe nuwɔwɔna nu 18 July 2026, eye womegaɖoa eŋu azɔ o; eye download ƒe axa si ŋu agbalẽ sia ƒe link nɔ la megali azɔ o. Stack si wòwɔa dɔ le eŋu la nye [Zebra](https://github.com/ZcashFoundation/zebra) na ɣaɣla dzesi ŋɔŋlɔ la, eye [Zallet](https://github.com/zcash/zallet) na gakotoku la. Kpɔ [zcashd si kpeɖe ŋu be wòatrɔ tso Zebra kple Zallet ƒe mɔfiaŋlɔ](/guides/migration-guide-zcashd-to-zebrad-zallet). |
-| **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)** | Agbalẽdɔwɔƒe bubu si dɔwɔwɔwo le GitHub ƒe asi me le, si me Zcash Foundation teƒe nɔnɔewo hã le, siwo dome [zebra](https://github.com/ZcashFoundation/zebra) hã le, esi nye Zcash ƒe ɣaɣla dzesi ŋɔŋlɔ ƒe dadaƒe le Rust. |
-| **[Halo2](https://zcash.github.io/halo2/index.html)** | Nɔnɔmetata siwo le zero-knowledge ɖaseɖigbalɛ ƒe ɖoɖo me. |
-| **[Zcash RPC ƒe agbalẽwo](https://zcash.github.io/rpc/)** | RPC ƒe ɖoɖo siwo zcashd ɖe go la ƒe xexlẽdzesi. Ne wòle gakotoku RPC si wozãna fũu la ŋu la, kpɔ [Zallet Agbalẽ](https://zcash.github.io/zallet/). |
+| **[Zcash GitHub](https://github.com/zcash/zcash)** | Ènya kɔda ŋlɔ, eye nèdi be nànya Zcash ƒe mɔ̃dɔwɔwɔ ŋu kɔ wu? Zcash GitHub Repo nye repository si le zcashd ŋu, eye wòe nye Zcash node ƒe dɔwɔwɔ ƒe gɔmedzedze. zcashd ƒe automatic end-of-support ƒe ɣeyiɣi va yi le 18 July 2026, eye womagakpɔe dzɔgbe o; download page si xexlẽnuka sia kple eƒe link yina la megakpɔa dɔ o. Stack si woƒoa dɔ le egbe nye [Zebra](https://github.com/ZcashFoundation/zebra) na node la, eye [Zallet](https://github.com/zcash/zallet) na gakotoku la. Kpɔ [zcashd ƒe Zebra kple Zallet migration guide](/guides/migration-guide-zcashd-to-zebrad-zallet). [Zakura](https://github.com/zakura-core/zakura), ɣaɣla dzesi ŋɔŋlɔ blibo si woɖe tso Zebra me, nye node bubu si wòate ŋu azã, eye eya ŋu li zcashd ƒe compatibility mode. |
+| **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)** | GitHub repository bubu si xɔa Zcash Foundation ƒe dɔwɔwɔwo, siwo dome le [zebra](https://github.com/ZcashFoundation/zebra), Zcash node ƒe dɔwɔwɔ aɖe le Rust me. |
+| **[Halo2](https://zcash.github.io/halo2/index.html)** | Nunya siwo le zero-knowledge ɖaseɖigbalɛ ƒe ɖoɖowo megbe. |
+| **[Zcash RPC Docs](https://zcash.github.io/rpc/)** | RPC commands si zcashd ɖea fia la ƒe xexlẽme. Gakotoku RPC surface si woƒoa dɔ le egbe ŋu la, kpɔ [Zallet Book](https://zcash.github.io/zallet/). |
 
 </div>
 
@@ -103,7 +103,7 @@ Na mɔ̃ ƒe ɖoɖoŋlɔla kple ame sia ame si di be yease ale si Zcash wɔa dɔ
 
 **[Zcash GitHub](https://github.com/zcash/zcash)**
 
-Ðe wònya kɔdaŋlɔ eye wòdi be yease Zcash ƒe mɔ̃ ƒe ɖoɖoŋu ŋu nyuie? Zcash GitHub Repo nye agbalẽdɔwɔƒe na zcashd, esi nye Zcash ƒe ɣaɣla dzesi ŋɔŋlɔ ƒe dadaƒe. zcashd ƒe kpekpeɖeŋu ƒe ŋuɖoɖo nudzɔdzɔ ƒe ɖoɖo wɔ esia ƒe nuwɔwɔna nu 18 July 2026, eye womegaɖoa eŋu azɔ o; eye download ƒe axa si ŋu agbalẽ sia ƒe link nɔ la megali azɔ o. Stack si wòwɔa dɔ le eŋu la nye [Zebra](https://github.com/ZcashFoundation/zebra) na ɣaɣla dzesi ŋɔŋlɔ la, eye [Zallet](https://github.com/zcash/zallet) na gakotoku la. Kpɔ [zcashd si kpeɖe ŋu be wòatrɔ tso Zebra kple Zallet ƒe mɔfiaŋlɔ](/guides/migration-guide-zcashd-to-zebrad-zallet).
+Ènya kɔda ŋlɔ, eye nèdi be nànya Zcash ƒe mɔ̃dɔwɔwɔ ŋu kɔ wu? Zcash GitHub Repo nye repository si le zcashd ŋu, eye wòe nye Zcash node ƒe dɔwɔwɔ ƒe gɔmedzedze. zcashd ƒe automatic end-of-support ƒe ɣeyiɣi va yi le 18 July 2026, eye womagakpɔe dzɔgbe o; download page si xexlẽnuka sia kple eƒe link yina la megakpɔa dɔ o. Stack si woƒoa dɔ le egbe nye [Zebra](https://github.com/ZcashFoundation/zebra) na node la, eye [Zallet](https://github.com/zcash/zallet) na gakotoku la. Kpɔ [zcashd ƒe Zebra kple Zallet migration guide](/guides/migration-guide-zcashd-to-zebrad-zallet). [Zakura](https://github.com/zakura-core/zakura), ɣaɣla dzesi ŋɔŋlɔ blibo si woɖe tso Zebra me, nye node bubu si wòate ŋu azã, eye eya ŋu li zcashd ƒe compatibility mode.
 
 </div>
 
@@ -111,7 +111,7 @@ Na mɔ̃ ƒe ɖoɖoŋlɔla kple ame sia ame si di be yease ale si Zcash wɔa dɔ
 
 **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)**
 
-Agbalẽdɔwɔƒe bubu si dɔwɔwɔwo le GitHub ƒe asi me le, si me Zcash Foundation teƒe nɔnɔewo hã le, siwo dome [zebra](https://github.com/ZcashFoundation/zebra) hã le, esi nye Zcash ƒe ɣaɣla dzesi ŋɔŋlɔ ƒe dadaƒe le Rust.
+GitHub repository bubu si xɔa Zcash Foundation ƒe dɔwɔwɔwo, siwo dome le [zebra](https://github.com/ZcashFoundation/zebra), Zcash node ƒe dɔwɔwɔ aɖe le Rust me.
 
 </div>
 
@@ -119,15 +119,15 @@ Agbalẽdɔwɔƒe bubu si dɔwɔwɔwo le GitHub ƒe asi me le, si me Zcash Found
 
 **[Halo2](https://zcash.github.io/halo2/index.html)**
 
-Nɔnɔmetata siwo le zero-knowledge ɖaseɖigbalɛ ƒe ɖoɖo me.
+Nunya siwo le zero-knowledge ɖaseɖigbalɛ ƒe ɖoɖowo megbe.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**[Zcash RPC ƒe agbalẽwo](https://zcash.github.io/rpc/)**
+**[Zcash RPC Docs](https://zcash.github.io/rpc/)**
 
-RPC ƒe ɖoɖo siwo zcashd ɖe go la ƒe xexlẽdzesi. Ne wòle gakotoku RPC si wozãna fũu la ŋu la, kpɔ [Zallet Agbalẽ](https://zcash.github.io/zallet/).
+RPC commands si zcashd ɖea fia la ƒe xexlẽme. Gakotoku RPC surface si woƒoa dɔ le egbe ŋu la, kpɔ [Zallet Book](https://zcash.github.io/zallet/).
 
 </div>
 

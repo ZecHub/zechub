@@ -6,19 +6,19 @@
 
 *为Zcash这栋房子换新锁*
 
-> **截至 2026 年 12 月 16 日的状态：**NU8计划在区块高度 3,685,000 激活。[ZIP 280](https://zips.z.cash/zip-0280)处于草案状态。
+> **截至 2026 年 12 月 19 日的状态：**NU8已于 2026 年 12 月 17 日 03:33 UTC（美国各时区的 12 月 16 日晚间）在主网（Mainnet）区块（block）**3,685,000** 激活。[ZIP 280](https://zips.z.cash/zip-0280)于 2026 年 12 月 13 日确定了这一高度；其状态仍为草案。NU8已在测试网（Testnet）区块 4,726,000 激活。
 
 ## 简要说明
 
-- NU8是下一个 Zcash [网络升级](/start-here/network-upgrades)，旨在让Zcash为量子计算机做好准备。
+- NU8是最新的 Zcash [网络升级](/start-here/network-upgrades)，旨在让Zcash为量子计算机做好准备。
 - 透明ZEC将新增一种地址。发送到该地址的币只能通过**Bonsai**消费，这是一种基于哈希函数构建的签名。
 - **Sapling** pool 将变为只出不进。你仍可消费和转移Sapling币，但新币将无法再进入。
 - 交易将采用一种新格式：**v7**。旧格式仍可使用。
-- 区块仍为 25 秒。Mainnet 激活日期尚未确定。
+- 区块仍为 25 秒。NU8已于 2026 年 12 月 17 日在 Mainnet 的第 3,685,000 个区块激活。
 
 ---
 
-![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, and draft specifications with no Mainnet date as of December 11, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
+![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, activated on Mainnet at block 3,685,000 on December 17, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
 
 ## 适合哪些人阅读
 
@@ -32,7 +32,7 @@
 
 把Zcash想象成一栋有 3 扇门的房子。
 
-- **玻璃店面**代表透明一侧。透明（`t`）地址的运作方式与 Bitcoin 相同，任何人都能查看其中内容。媒体估算，那里约有 745 万ZEC的公钥已经暴露（[Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)）。
+- **玻璃店面**代表透明一侧。透明 `t` 地址的运作方式与 Bitcoin 相同，任何人都能查看其中内容。媒体估算，那里约有 745 万ZEC的公钥已经暴露（[Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)）。
 - **侧门**是[Sapling](/zcash-tech/sapling)，也就是较早的屏蔽 pool。
 - **保险箱**是[Ironwood](/zcash-tech/ironwood)，也就是较新的屏蔽 pool。其 note 可以转入未来的后量子协议。
 
@@ -73,7 +73,6 @@ NU8之后，将无法再向Sapling pool（[ZIP 219](https://zips.z.cash/zip-0219
 
 - 它不会让屏蔽池完全具备后量子安全性。该 pool 将在后续步骤推出，而NU8会为其做好准备。
 - 区块仍为 25 秒，这是[NU7](/zcash-tech/nu7)于 2026 年 11 月 6 日设定的速度。将区块缩短至 20 秒的想法已被放弃。
-- 它没有 Mainnet 日期。规格最终确定后，激活高度将写入ZIP 280。
 
 <br/>
 
@@ -81,7 +80,7 @@ NU8之后，将无法再向Sapling pool（[ZIP 219](https://zips.z.cash/zip-0219
 
 ### 如果你持有ZEC
 
-目前什么都不用做。等支持NU8的钱包更新发布、激活高度确定后：
+目前什么都不用做。等你的钱包发布支持NU8的更新后：
 
 1. 更新你的钱包。
 2. 将透明币转到新的后量子地址。
@@ -91,11 +90,19 @@ NU8之后，将无法再向Sapling pool（[ZIP 219](https://zips.z.cash/zip-0219
 
 ### 如果你在开发钱包
 
-第一阶段：加入NU8分支 ID，并从多个独立来源获取激活高度，例如采用 3 个来源中的 2 个。第二阶段，在最终规格公布后：支持新地址收款、余额显示、签名、Ledger和Keystone固件、迁移工具，以及防止重复使用一次性密钥的保护机制。
+NU8已在主网（Mainnet）上激活，因此分支 ID 和激活高度已经确定。新增对新地址（addresses）收款、余额显示、签名（signing）、Ledger和Keystone固件、迁移工具（migration tools）以及防止重复使用一次性密钥的保护机制的支持。
+
+### 如果你运行节点 (node)
+
+NU8 自区块 3,685,000 起已激活。不支持 NU8 主网的节点版本已在该高度之前停止运行，并与网络断开连接，因此如果尚未升级，请立即升级。
+
+- **Zebra**：优先使用 [8.0.1](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1)（或 8.0.0）。两个版本均遵循 NU8。支持持续至区块（block）3,777,123（约 2027 年 1 月 12 日）。
+- **Zakura**：优先使用 [1.10.2](https://github.com/zakura-core/zakura/releases/tag/v1.10.2)（或 1.10.1 / 1.10.0）。所有版本均支持主网（Mainnet）NU8。支持期限在区块 3,728,739 附近结束（2026 年 12 月下旬）。
+- **lightwalletd**：升级至 [v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0)。v0.6.3 及更早版本无法解析 V7 交易（transactions），并会在区块 3,685,000 停止同步。
 
 ### 如果你运营交易所或挖矿 pool
 
-区块奖励将无法再发放到Sapling，而将新币转入Sapling也不再可行。请为Ironwood或透明收款地址做好准备，并在最终规格公布后支持新地址类型。
+区块（Block）奖励将无法再支付到Sapling，将新币屏蔽（Shielding）并存入Sapling的功能也将停止运作。请为使用Ironwood或透明（Transparent）收款地址（Address）以及新地址类型做好准备。
 
 <br/>
 
@@ -120,15 +127,15 @@ NU8之后，将无法再向Sapling pool（[ZIP 219](https://zips.z.cash/zip-0219
 
 ## 术语表
 
-| 术语 | 通俗解释 |
+| 术语 | 通俗释义 |
 |---|---|
-| NU8 | 下一个Zcash网络升级，定义于ZIP 280 |
-| Post-quantum | 旨在抵御大型量子计算机攻击 |
-| Bonsai | 一种由哈希函数构建、用于透明币的签名方案（ZIP 274） |
-| Transparent address | 一种公开地址，以`t`开头，运作方式类似 Bitcoin 地址 |
-| Sapling | 较早的屏蔽 pool，将变为只出不进 |
-| Ironwood | 较新的屏蔽 pool，私密ZEC的归属地 |
-| v7 transaction | ZIP 248 定义的新交易格式 |
+| NU8 | 最新的 Zcash 网络升级（network upgrade），由 ZIP 280 定义，已在主网（Mainnet）区块（block）3,685,000 激活 |
+| Post-quantum | 旨在抵御大型量子计算机的攻击 |
+| Bonsai | 一种基于哈希函数构建的签名（signature）方案，用于透明（transparent）币（ZIP 274） |
+| Transparent address | 以 `t` 开头的公开地址，工作方式类似 Bitcoin 地址 |
+| Sapling | 较早的屏蔽池（shielded pool），将变为只允许转出 |
+| Ironwood | 较新的屏蔽池，用于存放私密的 ZEC |
+| v7 transaction | ZIP 248 引入的新交易格式 |
 | Consensus branch ID | 用于标识一组网络规则的编号 |
 
 <br/>

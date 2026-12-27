@@ -10,7 +10,6 @@
 Zcash_Tech/Crosslink_Protocol.md
 Glossary_and_FAQs/Gallery.md
 Glossary_and_FAQs/Gallery/Infographics.md
-Privacy_Tools/Arti_Tor.md
 Privacy_Tools/GrapheneOS.md
 Privacy_Tools/Namada_Protocol.md
 Privacy_Tools/PGP_Encryption.md
@@ -51,7 +50,6 @@ Zcash_Tech/Halo.md
 Zcash_Tech/NU7.md
 Zcash_Tech/Pepper_Sync.md
 Zcash_Tech/Project_Tachyon.md
-Zcash_Tech/Shielded_Cold_Signing.md
 Zcash_Tech/What_a_Block_Explorer_Can_See.md
 Zcash_Tech/ZAP1_Attestation_Protocol.md
 Zcash_Tech/Zcash_Wallet_Syncing.md
@@ -114,3 +112,4 @@ Zcash_Use_Cases/Sign_in_With_Zcash.md
 Zcash_Use_Cases/Where_To_Donate_ZEC.md
 Zero_to_Zero_Knowledge/Zero_to_Zero-knowledge.md
 guides/Zcash_Improvement_Proposals.md
+Using_Zcash/Spend_Zcash/Top_10_Places_to_spend_ZEC.md

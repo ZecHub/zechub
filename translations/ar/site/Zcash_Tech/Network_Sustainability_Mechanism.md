@@ -34,7 +34,7 @@
 
 ### تحقّق من أول كتلة NU7
 
-عند ارتفاع الشبكة الرئيسية **3,543,405**، كان الدعم المجدول 0.52083333 ZEC. ويعرض المستكشف 0.45953334 ZEC في مخرجات coinbase وزيادة قدرها 0.51903333 ZEC في المعروض المُصدَر. يمكنك التوفيق بين الأرقام الثلاثة باستخدام رسوم الكتلة وتدفقات التمويل. الواحد ZEC يساوي 100,000,000 زاتوشي. [ملخص الكتلة](https://api.blockchair.com/zcash/dashboards/block/3543405)
+عند ارتفاع الشبكة الرئيسية **3,543,405**، كان الدعم المجدول 0.52083333 ZEC. ويعرض المستكشف 0.45953334 ZEC في مخرجات coinbase وزيادة قدرها 0.51903333 ZEC في المعروض المُصدَر. يمكنك التوفيق بين الأرقام الثلاثة باستخدام رسوم الكتلة وتدفقات التمويل. الواحد ZEC يساوي 100,000,000 زاتوشي. [ملخص الكتلة](https://api.blockchair.com/zcash/dashboards/block/3543405) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3543406&limit=2))
 
 | ما حدث في هذه الكتلة | Zatoshi |
 | --- | ---: |
@@ -45,9 +45,9 @@
 | مخرج coinbase الثاني، تدفق التمويل Zcash Community Grants | 4,166,666 |
 | الإعانة المضافة إلى صندوق أمانات صندوق التنمية | 6,249,999 |
 
-يجمع المخرجان **45,953,334 zatoshi**. ويتراكم رصيد صندوق الحفظ بصورة منفصلة في حالة الإجماع. أصدرت الكتلة 52,083,333 zatoshi جديدة، وأزالت 180,000 zatoshi من الرسوم المتداولة بالفعل. لذلك ارتفع المعروض المُصدَر بمقدار **51,903,333 zatoshi**. [Coinbase المخرجات](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) و[قواعد تدفق التمويل](https://zips.z.cash/zip-0214)
+يجمع المخرجان **45,953,334 zatoshi**. ويتراكم رصيد صندوق الحفظ بصورة منفصلة في حالة الإجماع. أصدرت الكتلة 52,083,333 zatoshi جديدة، وأزالت 180,000 zatoshi من الرسوم المتداولة بالفعل. لذلك ارتفع المعروض المُصدَر بمقدار **51,903,333 zatoshi**. [Coinbase المخرجات](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) ([ZecBlock](https://api.zecblock.com/v1/transactions/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c)) و[قواعد تدفق التمويل](https://zips.z.cash/zip-0214)
 
-للتحقق من النتيجة، افتح الكتلة المفكوكة وابحث عن `chainSupply.valueDeltaZat`. يبيّن إدخال `lockbox` في `valuePools` الزيادة في صندوق القفل بمقدار `valueDeltaZat`. للمقارنة، لم تتضمن الكتلة 3,620,000 سوى معاملة إنشاء الكتلة. وكانت رسومها صفرًا، وارتفع المعروض المُصدَر فيها بمقدار 52,083,333 زاتوشي كاملًا. [كتلة التفعيل المفكوكة](https://api.blockchair.com/zcash/raw/block/3543405) و[الكتلة المفكوكة ذات الرسوم الصفرية](https://api.blockchair.com/zcash/raw/block/3620000)
+للتحقق من النتيجة، افتح الكتلة المفكوكة وابحث عن `chainSupply.valueDeltaZat`. يبيّن إدخال `lockbox` في `valuePools` الزيادة في صندوق القفل بمقدار `valueDeltaZat`. للمقارنة، لم تتضمن الكتلة 3,620,000 سوى معاملة إنشاء الكتلة. وكانت رسومها صفرًا، وارتفع المعروض المُصدَر فيها بمقدار 52,083,333 زاتوشي كاملًا. [كتلة التفعيل المفكوكة](https://api.blockchair.com/zcash/raw/block/3543405) و[الكتلة المفكوكة ذات الرسوم الصفرية](https://api.blockchair.com/zcash/raw/block/3620000) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3620001&limit=2))
 
 ## كيف تعمل إعادة الإصدار (ZIP 237)
 

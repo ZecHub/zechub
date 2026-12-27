@@ -65,7 +65,7 @@ Zcash حضور جهانی فعالی در X دارد. حساب‌های کلید
 - [Zcash Arabia](https://x.com/ZcashArabia) - کامیونیتی عرب‌زبان
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - کامیونیتی نیجریه‌ای
 - [ruZcash](https://x.com/ruZCASH) - کامیونیتی روسی‌زبان Zcash
-- [Zcash Korea](https://x.com/zcash_korea) - کامیونیتی کره‌ای
+- [Zcash Korea](https://x.com/zcashkorea) - کامیونیتی کره‌ای
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - آفریقای جنوبی و شرق آفریقا
 - [genzcash](https://x.com/genzcash) - کامیونیتی Zcash با تمرکز بر جوانان
 

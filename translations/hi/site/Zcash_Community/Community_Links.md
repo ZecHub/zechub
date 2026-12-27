@@ -65,7 +65,7 @@ X पर Zcash की सक्रिय वैश्विक उपस्थ�
 - [Zcash Arabia](https://x.com/ZcashArabia) - अरबी भाषी कम्युनिटी
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - नाइजीरियाई कम्युनिटी
 - [ruZcash](https://x.com/ruZCASH) - रूसी भाषी Zcash कम्युनिटी
-- [Zcash Korea](https://x.com/zcash_korea) - कोरियाई कम्युनिटी
+- [Zcash Korea](https://x.com/zcashkorea) - कोरियाई कम्युनिटी
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - दक्षिण अफ़्रीका और पूर्वी अफ़्रीका
 - [genzcash](https://x.com/genzcash) - युवाओं पर केंद्रित Zcash कम्युनिटी
 

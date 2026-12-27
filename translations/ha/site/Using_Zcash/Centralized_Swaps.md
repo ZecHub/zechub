@@ -150,3 +150,12 @@ ___
 
 - Shafin yanar gizo: https://ghostswap.io/zcash-exchange/
 - Bayani: Ku yi swap da ZEC tare da tsabar kuɗi sama da 1,600, ciki har da BTC, ETH, USDT da XMR. Ba a buƙatar asusu, imel, ko loda takardar shaida don fara swap, kuma ana aika tsabar kuɗin kai tsaye zuwa wallet ɗinku. Akwai madubin onion na Tor.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- Website: https://zcashswap.app/
+- Description: Ku yi swap na tsabar kudi sama da 600 a kan cibiyoyin sadarwa sama da 60, kamar BTC, ETH, SOL, USDT, USDC da XMR, zuwa ZEC ko daga ZEC, ba tare da KYC ko buƙatar buɗe asusu ba. Ku aika daga kowane wallet zuwa adireshin karɓar kuɗi na ajiya na sau ɗaya; ZEC yana isa adireshin ku na bayyane ga jama'a (t1), yawanci cikin minti 1 zuwa 20. Wakilan AI za su iya yin irin waɗannan swap ta uwar garken MCP ɗinsa kuma.

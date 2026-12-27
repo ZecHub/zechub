@@ -34,7 +34,7 @@
 
 ### 最初のNU7ブロックを確認する
 
-Mainnetの高さ**3,543,405**では、予定されていた補助金は0.52083333 ZECでした。エクスプローラーでは、コインベースの出力が0.45953334 ZEC、発行済み供給量の増加が0.51903333 ZECと表示されています。このブロックの手数料と資金調達ストリームを使って、3つの数値を照合できます。1 ZECは100,000,000 zatoshiです。[ブロックの概要](https://api.blockchair.com/zcash/dashboards/block/3543405)
+Mainnetの高さ**3,543,405**では、予定されていた補助金は0.52083333 ZECでした。エクスプローラーでは、コインベースの出力が0.45953334 ZEC、発行済み供給量の増加が0.51903333 ZECと表示されています。このブロックの手数料と資金調達ストリームを使って、3つの数値を照合できます。1 ZECは100,000,000 zatoshiです。[ブロックの概要](https://api.blockchair.com/zcash/dashboards/block/3543405) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3543406&limit=2))
 
 | このブロックで起きたこと | Zatoshi |
 | --- | ---: |
@@ -45,9 +45,9 @@ Mainnetの高さ**3,543,405**では、予定されていた補助金は0.5208333
 | 2つ目のコインベース出力。Zcash Community Grants資金調達ストリーム | 4,166,666 |
 | 開発基金のロックボックスに計上された補助金 | 6,249,999 |
 
-2つの出力の合計は**45,953,334 zatoshi**です。ロックボックスはコンセンサス状態で別途蓄積されます。このブロックでは新たに52,083,333 zatoshiが発行され、すでに流通していた手数料180,000 zatoshiが取り除かれました。そのため、発行済み供給量は**51,903,333 zatoshi**増加しました。[Coinbase出力](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c)および[資金供給ストリームのルール](https://zips.z.cash/zip-0214)
+2つの出力の合計は**45,953,334 zatoshi**です。ロックボックスはコンセンサス状態で別途蓄積されます。このブロックでは新たに52,083,333 zatoshiが発行され、すでに流通していた手数料180,000 zatoshiが取り除かれました。そのため、発行済み供給量は**51,903,333 zatoshi**増加しました。[Coinbase出力](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) ([ZecBlock](https://api.zecblock.com/v1/transactions/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c))および[資金供給ストリームのルール](https://zips.z.cash/zip-0214)
 
-結果を確認するには、デコードされたブロックを開いて`chainSupply.valueDeltaZat`を探します。`valuePools`内の`lockbox`エントリには、`valueDeltaZat`でのロックボックスの増加量が示されています。比較として、ブロック3,620,000にはコインベーストランザクションのみが含まれていました。手数料は0で、発行済み供給量は52,083,333ザトシ全額分増加しました。[有効化ブロックのデコード結果](https://api.blockchair.com/zcash/raw/block/3543405)と[手数料0のブロックのデコード結果](https://api.blockchair.com/zcash/raw/block/3620000)
+結果を確認するには、デコードされたブロックを開いて`chainSupply.valueDeltaZat`を探します。`valuePools`内の`lockbox`エントリには、`valueDeltaZat`でのロックボックスの増加量が示されています。比較として、ブロック3,620,000にはコインベーストランザクションのみが含まれていました。手数料は0で、発行済み供給量は52,083,333ザトシ全額分増加しました。[有効化ブロックのデコード結果](https://api.blockchair.com/zcash/raw/block/3543405)と[手数料0のブロックのデコード結果](https://api.blockchair.com/zcash/raw/block/3620000) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3620001&limit=2))
 
 ## 再発行の仕組み（ZIP 237）
 

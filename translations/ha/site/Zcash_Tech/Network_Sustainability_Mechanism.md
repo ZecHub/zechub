@@ -34,7 +34,7 @@ Ku yi tunanin kwalbar ajiya a gefen wurin biyan kuɗi. Duk lokacin da aka haƙo 
 
 ### Duba tubalin bayanai na farko na NU7
 
-A tsayin Mainnet na **3,543,405**, tallafin da aka tsara shi ne 0.52083333 ZEC. Mai binciken yana nuna 0.45953334 ZEC a cikin fitarwar coinbase da ƙarin 0.51903333 ZEC a cikin wadatar kuɗin da aka fitar. Za ku iya daidaita waɗannan adadi ukun ta amfani da kudin sarrafa mu'amalar tubalin bayanan da hanyoyin tallafi. ZEC ɗaya daidai yake da zatoshi 100,000,000. [Taƙaitaccen bayanin tubalin bayanai](https://api.blockchair.com/zcash/dashboards/block/3543405)
+A tsayin Mainnet na **3,543,405**, tallafin da aka tsara shi ne 0.52083333 ZEC. Mai binciken yana nuna 0.45953334 ZEC a cikin fitarwar coinbase da ƙarin 0.51903333 ZEC a cikin wadatar kuɗin da aka fitar. Za ku iya daidaita waɗannan adadi ukun ta amfani da kudin sarrafa mu'amalar tubalin bayanan da hanyoyin tallafi. ZEC ɗaya daidai yake da zatoshi 100,000,000. [Taƙaitaccen bayanin tubalin bayanai](https://api.blockchair.com/zcash/dashboards/block/3543405) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3543406&limit=2))
 
 | Abin da ya faru a wannan tubalin bayanai | Zatoshi |
 | --- | ---: |
@@ -45,9 +45,9 @@ A tsayin Mainnet na **3,543,405**, tallafin da aka tsara shi ne 0.52083333 ZEC. 
 | Fitarwar coinbase ta biyu, rafin tallafin Zcash Community Grants | 4,166,666 |
 | Tallafin da aka ƙirga a ma'ajiyar kulle ta asusun ci gaba | 6,249,999 |
 
-Jimillar fitarwar biyu ita ce **zatoshi 45,953,334**. Ana tara kuɗin ma'ajiyar kulle daban a cikin bayanin yarjejeniyar nodes. Tubalin bayanan ya fitar da sabbin zatoshi 52,083,333, sannan ya cire zatoshi 180,000 na kudin sarrafa mu'amalar da suka riga suka kasance a zagayawa. Saboda haka wadatar kuɗin da aka fitar ta ƙaru da **zatoshi 51,903,333**. [Coinbase fitarwa](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) da [dokokin rafin tallafi](https://zips.z.cash/zip-0214)
+Jimillar fitarwar biyu ita ce **zatoshi 45,953,334**. Ana tara kuɗin ma'ajiyar kulle daban a cikin bayanin yarjejeniyar nodes. Tubalin bayanan ya fitar da sabbin zatoshi 52,083,333, sannan ya cire zatoshi 180,000 na kudin sarrafa mu'amalar da suka riga suka kasance a zagayawa. Saboda haka wadatar kuɗin da aka fitar ta ƙaru da **zatoshi 51,903,333**. [Coinbase fitarwa](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) ([ZecBlock](https://api.zecblock.com/v1/transactions/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c)) da [dokokin rafin tallafi](https://zips.z.cash/zip-0214)
 
-Don duba sakamakon, buɗe tubalin bayanan da aka warware, sannan ku nemo `chainSupply.valueDeltaZat`. Shigarwar `lockbox` a cikin `valuePools` tana nuna ƙarin ma'ajiyar kulle a cikin `valueDeltaZat`. Don kwatantawa, tubalin bayanai na 3,620,000 yana ɗauke da mu'amalar coinbase kawai. Ba shi da kudin sarrafa mu'amalar, kuma wadatar kuɗin da aka fitar ta ƙaru da dukkan zatoshi 52,083,333. [Tubalin bayanan kunna tsarin da aka warware](https://api.blockchair.com/zcash/raw/block/3543405) da kuma [tubalin bayanan da aka warware mai kudin sarrafa mu'amala sifili](https://api.blockchair.com/zcash/raw/block/3620000)
+Don duba sakamakon, buɗe tubalin bayanan da aka warware, sannan ku nemo `chainSupply.valueDeltaZat`. Shigarwar `lockbox` a cikin `valuePools` tana nuna ƙarin ma'ajiyar kulle a cikin `valueDeltaZat`. Don kwatantawa, tubalin bayanai na 3,620,000 yana ɗauke da mu'amalar coinbase kawai. Ba shi da kudin sarrafa mu'amalar, kuma wadatar kuɗin da aka fitar ta ƙaru da dukkan zatoshi 52,083,333. [Tubalin bayanan kunna tsarin da aka warware](https://api.blockchair.com/zcash/raw/block/3543405) da kuma [tubalin bayanan da aka warware mai kudin sarrafa mu'amala sifili](https://api.blockchair.com/zcash/raw/block/3620000) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3620001&limit=2))
 
 ## Yadda mayarwa ke aiki (ZIP 237)
 

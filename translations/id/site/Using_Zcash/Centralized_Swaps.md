@@ -152,3 +152,13 @@ ___
 - Situs web: https://ghostswap.io/zcash-exchange/
 - Deskripsi: Swap ZEC dengan lebih dari 1,600 koin, termasuk BTC, ETH, USDT dan XMR. Untuk memulai swap, kamu tidak perlu membuat akun, memberikan email, atau mengunggah identitas, dan koinnya langsung masuk ke dompetmu sendiri. Tersedia mirror onion Tor.
 
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- Situs: https://zcashswap.app/
+- Deskripsi: Swap lebih dari 600 koin di lebih dari 60 jaringan, seperti BTC, ETH, SOL, USDT, USDC dan XMR, ke ZEC atau dari ZEC, tanpa KYC dan tanpa akun. Kirim dari dompet mana pun ke alamat deposit sekali pakai; ZEC tiba di alamat transparan (t1) milikmu, biasanya dalam 1 hingga 20 menit. Agen AI dapat menjalankan swap yang sama melalui server MCP-nya.
+

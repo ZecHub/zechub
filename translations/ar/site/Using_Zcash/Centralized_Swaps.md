@@ -150,3 +150,12 @@ ___
 
 - الموقع الإلكتروني: https://ghostswap.io/zcash-exchange/
 - الوصف: أجرِ مبادلة ZEC بـ 1,600+ من العملات، بما فيها BTC وETH وUSDT وXMR. لا تحتاج إلى حساب أو بريد إلكتروني أو رفع هوية لبدء المبادلة، وتصل العملات مباشرةً إلى محفظتك. تتوفر مرآة onion لـ Tor.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- Website: https://zcashswap.app/
+- Description: بادل أكثر من 600 عملة على أكثر من 60 شبكة، مثل BTC وETH وSOL وUSDT وUSDC وXMR، إلى ZEC أو من ZEC، من دون KYC أو حساب. أرسل من أي محفظة إلى عنوان إيداع لمرة واحدة؛ تصل ZEC إلى عنوانك الشفاف (transparent) (t1)، عادةً خلال 1 إلى 20 دقيقة. ويمكن لوكلاء الذكاء الاصطناعي إجراء المبادلات نفسها عبر خادم MCP الخاص به.

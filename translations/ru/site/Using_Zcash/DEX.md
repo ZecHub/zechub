@@ -121,9 +121,18 @@ ___
 
 ___
 
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- Веб-сайт: https://swap.shieldz.cash/swap/btc-to-zec
+- Описание: Некастодиальные межблокчейновые свопы в ZEC и обратно. Для каждого предложения параллельно запрашиваются NEAR Intents и Maya Protocol, а все маршруты показываются до отправки. Аккаунт не нужен; комиссия 0,15% указана в предложении. ZEC поступает на прозрачный (t1, t3 или tex1) адрес, поэтому после этого защитите его в собственном кошельке.
+
+___
+
 ### Unpair
 
-<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - Веб-сайт: https://unpair.xyz
 - Описание: Обменивайте любой актив на другой через защищённый пул Zcash. Выберите, кто будет хранить ZEC между двумя переходами: одноразовый кошелёк в вашем браузере, сервер Unpair или ваш собственный кошелёк Zcash. Без аккаунта. Открытый исходный код.

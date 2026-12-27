@@ -19,8 +19,9 @@ Ntuziaka a na-eduga gị n’ime mbugharị site na **zcashd** gaa na **Zebrad**
 
 - zcashd ruru nkwụsị njedebe nkwado ya na 18 Julaị 2026. Ọ gaghị emekọrịta na njedebe chain ọzọ, ọ nweghịkwa ike izipu ma ọ bụ ịnata ego. Nke a emechaala; ebughị ya n’obi ime ya.
 - Ọrụ abụọ nke zcashd ekewala ugbu a: **zebrad** bụ full node, ebe **Zallet** bụ e-akpa ego.
-- Zallet nọ na **beta**. Mgbanwe ndị na-emebi ndakọrịta nwere ike ime n'etiti mwepụta, ma usoro JSON-RPC ụfọdụ nke zcashd emebeghị. Lelee [matriks ọkwa usoro](https://zcash.github.io/zallet/) tupu ịdabere na oku kpọmkwem.
-- Ọ bụrụ na ị ka jidere ego **Sprout**, buru ụzọ gụọ ịdọ aka ná ntị dị na nzọụkwụ 6. Zallet anaghị akwado pool Sprout, ụzọ a na-emekarị isi bugharịa ego ndị ahụ chọrọ zcashd na-arụ ọrụ.
+- Ọ bụrụ na sistemụ unu dabere na interface RPC nke zcashd, nhọrọ ọzọ bụ [Zakura](/zcash-tech/zakura-node), full node e si na Zebra mepụta. Ụdị ndakọrịta [zcashd](https://github.com/zakura-core/zakura/blob/main/docs/zcashd-compat.md) ya na-emegharị interface RPC ochie nke zcashd, ya mere e-akpa ego na njikọ ndị dị adị ga-aga n’ihu ịrụ ọrụ.
+- Zallet nọ na **beta**. Mgbanwe ndị na-emebi ndakọrịta nwere ike ime n’etiti mwepụta, ma emebeghị ụfọdụ usoro JSON-RPC nke zcashd. Lelee [matriks ọkwa usoro](https://zcash.github.io/zallet/) tupu ịdabere na oku kpọmkwem.
+- Ọ bụrụ na unu ka jidere ego **Sprout**, buru ụzọ gụọ ịdọ aka ná ntị dị na nzọụkwụ 6. Zallet anaghị akwado pool Sprout, ụzọ a na-emekarị isi bugharịa ego ndị ahụ chọrọ zcashd na-arụ ọrụ.
 
 **Ihe Mere A Ga-eji Bugharịa - Karịa Ịkwụsị Ịkwado Ya**
 

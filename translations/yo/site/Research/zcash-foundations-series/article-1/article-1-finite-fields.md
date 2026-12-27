@@ -9,7 +9,7 @@
 > ** àwùjọ:** àwọn tí wọ́n ṣẹ̀ṣẹ̀ dé. a gbà pé ìṣirò iléèwé lásán ni (àkójọ, ìlọ́po, pínpín). kò sí ẹ̀kọ́ kíkọ̀ǹpútà tàbí ìmọ̀-ìṣirò gíga.
 > **What you'll leave with:** an intuitive and correct understanding of finite fields, why cryptographers use them, and where they show up inside Zcash.
 
-Ni [Abala 0](article-0-shielded-transaction.md) we met five characters: the note, the commitment, the note commitment tree, the nullifier, and the zero-knowledge proof. We left a loose end hanging: *where do all the keys and secret recipes actually come from?* They come from numbers. But not the ordinary numbers you grew up with. They come from a special, self-contained number system called a **finite field**, and almost every piece of cryptography in Zcash is built on top of it.
+Nínú [Abala 0](../article-0/article-0-shielded-transaction) ni a ti pàdé àwọn ohun kikọ márùn-ún: Ẹyọ-owó, commitment, igi commitment Ẹyọ-owó, nullifier, àti proof zero-knowledge. A fi ìbéèrè kan sílẹ̀ láìdáhùn: *níbo ni gbogbo àwọn kọ́kọ́rọ́ àti àwọn ọgbọ́n àṣírí ti wá gan-an?* Wọ́n wá láti inú àwọn nọ́mbà. Ṣùgbọ́n kì í ṣe àwọn nọ́mbà lasán tí o ti mọ̀ láti ìgbà èwe rẹ. Wọ́n wá láti inú ètò nọ́mbà àkànṣe kan tí ó pé fúnra rẹ̀, tí a ń pè ní **pápá oníwọ̀n** (finite field), àti pé ó fẹ́rẹ̀ jẹ́ pé gbogbo apá ìmọ̀ ìpamọ́ kọ̀mpútà tó wà nínú Zcash ni a kọ́ lé e lórí.
 
 Àpilẹ̀kọ yìí ń mú èrò náà jáde ní ṣísẹ̀-n-tẹ̀lé, gẹ́gẹ́ bí mo ti ṣèlérí, ìmọ̀lára ni àkọ́kọ́, kò sí àwọn ìlànà àbáyọ títí wọ́n á fi sanwó fún ara wọn.
 
@@ -44,7 +44,7 @@ Ohun mẹ́ta ló ṣẹlẹ̀ láìpẹ́ yìí tó jẹ́ kókó pàtàkì nínú 
 
 1. ** Ayé kò lópin.** Ìpò méjìlá péré ló wà, láìka iye ìgbà tó o bá kà á sí.
 2. **O lè fi wákàtí kún un lójoojúmọ́; o máa ń dé ibi tí aago wà nígbà gbogbo.
-3. **Iwọn ti dẹkun pataki.** "Aago mẹta" ko sọ fun ọ boya o ka wakati mẹta tabi mẹẹdogun tabi mẹrindinlọgbọn.
+3. **Iwọn ti dẹkun pataki.** "Aago mẹta" ko sọ fun ọ boya o ka iye wákàtí mẹta tàbí 15 tàbí 27.
 
 Ìṣirò yìí ní orúkọ kan: "ìṣirọ̀ modulu". Wákàtí náà ń ṣiṣẹ́ "módulo 12," tí a kọ **mod 12**. Àwọn onímọ̀ ìṣirò fẹ́ràn láti ka àwọn ipò tí ó bẹ̀rẹ̀ láti 0, nítorí náà "wákàtí mod 12" ní àwọn ipò `0, 1, 2, ..., 11`. Aago mod 7 yoo ni awọn ipo `0` láti inú `6`.
 

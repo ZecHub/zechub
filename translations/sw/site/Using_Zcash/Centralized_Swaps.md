@@ -150,3 +150,12 @@ ___
 
 - Tovuti: https://ghostswap.io/zcash-exchange/
 - Maelezo: Badilisha ZEC kwa kutumia sarafu 1,600+, zikiwemo BTC, ETH, USDT na XMR. Huhitaji akaunti, barua pepe au kupakia kitambulisho ili kuanzisha ubadilishaji, na sarafu huenda moja kwa moja kwenye pochi yako binafsi. Kioo cha onion cha Tor kinapatikana.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- Tovuti: https://zcashswap.app/
+- Maelezo: Badilisha zaidi ya sarafu 600 kwenye mitandao zaidi ya 60, kama vile BTC, ETH, SOL, USDT, USDC na XMR, kuwa ZEC au kutoka ZEC, bila KYC wala akaunti. Tuma kutoka kwenye pochi yoyote hadi anwani ya amana ya matumizi ya mara moja; ZEC itafika kwenye anwani yako ya uwazi (t1), kwa kawaida ndani ya dakika 1 hadi 20. Mawakala wa AI wanaweza kufanya ubadilishaji huo kupitia seva yake ya MCP.

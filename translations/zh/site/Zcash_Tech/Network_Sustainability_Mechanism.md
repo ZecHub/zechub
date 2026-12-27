@@ -34,7 +34,7 @@
 
 ### 检查第一个 NU7 区块
 
-在主网高度 **3,543,405**，计划补贴为 0.52083333 ZEC。区块浏览器显示 coinbase 输出为 0.45953334 ZEC，已发行供应量增加了 0.51903333 ZEC。你可以通过该区块的手续费和资金流来核对这 3 个数字。一个 ZEC 等于 100,000,000 zatoshi。 [区块摘要](https://api.blockchair.com/zcash/dashboards/block/3543405)
+在主网高度 **3,543,405**，计划补贴为 0.52083333 ZEC。区块浏览器显示 coinbase 输出为 0.45953334 ZEC，已发行供应量增加了 0.51903333 ZEC。你可以通过该区块的手续费和资金流来核对这 3 个数字。一个 ZEC 等于 100,000,000 zatoshi。 [区块摘要](https://api.blockchair.com/zcash/dashboards/block/3543405) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3543406&limit=2))
 
 | 本区块中的情况 | Zatoshi |
 | --- | ---: |
@@ -45,9 +45,9 @@
 | 第二笔 coinbase 输出，Zcash Community Grants 资金流 | 4,166,666 |
 | 计入开发基金锁箱的补贴 | 6,249,999 |
 
-两个输出合计为 **45,953,334 zatoshi**。锁箱在共识状态中单独累积。该区块发行了 52,083,333 个新的 zatoshi，并移除了已在流通中的 180,000 个 zatoshi 手续费。因此，已发行供应量增加了 **51,903,333 zatoshi**。[Coinbase 输出](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) 和 [拨款流规则](https://zips.z.cash/zip-0214)
+两个输出合计为 **45,953,334 zatoshi**。锁箱在共识状态中单独累积。该区块发行了 52,083,333 个新的 zatoshi，并移除了已在流通中的 180,000 个 zatoshi 手续费。因此，已发行供应量增加了 **51,903,333 zatoshi**。[Coinbase 输出](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) ([ZecBlock](https://api.zecblock.com/v1/transactions/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c)) 和 [拨款流规则](https://zips.z.cash/zip-0214)
 
-要检查结果，请打开已解码的区块并找到 `chainSupply.valueDeltaZat`。`valuePools` 中的 `lockbox` 条目显示 `valueDeltaZat` 中锁箱的增量。作为对比，区块 3,620,000 仅包含其 coinbase 交易。它的手续费为 0，发行量增加了完整的 52,083,333 zatoshi。[已解码的激活区块](https://api.blockchair.com/zcash/raw/block/3543405) 和 [已解码的零手续费区块](https://api.blockchair.com/zcash/raw/block/3620000)
+要检查结果，请打开已解码的区块并找到 `chainSupply.valueDeltaZat`。`valuePools` 中的 `lockbox` 条目显示 `valueDeltaZat` 中锁箱的增量。作为对比，区块 3,620,000 仅包含其 coinbase 交易。它的手续费为 0，发行量增加了完整的 52,083,333 zatoshi。[已解码的激活区块](https://api.blockchair.com/zcash/raw/block/3543405) 和 [已解码的零手续费区块](https://api.blockchair.com/zcash/raw/block/3620000) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3620001&limit=2))
 
 ## 重新发放机制（ZIP 237）
 

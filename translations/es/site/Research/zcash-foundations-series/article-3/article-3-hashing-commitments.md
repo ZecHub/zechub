@@ -6,10 +6,10 @@
 ### Cómo guardar un secreto en público y no poder mentir jamás sobre él
 
 > **Serie:** *Zcash desde los primeros principios* . **Artículo 3 . Funciones hash y compromisos**
-> **Audiencia:** principiantes. Nos basamos en [Artículo 1 (campos finitos)](article-1-finite-fields.md) y [Artículo 2 (curvas elípticas)](article-2-elliptic-curves.md), pero la intuición se sostiene por sí sola.
+> **Audiencia:** principiantes. Nos basamos en [Artículo 1 (campos finitos)](../article-1/article-1-finite-fields) y [Artículo 2 (curvas elípticas)](../article-2/article-2-elliptic-curves), pero la intuición se sostiene por sí sola.
 > **Con qué te quedarás:** una comprensión clara de las funciones hash, de lo que realmente significan «ocultamiento» y «vinculación», y de cómo Zcash construye los compromisos de notas que anclan cada pago privado.
 
-En [Artículo 0](article-0-shielded-transaction.md) describimos un «sobre sellado mágico»: algo que puedes fijar a un tablero público y que demuestra que existe un sobre mientras oculta lo que contiene, y que nunca puedes sustituir después. Prometimos explicar cómo es posible tal cosa. Este es ese artículo. Necesitamos dos ingredientes: **funciones hash** y **compromisos**.
+En [Artículo 0](../article-0/article-0-shielded-transaction) describimos un «sobre sellado mágico»: algo que puedes fijar a un tablero público y que demuestra que existe un sobre mientras oculta lo que contiene, y que nunca puedes sustituir después. Prometimos explicar cómo es posible tal cosa. Este es ese artículo. Necesitamos dos ingredientes: **funciones hash** y **compromisos**.
 
 ---
 

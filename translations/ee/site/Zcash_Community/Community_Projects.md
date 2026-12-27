@@ -1,325 +1,359 @@
-# Hame ƒe Dɔwɔwɔwo
+# Dɔwɔɖoha Ƒe Dɔwɔwɔwo
 
-Di dɔwɔnu [tools], gakotoku [wallets], dɔwɔwɔ ƒe mɔnuwo, agbalẽ ƒe haewo, kple ecosystem ƒe ƒoƒoƒowo si Zcash hame la kple zero-knowledge ecosystem gãtɔ la wɔ.
+Kpɔ dɔwɔnuwo, gakotokuwo, dɔwɔɖoɖo siwo, ƒuƒoƒo siwo, kple ecosystem ƒe ŋutete siwo Zcash ha kple zero-knowledge ecosystem ƒe ha si wòde ŋgɔ la wɔ.
 
 ---
 
-## Nusrɔ̃, Nyadzɔdzɔ, kple Hame
+## Nunɔamesi, Media, Kple Ha
 
-### Nye Ƒe Gbãtɔ Zcash
-Nusrɔ̃ ƒe dɔwɔwɔgbalẽ si Zcash ƒe xexeme hame la wɔ.  
-[Yi nàkpɔ](https://github.com/massadoptionorg/My-First-Zcash)
+### Nye Ŋgɔgbe Zcash
+Nuŋlɔɖi si wɔna nunɔamesi, si Zcash ƒe xexeme katã ƒe ha wɔ.  
+[Kpɔ](https://github.com/massadoptionorg/My-First-Zcash)
 
 ### ZECPublish
-Social media si censorship mate ŋu kpe ɖe eŋu o, si Zcash blockchain [blockchain]-me ŋusẽ wɔna. Eƒe agbalẽ ƒe ƒoƒo me la, Zcash ƒe zãlawo ƒe ƒeƒoƒo kple nya si wome nya ame si ŋlɔe o ƒe ƒuƒo le.  
-(Ƒe 2026 ƒe dzove me la, site la mele dɔ wɔm o.)
+Nuŋlɔŋlɔ si me ŋuɖoɖo ate ŋu aɖe eŋu o, eye Zcash ƒe gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dzi wòɖo. Eme directory si le Zcash zãlaŋuwo kple nyaŋlɔƒe si me wòate ŋu aŋlɔ nya le ameŋɔŋlɔ manɔmee.  
+(Site la me le internet dzi azɔ le September 2026.)
 
 ### ZK Radio
-Radio ƒe nudzodzro le internet dzi si wotu be wòana nyatakaka, anɔ ame nusrɔ̃m, eye wòakpɔ Zcash hame la ƒe dzidzɔ. Zcash en Español kple ZKAV Club wɔe.  
-[Yi nàkpɔ](https://zcashesp.com/zk-radio/)
+Radio station si le online, si ŋu wòate ŋu axlẽ nyatakaka, aɖo nunɔamesi, eye wòana Zcash ha ƒe dzidzɔ. Zcash en Español kple ZKAV Clube wɔe.  
+[Kpɔ](https://zcashesp.com/zk-radio/)
 
 ### ZShieldHer
-Zcash nusrɔ̃ ƒe site na amesiwo xɔ aƒeme vevi ƒe fu.  
-[Yi nàkpɔ](https://zshieldher.com/)
+Zcash nunɔamesi site na ahomegã ŋusẽɖeɖe ƒe nɔvi siwo le anyigba dzi.  
+[Kpɔ](https://zshieldher.com/)
 
 ### ZecForge
-Nuwɔla ƒe dɔwɔƒe na Zcash ecosystem, si tsɔ eŋku ɖe amewo xɔxɔ, nuwɔla ƒe ŋgɔyiyi, kple emenyawo mama ŋu.  
-[Yi nàkpɔ](https://x.com/zec_forge)
+Creator forge na Zcash ecosystem, si de ŋgɔ ɖoɖo zãla ƒe dɔ, creator ƒe ŋuteteɖeɖe, kple nyatakaka ƒe maɖeɖe.  
+[Kpɔ](https://x.com/zec_forge)
 
-### Zcash Video Ƒe Ƒuƒoƒo
-Nusrɔ̃ ƒe video ƒe ƒuƒoƒo blibo si ƒe nyae nye Zcash ƒe mɔ̃, cryptography, ekonomi, kple dziɖuɖu [governance].  
-[Yi nàkpɔ](https://www.youtube.com/watch?v=YWUzh_VtrR8)
+### Xɔ Zcash Video Series ŋu
+Nunɔamesi series blibo si ɖo Zcash technology, cryptography, ekonomi, kple dziɖuɖu ŋu.  
+[Kpɔ](https://www.youtube.com/watch?v=YWUzh_VtrR8)
 
 ### Zcast
-Spanish gbegblɔme Zcash podcast kple ecosystem la ƒe yeyewo.  
-[Yi nàkpɔ](https://www.youtube.com/@ZcastEsp)
+Spanish gbe me Zcash podcast si tsɔ ecosystem ƒe nyatakaka yeye vɛ.  
+[Kpɔ](https://www.youtube.com/@ZcastEsp)
 
 ### Zero-knowledge Audiovisual Club (ZKAV)
-Audiovisual ƒe ƒuƒoƒo si tsɔ ɣaɣla [privacy] de gbã, si fana amewo, wɔa nu kple wo nɔewo, eye wòdea toɖoɖo ƒe kpekpeɖeŋu na open-source kple ha nuɖo agni [decentralized] ƒe mɔ̃ hame ƒe nudzɔdzɔwo.  
-[Yi nàkpɔ](https://zkav.club/)
+Audiovisual colectivo si de ɣaɣlaɣa ŋgɔ, si ɖona amewo, wɔa dɔ kple amewo, eye wòna AV kpekpeɖeŋu le ɖokuiwɔdɔ kple ha siwo dze dzɔdzɔe ɖo, eye woɖo dɔwɔwɔ ƒe mɔ̃ ƒe ɖoɖo ŋuti ƒe ha ƒe dzɔdzɔgbeɖeɖe.  
+[Kpɔ](https://zkav.club/)
 
 ### Zcash Network School
-Nusrɔ̃ ƒe emenyawo si woɖo ɖe ɖoɖo me na Zcash zãla yeyeawo kple mɔ̃ ƒe ɖoɖoŋlɔlawo [developers].  
-[ƒuƒoƒe](https://forum.zcashcommunity.com/t/zcash-network-school/55269)
+Nunɔamesi ɖoɖo si woɖo na Zcash zãla kple mɔ̃ ƒe ɖoɖoŋlɔla yeye.  
+[Forum](https://forum.zcashcommunity.com/t/zcash-network-school/55269)
 
 ### Zectastic
-Site si me gamewo si wode Zcash ƒe nɔnɔwo kple hame ƒe nudzɔdzɔ siwo wɔna le esi ma esi la le.  
-[Yi nàkpɔ](https://zectastic.com/)
+Site si le interactive, si le Zcash-ƒe games kple ha ƒe dzɔdzɔɖoɖo le live.  
+[Kpɔ](https://zectastic.com/)
 
 ### ZEC App
-Mobile ƒe dɔwɔwɔmɔnu si ƒoa ZEC nyadzɔdzɔwo, hame ƒe dɔwɔwɔ, network ƒe nyatakakawo, gakotokuwo, gatrɔƒewo [exchanges], kple ecosystem ƒe nuɖoɖowo katã ɖe teƒe ɖeka.  
-[ƒuƒoƒe](https://forum.zcashcommunity.com/t/zec-app-is-coming-soon/56605)
+Dɔwɔɖoɖo si le mobile dzi, si tsɔ ZEC ƒe nyatakaka, ha ƒe dɔwɔwɔ, network ƒe nyatakaka, gakotokuwo, gatrɔƒewo, kple ecosystem ƒe nyatakakadzraɖoƒewo ƒu ɖe teƒe ɖeka.  
+[Forum](https://forum.zcashcommunity.com/t/zec-app-is-coming-soon/56605)
 
-### PGPZ Hame
-Hame ƒe teƒe na Pretty Good Policy for Zcash (PGPZ), Washington D.C. ƒe politika ƒe ƒoƒoƒe si tsɔ eŋku ɖe digital cash si ɣaɣla naa, se ƒe wɔwɔ si dze anyi, kple Zcash ƒe dɔ si le dukɔ blibo la ƒe nyui ŋu.  
-[Yi nàkpɔ](https://community.pgpz.org/)
+### PGPZ Community
+Ha ƒe nɔƒe na Pretty Good Policy na Zcash (PGPZ), Washington D.C. dziɖuɖu dɔwɔɖoɖo si de ɣaɣlaɣa dzi wɔa digital ga, compliance si woate ŋu awɔ, kple Zcash ƒe dɔwɔwɔ le ameha ƒe nyonyo ŋu.  
+[Kpɔ](https://community.pgpz.org/)
 
 ### Gleyo
-Hame ƒe akpaɖeɖe kple fetu nana ƒe platform si woɖe ɖe Zcash hamewo, Web3 ƒe dɔwɔwɔwo, kple Web2 ƒe habɔbɔwo ta. Ena hamewo xɔa memewo eye woɖea wo ŋu to quests, chat, kple fetuwo me, eye ena zãlawo ŋu xɔa eye woaɖe ɣaɣla ZEC.  
-[Yi nàkpɔ](https://gleyo.app/)
+Ha ƒe dɔwɔwɔ kple fetu platform si woɖo na Zcash ha, Web3 dɔwɔɖoɖowo, kple Web2 ƒe agbɔ̃. Eɖoa ha ɖe ŋgɔ be woatsɔ ha me nɔviwo vɛ eye woawɔ dɔ kple wo to quests, chat, kple fetuwo me, eye wòɖea mɔ na zãla be woaxɔ eye woatsɔ ɖe go ZEC ɣaɣla.  
+[Kpɔ](https://gleyo.app/)
 
-### Zcash Ga ƒe Kpekpeɖeŋuwo ƒe Teƒe [Grants Hub]
-Ga ƒe kpekpeɖeŋu [grant] ƒe ɖoɖowo ƒuƒopé [dashboard] sia nye hame la tɔ. Wowɔe be wòana Zcash ga ƒe kpekpeɖeŋuwo didi, woƒe yome kpɔkpɔ, kple woƒe nudzodzro nanɔ bɔbɔe. Eƒoa ga ƒe kpekpeɖeŋu ƒe biabiawo, dɔa ƒe afɔɖoƒewo, ga ƒe ɖoɖowo, dzeɖoɖowo, kple nyatakakawo ƒe dzodzro nu ƒu ɖe teƒe ɖeka. Ewɔa esia to nyatakaka yeyewo xɔxɔ tso Zcash Community Grants GitHub repository la me. Platform la ƒe taɖodzinue nye be wòana nɔnɔme si me kɔ wu eye zãlawo zãna bɔbɔe la ame siwo bia ga, komiti ƒe hametɔwo, kple hame la ƒe nudzodzrolawo.  
-[Yi nàkpɔe](https://zgrantshub.com/)
+### Zcash Grants Hub
+Ha ŋuti grants ɖoɖowo ƒuƒopé si wɔna be woate ŋu akpɔ, akpɔ dzi, eye awɔ review na Zcash ƒe grants bɔbɔe. Etsɔ ga ƒe kpekpeɖeŋu ƒe kpekpeɖeŋu-bi, milestones, budgets, discussion, kple analytics ƒu ɖe teƒe ɖeka, eye wòkpɔ nyatakaka si le ŋgɔgbedzi tso Zcash Community Grants GitHub repository me. Platform la di be wòana dɔwɔwɔ si le bɔbɔe eye wònyo na applicantwo, committee ƒe nɔviwo, kple ha me review wɔnɔviwo.  
+[Kpɔ](https://zgrantshub.com/)
+
+### ZEC Guide
+Free guide si woŋlɔ English bɔbɔe me na Zcash ŋutsuviwo: nu ka ZEC nye, gakotokuwo, ga ƒe xɔxɔ, ɣaɣla, kple gaɖoƒe ƒe dzesi ƒomeviwo. Eɖokui si le independent eye unofficial. Meɖo kpe ɖe ECC alo Zcash Foundation ŋu o.  
+[Kpɔ](https://zec.guide/)
 
 ---
 
-## Gakotokuwo Kple Fexexe [Payment] Ƒe Dɔwɔnuwo
+## Gakotokuwo Kple Fexexe Ƒe Dɔwɔnuwo
 
 ### CipherPay
-Fexexewo si le ɣaɣla me na internet. Menye asikplɔ-dzralá [custodial] o, KYC mele o. Asitsɔlaawo xɔa ZEC tẽ ɖe ɣaɣla gaɖoƒe ƒe dzesiwo dzi.  
-[Yi nàkpɔ](https://www.cipherpay.app/en)
+Fexexe ɣaɣla na internet. Asikplɔ-dzralá mele eme o, KYC mele eme o. Dɔwɔla xɔa ZEC ɖe gaɖoƒe ɣaɣla dzi tẽ.  
+[Kpɔ](https://www.cipherpay.app/en)
 
 ### eZcash
-Gakotoku Zcash si bɔbɔe be woazã, si ƒe nuteƒewo katã le eme, eye wòwɔa dɔ le platform geɖe dzi, kple autoshielding ƒe kpekpeɖeŋu.  
-[Yi nàkpɔ](https://play.google.com/store/apps/details?id=com.Nerdbank.eZcash.App)
+Zcash gakotoku si me dɔwɔwɔ blibo le, si wɔa dɔ le platform geɖe dzi, eye wòle bɔbɔe be woazã, eye wòkplɔ autoshielding.  
+[Kpɔ](https://play.google.com/store/apps/details?id=com.Nerdbank.eZcash.App)
 
-### Nozy Wallet
-Orchard-gbãtɔ ƒe Zcash gakotoku si woɖo na zebrad kple lightwalletd. Ekpe ɖe ɣaɣla me dzidzɔ kple xɔxɔ blibo, key ƒe dzikpɔkpɔ le afi me, kple Ironwood (NU6.3) didienuwo kple Orchard-tso-Ironwood ƒe trɔtrɔ. Woɖea nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo ɖa le fexexe ƒe mɔnu si zãlawo kpɔa la me.  
-[Yi nàkpɔ](https://github.com/LEONINE-DAO/Nozy-wallet)
+### Nozy Gakotoku
+Orchard ŋgɔdeŋu Zcash gakotoku si woɖo na zebrad kple lightwalletd. Eɖo kpe ɖe fexexe ɣaɣla blibo (send/receive), safuiwo ƒe ɖoɖo ɣaɣla le local, kple Ironwood (NU6.3) didienuwo kple Orchard-kple-Ironwood ƒe tɔtrɔ. Eɖea gaɖoƒe nuwo ƒe ʋuʋuɖi siwo wozã na user ƒe fexexe le eme o.  
+[Kpɔ](https://github.com/LEONINE-DAO/Nozy-wallet)
 
 ### Overpay.com
-Fexexe ƒe gateway si na zãlawo ŋu zãa ɣaɣla ZEC be woaƒle nu siwo le xexeme vavã me (fifia le alpha me).  
-[Yi nàkpɔ](https://overpay.com)
+Fexexe gateway si ɖea mɔ na zãla be woazã ZEC ɣaɣla le xexeme ƒe nuƒe xɔxɔwo ŋu (le alpha me fifia).  
+[Kpɔ](https://overpay.com)
 
 ### ZcashToCash
-ZcashToCash (zcashto.cash) — ZEC ɖe Cash App, Chime, Monzo, Revolut, Venmo, alo Zelle dzi to Peer me. Woatrɔa ZEC ɖe USDC (NEAR), eye Peer ƒe order si le Base la ɖea USDC ɖe asi me ne taker la ɖe fia fexexe la ƒe kpeɖeŋu. Taker la kpɔa fexexe-app ƒe zãla ƒe ŋkɔ. Menye CEX o, eye menye ZEC si le escrow me o.  
-[Yi nàkpɔ](https://zcashto.cash/)
+ZcashToCash (zcashto.cash) — ZEC ɖe Cash App, Chime, Monzo, Revolut, Venmo, alo Zelle dzi to Peer me. Woatrɔ ZEC wòazu USDC (NEAR), eye emegbe Peer order le Base ɖea USDC ɖe go ne taker ɖe fia be wòxe fiat ga. Taker kpɔa payment-app ƒe zãla ŋkɔ. Menye CEX o, menye ZEC si le escrow me o.  
+[Kpɔ](https://zcashto.cash/)
 
-### Zafu Wallet
-Open-source ɣaɣla gakotoku na Zcash kple Penumbra. Browser extension kple client-side proving, light-client ƒe mɔxexe si woɖe kpeɖeŋu, cold signing, FROST multisig, eye viewing key aɖeke mede device la ŋu o.  
-[Yi nàkpɔ](https://chromewebstore.google.com/detail/zafu-wallet-beta/bhlogefpcebekhjpomlodifcelldoimn)
+### Zafu Gakotoku
+Gakotoku ɣaɣla si le open-source na Zcash kple Penumbra. Browser extension si wɔa proving le client dzi, si le light-client architecture si woɖo kpɔ, cold signing, FROST multisig, eye viewing key aɖeke mele device la dzi o.  
+[Kpɔ](https://chromewebstore.google.com/detail/zafu-wallet-beta/bhlogefpcebekhjpomlodifcelldoimn)
 
 ### ZGo
-Zcash ƒe Register si na asitsɔlaawo kple dzroƒe tɔwo ŋu xɔa Zcash fexexewo.  
-[Yi nàkpɔ](https://zgo.cash)
+Zcash Register si ɖea mɔ na vendorwo kple dɔwɔla be woaxɔ Zcash payments.  
+[Kpɔ](https://zgo.cash)
 
 ### Zimppy
-Machine Payment Protocol (MPP) na Zcash. Woɖoe na AI agents kple machine-to-machine ƒe dɔwɔwɔwo siwo woɖoa wɔnɔŋu. Ekpe ɖe ɣaɣla Orchard fexexewo blibo.  
-[Yi nàkpɔ](https://zimppy.xyz/)
+Machine Payment Protocol (MPP) na Zcash. Woɖo na AI agentwo kple machine-to-machine ƒe dɔwɔwɔ si wɔa dɔ ɖe edzi. Eɖo kpe ɖe fexexe Orchard ɣaɣla blibo ŋu.  
+[Kpɔ](https://zimppy.xyz/)
 
-### Dizzy Wallet
-Discord bot si na ame ŋu adze Zcash gaɖoɖowo [transactions] ŋu bɔbɔe eye le dedie me.  
-[Yi nàkpɔ](https://forum.zcashcommunity.com/t/dizzy-wallet-a-dedicated-zcash-wallet-for-discord/43988)
+### Dizzy Gakotoku
+Discord bot si ɖea mɔ na zãla be woakpɔ ŋudɔ le Zcash gaɖoɖowo me le bɔbɔe kple dedie.  
+[Kpɔ](https://forum.zcashcommunity.com/t/dizzy-wallet-a-dedicated-zcash-wallet-for-discord/43988)
 
 ### ZODL
-Zcash ƒe gakotoku vevi tso ZODL gbɔ (tsã nye Zashi). Ele iOS kple Android dzi. Ekpe ɖe ɣaɣla ZEC kple NU7 ƒe coinholder ƒe vote nana.  
-[Yi nàkpɔ](https://zodl.com/)
+ZODL (ŋkɔ tsã Zashi) ƒe Zcash gakotoku si wozãna ŋutɔ. Wòate ŋu azã le iOS kple Android dzi. Eɖo kpe ɖe ZEC ɣaɣla kple NU7 ƒe coinholder ƒe didiɖeɖe ŋu.  
+[Kpɔ](https://zodl.com/)
 
-### Noir Wallet
-ɣaɣla gakotoku Zcash si woɖo be ZEC gaɖoɖowo nanɔ bɔbɔe eye woanɔ ɣaɣla me.  
-[ƒuƒoƒe](https://forum.zcashcommunity.com/t/first-look-at-noir-wallet/55667)
+### Noir Gakotoku
+Zcash gakotoku si de ɣaɣla ŋgɔ, si woɖo na ZEC gaɖoɖowo si wɔna bɔbɔe eye le ɣaɣla me.  
+[Forum](https://forum.zcashcommunity.com/t/first-look-at-noir-wallet/55667)
 
 ### ZecVault
-Gakotoku si woɖo ɖe taɖodzinuwo ŋu na ga ƒe ɖoɖo, si woɖo ɖe Zcash ƒe ɣaɣla gaɖoɖowo dzi.  
-[ƒuƒoƒe](https://forum.zcashcommunity.com/t/zecvault-a-goal-based-savings-wallet-built-on-zcash-shielded-transactions/55464)
+Gakotoku si ƒe ga dzraɖoɖo ƒe taɖodzinuwo wòɖo ɖe Zcash gaɖoɖowo ɣaɣla dzi.  
+[Forum](https://forum.zcashcommunity.com/t/zecvault-a-goal-based-savings-wallet-built-on-zcash-shielded-transactions/55464)
 
 ### Zkool
-Enye YWallet ƒe teƒe xoxoa. Ekpe ɖe Ironwood, ɣaɣla gaƒuƒoƒo [pool] si le fifia.  
-[ƒuƒoƒe](https://forum.zcashcommunity.com/t/zkool-the-successor-to-ywallet/51139)
+Ewɔe wòazu YWallet ƒe eteƒe. Eɖo kpe ɖe Ironwood ŋu, si nye gaƒuƒoƒo ɣaɣla si wozãna fifia.  
+[Forum](https://forum.zcashcommunity.com/t/zkool-the-successor-to-ywallet/51139)
 
 ### MonteZecret
-Desktop gakotoku ƒe dodokpɔ si le fafa, si woŋlɔ na Zcash le Rust me.  
-[ƒuƒoƒe](https://forum.zcashcommunity.com/t/montezecret-a-desktop-wallet-for-zcash-in-rust-instead-of-tweets/56164)
+Experimental desktop gakotoku kɔkɔe si nyo na Zcash, si ŋu woŋlɔ le Rust me.  
+[Forum](https://forum.zcashcommunity.com/t/montezecret-a-desktop-wallet-for-zcash-in-rust-instead-of-tweets/56164)
 
 ### Gem Wallet
-ɖoɖonu geɖe dome [cross-chain], open-source, self-custodial gakotoku si kpe ɖe ZEC ƒe dɔdɔ, xɔxɔ, kple ɖɔli ɖɔli [swap] ŋu.  
-[Yi nàkpɔ](https://gemwallet.com/)
+Gakotoku si le ɖoɖonu geɖe dzi, open-source, eye zãla ƒe asi te, si ɖo kpe ɖe ZEC ƒe ɖoɖo, xɔxɔ, kple ɖɔli ɖɔli ŋu.  
+[Kpɔ](https://gemwallet.com/)
 
 ### TIPZ
-Tipping platform si menye asikplɔ-dzralá o, si le dɔ wɔm le esi ma esi la, afi si tip ɖe sia ɖe va ɖo abe ɣaɣla ZEC ene. Ekpe ɖe ɖoɖonu geɖe dome ƒe on-rampwo to NEAR Intents me.  
-[Yi nàkpɔ](https://tipz.cash/)
+Tip platform si le live, asikplɔ-dzralá mele eme o, eye tip ɖesiaɖe va abe ZEC ɣaɣla ene. Eɖo kpe ɖe ga xɔxɔ ƒe mɔ̃ le ɖoɖonu geɖe dome to NEAR Intents me.  
+[Kpɔ](https://tipz.cash/)
+
+### Zecfund
+Ga dzodzro platform si woɖo kple Zcash Türkiye ƒe ha. Dɔɖola xɔa ZEC na woɖokui alo dɔwɔɖoɖo, nɔnɔviwo nana tso gakotoku ɣaɣla siaa me, eye nukpɔsafui si wòva le ŋgɔgbedzi la na ame sia ame mɔ be wòakpɔ nuŋlɔɖi na fexexe le ɖoɖonu dzi. Gaƒe kpekpeɖeŋuwo yi dɔɖola gbɔ enumake, Zecfund meɖea adzɔ aɖeke o, eye woɖea fundraiser ɖesiaɖe kpɔ kple asi.  
+[Kpɔ](https://zecfund.me/)
 
 ### CYZE
-Gakotoku kple dɔwɔwɔ ƒe ƒoƒoƒe si nana team ƒe memewo geɖe kpɔa ɣaɣla Zcash ƒe gaewo dzi ɖekae. Ezãa FROST threshold signatures, si nana ƒuƒowo ŋu ɖea asi te Orchard gaɖoɖowo te ɖekae, eye ame ɖeka mekpɔa gakotoku la dziɖuɖu blibo o.
-[Yi nàkpɔ](https://github.com/JustShieldMe/Cyze)
+Gakotoku si wòle ha wɔwɔ kple dɔwɔwɔ ɖoɖo ƒe platform, si ɖea mɔ na team nɔvi geɖe be woakplɔ Zcash ga si ɣaɣla la ɖe ƒuƒoƒo me. Ezia FROST ƒe threshold asidede agbalẽ te, si ɖea mɔ na ha be woawɔ Orchard gaɖoɖowo ɖoɖo kple ame geɖe ƒe asidede, evɔ ame ɖeka mekpɔ gakotoku la ƒe dziɖuɖu blibo o.  
+[Kpɔ](https://github.com/JustShieldMe/Cyze)
 
 ### Pendrake Watch
-Desktop gakotoku si kpɔna ko, si woɖo na amewo kple habɔbɔwo si hiã be woakpɔ ɣaɣla gaewo dzi, gake womate ŋu aɖe wo o. Ekpe ɖe gaɖoɖo kple balance ƒe kpɔkpɔ, Orchard kple Sapling didienuwo, nya kpui [memo] ƒe kpɔkpɔ, fiat ƒe asixɔxɔ le blema, gaɖoɖo ƒe nyalɛɖiwo, gakotoku ƒe ɣaɣlaŋlɔŋlɔ [encryption], kple screen-sharing ƒe nuteƒe siwo tsɔ ɣaɣla de gbã.  
-[Yi nàkpɔ](https://github.com/auzum197/pendrake-watch)
+Desktop gakotoku si kpɔa nu ko, si woɖo na ame kple agbɔ̃ siwo hiã be woakpɔ ga ɣaɣla ƒe nɔƒe, evɔ womate ŋu azã wo o. Eɖo kpe ɖe gaɖoɖo kple balance ƒe kpɔkpɔ, Orchard kple Sapling didienuwo, nya kpui ƒe kpɔkpɔ, historical fiat ƒe nuxɔxɔ, gaɖoɖo ƒe nyatakaka, gakotoku ɣaɣlaŋlɔŋlɔ, kple screen-sharing ƒe dɔwɔnu siwo de ɣaɣla ŋgɔ ŋu.  
+[Kpɔ](https://github.com/auzum197/pendrake-watch)
+
+### Konclave
+Ha blibo ƒe Zcash gadzraɖoƒe si woɖo ɖe FROST dzi. Vault si wò ha wɔa ɖekae — safui la dzia wòwɔ ɖe ma ɖe ha me nɔviwo dome, eye womakpɔe ɖe ƒuƒoƒo me kpɔ o. Fexexe ɖesiaɖe hiã wò quorum ƒe asidede. Ɣaɣla le ame bubuwo ŋkume, ʋuʋuɖi le eme. Dɔwɔwɔ le local ŋgɔ, telemetry mele eme o, ZEC si le mainnet dzi nyateƒe, open source.  
+[Kpɔ](https://www.konclave.xyz)
+
 
 ---
 
-## Didiƒeawo, Data, Kple Network Ƒe Ɖoɖowo Ƒuƒopéwo
+## Nyakpɔƒe, Nyatakaka, Kple Network Ƒuƒopéwo
 
-### ZecBlock (Konclave)
-ɣaɣla-gbãtɔ Zcash blockchain ƒe didiƒe (tsã nye CipherScan). Woɖoe kple Next.js 15, TypeScript, kple Rust/WASM. Didiwo mele query metadata ɖem fia o. Interface yeye si woɖo wòŋu, kple home page si wòate ŋu atrɔ, ɖoɖonu ƒe Q&A (beta), chart siwo woate ŋu ama ame, kple bubuawo.  
-[Yi nàkpɔ](https://zecblock.com/)
+### ZecBlock
+ɣaɣla [privacy]-ŋgɔdodo Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] dzesi kpɔmɔ (ŋkɔ xoxowo nye CipherScan). Wɔe kple Next.js 15, TypeScript, kple Rust/WASM. Biabiawo me ɖeɖeŋɔŋlɔwo mele didi o. Woɖo interface yeye si homepage ŋu wòate ŋu atrɔ, ɖoɖonu Q&A (beta), charts si wòate ŋu asɔ̃ na ame bubuwo, kple bubu geɖe.  
+[Visit](https://zecblock.com/)
 
 ### Exblo
-Gaɖoɖowo ƒuƒoƒe [block] ƒe didiƒe si woɖo be woatsɔ ado gaɖoɖowo kpɔ le Zcash Testnet dzi.  
-[Yi nàkpɔ](https://web.archive.org/web/20241206041317/https://testnet.exblo.app/)
+Gaɖoɖowo ƒuƒoƒe kpɔɖeŋu si woɖo na gaɖoɖowo ƒe dodokpɔ le Zcash Testnet dzi.  
+[Kpɔ](https://web.archive.org/web/20241206041317/https://testnet.exblo.app/)
 
 ### OpenZcash
-Nuwo ƒe ʋuʋuɖi ƒe ɖoɖowo ƒuƒopé na Zcash Dev Fund, si me ZCG kple FPF ƒe ga ƒe kpekpeɖeŋu ƒe akontawɔwɔ, Lockbox, dziɖuɖu, kple ga mama le.  
-[Yi nàkpɔ](https://openzcash.org/)
+Public ʋuʋuɖi ɖoɖowo ƒuƒopé na Zcash Dev Fund, si me ZCG kple FPF grant ƒe gaŋlɔɖi, Lockbox, dziɖuɖu, kple gaɖoɖo le.  
+[Kpɔ](https://openzcash.org/)
 
 ### Zcash Block Explorer
-Zcash ƒe gaɖoɖowo ƒuƒoƒe ƒe didiƒe blibo tso Nighthawk Apps gbɔ.  
-[Yi nàkpɔ](https://mainnet.zcashexplorer.app/)
+Zcash gaɖoɖowo ƒuƒoƒe kpɔɖeŋu blibo tso Nighthawk Apps.  
+[Kpɔ](https://mainnet.zcashexplorer.app/)
 
 ### Zcash.Space
-Browser-me ƒe Zcash Unified Address parser na Unified Addresses ƒe nudzrokpɔ.  
-[Yi nàkpɔ](https://zcash.space/)
+Browser dzi Zcash Unified Address ƒe ŋuɖeɖe dɔwɔnu si wozãna be woakpɔ Unified Addresswo.  
+[Kpɔ](https://zcash.space/)
 
 ### ZecMap
-Xexeme blibo ƒe anyigbaŋuti ƒe nɔnɔ ƒe mɔɖoɖo na asitsɔƒeawo kple teƒewo siwo xɔa Zcash.  
-[Yi nàkpɔ](https://zecmap.com/)
+Anyigba ƒe map si ɖea dɔwɔƒewo kple nɔƒewo siwo xɔa Zcash fia.  
+[Kpɔ](https://zecmap.com/)
 
 ### zecping
-Dɔwɔnu si wòato akpɔ gRPC ƒe ɖoɖoɣeyiɣi na Zcash lightwalletd ɣaɣla dzesi ŋɔŋlɔwo.  
-[Yi nàkpɔ](https://github.com/zecrocks/zecping)
+Dɔwɔnu si woazã be woakpɔ Zcash lightwalletd ɣaɣla dzesi ŋɔŋlɔ ƒe gRPC ŋuɖoɖo ƒe ɣeyiɣi.  
+[Kpɔ](https://github.com/zecrocks/zecping)
 
 ### ZecStats
-Ɖoɖowo ƒuƒopé na Zcash network ƒe statistics si le dzodzro le esi ma esi la kple shielding ƒe metricwo.  
-[Yi nàkpɔ](https://zecstats.com)
+ɖoɖowo ƒuƒopé na Zcash network ƒe nyatakaka le ɣeyiɣi me kple ɣaɣla ƒe dzesiwo.  
+[Kpɔ](https://zecstats.com)
 
 ### ZecZcash
-Zcash ƒe data, dɔwɔnuwo, kple research ƒe site si tso eɖokui gbɔ. Explorer, market kple fetu ƒe afãmama [halving] ƒe dɔwɔnuwo, gakotoku ƒe mɔfiamewo, kple ecosystem ƒe nyadzɔdzɔwo le eme. Mewɔ ɖeka kple ECC alo Zcash Foundation o.  
-[Yi nàkpɔ](https://zeczcash.com/)
+Independent Zcash nyatakaka, dɔwɔnuwo, kple nuŋɔŋlɔƒe site. Eme le explorer, market kple fetu ƒe afãmama dɔwɔnuwo, gakotoku ƒe gɔmeɖeɖe, kple ecosystem ƒe nyatakaka. Meɖo kpe ɖe ECC alo Zcash Foundation ŋu o.  
+[Kpɔ](https://zeczcash.com/)
 
 ### zecprice
-Dɔwɔnu na Zcash market ƒe asixɔxɔ ƒe nɔƒe ƒe kpɔkpɔ kple data ƒe metricwo.  
-[Yi nàkpɔ](https://zecprice.com)
+Dɔwɔnu si le ŋkuɖoɖo kple nyatakaka dzesi na Zcash market ƒe ga nuxɔxɔ ƒe dɔwɔwɔ.  
+[Kpɔ](https://zecprice.com)
 
 ### Zlink
-ƒeƒoƒe na linkwo, dɔwɔnuwo, kple nyatakaka siwo ku ɖe Zcash ecosystem ŋu ƒe didi.  
-[Yi nàkpɔ](https://web.archive.org/web/20250309010146/https://zlink.click/)
+Dzesiŋlɔɖi si wòle be woakpɔ link, dɔwɔnu, kple nyatakaka tso Zcash ecosystem ŋu.  
+[Kpɔ](https://web.archive.org/web/20250309010146/https://zlink.click/)
 
 ### Zecmarket
-Zcash ecosystem ƒe ɣaɣla-gbãtɔ ƒe asitsɔƒe. Fexexewo ɖoa afi si woɖo be woaɖo la tẽ, eye platform la mexɔa wò ga aɖeke ɖe asi o.  
-[Yi nàkpɔ](https://zecmarket.org/)
+Ecosystem Zcash ƒe gatrɔƒe si de ɣaɣla ŋgɔ. Fexexe ƒe gaɖoɖo yi dɔwɔla gbɔ tẽ, eye platform la melé wò ga ɖe asi me kpɔ o.  
+[Kpɔ](https://zecmarket.org/)
 
 ### Zecsite
-Static website si tsɔ ɣaɣla de gbã, si ƒoa Zcash nyadzɔdzɔwo, statistics, kple nusrɔ̃ ƒe emenyawo, eye mezãa JavaScript o.  
-[Yi nàkpɔ](https://zecsite.org/netscape/en/index.html)  
-[ƒuƒoƒe](https://free2z.cash/zCat/zpage/zecsite-static-javascript-free-website-generator-in-java-for-zcash-news)
+Static website si de ɣaɣla ŋgɔ, si tsɔ Zcash ƒe nyatakaka, dzesiwo, kple nunɔamesi ɖoɖowo ƒu, evɔ meɖea JavaScript zã o.  
+[Kpɔ](https://zecsite.org/netscape/en/index.html)  
+[Forum](https://free2z.cash/zCat/zpage/zecsite-static-javascript-free-website-generator-in-java-for-zcash-news)
 
 ### ZEC-OS
-Desktop ƒe interface si ƒe nɔnɔ le abe blema ƒe nɔnɔ ene, si ƒoa Zcash ecosystem ƒe dɔwɔnuwo kple nyatakakawo ɖe dɔwɔwɔmɔnu ɖeka me. Blockchain ƒe didiƒe, mempool ƒe nukpɔƒe, network ƒe statistics, blema ƒe chartwo, ɣaɣla gaƒuƒoƒo ƒe nyatakaka, nukuku [mining] ƒe dɔwɔnuwo, Unified Address ƒe decoder, calculator, gamewo, terminal, kple dɔwɔnu bubuwo le eme.  
-[Yi nàkpɔ](https://www.zec-os.com/)
+Desktop interface si le retro style me, si tsɔ Zcash ecosystem ƒe dɔwɔnu kple nyatakaka vovovowo ɖe dɔwɔɖoɖo ɖeka me. Eme le blockchain explorer, mempool ƒe kpɔkpɔ, network ƒe nyatakaka, historical chart, gaƒuƒoƒo ɣaɣla ƒe nyatakaka, nukuku dɔwɔnuwo, Unified Address decoder, calculator, games, terminal, kple dɔwɔnu bubuwo.  
+[Kpɔ](https://www.zec-os.com/)
+
+### NU7 ƒe readiness board
+Zcash gakotokuwo, library, ga ƒe lẽ, kple ɖɔli ɖɔli ka wòate ŋu atsɔ ga aɖo emegbe NU7, si row ɖesiaɖe ƒe ʋuʋuɖi ɖeɖe le. Free, safui mele eme o, kpɔkpɔ ko, tso Cryppit.  
+[Kpɔ](https://cryppit.github.io/nu7-readiness/)
+
+### Shield Receipt
+Ɖo ZEC withdrawal ƒe gaɖoɖo ID kple gaɖoƒe si nàtsɔ na kpɔe be woɖe ga ɖe nuwo ƒe ʋuʋuɖi la dzi alo wòva ɣaɣla, eye le gaƒuƒoƒo ka me. Free, safui mele eme o, kpɔkpɔ ko, tso Cryppit.  
+[Kpɔ](https://cryppit.github.io/shield-receipt/)
+
+### Where's My ZEC
+Ɖo Zcash gaɖoɖo ID alo gaɖoƒe ŋu kpɔ teƒe si ZEC yi: THORChain ƒe ɖɔli ɖɔli kple gaɖoɖo, gaɖoɖowo ɖe NEAR Omni ga ƒe lẽ me, kple gatrɔƒewo kple gakotoku siwo ate ŋu atsɔ ga aɖo gaɖoƒe ŋu. Free, safui mele eme o, kpɔkpɔ ko, tso Cryppit.  
+[Kpɔ](https://cryppit.github.io/wheres-my-zec/)
+
+### Zcash Refund Helper
+Kpɔ ZEC alo BTC gaɖoɖo le NEAR Omni ga ƒe lẽ me to eƒe gaɖoɖo ƒe hash me, eye kpɔ ga ƒe lẽ la ƒe refund ƒe mɔ̃ ŋutɔ. Free, safui mele eme o, kpɔkpɔ ko; meɖea nu aɖeke te o. Tso Cryppit.  
+[Kpɔ](https://cryppit.github.io/zec-refund-helper/)
 
 ---
 
-## Ame ƒe Dzesi, Ŋkɔwo, Kple Zãla Ƒe Nɔnɔ
+## Ameŋkɔ, Ŋkɔwo, Kple Zãla Ƒe Nyonyo
 
 ### ZcashNames
-Ŋkɔwo siwo ame ate ŋu axlẽ bɔbɔe na Zcash ƒe ɣaɣla gaɖoƒe ƒe dzesiwo (kp. `alice.zec` ɖoa Unified Address dzi).  
-[Yi nàkpɔ](https://www.zcashnames.com/)
+Ŋkɔ si ame ate ŋu axlẽ, na Zcash gaɖoƒe ɣaɣla (e.g. `alice.zec` ɖo Unified Address dzi).  
+[Kpɔ](https://www.zcashnames.com/)
 
 ### Zapp / JustZappIt
-Messenger si tsɔ ɣaɣla de gbã, si ƒoa ZEC ƒe chatwo kple xexeme vavã ƒe fexexewo.  
-[Yi nàkpɔ](https://www.justzappit.xyz/)
+Messenger si de ɣaɣla ŋgɔ, si wɔa mɔ be ZEC chatwo nakpɔ ɖekae kple fexexe le xexeme.  
+[Kpɔ](https://www.justzappit.xyz/)
 
 ### Zentat
-Browser extension si trɔa fiat currency ƒe asixɔxɔwo ɖe ZEC me le esi ma esi la, esi nèle web la kpɔm.  
-[Yi nàkpɔ](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
-
-### Shielded Wall
-Nya si wome nya ame si ƒo eƒe confession o ƒe platform, si Zcash ɣaɣla ŋusẽ wɔna.  
-[Yi nàkpɔ](https://web.archive.org/web/20260823052743/https://shieldedwall.org/)
+Browser extension si trɔa fiat ga ƒe nuxɔxɔ wòazu ZEC le ɣeyiɣi me esi nèle web dzi.  
+[Kpɔ](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
 
 ### Ztrash
-Email ƒe inbox si woate ŋu azã tegbee, si wofea axɔe kple ɣaɣla ZEC.  
-[Yi nàkpɔ](https://ztrash.com/)
+Email inbox si zãna zi ɖeka ko, si woɖo ga na kple ZEC ɣaɣla.  
+[Kpɔ](https://ztrash.com/)
 
 ### LiveZEC
-Tipping platform na streamers si tsɔ ɣaɣla de gbã, si na nukpɔlawo ŋu ɖoa ɣaɣla ZEC tẽ ɖe streamer ƒe self-custodial gakotoku dzi.  
-[Yi nàkpɔ](https://zec.live/)
+Tip platform si de ɣaɣla ŋgɔ na streamers, si ɖea mɔ na ŋkuɖola be woatsɔ ZEC ɣaɣla aɖo streamer ƒe gakotoku si le eƒe asi te la gbɔ tẽ.  
+[Kpɔ](https://zec.live/)
 
 ### ZecLedger
-Ga ƒe nɔƒe kpɔkpɔ kple accounting ƒe dɔwɔnu na Zcash si ɣaɣla dea. Eƒoa dashboard si le nuwo ƒe ʋuʋuɖi me na network ƒe data kple local private accounting si zãa nukpɔsafui [viewing key]wo eye mèɖea wo fia o, be wòakpe ɖe zãlawo ŋu woakpɔ woƒe balance, gaɖoɖo ƒe blema, cost basis, eye emegbe budget ƒe ɖoɖo kple tax-ready reportwo ŋu, le esime woƒe gaewo nɔ dedie kple ɣaɣla me.  
-[Yi nàkpɔ](https://zecledger-web.vercel.app/)
+Gaŋuɖoɖo kple accounting dɔwɔnu si ɣaɣla na Zcash, si ɣaɣla nyatakaka ŋu. Etsɔ public dashboard si ɖea network nyatakaka ʋu ɖe ame ŋkume kple local gaŋuɖoɖo ɣaɣla si zãa nukpɔsafuiwo, evɔ meɖea wo ɖe go o. Eɖoa zãla ƒe gaƒuƒoƒo, gaɖoɖo ƒe ŋutinya, gaɖoɖo ƒe nuxɔxɔ, eye le etsɔ me budget kple tax report si woate ŋu azã, eye wòle woƒe ga ɣaɣla kple dedie.  
+[Kpɔ](https://zecledger-web.vercel.app/)
 
-### Authentication with ZcashMe
-Authentication ƒe mɔnu si tsɔ ɣaɣla de gbã, si zãa ɣaɣla Zcash gaɖoɖowo abe login ƒe mɔnu ene. Zãlawo scan-a QR code eye woɖoa authentication ƒe gaɖoɖo sue aɖe. Repository la ɖoɖi, eye wòle nuŋlɔɖi ɖeɖe ko; eya ta womegakpɔa dɔwɔwɔa ŋu o.
-[Yi nàkpɔ](https://github.com/zcashme/zns-login)
+### Authentication kple ZcashMe
+Authentication system si de ɣaɣla ŋgɔ, si zãa Zcash gaɖoɖowo ɣaɣla abe login ƒe mɔ ene. Zãla ƒoa QR code eye wòɖea authentication gaɖoɖo sue aɖe. Woɖo repository la ɖe archive me (kpɔkpɔ ko), eye womele dɔwɔwɔ dɔwɔm na dɔwɔɖoɖo la fifia o.  
+[Kpɔ](https://github.com/zcashme/zns-login)
 
 ---
 
-## Mɔ̃ Ƒe Ɖoɖoŋlɔla, Dodokpɔ, Kple Infrastructure
+## Mɔ̃ Ƒe ƉoƉoŋlɔla, Dodokpɔ, Kple Infrastructure
 
 ### Ztreamer
-Open-source Zcash ƒe indexer kple lightwallet-protocol (CompactTxStreamer) ƒe implementation si woɖe ɖe mɔ nyuie ŋu keŋkeŋ, si embedded Zakura ɣaɣla dzesi ŋɔŋlɔ kpe ɖe eŋu. Ewɔa node + indexer + wallet server ɖekae le process ɖeka me (ztreamerd); ekpe ɖe gRPC kple Zakura v2 P2P ŋu. Blema ƒe indexing le ewɔna kaba, eye wòdea dɔwɔwɔ si ƒe ɖoɖoɣeyiɣi suɛ na light wallets.  
-[Yi nàkpɔ](https://github.com/zcashlabs/ztreamer)  
+Zcash ƒe indexer kple lightwallet-protocol (CompactTxStreamer) ƒe open-source dɔwɔɖoɖo si wɔ dɔ bɔbɔe ŋutɔ, si embedded Zakura ɣaɣla dzesi ŋɔŋlɔ dzi. Etsɔ ɣaɣla dzesi ŋɔŋlɔ + indexer + gakotoku server wɔ dɔ le process ɖeka me (ztreamerd); eɖo kpe ɖe gRPC kple Zakura v2 P2P ŋu. Ŋutinya ƒe indexing bɔbɔe kple dɔwɔwɔ bɔbɔe na gakotoku kɔkɔewo.  
+[Kpɔ](https://github.com/zcashlabs/ztreamer)  
 [Crate](https://crates.io/crates/ztreamer-indexer)
 
 ### Ziggurat
-Network ƒe test suite na zcashd kple Zebra mɔ̃ ƒe ɖoɖoŋlɔlawo. Zcash ƒe crawler le eme.  
-[Yi nàkpɔ](https://github.com/equilibriumco/ziggurat-zcash)
+Network test suite na zcashd kple Zebra mɔ̃ ƒe ɖoɖoŋlɔla. Eme le Zcash crawler.  
+[Kpɔ](https://github.com/equilibriumco/ziggurat-zcash)
 
 ### ZecDev
-Linux-gbãtɔ ƒe toolkit si tsa Zebra regtest network kple faucet, Unified Address ƒe fixtures, kple lightwalletd alo Zaino, eye reusable GitHub Actions na ɣaɣla ƒe end-to-end ƒe mɔnuwo.  
-[Yi nàkpɔ](https://github.com/zecdev)
+Linux ŋgɔdeŋu dɔwɔnu si ɖea Zebra regtest network ɖe dzi, si me ga suewo nanaƒe, Unified Address ƒe kpɔɖeŋu, kple lightwalletd alo Zaino le, kple GitHub Actions si woate ŋu azã vovovo na gaɖoɖo ɣaɣla ƒe end-to-end mɔ̃.  
+[Kpɔ](https://github.com/zecdev)
 
 ### Zebra Coverage-Guided Fuzzing Infrastructure
-Zebra ƒe parsing, networking, kple cryptographic ƒe akpawo ƒe dodokpɔ le mɔ si woɖo ɖe ɖoɖo me ŋu kple inputwo siwo me le nyuie o.  
-[ƒuƒoƒe](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/234)
+Dodokpɔ si woɖo ɖe mɔ̃ nu, si kpɔa Zebra ƒe parsing, networking, kple cryptography ƒe akpa siwo le eme, le nu siwo mewɔ ɖo o ŋu.  
+[Forum](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/234)
 
 ### FROST
-Threshold signature scheme (FROST) ƒe dɔ si wowɔna be woazãe kekeake le Zcash ecosystem me.  
-[Nyati](https://eprint.iacr.org/2020/852)
+Threshold asidede agbalẽ te ƒe dɔ (FROST), si woɖoa ɖe ŋgɔ be wòakpɔ zã geɖe le Zcash ecosystem me.  
+[Nuŋlɔɖi](https://eprint.iacr.org/2020/852)
 
 ### MonteZcret Benchmark
-Open-source ƒe performance-testing ƒe dɔwɔwɔ si le Zcash blockchain ƒe data ƒe synchronization ƒe mɔ vovovowo dometɔwo kpɔm.  
-[Yi nàkpɔ](https://github.com/openkoder/benchmarks_zcash/)
+Open-source performance-testing dɔwɔɖoɖo si kpɔa mɔ vovovowo si wozãna be woasynchroniza Zcash blockchain ƒe nyatakaka.  
+[Kpɔ](https://github.com/openkoder/benchmarks_zcash/)
 
 ### AppliedZcash
-Mɔnu siwo na Zcash mɔ̃ ƒe ɖoɖoŋlɔla be woatu dɔwɔƒe tso ɣaɣla didienuwo, nya kpuiwo, kple safuiwo me, kple demo siwo le edziedzi.  
-[Yi](https://appliedzcash.com/)
+Dɔwɔwɔ ƒe mɔ siwo na Zcash mɔ̃ ƒe ɖoɖoŋlɔla be woawɔ dɔwɔɖoɖowo tso didienu ɣaɣla, nya kpui, kple safuiwo kple live demo.  
+[Kpɔ](https://appliedzcash.com/)
+
+### RoZec
+Open-source (Apache-2.0) dɔwɔnuwo na quantum-safe K-of-N gaɖoɖo le Zcash Testnet dzi: ZIP 48 Revision 1 threshold gakotoku, ZIP 273 post-quantum nuwo ƒe ʋuʋuɖi gaɖoɖo, K-of-N safui maɖe backup kple backup ƒe dodokpɔ, kple verification kit si kpɔ ZIP test vector siwo woŋlɔ ɖe go. Woɖea Testnet ƒe gaɖoɖo ɖesiaɖe ɖe ame ŋkume kple link. Testnet ko, womete audited o.  
+[Kpɔ](https://jacknrose.co.uk/rozec)  
+[Forum](https://forum.zcashcommunity.com/t/chlohen-pq-quantum-safe-key-backup-and-k-of-n-approval-alongside-bonsai/60057)
+
+### zcash-tex-vectors
+ZIP 320 TEX gaɖoƒe ƒe test vector, si me input si nyo kple si menyo o na Mainnet, Testnet kple Regtest le, reference codec kple integrator checklist. MIT ƒe licence, tso Cryppit.  
+[Kpɔ](https://github.com/cryppit/zcash-tex-vectors)
 
 ---
 
-## Dɔwɔwɔ Gãtɔwo Si Zãa Zcash
+## Dɔwɔɖoɖo Bubu Siwo Zãa Zcash
 
 ### aftok
-Business ƒe ɖoɖo ƒe model si cooperative eye tso anyi dzi va, si woɖo ɖe Zcash dzi.  
-[Yi nàkpɔ](https://aftok.com)
+Ha ƒe dɔwɔwɔ si woɖo anyi tso anyi dzi, business organization ƒe model si woɖo ɖe Zcash dzi.  
+[Kpɔ](https://aftok.com)
 
 ### ZK Global Credit
-Zcash-native ƒe credit kple vote ƒe infrastructure na nyatakaka tɔxɛ ɣaɣla, settlement ƒe dzadzɛ, ƒeɖoɖonu ƒe ŋkɔ nyui, kple ɣaɣla dziɖuɖu.  
-[Yi nàkpɔ](https://zkglobalcredit.tech/)
+Zcash-ŋutɔ ƒe credit kple didiɖeɖe infrastructure na nyatakaka tɔxɛ ɣaɣla, gaɖoɖo ƒe sɔsɔe, reputation si zi ƒuta, kple dziɖuɖu ɣaɣla.  
+[Kpɔ](https://zkglobalcredit.tech/)
 
 ### Free2Z
-Dɔwɔnu na emenya si wome nya ame si wɔe o ƒe wɔwɔ kple private donationwo, si Zcash ŋusẽ wɔna.  
-[Yi nàkpɔ](https://free2z.cash)
+Dɔwɔnu na nyatakaka ƒe wɔwɔ ameŋɔŋlɔ manɔmee kple ga nana ɣaɣla, si Zcash wòna ŋusẽ.  
+[Kpɔ](https://free2z.cash)
 
 ### Rhea Finance
-Zcash ƒe gateway si dea browser gakotoku kple ɖoɖonu geɖe dome ƒe DeFi ƒe mɔɖoɖo.  
-[ƒuƒoƒe](https://forum.zcashcommunity.com/t/rhea-finance-zcash-gateway-browser-wallet-cross-chain-defi/55073)
+Zcash gateway si na browser gakotoku kple DeFi ƒe xɔxɔ le ɖoɖonu geɖe dome.  
+[Forum](https://forum.zcashcommunity.com/t/rhea-finance-zcash-gateway-browser-wallet-cross-chain-defi/55073)
 
 ### BazaarSwap
-Zcash-native DEX si tsɔ ɣaɣla ZEC va Web3 DeFi me to WalletConnect me.  
-[ƒuƒoƒe](https://forum.zcashcommunity.com/t/introducing-bazaarswap-bringing-zec-to-web3-defi/55479)
+Zcash-ŋutɔ ƒe DEX si tsɔa ZEC ɣaɣla vɛ ɖe Web3 DeFi me to WalletConnect dzi.  
+[Forum](https://forum.zcashcommunity.com/t/introducing-bazaarswap-bringing-zec-to-web3-defi/55479)
 
 ### DCRDEX
-Decred ƒe ha nuɖo agni gatrɔƒe si kpe ɖe Zcash ŋu.  
-[Yi nàkpɔ](https://dex.decred.org)
+Decred ƒe gatrɔƒe si me dziɖuɖu meɖo agni o, si ɖo kpe ɖe Zcash ŋu.  
+[Kpɔ](https://dex.decred.org)
 
 ### Brave Wallet
-Browser gakotoku kple Zcash ƒe kpekpeɖeŋu.  
-[Yi nàkpɔ](https://brave.com/wallet/)
+Browser gakotoku si le Zcash ŋu.  
+[Kpɔ](https://brave.com/wallet/)
 
 ### Nano-GPT
-AI ƒe platform si dea mɔ na AI ƒe model siwo le ŋgɔ kekeake geɖe, eye ekpe ɖe cryptocurrency ƒe fexexewo, si Zcash hã le wo dome.  
-[Yi nàkpɔ](https://nano-gpt.com/conversation/new)
+AI platform si na mɔ̃ be woakpɔ AI model siwo wozãna ŋutɔ vovovowo, eye wòɖo kpe ɖe cryptocurrency fexexe ŋu, si me Zcash le.  
+[Kpɔ](https://nano-gpt.com/conversation/new)
 
 ### zk.poker
-Poker ƒe platform si tso ame ɖeka gbɔ yi ame bubu gbɔ, si ƒoa end-to-end ɣaɣlaŋlɔŋlɔ, mental poker, kple Zcash ƒe ɣaɣla ƒe mɔ̃ ɖekae. Woɖoe ale be operator la mehiã be wòanya playerwo ƒe cardwo alo wòaxɔ betting ƒe gaewo ɖe asi tẽ o.  
-[Yi nàkpɔ](https://zkbtc.org/)
+Peer-to-peer poker platform si tsɔ end-to-end ɣaɣlaŋlɔŋlɔ, mental poker, kple Zcash ɣaɣla technology ɖo ɖekae. Woɖo eŋu be operator mehiã be wòanya playerwo ƒe kaatowo alo wòlé betting ga ɖe asi tẽ o.  
+[Kpɔ](https://zkbtc.org/)
 
 ### ZKöy
-Fefe aɖe si le abe Werewolf ene na ƒuƒoƒo siwo le xɔ ɖeka me. Fefelawo dea eme to woƒe asitelefonwo dzi; zã sia zã tiatia kple akɔdada ɖe sia ɖe wotrena abe nya kpui ɣaɣla (shielded memo) ene le Zcash testnet dzi, eye ne fefea wu enu la, woɖea seed, salt kple nukpɔsafui (viewing key) ɖe go ale be ame sia ame ate ŋu akpɔ emetsonua le ɖoɖonu dzi (on-chain).  
-[Yi ɖa kpɔe](https://zkoy.fun)
+Werewolf ƒomevi ƒe ha game na ha siwo le xɔ ɖeka me. Playerwo ɖoa te tso woƒe telefonwo dzi; ŋdiɖoɖo kple didiɖeɖe ɖesiaɖe woɣla abe nya kpui ɣaɣla ene le Zcash testnet dzi, eye ne game la wu la, woɖea seed, salt, kple nukpɔsafui ɖe go be ame sia ame nakpɔ game la ƒe nuɖoɖo le ɖoɖonu dzi.  
+[Kpɔ](https://zkoy.fun)
 
 ---
 
-## Habɔbɔwo Kple Labs
+## Ɔkuɖoƒewo Kple Labs
 
 ### Shielded Labs
-Zcash ƒe kpekpeɖeŋu ƒe habɔbɔ si tso eɖokui gbɔ, si le Switzerland, eye donationwo koe wɔa eƒe dɔ. Enye habɔbɔ gbãtɔ le ecosystem la me si mexɔ Development Fund alo block reward ƒe ga kpɔ o.  
-[Yi nàkpɔ](https://shieldedlabs.net/)
+Zcash ƒe kpekpeɖeŋu ha si le Switzerland, si le independent eye wòle donation dzi. Ha si gbɔ na ecosystem me, si Development Fund alo block reward ƒe ga mekpɔ kpɔ o.  
+[Kpɔ](https://shieldedlabs.net/)
 
 ### Cypherpunk
-Company si tsɔ eɖokui ɖe ɣaɣla, ame ŋutɔ ƒe dziɖuɖu, kple cypherpunk ƒe nɔnɔwo ŋu. Ewɔa dɔwɔnuwo na amesiwo hiã be woakpɔ woƒe digital agbe ɖa.  
-[Yi nàkpɔ](https://cypherpunk.com/)
+Company si ɖo ɖe ɣaɣla, ɖokuiɖuɖu, kple cypherpunk ƒe susununya dzi. Ewɔa dɔwɔnuwo na ame siwo hiã be woaɣla woƒe digital agbe ŋu.  
+[Kpɔ](https://cypherpunk.com/)

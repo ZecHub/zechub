@@ -18,11 +18,13 @@ Das ZecHub-Bounty-Programm ist der vergütete Weg für diese Arbeit: [ZEC Bounti
 
 - [Das Zebra-Buch](https://zebra.zfnd.org)
 
+- [Zakura](https://github.com/zakura-core/zakura)
+
 - [Akash Network-Dokumentation](https://akash.network/docs/)
 
 - [Einrichtung von Zebrad im Akash Network](https://zechub.wiki/guides/akash-network-zebra#content)
 
-- [Zcash-Zahlungsanfragen erklärt (Video)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
+- [Zcash Payment Requests erklärt (Video)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
 
 - [ZIP-321-Spezifikation](https://zips.z.cash/zip-0321)
 

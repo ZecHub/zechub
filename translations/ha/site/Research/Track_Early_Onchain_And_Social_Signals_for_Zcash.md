@@ -94,7 +94,7 @@ Zcash na iya kasancewa ba shi da al’umma mai girma kamar Monero ko kuma yawan 
 
 
 # Manazarta
-- Blockchair. (2025). Bayanan mu'amaloli na Zcash masu Mai kariya ta sirri. https://blockchair.com/zcash/charts/shielded-supply
+- Blockchair. (2025). Bayanan mu'amalar kudi na Zcash masu Mai kariya ta sirri. https://blockchair.com/zcash/charts/shielded-supply
 - Coin Metrics. (2025). Ma’aunin bayanan hanyar sadarwar Zcash. https://coinmetrics.io/
 - Cointelegraph. (2024). Dash ba ya zama kuɗin sirri a ƙarƙashin ƙa’idojin da ke sauyawa. https://cointelegraph.com/news/dash-no-longer-privacy-coin
 - Electric Coin Company. (2025). Bayanan sakin Zcash 6.2.0. https://electriccoin.co/blog/
@@ -102,5 +102,5 @@ Zcash na iya kasancewa ba shi da al’umma mai girma kamar Monero ko kuma yawan 
 - Shawn; Babban mai daidaita dandalin tattaunawa na al’ummar Zcash. (2025). 
 - Nazarin Ra’ayin Jama’a a Dandalin X. (2025, Yuli). Bayanai na ciki. 
 - Cibiyar Al’ummar Zcash. (2025). Sabbin bayanan al’umma da ƙididdigar hulɗa. https://z.cash
-- Zcash Foundation. (2025). Fitar da wallet na Zashi 2.0. https://zcashfoundation.org/blog/
+- Zcash Foundation. (2025). Fitar da wallet na Zashi 2.0. https://zfnd.org/blog/
 - ZecHub. (2025).  Jadawalin shafin takaitaccen bayanai na ZecHub.

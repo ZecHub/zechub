@@ -150,3 +150,12 @@ ___
 
 - ウェブサイト: https://ghostswap.io/zcash-exchange/
 - 説明: 1,600+種類のコインでZECをスワップできます。BTC、ETH、USDT、XMRなどに対応しています。スワップの開始にアカウント、メールアドレス、身分証明書のアップロードは不要で、コインはお客様自身のウォレットに直接送られます。Torのオニオンミラーを利用できます。
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- ウェブサイト: https://zcashswap.app/
+- 説明: 60以上のネットワークで600種類以上のコインをスワップできます。BTC、ETH、SOL、USDT、USDC、XMRなどをZECに交換したり、ZECから交換したりできます。KYCやアカウント登録は不要です。任意のウォレットから1回限りの入金アドレスに送金すると、通常1〜20分でZECがご自身の公開型（transparent）アドレス（t1）に届きます。AIエージェントは、MCPサーバーを通じて同じスワップを実行できます。

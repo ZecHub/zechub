@@ -34,7 +34,7 @@
 
 ### Έλεγξε το πρώτο μπλοκ NU7
 
-Στο ύψος **3.543.405** του Mainnet, η προγραμματισμένη επιδότηση ήταν 0,52083333 ZEC. Ο explorer δείχνει 0,45953334 ZEC σε εξόδους coinbase και αύξηση 0,51903333 ZEC στο εκδοθέν απόθεμα. Μπορείς να συμφιλιώσεις και τα τρία ποσά χρησιμοποιώντας τα τέλη του μπλοκ και τις ροές χρηματοδότησης. Ένα ZEC είναι 100.000.000 zatoshi. [Περίληψη μπλοκ](https://api.blockchair.com/zcash/dashboards/block/3543405)
+Στο ύψος **3.543.405** του Mainnet, η προγραμματισμένη επιδότηση ήταν 0,52083333 ZEC. Ο explorer δείχνει 0,45953334 ZEC σε εξόδους coinbase και αύξηση 0,51903333 ZEC στο εκδοθέν απόθεμα. Μπορείς να συμφιλιώσεις και τα τρία ποσά χρησιμοποιώντας τα τέλη του μπλοκ και τις ροές χρηματοδότησης. Ένα ZEC είναι 100.000.000 zatoshi. [Περίληψη μπλοκ](https://api.blockchair.com/zcash/dashboards/block/3543405) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3543406&limit=2))
 
 | Τι συνέβη σε αυτό το μπλοκ | Zatoshi |
 | --- | ---: |
@@ -45,9 +45,9 @@
 | Δεύτερη έξοδος coinbase, η ροή χρηματοδότησης Zcash Community Grants | 4.166.666 |
 | Επιδότηση που πιστώθηκε στο lockbox του ταμείου ανάπτυξης | 6.249.999 |
 
-Τα δύο outputs αθροίζονται σε **45.953.334 zatoshi**. Το lockbox συσσωρεύεται ξεχωριστά στην κατάσταση συναίνεσης. Το μπλοκ εξέδωσε 52.083.333 νέα zatoshi και αφαίρεσε 180.000 zatoshi σε τέλη που ήταν ήδη σε κυκλοφορία. Επομένως, η εκδοθείσα προσφορά αυξήθηκε κατά **51.903.333 zatoshi**. [Coinbase outputs](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) και [funding-stream rules](https://zips.z.cash/zip-0214)
+Τα δύο outputs αθροίζονται σε **45.953.334 zatoshi**. Το lockbox συσσωρεύεται ξεχωριστά στην κατάσταση συναίνεσης. Το μπλοκ εξέδωσε 52.083.333 νέα zatoshi και αφαίρεσε 180.000 zatoshi σε τέλη που ήταν ήδη σε κυκλοφορία. Επομένως, η εκδοθείσα προσφορά αυξήθηκε κατά **51.903.333 zatoshi**. [Coinbase outputs](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) ([ZecBlock](https://api.zecblock.com/v1/transactions/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c)) και [funding-stream rules](https://zips.z.cash/zip-0214)
 
-Για να ελέγξεις το αποτέλεσμα, άνοιξε το αποκωδικοποιημένο μπλοκ και βρες το `chainSupply.valueDeltaZat`. Η εγγραφή `lockbox` στο `valuePools` δείχνει την αύξηση του lockbox σε `valueDeltaZat`. Για σύγκριση, το μπλοκ 3.620.000 περιείχε μόνο τη συναλλαγή coinbase. Δεν είχε τέλη και η εκδοθείσα προσφορά αυξήθηκε κατά ολόκληρα 52.083.333 zatoshi. [Αποκωδικοποιημένο μπλοκ ενεργοποίησης](https://api.blockchair.com/zcash/raw/block/3543405) και [αποκωδικοποιημένο μπλοκ χωρίς τέλη](https://api.blockchair.com/zcash/raw/block/3620000)
+Για να ελέγξεις το αποτέλεσμα, άνοιξε το αποκωδικοποιημένο μπλοκ και βρες το `chainSupply.valueDeltaZat`. Η εγγραφή `lockbox` στο `valuePools` δείχνει την αύξηση του lockbox σε `valueDeltaZat`. Για σύγκριση, το μπλοκ 3.620.000 περιείχε μόνο τη συναλλαγή coinbase. Δεν είχε τέλη και η εκδοθείσα προσφορά αυξήθηκε κατά ολόκληρα 52.083.333 zatoshi. [Αποκωδικοποιημένο μπλοκ ενεργοποίησης](https://api.blockchair.com/zcash/raw/block/3543405) και [αποκωδικοποιημένο μπλοκ χωρίς τέλη](https://api.blockchair.com/zcash/raw/block/3620000) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3620001&limit=2))
 
 ## Πώς λειτουργεί η επανέκδοση (ZIP 237)
 

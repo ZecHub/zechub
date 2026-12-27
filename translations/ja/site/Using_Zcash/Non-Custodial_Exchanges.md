@@ -91,9 +91,10 @@ NEAR Intentsは、統合された見積もりフローについても[複数のA
 
 規約は変わるため、大きなスワップの前に最新バージョンを読んでください。
 
-- **まずは使用するアプリから始めてください。** それが主な連絡先です。1Click API規約では、Intents Technologyはそれを基盤に構築されたアプリのユーザーと直接の関係を持たないと記載されています。
-- **NEAR Intents:** near.com/termsおよびnear.com/privacyの規約とプライバシーポリシー、ならびに[1Click API規約](https://docs.near-intents.org/security-compliance/terms-of-service)と[リスクおよびコンプライアンス](https://docs.near-intents.org/security-compliance/risk-and-compliance)。
+- **まずは使用するアプリから始めてください。** それが主な連絡先です。1Click API規約では、Intents Technologyは、それを基盤に構築されたアプリのユーザーと直接の関係を持たないと記載されています。
+- **NEAR Intents:** near.com/termsおよびnear.com/privacyにある規約とプライバシーポリシー、ならびに[1Click API規約](https://docs.near-intents.org/security-compliance/terms-of-service)と[リスクおよびコンプライアンス](https://docs.near-intents.org/security-compliance/risk-and-compliance)。
 - **追跡とサポート:** [NEAR Intents Explorer](https://explorer.near-intents.org)でスワップを確認するか、[NEAR Intents Telegram](https://t.me/near_intents)で質問してください。
+- **THORChainスワップとOmniブリッジへの入金:** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/)では、ZcashトランザクションIDまたはアドレスを入力すると、その状況を確認できます。無料で、キー不要、読み取り専用です。
 - **返金:** 失敗したスワップは、指定した返金アドレスへ返送される場合がありますが、near.comの規約では返金は保証されないとしています。1Clickの規約でも、USD 300未満のユーザーエラーに関する復旧リクエストは考慮されないと記載されています。
 
 ここで、Zcashの取引を可能にする、利用しやすい非カストディアル取引所をいくつか見ていきましょう。これらのプラットフォームを利用すると、より多くのZcashコインを便利に取得できます。
@@ -122,6 +123,6 @@ NEAR Intentsは、統合された見積もりフローについても[複数のA
 - [統合アドレス（Unified Addresses）](/using-zcash/unified-addresses): ほとんどのウォレット（Wallet）がZECを受け取るために提供する`u1`アドレスです。
 - [Solana ZECをシールドされた状態に移す](/using-zcash/solana-zec-to-shielded): SolanaからZECをシールドされたアドレスへ移動することです。
 - [ZECをプライベートに使用する](/guides/using-zec-privately): 到着後のZECの扱い方です。
-- [あなたのZcash支払いを見られる人](/start-here/who-can-see-your-zcash-payment): 支払いの各側面で何が表示されたままになるかです。
+- [あなたのZcash Paymentを見られる人](/start-here/who-can-see-your-zcash-payment): 支払いの各側面で何が表示されたままになるかです。
 
 **最終更新:** 2026年10月

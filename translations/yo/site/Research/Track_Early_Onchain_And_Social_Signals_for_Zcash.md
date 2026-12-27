@@ -58,7 +58,7 @@ During July 2025, the average Tweet Volume mentioning ZEC was around 450 posts a
 
 The privacy features and recent technical upgrades, namely the Zcash 6.2.0 protocol upgrade and Zashi 2.0 wallet release (Zcash Foundation Blog, Electric Coin Co. Release Notes), brought a positive sentiment to 55% of the 13,500 tweets analyzed. 30% of the tweets were neutral, focusing on either news or tech analysis, while 15% were negative, tethered largely to the speculative regulatory climate like the proposed privacy coin ban by the EU for 2027. 
 
-Pẹlu diẹ ẹ sii ju awọn ọmọlẹyin 10,000, awọn iroyin bii @MarcoPoloMaps ṣe alabapin mẹẹdogun ti iwọn didun tweet lapapọ, ati nitorinaa, ṣe pataki si aṣa naa. Bi igbesoke 6.2.0 ti Zcash ati igbasilẹ Zashi 2.0 ṣe ifojusi, ijiroro wọn ni ayika awọn iṣẹlẹ wọnyi pọ si ipo rere ti agbegbe.
+Pẹlu diẹ ẹ sii ju awọn ọmọlẹyin 10,000, awọn iroyin bii @MarcoPoloMaps ṣe alabapin mẹẹdogun ti iwọn didun tweet lapapọ, ati nitorinaa, ṣe pataki si aṣa naa. Bi igbesoke 6.2.0 ti Zcash ati igbasilẹ Zashi 2.0 ṣe ifojusi, ijiroro wọn ni ayika awọn iṣẹlẹ wọnyi pọ si ipo rere ti agbegbe. On-chain dàtà fihàn ìfòpóso pọ̀: iye àdírẹ́sì tí ó ń lo ojoojúmọ́ góòkè dé 3,200; ìdíwọ̀n 15% tí ó bá a mu pẹ̀lú àwọn ìgbà tí owó ẹ̀rọ ja ànjẹ.
 
 Other platforms like Discord, Reddit, and the Zcash Community Hub were observed to get a sense of user sentiment and how active people were. How merchants are adopting ZEC were checked out , especially with its use in payment solutions like Brave Wallet and Zashi. On top of that, the project's development progress through GitHub contributions and the recent upgrades to the network, including the Zcash v6.2.0 release was monitored. 
 
@@ -93,15 +93,15 @@ There are limitations; the anonymity surrounding whale wallets that makes it dif
 Zcash may not boast of a community as large as Monero or an extensive merchant base just yet but its ongoing technical advancements; like the v6.2.0 protocol upgrade improving shielded transaction efficiency, the release of the Zashi 2.0 wallet with better mobile usability and shielded-by-default support, and cross-chain integrations through NEAR Intents and the Maya Protocol set it apart as a privacy coin steadily deepening its infrastructure and expanding its reach. It is worthy of note that July 2025 marked a resurgence for Zcash, sparking conversations on X with substantial whale transactions. Additionally, the consistent increase in shielded transactions demonstrates that privacy still holds significant value for users. There is a distinct correlation between on-chain events and social discourse, revealing how both realms impact each other. Though navigating regulatory hurdles remains a challenge, keeping an eye on these initial signals will enhance our understanding of ZEC's potential trajectory, without needing to forecast prices.
 
 
-# Àwọn àlàyé
-- Blockchair. (2025). Zcash ìpamọ data awọn iṣowo. https://blockchair.com/zcash/charts/shielded-supply
-- Coin Metrics. (2025). Ìpín ìsọfúnni nẹ́túwù Zcash. https://coinmetrics.io/
-- Cointelegraph. (2024). Dash kì í ṣe owó ìpamọ́ mọ lábẹ àwọn ìlànà tó ń yí padà. https://cointelegraph.com/news/dash-no-longer-privacy-coin
-- Electric Coin Company. (2025). Zcash 6.2.0 ì§ ë¶ í °ì ¤í ¬ë¦¬ê° êμ¬ì . https://electriccoin.co/blog/
-- Messari. (2025). Àpótí ìdarí ZEC Messari . https://messari.io/asset/zcash
-- Shawn; Oludari oludari ti Zcash Community Forum. (2025). 
-- X Àgbéyẹ̀wò Ìrònú Ẹ̀rọ-ìpèsè. (2025, July). Àkójọ àwọn ìsọfúnni inú ilé. 
-- Zcash Community Hub. (2025). Awọn imudojuiwọn agbegbe ati awọn iṣiro adehun. https://z.cash
-- Zcash Foundation. (2025). Zashi 2.0 àpò owó ìfilọ̀. https://zcashfoundation.org/blog/
-- ZecHub. (2025). Àkọsílẹ̀ àtẹ Zechup.
+# Àwọn ìtọ́kasí
+- Blockchair. (2025). Dátà àwọn Ìṣípò Owó Tí a dáàbò bò. Zcash https://blockchair.com/zcash/charts/shielded-supply
+- Coin Metrics. (2025). Àwọn ìwọ̀n dátà nẹ́tíwọ́ọ̀kì Zcash. https://coinmetrics.io/
+- Cointelegraph. (2024). Dash kì í ṣe owó Àṣírí mọ́ lábẹ́ àwọn ìlànà tó ń yí padà. https://cointelegraph.com/news/dash-no-longer-privacy-coin
+- Electric Coin Company. (2025). Àwọn àkọsílẹ̀ ìtújáde 6.2.0 Zcash. https://electriccoin.co/blog/
+- Messari. (2025). Messari ZEC Pẹpẹ Àfihàn. https://messari.io/asset/zcash
+- Shawn; Olùdarí àgbà Zcash Àpéjọ Àwùjọ. (2025). 
+- Àgbéyẹ̀wò Ìmọ̀lára Pẹpẹ X. (2025, Oṣù Keje). Àkójọ dátà inú ilé. 
+- Zcash Àárín Àwùjọ. (2025). Àwọn ìròyìn àwùjọ àti àwọn ìṣirò ìkópa. https://z.cash
+- Zcash Foundation. (2025). Ìtújáde Àpò Owó 2.0 Zashi. https://zfnd.org/blog/
+- ZecHub. (2025). Àwòrán Pẹpẹ Àfihàn ZecHub.
 

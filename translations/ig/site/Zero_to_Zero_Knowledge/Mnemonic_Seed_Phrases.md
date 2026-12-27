@@ -1,63 +1,63 @@
-# Zero to Zero Knowledge: Mkpuru mgbake [Mnemonic Seed Phrases]
+# Zero to Zero Knowledge: Mkpụrụ Okwu Ncheta
 
 **Usoro:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Mkpuru mgbake, nke a na-akpọkwa mkpuru okwu mgbake, bụ ndepụta okwu na-edobe nzuzo nke e-akpa ego si na ya ewepụta igodo ya niile. Onye ọ bụla nwere mkpuru okwu ndị a na-achịkwa ego ahụ; ya mere, ha bụ ntọala nke ijide akụ nke onwe. Ibe a na-akọwa otu e si emepụta mkpuru okwu ndị a, otu ha si aghọ igodo na Adreesị, na otu e si echekwa ha nke ọma.
+Mkpụrụ okwu ncheta, nke a na-akpọkwa mkpụrụ okwu mgbake (recovery phrase), bụ ndepụta okwu na-edobe nzuzo nke e-akpa ego (wallet) si na ya ewepụta igodo ya niile. Onye ọ bụla ji mkpụrụ okwu ndị ahụ na-achịkwa ego ahụ, nke mere ha ji bụrụ ntọala nke ijide akụ n'onwe onye. Ibe a na-akọwa otú e si emepụta mkpụrụ okwu ndị a, otú ha si aghọ igodo na Adreesị akpa ego, na otú e si echekwa ha n'enweghị ihe ize ndụ.
 
-## Ihe mkpuru mgbake bụ
+## Ihe mkpụrụ okwu mgbake bụ
 
-Ọtụtụ e-akpa ego na-agbaso ọkọlọtọ **BIP-39**. Mkpuru okwu na-amalite site na data na-enweghị usoro, nke a na-akpọ entropy. Ka entropy na-abawanye, otú ahụ ka mkpuru okwu ahụ na-esikwu ike:
+Ọtụtụ e-akpa ego na-agbaso ụkpụrụ **BIP-39**. Mkpụrụ okwu na-amalite site na data a na-amaghị ama, nke a na-akpọ entropy. Ka entropy na-abawanye, ka mkpụrụ okwu ahụ na-esiwanye ike:
 
-| Entropy | Nchikota nyocha | Okwu |
+| Entropy | Nọmba nlele | Okwu |
 |---|---|---|
 | 128 bits | 4 bits | 12 |
 | 256 bits | 8 bits | 24 |
 
-BIP-39 na-akọwakwa ogologo ndị dị n’etiti ndị a. Ọtụtụ e-akpa ego Zcash na-eji okwu 24; lelee e-akpa ego gị ka ị mara ogologo o mepụtara.
+BIP-39 na-akọwakwa ogologo ndị dị n'etiti ndị a. Ọtụtụ e-akpa ego Zcash na-eji okwu 24; lelee e-akpa ego gị ka ị mara ogologo o mepụtara.
 
-## Otu e si emepụta mkpuru okwu nwere okwu 12
+## Otu esi emepụta mkpụrụ okwu nwere okwu 12
 
-1. **Mepụta entropy.** E-akpa ego na-emepụta bits 128 site n’ebe nchekwa na-emepụta ọnụọgụ na-enweghị usoro.
-2. **Tinye nchikota nyocha.** Ọ na-eji SHA-256 hash entropy ahụ ma tinye bits 4 mbụ nke hash ahụ. Nchikota nyocha a na-enyere e-akpa ego aka ịchọpụta ọtụtụ mmejọ ide mgbe ị na-eweghachite ya.
-3. **Kewaa ya n’ìgwè bits 11.** Bits 132 (128 + 4) ahụ na-ekewa n’ìgwè iri na abụọ, nke ọ bụla nwere bits 11.
-4. **Tụnye ha n’okwu.** Ìgwè nke ọ bụla bụ ọnụọgụ sitere na 0 ruo 2047, nke na-ahọrọ otu okwu n’ime ndepụta okwu BIP-39 nwere kpọmkwem okwu 2,048. Ndepụta okwu ndị a dị n’ọtụtụ asụsụ.
+1. **Mepụta entropy.** E-akpa ego na-emepụta bits 128 site n'ebe data enweghị usoro si abịa nke e chebere nke ọma.
+2. **Tinye checksum.** Ọ na-eji SHA-256 mepụta hash nke entropy ahụ, tinyezie bits 4 mbụ nke hash ahụ. Checksum na-enyere e-akpa ego aka ịchọpụta ọtụtụ mmejọ ide mkpụrụ okwu mgbe ị na-eweghachi ya.
+3. **Kewaa ya n'ìgwè bits 11.** Bits 132 ahụ (128 + 4) na-ekewa gaa n'ìgwè iri na abụọ nke bits 11.
+4. **Jikọta ha na okwu.** Otu ọ bụla bụ ọnụọgụ sitere na 0 ruo 2047, nke na-ahọrọ okwu n'ime ndepụta okwu BIP-39 nwere kpọmkwem okwu 2,048. Ndepụta okwu dị n'ọtụtụ asụsụ.
 
-Ihe si na ya pụta bụ mkpuru okwu mmadụ nwere ike ịgụ, nke a pụrụ idekọ ma tinyeghachi.
+Ihe si na ya pụta bụ mkpụrụ okwu mmadụ nwere ike ịgụ, nke a pụrụ idepụta ma tinyeghachi ọzọ.
 
-## Site na mkpuru okwu ruo na seed, ruo na Adreesị
+## Site na mkpụrụ okwu gaa na seed, wee gaa na Adreesị akpa ego
 
-1. **Mkpuru okwu ruo na seed.** BIP-39 na-agbanwe mkpuru okwu ahụ ka ọ bụrụ seed nwere byte 64 (bits 512) site na iji PBKDF2 (HMAC-SHA512, ugboro 2,048). A pụrụ itinye passphrase n’ime ya; passphrase dị iche na-emepụta e-akpa ego dị iche kpamkpam.
-2. **Seed ruo na igodo nna ukwu.** Maka Zcash, ZIP 32 na-ewepụta igodo nna ukwu na koodu chain site na seed ahụ site na iji BLAKE2b. Koodu chain na-eme ka e-akpa ego nwee ike iwepụta igodo ụmụ n’usoro ọkwa.
-3. **Igodo ruo na Adreesị.** Site na Igodo ego nke ọ bụla, e-akpa ego na-ewepụta viewing key kwekọrọ na ya, yana Adreesị ịkwụ ụgwọ ole ọ bụla ọ chọrọ.
+1. **Mkpụrụ okwu gaa na seed.** BIP-39 na-agbatị mkpụrụ okwu ahụ ka ọ bụrụ seed byte 64 (bits 512) site na PBKDF2 (HMAC-SHA512, ugboro 2,048). Enwere ike ịgwakọta passphrase n'ime ya; passphrase dị iche na-emepụta e-akpa ego dị iche kpamkpam.
+2. **Seed gaa na igodo nna ukwu.** Maka Zcash, ZIP 32 na-emepụta igodo nna ukwu na koodu chain site na seed ahụ site na iji BLAKE2b. Koodu chain na-enyere e-akpa ego aka iwepụta igodo ụmụaka n'usoro ọkwa.
+3. **Igodo gaa na Adreesị akpa ego.** Site na Igodo ego ọ bụla, e-akpa ego na-ewepụta viewing key kwekọrọ na ya na ọtụtụ Adreesị akpa ego ịkwụ ụgwọ ọ chọrọ.
 
-Ịmepụta igodo na-agbaso usoro a kapịrị ọnụ: otu mkpuru okwu ahụ na-emepụta otu igodo mgbe niile, n’otu usoro ahụ. Nke a na-eme ka o kwe omume iweghachite ya n’e-akpa ego ọ bụla dakọtara.
+Ịmepụta igodo na-agbaso otu usoro mgbe niile: otu mkpụrụ okwu ahụ na-emepụta otu igodo ndị ahụ mgbe niile, n'otu usoro. Nke a na-eme ka o kwe omume iweghachi ha n'iji e-akpa ego ọ bụla dabara adaba.
 
-## Atụmatụ pụrụ iche nke Zcash
+## Ihe pụrụ iche gbasara Zcash
 
-ZIP 32 na-akọwa otu e si ewepụta igodo n’usoro ọkwa maka pool nke nke e chebere echebe nke Zcash. Ebe ọ bụ na a na-ewepụta igodo n’usoro osisi, a pụrụ inyefe ikike **ikiri** na **imefu** iche iche maka akụkụ ụfọdụ nke osisi ahụ n’ekpugheghị seed nna ukwu. Site na Igodo ego, e-akpa ego na-ewepụta:
+ZIP 32 na-akọwa iwepụta igodo n'usoro ọkwa maka pool ndị e chebere echebe nke Zcash. Ebe ọ bụ na a na-ewepụta igodo n'alaka osisi, enwere ike inye ikike **ikiri** na **imefu** n'ebe dị iche iche maka akụkụ osisi ahụ, n'ekpugheghị seed nna ukwu. Site na Igodo ego, e-akpa ego na-ewepụta:
 
-- **full viewing key**, nke na-ahụ Azụmahia na-abata na nke na-apụ,
-- **incoming viewing key**, nke na-ahụ naanị Azụmahia na-abata,
-- otu setị nke **Adreesị ịkwụ ụgwọ** maka pool Sapling na Orchard.
+- **igodo ikiri zuru ezu**, nke na-ahụ Azụmahịa ndị na-abata na ndị na-apụ apụ,
+- **igodo ikiri ndị na-abata**, nke na-ahụ naanị Azụmahịa ndị na-abata,
+- otu **Adreesị akpa ego ịkwụ ụgwọ** maka pool Sapling na Orchard.
 
-E-akpa ego na-ewepụtakwa Adreesị *ime* maka ọrụ nke aka ha, dịka ịnata ego fọdụrụ ma ọ bụ ichekwa ego Oha na-akpaghị aka, nke dị iche na Adreesị ị na-enye ndị zitere gị ego.
+E-akpa ego na-ewepụtakwa Adreesị akpa ego *ime* maka ọrụ nke ha, dịka ịnata ego a na-eweghachi ma ọ bụ izochi ego Oha na-akpaghị aka; ndị a dị iche na Adreesị akpa ego ị na-enye ndị na-eziga ego.
 
 ## Ụbọchị ọmụmụ e-akpa ego
 
-E-akpa ego Zcash ga-enyocha blockchain iji chọta note gị. **Ogo ụbọchị ọmụmụ** bụ block e kere e-akpa ego na ya. Debe ya na mkpuru okwu ahụ: iweghachi ya site na iji ụbọchị ọmụmụ ziri ezi na-ezere inyocha chain ahụ dum, ebe iji ụbọchị ọmụmụ gafere oge kwesịrị ekwesị nwere ike ime ka a ghara ịhụ ego ụfọdụ.
+E-akpa ego Zcash ga-enyocha blockchain iji chọta note gị. **Elu ụbọchị ọmụmụ** bụ block e mepụtara e-akpa ego na ya. Debe ya na mkpụrụ okwu ahụ: iweghachi ya site n'iji ụbọchị ọmụmụ ziri ezi na-ezere inyocha chain dum, ebe ụbọchị ọmụmụ gafere oge e kere ya nwere ike ime ka a ghara ịhụ ụfọdụ ego.
 
-## Otu e si echekwa mkpuru mgbake nke ọma
+## Otu esi echekwa mkpụrụ okwu mgbake n'enweghị ihe ize ndụ
 
-- **Dee ya n’akwụkwọ ma ọ bụ n’ígwè** ma debe ya na ebe na-anaghị ejikọta na ịntanetị, n’ihe karịrị otu ebe nchekwa.
-- **Ekekọrịtala ya ma ọlị**, etinyela ya na weebụsaịtị, ezipụkwala ya n’ozi. Ọ dịghị ndị otu e-akpa ego ma ọ bụ onye ọrụ enyemaka chọrọ ya.
-- **Edekwala ya** na foto, ngwa ndetu, ma ọ bụ ebe nchekwa igwe ojii.
-- **Nwalee ndabere ahụ** site n’iweghachi ya n’e-akpa ego ọhụrụ nwere obere ego tupu ịdabere na ya.
-- **Chekwaa passphrase ahụ** iche ma ọ bụrụ na ị na-eji ya; ọ bụrụ na i tufuo ya, ego ahụ ga-efu.
+- **Dee ya n'akwụkwọ ma ọ bụ n'ígwè** ma debe ya n'ebe na-anọghị n'ịntanetị, n'ihe karịrị otu ebe dị nchebe.
+- **Ekekọrịtala ya ma ọlị**, etinyela ya na weebụsaịtị, ezipụkwala ya n'ozi. Ọ dịghị ndị otu e-akpa ego ma ọ bụ onye ọrụ nkwado kwesịrị ịnweta ya.
+- **Echekwala ya ma ọlị** n'foto, ngwa ndetu ma ọ bụ nchekwa igwe ojii.
+- **Nwalee ndabere ahụ** site n'iweghachi ya na e-akpa ego ọhụrụ nwere obere ego tupu ịdabere na ya.
+- **Chekwaa passphrase ahụ** iche ma ọ bụrụ na ị na-eji otu; ọ bụrụ na ọ funahụ, ego ahụ ga-efunahụkwa.
 
-## Ihe ndị ọzọ a ga-agụ
+## Gụọkwuo
 
-- [ZIP 32: E-akpa ego ndị a na-echebe echebe, ndị nwere igodo n’usoro ọkwa nke a na-ekpebi](https://zips.z.cash/zip-0032)
-- [Zcash Nkọwa ụkpụrụ](https://zips.z.cash/protocol/protocol.pdf)
-- [BIP-39: Koodu mkpuru okwu maka imepụta igodo a na-ekpebi](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
-- [Iweghachite ego](/using-zcash/recovering-funds)
-- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): usoro dum
+- [ZIP 32: E-akpa ego ndị nwere usoro igodo e chebere echebe nke a na-ekpebi n'ụzọ doro anya](https://zips.z.cash/zip-0032)
+- [Zcash Nkọwapụta Protocol](https://zips.z.cash/protocol/protocol.pdf)
+- [BIP-39: Koodu ncheta maka imepụta igodo ndị a na-ekpebi n'ụzọ doro anya](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
+- [Iweghachi ego](/using-zcash/recovering-funds)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): usoro zuru ezu

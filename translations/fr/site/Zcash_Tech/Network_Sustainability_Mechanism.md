@@ -34,7 +34,7 @@ Imaginez un bocal d’épargne à côté de la caisse. Chaque fois qu’un bloc 
 
 ### Vérifiez le premier bloc NU7
 
-À la hauteur **3,543,405** du Mainnet, la subvention prévue était de 0.52083333 ZEC. L’explorateur indique 0.45953334 ZEC dans les sorties coinbase et une augmentation de l’offre émise de 0.51903333 ZEC. Vous pouvez rapprocher ces trois chiffres à l’aide des frais du bloc et des flux de financement. Un ZEC équivaut à 100,000,000 zatoshi. [Résumé du bloc](https://api.blockchair.com/zcash/dashboards/block/3543405)
+À la hauteur **3,543,405** du Mainnet, la subvention prévue était de 0.52083333 ZEC. L’explorateur indique 0.45953334 ZEC dans les sorties coinbase et une augmentation de l’offre émise de 0.51903333 ZEC. Vous pouvez rapprocher ces trois chiffres à l’aide des frais du bloc et des flux de financement. Un ZEC équivaut à 100,000,000 zatoshi. [Résumé du bloc](https://api.blockchair.com/zcash/dashboards/block/3543405) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3543406&limit=2))
 
 | Ce qui s’est passé dans ce bloc | Zatoshi |
 | --- | ---: |
@@ -45,9 +45,9 @@ Imaginez un bocal d’épargne à côté de la caisse. Chaque fois qu’un bloc 
 | Deuxième sortie coinbase, flux de financement Zcash Community Grants | 4 166 666 |
 | Subvention créditée au coffre de verrouillage du fonds de développement | 6 249 999 |
 
-Les deux sorties totalisent **45,953,334 zatoshi**. Le coffre de verrouillage s’accumule séparément dans l’état de consensus. Le bloc a émis 52,083,333 nouveaux zatoshi et retiré 180,000 zatoshi de frais déjà en circulation. L’offre émise a donc augmenté de **51,903,333 zatoshi**. [Coinbase sorties](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) et [règles de flux de financement](https://zips.z.cash/zip-0214)
+Les deux sorties totalisent **45,953,334 zatoshi**. Le coffre de verrouillage s’accumule séparément dans l’état de consensus. Le bloc a émis 52,083,333 nouveaux zatoshi et retiré 180,000 zatoshi de frais déjà en circulation. L’offre émise a donc augmenté de **51,903,333 zatoshi**. [Coinbase sorties](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) ([ZecBlock](https://api.zecblock.com/v1/transactions/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c)) et [règles de flux de financement](https://zips.z.cash/zip-0214)
 
-Pour vérifier le résultat, ouvrez le bloc décodé et recherchez `chainSupply.valueDeltaZat`. L’entrée `lockbox` dans `valuePools` indique l’augmentation de la lockbox en `valueDeltaZat`. À titre de comparaison, le bloc 3,620,000 ne contenait que sa transaction coinbase. Il n’avait aucun frais, et l’offre émise a augmenté de la totalité des 52,083,333 zatoshi. [Bloc d’activation décodé](https://api.blockchair.com/zcash/raw/block/3543405) et [bloc décodé sans frais](https://api.blockchair.com/zcash/raw/block/3620000)
+Pour vérifier le résultat, ouvrez le bloc décodé et recherchez `chainSupply.valueDeltaZat`. L’entrée `lockbox` dans `valuePools` indique l’augmentation de la lockbox en `valueDeltaZat`. À titre de comparaison, le bloc 3,620,000 ne contenait que sa transaction coinbase. Il n’avait aucun frais, et l’offre émise a augmenté de la totalité des 52,083,333 zatoshi. [Bloc d’activation décodé](https://api.blockchair.com/zcash/raw/block/3543405) et [bloc décodé sans frais](https://api.blockchair.com/zcash/raw/block/3620000) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3620001&limit=2))
 
 ## Fonctionnement de la réémission (ZIP 237)
 

@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Zcash_Resources.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Ibe"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie ibe a"/>
 </a>
 
 # Zcash Akụrụngwa
@@ -7,18 +7,18 @@
 
 E nwere ọtụtụ akụrụngwa na-enyere ndị ọrụ aka ịghọta Zcash.
 
-## Mụta ma soro obodo
+## Mụta ma soro obodo a
 
-Ebe ị ga-amata Zcash ma na-esokwa ndị na-ewu ya na ndị na-eji ya.
+Ebe ị ga-esi mata Zcash ma na-esochi ndị na-ewu ya na ndị na-eji ya.
 
 <div className="hidden md:block">
 
 | Akụrụngwa | Ihe ọ bụ |
 | --- | --- |
-| **[Zcash Media](https://www.youtube.com/c/ZcashMedia)** | Òtù nọọrọ onwe ya na-eme akwụkwọ akụkọ mmụta gbasara Zcash. Vidiyo mbụ ha, …Built to Fix Bitcoin's Fatal Flaw, What is Zcash (ZEC)?…, bụ ụzọ dị mma isi mata Zcash. |
-| **[X (nke bụbu Twitter)](https://x.com)** | Ebe bụ isi a na-ekwurịta okwu n’obodo Zcash, nakwa n’obodo sara mbara nke cryptocurrency. Ọ bụ ezigbo ebe ị ga-esi mata ihe niile na-eme gbasara Zcash, ma soro ndị a ma ama n’obodo ahụ. Nke a bụ [akwụkwọ](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) depụtara akaụntụ ndị a ga-eso. |
-| **[Zcash Community](https://www.zcashcommunity.com/)** | Saịtị nke obodo na-elekọta, nke na-egosi ọrụ obodo na-akwado gburugburu Zcash. Ọ bụ ụzọ dị mma isi mata obodo Zcash na ụzọ dị iche iche e si eji ya dị ka ego. |
-| **[The Zcash Forum](https://forum.zcashcommunity.com/)** | Dịka e kwuru n’ime [ntuziaka maka ndị ọrụ ọhụrụ](/start-here/new-user-guide), ọgbakọ Zcash bụ ezigbo ebe a na-enwe mkparịta ụka miri emi gbasara isiokwu Zcash na echiche ndị a tụpụtara. A na-ebuga atụmatụ niile n’ọgbakọ ahụ ka obodo nwee ohere ịtụle ma kparịta echiche ndị a tụpụtara. |
+| **[Zcash Media](https://www.youtube.com/c/ZcashMedia)** | Otu nọọrọ onwe ya nke na-emepụta ihe nkiri mmụta gbasara Zcash. Vidiyo mbụ ha, "Ewubere iji dozie nnukwu ntụpọ Bitcoin, gịnị bụ Zcash (ZEC)?", bụ ezigbo mmalite maka Zcash. |
+| **[X (nke a na-akpọbu Twitter)](https://x.com)** | Ebe bụ isi e si ekwurịta okwu n'obodo Zcash, nakwa n'ọtụtụ ebe gbasara cryptocurrency. Ọ bụ ezigbo ebe a ga-esi mata ihe na-eme n'ihe niile metụtara Zcash, ma soro ndị ama ama n'obodo a. Nke a bụ [akwụkwọ](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) depụtara akaụntụ ndị kacha mkpa ị ga-eso. |
+| **[Zcash Community](https://www.zcashcommunity.com/)** | Saịtị nke obodo na-elekọta nke na-akọwapụta ọrụ obodo na-akwado usoro gburugburu ebe obibi Zcash. Ọ bụ ụzọ dị mma isi mata obodo Zcash na ụzọ dị iche iche e si eji ya dịka ego. |
+| **[Ọgbakọ Zcash](https://forum.zcashcommunity.com/)** | Dịka e kwuru na [ntuziaka maka ndị ọrụ ọhụrụ](/start-here/new-user-guide), ọgbakọ Zcash bụ ebe dị mma a ga-enwe mkparịta ụka miri emi gbasara isiokwu Zcash na echiche ndị a tụpụtara. A na-ebute atụmatụ niile n'ọgbakọ ka obodo nwee ohere ịtụle ma rụrịta ụka banyere echiche ndị a tụpụtara. |
 
 </div>
 
@@ -28,15 +28,15 @@ Ebe ị ga-amata Zcash ma na-esokwa ndị na-ewu ya na ndị na-eji ya.
 
 **[Zcash Media](https://www.youtube.com/c/ZcashMedia)**
 
-Òtù nọọrọ onwe ya na-eme akwụkwọ akụkọ mmụta gbasara Zcash. Vidiyo mbụ ha, …Built to Fix Bitcoin's Fatal Flaw, What is Zcash (ZEC)?…, bụ ụzọ dị mma isi mata Zcash.
+Otu nọọrọ onwe ya nke na-emepụta ihe nkiri mmụta gbasara Zcash. Vidiyo mbụ ha, "Ewubere iji dozie nnukwu ntụpọ Bitcoin, gịnị bụ Zcash (ZEC)?", bụ ezigbo mmalite maka Zcash.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**[X (nke bụbu Twitter)](https://x.com)**
+**[X (nke a na-akpọbu Twitter)](https://x.com)**
 
-Ebe bụ isi a na-ekwurịta okwu n’obodo Zcash, nakwa n’obodo sara mbara nke cryptocurrency. Ọ bụ ezigbo ebe ị ga-esi mata ihe niile na-eme gbasara Zcash, ma soro ndị a ma ama n’obodo ahụ. Nke a bụ [akwụkwọ](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) depụtara akaụntụ ndị a ga-eso.
+Ebe bụ isi e si ekwurịta okwu n'obodo Zcash, nakwa n'ọtụtụ ebe gbasara cryptocurrency. Ọ bụ ezigbo ebe a ga-esi mata ihe na-eme n'ihe niile metụtara Zcash, ma soro ndị ama ama n'obodo a. Nke a bụ [akwụkwọ](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) depụtara akaụntụ ndị kacha mkpa ị ga-eso.
 
 </div>
 
@@ -44,15 +44,15 @@ Ebe bụ isi a na-ekwurịta okwu n’obodo Zcash, nakwa n’obodo sara mbara nk
 
 **[Zcash Community](https://www.zcashcommunity.com/)**
 
-Saịtị nke obodo na-elekọta, nke na-egosi ọrụ obodo na-akwado gburugburu Zcash. Ọ bụ ụzọ dị mma isi mata obodo Zcash na ụzọ dị iche iche e si eji ya dị ka ego.
+Saịtị nke obodo na-elekọta nke na-akọwapụta ọrụ obodo na-akwado usoro gburugburu ebe obibi Zcash. Ọ bụ ụzọ dị mma isi mata obodo Zcash na ụzọ dị iche iche e si eji ya dịka ego.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**[The Zcash Forum](https://forum.zcashcommunity.com/)**
+**[Ọgbakọ Zcash](https://forum.zcashcommunity.com/)**
 
-Dịka e kwuru n’ime [ntuziaka maka ndị ọrụ ọhụrụ](/start-here/new-user-guide), ọgbakọ Zcash bụ ezigbo ebe a na-enwe mkparịta ụka miri emi gbasara isiokwu Zcash na echiche ndị a tụpụtara. A na-ebuga atụmatụ niile n’ọgbakọ ahụ ka obodo nwee ohere ịtụle ma kparịta echiche ndị a tụpụtara.
+Dịka e kwuru na [ntuziaka maka ndị ọrụ ọhụrụ](/start-here/new-user-guide), ọgbakọ Zcash bụ ebe dị mma a ga-enwe mkparịta ụka miri emi gbasara isiokwu Zcash na echiche ndị a tụpụtara. A na-ebute atụmatụ niile n'ọgbakọ ka obodo nwee ohere ịtụle ma rụrịta ụka banyere echiche ndị a tụpụtara.
 
 </div>
 
@@ -60,13 +60,13 @@ Dịka e kwuru n’ime [ntuziaka maka ndị ọrụ ọhụrụ](/start-here/new
 
 ## Weebụsaịtị gọọmentị
 
-Ebe bụ isi a na-enweta ọdịnaya na akwụkwọ nduzi gbasara Zcash.
+Ebe bụ isi a na-enweta ọdịnaya na akwụkwọ ntụaka Zcash.
 
 <div className="hidden md:block">
 
 | Akụrụngwa | Ihe ọ bụ |
 | --- | --- |
-| **[Z.cash](https://z.cash/)** | Weebụsaịtị bụ isi nke Zcash. Ọ na-enye ọdịnaya na akwụkwọ nduzi gbasara Zcash maka ndị ọrụ dị iche iche, ma na-eme ka ndị ọrụ ọhụrụ nwee ike ịmụtakwu nkọwa teknụzụ gbasara Zcash. |
+| **[Z.cash](https://z.cash/)** | Weebụsaịtị bụ isi nke Zcash. Ọ na-enye ọdịnaya na akwụkwọ ntụaka gbasara Zcash maka ọtụtụ ụdị ndị ọrụ, ma na-enyere ndị ọrụ ọhụrụ aka ịmụtakwu nkọwa teknụzụ gbasara Zcash. |
 
 </div>
 
@@ -76,24 +76,24 @@ Ebe bụ isi a na-enweta ọdịnaya na akwụkwọ nduzi gbasara Zcash.
 
 **[Z.cash](https://z.cash/)**
 
-Weebụsaịtị bụ isi nke Zcash. Ọ na-enye ọdịnaya na akwụkwọ nduzi gbasara Zcash maka ndị ọrụ dị iche iche, ma na-eme ka ndị ọrụ ọhụrụ nwee ike ịmụtakwu nkọwa teknụzụ gbasara Zcash.
+Weebụsaịtị bụ isi nke Zcash. Ọ na-enye ọdịnaya na akwụkwọ ntụaka gbasara Zcash maka ọtụtụ ụdị ndị ọrụ, ma na-enyere ndị ọrụ ọhụrụ aka ịmụtakwu nkọwa teknụzụ gbasara Zcash.
 
 </div>
 
 </div>
 
-## Koodu na akwụkwọ nduzi teknụzụ
+## Koodu na akwụkwọ teknụzụ
 
-Maka ndị onye mmepụta na onye ọ bụla chọrọ ịmatakwu nke ọma ka Zcash si arụ ọrụ.
+Maka ndị mmepe na onye ọ bụla chọrọ ịmatakwu otú Zcash si arụ ọrụ.
 
 <div className="hidden md:block">
 
 | Akụrụngwa | Ihe ọ bụ |
 | --- | --- |
-| **[Zcash GitHub](https://github.com/zcash/zcash)** | Ị ma otú e si ede koodu, ma ịchọrọ ịmatakwu akụkụ teknụzụ nke Zcash? Ebe nchekwa koodu Zcash GitHub bụ ebe nchekwa koodu maka zcashd, mmejuputa node mbụ nke Zcash. zcashd kwụsịrị na-akpaghị aka mgbe nkwado ya gwụsịrị na 18 Julaị 2026, a naghịkwa elekọta ya ọzọ; peeji nbudata nke ihe a jikọburu na ya adịghịzi. Ngwungwu a ka na-elekọta bụ [Zebra](https://github.com/ZcashFoundation/zebra) maka node na [Zallet](https://github.com/zcash/zallet) maka e-akpa ego [wallet]. Lee [zcashd gaa na Zebra na Zalletntuziaka mbugharị](/guides/migration-guide-zcashd-to-zebrad-zallet). |
-| **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)** | Ebe nchekwa koodu GitHub ọzọ nke nwere ọrụ Zcash Foundation, gụnyere [zebra](https://github.com/ZcashFoundation/zebra), mmejuputa node Zcash n’ime Rust. |
-| **[Halo2](https://zcash.github.io/halo2/index.html)** | Echiche ndị dị n’azụ usoro proof nke zero-knowledge. |
-| **[Zcash RPC Docs](https://zcash.github.io/rpc/)** | Ndepụta iwu RPC nke zcashd na-enye. Maka ihu RPC nke e-akpa ego a ka na-elekọta, lee [Zallet Book](https://zcash.github.io/zallet/). |
+| **[Zcash GitHub](https://github.com/zcash/zcash)** | Ị ma koodu nke ọma, ma chọọ ịmatakwu akụkụ teknụzụ nke Zcash? Ebe nchekwa koodu Zcash GitHub bụ ebe e debere zcashd, mmejuputa node Zcash mbụ. zcashd kwụsịrị nkwado ya na akpaghị aka na 18 July 2026, a naghịkwa elekọta ya ọzọ; peeji nbudata nke ihe a jikọtara na ya adịghịkwazi. Ngwaọrụ a ka na-elekọta bụ [Zebra](https://github.com/ZcashFoundation/zebra) maka node na [Zallet](https://github.com/zcash/zallet) maka e-akpa ego. Lee [zcashd gaa na Zebra na Zalletntuziaka mbugharị](/guides/migration-guide-zcashd-to-zebrad-zallet). [Zakura](https://github.com/zakura-core/zakura), full node e si na Zebra mepụta, bụkwa nhọrọ node ọzọ, ma nwee ọnọdụ ndakọrịta zcashd. |
+| **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)** | Ebe nchekwa koodu GitHub ọzọ nke nwere ọrụ Zcash Foundation, gụnyere [zebra](https://github.com/ZcashFoundation/zebra), mmejuputa node Zcash n'asụsụ Rust. |
+| **[Halo2](https://zcash.github.io/halo2/index.html)** | Echiche ndị dị n'azụ usoro proof zero-knowledge. |
+| **[Zcash Akwụkwọ RPC](https://zcash.github.io/rpc/)** | Ndepụta iwu RPC zcashd na-enye. Maka ihu RPC e-akpa ego a ka na-elekọta, lee [Zallet Akwụkwọ](https://zcash.github.io/zallet/). |
 
 </div>
 
@@ -103,7 +103,7 @@ Maka ndị onye mmepụta na onye ọ bụla chọrọ ịmatakwu nke ọma ka Z
 
 **[Zcash GitHub](https://github.com/zcash/zcash)**
 
-Ị ma otú e si ede koodu, ma ịchọrọ ịmatakwu akụkụ teknụzụ nke Zcash? Ebe nchekwa koodu Zcash GitHub bụ ebe nchekwa koodu maka zcashd, mmejuputa node mbụ nke Zcash. zcashd kwụsịrị na-akpaghị aka mgbe nkwado ya gwụsịrị na 18 Julaị 2026, a naghịkwa elekọta ya ọzọ; peeji nbudata nke ihe a jikọburu na ya adịghịzi. Ngwungwu a ka na-elekọta bụ [Zebra](https://github.com/ZcashFoundation/zebra) maka node na [Zallet](https://github.com/zcash/zallet) maka e-akpa ego. Lee [zcashd gaa na Zebra na Zalletntuziaka mbugharị](/guides/migration-guide-zcashd-to-zebrad-zallet).
+Ị ma koodu nke ọma, ma chọọ ịmatakwu akụkụ teknụzụ nke Zcash? Ebe nchekwa koodu Zcash GitHub bụ ebe e debere zcashd, mmejuputa node Zcash mbụ. zcashd kwụsịrị nkwado ya na akpaghị aka na 18 July 2026, a naghịkwa elekọta ya ọzọ; peeji nbudata nke ihe a jikọtara na ya adịghịkwazi. Ngwaọrụ a ka na-elekọta bụ [Zebra](https://github.com/ZcashFoundation/zebra) maka node na [Zallet](https://github.com/zcash/zallet) maka e-akpa ego. Lee [zcashd gaa na Zebra na Zalletntuziaka mbugharị](/guides/migration-guide-zcashd-to-zebrad-zallet). [Zakura](https://github.com/zakura-core/zakura), full node e si na Zebra mepụta, bụkwa nhọrọ node ọzọ, ma nwee ọnọdụ ndakọrịta zcashd.
 
 </div>
 
@@ -111,7 +111,7 @@ Maka ndị onye mmepụta na onye ọ bụla chọrọ ịmatakwu nke ọma ka Z
 
 **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)**
 
-Ebe nchekwa koodu GitHub ọzọ nke nwere ọrụ Zcash Foundation, gụnyere [zebra](https://github.com/ZcashFoundation/zebra), mmejuputa node Zcash n’ime Rust.
+Ebe nchekwa koodu GitHub ọzọ nke nwere ọrụ Zcash Foundation, gụnyere [zebra](https://github.com/ZcashFoundation/zebra), mmejuputa node Zcash n'asụsụ Rust.
 
 </div>
 
@@ -119,15 +119,15 @@ Ebe nchekwa koodu GitHub ọzọ nke nwere ọrụ Zcash Foundation, gụnyere [
 
 **[Halo2](https://zcash.github.io/halo2/index.html)**
 
-Echiche ndị dị n’azụ usoro proof nke zero-knowledge.
+Echiche ndị dị n'azụ usoro proof zero-knowledge.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**[Zcash RPC Docs](https://zcash.github.io/rpc/)**
+**[Zcash Akwụkwọ RPC](https://zcash.github.io/rpc/)**
 
-Ndepụta iwu RPC nke zcashd na-enye. Maka ihu RPC nke e-akpa ego a ka na-elekọta, lee [Zallet Book](https://zcash.github.io/zallet/).
+Ndepụta iwu RPC zcashd na-enye. Maka ihu RPC e-akpa ego a ka na-elekọta, lee [Zallet Akwụkwọ](https://zcash.github.io/zallet/).
 
 </div>
 

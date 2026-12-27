@@ -24,7 +24,7 @@ I dati di Blockchair mostrano che la quota di ZEC detenuta in indirizzi schermat
 Inoltre, le serie pubbliche di rete di Coin Metrics confermano che sia gli indirizzi attivi giornalieri sia le metriche della quantità di ZEC nelle pool schermate hanno avuto un trend al rialzo a metà luglio, permettendo confronti quantitativi tra il comportamento on-chain e gli indicatori social.  (Vedi Figura 2)
 
 
-# Figura 2. Indirizzi attivi giornalieri e quantità di ZEC nelle pool schermate - metà luglio 2025
+# Figura 2. Zcash Indirizzi attivi giornalieri e quantità di ZEC nelle pool schermate - metà luglio 2025
 (Fonte: Coin Metrics (2025). Indirizzi attivi giornalieri per il 1-22 luglio 2025.)
 
 Tutti questi dati mostrano il movimento delle monete, l'adozione della privacy e il coinvolgimento degli utenti; il picco nei grandi volumi on-chain e negli afflussi verso gli exchange suggerisce che le whale erano attive, forse spostando fondi o preparandosi a un impatto sul mercato; l'aumento della quantità di ZEC nelle pool schermate dimostra una continua preferenza per le transazioni che migliorano la privacy, anche durante periodi di maggiore attenzione, e il crescente numero di indirizzi attivi indica che l'utilizzo della rete si stava espandendo insieme a questi movimenti delle whale e alla domanda di privacy.  (Vedi Figura 3)
@@ -94,13 +94,13 @@ Zcash potrebbe non vantare una comunità grande come quella di Monero o un'ampia
 
 
 # Riferimenti
-- Blockchair. (2025). Zcash shielded transactions data. https://blockchair.com/zcash/charts/shielded-supply
-- Coin Metrics. (2025). Zcash network data metrics. https://coinmetrics.io/
-- Cointelegraph. (2024). Dash is no longer a privacy coin under evolving regulations. https://cointelegraph.com/news/dash-no-longer-privacy-coin
-- Electric Coin Company. (2025). Zcash 6.2.0 release notes. https://electriccoin.co/blog/
+- Blockchair. (2025). Zcash dati sulle transazioni schermate. https://blockchair.com/zcash/charts/shielded-supply
+- Coin Metrics. (2025). Zcash metriche sui dati della rete. https://coinmetrics.io/
+- Cointelegraph. (2024). Dash non è più una privacy coin alla luce dell'evoluzione delle normative. https://cointelegraph.com/news/dash-no-longer-privacy-coin
+- Electric Coin Company. (2025). Zcash note di rilascio della versione 6.2.0. https://electriccoin.co/blog/
 - Messari. (2025). Messari ZEC dashboard. https://messari.io/asset/zcash
-- Shawn; Lead moderator Zcash Community Forum. (2025). 
-- X Platform Sentiment Analysis. (2025, July). Internal dataset. 
-- Zcash Community Hub. (2025). Community updates and engagement statistics. https://z.cash
-- Zcash Foundation. (2025). Zashi 2.0 wallet release. https://zcashfoundation.org/blog/
-- ZecHub. (2025).  ZecHub dashboard chart.
+- Shawn; moderatore principale Zcash Community Forum. (2025). 
+- Analisi del sentiment sulla piattaforma X. (2025, luglio). Dataset interno. 
+- Zcash Community Hub. (2025). Aggiornamenti della community e statistiche sul coinvolgimento. https://z.cash
+- Zcash Foundation. (2025). Rilascio del portafoglio Zashi 2.0. https://zfnd.org/blog/
+- ZecHub. (2025).  Grafico della dashboard ZecHub.

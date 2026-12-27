@@ -34,7 +34,7 @@ Fikiria mtungi wa akiba ulio karibu na kaunta ya malipo. Kila block inapochimbwa
 
 ### Angalia block ya kwanza ya NU7
 
-Katika urefu wa Mainnet **3,543,405**, ruzuku iliyopangwa ilikuwa ZEC 0.52083333. Kichunguzi kinaonyesha ZEC 0.45953334 katika matokeo ya coinbase na ongezeko la ZEC 0.51903333 katika usambazaji uliotolewa. Unaweza kupata hesabu ya takwimu hizi zote tatu ukitumia ada za block na vyanzo vya ufadhili. ZEC moja ni zatoshi 100,000,000. [Muhtasari wa block](https://api.blockchair.com/zcash/dashboards/block/3543405)
+Katika urefu wa Mainnet **3,543,405**, ruzuku iliyopangwa ilikuwa ZEC 0.52083333. Kichunguzi kinaonyesha ZEC 0.45953334 katika matokeo ya coinbase na ongezeko la ZEC 0.51903333 katika usambazaji uliotolewa. Unaweza kupata hesabu ya takwimu hizi zote tatu ukitumia ada za block na vyanzo vya ufadhili. ZEC moja ni zatoshi 100,000,000. [Muhtasari wa block](https://api.blockchair.com/zcash/dashboards/block/3543405) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3543406&limit=2))
 
 | Kilichotokea katika block hii | Zatoshi |
 | --- | ---: |
@@ -45,9 +45,9 @@ Katika urefu wa Mainnet **3,543,405**, ruzuku iliyopangwa ilikuwa ZEC 0.52083333
 | Tokeo la pili la coinbase, mkondo wa ufadhili wa Zcash Community Grants | 4,166,666 |
 | Ruzuku iliyowekwa kwenye hifadhi ya fedha za maendeleo | 6,249,999 |
 
-Matokeo hayo mawili yana jumla ya **zatoshi 45,953,334**. Lockbox hujikusanyia kivyake katika hali ya makubaliano. Block ilitoa zatoshi mpya 52,083,333 na kuondoa zatoshi 180,000 za ada zilizokuwa tayari katika mzunguko. Kwa hiyo, usambazaji uliotolewa uliongezeka kwa **zatoshi 51,903,333**. [Coinbase matokeo](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) na [sheria za mtiririko wa ufadhili](https://zips.z.cash/zip-0214)
+Matokeo hayo mawili yana jumla ya **zatoshi 45,953,334**. Lockbox hujikusanyia kivyake katika hali ya makubaliano. Block ilitoa zatoshi mpya 52,083,333 na kuondoa zatoshi 180,000 za ada zilizokuwa tayari katika mzunguko. Kwa hiyo, usambazaji uliotolewa uliongezeka kwa **zatoshi 51,903,333**. [Coinbase matokeo](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) ([ZecBlock](https://api.zecblock.com/v1/transactions/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c)) na [sheria za mtiririko wa ufadhili](https://zips.z.cash/zip-0214)
 
-Ili kukagua matokeo, fungua block iliyofafanuliwa na utafute `chainSupply.valueDeltaZat`. Ingizo la `lockbox` katika `valuePools` linaonyesha ongezeko la lockbox katika `valueDeltaZat`. Kwa kulinganisha, block ya 3,620,000 ilikuwa na muamala wake wa coinbase pekee. Haikuwa na ada, na kiasi cha sarafu zilizotolewa kiliongezeka kwa zatoshi 52,083,333 kamili. [Block ya uanzishaji iliyofafanuliwa](https://api.blockchair.com/zcash/raw/block/3543405) na [block isiyo na ada iliyofafanuliwa](https://api.blockchair.com/zcash/raw/block/3620000)
+Ili kukagua matokeo, fungua block iliyofafanuliwa na utafute `chainSupply.valueDeltaZat`. Ingizo la `lockbox` katika `valuePools` linaonyesha ongezeko la lockbox katika `valueDeltaZat`. Kwa kulinganisha, block ya 3,620,000 ilikuwa na muamala wake wa coinbase pekee. Haikuwa na ada, na kiasi cha sarafu zilizotolewa kiliongezeka kwa zatoshi 52,083,333 kamili. [Block ya uanzishaji iliyofafanuliwa](https://api.blockchair.com/zcash/raw/block/3543405) na [block isiyo na ada iliyofafanuliwa](https://api.blockchair.com/zcash/raw/block/3620000) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3620001&limit=2))
 
 ## Jinsi kurejesha kunavyofanya kazi (ZIP 237)
 

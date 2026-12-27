@@ -18,11 +18,13 @@ ZecHub bounty ƒe kekeɖeɖe nye mɔ si me woaxe fe na dɔ sia ta: [ZEC Bounties
 
 - [Zebra ƒe Agbalẽ](https://zebra.zfnd.org)
 
+- [Zakura](https://github.com/zakura-core/zakura)
+
 - [Akash Network ƒe Nuxlɔ̃amewo](https://akash.network/docs/)
 
 - [Ale si nàɖo Zebrad ɖe Akash Network dzi](https://zechub.wiki/guides/akash-network-zebra#content)
 
-- [Zcash Fexexe ƒe Biabiawo Ƒe Gɔmesese (video)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
+- [Zcash Payment Biabiawo ƒe Gɔmeɖeɖe (video)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
 
 - [ZIP-321 ƒe Ɖoɖoɖo](https://zips.z.cash/zip-0321)
 

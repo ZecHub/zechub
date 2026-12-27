@@ -97,7 +97,7 @@ Wasu ƙa'idojin da suka shafi masu hakar ma'adinai:
 
 - **Afrilu 2016:** rubutun Kamfanin Zcash mai taken [Me ya sa Equihash?](https://zodl.com/why-equihash/) ya ce yana ganin ba za a iya samun ASICs masu araha ba “a nan gaba da ake iya hangowa”, kuma yana iya sake sauya tsarin proof of work idan ya gano matsala a Equihash.
 - **Nuwamba 2016:** nazarin [Openwall](https://www.openwall.com/articles/Zcash-Equihash-Analysis) ya lura cewa Equihash na buƙatar ƙwaƙwalwa sosai amma ba ya buƙatar ƙwaƙwalwar jere-jere, kuma ya yi hasashen cewa kayan aikin haƙar ma'adinai na musamman za su bayyana “idan/da zarar an ga isasshen dalilin tattalin arziki”.
-- **Mayu 2018:** Bitmain [ya sanar](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) da Antminer Z9 mini, ASIC na Equihash, wanda za a fara jigilarwa a watan Yuni. [Zcash Foundation](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/) ta ce za ta gudanar da bincike kan juriya ga ASIC kuma ta shirya ZIP idan ta ga hakan ya zama dole. Kamfanin Zcash [ya ce](https://zodl.com/zcash-company-statement-on-asics/) ba ta ɗaukar matsaya ta fasaha yayin da take jigilar Overwinter da Sapling, amma za ta yi la'akari da sabuntawa da ta bi tsarin ZIP.
+- **Mayu 2018:** Bitmain [ya sanar](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) da Antminer Z9 mini, ASIC na Equihash, wanda za a fara jigilarwa a watan Yuni. [Zcash Foundation](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/) ta ce za ta gudanar da bincike kan juriya ga ASIC kuma ta shirya ZIP idan ta ga hakan ya zama dole. Kamfanin Zcash [ya ce](https://zodl.com/zcash-company-statement-on-asics/) ba ta ɗaukar matsaya ta fasaha yayin da take jigilar Overwinter da Sapling, amma za ta yi la'akari da sabuntawa da ta bi tsarin ZIP.
 - **Yuni 2018:** a Zcon0 da ke Montreal, kwamitin tsarin tafiyar da mulki na al'umma da Zcash Foundation ya gudanar ya kada kuri'a 45 da 19 kan kada fifita juriya ga ASIC, sannan 38 da 26 kan a yi bincike kan zaɓuɓɓuka na dogon lokaci ([CoinDesk](https://www.coindesk.com/tech/2018/06/28/zcash-votes-against-asic-resistance-in-boon-for-big-miners/)).
 - **Sakamakon:** babu sauyi. Bayanin ƙa'idojin na yanzu har yanzu ya kayyade n = 200 da k = 9. Sauran kuɗaɗen da suka sake amfani da ma'aunin Zcash sun yi nasu zaɓin: Bitcoin Gold, alal misali, [ta sanar a watan Yuni 2018](https://www.bitcoingold.org/equihash-btg-our-new-pow-algorithm/) cewa za ta koma Equihash mai n = 144 da k = 5.
 
@@ -177,7 +177,7 @@ Amsoshi: (1) Matsayi 512 mai bit 21 kowanne, kuma 512 × 21 bit = byte 1,344; (2
 
 [Sabon Crypto ASIC na Bitmain Zai Iya Haƙar Zcash (CoinDesk, Mayu 2018)](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)
 
-[Matsayin Zcash Foundation a Muhawarar Juriya ga ASIC ta Zcash (Mayu 2018, adana a rumbun tarihi)](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)
+[Matsayin Zcash Foundation a Muhawarar Juriya ga ASIC ta Zcash (Mayu 2018, adana a rumbun tarihi)](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)
 
 [Sanarwar Kamfanin Zcash kan ASICs (Mayu 2018)](https://zodl.com/zcash-company-statement-on-asics/)
 

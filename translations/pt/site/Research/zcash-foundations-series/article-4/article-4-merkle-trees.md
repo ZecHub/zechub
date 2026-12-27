@@ -6,10 +6,10 @@
 ### Resumindo milhões de compromissos em uma minúscula impressão digital
 
 > **Série:** *Zcash a partir dos primeiros princípios* . **Artigo 4 . Árvores Merkle**
-> **Público:** iniciantes. Partimos do [Artigo 3 (hashing e compromissos)](article-3-hashing-commitments.md). Se você sabe o que são uma impressão digital e um compromisso, está pronto.
+> **Público:** iniciantes. Partimos do [Artigo 3 (hashing e compromissos)](../article-3/article-3-hashing-commitments). Se você sabe o que são uma impressão digital e um compromisso, está pronto.
 > **O que você vai levar daqui:** uma visão intuitiva e correta das árvores Merkle, de como provar que um item faz parte delas sem revelar qual item é e de como exatamente isso se torna a árvore de compromissos de notes do Zcash.
 
-O [Artigo 0](article-0-shielded-transaction.md) descreveu um "quadro público" que guarda todas as notes já criadas e que só cresce. A esta altura você já imagina o que fica pregado nele: **compromissos** (Artigo 3), os envelopes lacrados. Mas um quadro real guardaria *centenas de milhões* deles. Como a rede armazena tudo isso, verifica tudo isso e permite que você prove que o seu envelope está no quadro sem apontar para ele? A resposta é uma das estruturas mais elegantes da ciência da computação: a **árvore Merkle.**
+[Artigo 0](../article-0/article-0-shielded-transaction) descreveu um "quadro público" que guarda todas as notes já criadas e que só cresce. A esta altura você já imagina o que fica pregado nele: **compromissos** (Artigo 3), os envelopes lacrados. Mas um quadro real guardaria *centenas de milhões* deles. Como a rede armazena tudo isso, verifica tudo isso e permite que você prove que o seu envelope está no quadro sem apontar para ele? A resposta é uma das estruturas mais elegantes da ciência da computação: a **árvore Merkle.**
 
 ---
 

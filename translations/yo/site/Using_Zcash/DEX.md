@@ -123,9 +123,18 @@ ___
 ___
 
 
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- Ojú-òpó wẹ́ẹ̀bù: https://swap.shieldz.cash/swap/btc-to-zec
+- Àpèjúwe: Àwọn swap cross-chain tí kò nílò Olùtọ́jú, wọlé sí ZEC àti jáde láti ibẹ̀. Gbogbo àyọkà ń díje pẹ̀lú NEAR Intents àti Maya Protocol, ó sì ń fi gbogbo ọ̀nà hàn kí o tó fi ránṣẹ́. Kò sí àkọọ́lẹ̀; Owó Nẹ́tíwọ́ọ̀kì 0.15% hàn lórí àyọkà. A ń fi ZEC ránṣẹ́ sí Àdírẹ́sì Gbangba (t1, t3 tàbí tex1), nítorí náà, dáàbò bò ó nínú Àpò Owó tìrẹ lẹ́yìn náà.
+
+___
+
 ### Unpair
 
-<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - Ojú-òpó wẹ́ẹ̀bù: https://unpair.xyz
 - Àpèjúwe: Ṣe swap dúkìá èyíkéyìí fún òmíràn nípasẹ̀ Púùlù Tí a dáàbò bò (shielded pool) ti Zcash. Yan ẹni tó máa di ZEC mú láàárín àwọn hops méjì: Àpò Owó (wallet) ìgbà-kan ṣoṣo nínú ẹ̀rọ aṣàwárí rẹ, ẹ̀rọ olupin ti Unpair, tàbí Àpò Owó Zcash tìrẹ. Kò sí àkọọ́lẹ̀. Orísun rẹ̀ ṣí sílẹ̀.

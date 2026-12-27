@@ -91,9 +91,10 @@
 
 تتغير الشروط، لذا اقرأ النسخ الحالية قبل إجراء مبادلة كبيرة.
 
-- **ابدأ بالتطبيق الذي تستخدمه.** فهو نقطة اتصالك الرئيسية. تقول شروط API الخاصة بـ 1Click إن Intents Technology ليست لها علاقة مباشرة مع مستخدمي التطبيقات المبنية عليها.
+- **ابدأ بالتطبيق الذي تستخدمه.** فهو نقطة اتصالك الرئيسية. تقول شروط API الخاصة بـ 1Click إن Intents Technology ليست لها علاقة مباشرة بمستخدمي التطبيقات المبنية عليها.
 - **NEAR Intents:** الشروط وسياسة الخصوصية على near.com/terms وnear.com/privacy، إضافة إلى [شروط API الخاصة بـ 1Click](https://docs.near-intents.org/security-compliance/terms-of-service) و[المخاطر والامتثال](https://docs.near-intents.org/security-compliance/risk-and-compliance).
 - **التتبع والدعم:** ابحث عن مبادلة على [مستكشف NEAR Intents](https://explorer.near-intents.org) أو اسأل في [NEAR Intents Telegram](https://t.me/near_intents).
+- **مبادلات THORChain وإيداعات جسر Omni:** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) يقبل معرّف معاملة Zcash أو عنوانًا، ويعرض ما حدث لها. وهو مجاني، ولا يتطلب مفاتيح، ومخصص للقراءة فقط.
 - **الاسترداد:** قد تُعاد المبادلة الفاشلة إلى عنوان الاسترداد الذي قدمته، لكن شروط near.com تقول إن الاسترداد غير مضمون. كما تقول شروط 1Click إن طلبات الاسترداد الناتجة عن أخطاء المستخدم التي تقل عن USD 300 لا يُنظر فيها.
 
 والآن، لنستكشف بعض منصات التداول غير الوصائية المتاحة التي تسهّل تداول Zcash. سيوفر لك استخدام هذه المنصات وسيلة مريحة للحصول على المزيد من عملات Zcash.
@@ -115,13 +116,13 @@
 
 ## صفحات ذات صلة
 
-- [DEX](/using-zcash/dex): منصات التداول غير الوصائية التي تدعم ZEC.
-- [المبادلات المركزية](/using-zcash/centralized-swaps): خدمات المبادلة الفورية التي تعمل دون حساب على منصة تداول.
-- [منصات التداول الوصائية](/using-zcash/custodial-exchanges): منصات التداول التي تحتفظ بأموالك في حساب.
-- [المجمّعات المحمية](/using-zcash/shielded-pools): حيث تصبح ZEC الخاصة بك خاصة بعد المبادلة.
-- [العناوين الموحدة](/using-zcash/unified-addresses): عنوان `u1` الذي تمنحك إياه معظم المحافظ لاستلام ZEC.
+- [DEX](/using-zcash/dex): منصات تداول غير وصائية تدعم ZEC.
+- [المبادلات المركزية](/using-zcash/centralized-swaps): خدمات مبادلة فورية تعمل دون حساب على منصة تداول.
+- [منصات التداول الوصائية](/using-zcash/custodial-exchanges): منصات تداول تحتفظ بأموالك في حساب.
+- [المجمّعات المحمية](/using-zcash/shielded-pools): حيث تصبح ZEC خاصة بعد المبادلة.
+- [العناوين الموحدة](/using-zcash/unified-addresses): عنوان `u1` تمنحك إياه معظم المحافظ لاستلام ZEC.
 - [Solana ZEC إلى المحمي](/using-zcash/solana-zec-to-shielded): نقل ZEC من Solana إلى عنوان محمي.
-- [استخدام ZEC بخصوصية](/guides/using-zec-privately): ما يجب فعله بـ ZEC الخاصة بك بمجرد وصولها.
-- [من يمكنه رؤية دفعتك بـ Zcash](/start-here/who-can-see-your-zcash-payment): ما يبقى مرئيًا على كل جانب من جوانب الدفع.
+- [استخدام ZEC بخصوصية](/guides/using-zec-privately): ما يجب فعله بـ ZEC بمجرد وصولها.
+- [من يمكنه رؤية Zcash Payment](/start-here/who-can-see-your-zcash-payment): ما يبقى مرئيًا على كل جانب من جوانب الدفع.
 
 **آخر تحديث:** أكتوبر 2026

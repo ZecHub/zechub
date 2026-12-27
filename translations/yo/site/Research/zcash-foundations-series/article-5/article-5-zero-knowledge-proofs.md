@@ -9,7 +9,7 @@
 > A fa lori gbogbo ti tẹlẹ article (opin aaye, curves, adehun, Merkle igi), sugbon kọọkan ero ti wa ni ranti bi a ti nilo o.
 > **What you'll leave with:** an intuitive, correct understanding of what a zero-knowledge proof is, the three guarantees it makes, how arbitrary statements get proven, and what powers Zcash's Sapling and Orchard.
 
-Àpilẹ̀kọ yìí gan-an ni gbogbo àpilẹ̀kọ tá a ti ń sọ̀rọ̀ nípa rẹ̀ ti ń wá.](article-0-shielded-transaction.md) onward we kept saying a payment is validated "behind a curtain," proven correct while revealing nothing. A zero-knowledge proof is that curtain. It's the piece that finally resolves the paradox we opened with: *how can the public verify a transaction it isn't allowed to see?*
+Àpilẹ̀kọ yìí gan-an ni gbogbo àpilẹ̀kọ tá a ti ń sọ̀rọ̀ nípa rẹ̀ ti ń wá. Láti [Àpilẹ̀kọ 0](../article-0/article-0-shielded-transaction) lọ ni a ti ń sọ pé a fọwọ́ sí Ìsanwó kan “lẹ́yìn aṣọ ìbòjú,” tí a sì fi proof rẹ̀ hàn pé ó tọ́ láì ṣí ohunkóhun payá. proof zero-knowledge ni aṣọ ìbòjú náà. Ó jẹ́ ohun tó ṣàlàyé ìtakora tí a bẹ̀rẹ̀ pẹ̀lú rẹ̀ níkẹyìn: *Báwo ni gbogbo ènìyàn ṣe lè ṣàyẹ̀wò Ìṣípò Owó tí a kò gbà wọ́n láàyè láti rí?*
 
 ---
 
@@ -17,8 +17,8 @@
 
 Rántí àríyànjiyàn tó wà nínú Zcash:
 
-- Àkọsílẹ̀ ìsopọ̀ jẹ́ èyí tí a lè gbẹ́kẹ̀lé nítorí pé ó jẹ́ **tí gbogbo ènìyàn lè ṣàyẹ̀wò**.
-- Àwọn ìsanwó Zcash jẹ́ ìpamọ́ pátápátá: iye owó, ẹni tí ó rán an, ẹni tó gbà á, gbogbo wọn ni a fi pamọ́.
+- Blockchain jẹ́ èyí tí a lè gbẹ́kẹ̀lé nítorí pé ó jẹ́ **tí gbogbo ènìyàn lè ṣàyẹ̀wò**.
+- Zcash payments jẹ́ **àṣírí pátápátá**: iye owó, ẹni tó rán an, ẹni tó gbà á, gbogbo wọn ni a fi pamọ́.
 
 àwọn méjèèjì jọ pé wọ́n ń ṣàìdáa síra wọn. ìwádìí fi hàn pé *ó pọn dandan * láti máa wá. ìpamọ́ra * kò gba * wíwá láyè. bí o kò bá lè mú wọn bára wọn mu, o kò lè ní owó àdáni tí ẹnikẹ́ni lè fọkàn tán.
 

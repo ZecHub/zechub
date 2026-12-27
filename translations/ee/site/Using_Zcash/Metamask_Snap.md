@@ -1,110 +1,165 @@
-# MetaMask Zcash Snap Ɖoɖoɖa ƒe kpeɖeŋu
+<a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Metamask_Snap.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+</a>
 
-Zã gaɖoɖo ɣaɣla ZEC tso MetaMask me. Zcash Snap si ChainSafe wɔe, Hacken wɔe le audit me eye wòle official MetaMask Snaps Directory me la, tsɔa Zcash akɔnta ɣaɣla kpe ɖe wò gakotoku si nèle xoxo la ŋu. Mèhiã software Zcash bubu aɖeke o.
+# MetaMask Zcash Snap Ɖoɖoɖo ƒe Nyatakakawo
 
-<div>
-<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="How to use ZEC on Metamask"></iframe>
+> Ɖeɖe eye nàɖo ɣaɣla ZEC le MetaMask browser extension la me, zã ŋuŋlɔɣaChainSafe ƒe Zcash Snap kple WebZjs web gakotoku la.
+
+## TL;DR
+
+* ChainSafe Zcash Snap la kpe ɣaɣla ZEC kple MetaMask le desktop dzi (Chrome, Edge, Firefox). Wò mele be nàhe Zcash software bubu vɛ o.
+* Wò Zcash ƒe gaɖoɖowo tso wò MetaMask ƒe gadzraɖoɖi nya me. Nya ɖeka ma si wò xɔ la le ETH kple wò ZEC siaa dzɔdzɔe.
+* Èle ZEC ŋu ɖoɖo to WebZjs gakotoku la dzi le webzjs.red.dev, menye le MetaMask ƒe ŋutɔ ƒe nuwo ƒe dzesiwo ƒe ŋkɔwo dome o.
+* Wò akɔnta la xɔ gaɖoƒe ƒe dzesi ɖeka si wò nuɖoɖolae nàte ŋu xɔ nu le gaƒuƒoƒo si me ɣaɣla geɖe le si wò dɔe dzi.
+* Nàtsɔ ETH atrɔ ɖɔli ɖɔli (le kpɔɖeŋu me, ETH atrɔ ɖe ZEC) alo nàɖe ZEC tso gatrɔƒe ɖo wò gaɖoƒe si ɣaɣla la dzi.
+* Ɖoɖoɖo: Gaɖo MetaMask kple Snap eye emegbe nàtsɔ wò gadzraɖoɖi nya si wò zã xoxo la ade eme.
+
+## Nyatakakawo ƒe Gɔmeɖeɖe
+
+MetaMask Snap nye nu sue si wò ɖoa ɖe eme eye wò ɖoa eƒe dɔwo ɖe afɔdzi, si fiaa MetaMask gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu yeye. Zcash Snap, si ChainSafe wɔe eye Hacken da asi ɖe edzi, na MetaMask ate ŋu atsɔ wò gadzraɖoɖi nya si wò zã xoxo la tsoa Zcash ƒe gaɖoɖowo eye wò awɔ ŋutɔ kɔkɔeZcash gaɖoɖowo.
+
+MetaMask ŋutɔ mefiaa ZEC ƒe gaɖoɖo ƒe agbale o. Ke boŋ, WebZjs web gakotoku la kplɔa eƒe ɖoɖoɖo kple Snap, wò dzraa eɖokui ɖe Zcash ƒe ɖoɖonu ŋu to lightwalletd server dzi, eye wò fiaa wò gaɖoƒe ƒe dzesiwo kple wò gaɖoɖo ƒe agbale. Wò browser la wɔa ɣaɣla ɖaseɖigbalɛwo to WebAssembly dzi, esia ta ŋkɔe ɖoɖoɖo ate ŋu axɔ ɣeyiɣi sue.
+
+Afɔɖeɖewo le ete fiaa ale si nàɖo Snap, nàkplɔ WebZjs, nàtsɔ ga ade gakotoku la me, nàɖo ga ɖa eye nàxɔe, eye nàkpɔ wò gaɖoƒe ƒe dzesi siwo wɔ wò gaɖoƒe ƒe dzesi ɖeka la.
+
+## Nyatakakawo Katã
+
+Ne èdi afɔɖeɖe katã kple nufiafia le ŋutilã me la, kpɔ video sia [**YouTube nyatakakawo**](https://www.youtube.com/watch?v=UJh9Ilkohdw): 
+
+<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
+  <iframe
+    className="w-full h-full"
+    src="https://www.youtube.com/embed/UJh9Ilkohdw"
+    title="Ale si nàzã ZEC le MetaMask"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowFullScreen
+    loading="lazy"
+  />
 </div>
+     
 
-## Le ŋgɔ na wò dzɔgɔme
+MetaMask xɔna **ɣaɣla Zcash (ZEC)** to **ChainSafe-wɔla Zcash Snap** dzi fifia, eye wò na wò ate ŋu aɖo ga, axɔ ga, eye aɖo ɣaɣla ZEC ŋu le wò browser gakotoku la me. **Hacken da asi ɖe edzi** eye wò ɖo eŋkɔ ɖe **MetaMask Snaps Directory si wò ŋutɔna**, edia **Zcash software si wò awɔe ɖe eŋu o** - MetaMask kple Snap ko.
 
-- **MetaMask le desktop dzi.** Extension la na Chrome, Edge alo Firefox, kple [latest version](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en) si na Snaps zã.
-- **Gadzraɖoɖi nya si wòɖo ɖe teƒe.** Snap la tsɔa wò MetaMask akɔnta me ƒe nuwo wɔa wò Zcash kɛ na wò.
-- **Kadodo si me kuxi mele o.** Gakotoku la dze be wòatsɔ ɖoɖo ɖe Zcash network la dzi.
-- **Ga.** ETH si nàtrɔ ɖe ZEC me, alo ZEC si nèɖe tso gatrɔƒe aɖe me.
+---
 
-> **Dzɔ ɖe gadzraɖoɖi nya wò ŋu.** Eŋu wò ETH kple wò ZEC.
+## **Nu Siwo Hiã**
 
-## 1. Ɖo Zcash Snap
+> [**MetaMask Extension**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/) (desktop ko) - Chrome, Edge alo Firefox.
+> MetaMask akɔnta - Wò gadzraɖoɖi nya la le dedie; Snap tsoa Zcash ƒe gaɖoɖowo me.
+> Internet si le ŋu - Ele be wò dzraa eɖokui ɖe Zcash ƒe ɖoɖonu ŋu.
+> Ga - ETH si nàtrɔ ɖe ZEC alo ZEC si nàhe tso gatrɔƒe.
 
-1. Ɣe [MetaMask Snaps Directory](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/).
-2. Di **Zcash Shielded Wallet** (si wole ɖe eme abe **WebZjs Zcash Snap** ene hã) si ChainSafe publish.
-3. Zi **Add to MetaMask** dzi.
-4. Bu permissions la me eye da asi ɖe edzi: **Manage Zcash accounts** kple **Store data on your device**.
+> **Tip:** De wò MetaMask ƒe gadzraɖoɖi nya la ɖe dedie - ekpɔa ETH kple ZEC siaa ta.
 
-![Installing the Zcash Snap from the MetaMask Snaps Directory](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
+---
 
-## 2. Tsɔ network la kpe ɖe eŋu (wòate ŋu awɔe)
+## **1. Ɖo Zcash Snap**
 
-Network la tsɔtsɔ kpe ɖe eŋu mehiã o. Ekpe ɖe MetaMask network ƒe nyatakaka kple explorer ƒe kadodowo ŋu. Le MetaMask, tia **Add network** eye ŋlɔ nuŋlɔɖi si le ete la ɖe eme.
+1. Yi [**MetaMask Snaps Directory**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/).
+2. Di [**"Zcash WebZjs Gakotoku"**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/) alo [**"WebZjs Zcash Snap"**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/).
+3. Zi **Ɖo/Ɖo ɖe MetaMask**.
+4. Ɖe mɔɖeɖe siwo le abe:
+   ```
+      Manage Zcash accounts 
+      Store data on your device
+   ```
 
-**BNB Smart Chain**
+![Zcash-snap-install](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
 
-| Nuŋlɔɖi | Nɔnɔme |
-| --- | --- |
-| Ŋkɔ | BNB Smart Chain |
-| RPC URL | `https://bsc-dataseed.binance.org` |
-| Chain ID | 56 |
-| Dzesi | BNB |
-| Block explorer | `https://bscscan.com` |
 
-![Adding a custom network in MetaMask](/content-images/S1hq7f2Oel-e1ca8b9044.webp)
+---
 
-**Zcash Mainnet**
+## **2. Mehiã be nàtsɔ ɖoɖonu yeye akpe o**
 
-| Nuŋlɔɖi | Nɔnɔme |
-| --- | --- |
-| Ŋkɔ | Zcash Mainnet |
-| RPC URL | `https://zjs.zec.rocks` |
-| Dzesi | ZEC |
+Mehiã be nàtsɔ Zcash ɖoɖonu akpe ɖe MetaMask me o. MetaMask ƒe **Add Network** form la xɔa Ethereum ƒe (EVM) RPC endpoints ko eye wò kpɔa chain ID le wo sia wo me. Zcash mele esiawo evea sia o, eya ta wò ɖeŋua Zcash server la to nyagbe "Could not fetch chain ID. Is your RPC URL correct?". Snap kple WebZjs gakotoku la kplɔa wo ɖe Zcash ŋu woawo ŋutɔ.
 
-`https://zjs.zec.rocks` nye (gRPC-web) lightwalletd server si wòate ŋu awɔ dɔ kple WebZjs, eye zec.rocks (@emersonian) wònɔ dɔ wɔm. Ne testnet la, zã `https://zjs.zec.rocks/testnet`. Ne wò ŋutɔ wɔa dɔ na WebZjs web gakotoku la le wɛb dzi la, ɖo nyatakaka sia abe `LIGHTWALLETD_PROXY` ene.
+WebZjs gakotoku la zɔa yi Zcash to `https://zjs.zec.rocks/mainnet` dzi, esia nye WebZjs-si-wɔa-dɔ-kplii (gRPC-web) lightwalletd server si [zec.rocks](https://zec.rocks) (@emersonian) ɖoa dɔ. Ne èle testnet zãm la, zã `https://zjs.zec.rocks/testnet`. Ne èle WebZjs web gakotoku la ɖom wò ŋutɔ la, esiae nàɖo le eƒe ŋkɔ `LIGHTWALLETD_PROXY` te.
 
-## 3. Kadodo ɖe WebZjs gakotoku la ŋu
+---
 
-1. Yi ɖe [webzjs.chainsafe.dev](https://webzjs.chainsafe.dev).
-2. Zi **Connect MetaMask Snap** dzi.
+## **3. Kplɔ va WebZjs Gakotoku la ŋu**
 
-![WebZjs wallet connection screen](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
+1. Ɖo [webzjs.red.dev](https://webzjs.red.dev), gakotoku ƒe website si wò ɖo eŋkɔ na Snap le MetaMask Snaps Directory. Webzjs.chainsafe.dev si wò zãna tsã la biaa Snap bubu si MetaMask meɖea mɔ na be wò aɖoe o ("The snap is not on the allowlist").
+2. Zi **Kplɔ MetaMask Snap**.
 
-3. Da asi ɖe kadodo la dzi le MetaMask.
-4. Bu wò akɔnta ƒe nyatakaka ƒuƒoƒe la me, si fia wò Unified Address kple wò Transparent gaɖoƒe ƒe dzesi.
-5. Lala va se ɖe esi sync nuwuwu, hafi nàzã gakotoku la.
+![Zcash-web-wallet](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
 
-![Account summary with Unified and Transparent addresses](/content-images/r17c_Mhdel-f4963826d5.webp)
+3. Ɖe mɔ na kplɔɖoɖo la.
+4. Kpɔ wò Zcash akɔnta ƒe nyatakakawo, siwo me:
+   - Gaɖoƒe ƒe dzesi siwo wò ɖo ɖeka kple nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi
 
-## 4. Ɖo ga ɖe wò gakotoku me
+![Account-summary-unif....](/content-images/r17c_Mhdel-f4963826d5.webp)
 
-- **Trɔ ETH ɖe ZEC me.** Zã dɔwɔƒe abe LeoDex ene eye ɖo ZEC ɖe wò gaɖoƒe ɣaɣla la.
-- **Ɖe ga tso gatrɔƒe aɖe me.** Ɖo ZEC si nèxɔ la ɖe wò WebZjs gaɖoƒe ɣaɣla la.
 
-![Swapping ETH for ZEC with LeoDex](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
+5. Lala va se ɖe esime dzraɖoɖo la nu.
 
-> **Lé ɣaɣla me.** Zã wò gaɖoƒe ɣaɣla la be ɣaɣla bliboa nava.
+---
 
-## 5. Ɖo kple xɔ ZEC
+## **4. Ɖo Ga ɖe Wò Gakotoku Me**
 
-1. Le WebZjs, ʋu **Transfer Balance**.
-2. Ŋlɔ **xɔla ƒe gaɖoƒe ɣaɣla** kple **ga si nàɖo**.
+> **Ɖɔli ɖɔli ETH -> ZEC** - Zã dɔwɔƒe abe **LeoDex** ene, eye nàɖo ga ɖe wò gaɖoƒe si ɣaɣla la dzi.
+> **Gatrɔƒe ƒe Gaɖiɖi** - Ɖe ZEC si wò xɔ la ɖa ɖo wò WebZjs gaɖoƒe si ɣaɣla la dzi.
 
-![Transfer Balance screen in WebZjs](/content-images/rkvcFfhdex-bd55d079eb.webp)
+![LeoDex-SWAP](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
 
-3. Da asi ɖe gaɖoɖo la dzi, eye wò xle nuŋlɔɖi la le MetaMask.
 
-Ne woɖo gaɖoɖo la ɖe dzi vɔ la, ga si woxɔ la adze le WebZjs.
+> => Zã ɣaɣla (z) gaɖoƒe ƒe dzesiwo hena **ɣaɣlaɖe blibo**.
 
-## 6. Ɖo kpe ɖe eŋu eye kpɔ kuxiwo ɖa
+---
 
-MetaMask meɖea ZEC fũu o, eya ta kpɔ **WebZjs** be yeakpɔ wò ga si le akɔnta me la. Ne nu aɖe mewɔ dɔ o la:
+## **5. Ɖo Ga / Xɔ ZEC**
 
-- Kpɔ be èɖo official ChainSafe Snap.
-- Kpɔ be wò network ƒe nɔnɔmewo nyo.
-- Kpɔ be gaɖoƒe ƒe nɔnɔme nyo.
-- Ne ehiã la, kadodo gaɖo kple **Connect Snap**.
+1. Le **WebZjs** me la, yi **Transfer Balance**.
+2. Ŋlɔ nu siawo:
+```
+   - Shielded recipient address  
+   - Amount
+```
+   ![Transfer-Balance](/content-images/rkvcFfhdex-bd55d079eb.webp)
 
-> **Dzɔ ɖe dedienɔnɔ ŋu.** Ɖo ChainSafe Snap si wòwɔ audit ko, eye bu permissions la me hafi nàda asi ɖe edzi.
+4. Ɖe gaɖoɖo la dzi le MetaMask (da asi ɖe gaɖoɖo la dzi).
+5. Ne ɖoɖo la wò va yi la, wò akpɔ ga si wò xɔ la le WebZjs.
 
-## 7. Kpɔ wò gaɖoƒe ƒe akpaɖewo
+---
 
-1. Ɣe **Receive** ƒe akpa la. Wofia wò Unified Address le go me.
-2. Tia eŋu eye ɖo eŋu ɖe [ZecBlock](https://zecblock.com) ƒe search bar me.
-3. Explorer la fia Unified Address la ƒe akpa ɖesiaɖe: **Orchard**, **Sapling** kple **Transparent** gaɖoƒewo.
+## **6. Ɖo Kpɔ / Ɖo Fɔɖeɖe**
 
-![Unified Address components in the block explorer](/content-images/SyPR2f2_gg-3907c5bf58.webp)
+> Kpɔ **WebZjs** hena gaɖoɖo ƒe agbale yeyewo **(MetaMask meŋlɔ ZEC ɖe eŋu o)**.
+> Ne kuxiwo dze:
+  ```
+  - Confirm you have the official Snap (Zcash WebZjs Wallet, from the MetaMask Snaps Directory).  
+  - Check correct network settings.  
+  - Ensure correct address format.  
+  - Reconnect via **Connect Snap** if needed.
+  ``` 
 
-## Nyatakaka si nyo be nànya
+> **Kpɔɖeŋu Si Kuɖo:** Ɖo **Zcash WebZjs Gakotoku Snap si wò da asi ɖe edzi la** ko tso MetaMask Snaps Directory; kpɔ mɔɖeɖeawo gbã hafi nàɖe mɔ.
 
-- ɖaseɖigbalɛ ɣaɣla la ate ŋu axɔ ɣeyiɣi vie. WebAssembly wɔa dɔ sia le wò browser me.
-- Gadzraɖoɖi gbɔgbɔe: ɖo MetaMask kple Snap, eye tsɔ gadzraɖoɖi nya si nèle xoxo la ɖe eme.
-- Snap la dea ɣaɣla ZEC dzi le gɔmedzedze me. Transparent gaɖoƒewo menye eƒe taɖodzinu o.
-- Zã [zecblock.com](https://zecblock.com) be nàɖo kpe ɖe gaɖoɖowo ŋu.
+---
+
+## **7. Kpɔ Gaɖoƒe Ƒe Dzesiwo**
+
+1. Yi **Receive** ƒe akpa la - Wò Unified Address afiaa le afɔ mamlɛ.
+2. Ɖe Unified Address la copy eye nàyi [Zcash Block Explorer](https://mainnet.zcashexplorer.app/).
+3. Ɗo wò Unified Address la ɖe nuŋlɔƒe la me.
+4. Àkpɔ fifia Unified Address ƒe akpa sia akpa, siwo me:
+``` 
+   Orchard Address  
+   Sapling Address  
+   Transparent Address
+``` 
+
+![Address-components](/content-images/SyPR2f2_gg-3907c5bf58.webp)
+
+
+
+---
+
+## **Nyatakakawo Bubu**
+
+> Zã [**MetaMask ƒe version yeye wu**](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en) - public release la xɔa Snaps.
+> ɣaɣla ɖaseɖigbalɛwo ate ŋu axɔ ɣeyiɣi, WebAssembly wɔa dɔawo le browser la me.
+> Ɖoɖoɖo la bɔbɔ, gaɖo MetaMask kple Snap, eye nàtsɔ wò seed si wò zã xoxo la ade eme.
+> Snap ƒe afɔɖeɖe nye **ɣaɣla ZEC**, nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo menye eƒe taɖodzinu o.
+> Zã [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app) hena gaɖoɖo ƒe ɖeɖe dzi.

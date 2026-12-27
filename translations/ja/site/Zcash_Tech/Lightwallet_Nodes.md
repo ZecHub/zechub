@@ -122,6 +122,8 @@ ztreamerはオープンソースで、独立して運用できます（組み込
 | zaino.unsafe.zec.rocks:443 | Zainoのインスタンスです。ホスト名を確認し、実験的なものとして扱ってください |
 | testnet.zec.rocks:443 | テストネットです。zaino.testnet.unsafe.zec.rocksにもZainoテストネットのインスタンスが掲載されています |
 | rpc.fastz.cash | Zcash Labsが運営する公開ztreamerネットワークです。地域別エンドポイントと稼働状況はstatus.fastz.cashで確認してください。 |
+| zero.zec.rocks:443 | [zero-indexer](https://github.com/ShieldedLabs/zero-indexer)が稼働しています。通常どおり同期してください。Orchardトランザクションは公開される共有ハブに送られます。[ZecBlock](https://zecblock.com/network/attestations)で証明状況を確認できます。 |
+| shield.fastz.cash:443 | Zcash Labsのzero-indexerサーバーで、zero.zec.rocksと同じ設計です。 |
 
 この一覧だけを信頼せず、ダッシュボードを確認してください。運営者は入れ替わるため、このようなページの情報は古くなります。
 

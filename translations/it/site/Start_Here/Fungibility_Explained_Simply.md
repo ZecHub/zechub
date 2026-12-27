@@ -81,7 +81,7 @@ ZEC acquistato su un exchange spesso arriva a un indirizzo trasparente. Schermal
 
 ## Risorse
 
-- [Miller contro Race (1758) 1 Burr 452, sintesi del caso](https://swarb.co.uk/miller-v-race-1758/)
+- [Miller contro Race (1758) 1 Burr 452, sentenza](https://vlex.co.uk/vid/miller-v-race-803121617)
 - [CoinDesk: Qualcuno sta trollando le celebrità inviando ETH da Tornado Cash (agosto 2022)](https://www.coindesk.com/policy/2022/08/09/someone-is-trolling-celebs-by-sending-eth-from-tornado-cash/)
 - [The Block: Aave afferma che censurare gli indirizzi dei portafogli on-chain richiederebbe il consenso della DAO (agosto 2022)](https://www.theblock.co/post/163586/aave-says-on-chain-wallet-address-censorship-will-require-dao-consensus)
 - [Tesoro degli Stati Uniti: rimozione di Tornado Cash dalle sanzioni (marzo 2025)](https://content.govdelivery.com/accounts/USTREAS/bulletins/3d80cdc)

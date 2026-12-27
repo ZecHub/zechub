@@ -2,161 +2,168 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# NU8, Ɖe Ŋutinya Bɔbɔe
+# NU8, Wɔɖe Eme Bɔbɔe
 
-*Zcash ƒe aƒe la ƒe agba yeye*
+*Ʋɔtru yeye na Zcash ƒe aƒe*
 
-> **Le December 16, 2026 ene:** NU8 woɖo eƒe dɔwɔwɔ ɖe gaɖoɖowo ƒuƒoƒe 3,685,000 dzi. [ZIP 280](https://zips.z.cash/zip-0280) le Draft ƒe nɔnɔme me.
+> **Ale si nɔnɔme le tso December 19, 2026:** NU8 Dze dɔ wɔwɔ gɔme le Mainnet dzi le gaɖoɖowo ƒuƒoƒe (block) **3,685,000** me le December 17, 2026, 03:33 UTC (le December 16 ƒe fiẽ le US ƒe ɣeyiɣi nutomewo me). [ZIP 280](https://zips.z.cash/zip-0280) Ɖo gaɖoɖowo ƒuƒoƒe sia ƒe xexlẽdzesi ɖo teƒe le December 13, 2026; Egale le nuŋlɔ gɔmedzedze ƒe nɔnɔme me. NU8 Dze dɔ wɔwɔ gɔme le Testnet dzi le gaɖoɖowo ƒuƒoƒe 4,726,000 me.
 
-## TL;DR
+## Egɔme Le Nyateƒe Me
 
-- NU8 nye Zcash [mɔ̃ ƒe sewo trɔtrɔ](/start-here/network-upgrades) si gbɔna. Eƒe dɔe nye be wòatsɔ Zcash adi ɖoɖo na quantum computerwo.
-- Nuwo ƒe ʋuʋuɖi ZEC xɔa gaɖoƒe ƒe dzesi yeye aɖe. Ga si woɖo afi ma la, woate ŋu asa eŋu ko kple **Bonsai**, asidede agbalẽ te si woɖo ɖe hash functions ŋu.
-- **Sapling** gaƒuƒoƒo la zu siwo do go ko. Wòate ŋu asa nu eye nàɖo Sapling ƒe ga, eye ga yeye mate ŋu age ɖe eme o.
-- Gaɖoɖowo xɔa format yeye, **v7**. Format xoxowo akpɔ dɔ.
-- Gaɖoɖowo ƒuƒoƒewo anɔ second 25 me. Womeɖo Mainnet ƒe dɔwɔwɔ ƒe ŋkekeɖoɖo ŋu haɖe o.
+- NU8 Nye Zcash ƒe [mɔ̃ ƒe sewo trɔtrɔ (network upgrade)](/start-here/network-upgrades) si nye esi yeye wu. Edɔe nye be wòawɔ Zcash ɖo ɖe quantum computerwo ŋu.
+- ZEC Si nye nuwo ƒe ʋuʋuɖi (transparent) la xɔ gaɖoƒe ƒe dzesi (address) ƒe ƒome yeye aɖe. Ga siwo woɖo ɖe afi ma la, **Bonsai** ko wowɔ azã ade wo go; Esia nye asidede agbalẽ te (signature) si wowɔ tso hash ƒe dɔwɔmɔwo me.
+- **Sapling** ƒe gaƒuƒoƒo (pool) la zu teƒe si me woadze ga ɖo koe. Àte ŋu azã Sapling ƒe ga aɖo wo ɖe teƒe bubu, eye ga yeye mate ŋu age ɖe eme azɔ o.
+- Gaɖoɖowo (transactions) xɔ nɔnɔme yeye aɖe, **v7**. Nɔnɔme xoxowo gali wɔa dɔ.
+- Gaɖoɖowo ƒuƒoƒewo dzi 25 seconds. NU8 Dze dɔ wɔwɔ gɔme le Mainnet dzi le gaɖoɖowo ƒuƒoƒe 3,685,000 me le December 17, 2026.
 
 ---
 
-![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, and draft specifications with no Mainnet date as of December 11, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
+![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, activated on Mainnet at block 3,685,000 on December 17, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
 
-## Ame kae nye esia
+## Ame kawoe wònya sia ŋuti
 
-- Ame yeye siwo kpɔ "NU8" alo "quantum-safe Zcash" le nyadzɔdzɔwo me eye wodi nya bɔbɔe la
-- Ame sia ame si dzra ZEC le nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi, Sapling gaɖoƒe ƒe dzesi alo asikplɔwo dzra mɔ me
-- Ŋlɔla kple moderatorwo siwo hiã ɖoŋlɔ aɖe si woate ŋu na amewo
+- Ame yeyewo siwo kpɔ "NU8" alo "Zcash si quantum mate ŋu abla o" le nyawo me eye wodi be yewoakpɔ nya la ƒe gomekpɔkpɔ
+- Ame sia ame si dzra ZEC ɖo le nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi, Sapling ƒe gaɖoƒe ƒe dzesi alo asikplɔwo dzra mɔ (hardware wallet) dzi
+- Nuŋlɔlawo kple dzikpɔlawo siwo hia axa ɖeka si dzi woate ŋu aɖo kadodo
 
 <br/>
 
 ## Zcash ƒe aƒe
 
-Bu Zcash be enye aƒe si ƒe mɔnu etɔ̃ le.
+Bu Zcash abe aƒe si ƒe ʋɔtruwo nye etɔ̃ ene.
 
-- **Fiaɖeƒe si wɔ ɖe glas me** nye nuwo ƒe ʋuʋuɖi ƒe akpa. Nuwo ƒe ʋuʋuɖi (`t`) gaɖoƒe ƒe dzesiwo wɔ dɔ abe Bitcoin ene, eye ame sia ame ate ŋu akpɔ nu si le eme. Press ƒe akontaɖeɖeawo ƒo nu ɖe ZEC 7.45 million ŋu siwo le afi ma, siwo ƒe public keywo do go xoxo ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
-- **Aƒeme mɔnu** nye [Sapling](/zcash-tech/sapling), gaƒuƒoƒo ɣaɣla xoxo la.
-- **Sẽkɛtɔ la** nye [Ironwood](/zcash-tech/ironwood), gaƒuƒoƒo ɣaɣla yeye la. Eƒe didienuwo ate ŋu ayi post-quantum protocol si ava emegbe me.
-
-Quantum computer gã aɖe ate ŋu ava tsɔ agba xoxowo ɖe ɣeyiɣi aɖe me, elabena woɖo wo ɖe elliptic-curve math ŋu. Mɔ̃ sia tɔgbi mele egbe o. Zcash mɔ̃ ƒe ɖoɖoŋlɔlawo lɔ̃ be woatrɔ agba la kaba, esi ame aɖeke mele mɔnu la dodom o.
-
-<br/>
-
-## Nu si NU8 trɔ
-
-### Agba yeye na fiaɖeƒe la
-
-Egbe la, woɖoa nuwo ƒe ʋuʋuɖi ga kple ECDSA asidede agbalẽ te. Quantum computer ate ŋu asubɔ eŋu. NU8 tsɔ gaɖoƒe ƒe dzesi yeye vɛ, si ƒe ga asa kple **Bonsai** ([ZIP 274](https://zips.z.cash/zip-0274)). Wɔ Bonsai kple hash functions ko, eye dɔdzikpɔlawo nya be quantum attack si le ɣeƒe kaba ŋu mele hash si nyo ŋu o. Asikplɔwo dzra mɔ ate ŋu atsɔ asidede agbalẽ te kple eya wɔ le seconds aɖeke me. Se siwo ɖo eƒe tsɔtsɔ ɖe Zcash me la le [ZIP 273](https://zips.z.cash/zip-0273).
-
-Nuwo ƒe ʋuʋuɖi ga xoxowo akpɔ dɔ, eye woasa wo ŋu abe fifia ene. Ga si woɖo ɖe gaɖoƒe ƒe dzesi yeye la ko kplɔ ɣaɣla yeye la, eya ta amewo ana woaɖo woƒe ga ɖe afi ma zi ɖeka esi gakotokuwo kplɔ dɔe.
-
-Bonsai ƒe ɖoɖo le kpɔkpɔ me hafi, eye womede asikɔkɔe sia ɖo independent security audit me haɖe o.
-
-### Sapling zu siwo do go ko
-
-Ne NU8 va, nu yeye aɖeke mate ŋu age ɖe Sapling gaƒuƒoƒo me o ([ZIP 219](https://zips.z.cash/zip-0219)). Wòate ŋu asa Sapling ƒe ga, aɖo wo le Sapling gaɖoƒe ƒe dzesiwo dome, eye nàɖe wo ayi Ironwood alo teƒe bubu. Nukulawo mate ŋu axɔ gaɖoɖowo ƒuƒoƒe ƒe fetu le Sapling me azɔ o.
-
-Nyeŋuɖoɖo lae nye be womate ŋu atrɔ Sapling didienuwo le quantum break vɔ megbe o. Mɔnu la ƒe ʋuʋuɖiɖi wɔe be gaƒuƒoƒo la magagbo o, eye wòna mɔ̃ ƒe ɖoɖoŋlɔlawo ate ŋu ade ŋu ɖe Ironwood ŋu. Zcash wɔ esia xoxo. Woɖe ga yeye ɖe Sprout me nu le Canopy, eye le Orchard ha le NU6.3.
-
-Wò Sapling ƒe ga medze agbagba o.
-
-### Gaɖoɖo ƒe format yeye, v7
-
-Gaɖoɖo sɔ kple adzɔyɔyɔ ƒe akpɔkplɔ si me wɔnuwo le. V7 format ([ZIP 248](https://zips.z.cash/zip-0248)) kplɔ akpɔkplɔwo ƒe ɖoɖo si woɖo gbegbɔgblɔ ɖi vɛ, eye mɔ̃ ƒe ɖoɖoŋlɔlawo ate ŋu atsɔ akpɔkplɔ yeyewo akpe ɖe eŋu emegbe, ele be woatrɔ akpɔkplɔ la o. Format v5 kple v6 anɔ dɔ me, eye ɣaɣla dzesi ŋɔŋlɔwo axɔ etɔ̃ siaa.
-
-### Nu sue bubuwo
-
-- ZIP 280 ɖe Network Sustainability Mechanism ƒe ɖeɖe ɖa ƒe sewo ha ɖe go ([ZIP 233](https://zips.z.cash/zip-0233)), adzɔ bɔbɔe ([ZIP 2002](https://zips.z.cash/zip-2002)) kple ga ƒe ɖoɖo trɔtrɔ ([ZIP 1018](https://zips.z.cash/zip-1018)), si wɔ lockbox yeye aɖe na mɔ̃ ƒe ɖoɖo kple se ƒe xɔxɔ si ava emegbe, eye wòtsɔ ZEC 50,000 le Zcash Community Grants ƒe ga me ayi Network Sustainability Mechanism me.
-- Mɔ̃ ƒe ɖoɖoŋlɔlawo kpɔ mɔ̃ ƒe sewo trɔtrɔ la le woƒe consensus branch ID, `0x42E13092`, dzi.
+- **Asi ƒe ŋgɔ si woɖo kɔkɔe** nye nuwo ƒe ʋuʋuɖi ƒe akpa. `t` ƒe nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo wɔa dɔ abe Bitcoin ene, eye ame sia ame ate ŋu akpɔ eme. Nyagbalẽwo ƒe dzodzoɖoɖo fia be ZEC ƒe ga abe million 7.45 ene le afi ma, siwo ƒe dukɔ ƒe safeɖeɖenuwo va dzɔ kple xoxo ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
+- **Ʋɔtru si le akpa** nye [Sapling](/zcash-tech/sapling), gaƒuƒoƒo ɣaɣla (shielded) si xɔ wu la.
+- **Gaɖaka** nye [Ironwood](/zcash-tech/ironwood), gaƒuƒoƒo ɣaɣla si yeye wu la. Woaɖo eƒe didienuwo (notes) ɖe post-quantum ƒe dɔwɔmɔ aɖe me le etsɔ me.
+  
+Quantum computer gã aɖe ate ŋu aʋu ʋɔtru xoxowo ŋkeke aɖe, elabena wotsɔ elliptic-curve ƒe xexlẽmɔe wɔ wo. Mɔ̃ sia tɔ aɖeke mele anyi egbe o. Zcash ƒe mɔ̃ ƒe ɖoɖoŋlɔlawo (developers) lɔ̃ be yewoaɖɔ ʋɔtruwo kaba, le esime ame aɖeke megale eme dzem kpɔm o.
 
 <br/>
 
-## Nu si NU8 mewɔ o
+## Nu si NU8 trɔna
 
-- Emeɖea be gaƒuƒoƒo ɣaɣla la siaa zu post-quantum o. Gaƒuƒoƒo ma ava le afɔɖeɖe si va emegbe me, eye NU8 ɖoa anyi ɖe eŋu.
-- Eɖea gaɖoɖowo ƒuƒoƒe la le seconds 25 me, abe ale si [NU7](/zcash-tech/nu7) ɖo ɖi le November 6, 2026 ene. Ɖoɖo si nye be gaɖoɖowo ƒuƒoƒe anɔ seconds 20 me la wogbe.
-- Mainnet ƒe ŋkeke aɖeke mele eŋu o. Woaɖo dzudzɔ ƒe gaɖoɖowo ƒuƒoƒe le ZIP 280 me esi specs la nya vɔ.
+### Ʋɔtru yeye na asi ƒe ŋgɔ
 
-<br/>
+Egbea wozãna asidede agbalẽ te ECDSA atsɔ ade ga si nye nuwo ƒe ʋuʋuɖi go. Quantum computer ate ŋu awɔ eƒe aglẽa. NU8 Tsɔ gaɖoƒe ƒe dzesi ƒe ƒome yeye aɖe kpe ɖe edzi, si ƒe ga woazã **Bonsai** atsɔ ade go ([ZIP 274](https://zips.z.cash/zip-0274)). Hash ƒe dɔwɔmɔwo koe wotsɔ wɔ Bonsai, eye nuɖiolawo menya quantum ƒe aʋawɔ mɔ kabakaba aɖeke si woatsɔ awɔ hash nyui aɖe dzi o. Asikplɔwo dzra mɔ te ŋu tsɔe de asi agbalẽ te le second ʋɛ aɖewo me. Se siwo ɖe eƒe ɖoɖo ɖe Zcash me ŋu la le [ZIP 273](https://zips.z.cash/zip-0273) me.
 
-## Nu si wòle be nàwɔ
+Ga xoxo siwo nye nuwo ƒe ʋuʋuɖi la gali wɔa dɔ, eye woade wo go abe ale si wowɔna fifia ene. Ga siwo woɖo ɖe gaɖoƒe ƒe dzesi ƒe ƒome yeye la dzi koe na xɔa dedienu yeye la, eya ta ameawo ahiã be yewoade yewoƒe ga aɖo ɖe afi ma ne gakotokuwো (wallets) va ɖe mɔ na eƒe dɔwɔwɔ.
 
-### Ne wòle ZEC
+Bonsai ƒe ɖoɖo la, wogale ekpɔm, eye woɖeɖe menɔnɔme ƒe dzikpɔkpɔ tso ame siwo meɖe eme o gbɔ menɔ edzi haɖe o.
 
-Fifia la, naneke o. Ne gakotoku ƒe update si kplɔ NU8 kɔkɔeɖeɖe va, eye woɖo dzudzɔ ƒe gaɖoɖowo ƒuƒoƒe:
+### Sapling Zu teƒe si me woadze ga ɖo koe
 
-1. Ɖe wò gakotoku ƒe update.
-2. Ɖo nuwo ƒe ʋuʋuɖi ga ɖe wò post-quantum gaɖoƒe ƒe dzesi yeye me.
-3. Ɖo Sapling ƒe ga ɖe Ironwood me kple migration tool si wò gakotoku ana wò.
+Le NU8 megbe la, nu yeye aɖeke mate ŋu age ɖe Sapling ƒe gaƒuƒoƒo me azɔ o ([ZIP 219](https://zips.z.cash/zip-0219)). Àte ŋu azã Sapling ƒe ga, aɖo wo tso Sapling ƒe gaɖoƒe ƒe dzesi ɖeka dzi ayi bubu dzi, eye nàdze wo aɖo ɖe Ironwood alo afi bubu. Nukulawo (miners) mate ŋu axɔ gaɖoɖowo ƒuƒoƒe ƒe fetu le Sapling me azɔ o.
 
-Ga xoxowo makpɔ mɔ atsɔ wo azɔ, eya ta ele be nàtsɔ ɣeyiɣi.
+Eƒe nu vovo nye be ne quantum ƒe aʋawɔ bla ɣaɣla la, womate ŋu axɔ Sapling ƒe didienuwo atrɔ o. Mɔ nu tuwɔ la tsi tsitre be gaƒuƒoƒo la megagã azɔ o, eye wòna mɔ̃ ƒe ɖoɖoŋlɔlawo te ŋu tsɔa yewoƒe susu ɖo Ironwood dzi. Zcash Wɔ esia xoxo. Wotu mɔ na ga yeye le Sprout me le Canopy, eye wotu mɔ le Orchard me hã le NU6.3.
 
-### Ne wòle gakotoku wɔm
+Wò Sapling ƒe gawo mele aɖabu me o.
 
-Afɔɖeɖe 1: tsɔ NU8 branch ID kpe ɖe eŋu, eye nànya dzudzɔ ƒe gaɖoɖowo ƒuƒoƒe la tso mɔ̃ŋuɖoɖo siwo me dɔwɔla aɖeke mele o la dometɔ geɖe, abe etɔ̃ dometɔ eve ene. Afɔɖeɖe 2, ne specs la nya vɔ: Xɔ ga le gaɖoƒe ƒe dzesi yeyewo me, balances, asidede, Ledger kple Keystone firmware, migration dɔwɔnuwo kple ɖoɖo si wɔe be woamagagazã one-time keys o.
+### Gaɖoɖo ƒe nɔnɔme yeye, v7
 
-### Ne èwɔ gatrɔƒe alo nukuku ƒe gaƒuƒoƒo
+Gaɖoɖo (transaction) le abe nuɖoɖoɖaka si me akpawo le ene. V7 ƒe nɔnɔme ([ZIP 248](https://zips.z.cash/zip-0248)) kplɔa akpawo ƒe dzesiɖoɖo si ŋu woɖo gbe ɖi vɛ, eye mɔ̃ ƒe ɖoɖoŋlɔlawo ate ŋu akpe yeyewo ɖe edzi emegbe, ne womagawɔ ɖaka la ƒe ɖoɖo yeye o hã. V5 kple v6 ƒe nɔnɔmewo gale dɔ wɔm, eye ɣaɣla dzesi ŋɔŋlɔwo (nodes) xɔa etɔ̃awo katã.
 
-Womate ŋu atsɔ gaɖoɖowo ƒuƒoƒe ƒe fetu aɖo ɖe Sapling me azɔ o, eye kɔkɔeɖeɖe na ga yeye ɖe Sapling me magawɔ dɔ o. Ɖo ɖoɖo ɖe Ironwood alo nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo kple gaɖoƒe ƒe dzesi yeye la ŋu ne specs la nya vɔ.
+### Nyɔnu sue bubuwo
 
-<br/>
-
-## Gaƒe nudzɔdzɔ ƒe amewo ƒe nyabiase
-
-Independent gaƒe nudzɔdzɔ ƒe amewo ƒe nyabiase la ɖe asi tso December 5 va 8 a.m. EST le December 8, 2026 ([nyadzɔdzɔ](https://x.com/ZakuraZcash/status/2129364079995478024) tso Zakura gbɔ). Ebi nyabiase etɔ̃: hash-based signatures na nuwo ƒe ʋuʋuɖi gaɖoɖowo, Ironwood si le ɣeyiɣi kpui me ne wòɖe vulnerability ɖe go kple ɖe ga ɖa tso Sapling me. ZEC 1.63 million ƒe amewo ɖe asi, eye nyabiase ɖe sia ɖe ƒe "yes" va 99.5% ŋu ([The Block](https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502), [CoinMarketCap](https://coinmarketcap.com/academy/article/zcash-holders-vote-quantum-security-measures)).
-
-Nyabiase la mewɔ se o. ZODL kpe ɖe nyagbugbɔ siwo le ɖe dɔ etɔ̃ siaa ta ŋu, eye meɖe gbe na nyabiase la o, eye edze ŋgɔ na mí be Sapling ƒe depositwo le draft NU8 scope me xoxo ([ZODL ƒe nɔnɔme le Zcash Community Forum](https://forum.zcashcommunity.com/t/zodls-position-on-the-independent-coinholder-poll/59952)). Mɔ̃ ƒe ɖoɖoŋlɔlawo ɖo mɔ̃ ƒe sewo trɔtrɔ la ɖe ZIPs dzi. Ironwood ƒe dzeɖeŋu la nye nyabiase ƒe nya ko na nu vɔ̃ɖi ƒe ɣeyiɣi, eye NU8 mele esia tɔgbi ƒe kɔsɔkɔsɔ aɖeke si wòate ŋu akɔ ɖa o. Kpɔ [Shielded Coinholder Voting](/zcash-tech/shielded-coinholder-voting).
+- ZIP 280 Hã tsɔ Network Sustainability Mechanism ƒe ɖeɖeɖa sewo ([ZIP 233](https://zips.z.cash/zip-0233)), adzɔwo (fees) siwo wofia kɔkɔe ([ZIP 2002](https://zips.z.cash/zip-2002)) kple gaɖoɖo ƒe trɔtrɔ aɖe ([ZIP 1018](https://zips.z.cash/zip-1018)) ɖo dzesi. Trɔtrɔ sia wɔa gaɖaka si wotu ɖe gbe na etsɔ me ƒe nukpɔsusuwo wɔwɔ kple se me ɖokui detɔtrɔ ƒe ga, eye wòtsɔa Zcash Community Grants ƒe ga me ZEC 50,000 ɖoa ɖe Network Sustainability Mechanism me.
+- Mɔ̃ ƒe ɖoɖoŋlɔlawo dea mɔ̃ ƒe sewo trɔtrɔ la dzesi to eƒe gbegbɔgblɔ ɖi (consensus) ƒe alɔ ƒe dzesi, `0x42E13092`, dzi.
 
 <br/>
 
-## Vodada siwo doa dzesi
+## Nu si NU8 mewɔna o
 
-- **"NU8 wɔ be Zcash siaa zu quantum-proof."** Eku nuwo ƒe ʋuʋuɖi ƒe akpa, eye wòwɔ be woaɖe Sapling ƒe mɔnu ɖa. Post-quantum ɣaɣla gaƒuƒoƒo la ava le afɔɖeɖe si va emegbe me.
-- **"T-address xoxo nye dzidzɔ le eɖokui si."** Ga si wotsɔ ɖo gaɖoƒe ƒe dzesi post-quantum yeye la ko xɔ kɔkɔeɖeɖe.
-- **"Woatu Sapling ƒe ga."** Asidede kple migration azɔ le NU8 megbe.
-- **"Nyabiase la wɔ NU8."** Nyabiase la mewɔ se o. ZIPs kple mɔ̃ ƒe ɖoɖoŋlɔlawo na mɔ̃ ƒe sewo trɔtrɔ la.
-- **"Bonsai nye ZIP 248."** Bonsai nye ZIP 274. ZIP 248 nye gaɖoɖo ƒe format.
-- **"Gaɖoɖowo ƒuƒoƒe la ƒe ŋkekeɖoɖo gamina."** Gaɖoɖowo ƒuƒoƒe anɔ seconds 25 me.
+- Mewɔna gaƒuƒoƒo ɣaɣlawo katã be woakpɔa quantum ƒe aʋawɔ ŋu bliboe o. Gaƒuƒoƒo sia ava le afɔɖeɖe si va emegbe me, eye NU8 wɔa mɔ ɖo ɖe eŋu.
+- Ena gaɖoɖowo ƒuƒoƒewo nɔa 25 seconds, kabakabanyenye si [NU7](/zcash-tech/nu7) ɖo teƒe le November 6, 2026. Wogblẽ susu si nye be gaɖoɖowo ƒuƒoƒewo nanye 20 seconds la ɖi.
 
 <br/>
 
-## Nyagɔmeɖeɖe ƒe agbalẽ
+## Nu si wòhia be nàwɔ
 
-| Nya | Eƒe gɔme bɔbɔe |
+### Ne èdzra ZEC ɖo
+
+Fifia la, nu aɖeke o. Ne wò gakotoku ƒe dɔwɔlawo ɖe eƒe trɔtrɔ yeye si ɖe mɔ na NU8 ƒe dɔwɔwɔ la ɖa:
+
+1. Trɔ wò gakotoku zu yeye.
+2. Ɖe ga siwo nye nuwo ƒe ʋuʋuɖi la ɖo ɖe wò post-quantum ƒe gaɖoƒe ƒe dzesi yeye la dzi.
+3. Tsɔ nuɖoɖo trɔtrɔ ƒe dɔwɔnu (tool) si wò gakotoku naa wò la de Sapling ƒe ga ɖo ɖe Ironwood me.
+
+Àte ŋu azã ga xoxowo, eya ta mele vevie be nàdzɔ o.
+
+### Ne èwɔa gakotoku
+
+NU8 Le dɔ wɔm le Mainnet dzi, eya ta alɔ ƒe dzesi kple gaɖoɖowo ƒuƒoƒe si me wòdze dɔ wɔwɔ gɔme la ƒe xexlẽdzesi mele trɔm azɔ o. Kpe mɔ siwo na woate ŋu axɔ ga le gaɖoƒe ƒe dzesi yeyewo dzi, akpɔ ga si susɔ ɖe eme, ade asi agbalẽ te, azã Ledger kple Keystone firmware, azã nuɖoɖo trɔtrɔ ƒe dɔwɔnuwо, eye woakpɔ egbɔ be woagazã safeɖeɖenu siwo nye zã ɖeka tɔ azɔ o.
+
+### Ne èwɔa ɣaɣla dzesi ŋɔŋlɔ dzi dɔ
+
+NU8 Le dɔ wɔm tso gaɖoɖowo ƒuƒoƒe 3,685,000 dzi. Ɣaɣla dzesi ŋɔŋlɔ ƒe nɔnɔme siwo me mɔ mele na NU8 ƒe dɔwɔwɔ le Mainnet dzi o la tsi tsitre hafi woɖo gaɖoɖowo ƒuƒoƒe ma dzi, eye woɖe wo ɖa le mɔ̃ la dzi, eya ta ne mètrɔe zu yeye haɖe o la, wɔe azɔ.
+
+- **Zebra**: Tia [8.0.1](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1) (alo 8.0.0). Eveliawo katã zui NU8. Mɔ le na woƒe dɔwɔwɔ va se ɖe gaɖoɖowo ƒuƒoƒe 3,777,123 dzi (~12 January 2027).
+- **Zakura**: Tia [1.10.2](https://github.com/zakura-core/zakura/releases/tag/v1.10.2) (alo 1.10.1 / 1.10.0). Wo katã ɖe mɔ na NU8 ƒe dɔwɔwɔ le Mainnet dzi. Ɣeyiɣi si me mɔ le na woƒe dɔwɔwɔ la wu ɖo gaɖoɖowo ƒuƒoƒe 3,728,739 ŋuti (December 2026 ƒe mlɔeba).
+- **lightwalletd**: Trɔe zu [v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0). V0.6.3 kple esiwo ŋgɔe la mate ŋu axlẽ V7 ƒe gaɖoɖowo o, eye woatsi tsitre le nuwo ƒe wɔwɔ ɖeka me le gaɖoɖowo ƒuƒoƒe 3,685,000 dzi.
+
+### Ne èkpɔa gatrɔƒe alo nukuku ƒe gaƒuƒoƒo dzi
+
+Womate ŋu aɖo gaɖoɖowo ƒuƒoƒe ƒe fetu ɖe Sapling me azɔ o, eye ga yeye ɖoɖo ɖe ɣaɣla me le Sapling hã megawɔa dɔ o. Ɖo ɖe Ironwood alo nuwo ƒe ʋuʋuɖi ƒe fetu ɖoɖo gaɖoƒe ƒe dzesiwo kple gaɖoƒe ƒe dzesi ƒe ƒome yeye la ŋu.
+
+<br/>
+
+## Gadzralawo ƒe susu bibiabia
+
+Ame siwo meɖe eme o wɔ gadzralawo ƒe susu bibiabia tso December 5 va se ɖe December 8, 2026 ŋdi ga 8 EST ([nyatakaka la](https://x.com/ZakuraZcash/status/2129364079995478024) tso Zakura gbɔ). Ebia nyabiase etɔ̃: Hash dzi tutu ƒe asidede agbalẽ tewo na nuwo ƒe ʋuʋuɖi ƒe gaɖoɖowo, Ironwood ƒe ɣeyiɣi sue ƒe tsitsitre ne woɖi kpe edzi be adzɔgbe le eme, kple gaɖoɖo ɖe Sapling me ƒe tɔtɔ. ZEC Abe million 1.63 ene ɖe eme, eye ŋuɖoɖo ɖesiaɖe xɔ "ẽ" si wu 99.5% ([The Block](https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502), [CoinMarketCap](https://coinmarketcap.com/academy/article/zcash-holders-vote-quantum-security-measures)).
+
+Susu bibiabia la menye se si wowui be woazui o. ZODL Ɖo dɔwɔwɔ etɔ̃awo katã ƒe taɖodzinuwo dzi, gake meɖo susu bibiabia la ŋutɔ dzi o, eye wògblɔ be gaɖoɖo ɖe Sapling me le NU8 ƒe nuŋlɔ gɔmedzedze la ƒe dɔwo me xoxo ([ZODL ƒe nɔƒe le Zcash ƒe Hame ƒe Ƒoƒoƒe](https://forum.zcashcommunity.com/t/zodls-position-on-the-independent-coinholder-poll/59952)). Mɔ̃ ƒe ɖoɖoŋlɔlawo ɖoa mɔ̃ ƒe sewo trɔtrɔ la ɖo ɖeka to ZIPwo dzi. Ironwood ƒe tsitsitre la nye susu bibiabia ƒe nyabiase ko na hinhialã ƒe nɔnɔme, eye tsitreɖenu ma tɔ aɖeke mele NU8 me o. Kpɔ [Gaɣla Gadzralawo ƒe Gbeɖeɖe](/zcash-tech/shielded-coinholder-voting).
+
+<br/>
+
+## Vodada siwo dzɔna zi geɖe
+
+- **"NU8 Wɔna be quantum mate ŋu abla Zcash katã o."** Ekpɔa nuwo ƒe ʋuʋuɖi ƒe akpa dzi, eye wòdzea Sapling tutu gɔme. Gaƒuƒoƒo ɣaɣla si akpɔ quantum ƒe aʋawɔ ŋu bliboe la nye afɔɖeɖe si ava emegbe.
+- **"Nye t-address xoxo la nɔa dedie eɖokui tɔ."** Ga siwo wode ɖo ɖe post-quantum ƒe gaɖoƒe ƒe dzesi yeye dzi koe xɔa dedienu la.
+- **"Woɖo nye Sapling ƒe ga aɖabu me."** Ga la zãzã kple eɖoɖo ɖe teƒe bubu gali wɔa dɔ le NU8 megbe.
+- **"Susu bibiabia lae ɖo NU8 ta."** Susu bibiabia la menye se si wowui be woazui o. ZIPwo kple mɔ̃ ƒe ɖoɖoŋlɔlawo ɖoa mɔ̃ ƒe sewo trɔtrɔ la ɖo teƒe.
+- **"Bonsai Nye ZIP 248."** Bonsai Nye ZIP 274. ZIP 248 Nye gaɖoɖo ƒe nɔnɔme la.
+- **"Gaɖoɖowo ƒuƒoƒewo gagbɔna kaba wu azɔ."** Gaɖoɖowo ƒuƒoƒewo dzi 25 seconds.
+
+<br/>
+
+## Nyagɔmeɖeɖewo
+
+| Nyagblɔɖi | Egɔme le yevugbe bɔbɔe me |
 |---|---|
-| NU8 | Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ si ava, si woɖe le ZIP 280 me |
-| Post-quantum | Wɔe be quantum computer gã aɖe ƒe attackwo magate ŋu awɔ nu o |
-| Bonsai | Asidede agbalẽ te ƒe ɖoɖo si woɖo ɖe hash functions ŋu, na nuwo ƒe ʋuʋuɖi ga (ZIP 274) |
-| Transparent address | Public gaɖoƒe ƒe dzesi si dze egɔme kple `t`, si wɔ dɔ abe Bitcoin ƒe gaɖoƒe ƒe dzesi ene |
-| Sapling | Gaƒuƒoƒo ɣaɣla xoxo la, si zu siwo do go ko |
-| Ironwood | Gaƒuƒoƒo ɣaɣla yeye la, afi si me wòdra ZEC siwo le ɣaɣla me |
-| v7 transaction | Gaɖoɖo ƒe format yeye tso ZIP 248 |
-| Consensus branch ID | Xexlẽ si na mɔ̃ ƒe sewo ƒe ɖoɖo aɖe ƒe dzesi |
+| NU8 | Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ si yeye wu (edze dɔ wɔwɔ gɔme le Mainnet dzi le gaɖoɖowo ƒuƒoƒe 3,685,000 me), si woɖe egɔme le ZIP 280 me |
+| Post-quantum | Woɖoe be wòate ŋu akpɔ quantum computer gã aɖe ƒe aʋawɔ ŋu |
+| Bonsai | Asidede agbalẽ te ƒe dɔwɔmɔ si wowɔ tso hash ƒe dɔwɔmɔwo me, na ga siwo nye nuwo ƒe ʋuʋuɖi (ZIP 274) |
+| Transparent address | Dukɔ ƒe gaɖoƒe ƒe dzesi si dzea gɔme kple `t`, eye wòwɔa dɔ abe Bitcoin ƒe gaɖoƒe ƒe dzesi ene |
+| Sapling | Gaƒuƒoƒo ɣaɣla si xɔ wu la, si zu teƒe si me woadze ga ɖo koe |
+| Ironwood | Gaƒuƒoƒo ɣaɣla si yeye wu la, ZEC ƒe ɣaɣla ƒe nɔƒe |
+| v7 transaction | Gaɖoɖo ƒe nɔnɔme yeye si tso ZIP 248 me |
+| Consensus branch ID | Xexlẽdzesi si dea mɔ̃ ƒe se ƒoƒo aɖe dzesi |
 
 <br/>
 
-## Dɔwɔnuwo
+## Nya ƒe fibea
 
-- [ZIP 280: NU8 Mɔ̃ ƒe Se Yeye La](https://zips.z.cash/zip-0280) ƒe Dzeɖeŋu
-- [ZIP 273: Post-Quantum Nuwo Ƒe ʋuʋuɖi Protocol](https://zips.z.cash/zip-0273)
-- [ZIP 274: Bonsai, Post-Quantum Nuwo Ƒe ʋuʋuɖi ƒe Asidede Agbalẽ Te ƒe Ɖoɖo](https://zips.z.cash/zip-0274)
-- [ZIP 219: Ɖe Ga Yeye ƒe Kpeɖeŋu ɖe Sapling ƒe Ɖoɖonu Ƒe Gaƒuƒoƒo](https://zips.z.cash/zip-0219) me
-- [ZIP 248: Gaɖoɖo ƒe Format Si Wòate Ŋu Akpe ɖe Eŋu](https://zips.z.cash/zip-0248)
-- [Zcash Community Forum: ZODL ƒe Nɔnɔme le Independent Gaƒe Nudzɔdzɔ Ƒe Nyabiase Ŋu](https://forum.zcashcommunity.com/t/zodls-position-on-the-independent-coinholder-poll/59952)
-- [Zakura: gaƒe nudzɔdzɔ ƒe amewo ƒe nyabiase ƒe nyadzɔdzɔ le X (Dec 5, 2026)](https://x.com/ZakuraZcash/status/2129364079995478024)
-- [The Block: Zcash ƒe asikaŋɔlawo ɖe mɔ̃ post-quantum ƒe sewo trɔtrɔ ŋu le ɖoɖo ɖeka me vevie (Dec 8, 2026)](https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502)
-- [CoinMarketCap Academy: Zcash ƒe asikaŋɔlawo ɖe quantum security ƒe mɔ̃ɖeɖe etɔ̃ ŋu](https://coinmarketcap.com/academy/article/zcash-holders-vote-quantum-security-measures)
-- [Crypto Briefing: Zcash ƒe mɔ̃ ƒe ɖoɖoŋlɔlawo ɖe Bonsai ɖe go (Dec 2026)](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)
+- [ZIP 280: NU8 ƒe Mɔ̃ ƒe Seawo Trɔtrɔ ƒe Dɔwɔwɔ](https://zips.z.cash/zip-0280)
+- [ZIP 273: Post-Quantum ƒe Nuwo ƒe Ʋuʋuɖi ƒe Dɔwɔmɔ](https://zips.z.cash/zip-0273)
+- [ZIP 274: Bonsai, Post-Quantum ƒe Nuwo ƒe Ʋuʋuɖi ƒe Asidede Agbalẽ Te ƒe Dɔwɔmɔ](https://zips.z.cash/zip-0274)
+- [ZIP 219: Mɔ Tutuwɔ na Ga Yeye Kpekpeɖeɖe ɖe Sapling ƒe Ɖoɖonu (chain) ƒe Gaƒuƒoƒo me](https://zips.z.cash/zip-0219)
+- [ZIP 248: Gaɖoɖo ƒe Nɔnɔme si Ŋu Woate Ŋu Akpe](https://zips.z.cash/zip-0248)
+- [Zcash ƒe Hame ƒe Ƒoƒoƒe: ZODL ƒe Nɔnɔme le Gadzralawo ƒe Susu Bibiabia si Ame siwo Meɖe Eme o Wɔ la Ŋuti](https://forum.zcashcommunity.com/t/zodls-position-on-the-independent-coinholder-poll/59952)
+- [Zakura: Gadzralawo ƒe susu bibiabia ƒe nyatakaka le X dzi (Dec 5, 2026)](https://x.com/ZakuraZcash/status/2129364079995478024)
+- [The Block: Zcash Dzralawo ɖo post-quantum ƒe trɔtrɔ yeyeawo dzi le gbeɖeɖe si me hafi ame sia ame ɖo edzi la me (Dec 8, 2026)](https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502)
+- [CoinMarketCap Academy: Zcash Dzralawo ɖo quantum ƒe dedienu ƒe dɔwɔwɔ etɔ̃ dzi](https://coinmarketcap.com/academy/article/zcash-holders-vote-quantum-security-measures)
+- [Crypto Briefing: Zcash ƒe mɔ̃ ƒe ɖoɖoŋlɔlawo ɖe Bonsai fia (Dec 2026)](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)
 
 <br/>
 
-## Agbalẽ bubu siwo ƒo kpe ɖe eŋu
+## Axa siwo ƒe nyawo do go
 
 - [NU7](/zcash-tech/nu7)
-- [Bonsai, Ɖe Ŋutinya Bɔbɔe](/zcash-tech/bonsai)
+- [Bonsai, Wɔɖe Eme Bɔbɔe](/zcash-tech/bonsai)
 - [Ironwood](/zcash-tech/ironwood)
 - [Sapling](/zcash-tech/sapling)
-- [Zcash Ɖe Post-Quantum?](/zcash-tech/is-zcash-post-quantum)
-- [Kɔkɔeɖeɖe Post-Quantum](/zcash-tech/post-quantum-security)
-- [Gaƒe Nudzɔdzɔ Ƒe Ame Ƒe Nyabiase ɣaɣla](/zcash-tech/shielded-coinholder-voting)
-- [Zcash Mɔ̃ Ƒe Sewo Trɔtrɔ](/start-here/network-upgrades)
+- [Ɖe Zcash Kpɔa Quantum ƒe Aʋawɔ Ŋu Bliboea?](/zcash-tech/is-zcash-post-quantum)
+- [Post-Quantum ƒe Dedienu](/zcash-tech/post-quantum-security)
+- [Gaɣla Gadzralawo ƒe Gbeɖeɖe](/zcash-tech/shielded-coinholder-voting)
+- [Zcash ƒe Mɔ̃ ƒe Seawo Trɔtrɔ](/start-here/network-upgrades)
 
-_[Olly Okeev](https://x.com/OllyOkeev) ŋlɔe na ZecHub._
+_[Olly Okeev](https://x.com/OllyOkeev) Ŋlɔe na ZecHub._

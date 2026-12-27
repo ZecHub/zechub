@@ -6,10 +6,10 @@
 ### Milyonlarca commitment'ı tek bir küçücük parmak izinde özetlemek
 
 > **Seri:** *İlk Prensiplerden Zcash* . **Makale 4 . Merkle Ağaçları**
-> **Hedef kitle:** yeni başlayanlar. [Makale 3'ün (hashing ve commitments)](article-3-hashing-commitments.md) üzerine inşa ediyoruz. Parmak izinin ve commitment'ın ne olduğunu biliyorsanız, hazırsınız.
-> **Bu makaleden edineceğiniz şey:** Merkle ağaçlarının sezgisel ve doğru bir resmi, hangi öğeyi kastettiğinizi açığa vurmadan üyelik nasıl kanıtlanır ve bunun Zcash'in not commitment ağacına tam olarak nasıl dönüştüğü.
+> **Hedef kitle:** yeni başlayanlar. [Makale 3'ün (hashing ve commitments)](../article-3/article-3-hashing-commitments) üzerine inşa ediyoruz. Parmak izinin ve kriptografik taahhüdün ne olduğunu biliyorsanız, hazırsınız.
+> **Bu makaleden edineceğiniz şey:** Merkle ağaçlarının sezgisel ve doğru bir resmi, hangi öğeyi kastettiğinizi açığa vurmadan üyeliğin nasıl kanıtlanacağı ve bunun Zcash'in note kriptografik taahhüt ağacına tam olarak nasıl dönüştüğü.
 
-[Makale 0](article-0-shielded-transaction.md), şimdiye kadar oluşturulmuş her notu tutan ve yalnızca büyüyen bir "kamusal tahta"yı tanımlamıştı. Artık üstüne ne asıldığını tahmin edebilirsiniz: **commitment'lar** (Makale 3), yani mühürlü zarflar. Ama gerçek bir tahta bunlardan *yüz milyonlarcasını* barındırırdı. Ağ bunu nasıl saklıyor, nasıl doğruluyor ve zarfınızın tahtada olduğunu ona işaret etmeden nasıl kanıtlamanıza izin veriyor? Cevap, bilgisayar biliminin en zarif yapılarından biri: **Merkle ağacı.**
+[Makale 0](../article-0/article-0-shielded-transaction), şimdiye kadar oluşturulmuş her note’u tutan ve yalnızca büyüyen bir “kamusal tahta”yı tanımlamıştı. Artık üstüne ne asıldığını tahmin edebilirsiniz: **kriptografik taahhütler** (Makale 3), yani mühürlü zarflar. Ama gerçek bir tahta bunlardan *yüz milyonlarcasını* barındırırdı. Ağ bunları nasıl saklıyor, nasıl doğruluyor ve zarfınızın tahtada olduğunu ona işaret etmeden nasıl kanıtlamanıza izin veriyor? Cevap, bilgisayar biliminin en zarif yapılarından biri: **Merkle ağacı.**
 
 ---
 

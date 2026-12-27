@@ -1,204 +1,206 @@
-# Zcash Maido da Kuɗaɗen Wallet
+# Zcash Mayar da kuɗin wallet da ya ɓace
 
-> **NU7 ya fara aiki a Mainnet a ranar 6 ga Nuwamba, 2026 (UTC), a tubalin bayanai na 3,543,405.** Yana hana mu'amalar kudi ta sigar 4 ([ZIP 2003](https://zips.z.cash/zip-2003)), kuma za a iya kashe kuɗaɗen Sprout ne kawai ta mu'amalar kudi ta sigar 4, don haka hanyar ƙaura daga tsohon pool na Sprout ba ta aiki kuma.
+> **An kunna NU7 a Mainnet a ranar 6 ga Nuwamba, 2026 (UTC), a tubalin bayanai na 3,543,405.** Yana hana mu'amalar kudi ta sigar 4 ([ZIP 2003](https://zips.z.cash/zip-2003)), kuma ana iya kashe kuɗin Sprout ne kawai a mu'amalar kudi ta sigar 4, saboda haka hanyar ƙaura daga tsohon pool na Sprout ba ta aiki kuma.
 >
-> **Sprout yanzu ya daskare a kankara.** Kayan aikin da ake da su ba za su iya matsar da kuɗaɗen Sprout zuwa Sapling, adireshoshin bayyane ga jama'a, ko wani wurin da za a aika su ba. ZIP 2003 ba ya ƙona kuɗaɗen Sprout kuma yana barin yiwuwar wata hanyar dawo da su a nan gaba, amma babu wata da aka tsara a yanzu. Idan kuna riƙe da makullan Sprout, ku kiyaye su.
+> **Sprout yanzu ya daskare.** Kayan aikin da ake da su ba za su iya matsar da kuɗin Sprout zuwa Sapling, adireshoshin bayyane ga jama'a, ko wani wurin da za a kai ba. ZIP 2003 ba ya ƙona kuɗin Sprout kuma yana barin yiwuwar wata hanyar dawo da kuɗi a nan gaba, amma babu wadda aka shirya a halin yanzu. Idan kuna da maballan Sprout, ku adana su lafiya.
 
-Hanyar dawo da kuɗaɗen da za ta yi aiki ta danganta da abin da kuke da shi da kuma inda kuɗaɗen suke. Jumlolin dawowa da wallet, makullan kashe kudi, viewing key, da fayilolin wallet ba abu ɗaya ba ne. Jumlolin dawowa da wallet na iya samar da makullan wallet da yawa, amma ba sa maye gurbin kowane tsohon maɓalli ko fayil ɗin wallet. Viewing key na iya bayyana ayyukan kuɗi masu kariya ta sirri, amma ba zai iya ba da izinin kashe kuɗi ba.
+Wace hanyar dawo da kuɗi ce za ta yi aiki ya danganta da abin da har yanzu kuke da shi da kuma inda kuɗin suke. Jumlolin dawowa da wallet, maballan kashe kudi, viewing keys, da fayilolin wallet ba sa maye gurbin juna. Jumlar dawowa da wallet na iya samar da maballan wallet da yawa, amma ba ta maye gurbin kowane tsohon maballi ko fayil ɗin wallet ba. Viewing key na iya bayyana ayyukan sirri, amma ba zai ba da izinin kashe kuɗi ba.
 
 ## Tsaro da alhaki
 
-Yana da matuƙar muhimmanci masu amfani su fahimci haɗurran da ke tattare da mu'amala da makullan sirri, kuma su kiyaye waɗannan makullan daga shiga hannun marasa izini. Tsaron kuɗaɗe ya danganta da alhakin mai amfani na kare makullan sirrinsa. Dawo da kuɗaɗe ya danganta da samun ikon kashe kuɗi da ya dace, da kuma hanyar da ake tallafawa a yanzu don pool ɗin da ke riƙe da kuɗaɗen. Ku kiyaye bayanan dawo da kuɗaɗe a sirrance, kuma kada ku taɓa raba jumlolin dawowa da wallet, makullan kashe kudi, ko fayilolin wallet da wanda ba ku amince da shi ba.
+Yana da muhimmanci masu amfani su fahimci haɗarin da ke tattare da mu'amala da maballan sirri, kuma su kare waɗannan maballan daga samun izinin shiga ba tare da izini ba. Tsaron kuɗi ya danganta da alhakin mai amfani na kiyaye maballan sirrinsa. Dawo da kuɗi ya danganta da samun izinin kashe kuɗi da ya dace da kuma hanyar da ake tallafawa a halin yanzu don pool ɗin da ke riƙe da kuɗin. Ku ɓoye kayan dawo da kuɗi, kuma kada ku taɓa raba jumlolin dawowa da wallet, maballan kashe kudi, ko fayilolin wallet da wanda ba ku amince da shi ba.
 
 ## Fara da abin da kuke da shi
 
-> **Kafin ku fara:** Da farko ku tabbatar **da abin da kuke son dawo da shi da kuma irin bayanan dawo da kuɗaɗen da har yanzu kuke da su**. Jumlolin dawowa da wallet na yanzu ko maballin kashe kudi da ake tallafawa wanda ba na Sprout ba na iya buƙatar dawo da wallet na yau da kullum kawai. Tsofaffin bayanai — kamar jumlolin dawowa da wallet na Zecwallet Lite, tsohon `wallet.dat`, ko maballin kashe kudi na Sapling ko Sprout kaɗai — na iya buƙatar wata hanyar dawo da kuɗaɗe ta musamman.
+> **Kafin ku fara:** da farko ku tantance **abin da kuke son dawo da shi da kuma kayan dawo da kuɗi da har yanzu kuke da su**. Seed na wallet na yanzu ko maballin kashe kudi da ake tallafawa wanda ba na Sprout ba na iya buƙatar maido da wallet na yau da kullum kawai. Tsofaffin bayanai — kamar seed na Zecwallet Lite, tsohon `wallet.dat`, ko maballin kashe kudi na Sapling ko Sprout shi kaɗai — na iya buƙatar wata takamaiman hanyar dawo da kuɗi.
 >
-> Idan kuna zaton kuɗaɗen suna cikin **Sprout**, ku tabbatar har yanzu kuna da ikon kashe su kafin ku ɓata lokaci wajen ƙoƙarin dawo da su. Adireshin karbar kudi na `zc...` ko bayanan duba kuɗaɗe kaɗai ba su isa a matsar da kuɗaɗen ba.
+> Idan kuna zaton kuɗin suna cikin **Sprout**, ku tabbatar har yanzu kuna da izinin kashe su kafin ku ba da lokaci wajen dawo da su. Adireshin `zc...` ko kayan viewing kaɗai ba su isa a matsar da kuɗin ba.
 >
-> **YWallet ba ya ƙara tallafa wa Zcash bayan Ironwood.** Ku yi amfani da **Zkool** wajen dawo da wallet na yau da kullum daga jumlolin dawowa da wallet da makullan da ake tallafawa, waɗanda ba na Sprout ba. Ku yi amfani da **Argos** 2.0.0 ko sabo don dawo da Zecwallet Lite, tsofaffin fayilolin wallet, da makullan kashe kudi na Sapling kaɗai. Ba za a iya matsar da kuɗaɗen Sprout ba tun daga NU7 (duba bayanin da ke sama); har yanzu Argos yana gano bayanan Sprout a cikin fayil ɗin wallet, amma ba ya ƙara bincika ko kashe su.
+> **YWallet ba ya tallafa wa Zcash bayan Ironwood.** Ku yi amfani da **Zkool** don maido da wallet na yau da kullum waɗanda ba na Sprout ba, daga seeds da maballan da ake tallafawa. Ku yi amfani da **Argos** 2.0.0 ko na baya-bayan nan don dawo da Zecwallet Lite, tsoffin fayilolin wallet, da maballan kashe kudi na Sapling su kaɗai. Ba za a iya matsar da kuɗin Sprout ba tun daga NU7 (duba bayanin da ke sama); Argos har yanzu yana gano bayanan Sprout a cikin fayil ɗin wallet, amma ba ya bincikarsu ko kashe kuɗinsu kuma.
 >
-> Ku yi amfani da teburin da ke ƙasa bisa ga **abin da kuke da shi a zahiri**, ba bisa ga kayan aikin dawo da kuɗaɗe da kuke tuna amfani da su ba.
+> Ku yi amfani da teburin da ke ƙasa bisa **abin da kuke da shi da gaske**, ba bisa kayan aikin dawo da kuɗi da kuka tuna amfani da su ba.
 
-| Abin da kuke da shi | Ku fara nan |
+| Abin da kuke da shi | Fara nan |
 | --- | --- |
-| Jumlolin dawowa da wallet ko **maballin kashe kudi wanda ba na Sprout ba** wanda ake tallafawa daga wallet na yanzu ko wanda aka kula da shi kwanan nan, har da tsoffin bayanan YWallet Zcash | [Zkool](#fund-recovery-with-zkool) |
-| **Viewing key kawai** | Zkool na iya shigo da viewing key da ake tallafawa don damar karanta bayanai kawai, amma viewing key ba zai iya ba da izinin kashe kuɗi yayin dawo da su ba. Ku nemo jumlolin dawowa da wallet ko maballin kashe kudi mai dacewa. |
-| Jumlolin dawowa da wallet na **Zecwallet Lite** mai kalmomi 24 | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) |
-| Zecwallet Lite ko zcashd `wallet.dat`, ko maballin kashe kudi na Sapling kaɗai | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Ku yi amfani da [v2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (13 ga Nuwamba, 2026) ko sabo: wannan shi ne sigar NU7, kuma ƙungiyar Argos na roƙon masu amfani da sigar 1.6.1 ko tsohuwa su sabunta kafin su sake yin sweep. |
-| Bayanai na Sprout (ma'aunin kuɗin `zc...` a cikin `wallet.dat`, ko maballin kashe kudi na Sprout) | Babu wani kayan aiki da zai iya matsar da kuɗaɗen tun daga NU7; duba bayanin da ke saman wannan shafi. Ku kiyaye su. Hanyar tsohon sidecar da ke cikin [cikakken jagorar filin](/research/zec-pool-migration/view) ba ta aiki a Mainnet kuma. |
-| Babu jumlolin dawowa da wallet ko maballin kashe kudi da ke aiki, amma kuna da na'ura da ta kulle, kalmar sirri da kuka manta, ko diski da ya lalace | [Dawo da kuɗaɗe ta ƙwararru](#professional-recovery-when-you-do-not-have-the-seed). Kada ku taɓa aika jumlolin dawowa da wallet ko maballin kashe kudi da ke aiki ga wanda ya tuntube ku ba tare da kun nema ba. |
+| Jumlar dawowa da wallet ko maballin kashe kudi da ake tallafawa wanda ba na **Sprout** ba, daga wallet na yanzu ko wanda aka kula da shi kwanan nan, har da tsofaffin bayanan YWallet Zcash | [Zkool](#fund-recovery-with-zkool) |
+| **Viewing key kaɗai** | Zkool na iya shigo da viewing keys da ake tallafawa don karatu kawai, amma viewing key ba zai ba da izinin kashe kuɗi don dawo da su ba. Ku nemo seed ko maballin kashe kudi da ya dace. |
+| Seed mai kalmomi 24 na **Zecwallet Lite** | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) |
+| Zecwallet Lite ko zcashd `wallet.dat`, ko maballin kashe kudi na Sapling shi kaɗai | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Ku yi amfani da [v2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (13 ga Nuwamba, 2026) ko na baya-bayan nan: wannan ita ce sigar NU7, kuma ƙungiyar Argos tana roƙon masu amfani da sigar 1.6.1 da na baya su sabunta kafin su sake yin wani sabon sweep. |
+| Kayan Sprout (ma'aunin kuɗin `zc...` a cikin `wallet.dat`, ko maballin kashe kudi na Sprout) | Babu kayan aiki da zai iya matsar da su tun daga NU7; duba bayanin da ke saman wannan shafi. Ku adana su lafiya. Hanyar tsohon sidecar a cikin [cikakken jagorar fage](/research/zec-pool-migration/view) ba ta aiki a Mainnet kuma. |
+| Babu seed ko maballin kashe kudi mai aiki, amma kuna da na'urar da ke kulle, kalmar sirri da kuka manta, ko faifan ajiya da ya lalace | [Maido da kuɗi ta ƙwararru](#professional-recovery-when-you-do-not-have-the-seed). Kada ku taɓa aika seed ko maballin kashe kudi mai aiki ga wanda ya tuntube ku ba tare da kun nemi hakan ba. |
 
-## Tsofaffin kuɗaɗe masu kariya ta sirri: Sprout, Sapling da Orchard
+## Tsofaffin kuɗin sirri: Sprout, Sapling da Orchard
 
-Tsofaffin kuɗaɗe masu kariya ta sirri na ZEC na iya buƙatar a ƙaura da su yayin dawo da su. Hanyar za ta danganta da pool mai kariya ta sirri da ke riƙe da kuɗaɗen a yanzu.
+Ana iya buƙatar ƙaurar da tsoffin kuɗin sirri na ZEC a matsayin wani ɓangare na dawo da kuɗi. Hanyar ta danganta da pool ɗin sirri da ke riƙe da kuɗin a halin yanzu.
 
-### Wace hanya ce ta dace da wane pool
+### Wace hanya ta dace da wane pool
 
-| Kuɗaɗenku suna cikin | Hanyar ƙaura | Abin da za ku yi |
+| Kuɗinku suna cikin | Hanyar ƙaura | Abin da za ku yi |
 | --- | --- | --- |
-| **Sprout** | **Sprout → Sapling → Ironwood** (ba zai yiwu kuma ba) | Tun da aka fara aikin NU7 (tubalin bayanai na 3,543,405), ba za a iya matsar da kuɗaɗen Sprout a Mainnet ba; duba bayanin da ke sama. Ku kiyaye maballin kashe kudi na `wallet.dat` ko Sprout. Argos 2.0.0 ya cire bincike da kashe kuɗaɗen Sprout, kuma tsohuwar hanyar sidecar ta dogara da mu'amalar kudi ta sigar 4, wadda NU7 ke hanawa. |
-| **Sapling** | **Sapling → Ironwood** | Ba a buƙatar yanayin dawo da kuɗaɗe na Sprout. Ku yi amfani da wallet na yanzu da zai iya dawo da ko kashe kuɗaɗen takamaiman asusun Sapling ɗinku, tare da gina mu'amalar kudi ta Ironwood. Tallafin Ironwood kaɗai ba ya tabbatar da cewa ana tallafa wa dawo da tsohon Sapling. |
-| **Orchard** | **Orchard → Ironwood** | Ana iya fitar da kuɗaɗen Orchard ne kawai. Ku yi amfani da tsarin ƙaura daga Orchard zuwa Ironwood da aka gina a cikin wallet na yanzu mai jituwa. Duba [Kuɗaɗen da aka dawo da su da pool na Ironwood](#recovered-funds-and-the-ironwood-pool). |
+| **Sprout** | **Sprout → Sapling → Ironwood** (ba zai yiwu kuma ba) | Tun da aka kunna NU7 (tubalin bayanai na 3,543,405), ba za a iya matsar da kuɗin Sprout a Mainnet ba; duba bayanin da ke sama. Ku adana maballin kashe kudi na `wallet.dat` ko Sprout lafiya. Argos 2.0.0 ya cire bincike da kashe kuɗin Sprout, kuma hanyar tsohon sidecar ta dogara da mu'amalar kudi ta sigar 4 da NU7 ke hanawa. |
+| **Sapling** | **Sapling → Ironwood** | Ba a buƙatar yanayin dawo da kuɗi na Sprout. Ku yi amfani da wallet na yanzu da zai iya dawo da ko kashe kuɗin asusunku na Sapling na musamman, sannan ya gina mu'amalar kudi ta Ironwood. Tallafin Ironwood kaɗai ba ya tabbatar da tallafin dawo da kuɗin tsohon Sapling. |
+| **Orchard** | **Orchard → Ironwood** | Orchard na fita ne kawai. Ku yi amfani da tsarin ƙaura daga Orchard zuwa Ironwood da ke cikin wallet na yanzu mai dacewa. Duba [Kuɗin da aka dawo da su da kuma pool na Ironwood](#recovered-funds-and-the-ironwood-pool). |
 
-### Tsarin yanke shawara mai tambayoyi biyar
+### Tsarin yanke shawara na tambayoyi biyar
 
-1. **Shin Sprout ne?** Jumlolin dawowa da wallet kaɗai suna nuna hanyar dawo da kuɗaɗe ta zamanin Sapling/Orchard na baya, ba ta Sprout ba. Adireshin karbar kudi na `zc...`, ko wallet da aka dawo da shi wanda ya nuna ma'aunin kuɗin Sprout, yana nuna Sprout.
-2. **Wane irin bayanan dawo da kuɗaɗe kuke da su?** Ku nemo `wallet.dat`, tsohuwar kwamfuta ko datadir, madadin `z_exportwallet`, ko maballin kashe kudi na Sprout da aka fitar. Adireshin karbar kudi na `zc...` kaɗai bai isa ba.
-3. **Argos ko tsohuwar hanyar sidecar?** Game da Sprout, babu ɗaya daga cikinsu da ke aiki tun daga NU7: ku riƙe makullan kuma ku tsaya a nan. Don kuɗaɗen bayyane ga jama'a, ko kuɗaɗen Sapling ko Orchard a cikin `wallet.dat`, ku yi amfani da jumlolin dawowa da wallet ko fayil na Zecwallet Lite, ko maballin kashe kudi na Sapling kaɗai, tare da [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) 2.0.0 ko sabo.
-4. **Shin kuna da datadir na zcashd da ya daidaita kuma ba a yanke tsofaffin bayanansa ba?** Wannan yana da muhimmanci ne kawai ga tsohuwar hanyar sidecar. Ku kwafi bayanan node da ake da su ne kawai bayan an rufe shi yadda ya kamata; in ba haka ba, jagorar filin ta ƙunshi zaɓuɓɓukan amfani da snapshot ko farawa daga farko.
-5. **Ina kuɗaɗen za su ƙare?** **Ironwood.** Sprout yana bi ta Sapling da farko saboda babu mu'amalar kudi guda ɗaya kai tsaye daga Sprout zuwa Ironwood. Kada ku tsaya a Sapling.
+1. **Shin kuɗin Sprout ne?** Jumlar dawowa da wallet kaɗai tana nuna hanyar dawo da kuɗin zamani ta Sapling/Orchard, ba ta Sprout ba. Adireshin `zc...`, ko wallet da aka maido da shi wanda ke nuna ma'aunin kuɗin Sprout, yana nuna Sprout.
+2. **Wane kayan dawo da kuɗi kuke da shi?** Ku nemo `wallet.dat`, tsohuwar kwamfuta ko datadir, ajiyar `z_exportwallet`, ko maballin kashe kudi na Sprout da aka fitar. Adireshin `zc...` shi kaɗai bai isa ba.
+3. **Argos ko tsohon sidecar?** Ga Sprout, babu ɗayansu da ke aiki tun daga NU7: ku adana maballan ku tsaya a nan. Ga kuɗin bayyane ga jama'a, Sapling ko Orchard da ke cikin `wallet.dat`, seed ko fayil na Zecwallet Lite, ko maballin kashe kudi na Sapling shi kaɗai, ku yi amfani da [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) 2.0.0 ko na baya-bayan nan.
+4. **Shin kuna da datadir na zcashd da aka daidaita kuma ba a rage bayanansa ba?** Wannan yana da muhimmanci ne kawai ga hanyar tsohon sidecar. Ku kwafi bayanan node da suke akwai bayan an kashe shi yadda ya kamata; in ba haka ba, jagorar fage ta ƙunshi zaɓin snapshot ko farawa daga farko.
+5. **A ina kuɗin za su ƙare?** **Ironwood.** Sprout ya fara wucewa ta Sapling domin babu mu'amalar kudi guda ɗaya kai tsaye daga Sprout zuwa Ironwood. Kada ku tsaya a Sapling.
 
-### Cikakken Jagorar Ƙaura daga Pool na ZEC
+### Cikakken Jagorar Ƙaurar Pool na ZEC
 
-Don cikakken bayani kan ƙaura, har da hanyoyin dawo da kuɗaɗe dalla-dalla, umarni, kuɗin sarrafa mu'amalar, buƙatun na'urori, la'akarin sirri, warware matsaloli, da bayanan tushe, ku karanta cikakkiyar jagorar.
+Don cikakken jagorar ƙaura, ciki har da cikakkun hanyoyin dawo da kuɗi, umarni, kuɗin sarrafa mu'amalar, buƙatun kayan aiki, la'akari game da sirrin kudi, warware matsaloli, da bayanan tushe, ku karanta cikakkiyar jagorar.
 
-**Siga ta 1.1 · An sabunta 18 ga Satumba, 2026**
+**Sigar 1.1 · An sabunta a ranar 18 ga Satumba, 2026**
 
-[Karanta cikakkiyar Jagorar Ƙaura daga Pool na ZEC a cikin ZecHub](/research/zec-pool-migration/view)
+[Karanta cikakkiyar Jagorar Ƙaurar Pool na ZEC a ZecHub](/research/zec-pool-migration/view)
 
-## Dawo da Kuɗaɗe da Zkool
+## Dawo da Kuɗi da Zkool
 
-[Zkool](https://github.com/hhanh00/zkool2/releases) shi ne magajin Zcash da ake kula da shi na YWallet, daga mai habbaka manhaja ɗaya. Yana tallafa wa hanyoyin dawo da kuɗaɗen bayyane ga jama'a da na zamani masu kariya ta sirri, har da tsofaffin makullan Sapling, amma **ba Sprout ba**.
+[Zkool](https://github.com/hhanh00/zkool2/releases) shi ne maye gurbin YWallet da mai habbaka manhaja ɗaya ke kula da shi, kuma ya dace da Zcash. Yana tallafa wa hanyoyin dawo da kuɗi na bayyane ga jama'a da na sirri na zamani, har da tsofaffin maballan Sapling, amma **ba ya tallafa wa Sprout**.
 
-An tattauna yanayi biyu a nan:
+An yi bayani kan yanayi biyu a nan:
 
-1. **Dawo da asusu** daga jumlolin dawowa da wallet, maballin sirri, ko viewing key
-2. **Yin sweep da kuɗaɗe** daga wallet da ya taɓa tallafa wa adireshoshin bayyane ga jama'a kawai
+1. **Maido da asusu** daga jumlar dawowa da wallet, maballin sirri, ko viewing key
+2. **Kwashe kuɗi** daga wallet da ke tallafa wa adireshoshin bayyane ga jama'a kawai
 
-### 1) Dawo da Asusu
+### 1) Maido da Asusu
 
-1. Ku shigar da Zkool daga shafin [sakin sigogi](https://github.com/hhanh00/zkool2/releases), sannan ku buɗe shi
-2. A kan **Manajan Asusu** (babban shafi), ku taɓa maɓallin **+** don zuwa allon **Sabon Asusu**
-3. Ku shigar da **Sunan Asusu** don gane wannan asusu
-4. Ku kunna **Dawo da Asusu?**. Hakan zai nuna filayen maɓalli da tsayin tubali na farko
-5. Ku liƙa maɓallinku a cikin **Maɓalli (Jumlolin Dawowa da Wallet, Maballin Sirri, ko Viewing Key)**. Zkool yana karɓar jumlolin dawowa da wallet, makullan sirri na Sapling, makullan faɗaɗa na bayyane ga jama'a, da viewing key da ake tallafawa. Viewing key na karanta bayanai kawai, kuma ba zai iya ba da izinin kashe kuɗi ba.
-6. Ku shigar da **Tsayin Tubalin Farko** na tsohon asusu. Zkool ba ya bincika tubalan da suka gabaci wannan tsayi, don haka idan ba ku da tabbas, ku zaɓi tsayin da ya gabaci farkon aikin wallet ɗin. Idan kun sa tsayin tubalin farko ya yi nisa, hakan na iya sa mu'amalar kudi ta gaske ta ɓace daga gani.
+1. Ku girka Zkool daga [shafin sakin sigogi](https://github.com/hhanh00/zkool2/releases), sannan ku buɗe shi
+2. A shafin **Account Manager** (babban shafi), ku taɓa maɓallin **+** don zuwa shafin **New Account**
+3. Ku shigar da **Account Name** don gane wannan asusun
+4. Ku kunna **Restore Account?**. Wannan zai nuna filayen maballi da tsayin tubalin bayanai na farkon wallet
+5. Ku manna maballinku a **Key (Seed Phrase, Private Key, ko Viewing Key)**. Zkool na karɓar jumlolin dawowa da wallet, maballan sirri na Sapling, extended keys na bayyane ga jama'a, da viewing keys da ake tallafawa. Viewing key na karatu kawai ne kuma ba zai ba da izinin kashe kuɗi ba.
+6. Ku shigar da **Birth Height** na tsohon asusu. Zkool ba ya bincika tubalan bayanai kafin wannan tsayi, saboda haka ku zaɓi tsayi da ya gabaci farkon amfani da wallet idan ba ku da tabbas. Idan an saita tsayin farkon wallet ya yi latti, hakan na iya sa a ga kamar wasu mu'amalar kudi sun ɓace.
 
 ![Zkool New Account screen with Restore Account and Advanced Options both turned on](/content-images/zkool-restore-account-60b1d2777e.webp)
 
-7. Ku adana asusun, sannan ku daidaita shi
+7. Ku ajiye asusun, sannan ku daidaita shi
 
-### Dawo da jumlolin dawowa da wallet daga wani wallet
+### Maido da seed daga wani wallet
 
-Idan jumlolin dawowa da wallet ɗin sun fito ne daga wallet mai bin ZIP 316 — har da ZODL (wanda a da ake kira Zashi), Zingo, ko zcashd — ku kunna **Zaɓuɓɓukan Ci-gaba** sannan ku kunna **Yi Amfani da Canjin Ciki** kafin adanawa.
+Idan seed ɗin ya fito daga wallet da ke bin ZIP 316 — har da ZODL (wanda a da ake kira Zashi), Zingo, ko zcashd — ku kunna **Advanced Options** sannan ku zaɓi **Use Internal Change** kafin ajiyewa.
 
-ZIP 316 yana amfani da adireshin canjin ciki dabam. Dawo da ɗaya daga cikin waɗannan asusu ba tare da kunna **Yi Amfani da Canjin Ciki** ba na iya sa kuɗaɗen canji su ɓace daga gani duk da cewa har yanzu suna nan.
+ZIP 316 yana amfani da wani adireshin ciki na canji na musamman. Maido da ɗaya daga cikin waɗannan asusu ba tare da kunna **Use Internal Change** ba na iya sa kamar sakamakon canji ya ɓace duk da cewa kuɗin suna nan.
 
-Akwai wasu filaye biyu a ƙarƙashin **Zaɓuɓɓukan Ci-gaba**:
+Akwai wasu filaye biyu a ƙarƙashin **Advanced Options**:
 
-- **Ƙarin Kalmar Sirri (na zaɓi)**, idan kawai wallet ɗin asali ya yi amfani da ita
-- **Fihirisar Asusu**, idan wallet ɗin asali ya ƙunshi asusu da dama a jumlolin dawowa da wallet guda. Kuɗaɗen na iya kasancewa a wata fihirisa
+- **Extra Passphrase (na zaɓi)**, idan wallet na asali ya yi amfani da ɗaya kawai
+- **Account Index**, idan wallet na asali yana da asusu da dama a seed ɗaya. Kuɗin na iya kasancewa ƙarƙashin wani index dabam
 
-> **Waɗannan biyun suna bayyana ne kawai idan akwai ingantattun jumlolin dawowa da wallet a filin Maɓalli.** Idan filin babu komai, ko yana ɗauke da maballin sirri ko viewing key, Zkool yana nuna **Yi Amfani da Canjin Ciki** da **H/W Ledger** kawai. Da farko ku liƙa jumlolin dawowa da wallet, sannan ku buɗe Zaɓuɓɓukan Ci-gaba.
+> **Waɗannan biyun suna bayyana ne kawai idan akwai ingantacciyar jumlar dawowa da wallet a filin Key.** Idan filin babu komai, ko yana ɗauke da maballin sirri ko viewing key, Zkool yana nuna **Use Internal Change** da **H/W Ledger** kawai. Ku fara manna seed ɗin, sannan ku buɗe Advanced Options.
 
-### 2) Yin Sweep da Kuɗaɗe daga Wallet Mai Bayyane ga Jama'a Kawai
+### 2) Kwashen Kuɗi daga Wallet Mai Bayyane Kawai
 
-Idan tsohon wallet ko asusu ya riƙe **kuɗaɗen bayyane ga jama'a na ZEC kawai**, ku fara dawo da asusun, ku nemo duk adireshoshin bayyane ga jama'a da aka yi amfani da su, sannan ku matsar da kuɗaɗen zuwa wurin da ake karɓar kuɗaɗe masu kariya ta sirri a yanzu wanda kuke da iko da shi. Kada ku ɗauka cewa tsohuwar alamar kasuwancin wallet ta kasance mai bayyane ga jama'a kawai koyaushe; wasu kayayyaki sun ƙara tallafin kuɗaɗe masu kariya ta sirri a sigogi na baya.
+Idan tsohon wallet ko asusun yana riƙe da **ZEC na bayyane ga jama'a kawai**, ku fara maido da asusun, ku nemo kowane adireshin bayyane ga jama'a da aka yi amfani da shi, sannan ku matsar da kuɗin zuwa wurin sirri na yanzu da kuke da iko da shi. Kada ku ɗauka cewa wata tsohuwar alamar kasuwanci ta wallet ta kasance mai bayyane ga jama'a kawai; wasu kayayyaki sun ƙara tallafin kuɗin sirri a sigogin baya.
 
-1. Ku dawo da asusun ta amfani da matakan da ke sama
-2. Ku buɗe asusun, sannan ku je shafin **Karɓi Kuɗaɗe**
-3. Ku taɓa gilashin ƙara girma da ke saman mashaya (**Nemo wasu adireshoshin bayyane ga jama'a**). Wallets masu sauya adireshoshin karɓar kuɗi, kamar Ledger da Exodus, suna samar da adireshoshin bayyane ga jama'a da yawa daga jumlolin dawowa da wallet guda, kuma wannan aikin yana nemo waɗanda ke ɗauke da kuɗaɗe
-4. **Ku sake saita asusun sannan ku daidaita shi.** Adireshoshin da aka gano yanzu za su nuna ma'auninsu ne kawai a bincike na gaba, don haka tsallake wannan matakin zai sa a yi tunanin sweep ɗin bai gano komai ba
-5. Ku je shafin **Aika**. Kusa da ma'aunin kuɗin za ku ga maɓallan gumaka uku. Ba su da alamun rubutu, don haka ku nuna musu linzamin kwamfuta ko ku riƙe su na ɗan lokaci don ganin sunayensu:
-   - **Kare Ɗaya** (garkuwa mai zane kawai) yana matsar da kuɗaɗen adireshin bayyane ga jama'a ɗaya a kowane lokaci
-   - **Kare Duka** (garkuwa cike) yana matsar da komai daga dukkan adireshoshin bayyane ga jama'a lokaci guda
-   - **Cire Kariya Duka** (makulli a buɗe) yana matsar da kuɗaɗe ta wata hanya, zuwa adireshin bayyane ga jama'a
+1. Ku maido da asusun ta amfani da matakan da ke sama
+2. Ku buɗe asusun, sannan ku je shafin **Receive Funds**
+3. Ku taɓa alamar ƙara girma a saman mashaya (**Find other transparent addresses**). Wallets da ke sauya adireshi, kamar Ledger da Exodus, suna samar da adireshoshin bayyane ga jama'a da yawa daga seed ɗaya, kuma wannan yana gano waɗanda ke riƙe da kuɗi
+4. **Ku sake saita asusun sannan ku daidaita shi.** Sabbin adireshoshin da aka gano za su nuna ma'auninsu ne kawai a bincike na gaba, saboda haka tsallake wannan mataki zai sa kamar aikin kwashe kuɗi bai gano komai ba
+5. Ku je shafin **Send**. Kusa da ma'aunin kuɗi za ku ga maɓallan gumaka uku. Ba su da sunaye a rubuce, saboda haka ku ɗora linzamin kwamfuta a kansu ko ku danna su na ɗan lokaci don ganin sunayensu:
+   - **Shield One** (garkuwa mai layin waje) yana matsar da adireshin bayyane ga jama'a guda ɗaya a kowane lokaci
+   - **Shield All** (garkuwa cikakkiya) yana matsar da komai daga dukkan adireshoshin bayyane ga jama'a lokaci ɗaya
+   - **Unshield All** (makulli buɗe) yana matsar da kuɗi ta ɗayan hanyar, zuwa adireshin bayyane ga jama'a
 
-> **Kare Ɗaya shi ne zaɓin da ya fi kiyaye sirri.** Kare adireshoshi da yawa a mu'amalar kudi guda yana bayyana wa jama'a cewa mutum ɗaya ne ya mallake su. Zkool yana yin gargaɗi game da wannan da kansa kafin ya kunna Kare Duka.
+> **Shield One shi ne zaɓin da ya fi kare sirri.** Kariya ta sirri ga adireshoshi da dama a mu'amalar kudi ɗaya tana bayyana wa jama'a cewa mutum ɗaya ne ke da su. Zkool yana gargadin wannan da kansa kafin gudanar da Shield All.
 
 6. Ku duba mu'amalar kudi, sannan ku aika ta
 
-Cire Kariya Duka yana da amfani idan ana cire kuɗaɗe zuwa dandali na cinikin kudaden dijital da ke karɓar adireshoshin bayyane ga jama'a kawai. Maɓallan kariya suna bayyana ne kawai idan asusun yana da adireshin karɓar kuɗi mai kariya ta sirri, kuma Cire Kariya Duka yana bayyana ne kawai idan yana da adireshin bayyane ga jama'a.
+Unshield All yana da amfani idan ana cire kuɗi zuwa dandali na cinikin kudaden dijital da ke karɓar adireshoshin bayyane ga jama'a kawai. Maɓallan kariya ta sirri suna bayyana ne kawai idan asusun yana da adireshin sirri, kuma Unshield All yana bayyana ne kawai idan yana da adireshin bayyane ga jama'a.
 
 ## Zecwallet Lite da dawo da tsohon wallet da Argos
 
-Ba a ƙara kula da [Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite), kuma an adana ma'ajiyar lambobinsa a matsayin tsohuwar ma'ajiya. Yadda yake samar da makullai daga jumlolin dawowa da wallet ya bambanta da tsarin da wallets na yanzu ke amfani da shi, don haka shigo da jumloli iri ɗaya cikin wallet na zamani na iya kasa gano kuɗaɗen da ke cikin ƙarin adireshoshin da Zecwallet Lite ya samar. [Argos](https://argos.sovright.com), daga Sovright, shiri ne na kwamfutar tebur don dawo da kuɗaɗe a irin wannan yanayi da sauran tsofaffin yanayen dawo da kuɗaɗe.
+[Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) ba a kula da shi kuma, kuma an adana ma'ajiyar lambar sa. Yadda yake samar da maballan daga seed ya bambanta da tsarin da wallets na yanzu ke amfani da shi, saboda haka shigo da jumla ɗaya cikin wallet na zamani na iya kasa samun kuɗin da ke riƙe a ƙarin adireshoshin da Zecwallet Lite ke samarwa. [Argos](https://argos.sovright.com), daga Sovright, wurin dawo da kuɗi ne na kwamfuta da aka gina don wannan da sauran yanayin dawo da tsofaffin kuɗi.
 
-Argos yana karanta jumlolin dawowa da wallet da fayilolin wallet na Zecwallet Lite, zcashd `wallet.dat`, da makullan kashe kudi na Sapling faɗaɗa kaɗai, sannan yana dawo da kuɗaɗen bayyane ga jama'a, na Sapling da Orchard daga gare su. Tun daga sigar 2.0.0, ba ya ƙara bincika ko kashe kuɗaɗen Sprout: idan fayil ɗin wallet yana ɗauke da bayanan Sprout, Argos yana gano su, yana bayyana ƙuntatawar NU7, sannan yana dawo da sauran makullan. Argos kayan aikin dawo da kuɗaɗe ne, ba wallet na yau da kullum ba: ku bincika bayanan asali a kwamfutarku, ku bincika, sannan ku tura kuɗaɗen zuwa wallet da ake kula da shi wanda kuke da iko da shi.
+Argos yana karanta seeds da fayilolin wallet na Zecwallet Lite, zcashd `wallet.dat`, da extended spending keys na Sapling shi kaɗai, kuma yana dawo da kuɗin bayyane ga jama'a, na Sapling da na Orchard daga gare su. Tun daga sigar 2.0.0, ba ya bincika ko kashe kuɗin Sprout: idan fayil ɗin wallet yana riƙe da bayanan Sprout, Argos yana gano su, ya bayyana takunkumin NU7, sannan ya dawo da sauran maballan. Argos kayan aikin dawo da kuɗi ne, ba wallet na yau da kullum ba: ku bincika kayan asali a na'urar ku, ku yi scan, sannan ku kwashe kuɗi zuwa wallet da ake kula da shi wanda kuke da iko da shi.
 
-Least Authority [ya tantance](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf) kayan aikin. Dawo da kuɗaɗe kyauta ne. Yayin sweep, ana iya ba da zaɓi na bayar da gudummawa ga Sovright.
+Least Authority [an tantance](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf) kayan aikin. Dawo da kuɗi kyauta ne. Za a iya ba da gudummawa ga Sovright da zaɓinku yayin kwashe kuɗi.
 
-> **Kada ku taɓa shigar da jumlolin dawowa da wallet a gidan yanar gizo.** Shafin Argos don sauke shirin da [jagorar mai amfani](https://argos.sovright.com/guide.html) ne kawai. Makullan suna nan a cikin shirin kwamfutar tebur mai sa hannun dijital. Ana tantance sahihanci a cikin na'urar ta amfani da lambar binciken BIP-39. Filin jumlolin dawowa da wallet yana sharewa da zarar binciken ya fara. Duk wanda ya turo muku saƙo yana neman jumlolin dawowar don …taimakawa wajen dawo da kuɗaɗenku… zamba yake yi muku.
+> **Kada ku taɓa shigar da seed a wani shafin yanar gizo.** Shafin Argos na sauke manhaja da [jagorar mai amfani](https://argos.sovright.com/guide.html) kawai ne. Maballan suna nan cikin manhajar kwamfuta mai sa hannun dijital. Ana tantance seed a na'urar ku bisa lambar duba BIP-39. Filin seed yana gogewa da zarar scan ya fara. Duk wanda ya aiko muku da saƙo yana neman seed ɗin nan …don ya taimaka wajen dawo da kuɗinku… yana zamba.
 
 ### Kafin ku buɗe Argos
 
-1. Ku sauke shirin kwamfutar tebur daga [shafin hukuma na Argos](https://argos.sovright.com) ko shafin sakin sigogin [GitHub](https://github.com/sovright/argos/releases). Ku tantance lambobin bincike ko sa hannun dijital idan an wallafa su.
-2. Ku yi amfani da **Argos 2.0.0 ko sabo**. [2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (13 ga Nuwamba, 2026) yana sabunta jadawalin yarjejeniyar nodes na NU7, har da zaɓin reshen mu'amalar kudi, lokacin ƙarewa da iyakokin ayyukan kuɗi masu kariya ta sirri, kuma yana raba manyan sweep zuwa rukuni-rukuni. Masu amfani da sigar 1.6.1 ko tsohuwa su sabunta kafin su sake yin sweep. Idan dawo da kuɗaɗe ya tsaya cak a tsohuwar sigar, ku riƙe ainihin fayil ɗin wallet da tsoffin bayanan dawo da kuɗaɗe: sabuntawa ba ya sa tsofaffin mu'amalar kudi masu sa hannun dijital su zama ingantattu. Ku duba matsayin mu'amalar kudi da aka adana, sannan ku sake yin sabon bincike ku duba shawarar kafin sake yin sweep.
-3. Ku yi aiki a kan kwamfutar da kuka amince da ita. Zai fi kyau a rufaffen bayanan dukkan diski. Kada ku raba allonku yayin da jumlolin dawowa da wallet, kalmar sirri, ko maballin kashe kudi ke bayyane.
-4. Ku shirya Unified Address na inda za a aika kuɗaɗe daga wallet da ake kula da shi wanda kuke da iko da shi, kamar [ZODL](https://zodl.com/). Ku tabbatar da adireshin a cikin wallet ɗin kafin ku liƙa shi a cikin Argos.
+1. Ku sauke manhajar kwamfuta daga [shafin Argos na hukuma](https://argos.sovright.com) ko shafin sakin sigogi na [GitHub](https://github.com/sovright/argos/releases). Ku tantance checksum ko sa hannun dijital idan an wallafa su.
+2. Ku yi amfani da **Argos 2.0.0 ko na baya-bayan nan**. [2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (13 ga Nuwamba, 2026) ya sabunta jadawalin yarjejeniyar nodes na NU7, har da zaɓin reshen mu'amalar kudi, lokacin ƙarewa da iyakokin ayyukan sirri, kuma yana raba kwashe manyan kuɗi zuwa rukuni-rukuni. Masu amfani da sigar 1.6.1 da ta gabace ta su sabunta kafin su sake yin wani sabon aikin kwashe kuɗi. Idan aikin dawo da kuɗi ya katse a tsohuwar siga, ku ajiye ainihin wallet da tsoffin bayanan dawo da kuɗi: sabuntawa ba zai sa tsoffin mu'amalar kudi da aka sa wa hannu su zama masu inganci ba. Ku duba matsayin mu'amalar kudi da aka ajiye, sannan ku sake yin scan ku duba shirin kafin sake kwashe kuɗi.
+3. Ku yi amfani da kwamfutar da kuka amince da ita. Ku fi son rufaffen faifai gaba ɗaya. Kada ku raba allon yayin da seed, jumlar sirri, ko maballin kashe kudi ke bayyane.
+4. Ku shirya Unified Address na wurin karɓar kuɗi daga wallet na yanzu da ake kula da shi wanda kuke da iko da shi, kamar [ZODL](https://zodl.com/). Ku tabbatar da adireshin a cikin wannan wallet kafin ku manna shi a Argos.
 
-### Dawo da kuɗaɗe daga jumlolin dawowa da wallet
+### Dawo da kuɗi ta seed
 
-1. Ku buɗe Argos, sannan ku zaɓi **Ina da jumlolin dawowa da wallet na kalmomi 24**. Ba a buƙatar fayil ɗin wallet don dawo da kuɗaɗe daga jumlolin dawowa da wallet.
-2. Ku liƙa jumlolin, sannan ku danna **Tabbatar da jumlolin dawowa da wallet**. Idan ya ce jumlolin dawowar suna da inganci, ku ci gaba.
-3. Ku shigar da **tsayin tubalin ranar haihuwa**, ko mafi kusancin ƙiyasin lokacin da aka ƙirƙiri wallet ɗin. Zaɓin tsayi da ya gabata yana ɗaukar lokaci mai tsawo, amma ya fi aminci fiye da ƙiyasin tsayi da ya yi nisa.
-4. A ƙarƙashin sarrafawar uwar garken, ku yi amfani da saitin uwar garken na yanzu, ko ku shigar da URLs na lightwalletd. Ana gwada URLs da aka raba da waƙafi bisa jerinsu. Misalan jama'a:
+1. Ku buɗe Argos, sannan ku zaɓi **I have my 24-word seed phrase**. Ba a buƙatar fayil ɗin wallet don dawo da kuɗi ta seed.
+2. Ku manna jumlar, sannan ku danna **Validate seed**. Idan ya nuna seed ɗin ingantacce ne, ku ci gaba.
+3. Ku shigar da [**tsayin tubalin bayanai na ranar haihuwa**](../using-zcash/wallet-birthday-height), ko ƙiyasin mafi kusa da lokacin da aka ƙirƙiri wallet ɗin. Tsayi da ya gabata zai ɗauki lokaci, amma ya fi aminci da zato na latti.
+4. A ƙarƙashin sarrafa sabar, ku yi amfani da saitin sabar na yanzu, ko ku shigar da URLs na lightwalletd. Ana gwada URLs da aka raba da waƙafi bisa jerin da aka jera su. Misalan jama'a:
 
    `https://zec.rocks:443,https://zec-node.cakewallet.com:443,https://na.zec.rocks:443`
 
-5. Ku liƙa Unified Address ɗin da za a aika kuɗaɗe zuwa gare shi.
-6. Ku danna **fara bincike**. Wannan na iya ɗaukar mintuna ko kwanaki bisa ga tsayin ranar haihuwa. Kuna iya fita ku sake buɗe wannan wurin aiki; binciken zai ci gaba.
-7. Bayan binciken ya ƙare, ku duba ma'aunan kuɗaɗe, ƙiyasin kuɗin sarrafa mu'amalar, da adireshin da za a aika kuɗaɗe zuwa gare shi, sannan ku danna **yi sweep**.
+5. Ku manna Unified Address na wurin karɓar kuɗi.
+6. Ku danna **start scan**. Wannan na iya ɗaukar mintuna ko kwanaki bisa tsayin ranar haihuwa. Kuna iya fita, sannan ku sake buɗe wurin aikin ɗaya; scan ɗin zai ci gaba.
+7. Idan scan ya ƙare, ku duba ma'aunin kuɗi, ƙiyasin kuɗin sarrafa mu'amalar, da adireshin inda za a aika, sannan ku danna **sweep**.
 
-Aika sweep ba za a iya warwarewa ba. Ku riƙe ainihin fayil ɗin wallet har sai an yi sweep ga duk pool ɗin da ya dace, kuma wallet ɗin da za a aika kuɗaɗe zuwa gare shi ya nuna kuɗaɗen da ake tsammani. Bayan an gama dawo da kuɗaɗe, ku daina amfani da tsofaffin bayanan sirri maimakon ci gaba da amfani da su don sabbin ayyuka.
+Aika aikin kwashe kuɗi ba ya juyuwa. Ku ajiye ainihin fayil ɗin wallet har sai an kwashe kuɗin daga dukkan pool ɗin da ya shafa, kuma wallet ɗin wurin karɓar kuɗi ya nuna adadin da ake tsammani. Da zarar an kammala dawo da kuɗi, ku daina amfani da tsoffin sirrikan don sababbin ayyuka.
 
-### Fayilolin wallet da makullan kaɗai
+### Fayilolin wallet da maballan su kaɗai
 
-A allon maraba, **Ina da fayil ɗin wallet** ya shafi fayil na Zecwallet Lite, zcashd `wallet.dat`, ko makullan kashe kudi na Sapling faɗaɗa kaɗai. Ba za a iya sake yin sweep da makullan kashe kudi na Sprout kaɗai ba (duba bayanan [Sprout](#sprout-notes)).
+A shafin maraba, **I have a wallet file** yana nufin fayil na Zecwallet Lite, zcashd `wallet.dat`, ko extended spending keys na Sapling su kaɗai. Ba za a iya kwashe kuɗi da maballan kashe kudi na Sprout su kaɗai kuma ba (duba bayanan [Sprout](#sprout-notes)).
 
-Argos yana karanta fayilolin wallet ba tare da gyara su ba. Idan an ɓoye wallet ɗin, ku shigar da kalmar sirri idan an tambaye ku; ana amfani da ita a ƙwaƙwalwar kwamfuta kuma ba a rubuta ta a faifai. Ku duba adadin makullan bayyane ga jama'a, na Sapling, da na Sprout kafin ku fara bincike.
+Argos yana karanta fayilolin wallet ba tare da gyara su ba. Idan an rufaffen wallet, ku shigar da jumlar sirri idan an tambaye ku; ana amfani da ita a ƙwaƙwalwar na'urar kuma ba a rubuta ta a faifai. Ku duba adadin maballan bayyane ga jama'a, na Sapling, da na Sprout kafin ku fara scan.
 
-Ba a karɓar viewing key don sweep saboda ba za su iya ba da izinin kashe kuɗi ba.
+Ba a karɓar viewing keys don kwashe kuɗi domin ba sa ba da izinin kashe su.
 
 ### Bayanan Sprout
 
-Argos 1.x na iya bincika kuɗaɗen Sprout da yin sweep da su zuwa Sapling. NU7 yana hana mu'amalar kudi ta sigar 4, wadda ita ce hanya kaɗai da za a iya kashe kuɗaɗen Sprout, saboda haka [Argos 2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) ya cire bincike da kashe kuɗaɗen Sprout. Shigo da wallet har yanzu yana gano bayanan Sprout kuma yana bayyana ƙuntatawar yayin da yake dawo da makullan da ake tallafawa.
+Argos 1.x na iya bincika Kimar kudi ta sirri na Sprout sannan ya kwashe su zuwa Sapling. NU7 yana hana mu'amalar kudi ta sigar 4, ita ce kawai tsarin da zai iya kashe kuɗin Sprout, saboda haka [Argos 2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) ya cire bincike da kashe kuɗin Sprout. Shigo da wallet har yanzu yana gano bayanan Sprout kuma yana bayyana takunkumin yayin da yake dawo da maballan da ake tallafawa.
 
-Idan kuna riƙe da kuɗaɗen Sprout, ku kiyaye `wallet.dat`, maballin kashe kudi na Sprout da duk wani wurin binciken da zai iya kashe kuɗaɗe wanda tsohon Argos ya rubuta. ZIP 2003 ba ya ƙona kuɗaɗen Sprout kuma yana barin yiwuwar wata hanyar dawo da kuɗaɗe a nan gaba, ko da yake babu wadda aka tsara a yanzu.
+Idan kuna da kuɗin Sprout, ku adana `wallet.dat`, maballin kashe kudi na Sprout da duk wani checkpoint da zai iya kashe kuɗi wanda tsohon Argos ya rubuta. ZIP 2003 ba ya ƙona kuɗin Sprout kuma yana barin yiwuwar hanyar dawo da kuɗi a nan gaba, duk da cewa babu wadda aka shirya.
 
-## Kuɗaɗen da aka dawo dasu da pool na Ironwood
+## Kuɗaɗen da aka dawo da su da pool na Ironwood
 
-Tun lokacin da aka kunna sabuntawar Ironwood (NU6.3) a ranar 28 ga Yuli, 2026, ana iya kashe kuɗi ne kawai daga pool na Orchard. Ba za a iya shigar da sabon ƙima cikinsa ba, kuma ƙimar da ke cikinsa tana fita ta tsarin daidaita kudin shiga da fita zuwa Ironwood.
+Tun bayan da sabuntawar Ironwood (NU6.3) ta fara aiki a ranar 28 ga Yuli 2026, pool na Orchard yana karɓar kashe kuɗi kawai. Ba za a iya shigar da sabon ƙima cikinsa ba, kuma ƙimar da ke cikinsa tana fita ta tsarin daidaita kudin shiga da fita [turnstile] zuwa Ironwood.
 
-Idan kuɗaɗen da kuka dawo dasu suna cikin Orchard, ku matsar da su zuwa Ironwood ta amfani da **tsarin ƙaura da aka gina a cikin wallet na yanzu**. Orchard ana iya fitar da kuɗi daga cikinsa kawai tun bayan NU6.3.
+Idan kuɗaɗen da kuka dawo da su suna cikin Orchard, ku matsar da su zuwa Ironwood ta amfani da **tsarin ƙaura da aka gina a cikin wallet na yanzu**. Orchard yana ba da damar fita kawai bayan NU6.3.
 
-Zkool 6.37.0 shi ne na yanzu tun daga 12 ga Nuwamba, 2026, kuma yana tallafa wa Ironwood. Ku yi amfani da sigar 6.35.0 ko wadda ta fi sabuwa: tsofaffin sigogi ba su san tsayin tubalin bayanai na kunna NU7 a Mainnet ba (tubalin bayanai na 3,543,405), don haka suna gina mu'amalar kudi bisa ƙa'idodin kafin NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)). Tsarin ƙaurarsa yana mai da hankali kan sirri, amma ba daidai yake da tabbatar da bin ƙa'idar ZIP 318 ba. Wasu wallet na yanzu na iya amfani da tsarin ƙaura a matakai irin na ZIP 318. Ku bi allon ƙaura da bayanan sakin sigar wallet ɗin da aka girka, maimakon ƙirƙirar adadin kuɗi ko jadawalin da ba a bayar ba.
+Zkool 6.37.0 shi ne na yanzu tun daga 12 ga Nuwamba 2026, kuma yana tallafa wa Ironwood. Ku yi amfani da 6.35.0 ko na baya-bayansa: tsofaffin sigogi ba su san tsayin tubalin bayanai da aka kunna Mainnet na NU7 (block 3,543,405) ba, don haka suna gina mu'amalar kudi bisa ƙa'idojin kafin NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)). An tsara ƙaurarsa bisa sirrin kudi, amma ba daidai yake da bin ƙa'idar ZIP 318 ba. Wasu wallet na yanzu na iya amfani da ƙaura ta matakai irin ta ZIP 318. Ku bi umarnin ƙaura na yanzu da ke cikin wallet ɗin da aka girka da bayanan sabbin sigoginsa, maimakon ƙirƙirar adadi ko jadawali na hannu.
 
-Ƙaura a matakai na iya buƙatar mu'amalar kudi da dama, don haka jimillar kudin sarrafa mu'amalar na iya fin ta canja wurin kuɗi sau ɗaya.
+Ƙaura ta matakai na iya amfani da mu'amalar kudi da yawa, don haka jimillar kudin sarrafa mu'amalar na iya wuce na tura kuɗi sau ɗaya.
 
-> **Ana iya ganin adadin kuɗin ƙaura ga jama'a.** Idan ƙima ta ratsa tsarin daidaita kudin shiga da fita, ana iya ganin adadin da tsayin tubalin bayanai a kan chain duk da cewa mai aikawa da mai karɓa suna da kariya ta sirri. Ku yi amfani da tsarin ƙaura na sirri ko na matakai da aka gina a cikin wallet idan sirri yana da muhimmanci, kuma ku yi amfani da sirrin matakin hanyar sadarwa kamar Tor ko wani amintaccen tsarin kare sirri idan ya dace. Sirrin hanyar sadarwa na iya ɓoye alaƙar IP ɗinku; ba ya ɓoye adadin kuɗin da aka nuna ga jama'a a lokacin ketarewar.
+> **Ana iya ganin adadin kuɗin da ake ƙaurawa.** Idan ƙima ta tsallaka tsarin daidaita kudin shiga da fita, ana iya ganin adadin da tsayin tubalin bayanai a kan blockchain, duk da cewa adireshin karbar kudi na mai aikawa da na mai karɓa suna nan Mai kariya ta sirri [shielded]. Ku yi amfani da tsarin ƙaura na sirri/na matakai da aka gina a cikin wallet idan sirrin kudi yana da muhimmanci, sannan ku yi amfani da sirrin hanyar sadarwa kamar Tor ko wani amintaccen tsarin kare sirri inda ya dace. Sirrin hanyar sadarwa na iya ɓoye alaƙar adireshin IP ɗinku; ba ya ɓoye adadin da ya tsallaka wanda jama'a za su iya gani.
 
-## Cikakken dawo da kuɗi da ZExCavator
+## Cikakken Maido da Kuɗi da ZExCavator
 
-[ZExCavator](https://github.com/zingolabs/zexcavator) wani aikin dawo da kuɗi na Zingo Labs **da ake ci gaba da yi** ne, wanda a halin yanzu ya fi mayar da hankali kan fayilolin wallet na Zecwallet Lite da ƙaura tsakanin tsarin wallet. A halin yanzu, README ɗinsa yana umartar masu neman dawo da kuɗi da su yi amfani da zaɓin fitarwa na **Zingolib** yayin da ake ci gaba da haɓaka cikakken tallafin ZeWIF.
+[ZExCavator](https://github.com/zingolabs/zexcavator) wani aikin maido da kuɗi ne na **ci gaba da aiki a kai** na Zingo Labs, wanda a halin yanzu ya fi mai da hankali kan fayilolin wallet na Zecwallet Lite da ƙaurar tsarin fayilolin wallet. A halin yanzu, fayil ɗin README ɗinsa yana umartar masu son dawo da kuɗi su yi amfani da zaɓin fitarwa na **Zingolib**, yayin da ake ci gaba da gina cikakken tallafin ZeWIF.
 
-Ku ɗauke shi a matsayin kayan aiki na ci gaba ko na yanayi na musamman, maimakon hanyar dawo da kuɗi ta farko. Ga jumlolin dawowa da wallet na Zecwallet Lite na yau da kullum, fayilolin wallet, zcashd `wallet.dat`, da maballan kashe kudi masu zaman kansu da ake tallafawa, ku fara gwada Argos. Ku tabbatar da duk abin da aka dawo da shi ta ZExCavator a cikin wallet da ake kulawa da shi kafin ku dogara da shi.
+Ku ɗauke shi a matsayin kayan aiki na ci-gaba/na yanayi na musamman, ba hanyar maido da kuɗi ta farko ba. Game da seed na Zecwallet Lite na yau da kullum, fayilolin wallet, zcashd `wallet.dat`, da maballan kashe kudi masu zaman kansu da ake tallafawa, ku fara gwadawa da Argos. Ku tabbatar da duk abin da aka dawo da shi ta ZExCavator a cikin wallet da ake kula da shi kafin ku dogara da shi.
 
-## Dawo da kuɗi ta ƙwararru idan ba ku da jumlolin dawowa
+## Maido da kuɗi ta ƙwararru idan ba ku da seed
 
-Idan jumlolin dawowa ko maballi sun ɓace, ba za a iya fara mayarwa da kanku ba. Wasu mutane a irin wannan yanayi suna amfani da kamfanin dawo da kuɗi na ƙwararru don kalmomin sirri da aka manta, matsalar kayan aiki, ko fayafai da ba za a iya karantawa ba.
+Idan seed ko maballi ya ɓace, ba za a iya fara maido da kuɗi da kuka shirya da kanku ba. Wasu mutanen da ke cikin wannan hali suna amfani da kamfanin ƙwararru don dawo da kalmomin sirri da suka manta, matsalolin na'urorin ajiya, ko fayafai da ba za a iya karantawa ba.
 
-Wannan hanyar ba ɗaya take da dawo da kuɗi da jumlolin dawowa da kuke da su ba. Kada ku ba duk wanda ya ce zai “dawo muku da kuɗi” jumlolin dawowa masu aiki. Wannan nau'in damfara ya zama ruwan dare.
+Wannan hanyar ba iri ɗaya ba ce da dawo da seed da kuke da shi. Kada ku miƙa seed mai aiki ga duk wanda ya ce zai “dawo muku da shi”. Yaudara ta wannan hanyar hidima ta zama ruwan dare.
 
-[Unciphered](https://unciphered.com) wani kamfani ne da ke yin wannan aiki da ma'aikatansa, kuma an yi rubuce-rubuce game da shi a wurare kamar Wired. Kamfani ne na dawo da kuɗaɗen crypto iri-iri, ba kayan aiki na musamman ga Zcash ba, kuma yana karɓar kuɗin aikin. ZecHub ba ya amincewa da kowane kamfanin dawo da kuɗi. Idan kuka zaɓi wannan hanya, ku tabbatar da sunan yankin hukuma da kanku, kuma ku ɗauka cewa duk wanda ya fara aiko muku da saƙon sirri mai zaman kansa damfara ne.
+[Unciphered](https://unciphered.com) wani kamfani ne da ke gudanar da wannan aikin da ma'aikatansa, kuma an yi rubutu game da shi a wurare kamar Wired. Kamfani ne na dawo da kuɗaɗen crypto gabaɗaya, ba kayan aiki na musamman ga Zcash ba, kuma yana cajin kuɗin aikin. ZecHub ba ya amincewa da wani kamfanin dawo da kuɗi. Idan kun zaɓi wannan hanya, ku tabbatar da yankin yanar gizon hukuma da kanku, kuma ku ɗauka cewa duk wanda ya fara turo muku saƙon sirri yaudara ne.
 
-Idan har yanzu kuna da jumlolin dawowa ko maballin kashe kudi masu aiki, ku fara da hanyar dawo da kuɗi da kanku, kamar Zkool ko Argos, a kan na'urar ku.
+Idan har yanzu kuna da seed ko maballin kashe kudi mai aiki, ku fara da hanyar maido da kuɗi da kuka shirya da kanku, kamar Zkool ko Argos a kan na'urarku.
 
 ## Ba a ƙara kula da YWallet
 
-An daɗe ana ba da shawarar YWallet a matsayin kayan aikin dawo da kuɗi a wannan shafi, kuma jagorori da dama na da suna ci gaba da ambatonsa.
+YWallet shi ne kayan aikin maido da kuɗi da aka ba da shawara a wannan shafi na dogon lokaci, kuma tsofaffin jagorori da yawa har yanzu suna nuna shi.
 
-Mai habbaka manhajarsa yanzu ya bayyana cewa YWallet ba ya ƙara tallafa wa Zcash tun bayan sabuntawar Ironwood, kuma yana jagorantar masu amfani da Zcash zuwa **Zkool**, magajinsa da ake ci gaba da kula da shi. Ku adana tsoffin kayan jumlolin dawowa/maballi na YWallet, amma kada ku fara sabon ƙaura na Zcash a cikin YWallet.
+Mai habbaka manhajarsa yanzu ya bayyana cewa YWallet ba ya ƙara tallafa wa Zcash tun bayan sabuntawar Ironwood, kuma yana tura masu amfani da Zcash zuwa **Zkool**, magajinsa da ake ci gaba da kula da shi. Ku adana tsoffin kayan seed/maballi na YWallet, amma kada ku fara sabon ƙaurar Zcash a cikin YWallet.
 
-Idan kun riga kuna da kayan dawo da kuɗi na Zcash daga YWallet, ku mayar da su a cikin Zkool ta hanyar jumlolin dawowa/maballi da ake tallafawa da aka bayyana a sama.
+Idan kun riga kuna da kayan dawo da kuɗin Zcash daga YWallet, ku dawo da su a cikin Zkool ta amfani da hanyar seed/maballi mai tallafi da aka bayyana a sama.
 
 ## Shafuka masu alaƙa
 
-- [Wallets](/using-zcash/wallets) - wallet ɗin da ake kula da su da shirye-shiryensu na Ironwood, ciki har da Argos
-- [Ironwood](/zcash-tech/ironwood) - abin da sabuntawar ta sauya da dalilin ƙaurar kuɗi
+- [Wallets](/using-zcash/wallets) - waɗanne wallet ake kula da su da kuma shirye-shiryensu na Ironwood, ciki har da Argos
+- [Ironwood](/zcash-tech/ironwood) - abin da haɓakawar ta sauya da kuma dalilin ƙaura kuɗi
 - [Memos](/using-zcash/memos) - yadda sakonnin sirri masu rufaffen bayanai ke aiki
 - [Viewing Keys](/zcash-tech/viewing-keys) - damar karantawa kawai ba tare da ikon kashe kuɗi ba
-- [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) - wuraren haɗin lightwalletd na jama'a da Argos za su iya amfani da su
-- [Argos jagorar mai amfani](https://argos.sovright.com/guide.html) - cikakken bayani daga hukuma daga Sovright
-- [Naomi Brockwell kan kayan aikin dawo da kuɗi](https://x.com/naomibrockwell/status/2079146521405333526) - bayanin yadda ake amfani da Argos da bayani kan dawo da kuɗi ta ƙwararru
+- [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) - wuraren haɗin lightwalletd na jama'a da Argos zai iya amfani da su
+- [Argos jagorar mai amfani](https://argos.sovright.com/guide.html) - cikakken jagorar amfani daga Sovright
+- [Naomi Brockwell on recovery tools](https://x.com/naomibrockwell/status/2079146521405333526) - jagorar amfani ta Argos da bayani kan dawo da kuɗi ta ƙwararru
+- [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) - bibiyi mu'amalar kudi ta ZEC ta cikin swap na THORChain ko gadar musayar kadarorin Blockchain ta NEAR (kyauta, ba ya buƙatar maballi, karantawa kawai)
+- [Zcash Refund Helper](https://cryppit.github.io/zec-refund-helper/) - matakan mayar da kuɗi na gadar musayar kadarorin Blockchain ta NEAR don ajiyar ZEC da ba ta taɓa ƙididdigewa ba (kyauta, ba ya buƙatar maballi, karantawa kawai)

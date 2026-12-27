@@ -121,9 +121,18 @@ ___
 
 ___
 
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- الموقع الإلكتروني: https://swap.shieldz.cash/swap/btc-to-zec
+- الوصف: مبادلات عبر السلاسل غير وصائية إلى ZEC ومنها. يتسابق كل عرض أسعار بين NEAR Intents وMaya Protocol، ويعرض كل مسار قبل أن ترسل. لا حاجة إلى حساب؛ تُعرض رسوم بنسبة 0.15% في عرض الأسعار. يُسلَّم ZEC إلى عنوان شفاف (t1 أو t3 أو tex1)، لذا احمه في محفظتك بعد ذلك.
+
+___
+
 ### Unpair
 
-<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - الموقع الإلكتروني: https://unpair.xyz
 - الوصف: قم بمبادلة (Swap) أي أصل بأصل آخر عبر المجمّع المحمي (shielded pool) الخاص بـ Zcash. اختر من يحتفظ بـ ZEC بين القفزتين: محفظة تُستخدم لمرة واحدة في متصفحك، أو خادم Unpair، أو محفظتك الخاصة بـ Zcash. لا يوجد حساب. مفتوح المصدر.
