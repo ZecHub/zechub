@@ -34,7 +34,7 @@ Older shielded ZEC may need to be migrated as part of recovery. The route depend
 
 1. **Is it Sprout?** A seed phrase alone points to a later Sapling/Orchard-era recovery path, not Sprout. A `zc...` address, or a restored wallet reporting a Sprout balance, points to Sprout.
 2. **What recovery material do you have?** Look for `wallet.dat`, the old computer or datadir, a `z_exportwallet` backup, or an exported Sprout spending key. A `zc...` address alone is not enough.
-3. **Argos or the legacy sidecar?** For Sprout, neither works since NU7: keep the keys and stop here. For transparent, Sapling or Orchard funds in a `wallet.dat`, a Zecwallet Lite seed or file, or a standalone Sapling spending key, use [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) 2.0.0 or later.
+3. **Argos or the legacy sidecar?** For Sprout, neither works since NU7: keep the keys and stop here. For transparent, Sapling or Orchard funds in a `wallet.dat`, a Zecwallet Lite seed or file, or a standalone Sapling spending key, use [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) 2.1.0 or later.
 4. **Do you already have a synchronized, unpruned zcashd datadir?** This matters only for the legacy sidecar route. Copy existing node data only after a clean shutdown; otherwise the field guide covers the snapshot/from-scratch options.
 5. **Where do the funds end up?** **Ironwood.** Sprout crosses through Sapling first because there is no single direct Sprout-to-Ironwood transaction. Do not stop at Sapling.
 
@@ -50,7 +50,7 @@ For the complete migration reference, including detailed recovery routes, comman
 >
 > If you think the funds are in **Sprout**, confirm that you still have spending authority before committing time to recovery. A `zc...` address or viewing material alone is not enough to move the funds.
 >
-> **YWallet no longer supports Zcash after Ironwood.** Use **Zkool** for ordinary non-Sprout restores from supported seeds and keys. Use **Argos** 2.0.0 or later for Zecwallet Lite recovery, legacy wallet files, and standalone Sapling spending keys. Sprout funds cannot be moved since NU7 (see the note above); Argos still identifies Sprout records in a wallet file but no longer scans or spends them.
+> **YWallet no longer supports Zcash after Ironwood.** Use **Zkool** for ordinary non-Sprout restores from supported seeds and keys. Use **Argos** 2.1.0 or later for Zecwallet Lite recovery, legacy wallet files, and standalone Sapling spending keys. Sprout funds cannot be moved since NU7 (see the note above); Argos still identifies Sprout records in a wallet file but no longer scans or spends them.
 >
 > Use the table below based on **what you actually have**, not the recovery tool you remember using.
 
@@ -59,7 +59,7 @@ For the complete migration reference, including detailed recovery routes, comman
 | A seed phrase or supported **non-Sprout spending key** from a current or recently maintained wallet, including old YWallet Zcash material | [Zkool](#fund-recovery-with-zkool) |
 | A **viewing key only** | Zkool can import supported viewing keys for read-only access, but a viewing key cannot authorize recovery spending. Find the corresponding seed or spending key. |
 | A 24-word **Zecwallet Lite** seed | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) |
-| A Zecwallet Lite or zcashd `wallet.dat`, or a standalone Sapling spending key | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Use [v2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (November 13, 2026) or later: it is the NU7 release, and the Argos team asks users of 1.6.1 and earlier to upgrade before any new sweep. |
+| A Zecwallet Lite or zcashd `wallet.dat`, or a standalone Sapling spending key | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Use [v2.1.0](https://github.com/sovright/argos/releases/tag/v2.1.0) (December 20, 2026) or later: older versions can't sweep since NU8 activated on December 17, 2026. |
 | Sprout material (a `zc...` balance in a `wallet.dat`, or a Sprout spending key) | No tool can move it since NU7; see the note at the top of this page. Keep it safe. The legacy sidecar route in the [full field guide](/research/zec-pool-migration/view) no longer works on Mainnet. |
 | No working seed or spending key, but a locked device, forgotten password, or failed disk | [Professional recovery](#professional-recovery-when-you-do-not-have-the-seed). Never send a working seed or spending key to someone who contacts you unsolicited. |
 
@@ -74,7 +74,7 @@ Two situations are covered here:
 
 ### 1) Restoring an Account
 
-1. Install Zkool from the [releases page](https://github.com/hhanh00/zkool2/releases) and open it
+1. Install Zkool 6.40.1 or later from the [releases page](https://github.com/hhanh00/zkool2/releases) and open it
 2. On the **Account Manager** (the main page), tap the **+** button to reach the **New Account** screen
 3. Enter an **Account Name** to identify this account
 4. Turn on **Restore Account?**. This reveals the key and birth height fields
@@ -130,7 +130,7 @@ Least Authority [audited](https://argos.sovright.com/assets/least-authority-argo
 ### Before you open Argos
 
 1. Download the desktop app from the [official Argos site](https://argos.sovright.com) or the [GitHub releases page](https://github.com/sovright/argos/releases). Verify checksums or signatures when they are published.
-2. Use **Argos 2.0.0 or later**. [2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (November 13, 2026) updates the consensus schedule for NU7, including transaction branch selection, expiry and shielded action limits, and splits large sweeps into batches. Users of 1.6.1 and earlier should upgrade before any new sweep. If a recovery was interrupted on an older build, keep the original wallet and the old recovery data: updating does not make old signed transactions valid. Check the saved transaction status, then run a fresh scan and review the proposal before sweeping again.
+2. Use **Argos 2.1.0 or later**. Versions 2.0.0 and earlier can't sweep since NU8 activated on Mainnet (block 3,685,000, December 17, 2026), because they don't know the new rules. [2.1.0](https://github.com/sovright/argos/releases/tag/v2.1.0) (December 20, 2026) adds NU8. If a recovery was interrupted on an older build, keep the original wallet and the old recovery data: updating does not make old signed transactions valid. Check the saved transaction status, then run a fresh scan and review the proposal before sweeping again.
 3. Work on a machine you trust. Prefer full-disk encryption. Do not screen-share while a seed, passphrase, or spending key is visible.
 4. Have a destination Unified Address ready from a maintained wallet you control, such as [ZODL](https://zodl.com/). Confirm the address in that wallet before you paste it into Argos.
 
@@ -169,7 +169,7 @@ Since the Ironwood (NU6.3) upgrade activated on 28 July 2026, the Orchard pool i
 
 If your recovered funds are in Orchard, move them to Ironwood using a **current wallet's built-in migration flow**. Orchard is exit-only after NU6.3.
 
-Zkool 6.37.0 is current as of November 12, 2026 and supports Ironwood. Use 6.35.0 or later: earlier builds don't know NU7's Mainnet activation height (block 3,543,405), so they build transactions for the pre-NU7 rules ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)). Its migration design is privacy-focused but is not the same thing as claiming ZIP 318 conformance. Other current wallets may use ZIP 318-style staged migration. Follow the installed wallet's current migration screen and release notes rather than inventing a manual amount or schedule.
+Zkool 6.42.0 is current as of December 27, 2026 and supports Ironwood. Use [6.40.1](https://github.com/hhanh00/zkool2/releases/tag/zkool-v6.40.1) or later: earlier builds don't know NU8 (block 3,685,000, December 17, 2026), so the network rejects the transactions they build. Its migration design is privacy-focused but is not the same thing as claiming ZIP 318 conformance. Other current wallets may use ZIP 318-style staged migration. Follow the installed wallet's current migration screen and release notes rather than inventing a manual amount or schedule.
 
 A staged migration can use multiple transactions, so the total fee can be higher than a one-shot transfer.
 
