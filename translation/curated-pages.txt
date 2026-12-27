@@ -229,6 +229,7 @@ guides/Raspberry_Pi_4_Full_Node.md
 guides/Raspberry_pi5_Zebra_Lightwalletd_Zingo.md
 guides/Raspberry_pi_4_Zebra_Node.md
 guides/ShapeShift_Zcash.md
+guides/Shielded_Payment_Processing_Developer_Guide.md
 guides/Thus_Spoke_Zakura_Akash.md
 guides/Thus_Spoke_Zakura_Local.md
 guides/Using_ZEC_Privately.md
