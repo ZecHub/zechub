@@ -12,6 +12,8 @@
 - Works with **TypeScript and Rust SDKs** for easy integration into AI pipelines and API servers
 - Perfect for **LLM APIs, data marketplaces, MCP tool servers**, and any M2M payment use case
 
+> **The CLI is Testnet only.** The Zimppy CLI 0.5.0 (April 2026, still the newest release on 27 December 2026) creates **Testnet** wallets, and the wallet library in its source code only covers network upgrades up to NU6.1. It can't receive Mainnet ZEC. Testnet has run NU8 since block 4,726,000, and nodes reject transactions built for an older upgrade, so payments from this version should fail on Testnet too until Zimppy is updated.
+
 ---
 
 > **Zimppy** is the Machine Payment Protocol (MPP) payment method for Zcash supporting both shielded and transparent payments. Deposit once on-chain, then make unlimited instant bearer requests with no per-request chain interaction.
@@ -218,6 +220,8 @@ zimppy-core = "0.5"         # Rust verification engine
 zimppy-rs = "0.5"           # Rust SDK (charge, session, axum)
 ```
 
+On 27 December 2026, crates.io only had `zimppy-rs` 0.0.1, so `zimppy-rs = "0.5"` can't be installed from there. Version 0.5.0 is in the [source repository](https://github.com/betterclever/zimppy).
+
 ---
 
 ## Setting Up the Zimppy Wallet
@@ -248,7 +252,7 @@ Shows a per-account balance breakdown across all ZIP-32 accounts.
 
 ### Step 3 : Fund Your Wallet
 
-Send ZEC to your Unified Address from any Zcash-compatible wallet or exchange. Shielded deposits go directly to your Orchard account.
+The CLI creates a Testnet wallet, so fund it with test coins (TAZ), which have no value. Get them from a [Testnet faucet](/using-zcash/faucets). Mainnet wallets and exchanges can't pay a Testnet address. With CLI 0.5.0, expect the payments in the next steps to be rejected, because it doesn't support the current network upgrade.
 
 ### Step 4 : Send and Shield Funds
 
