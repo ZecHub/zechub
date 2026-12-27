@@ -35,7 +35,7 @@ zallet rpc help '"<command>"'
 
 ## Common Mistakes
 
-- **Dropping the inner quotes on string arguments.** `zallet rpc validateaddress u1abc...` fails, because the address has to arrive as JSON. It needs to be written `'"u1abc..."'`.
+- **Dropping the inner quotes on string arguments.** Before 0.1.0-beta.5, `zallet rpc validateaddress u1abc...` fails, because the address has to arrive as JSON. `'"u1abc..."'` works in every release.
 - **Assuming every  RPC exists here.** Porting is still in progress. Some methods behave identically, some need different usage, and some will not be carried over at all.
 - **Treating this page as authoritative over your binary.** Zallet is in beta and moves quickly. When a command here does not work, check `zallet rpc help` before assuming something is broken.
 - **Expecting Zallet to be a node.** It is the wallet half of the pair. Zebra runs the node, and Zallet talks to it.
@@ -430,16 +430,22 @@ zallet rpc z_recoveraccounts '[{"name":"...","seedfp":"...","zip32_account_index
 ### z_sendmany
 
 ```bash
-zallet rpc z_sendmany '"<fromaddress>"' '[{"address":"...","amount":1.23,"memo":"..."}]' [<minconf>] [null] ['"<privacy_policy>"']
+zallet rpc z_sendmany '"<fromaddress>"' '[{"address":"...","amount":1.23,"memo":"<memo_hex>"}]' [<minconf>] [null] ['"<privacy_policy>"']
 ```
 
 | Parameter        | Type            | Required | Default         | Description                                      |
 |------------------|-----------------|----------|-----------------|--------------------------------------------------|
 | fromaddress      | string          | yes      |                 | Source address or `"ANY_TADDR"`                  |
-| amounts          | array of object | yes      |                 | Recipients (`address`, `amount`, optional `memo`)|
+| amounts          | array of object | yes      |                 | Recipients (`address`, `amount`, optional hex-encoded `memo`) |
 | minconf          | number          | no       |                 | Minimum confirmations                            |
 | fee              | null            | no       |                 | Must be `null` (ZIP-317 only)                    |
 | privacy_policy   | string          | no       | `"FullPrivacy"` | Privacy policy string                            |
+
+The memo must be hex, at most 512 bytes once decoded, and only shielded recipients can have one. To turn text into hex:
+
+```bash
+printf '%s' 'Thanks for lunch' | xxd -p | tr -d '\n'
+```
 
 ---
 
