@@ -87,6 +87,9 @@ eq("localized page with query and fragment",
    routeExists("/pt/zcash-tech/zakura-node?x=1#setup", zakura, appRoutes),
    { ok: true, how: "fuzzy → site/Zcash_Tech/Zakura_Node.md" });
 eq("localized app route", routeExists("/ko/wallets", [], appRoutes), { ok: true, how: "app route" });
+eq("Persian locale prefix",
+   routeExists("/fa/zcash-tech/zakura-node", zakura, appRoutes),
+   { ok: true, how: "fuzzy → site/Zcash_Tech/Zakura_Node.md" });
 eq("locale home", routeExists("/pt", [], appRoutes), { ok: true, how: "site root" });
 eq("missing localized page",
    routeExists("/pt/zcash-tech/no-such-page", zakura, appRoutes),
@@ -103,5 +106,5 @@ eq("the archive home page", originalOf("https://web.archive.org/"), null);
 eq("target without a host", originalOf(`${A}/2022/https://?`), null);
 eq("non-string input", originalOf(Symbol("x")), null);
 
-console.log(failed ? `${failed} failing` : "all 23 cases correct");
+console.log(failed ? `${failed} failing` : "all 24 cases correct");
 process.exit(failed ? 1 : 0);
