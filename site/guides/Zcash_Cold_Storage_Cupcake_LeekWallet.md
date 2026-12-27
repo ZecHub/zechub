@@ -10,10 +10,12 @@ Cold storage keeps the keys that can spend your ZEC on a separate device. An onl
 
 | Signer | Online companion | Which setup to use |
 | --- | --- | --- |
-| Cupcake on a dedicated Android phone or iPhone | Cake Wallet on Android, iPhone or iPad | A QR-only setup with a spare phone. Requires Cupcake 1.2.0 and Cake Wallet 6.5.4 or newer. [Supported versions](https://docs.cakewallet.com/cupcake/zcash) |
+| Cupcake on a dedicated Android phone or iPhone | Cake Wallet on Android, iPhone or iPad | A QR-only setup with a spare phone. Requires [Cupcake 1.2.1](https://github.com/cake-tech/cupcake/releases/tag/v1.2.1) and [Cake Wallet 6.7.0](https://github.com/cake-tech/cake_wallet/releases/tag/v6.7.0) or newer. |
 | LeekWallet Zcash on an ESP32-S3 CAM board | The project's LeekWallet Zcash Android fork | An experimental build for learning and testnet. Its documented setup pairs over USB or Bluetooth before trying QR signing. |
 
 The companion gets a viewing key so it can find your transactions and generate receive addresses. Anyone who obtains that key can learn about your wallet activity. Share a receive address with a payer. Keep the pairing QR and viewing key private. [Zcash unified viewing keys](https://zips.z.cash/zip-0316)
+
+**Already using Cupcake?** An offline phone doesn't update itself. Sends fail with older versions since the NU8 network upgrade (block 3,685,000, December 17, 2026): Cupcake 1.2.0 can't sign NU8 transactions, and Cake Wallet 6.6.1 and older prepare transactions that the network rejects. Your ZEC is not lost. Check that you have your recovery words and any passphrase, update Cake Wallet, then bring the signer online only long enough to update Cupcake and turn airplane mode back on.
 
 ## Set up Cupcake
 
@@ -39,7 +41,7 @@ If you receive at a public address, Cake Wallet shows those funds separately. Op
 
 ## Build a LeekWallet for testnet
 
-LeekWallet is a DIY signer with no independent audit. Firmware `v0.1.0` leaves flash encryption and secure boot disabled. Physical access to the board can expose its flash, and its PIN provides limited protection in that scenario. Use a fresh test seed and keep savings off this build. The October companion builds predate the NU7 network upgrade. Check the compatibility notes for an updated companion before attempting an on-chain test. Start with the simulator if you only have the October companion. [Project status](https://github.com/0xOucan/leekwallet-zcash/tree/zecathon#status) · [NU7 compatibility notes](https://github.com/0xOucan/leekwallet-zcash/blob/zecathon/docs/zcash/MAINNET.md#nu7)
+LeekWallet is a DIY signer with no independent audit. Firmware `v0.1.0` leaves flash encryption and secure boot disabled. Physical access to the board can expose its flash, and its PIN provides limited protection in that scenario. Use a fresh test seed and keep savings off this build. The October companion builds predate the NU7 and NU8 network upgrades, and the October firmware [refuses NU8 transactions](https://github.com/0xOucan/leekwallet-zcash/blob/v0.1.0/firmware/components/zsign-c/zsign_c.c#L725). NU8 is active on testnet too, so these builds can't send there. No newer release was published as of December 26, 2026. Use the simulator until signed firmware and companion releases list NU8 support, and don't flash firmware from an unreleased branch. [Project status](https://github.com/0xOucan/leekwallet-zcash/tree/zecathon#status) · [NU7 compatibility notes](https://github.com/0xOucan/leekwallet-zcash/blob/zecathon/docs/zcash/MAINNET.md#nu7)
 
 ### Assemble, verify and initialize the signer
 
