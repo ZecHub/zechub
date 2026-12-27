@@ -164,5 +164,7 @@ ___
 
 ### AceChange
 
+<img src="/content-images/acechange.webp" alt="AceChange" width="200" height="100"/>
+
 - Website: https://www.acechange.io/
-- Description: Anonymous crypto swaps with no KYC, no account and no ID. Swap ZEC to and from BTC, XMR, ETH, USDT and other coins, 1,900+ in total. Enter the address that receives your coins; the fee is already included in the rate you see.
+- Description: Anonymous crypto swaps with no KYC, no account and no ID. Swap ZEC to and from BTC, XMR, ETH, USDT and other coins, 1,900+ in total. To receive ZEC, enter a transparent (t1) address; the fee is already included in the rate you see. ZEC can also be sent in the optional "More anonymous" mode: one exchange route and no refund address.
