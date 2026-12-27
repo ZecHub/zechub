@@ -85,6 +85,8 @@ This example enables ZEC. To accept Bitcoin too, run `export BTCPAYGEN_CRYPTO2="
 
 Use the **official `btcpayserver/btcpayserver-docker` repository**. Its current [Zcash fragment](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash.yml) runs Zkool GraphQL. Older instructions that use the `btcpay-zcash` fork's `feat/zec` branch describe the previous wallet backend.
 
+> **Check the Zkool version before you take payments.** As of 26 December 2026 the official fragment pins `hhanh00/zkool-graphql:6.37.0`, which predates NU8 (block 3,685,000, 17 December 2026). The wallet keeps running but can miss payments made after that block ([plugin issue #27](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/issues/27)). Until the official fragment moves to 6.40.1 or later, use [your own copy with 6.42.0](#use-a-newer-zkool-image).
+
 Open your HTTPS address and register the first account promptly; it becomes the server administrator. Create a store, then open **Plugins → Plugin Directory** and install **Zcash**. Confirm that the selected package is **2.0.0**, as listed in the [plugin directory entry](https://plugin-builder.btcpayserver.org/public/plugins/zcash-plugin), and restart BTCPay when prompted. Check the result under **Plugins → Installed Plugins**.
 
 ### Check the wallet service
@@ -104,13 +106,52 @@ For a separately managed, JWT-authenticated Zkool service, the plugin supports `
 
 ### Use the default public service
 
-The standard `zcash` fragment starts Zkool with `--lwd-url https://zec.rocks:443`. No extra fragment is needed. Availability and synchronization depend on that service as well as your own host.
+The standard `zcash` fragment starts Zkool with `--lwd-url https://zec.rocks:443`. The endpoint needs no change, but check the Zkool version as described above. Availability and synchronization depend on that service as well as your own host.
+
+### Use a newer Zkool image
+
+On a server that is already running, [back up BTCPay](https://docs.btcpayserver.org/Docker/backup-restore/) first, including the `zec_graphql_wallet` Docker volume. These steps are for the standard `zcash` fragment: on `zcash-fullnode` they would move the wallet from your own node to `zec.rocks`.
+
+Make a custom copy of the fragment with the newer image. If you already have a `zcash-external.custom.yml` with your own endpoint, skip the `cp` command, because it would overwrite that file:
+
+```bash
+cd ~/BTCPayServer/btcpayserver-docker
+cp docker-compose-generator/docker-fragments/zcash.yml \
+   docker-compose-generator/docker-fragments/zcash-external.custom.yml
+sed -i 's#hhanh00/zkool-graphql:6.37.0#hhanh00/zkool-graphql:6.42.0#' \
+   docker-compose-generator/docker-fragments/zcash-external.custom.yml
+grep zkool-graphql docker-compose-generator/docker-fragments/zcash-external.custom.yml
+```
+
+The `grep` line should show `6.42.0`. Then select the copy:
+
+```bash
+export BTCPAYGEN_EXCLUDE_FRAGMENTS="zcash;zcash-fullnode"
+export BTCPAYGEN_ADDITIONAL_FRAGMENTS="zcash-external.custom"
+. ./btcpay-setup.sh -i
+```
+
+If you already use other optional fragments, keep them in both lists.
+
+Plugin 2.0.0 is tested upstream with Zkool 6.37.0. In a test with an empty wallet, BTCPay kept the account and created new invoices with 6.42.0. No payment was tested, so [test a payment](#testing-a-payment) yourself before you reopen checkout.
+
+Let the wallet sync, then check ZEC invoices created since 17 December. In tests with Zkool on its own, 6.41.0 found the missed payments in the existing wallet data. Don't assume BTCPay will settle an invoice that has already expired: compare those orders with the receiving wallet by hand.
+
+The copy stays on 6.42.0 until you edit it; `btcpay-update.sh` doesn't change it. If you use your own endpoint, keep the copy and update its image yourself. Otherwise, once the official fragment has 6.42.0 or later, go back to it. If you use no other optional fragments, run this in the same directory:
+
+```bash
+export BTCPAYGEN_EXCLUDE_FRAGMENTS=""
+export BTCPAYGEN_ADDITIONAL_FRAGMENTS=""
+. ./btcpay-setup.sh -i
+```
+
+If you do use others, take only `zcash` out of the first list and `zcash-external.custom` out of the second.
 
 <a id="connecting-to-an-external-lightwalletd-node"></a>
 
 ### Connect to another service
 
-Copy the current Zcash fragment before customizing it:
+Copy the current Zcash fragment before customizing it. If you already made this copy for the newer Zkool image, skip this step, because it would bring back the old version:
 
 ```bash
 cd ~/BTCPayServer/btcpayserver-docker
@@ -134,7 +175,7 @@ If you already use other optional fragments, retain them in the semicolon-separa
 
 ### Run your own node
 
-The official deployment also includes a [Zcash full-node fragment](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash-fullnode.yml) containing Zebra, `lightwalletd`, and Zkool. Review its current images, resource requirements, and configuration before enabling it. In a configuration without other optional fragments, select it with:
+The official deployment also includes a [Zcash full-node fragment](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash-fullnode.yml) containing Zebra, `lightwalletd`, and Zkool. As of 26 December 2026 it pins Zebra 7.1.0, lightwalletd 0.6.3 and Zkool 6.37.0, all older than NU8, so it can't follow Mainnet as it is. NU8 needs Zebra 8.0.0, lightwalletd 0.7.0 and Zkool 6.40.1 or later. Review its images, resource requirements, and configuration before enabling it. In a configuration without other optional fragments, select it with:
 
 ```bash
 export BTCPAYGEN_EXCLUDE_FRAGMENTS="zcash"
@@ -168,7 +209,7 @@ For a legacy installation:
 
 1. Stop creating new ZEC invoices. Let outstanding invoices finish or expire and reconcile their payments.
 2. Back up the BTCPay PostgreSQL database and matching wallet data together. Keep the old wallet and its spending-key backup available for late payments. Test the upgrade on a restored copy.
-3. Update the plugin to **2.0.0** and run `btcpay-update.sh` in the official Docker deployment to obtain the new wallet fragment. If you use a custom fragment, update that configuration too.
+3. Update the plugin to **2.0.0** and run `btcpay-update.sh` in the official Docker deployment to obtain the new wallet fragment. If you use a custom fragment, update that configuration too. If the fragment still pins Zkool 6.37.0, [switch to a newer image](#use-a-newer-zkool-image).
 4. Create a fresh receiving account. If reusing an existing BTCPay store, clear its old ZEC configuration as described below before importing the new UFVK under **Wallets → ZEC**.
 5. Test a new invoice, then issue replacement invoices for unpaid orders and reopen ZEC checkout.
 
