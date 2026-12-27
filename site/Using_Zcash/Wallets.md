@@ -663,9 +663,9 @@
 ![logo](/content-images/wallets/Zipherd.webp "Zipherd")
 - Source Code: https://github.com/atmospherelabs-dev/zipher-server
 - Devices: Server (CLI / JSON-RPC API)
-- Operating System: Linux (x86_64 | aarch64)
-- Wallet Support: Seed Phrase | Wallet Import | Viewing Keys | Cold Signing | Self-Custodial | Unified Address | 24-Word Seed Phrase
+- Operating System: Linux
+- Wallet Support: Seed Phrase | Wallet Import | Viewing Keys | Watch-only | Cold Signing | Self-Custodial | Unified Address | 24-Word Seed Phrase
 - Pools: Transparent | Orchard | Ironwood
-- Features: Shielded Transactions | Offline Signing (PCZT) | Watch-Only Wallet | Multi Wallet | Pool Transfer (Sapling to Ironwood) | Batch Payouts | Deposit Webhooks | Bitcoin Core-style |JSON-RPC | Testnet Support | Voting | Post-Quantum Transparent Address (Bonsai)  
+- Features: Shielded Transactions | Offline Signing (PCZT) | Multi Wallet | Pool Transfer (Sapling to Ironwood) | Batch Payouts | Deposit Webhooks | Bitcoin Core-style JSON-RPC | Testnet Support | Voting | Post-Quantum Transparent Address (Bonsai)  
 - NU8: Compatible
 - Source: Open Source
