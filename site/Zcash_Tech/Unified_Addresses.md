@@ -48,7 +48,7 @@ Before scrambling, the encoder adds 16 bytes to the end: the HRP in lowercase AS
 
 ### Step 4: Parse the items
 
-The remaining bytes are a list of `(typecode, length, content)` items. The typecode and length are compactSize integers that take one byte for small values.
+The remaining bytes are a list of `(typecode, length, content)` items. The typecode and length are compactSize integers that take one byte for small values. Both must be at most `0x2000000`. Reject larger values.
 
 | Typecode | Receiver | Content length |
 |---|---|---|
@@ -109,7 +109,7 @@ Revision 2 of ZIP 316 is a Draft, so details can change. Revision 1 was withdraw
 
 The new prefixes let a person see from the first letters whether an address can take transparent funds.
 
-NU8 also introduced transparent outputs protected by post-quantum signatures. [ZIP 273](https://zips.z.cash/zip-0273), also a Draft, gives them the provisional receiver typecode `0x04` with 33 bytes of content. Producers may place it only in a `tu` address, either alone or in conjunction with an Orchard receiver.
+NU8 also introduced transparent outputs protected by post-quantum (PQ) signatures. [ZIP 273](https://zips.z.cash/zip-0273), also a Draft, gives them the provisional receiver typecode `0x04` with 33 bytes of content. Producers may place it only in a `tu` address, either alone or in conjunction with an Orchard receiver. For ZIP 48 threshold (multisignature) addresses, the PQ receiver must be the only receiver.
 
 ### Advice for developers
 
