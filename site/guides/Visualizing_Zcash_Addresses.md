@@ -6,15 +6,15 @@
 
 - The prefix tells you the address type: `t1` is transparent, `zs` is Sapling, and `u1` is unified.
 - A unified address (UA) holds one or more receivers. More receivers make a longer address and a denser QR code.
-- The five unified addresses on this page look unrelated, but they share the same three receivers.
+- The five unified addresses on this page look unrelated, but they use different combinations of the same three receivers.
 - You cannot tell which receivers a `u1` address holds by looking at it. Software has to decode it.
 - The addresses here are examples. Do not send ZEC to them.
 
 ## Core Explanation
 
-Zcash has two kinds of [transactions](/using-zcash/transactions), transparent and shielded. A transparent transaction is public. A shielded one hides the sender, receiver, and amount.
+Zcash supports transparent, shielded, and mixed [transactions](/using-zcash/transactions). A fully shielded transaction within one pool hides the sender, recipient, and amount. Transactions that involve transparent addresses reveal some or all of this information, and moving funds between shielded pools reveals the amount.
 
-A unified address, defined in [ZIP 316](https://zips.z.cash/zip-0316), can hold receivers for both kinds. A receiver is the part of an address that tells a wallet how to pay you with one specific protocol.
+A unified address, defined in [ZIP 316](https://zips.z.cash/zip-0316), can hold both transparent and shielded receivers. A receiver is the part of an address that tells a wallet how to pay you with one specific protocol.
 
 ### Three main address types
 
@@ -111,7 +111,7 @@ Two upgrades in 2026 changed where the funds go:
 
 Before a unified address is written as text, its contents pass through a scrambling step called F4Jumble. A small change in the contents changes the whole string. That is why the five examples have nothing in common after `u1`, although they share receivers.
 
-The scrambling hides nothing. Anyone can decode a unified address and read its receivers. If you give two people addresses that share a receiver, they can compare them and learn that both belong to you. Use a new address from your wallet for each person to avoid this.
+The scrambling hides nothing. Anyone can decode a unified address and read its receivers. If you give two people addresses that share a receiver, they can compare them and learn that both belong to you. Ask your wallet to generate a fresh address with new receivers for each person.
 
 For the decoding steps, see [Unified Address (ZIP 316) Validation](/zcash-tech/unified-addresses).
 
