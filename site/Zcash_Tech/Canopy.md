@@ -36,7 +36,7 @@ Measured against the whole block reward instead of just the fund, those shares w
 
 Canopy also started retiring the oldest shielded pool. Sprout was Zcash's first shielded pool, and Canopy began winding it down through [ZIP 211](https://zips.z.cash/zip-0211).
 
-From the moment Canopy activated, no new value can be added into the Sprout pool. In technical terms, the vpub_old field of every JoinSplit must be zero. Funds already in Sprout can still be withdrawn, so nobody is locked out, but the pool can only shrink from here. This is a first step toward eventually deprecating the legacy Sprout pool in favor of newer shielded pools.
+From the moment Canopy activated, no new value can be added into the Sprout pool. In technical terms, the vpub_old field of every JoinSplit must be zero. Funds already in Sprout could still be withdrawn, so nobody was locked out, but the pool could only shrink from then on. This was a first step toward deprecating the legacy Sprout pool in favor of newer shielded pools. The last step came with [NU7](../zcash-tech/nu7) at block 3,543,405 (November 6, 2026): it made version 4 transactions invalid ([ZIP 2003](https://zips.z.cash/zip-2003)), and Sprout can only be spent with version 4 transactions, so funds still in Sprout can no longer be withdrawn.
 
 ![Before Canopy, value could both enter and leave the Sprout pool. After Canopy, no new value can enter but withdrawals are still allowed](/content-images/canopy-sprout-pool-f5166aa049.webp)
 
@@ -49,18 +49,18 @@ Alongside the funding changes, Canopy carried two smaller technical ZIPs. [ZIP 2
 - Canopy (NU4) activated at mainnet block 1,046,400 (November 18, 2020 UTC) — the same block as Zcash's first halving, which cut the block reward from 6.25 to 3.125 ZEC.
 - It retired the founders reward and created the Zcash Development Fund: 20% of each block reward for four years, until the second halving in 2024 (ZIP 1014 policy; ZIP 207/214 machinery).
 - The fund's 20% is split 35% to Bootstrap (Electric Coin Company), 25% to the Zcash Foundation, and 40% to Major Grants — later known as Zcash Community Grants.
-- It closed the Sprout pool to new value (ZIP 211): no new deposits can enter, but withdrawals still work.
+- It closed the Sprout pool to new value (ZIP 211): no new deposits could enter, but withdrawals kept working until NU7 disabled Sprout spends in November 2026 (ZIP 2003).
 - Two technical ZIPs rode along: ZIP 212 (Sapling ephemeral secret derived from the note plaintext) and ZIP 215 (explicit Ed25519 validation rules).
 
 ## Core Explanation
 
 Zcash funds its own development from block rewards because no company stands behind it. The founders reward covered the early years and was scheduled to end at the first halving, so a replacement had to exist before that deadline. Canopy was that replacement: ZIP 207 introduced the general funding-stream mechanism that directs part of the block subsidy to defined recipient addresses, and ZIP 214 set the specific rules and addresses for the Development Fund. Measured against the whole reward rather than the fund alone, the shares are 7% ECC, 5% Zcash Foundation, and 8% Major Grants — the same numbers described two ways.
 
-Canopy also began retiring Sprout, Zcash's oldest shielded pool: from activation, the vpub_old field of every JoinSplit must be zero, so value can leave Sprout but never re-enter.
+Canopy also began retiring Sprout, Zcash's oldest shielded pool: from activation, the vpub_old field of every JoinSplit must be zero, so value could leave Sprout but never re-enter. Leaving stopped too at NU7, which made version 4 transactions, the only format that can spend Sprout, invalid.
 
 ## Visual analogy
 
-Canopy is the moment a startup's founder-salary phase ends and a constitution takes over: from that block on, 20 cents of every dollar the network mints is earmarked for maintenance and split 35/25/40 among three departments. At the same time the legacy warehouse (Sprout) is sealed for new storage — anyone can still collect their goods, but nothing new goes in.
+Canopy is the moment a startup's founder-salary phase ends and a constitution takes over: from that block on, 20 cents of every dollar the network mints is earmarked for maintenance and split 35/25/40 among three departments. At the same time the legacy warehouse (Sprout) is sealed for new storage — anyone could still collect their goods, but nothing new went in. NU7 locked the doors in 2026.
 
 ## Deep Dive
 
@@ -70,7 +70,7 @@ The funding stream is enforced by consensus, not by trust: nodes reject blocks w
 
 - **Thinking Canopy is the halving itself.** They shared one activation block, but they are separate changes: ZIP 251 (Canopy) versus the issuance schedule.
 - **Reading the 20% as taken from miners' new share.** Miners kept 80%; the fund takes 20% of the block reward.
-- **Assuming Sprout funds were frozen or destroyed.** Withdrawals remain possible — only new deposits stopped.
+- **Assuming Canopy froze Sprout funds.** Canopy only stopped new deposits; withdrawals stayed possible until NU7 made version 4 transactions invalid in November 2026. Since then Sprout funds cannot be spent, but they were not burned (ZIP 2003).
 - **Treating "35/25/40 of the fund" and "7/5/8 of the reward" as different splits.** They are the same numbers measured against different bases.
 - **Calling Canopy a cryptography upgrade.** It was mainly governance and monetary policy; the technical ZIPs were minor adjustments.
 
@@ -94,7 +94,7 @@ Did Canopy cut the block reward? Canopy activated at the same block as Zcash's f
 
 What is the Development Fund for? It funds the people building Zcash. The money goes to the Electric Coin Company (through the Bootstrap Project), the Zcash Foundation, and Major Grants, which supports independent work.
 
-Can I still use funds in the Sprout pool? Yes. You can still withdraw funds that are already in Sprout. You just cannot add new value into it after Canopy.
+Can I still use funds in the Sprout pool? No, not since [NU7](../zcash-tech/nu7) (block 3,543,405, November 6, 2026). Canopy only stopped new value from entering Sprout, and withdrawals kept working after it. NU7 then made version 4 transactions invalid, and Sprout can only be spent with version 4 transactions. The funds were not burned: [ZIP 2003](https://zips.z.cash/zip-2003) leaves open a future upgrade that lets them be retrieved, but warns that this may never happen.
 
 Is the Development Fund permanent? No. It was set to run for four years, from the first halving in November 2020 until the second halving in 2024, giving the community time to see how it works before revisiting it.
 
