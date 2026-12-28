@@ -159,7 +159,7 @@
   "Zcash_Tech/Shielded_Cold_Signing.md": "Firma a freddo con pool schermate",
   "Zcash_Tech/Sprout.md": "Sprout",
   "Zcash_Tech/The_Turnstile.md": "Il tornello",
-  "Zcash_Tech/Unified_Addresses.md": "Indirizzi unificati",
+  "Zcash_Tech/Unified_Addresses.md": "Convalida degli indirizzi unificati (ZIP 316)",
   "Zcash_Tech/Viewing_Keys.md": "Viewing Keys",
   "Zcash_Tech/What_a_Block_Explorer_Can_See.md": "Cosa può vedere un esploratore di blocchi su Zcash",
   "Zcash_Tech/Z3_Stack.md": "Stack Z3",
