@@ -230,6 +230,7 @@
   "guides/Raspberry_pi5_Zebra_Lightwalletd_Zingo.md": "Zingo के साथ RPi5 Zebra lightwalletd",
   "guides/Raspberry_pi_4_Zebra_Node.md": "Raspberry Pi 4 पर Zebra चलाने की मार्गदर्शिका",
   "guides/ShapeShift_Zcash.md": "ShapeShift और Zcash: गोपनीयता को प्राथमिकता देने वाली डिसेंट्रलाइज़्ड ट्रेडिंग",
+  "guides/Shielded_Payment_Processing_Developer_Guide.md": "भरोसेमंद शील्डेड (shielded) Zcash payment प्रोसेसिंग: डेवलपर (developer) के लिए इम्प्लीमेंटेशन गाइड",
   "guides/Thus_Spoke_Zakura_Akash.md": "Akash पर Thus Spoke Zakura (Regtest)",
   "guides/Thus_Spoke_Zakura_Local.md": "Thus Spoke Zakura (THS) — स्थानीय रेजटेस्ट (Regtest) डेवलपमेंट",
   "guides/Using_ZEC_Privately.md": "ZEC का निजी उपयोग",

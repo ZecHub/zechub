@@ -1,4 +1,4 @@
 # (holds cleared 2026-12-01: numeric masking now prevents digit inventions at the source)
 
 # AK EXCLUDED AT ALL (bloxster 2026-12-20): no ak translation work until community glossary review lands
-fa Using_Zcash/Non-Custodial_Exchanges.md # THORChain line word-order flip-flops every engine pass (2x deterministic); hold + settle to upstream wording
+fa Using_Zcash/Non-Custodial_Exchanges.md # THORChain line word-order flip-flops every engine pass (3x deterministic); hold + settle to upstream wording
