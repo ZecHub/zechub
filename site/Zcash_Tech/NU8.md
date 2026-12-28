@@ -56,7 +56,7 @@ After NU8 nothing new can enter the Sapling pool ([ZIP 219](https://zips.z.cash/
 
 The reason is that Sapling notes cannot be recovered after a quantum break. Closing the entrance stops the pool from growing and lets developers focus on Ironwood. Zcash has done this before. Sprout was closed to new coins at Canopy, and Orchard at NU6.3.
 
-Your Sapling coins are not frozen.
+Your Sapling coins are not frozen by NU8. A separate proposal would pause all Sapling spending from January 12, 2027. It is not decided yet. See [Moving ZEC Out of Sapling](/using-zcash/moving-out-of-sapling) for what to do before then.
 
 ### A new transaction format, v7
 
@@ -86,7 +86,7 @@ Right now, nothing. When your wallet releases an update with NU8 support:
 2. Move transparent coins to your new post-quantum address.
 3. Move Sapling coins to Ironwood with the migration tool your wallet offers.
 
-Old coins stay spendable, so there is no need to rush.
+Old transparent coins stay spendable, so there is no need to rush those. Sapling is different: a pause is proposed for January 12, 2027, so [move Sapling coins](/using-zcash/moving-out-of-sapling) before then.
 
 ### If you build a wallet
 
@@ -118,7 +118,7 @@ The poll is non-binding. ZODL backed the aims of all three measures and did not 
 
 - **"NU8 makes all of Zcash quantum-proof."** It covers the transparent side and starts closing Sapling. A fully post-quantum shielded pool is a later step.
 - **"My old t-address becomes safe by itself."** Only coins moved to a new post-quantum address get the protection.
-- **"My Sapling coins will be frozen."** Spending and migration keep working after NU8.
+- **"NU8 froze my Sapling coins."** Spending and migration keep working after NU8. A pause from January 12, 2027 is proposed separately and is not decided yet.
 - **"The poll decided NU8."** The poll was non-binding. ZIPs and the developers set the upgrade.
 - **"Bonsai is ZIP 248."** Bonsai is ZIP 274. ZIP 248 is the transaction format.
 - **"Blocks get faster again."** Blocks stay at 25 seconds.
@@ -161,6 +161,7 @@ The poll is non-binding. ZODL backed the aims of all three measures and did not 
 - [Bonsai, Explained Simply](/zcash-tech/bonsai)
 - [Ironwood](/zcash-tech/ironwood)
 - [Sapling](/zcash-tech/sapling)
+- [Moving ZEC Out of Sapling](/using-zcash/moving-out-of-sapling)
 - [Is Zcash Post-Quantum?](/zcash-tech/is-zcash-post-quantum)
 - [Post-Quantum Security](/zcash-tech/post-quantum-security)
 - [Shielded Coinholder Voting](/zcash-tech/shielded-coinholder-voting)
