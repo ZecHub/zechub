@@ -2,7 +2,18 @@
 
 Step-by-step path for a **Zakura** Zcash full node using the [awesome-akash zcash-zakura](https://github.com/akash-network/awesome-akash/tree/master/zcash-zakura) template.
 
-Zakura is a consensus-compatible Zcash node (forked from Zebra) with faster sync, native pruning, and snapshot bootstrap. This template pins **`zakuracore/zakura:1.8.1`** (digest-pinned; do not use `:latest` or `1.1.1`).
+Zakura is a consensus-compatible Zcash node (forked from Zebra) with faster sync, native pruning, and snapshot bootstrap. The template pins one release by digest (do not use `:latest` or `1.1.1`).
+
+> **Change two image lines before you deploy (checked 28 December 2026).** The template still pins Zakura 1.8.1 and lightwalletd v0.6.1. Zakura 1.8.1 was supported on Mainnet only until block 3,643,309, around 5 December 2026 ([release notes](https://github.com/zakura-core/zakura/releases/tag/v1.8.1)), and halts there. lightwalletd v0.6.3 and earlier stop syncing at [NU8](/zcash-tech/nu8), block 3,685,000 ([release notes](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0)). Deployed unchanged, the node costs money every month and never reaches the chain tip.
+>
+> In the SDL editor, replace the two `image:` lines with:
+>
+> ```yaml
+> image: zakuracore/zakura:1.11.0@sha256:9ef71f74ff7dc8d934fda47f48d3389eb4743b55851985facd0cc51da0de0a5e
+> image: electriccoinco/lightwalletd:v0.7.0
+> ```
+>
+> Every Zakura release halts at its own end-of-support block. For 1.11.0 that is block 3,752,904, around 4 January 2027 ([release notes](https://github.com/zakura-core/zakura/releases/tag/v1.11.0)). Check the [Zakura releases](https://github.com/zakura-core/zakura/releases) and use the newest one, then update the lease again before its end-of-support date.
 
 ### What you get
 
