@@ -6,10 +6,10 @@
 ### Come bloccare un segreto in pubblico e non poter mai mentire al riguardo
 
 > **Serie:** *Zcash from First Principles* . **Articolo 3 . Hashing e commitment**
-> **Pubblico:** principianti. Ci basiamo su [Articolo 1 (campi finiti)](article-1-finite-fields.md) e [Articolo 2 (curve ellittiche)](article-2-elliptic-curves.md), ma l'intuizione regge da sola.
+> **Pubblico:** principianti. Ci basiamo su [Articolo 1 (campi finiti)](../article-1/article-1-finite-fields) e [Articolo 2 (curve ellittiche)](../article-2/article-2-elliptic-curves), ma l'intuizione regge da sola.
 > **Cosa ti porti a casa:** una comprensione chiara delle funzioni hash, di cosa significano davvero "nascondere" e "vincolare", e di come Zcash costruisce i commitment delle note che ancorano ogni pagamento privato.
 
-In [Articolo 0](article-0-shielded-transaction.md) abbiamo descritto una "busta sigillata magica": qualcosa che puoi appuntare su una bacheca pubblica, che dimostra che una busta esiste nascondendo ciò che contiene, e che non puoi mai sostituire in seguito. Abbiamo promesso di spiegare come una cosa del genere sia possibile. Questo è quell'articolo. Ci servono due ingredienti: **funzioni hash** e **commitment**.
+In [Articolo 0](../article-0/article-0-shielded-transaction) abbiamo descritto una "busta sigillata magica": qualcosa che puoi appuntare su una bacheca pubblica, che dimostra che una busta esiste nascondendo ciò che contiene, e che non puoi mai sostituire in seguito. Abbiamo promesso di spiegare come una cosa del genere sia possibile. Questo è quell'articolo. Ci servono due ingredienti: **funzioni hash** e **commitment**.
 
 ---
 

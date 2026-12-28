@@ -1,51 +1,51 @@
 <a href="https://github.com/Zechub/zechub/edit/main/site/ZFAV_Club/Guides_for_Creators/AI_tools_for_offline.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Инструменты искусственного интеллекта (локальные, оффлайн)
+# Инструменты ИИ (локальные, работают без интернета)
 
 <aside>
-*Пока пишем и строим здесь...*
+*Работа над разделом ещё идёт…*
 
 </aside>
 
 ### Генерация изображений
 
-Где скачать модели для генерации изображений?
-На [**HuggingFace**](https://huggingface.co/models?pipeline_tag=text-to-image&sort=trending) и [**Civitai**](https://civitai.com/) можно найти множество различных моделей.
+Где скачать модели для генерации изображений? 
+На [**HuggingFace**](https://huggingface.co/models?pipeline_tag=text-to-image&sort=trending) и [**Civitai](https://civitai.com/)** есть множество разных моделей.
 
-## Windows - загрузка пользовательских моделей
+## Windows — скачивание дополнительных моделей
 
-Обычно для любого инструмента искусственного интеллекта требуется минимальная видеокарта с 4 ГБ или объемом видеопамяти.
+Для работы с любым из этих инструментов ИИ обычно нужна видеокарта как минимум с 4 ГБ видеопамяти.
 
-Видеокарты Nvidia работают лучше всего.
+Лучше всего подходят видеокарты NVIDIA.
 
-- [InvokeAI](https://invoke-ai.github.io/InvokeAI/) (требуется 4 ГБ памяти видеокарты)
-- [NMKD Stable Diffusion GUI](https://nmkd.itch.io/t2i-gui)
+- [InvokeAI](https://invoke-ai.github.io/InvokeAI/) (требуется 4 ГБ видеопамяти)
+- [NMKD — графический интерфейс для Stable Diffusion](https://nmkd.itch.io/t2i-gui)
 - [EasyDiffusion 3.0](https://github.com/easydiffusion/easydiffusion)
 
-### Mac OS - загрузка пользовательских моделей
+### Mac OS — скачивание дополнительных моделей
 
-- [Draw Things: AI Generation](https://apps.apple.com/ee/app/draw-things-ai-generation/id6444050820) из AppStore - бесплатно
-(Можно использовать множество различных моделей StableDiffusion)
-- [DiffusionBee](https://diffusionbee.com/) - бесплатно
-(Можно использовать множество различных моделей StableDiffusion)
-- [InvokeAI](https://invoke-ai.github.io/InvokeAI/) (требуется 4 ГБ памяти видеокарты)
+- [Draw Things: генерация с помощью ИИ](https://apps.apple.com/ee/app/draw-things-ai-generation/id6444050820) из AppStore — бесплатно
+(Можно использовать множество разных моделей StableDiffusion)
+- [DiffusionBee](https://diffusionbee.com/) — бесплатно
+(Можно использовать множество разных моделей StableDiffusion)
+- [InvokeAI](https://invoke-ai.github.io/InvokeAI/) (требуется 4 ГБ видеопамяти)
 
-### Linux - загрузка пользовательских моделей
+### Linux — скачивание дополнительных моделей
 
-- [InvokeAI](https://invoke-ai.github.io/InvokeAI/) (требуется 4 ГБ памяти видеокарты)
+- [InvokeAI](https://invoke-ai.github.io/InvokeAI/) (требуется 4 ГБ видеопамяти)
 
 ## Генерация текста
 
-### Windows - загрузка пользовательских моделей
+### Windows — скачивание дополнительных моделей
 
-- [GPT4All](https://gpt4all.io/index.html) (требуется минимум 8 ГБ оперативной памяти)
+- [GPT4All](https://gpt4all.io/index.html) (требуется не менее 8 ГБ оперативной памяти)
 
-### Mac OS - загрузка пользовательских моделей
+### Mac OS — скачивание дополнительных моделей
 
-- [GPT4All](https://gpt4all.io/index.html) - (работает довольно быстро на M1, в зависимости от используемой модели GPT)
+- [GPT4All](https://gpt4all.io/index.html) — (на компьютерах Mac с чипом M1 работает довольно быстро, в зависимости от выбранной модели GPT)
 
-## Linux - загрузка пользовательских моделей
+## Linux — скачивание дополнительных моделей
 
-- [GPT4All](https://gpt4all.io/index.html) (требуется минимум 8 ГБ оперативной памяти)
+- [GPT4All](https://gpt4all.io/index.html) (требуется не менее 8 ГБ оперативной памяти)

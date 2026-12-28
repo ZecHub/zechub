@@ -10,7 +10,7 @@
 
 * 2026年9月23日以降、Ledger Wallet Desktop はシールドされた（shielded）ZEC に対応しています。1つの Zcash アカウントには、公開型残高と Ironwood プール内のプライベート残高があります。
 * 現時点ではデスクトップのみ対応しています。モバイル対応は「近日公開」と発表されています。
-* Nano S Plus、Nano X、Stax または Flex（初代 Nano S ではありません）、Ledger Wallet Desktop 4.21以降、および最新の Zcash アプリが必要です。
+* Nano S Plus、Nano X、Stax または Flex（初代 Nano S ではありません）、最新の Ledger Wallet Desktop（4.25.0以降）、および Zcash アプリ 3.12.0以降が必要です。NU7（2026年11月6日）以降、古いバージョンでは Zcash トランザクションに署名できません。また、アプリのバージョンが3.12.0未満の場合、NU8 ブランチID（NU8 は2026年12月17日にブロック3,685,000で有効化）を受け付けません。
 * **シールドされた機能を有効化**を1回クリックします。Ledger はビューイングキー（viewing key）をエクスポートするため、デスクトップアプリはプライベート資金を見つけられます。支出鍵がデバイスから外部へ出ることはありません。
 * 可能な場合は、プライベートアドレス（u1...）で受け取ってください。公開型残高から ZEC をプライベート残高へ移動することもできますが、両者が関連付けられます。
 * すべての送金は Ledger の画面で確認し、署名します。そこでアドレスを1文字ずつ確認してください。
@@ -31,9 +31,9 @@ Ledger は支出鍵をハードウェアデバイス内に保持します。非�
 
 ## 準備
 
-- Zcash アプリを実行できる Ledger デバイス：Nano S Plus、Nano X、Stax または Flex。現行の Zcash アプリは、初代 Nano S 向けには作られていません。
-- [ledger.com](https://www.ledger.com) からのみダウンロードした、Ledger Wallet Desktop 4.21以降。このガイドではバージョン4.24.0を使用しました。
-- Ledger 上の最新 Zcash アプリ（本ガイド執筆時は3.9.4）。
+- Ledger デバイスで Zcash アプリを実行できること：Nano S Plus、Nano X、Stax または Flex。現行の Zcash アプリは、初代 Nano S 向けには作られていません。
+- [ledger.com](https://www.ledger.com) からのみダウンロードした、最新の Ledger Wallet Desktop（4.25.0以降）。シールドされた ZEC は4.21で導入されましたが、NU7 のコンセンサスブランチIDで署名できるのは4.25.0が最初のリリースです（[ledger-live#23671](https://github.com/LedgerHQ/ledger-live/pull/23671)）。NU7 は2026年11月6日にブロック3,543,405で有効化されました。NU8 のブランチIDに対応する Zcash 署名機能（[device-signer-kit-zcash 0.12.0](https://github.com/LedgerHQ/device-sdk-ts/blob/main/packages/signer/signer-zcash/CHANGELOG.md)）を備えた最初のリリースは4.33.0です。Ledger は NU8 用のDesktop最低要件を公表していないため、最新リリースに更新してください。このガイドのスクリーンショットは4.24.0で撮影しました。
+- Ledger 上で Zcash アプリ3.12.0以降を使用してください。NU7 のコンセンサスブランチIDに初めて対応したのは3.10.0で、NU8 のものに初めて対応したのは3.12.0です（[app changelog](https://github.com/LedgerHQ/app-zcash/blob/main/CHANGELOG.md)）。このガイドは3.9.4で作成しました。
 - テスト用の少額の ZEC。以下のすべての手順は、メインネットで0.001 ZEC を使用して実行しました。各トランザクションには少額のネットワーク手数料がかかります（テストでは0.00015 ZEC）。
 - 24単語のリカバリーフレーズは紙に保管してください。絶対にコンピューターへ入力したり、共有したりしないでください。
 
@@ -96,7 +96,7 @@ Ledger は支出鍵をハードウェアデバイス内に保持します。非�
 - Ledger におけるシールドされた ZEC は、現時点ではデスクトップ版のみです（2026年10月15日確認）。
 - Ledger Wallet のプライベート残高は Ironwood プールを使用します。
 - Ledger によると、トランザクション履歴への読み取り専用アクセスを税務アドバイザーと共有できます。ビューイングキーを持つ人はシールドされた履歴を閲覧できるため、意図している場合にのみ共有してください。
-- 本ガイドのデバイス画面は、Ledger の Speculos エミュレーター（Nano S Plus）で Zcash アプリ3.9.4を実行し、Zcash メインネット上で Ledger Wallet Desktop 4.24.0に接続してキャプチャしました。物理的な Ledger でも同じアプリが実行され、同じ画面が表示されます。
+- 本ガイドのデバイス画面は、Ledger の Speculos エミュレーター（Nano S Plus）で Zcash アプリ3.9.4を実行し、Ledger Wallet Desktop 4.24.0に接続して、Zcash メインネット上でキャプチャしました。物理的な Ledger でも同じアプリが実行され、同じ画面が表示されます。どちらのバージョンも NU7 より前のものですので、「準備」に記載されたバージョンをインストールしてください。
 
 ## 追加ヘルプ
 

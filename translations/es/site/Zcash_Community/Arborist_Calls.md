@@ -4,55 +4,41 @@
 
 # Arborist Calls
 
-Zcash Arborist Calls son reuniones recurrentes de desarrollo del protocolo centradas en la planificación de actualizaciones de red [network upgrades], el trabajo de implementación de nodos [nodes] de consenso [consensus], las dependencias de billeteras [wallets] e infraestructura, y la investigación del protocolo.
+Arborist Calls son reuniones recurrentes sobre el desarrollo del protocolo, organizadas por Zcash Foundation. Se centran en la planificación de actualizaciones de la red, el trabajo de implementación de nodos de consenso, las dependencias de las billeteras y la infraestructura, y la investigación del protocolo. Cualquiera puede seguir el debate y todas las llamadas se graban.
 
-La página oficial de Arborist Calls es mantenida por la Zcash Foundation:
+<LinkButton href="/arborist-calls" label="Search the call archive" emphasis="strong" />
 
-**[https://zfnd.org/arborist-calls/](https://zfnd.org/arborist-calls/)****
+<OrgLinks items='[{"label":"Foundation page","href":"https://zfnd.org/arborist-calls/"},{"label":"Meeting notes","href":"https://github.com/ZcashCommunityGrants/arboretum-notes"},{"label":"YouTube playlist","href":"https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"},{"label":"Zcash R&D Discord","href":"https://discord.gg/xpzPR53xtU"},{"label":"Community forum","href":"https://forum.zcashcommunity.com/"}]' />
 
-<p>
-  <a
-    href="/arborist-calls"
-    className="inline-flex items-center rounded-lg bg-yellow-400 px-4 py-2 font-semibold text-black hover:bg-yellow-300"
-  >
-    Buscar en el archivo de llamadas
-  </a>
-</p>
+## Temas de las llamadas
 
-## Cómo unirse
+- Planificación de actualizaciones de la red y logística de implementación
+- Problemas de implementación de nodos de consenso
+- Dependencias de billeteras, SDK e infraestructura lightwallet
+- Investigación del Protocolo y propuestas abiertas
 
-Las llamadas alternan entre dos franjas horarias recurrentes para que los colaboradores de distintas regiones puedan participar. Usa la página oficial de Zcash Foundation para consultar los archivos de calendario y los enlaces de Zoom actuales:
+## Grabaciones
 
-- Franja horaria de **15:00 UTC**
+<VideoCarousel list="PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G" label="Recordings from the Zcash Foundation channel" compact="true" />
 
-La página de la Fundación es la fuente de referencia para los enlaces de registro, los archivos de calendario y el acceso a las reuniones, ya que los enlaces de las reuniones pueden cambiar.
+## Cómo participar
 
-## Notas [Notes], agendas y grabaciones
+Las llamadas se alternan entre dos horarios recurrentes para que puedan participar colaboradores de distintas regiones. Uno de ellos es a las **15:00 UTC**. El [Página de llamadas de Arborist de la Fundación Zcash](https://zfnd.org/arborist-calls/) es la fuente de verdad para los archivos de calendario, el registro y los enlaces a las reuniones, ya que esos enlaces pueden cambiar.
 
-- Agendas y actas completas: [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes)
-- Archivo con búsqueda en esta wiki: [Arborist Calls archivo](/arborist-calls)
-- Grabaciones recientes: [Zcash lista de reproducción de Arborist Call](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G)
-- Debate de I+D de Zcash: [Zcash I+D Discord](https://discord.gg/xpzPR53xtU)
-- Debate extenso: [Zcash Foro de la comunidad](https://forum.zcashcommunity.com/)
+## Notas y agendas
+
+- [notas-del-arboreto](https://github.com/ZcashCommunityGrants/arboretum-notes): agendas completas y actas
+- [Archivo de llamadas de Arborist](/arborist-calls): lista consultable de todas las llamadas en esta wiki, con sus notas
+- [Lista de reproducción de las llamadas de Arborist de Zcash](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G): grabaciones en YouTube
 
 ## Quién debería asistir
 
-Arborist Calls son útiles para:
-
-- Ingenieros e investigadores de protocolos
-- Desarrolladores [developers] de nodos, billeteras, SDK e infraestructura de lightwallet
-- Beneficiarios de subvenciones cuyo trabajo afecta al consenso, las actualizaciones de red o las dependencias del protocolo
+- Ingenieros e investigadores del Protocolo
+- Desarrolladores de infraestructura de nodos, billeteras, SDK y lightwallet
+- Beneficiarios de subvenciones cuyo trabajo abarque el consenso, las actualizaciones de la red o las dependencias del protocolo
 - Miembros de la comunidad que quieran seguir la toma de decisiones técnicas en público
 
-## Lista de reproducción
+## Únete al debate
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=lFFtNRmUsdmSQ1qM&list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"
-    title="Zcash Arborist Call Playlist"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+- [Discord de I+D de Zcash](https://discord.gg/xpzPR53xtU)
+- [Foro de la comunidad de Zcash](https://forum.zcashcommunity.com/) para debates extensos

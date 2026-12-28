@@ -1,20 +1,20 @@
-# <img src="/content-images/people-community-add-svgrepo-com-3c6ac75333.svg" width="24" height="24" alt="Журналист icon"/> Управление приватным сообщественным фондом с использованием Zcash
+# <img src="/content-images/people-community-add-svgrepo-com-3c6ac75333.svg" width="24" height="24" alt="Журналист icon"/> Управление приватным фондом сообщества с использованием Zcash
 
 <span className="inline-flex items-center gap-[6px]">
   <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
   Средний уровень - 7 мин
 </span>
 
-## TL;DR
+## Кратко
 
-- Используйте защищенные адреса для хранения общих средств
+- Используйте защищённые адреса для хранения общих средств
 - Ограничьте видимость балансов и транзакций
-- Разделите операционные роли от публичной идентичности
-- Используйте заметки для внутренней ответственности
+- Отделяйте рабочие роли от публично известной личности
+- Используйте мемо для внутренней отчётности
 
 <br/>
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Для кого это предназначено?
+## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок пользователя"/> Для кого это предназначено?
 
 - DAO и сообщества
 - Программы грантов
@@ -23,7 +23,7 @@
 
 <br/>
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Проблема
+## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок предупреждения"/> Проблема
 
 Фонды сообществ в публичных блокчейнах раскрывают:
 - Общий баланс казны
@@ -37,16 +37,16 @@
 
 <br/>
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Почему Zcash?
+## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок набора инструментов"/> Почему Zcash?
 
 Zcash позволяет сообществам:
 - Хранить средства приватно
 - Выполнять транзакции без раскрытия деталей
-- Сохранять внутреннюю ответственность, не раскрываясь публично
+- Обеспечивать внутреннюю подотчётность, не раскрываясь публично
 
 <br/>
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Что вам нужно
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок набора инструментов"/> Что вам нужно
 
 - Кошелек Zcash (или несколько кошельков для разделения ролей)
 - Четкие внутренние процессы управления средствами
@@ -54,9 +54,9 @@ Zcash позволяет сообществам:
 
 <br/>
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Пошаговое руководство
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок шага"/> Пошаговое руководство
 
-### Шаг 1: Создайте защищенный адрес казны
+### Шаг 1: Создайте защищённый адрес казны
 
 - Сгенерируйте **z-адрес** для казны
 - Это станет основным счетом для хранения средств
@@ -65,9 +65,9 @@ Zcash позволяет сообществам:
 ### Шаг 2: Определите роли
 
 Разделите обязанности:
-- Кассир (управляет средствами)
+- Казначей (управляет средствами)
 - Участники (запрашивают расходы)
-- Рецензенты (одобряют внутри)
+- Проверяющие (одобряют расходы внутри сообщества)
 
 Избегайте связывания этих ролей с публичными идентичностями.
 
@@ -75,40 +75,40 @@ Zcash позволяет сообществам:
 
 ### Шаг 3: Получайте средства приватно
 
-- Принимайте взносы через защищенный адрес
-- Поощряйте участников отправлять средства из защищенных кошельков
+- Принимайте взносы через защищённый адрес
+- Поощряйте участников отправлять средства из защищённых кошельков
 
 
 
 ### Шаг 4: Отслеживайте транзакции внутри
 
 Используйте:
-- Заметки в кошельке
-- Внешние журналы (например, общие документы)
+- Сообщения мемо в кошельке
+- Журналы вне блокчейна (например, общие документы)
 
-Пример заметки: 
+Пример мемо:
  - Грант #12 - Оплата разработчика
 
 
 
 ### Шаг 5: Выполняйте платежи приватно
 
-- Переводите средства через защищенные транзакции (z → z)
+- Переводите средства через защищённые транзакции (z → z)
 - Избегайте раскрытия идентичности получателей публично
 
 <br/>
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Ошибки, которых стоит избегать
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок отмены"/> Ошибки, которых стоит избегать
 
 - Использование прозрачных адресов для казны  
 - Публикация баланса кошельков
-- Не отслеживание транзакций внутри
+- Отсутствие внутреннего учёта транзакций
 - Связывание адреса казны с идентифицируемыми лицами  
 
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Результат
+## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="Значок завершения"/> Результат
 
 Ваше сообщество может:
 - Управлять средствами безопасно
@@ -118,14 +118,14 @@ Zcash позволяет сообществам:
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Связанные статьи
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок ссылки"/> Связанные статьи
 
 - [Кто может видеть ваш платёж в Zcash](/start-here/who-can-see-your-zcash-payment)
 - [Перевод средств без связывания идентичности](/zcash-use-cases/send-money-without-linking-identity)
 
 <br/>
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Прогресс
+## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок прогресса"/> Прогресс
 
 **Шаг 5 из 6**
 

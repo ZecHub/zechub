@@ -17,10 +17,11 @@ Esta guía le acompaña durante la migración de **zcashd** a **Zebrad** y **Zal
 
 **Qué significa esto**
 
-- zcashd alcanzó su detención por final de soporte el 18 de julio de 2026. No volverá a sincronizarse con la punta de la red [chain], y no puede enviar ni recibir fondos. Esto ya ha finalizado, no está previsto.
-- Las dos funciones de zcashd ahora están separadas: **zebrad** es el nodo completo, y **Zallet** es la billetera.
-- Zallet está en **beta**. Pueden producirse cambios incompatibles entre versiones, y algunos métodos JSON-RPC de zcashd aún no están implementados. Consulte la matriz de estado de métodos de [](https://zcash.github.io/zallet/) antes de depender de una llamada específica.
-- Si aún posee fondos de **Sprout**, lea primero la advertencia del paso 6. Zallet no admite el pool Sprout, y la forma habitual de mover esos fondos requería un zcashd en ejecución.
+- zcashd alcanzó su detención por fin de soporte el 18 de julio de 2026. No volverá a sincronizarse con la punta de la red, y no puede enviar ni recibir fondos. Esto ya ha finalizado, no está previsto.
+- Las dos funciones de zcashd ahora están separadas: **zebrad** es el nodo completo y **Zallet** es la billetera.
+- Si tus sistemas dependen de la interfaz RPC de zcashd, otra opción es [Zakura](/zcash-tech/zakura-node), un nodo completo bifurcado de Zebra. Su modo de compatibilidad con [zcashd](https://github.com/zakura-core/zakura/blob/main/docs/zcashd-compat.md) reproduce la interfaz RPC heredada de zcashd, por lo que las billeteras e integraciones existentes siguen funcionando.
+- Zallet está en **beta**. Pueden producirse cambios incompatibles entre versiones, y algunos métodos JSON-RPC de zcashd aún no están implementados. Consulta la matriz de estado de métodos de [](https://zcash.github.io/zallet/) antes de depender de una llamada específica.
+- Si aún posees fondos de **Sprout**, lee primero la advertencia del paso 6. Zallet no admite el pool Sprout, y la forma habitual de mover esos fondos requería un zcashd en ejecución.
 
 **Por qué migrar: más allá de la descontinuación**
 

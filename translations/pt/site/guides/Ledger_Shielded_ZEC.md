@@ -10,7 +10,7 @@
 
 * Desde 23 de setembro de 2026, o Ledger Wallet Desktop oferece suporte a ZEC blindado. Uma conta Zcash tem um saldo transparente e um saldo privado no pool Ironwood.
 * Por enquanto, apenas no desktop. O suporte para celular foi anunciado como "em breve".
-* Você precisa de um Nano S Plus, Nano X, Stax ou Flex (não o Nano S original), do Ledger Wallet Desktop 4.21+ e da versão mais recente do app Zcash.
+* Você precisa de um Nano S Plus, Nano X, Stax ou Flex (não o Nano S original), da versão mais recente do Ledger Wallet Desktop (no mínimo 4.25.0) e do app Zcash 3.12.0 ou posterior. Versões anteriores não conseguem assinar transações Zcash desde NU7 (6 de novembro de 2026), e versões do app anteriores à 3.12.0 não aceitam o ID de branch NU8 (NU8 é ativado no bloco 3.685.000, em 17 de dezembro de 2026).
 * Clique em **Ativar blindado** uma vez: seu Ledger exporta uma chave de visualização para que o app de desktop encontre seus fundos privados. As chaves de gastos nunca saem do dispositivo.
 * Sempre que puder, receba no endereço privado (u1...). Mover ZEC do seu saldo transparente para o privado funciona, mas vincula os dois.
 * Cada envio é revisado e assinado na tela do Ledger. Confira os endereços ali, caractere por caractere.
@@ -32,8 +32,8 @@ Em 23 de setembro de 2026, a Ledger adicionou suporte nativo a ZEC blindado ao L
 ## Preparação
 
 - Um dispositivo Ledger que execute o app Zcash: Nano S Plus, Nano X, Stax ou Flex. O app Zcash atual não foi desenvolvido para o Nano S original.
-- Ledger Wallet Desktop 4.21 ou posterior, baixado apenas de [ledger.com](https://www.ledger.com). Este guia usou a versão 4.24.0.
-- A versão mais recente do app Zcash no seu Ledger (3.9.4 quando este guia foi escrito).
+- A versão mais recente do Ledger Wallet Desktop, no mínimo 4.25.0, baixada apenas de [ledger.com](https://www.ledger.com). O ZEC blindado chegou na versão 4.21, mas a 4.25.0 é a primeira versão que assina usando o ID de branch de consenso do NU7 ([ledger-live#23671](https://github.com/LedgerHQ/ledger-live/pull/23671)). NU7 foi ativado no bloco 3.543.405 em 6 de novembro de 2026. A versão 4.33.0 é a primeira cuja assinatura do Zcash ([device-signer-kit-zcash 0.12.0](https://github.com/LedgerHQ/device-sdk-ts/blob/main/packages/signer/signer-zcash/CHANGELOG.md)) oferece suporte ao ID de branch do NU8. Ledger não publicou um requisito mínimo para Desktop para NU8, então atualize para a versão mais recente. As capturas de tela deste guia foram feitas com a versão 4.24.0.
+- O app Zcash versão 3.12.0 ou posterior no seu Ledger. A versão 3.10.0 foi a primeira a aceitar o ID de branch de consenso do NU7, e a 3.12.0 é a primeira a aceitar o do NU8 ([app changelog](https://github.com/LedgerHQ/app-zcash/blob/main/CHANGELOG.md)). Este guia foi escrito com a versão 3.9.4.
 - Uma pequena quantidade de ZEC para testar. Todas as etapas abaixo foram feitas na mainnet com 0,001 ZEC. Cada transação custa uma pequena taxa de rede (0,00015 ZEC no nosso teste).
 - Sua frase de recuperação de 24 palavras fica no papel. Nunca a digite em um computador nem a compartilhe.
 
@@ -96,7 +96,7 @@ Em 23 de setembro de 2026, a Ledger adicionou suporte nativo a ZEC blindado ao L
 - O ZEC blindado na Ledger está disponível apenas no desktop por enquanto (verificado em 15 de outubro de 2026).
 - O saldo privado do Ledger Wallet usa o pool Ironwood.
 - A Ledger diz que você pode compartilhar acesso somente leitura ao seu histórico de transações com um consultor tributário. Qualquer pessoa com sua chave de visualização pode ver seu histórico blindado, então compartilhe-a apenas de forma intencional.
-- As telas do dispositivo neste guia foram capturadas com o emulador Speculos da Ledger (Nano S Plus) executando o app Zcash 3.9.4, conectado ao Ledger Wallet Desktop 4.24.0 na mainnet do Zcash. Um Ledger físico executa o mesmo app e mostra as mesmas telas.
+- As telas do dispositivo neste guia foram capturadas com o emulador Speculos da Ledger (Nano S Plus) executando o app Zcash 3.9.4, conectado ao Ledger Wallet Desktop 4.24.0 na mainnet do Zcash. Um Ledger físico executa o mesmo app e mostra as mesmas telas. Ambas as versões são anteriores ao NU7, então instale as versões listadas em Preparação.
 
 ## Ajuda extra
 

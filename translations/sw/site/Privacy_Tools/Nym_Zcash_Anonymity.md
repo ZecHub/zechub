@@ -1,64 +1,73 @@
 <a href="https://github.com/ZecHub/zechub/edit/main/site/Privacy_Tools/Nym_Zcash_Anonymity.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Hariri Ukurasa"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Kutotambulika kwa Mixnet kwa Nym Zcash
 
-> Ilithibitishwa mara ya mwisho: 18 Oktoba 2026
+# Nym Kutokujulikana kwa kutumia mtandao mchanganyiko (mixnet) kwa Zcash
 
-Mabwawa ya faragha [shielded pools] ya Zcash huficha kiasi, watumaji, na wapokeaji on-chain. Hayafichi njia ya mtandao kati ya pochi [wallet] na seva ya lightwallet. Mixnet ya Nym huongeza ulinzi huo wa tabaka la mtandao unaokosekana. Kufikia Oktoba 2026, ujumuishaji huu unatumika katika pochi za uzalishaji (Zingo, Zkool).
+Zcash Mabwawa ya faragha [shielded pools] huficha kiasi, watumaji na wapokeaji kwenye mnyororo. Hayafichi njia ya mtandao kati ya pochi [wallet] na seva ya lightwallet. Mtandao mchanganyiko wa Nym huongeza ulinzi huo unaokosekana katika safu ya mtandao. Kulingana na tangazo la Nym, muunganisho huu unatumika katika pochi za uzalishaji (Zingo, Zkool).
 
-Chanzo: [Jinsi Nym inavyoongeza kutotambulika kwa pochi za Zcash](https://nym.com/blog/zcash-mixnet-anonymity) (Nym, 13 Oktoba 2026).
+> **Chanzo:** [Jinsi Nym inavyoongeza kutokujulikana kwenye pochi za Zcash](https://nym.com/blog/zcash-mixnet-anonymity) (Nym, 13 Oktoba 2026).
 
 ## Kinacholindwa
 
-Nym hugawanya pakiti za miamala [transaction packets] (kwa kawaida KB 7–15 za data ya matumizi na thibitisho za ZK) kuwa pakiti za Sphinx na kuzielekeza kupitia Mixnet. Hii:
+Nym Hugawanya pakiti za miamala (kwa kawaida KB 7–15 za data za matumizi na mathibitisho ya ZK) kuwa pakiti za Sphinx na kuzipitisha kwenye mtandao mchanganyiko. Hii:
 
-- Huficha IP ya mtumaji kutoka kwa seva ya lightwallet
+- Huficha anwani ya IP ya mtumaji dhidi ya seva ya lightwallet
 - Huchanganya trafiki na trafiki nyingine ya Nym
-- Hutoa takribani biti 17 za entropia katika mipangilio chaguomsingi, ikiwa na seti ya kutotambulika iliyotajwa ya zaidi ya watumiaji 100,000
+- Hutoa takribani biti 17 za entropia [entropy] katika mipangilio ya chaguo-msingi, huku seti ya watumiaji wasioweza kutambulika ikitajwa kuwa na zaidi ya watumiaji 100,000
 
-Malipo [payments] na maombi ya bei katika Zingo v7 hufuata njia hii kwa chaguomsingi.
+Malipo na maombi ya bei katika Zingo v7 hupitia njia hii kwa chaguo-msingi.
 
-## Kisicholindwa
+## Kile kisicholindwa
 
-Usawazishaji wa mnyororo [chain synchronization], hoja za nullifier, upakuaji wa miamala, na trafiki ya mempool kwa sasa hutumia muunganisho wa kawaida wa indexer. Metadata ya kiwango cha kifaa au kiwango cha programu nje ya pakiti zilizochanganywa pia iko nje ya wigo wa Nym.
+Usawazishaji wa mnyororo, maulizo ya nullifier, upakuaji wa miamala na trafiki ya mempool kwa sasa hutumia muunganisho wa kawaida wa indexer. Metadata ya kiwango cha kifaa au programu iliyo nje ya pakiti zilizochanganywa pia haijajumuishwa katika wigo wa Nym.
 
-Ikiwa modeli yako ya tishio inahitaji kuficha trafiki ya usawazishaji, unganisha pochi ya Mixnet ya asili na NymVPN ya kiwango cha mfumo. Tazama [Nym VPN](/guides/nym-vpn).
+Ikiwa mfumo wako wa vitisho unahitaji trafiki ya usawazishaji ifichwe, tumia pochi yenye mtandao mchanganyiko wa ndani pamoja na NymVPN ya kiwango cha mfumo. Tazama [Nym VPN](/guides/nym-vpn).
 
 ## Pochi
 
 | Pochi | Hali | Maelezo |
 | --- | --- | --- |
-| Zingo v7 | Inatumika, chaguomsingi | `makers run-cli` hujumuisha `nym-proxy`. Kipindi huanza nje ya mtandao; `--online`, `--remember-online`, au `--server` hutoa idhini. |
-| Zkool | Inatumika | Ujumuishaji wa asili wa Mixnet. |
+| Zingo v7 | Inatumika, chaguo-msingi | `makers run-cli` hujumuisha `nym-proxy`. Kipindi huanza bila muunganisho; `--online`, `--remember-online`, au `--server` hutoa idhini. |
+| Zkool | Inatumika | Muunganisho wa ndani wa mtandao mchanganyiko. |
 | Nyingine | Kupitia NymVPN | Elekeza pochi kupitia hali ya Mixnet ya kiwango cha mfumo. |
 
-Maelezo ya usanidi wa njia ya kiwango cha pochi yako katika [Elekeza Trafiki ya Pochi ya Zcash Kupitia Mixnet ya Nym](/guides/nym-mixnet-wallet-setup).
+Maelezo ya usanidi wa njia ya kiwango cha pochi yako katika [Elekeza trafiki ya pochi ya Zcash kupitia mtandao mchanganyiko wa Nym](/guides/nym-mixnet-wallet-setup).
 
-## Mabadilishano
+## Mabadilishano ya kasi
 
-Utangazaji unaoelekezwa kupitia Nym ni wa polepole takribani 12.5× kuliko clearnet (~3.4 s). Tor ni wa haraka zaidi (~3.7×) lakini hutumia mitiririko ya FIFO bila kuchanganya, kwa hivyo mpinzani wa kimataifa bado anaweza kuhusianisha. Kukuza idadi ya watumiaji wa pamoja wa Nym huongeza kutotambulika kwa ufanisi zaidi kuliko kuongeza ucheleweshaji wa ziada.
+| Njia | Ucheleweshaji wa kulinganisha | Kuchanganya | Dokezo |
+| --- | --- | --- | --- |
+| Clearnet | 1× | Hakuna | Kiwango cha msingi |
+| Tor | ~3.7× | Hakuna (mitiririko ya FIFO) | Mpinzani wa kimataifa bado anaweza kulinganisha trafiki |
+| Mtandao mchanganyiko wa Nym | ~12.5× (~sekunde 3.4 kwa kila utangazaji) | Ndiyo | Polepole zaidi, lakini una ulinzi imara zaidi |
 
-## Usafi wa kiwango cha programu: nym-swizzle-zcash
+Kukuza idadi ya watumiaji wa Nym wanaoshiriki huongeza kutokujulikana kwa ufanisi zaidi kuliko kuongeza ucheleweshaji zaidi.
 
-Ulinzi wa kiwango cha mtandao hautoshi. Hata ukiwa na Mixnet au VPN kamilifu, seva ya lightwallet bado inaweza kuunganisha vipindi kwa kuzingatia mifumo ya kiwango cha programu:
+## Usafi wa tabaka la programu: nym-swizzle-zcash
 
-- Uunganishaji wa sehemu za kurejelea: wateja huanza tena usawazishaji kutoka hasa `previous end + 1`, kwa hivyo seva inaweza kuunganisha vipindi kwa urefu wa block pekee.
-- Sawazisha-kisha-tuma: pochi husawazisha mara moja kabla ya kutangaza, ikiruhusu seva kuhusisha muamala na kipindi cha awali cha usawazishaji.
+Ulinzi wa safu ya mtandao hautoshi. Hata kwa mtandao mchanganyiko au VPN kamili, seva ya lightwallet bado inaweza kuunganisha vipindi kwa kuchunguza mifumo ya safu ya programu:
 
-Crate ya [`nym-swizzle-zcash`](https://nym.com/docs/developers/swizzle/zcash) hutekeleza sera ya usafi mahususi kwa Zcash inayoshughulikia yote mawili. Hufungasha primitives za jumla za `nym-swizzle` katika sera inayotambua mnyororo kwa light client.
+- Kuunganisha sehemu za kuanzia za kurejesha usawazishaji: Wateja huendelea na usawazishaji kuanzia `previous end + 1` hasa, kwa hiyo seva inaweza kuunganisha vipindi kwa kutumia urefu wa block pekee.
+- Kusawazisha kisha kutuma: Pochi husawazisha mara moja kabla ya kutangaza muamala, jambo linalowezesha seva kuhusisha muamala na kipindi cha awali cha usawazishaji.
 
-**Masafa ya usawazishaji yaliyokadiriwa.** Maombi hupanuliwa hadi gridi ya kiwango cha mtandao yenye seli za ukubwa wa siku. Mwanzo huzungushwa kwenda chini na mwisho huzungushwa kwenda juu. Masafa ni ya kubainika, hupanda, na hayatangamani. Ukaguzi wa reorg hubaki ndani ya masafa yaliyopanuliwa ili sehemu kamili ya kurejelea isifichuliwe. Kutotambulika hutokana na mgongano (pochi nyingi zikitoa mipaka sawa) badala ya kelele.
+Kifurushi cha [`nym-swizzle-zcash`](https://nym.com/docs/developers/swizzle/zcash) hutekeleza sera ya usafi mahususi kwa Zcash inayoshughulikia masuala yote mawili. Hufungasha vipengele vya jumla vya `nym-swizzle` katika sera inayozingatia mnyororo kwa light clients.
 
-**Matangazo yaliyotenganishwa.** Utumaji wa miamala hucheleweshwa kwa usambazaji wa eksponensheli (wastani wa block 144 ≈ saa 3, kikomo cha block 576 ≈ saa 12) unaolingana na upangaji wa uhamisho wa ZIP 318. Ucheleweshaji huzidi muda wa kawaida wa mchakato, kwa hivyo ratiba huhifadhiwa. Muamala hujengwa tu wakati wa kutekelezwa dhidi ya tip mpya. Usawazishaji na utangazaji vinapaswa kutumia seva tofauti.
+### Vipindi vya usawazishaji vilivyowekwa kwenye vipimo maalumu
 
-Crate hutoa sifa za `BlockSource` na `TxBroadcaster`, hukusanywa kwa `wasm32-unknown-unknown`, na haina stack yake ya mtandao. Tazama nyaraka za [Nym](https://nym.com/docs/developers/swizzle/zcash) kwa API kamili na mifano.
+Maombi hupanuliwa ili yalingane na gridi ya mtandao mzima yenye vipindi vya siku moja. Mwanzo huzungushwa kwenda chini na mwisho kwenda juu. Vipindi vinaweza kubainishwa, hupangwa kwa kupanda, na haviingiliani. Ukaguzi wa mabadiliko ya mnyororo hubaki ndani ya kipindi kilichopanuliwa ili sehemu halisi ya kuanzia ya kuendelea isifichuliwe. Kutokujulikana hutokana na migongano (pochi nyingi kutoa mipaka ileile), wala si kelele.
+
+### Utangazaji usiofungamana na usawazishaji
+
+Utumaji wa miamala hucheleweshwa kwa kutumia usambazaji wa kieleksiponenti (wastani wa blocks 144 ≈ saa 3, kiwango cha juu cha blocks 576 ≈ saa 12) unaolingana na upangaji wa uhamishaji wa ZIP 318. Ucheleweshaji huzidi muda wa kawaida wa uhai wa michakato, kwa hiyo ratiba huhifadhiwa. Muamala huundwa tu wakati wa kutekelezwa, kwa kutegemea taarifa mpya zaidi ya mnyororo. Usawazishaji na utangazaji vinapaswa kutumia seva tofauti.
+
+Kifurushi hiki hutoa sifa za `BlockSource` na `TxBroadcaster`, hukusanywa kwa `wasm32-unknown-unknown`, na hakina mfumo wake wa mtandao. Tazama nyaraka za [Nym](https://nym.com/docs/developers/swizzle/zcash) kwa API kamili na mifano.
 
 ## Vyanzo
 
-- [Jinsi Nym inavyoongeza kutotambulika kwa pochi za Zcash](https://nym.com/blog/zcash-mixnet-anonymity) — Nym, 13 Oktoba 2026
+- [Jinsi Nym inavyoongeza kutokujulikana kwenye pochi za Zcash](https://nym.com/blog/zcash-mixnet-anonymity) — Nym, 13 Oktoba 2026
 - [nym-swizzle-zcash: Sera ya Usafi kwa Light Clients za Zcash](https://nym.com/docs/developers/swizzle/zcash) — Nyaraka za Nym
 - [Zingo + Nym](https://zingolabs.org/zingo/blog/zingo-nym/) — Zingo Labs
-- [Elekeza Trafiki ya Pochi ya Zcash Kupitia Mixnet ya Nym](/guides/nym-mixnet-wallet-setup) — ZecHub
+- [Elekeza trafiki ya pochi ya Zcash kupitia mtandao mchanganyiko wa Nym](/guides/nym-mixnet-wallet-setup) — ZecHub
 - [Nym VPN](/guides/nym-vpn) — ZecHub

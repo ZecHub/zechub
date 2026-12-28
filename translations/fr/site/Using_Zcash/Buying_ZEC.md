@@ -3,41 +3,101 @@
 </a>
 
 
-# Obtenir des Zcash
+# Obtenir Zcash
+
 
 ## En bref
 
-- Achetez des ZEC sur un exchange qui prend en charge les **retraits protégés** (Gemini, BitcoinVN, flyp.me) lorsque c'est possible
-- La plupart des grands exchanges centralisés (Coinbase, Kraken, Binance) ne prennent en charge que les **retraits transparents** : protégez vos ZEC après les avoir reçus
-- Les exchanges décentralisés permettent des échanges non dépositaires, mais effectuent généralement les retraits vers des adresses transparentes
-- Vous n'avez **pas** besoin d'acheter un ZEC entier : des fractions suffisent
+- Vous pouvez obtenir ZEC sur un **exchange** (dépositaire), par l’intermédiaire d’un **service d’échange** (non dépositaire) ou grâce au **minage**.
+- Vérifiez où l’exchange envoie vos retraits : certains les envoient vers des adresses protégées, mais beaucoup uniquement vers des adresses **transparentes**.
+- Si vous recevez ZEC à une adresse transparente, **protégez-le** depuis votre portefeuille dès son arrivée.
+- Vous n’avez pas besoin d’un ZEC entier. ZEC est divisible, vous pouvez donc en acheter une fraction.
+- Commencez par un petit montant et vérifiez qu’il arrive avant d’en transférer davantage.
 
----
+## Comment obtenir ZEC
 
-Pour utiliser Zcash dans des transactions privées (protégées), vous devez posséder des ZEC. Pour obtenir des ZEC, vous devrez en acheter. Vous pouvez acheter des ZEC sur de nombreux exchanges, dont nous dressons la liste ci-dessous. Il est recommandé d'utiliser un exchange qui prend en charge les retraits protégés.
+<div className="hidden md:block">
 
-_Vous pouvez également miner des ZEC, mais ce n'est généralement pas à la portée du consommateur moyen. Pour en savoir plus, consultez [cette page](https://forum.zcashcommunity.com/t/mining-to-shielded-addresses-community-mining-pool/50281) et [celle-ci](https://zec.suprnova.cc/StartMining)_.
+| Méthode | Description | Où chercher |
+| --- | --- | --- |
+| Exchange dépositaire | Vous créez un compte, achetez ZEC et le retirez. L’exchange conserve vos pièces jusqu’à ce que vous les retiriez | [Exchanges dépositaires](/using-zcash/custodial-exchanges) |
+| Échange non dépositaire | Vous échangez une autre pièce contre ZEC sans créer de compte, et le ZEC est envoyé vers votre propre portefeuille | [Exchanges non dépositaires](/using-zcash/non-custodial-exchanges) |
+| Service d’échange centralisé | Un service qui convertit une pièce en une autre moyennant des frais | [Échanges centralisés](/using-zcash/centralized-swaps) |
+| Minage | Gagnez ZEC en utilisant du matériel de minage. Cette méthode est généralement hors de portée de la plupart des gens | [Zcash Guide du minage](/using-zcash/zcash-mining-guide) |
 
-## Exchanges prenant en charge les retraits protégés
+</div>
 
-**[Gemini](https://www.gemini.com)**
+<div className="md:hidden my-4 space-y-3">
 
-Gemini est un exchange de cryptomonnaies réglementé, à la fois portefeuille et dépositaire, qui permet d'acheter simplement et en toute sécurité des ZEC, de l'Ether et d'autres cryptomonnaies. Vous pouvez acheter des ZEC avec de la monnaie fiduciaire ou d'autres cryptomonnaies.
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**[BitcoinVN](https://bitcoinvn.io)**
+**Exchange dépositaire**
 
-BitcoinVN est un exchange instantané non dépositaire qui prend en charge les dépôts et les retraits protégés (adresse z) pour les ZEC, l'un des très rares exchanges au monde à prendre pleinement en charge les adresses z. En activité depuis 2014, il vous permet d'échanger des BTC, des ETH, des USDT et d'autres cryptomonnaies contre des ZEC, directement vers votre portefeuille protégé.
+Vous créez un compte, achetez ZEC et le retirez. L’exchange conserve vos pièces jusqu’à ce que vous les retiriez.
 
-**[flyp.me](https://flyp.me)**
+[Exchanges dépositaires](/using-zcash/custodial-exchanges)
 
-flyp.me est un exchange de cryptomonnaies sans inscription. C'était l'un des moyens les plus sûrs et les plus confidentiels d'échanger plus de 30 cryptomonnaies directement vers votre portefeuille. Vous pouvez acheter des ZEC avec d'autres cryptomonnaies.
+</div>
 
-## Exchanges prenant en charge les retraits transparents
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-La plupart des grands exchanges prennent en charge les Zcash. Consultez la liste détaillée [ici](https://zechub.wiki/using-zcash/custodial-exchanges).
+**Échange non dépositaire**
 
+Vous échangez une autre pièce contre ZEC sans créer de compte, et le ZEC est envoyé vers votre propre portefeuille.
 
-**[Coinbase](https://www.coinbase.com)**
+[Exchanges non dépositaires](/using-zcash/non-custodial-exchanges)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Service d’échange centralisé**
+
+Un service qui convertit une pièce en une autre moyennant des frais.
+
+[Échanges centralisés](/using-zcash/centralized-swaps)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Minage**
+
+Gagnez ZEC en utilisant du matériel de minage. Cette méthode est généralement hors de portée de la plupart des gens.
+
+[Zcash Guide du minage](/using-zcash/zcash-mining-guide)
+
+</div>
+
+</div>
+
+Les pièces prises en charge, les pays, les frais et les options de retrait varient selon les services et peuvent changer au fil du temps. Consultez le site du service concerné avant d’acheter.
+
+## Services d’échange et exchanges décentralisés
+
+Ces services vous permettent d’échanger une autre pièce contre ZEC sans créer de compte. Beaucoup envoient les fonds vers une adresse transparente : prévoyez donc de protéger le ZEC après son arrivée. Consultez [Exchanges non dépositaires](/using-zcash/non-custodial-exchanges) pour en savoir plus.
+
+![dex](/content-images/bfe2e9cf-2def-4593-b790-152e14b23da3-f94f97c7e6.webp)
+
+## Choisir un portefeuille
+
+Vous avez besoin d’une adresse de réception avant de pouvoir effectuer un retrait. Ces portefeuilles sont un bon point de départ. La page [Portefeuilles](/using-zcash/wallets) les compare tous.
+
+![mobile](/content-images/8b7618f5-dec6-4e6b-9804-db75be5c1e2f-14fa53d3bd.webp)
+
+## Avant d’acheter
+
+1. **Vérifiez le portefeuille que vous avez choisi.** Préférez-en un qui répertorie Sapling ou Ironwood dans les pools.
+2. **Copiez une adresse protégée si le service l’accepte.** Une adresse protégée ou unifiée préserve la confidentialité du retrait.
+3. **Sinon, utilisez une adresse transparente** et protégez les fonds par la suite. Une adresse transparente est publique : le dépôt est donc visible on-chain jusqu’à ce que vous le protégiez.
+
+## Après avoir reçu ZEC
+
+- Ouvrez votre portefeuille et cherchez l’option **Protéger les fonds**, ou son équivalent.
+- Attendez la confirmation de la transaction de protection. La protection est visible on-chain, mais les opérations qui ont ensuite lieu dans le pool protégé ne le sont pas.
+- Envoyez un petit paiement protégé pour faire un essai, puis transférez des montants plus importants.
+
+Ces vidéos présentent les étapes à suivre. La première utilise l’ancien nom du portefeuille, Zashi, désormais ZODL.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -50,19 +110,6 @@ La plupart des grands exchanges prennent en charge les Zcash. Consultez la liste
   />
 </div>
 
-## Exchanges décentralisés prenant en charge les retraits transparents
-
-Ces exchanges prennent en charge les retraits transparents. Cela signifie que lorsque vous retirez des ZEC vers votre portefeuille, vous devez les envoyer à votre adresse transparente, c'est-à-dire votre adresse ZEC publique. 
-Cliquez [ici](https://zechub.wiki/using-zcash/non-custodial-exchanges) pour plus de détails.
-
-![dex](/content-images/bfe2e9cf-2def-4593-b790-152e14b23da3-f94f97c7e6.webp)
-
-
-Dans ce cas, nous vous recommandons d'utiliser l'un des [portefeuilles](https://zechub.wiki/wallets) suivants. 
-
-![mobile](/content-images/8b7618f5-dec6-4e6b-9804-db75be5c1e2f-14fa53d3bd.webp)
-
-
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
@@ -74,18 +121,18 @@ Dans ce cas, nous vous recommandons d'utiliser l'un des [portefeuilles](https://
   />
 </div>
 
-## Erreurs courantes à éviter
+## Erreurs courantes
 
-- **Retirer vers une adresse transparente** alors que l'exchange prend en charge les retraits protégés : utilisez toujours votre adresse z si elle est disponible
-- **Sauter l'étape de protection** après avoir reçu des fonds sur une adresse transparente : utilisez immédiatement la fonction « Protéger les fonds » de votre portefeuille
-- **Acheter plus que nécessaire au départ** : commencez par de petits montants pour vous familiariser avec le processus avant des achats plus importants
+- **Effectuer un retrait vers une adresse transparente alors qu’une adresse protégée est disponible.** Utilisez l’adresse protégée ou unifiée si le service l’accepte.
+- **Laisser ZEC à une adresse transparente.** Protégez-le dès son arrivée.
+- **Laisser ZEC sur l’exchange.** L’exchange détient les clés. Effectuez le retrait vers votre propre portefeuille.
+- **Acheter une grande quantité dès le départ.** Commencez par un petit montant et vérifiez que tout fonctionne.
+- **Faire confiance à une liste sur une page wiki.** Les services changent. Vérifiez sur le site du service qu’il prend en charge votre pays, votre pièce et votre type de retrait.
 
----
+## Pages associées
 
-## Pages connexes
-
-- [Portefeuilles](/using-zcash/wallets) : choisissez un portefeuille avant d'effectuer un retrait depuis un exchange
-- [Exchanges non dépositaires](/using-zcash/non-custodial-exchanges) : liste complète des DEX prenant en charge les ZEC
-- [Exchanges dépositaires](/using-zcash/custodial-exchanges) : liste complète des CEX prenant en charge les ZEC
+- [Portefeuilles](/using-zcash/wallets) : choisissez un portefeuille avant d’effectuer un retrait
+- [Exchanges dépositaires](/using-zcash/custodial-exchanges) : les exchanges qui répertorient ZEC
+- [Exchanges non dépositaires](/using-zcash/non-custodial-exchanges) : échangez sans compte
 - [Pools protégés](/using-zcash/shielded-pools) : pourquoi les retraits protégés sont importants
-- [Guide du nouvel utilisateur](/start-here/new-user-guide) : liste de contrôle complète pour les nouveaux utilisateurs de Zcash
+- [Guide pour les nouveaux utilisateurs](/start-here/new-user-guide) : la liste complète des étapes à suivre pour commencer

@@ -14,7 +14,7 @@ Zcash इकोसिस्टम सुरक्षा लीड (Ecosystem Sec
 
 ## ZCG सुरक्षा और भेद्यता प्रकटीकरण पहल
 
-[ZCG सुरक्षा और भेद्यता प्रकटीकरण पहल](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) (Security & Vulnerability Disclosure Initiative) Zcash इकोसिस्टम में सुरक्षा भेद्यताओं के समन्वित प्रकटीकरण के लिए एक ढाँचा प्रदान करती है।
+[ZCG सुरक्षा और भेद्यता प्रकटीकरण पहल](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) 26 मई 2026 को अपने भेद्यता बाउंटी प्रोग्राम के साथ बंद हो गई। बंद होने से पहले जमा की गई रिपोर्ट मूल शर्तों के अधीन रहेंगी। सद्भावना से दी गई भेद्यता रिपोर्ट के लिए उचित निजी चैनलों के माध्यम से जिम्मेदार प्रकटीकरण प्रक्रिया खुली रहेगी। विवरण के लिए [ZCG की बंद होने की घोषणा](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855) देखें।
 
 ## हाल के सुरक्षा अपडेट (2026)
 

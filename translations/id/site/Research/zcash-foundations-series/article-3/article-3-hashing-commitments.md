@@ -6,10 +6,10 @@
 ### Cara mengunci rahasia secara publik dan tidak akan pernah bisa berbohong tentang hal tersebut
 
 > **Seri:** *Zcash dari Prinsip Dasar* . **Artikel 3 . Hashing dan Komitmen**
-> **Audiens:** pendatang baru. Kami membangun berdasarkan [Artikel 1 (finite fields)](article-1-finite-fields.md) dan [Artikel 2 (elliptic curves)](article-2-elliptic-curves.md), namun intuisinya dapat dipahami secara mandiri.
+> **Audiens:** pendatang baru. Kami membangun berdasarkan [Artikel 1 (finite fields)](../article-1/article-1-finite-fields) dan [Artikel 2 (elliptic curves)](../article-2/article-2-elliptic-curves), namun intuisinya dapat dipahami secara mandiri.
 > **Apa yang akan Anda peroleh:** pemahaman yang jelas tentang fungsi hash, apa arti sebenarnya dari "hiding" dan "binding", serta bagaimana Zcash membangun note commitments yang menjadi jangkar bagi setiap pembayaran privat.
 
-Dalam [Artikel 0](article-0-shielded-transaction.md) kami telah mendeskripsikan sebuah "amplop tersegel ajaib": sesuatu yang dapat Anda sematkan pada papan publik yang membuktikan bahwa sebuah amplop itu ada sambil menyembunyikan apa yang ada di dalamnya, dan yang tidak pernah dapat Anda swap di kemudian hari. Kami berjanji untuk menjelaskan bagaimana hal tersebut dapat terjadi. Inilah artikel tersebut. Kita membutuhkan dua bahan: **fungsi hash** dan **commitments**.
+Dalam [Artikel 0](../article-0/article-0-shielded-transaction) kami telah mendeskripsikan sebuah "amplop tersegel ajaib": sesuatu yang dapat Anda sematkan pada papan publik yang membuktikan bahwa sebuah amplop itu ada sambil menyembunyikan apa yang ada di dalamnya, dan yang tidak pernah dapat Anda swap di kemudian hari. Kami berjanji untuk menjelaskan bagaimana hal tersebut dapat terjadi. Inilah artikel tersebut. Kita membutuhkan dua bahan: **fungsi hash** dan **commitments**.
 
 ---
 

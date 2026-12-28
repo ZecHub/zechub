@@ -1,69 +1,93 @@
-# Ìmúpòsílẹ̀ orí ẹ̀rọ alágbèéká Lórí lílo Zcash
+<a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Mobile_Top_Ups.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Ṣàtúnṣe Ojúewé"/>
+</a>
 
-Nínú ìwé yìí, ẹ ó kọ́ bí a ṣe ń ra àkókò ìgbóhùnsáfẹ́sọ̀rọ̀ pẹ̀lú ZEC.
+# Rírà Kírẹ́dítì Fóònù Alágbèéká Pẹ̀lú Zcash
 
-## Àwọn nǹkan tá a máa ṣe rèé:
+> Fi kírẹ́dítì kún fóònù tí a ti sanwó rẹ̀ tẹ́lẹ̀ pẹ̀lú ZEC, yálà o ṣẹ̀dá àkọọ́lẹ̀ tàbí bẹ́ẹ̀ kọ́.
 
-### 1. Ṣẹda àkọọlẹ kan
-Ìbẹ̀wò [Coinsbee.com (ì í ì ë ¤)](https://www.coinsbee.com/en/shop/mobile-top-ups/) kí o sì ṣe àkọọ́lẹ̀.
+## Àkótán
 
-### 2. Yan orilẹ-ede rẹ ati nẹtiwọọki
-Tẹ̀lé sí igun òkè òsì kí o sì yan orílẹ-èdè rẹ; lẹ́yìn náà, yàn owó orí fóònù alágbèéká ki o si yan nẹtiwọọki tí ìwọ fẹ́ láti fi kún (àpẹẹrẹ: MTN).
+* O lè ra àkókò ìpè fóònù alágbèéká tí a ti sanwó rẹ̀ tẹ́lẹ̀ pẹ̀lú ZEC láti ọ̀dọ̀ àwọn ilé ìtajà káàdì ẹ̀bùn lórí ayélujára bíi Coinsbee àti CardsRelay.
+* Coinsbee nílò àkọọ́lẹ̀. CardsRelay nílò àdírẹ́sì í-meèlì kan ṣoṣo fún ìjẹ́rìísí.
+* Àwọn méjèèjì máa ń fi iye ZEC gan-an àti àdírẹ́sì ìsanwó hàn ọ nígbà ìsanwó. Fi iye yẹn gan-an ránṣẹ́ kí àkókò risíìtì tó parí.
+* Ọ̀rọ̀ Ìfiránṣẹ́ máa ń dé Àdírẹ́sì tí a dáàbò bò nìkan. Tí àdírẹ́sì ìsanwó bá jẹ́ Gbangba, Ọ̀rọ̀ Ìfiránṣẹ́ kò ní dé, nítorí náà pa nọ́mbà ìdánimọ̀ àṣẹ rẹ mọ́ fún ìbéèrè ìpadà owó èyíkéyìí.
+* Ìfikún Owó Fóònù sábà máa ń ṣiṣẹ́ fún àwọn nọ́mbà tí a ti sanwó wọn tẹ́lẹ̀ nìkan. Ṣàyẹ̀wò nọ́mbà náà àti nẹ́tíwọ́ọ̀kì kí o tó sanwó.
+
+## Àlàyé Pàtàkì
+
+Ìfikún Owó Fóònù máa ń fi àkókò ìpè tàbí kírẹ́dítì dátà kún nọ́mbà fóònù tí a ti sanwó rẹ̀ tẹ́lẹ̀. Ọ̀pọ̀ ilé ìtajà tí wọ́n ń ta káàdì ẹ̀bùn fún kírípítò tún ń ta ìfikún owó fóònù fún ọgọ́rọ̀ọ̀rún nẹ́tíwọ́ọ̀kì fóònù alágbèéká káàkiri ayé, àwọn kan lára wọn sì gba ZEC.
+
+Ọ̀nà náà jọra ní gbogbo ibi: yan orílẹ̀-èdè àti nẹ́tíwọ́ọ̀kì, tẹ nọ́mbà fóònù àti iye owó sínú rẹ̀, san risíìtì náà ní ZEC, kí o sì dúró de kírẹ́dítì náà. Àwọn àṣàyàn méjì nìyí: Coinsbee (àkọọ́lẹ̀ ṣe pàtàkì) àti CardsRelay (kò nílò àkọọ́lẹ̀).
+
+## Àṣàyàn 1: Coinsbee (àkọọ́lẹ̀ ṣe pàtàkì)
+
+### 1. Ṣẹ̀dá àkọọ́lẹ̀ kan
+Lọ sí [Coinsbee.com](https://www.coinsbee.com/en/shop/mobile-top-ups/) kí o sì ṣẹ̀dá àkọọ́lẹ̀ kan.
+
+### 2. Yan orílẹ̀-èdè àti nẹ́tíwọ́ọ̀kì rẹ
+Yan orílẹ̀-èdè rẹ ní igun òkè òsì, yan kírẹ́dítì fóònù alágbèéká, kí o sì yan nẹ́tíwọ́ọ̀kì tí o fẹ́ fi kírẹ́dítì kún (fún àpẹẹrẹ, MTN).
 
 ![Step 2 - Selecting country and network](/content-images/0-qvB7ZCWaVWa-C2d8-db0d4ea372.webp)
 
-### 3. Kọ gbogbo ohun tó o fẹ́ rà sínú ìwé náà kó o sì lọ ra á.
-Tẹ ìsọfúnni tó tọ sínú rẹ, tẹ "Ra Bayi" ṣí àgbá láti wo ohun tí o bá ra, tẹ síwájú kóo sì fi $ZEC fọwọ́ sí i pé o ti rà á.
+### 3. Tẹ àwọn àlàyé sínú rẹ kí o sì rà á
+Tẹ nọ́mbà fóònù àti iye owó sínú rẹ̀, lẹ́yìn náà tẹ “Buy Now”. Ṣí kẹ̀kẹ́ rírà láti wo àṣẹ rẹ, tẹ “continue”, kí o sì yan ZEC gẹ́gẹ́ bí ọ̀nà ìsanwó.
 
 ![Step 3 - Purchase screen](/content-images/0-ikF-ooBc9W7olfNt-7a4584edda.webp)
 
-### 4. Àwọn ìsọfúnni nípa owó ọ̀yà.
-A ó fúnni ní iye tó bá a dọ́là ZEC, àti àdírẹ́sì tí wọ́n á fi ránṣẹ́ sí.
+### 4. Àlàyé ìsanwó
+Risíìtì náà fi iye owó hàn ní ZEC àti àdírẹ́sì tí a gbọ́dọ̀ fi owó náà ránṣẹ́ sí. Nínú àpẹẹrẹ tó wà ní ìsàlẹ̀, àdírẹ́sì náà jẹ́ Gbangba.
 
 ![Step 4 - ZEC payment details](/content-images/0-6_YhAhQnsLbrMvHN-c9646f3604.webp)
 
-### 5. Fi owó náà ránṣẹ́.
-Kọ ati lẹ iye naa ki o si fi adirẹsi silẹ ni iṣọra. Ninu aaye akọsilẹ, ṣafikun adirẹẹsi rẹ ti a ṣe aabo fun ọ ninu iṣẹlẹ pe yoo wa owo-pada kan.
+### 5. Fi ìsanwó ránṣẹ́
+Da iye owó àti àdírẹ́sì kọ́ dáadáa, kí o sì fi gbogbo iye náà ránṣẹ́ kí àkókò ìṣírò risíìtì tó parí. A kì í ṣe àṣẹ tí a sanwó díẹ̀ fún tàbí risíìtì tó ti parí.
+
+Má ṣe gbẹ́kẹ̀ lé pápá Ọ̀rọ̀ Ìfiránṣẹ́ fún ìpadà owó: Ọ̀rọ̀ Ìfiránṣẹ́ máa ń dé Àdírẹ́sì tí a dáàbò bò nìkan, ìsanwó sí àdírẹ́sì Gbangba kò sì ní Ọ̀rọ̀ Ìfiránṣẹ́ kankan. Dípò bẹ́ẹ̀, pa nọ́mbà ìdánimọ̀ àṣẹ rẹ mọ́. Àwọn risíìtì Coinsbee ni olupèsè ìsanwó ń bójú tó, ilé-iṣẹ́ náà sì ṣàlàyé nínú [ilé ìrànlọ́wọ́](https://help.coinsbee.com/en/support/home/) bí a ṣe lè béèrè ìpadà owó lọ́wọ́ olupèsè náà bí a bá sanwó díẹ̀ fún àṣẹ kan tàbí tí risíìtì rẹ̀ bá parí.
 
 ![Step 5 - Sending ZEC](/content-images/0-DNnpyemsKcW-k-u-bcaaa51d3a.webp)
 
-### 6. Ìṣelọ́wọ́
-Tí owó náà bá ti dé, a ó ṣe àtúnyẹ̀wò ẹ̀bẹ́ rẹ láàárín ìṣẹ́jú díẹ̀.
+### 6. Ṣíṣe àṣẹ náà
+Lẹ́yìn tí a bá ti fìdí ìsanwó múlẹ̀, a sábà máa ń ṣe àṣẹ náà láàárín ìṣẹ́jú díẹ̀.
 
 ![Step 6 - Processing screen](/content-images/0-LgXuUVLVecqrUW5G-a894c7b2dd.webp)
 
-### 7. Ìmúṣẹ Àsọtẹ́lẹ̀ Náà
-Hey... a ti fi owó kún ìlà mi! O tún lè fìdí imeeli rẹ múlẹ̀ nígbà tí o bá ń sanwó kí ó tó di pé wọ́n á sọ fún ọ nípa imeeli lẹ́yìn tí ìṣòwò náà bá parí.
+### 7. Ìjẹ́rìísí
+Kírẹ́dítì náà máa ń dé sí fóònù náà. Tí o bá fìdí í-meèlì rẹ múlẹ̀ nígbà ìsanwó, ì-meèlì tún máa dé sí ọ nígbà tí àṣẹ bá parí.
 
 ![Step 7 - Successful top-up](/content-images/0-TJKIcqznQ4Y8_jgo-e725aed571.webp)
 
-## Rírà owó kún un láì ní àkọọ́lẹ̀ ìnáwó kankan
+## Àṣàyàn 2: CardsRelay (kò nílò àkọọ́lẹ̀)
 
-Ọna ti o wa loke nilo lati ṣẹda akọọlẹ Coinsbee. Ti o ba fẹ ko ṣe, CardsRelay n ta awọn afikun alagbeka fun ZEC laisi iforukọsilẹ.
+Tí o bá fẹ́ láti má ṣẹ̀dá àkọọ́lẹ̀, CardsRelay ń ta ìfikún owó fóònù alágbèéká fún ZEC láìsí ìforúkọsílẹ̀.
 
-### 1. Yan orilẹ-ede rẹ ati oniṣẹ rẹ.
-Ìbẹ̀wò [CardsRelay](https://cardsrelay.com) ó ju àádọ́rin dín nírínwó (750) àwọn oníṣẹ̀ tó ń gbà á káàkiri ayé.
+### 1. Yan orílẹ̀-èdè àti olùṣiṣẹ́ nẹ́tíwọ́ọ̀kì
+Lọ sí [CardsRelay](https://cardsrelay.com) kí o sì ṣí apá Mobile Top Ups. Olùṣiṣẹ́ nẹ́tíwọ́ọ̀kì tó ju 750 lọ ni a ti ń ṣe àtìlẹ́yìn fún káàkiri àgbáyé.
 
-### 2. Kọ iye àti bí owó náà ṣe pọ̀ tó sínú ìwé.
-Tẹ nọmba foonu alagbeka ti o fẹ lati ni ifowopamọ ati yan iye afikun. Iye owo ti a fihan jẹ gbogbo-gbogbo lapapọ, laisi iyasọtọ paṣipaarọ iyipada pataki kan nigbamii.
+### 2. Tẹ nọ́mbà àti iye owó sínú rẹ
+Tẹ nọ́mbà fóònù alágbèéká tí a fẹ́ fi kírẹ́dítì kún, kí o sì yan iye ìfikún owó fóònù. Iye owó tí a fi hàn jẹ́ àpapọ̀ ìsanwó kan ṣoṣo, kò sí àfikún owó pàṣípààrọ̀ mìíràn tí a ó fi kún un lẹ́yìn náà.
 
-### 3. Fi imeeli rẹ sínú àlàfo.
-A nílò àdírẹ́sì e-mail kí a lè fi ìmúdájú ránṣẹ́, tí wọ́n sì ṣètẹ̀rí rẹ̀ kó tó di pé wọn pàtẹ. Kò sí àkọọ́lẹ̀ kankan tá à ń dá tàbí ìwé ìdánimọ̀ kan táa béèrè fún.
+### 3. Tẹ í-meèlì rẹ sínú rẹ
+A nílò àdírẹ́sì í-meèlì kí a lè fi ìjẹ́rìísí ránṣẹ́ sí ọ, a sì máa ń fìdí rẹ̀ múlẹ̀ kí a tó fi àṣẹ náà sílẹ̀. A kì í ṣẹ̀dá àkọọ́lẹ̀ kankan, a kì í sì béèrè fún ìwé ìdánimọ̀.
 
-### 4. Fi ZEC sanwó náa.
-Yan Zcash ni iṣayẹwo. A gba ZEC taara dipo iyipada nipasẹ ẹni kẹta kan. Adirẹsi isanwo ati iye gangan ti han.
+### 4. Sanwó pẹ̀lú ZEC
+Yan Zcash nígbà ìsanwó. A gba ZEC tààrà dípò kí ẹni-kẹta yí i padà. A ó fi àdírẹ́sì ìsanwó àti iye owó gan-an hàn.
 
-### 5. Ìmúṣẹ Àsọtẹ́lẹ̀ Náà
-A ṣe àtúnṣe ìmúṣẹ náà, a sì gba ìdánilójú nípa imeeli. Èyí sábà máa ń wáyé láàárín ìṣẹ́jú mélòó kan péré.
+### 5. Ìjẹ́rìísí
+A máa ń ṣe ìfikún owó fóònù náà, ìjẹ́rìísí sì máa ń dé nípasẹ̀ í-meèlì, sábà láàárín ìṣẹ́jú-àáyá díẹ̀.
 
-CardsRelay tun ta awọn kaadi ẹbun fun to 2,500 brands, ati gba Monero ati Zano lẹgbẹẹ Zcash. O jẹ iṣẹ nipasẹ Payzy ME FZ Ltd .
-
----
+CardsRelay tún ń ta káàdì ẹ̀bùn fún àwọn Bíráńdì tó tó 2,500, ó sì gba Monero àti Zano pẹ̀lú Zcash. Payzy ME FZ Ltd ló ń ṣiṣẹ́ rẹ̀.
 
 ![Additional screenshot](/content-images/0-Jn7tD9lb2xtMBpIw-ea9fbfb630.webp)
 
-### Àwọn Ibi Míì Tí O Lè Fi ZEC Ṣòfò Sí
+## Yíyanjú Ìṣòro
 
-Lẹ́nu àìpẹ́ yìí, Zcash ti rí àwọn àdúgbò ìmúṣẹ tuntun bíi mélòó kan tí ó mú kí o jẹ́ èyí tó wúlò fún lílò ojoojúmọ. Ọ̀pọ̀lọpọ̀ ilé-ìtajà orí ayélujára àti oníṣòwò gba ZEC gẹ́gẹ́ bí ọ̀nà owó sanwó fun ẹrù ati iṣẹ́, pàápàá jù lọ wọ́n ń fi ipò iwájú nínú ètò ìṣúnáṣe aláfẹ̀tọ́jú àṣírí. 
+* **Kírẹ́dítì náà kò dé rárá.** Ìfikún owó fóònù sábà máa ń ṣiṣẹ́ fún àwọn nọ́mbà tí a ti sanwó wọn tẹ́lẹ̀ nìkan. Ṣàyẹ̀wò bóyá àṣìṣe wà nínú nọ́mbà náà, kí o sì rí i dájú pé o yan nẹ́tíwọ́ọ̀kì tó tọ́ (nọ́mbà tí a ṣẹ̀ṣẹ̀ gbé lọ sí nẹ́tíwọ́ọ̀kì mìíràn lè ṣì fi ti àtijọ́ hàn).
+* **A dá owó àṣẹ náà padà dípò ṣíṣe é.** Àwọn nẹ́tíwọ́ọ̀kì kan máa ń dín iye ìfikún owó fóònù tí nọ́mbà kan lè gbà lójúmọ́ tàbí lóṣù kù, àwọn nẹ́tíwọ́ọ̀kì sì máa ń ní ìṣòro ìṣiṣẹ́ nígbà míì. Gbìyànjú lẹ́ẹ̀kansi nígbà míì tàbí kàn sí iṣẹ́ ìrànlọ́wọ́ ilé ìtajà náà.
+* **Risíìtì náà ti parí tàbí a sanwó díẹ̀ fún un.** Ilé ìtajà náà kò ní ṣe àṣẹ náà. Béèrè fún ìpadà owó pẹ̀lú nọ́mbà ìdánimọ̀ àṣẹ rẹ nípasẹ̀ ilé ìrànlọ́wọ́ ilé ìtajà náà.
 
-Bí o bá ní ilé-iṣẹ́ kan tí o sì fẹ́ bẹ̀rẹ̀ sí gba owó ZEC? [Fi Owó sanwo pẹ̀lú Zash](https://paywithz.cash/), a lè fi ilé-iṣẹ́ rẹ kún orúkọ àwọn iléeṣẹ́ tó gba ZEC fún iṣẹ́ tí wọ́n ń ṣe.
+## Àwọn Ibi Mìíràn Láti Na ZEC
+
+Àwọn ilé ìtajà lórí ayélujára àti àwọn oníṣòwò tó ń gba ZEC fún ọjà àti iṣẹ́ ń pọ̀ sí i, pàápàá jù lọ àwọn tí wọ́n bìkítà nípa àwọn ìsanwó aládàáni.
+
+Tí o bá ni òwò tí o sì fẹ́ gba ZEC, [Pay with Zcash](https://paywithz.cash/) lè fi òwò rẹ kún àkójọ àwọn oníṣòwò tí wọ́n ń gba ZEC.

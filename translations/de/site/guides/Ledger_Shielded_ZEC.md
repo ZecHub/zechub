@@ -10,7 +10,7 @@
 
 * Seit dem 23. September 2026 unterstützt Ledger Wallet Desktop abgeschirmte ZEC. Ein Zcash-Konto hat ein transparentes Guthaben und ein privates Guthaben im Ironwood-Pool.
 * Vorerst nur Desktop. Mobile Unterstützung ist als „kommt bald“ angekündigt.
-* Sie benötigen ein Nano S Plus, Nano X, Stax oder Flex (nicht das ursprüngliche Nano S), Ledger Wallet Desktop 4.21+ und die neueste Zcash-App.
+* Sie benötigen ein Nano S Plus, Nano X, Stax oder Flex (nicht das ursprüngliche Nano S), die neueste Version von Ledger Wallet Desktop (mindestens 4.25.0) und die Zcash-App ab Version 3.12.0. Ältere Versionen können seit NU7 (6. November 2026) keine Zcash-Transaktionen signieren, und App-Versionen vor 3.12.0 akzeptieren die NU8-Branch-ID nicht (NU8 wird bei Block 3.685.000 am 17. Dezember 2026 aktiviert).
 * Klicken Sie einmal auf **Abschirmung aktivieren**: Ihr Ledger exportiert einen Viewing Key, damit die Desktop-App Ihre privaten Mittel finden kann. Spending Keys verlassen das Gerät niemals.
 * Empfangen Sie, wenn möglich, an die private Adresse (u1...). Das Verschieben von ZEC aus Ihrem transparenten Guthaben in den privaten Bereich funktioniert, verknüpft jedoch beide.
 * Jede Überweisung wird auf dem Bildschirm des Ledger überprüft und signiert. Prüfen Sie die Adressen dort Zeichen für Zeichen.
@@ -32,8 +32,8 @@ Am 23. September 2026 fügte Ledger native Shielded-Unterstützung für ZEC zu L
 ## Vorbereitung
 
 - Ein Ledger-Gerät, auf dem die Zcash-App läuft: Nano S Plus, Nano X, Stax oder Flex. Die aktuelle Zcash-App ist nicht für das ursprüngliche Nano S ausgelegt.
-- Ledger Wallet Desktop 4.21 oder neuer, nur von [ledger.com](https://www.ledger.com) heruntergeladen. In diesem Leitfaden wurde Version 4.24.0 verwendet.
-- Die neueste Zcash-App auf Ihrem Ledger (3.9.4 zum Zeitpunkt der Erstellung dieses Leitfadens).
+- Die neueste Ledger Wallet Desktop-Version, mindestens 4.25.0, ausschließlich von [ledger.com](https://www.ledger.com) heruntergeladen. Shielded ZEC kam mit Version 4.21 hinzu, aber 4.25.0 ist die erste Version, die mit der Consensus-Branch-ID von NU7 ([ledger-live#23671](https://github.com/LedgerHQ/ledger-live/pull/23671)) signiert. NU7 wurde am 6. November 2026 bei Block 3,543,405 aktiviert. 4.33.0 ist die erste Version, deren Zcash-Signer ([device-signer-kit-zcash 0.12.0](https://github.com/LedgerHQ/device-sdk-ts/blob/main/packages/signer/signer-zcash/CHANGELOG.md)) die Unterstützung für die Branch-ID von NU8 bietet. Ledger hat kein Desktop-Mindestversion für NU8 veröffentlicht; aktualisieren Sie daher auf die neueste Version. Die Screenshots in diesem Leitfaden wurden mit Version 4.24.0 erstellt.
+- Zcash-App 3.12.0 oder neuer auf Ihrem Ledger. Version 3.10.0 war die erste, die die Consensus-Branch-ID von NU7 akzeptierte, und Version 3.12.0 die erste, die die von NU8 akzeptiert ([app changelog](https://github.com/LedgerHQ/app-zcash/blob/main/CHANGELOG.md)). Dieser Leitfaden wurde mit Version 3.9.4 erstellt.
 - Eine kleine Menge ZEC zum Testen. Jeder folgende Schritt wurde im Mainnet mit 0.001 ZEC durchgeführt. Jede Transaktion kostet eine geringe Netzwerkgebühr (0.00015 ZEC in unserem Test).
 - Ihre Wiederherstellungsphrase mit 24 Wörtern bleibt auf Papier. Geben Sie sie niemals in einen Computer ein und teilen Sie sie niemals.
 
@@ -96,7 +96,7 @@ Am 23. September 2026 fügte Ledger native Shielded-Unterstützung für ZEC zu L
 - Shielded ZEC auf Ledger ist vorerst nur für Desktop verfügbar (überprüft am 15. Oktober 2026).
 - Das private Guthaben von Ledger Wallet verwendet den Ironwood-Pool.
 - Ledger sagt, dass Sie einem Steuerberater schreibgeschützten Zugriff auf Ihren Transaktionsverlauf geben können. Jeder mit Ihrem Viewing Key kann Ihren Shielded-Verlauf sehen, teilen Sie ihn also nur bewusst.
-- Die Gerätebildschirme in diesem Leitfaden wurden mit dem Speculos-Emulator von Ledger (Nano S Plus) aufgenommen, auf dem die Zcash-App 3.9.4 lief und der mit Ledger Wallet Desktop 4.24.0 im Zcash-Mainnet verbunden war. Ein physisches Ledger führt dieselbe App aus und zeigt dieselben Bildschirme.
+- Die Gerätebildschirme in diesem Leitfaden wurden mit dem Speculos-Emulator von Ledger (Nano S Plus) aufgenommen, auf dem die Zcash-App 3.9.4 lief und der mit Ledger Wallet Desktop 4.24.0 im Zcash-Mainnet verbunden war. Ein physisches Ledger führt dieselbe App aus und zeigt dieselben Bildschirme. Beide Versionen sind älter als NU7, installieren Sie daher die unter Vorbereitung aufgeführten Versionen.
 
 ## Zusätzliche Hilfe
 

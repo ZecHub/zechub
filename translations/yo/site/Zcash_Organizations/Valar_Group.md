@@ -1,192 +1,57 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Valar_Group.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+# Valar Group
 
-# Ẹgbẹ́ Valar
+**Valar Group** jẹ́ ẹgbẹ́ ìmọ̀ ẹ̀rọ olómìnira tí ó ń ṣiṣẹ́ lórí Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì Zcash àti Ìṣàkóso aládàáni fún àwọn olùní ZEC. Àwọn iṣẹ́ àkọ́kọ́ rẹ̀ ni Shielded Vote, ètò ìdìbò aládàáni fún àwọn olùní owó, àti [Zakura](/zcash-tech/zakura-node), Nódù Kíkún Zcash tí ó ń ṣàkóso rẹ̀ papọ̀ pẹ̀lú Project Tachyon.
 
-[Lọ sí ojú-ìwé rẹ̀.](https://valargroup.dev/)
+<OrgLinks items='[{"label": "Website", "href": "https://valargroup.dev/"}, {"label": "GitHub", "href": "https://github.com/valargroup"}]' />
 
-<img width="200" height="200" alt="254678133" src="/content-images/0dc8c697-bcad-492a-b024-89b502d27af4-4c0d4552c2.webp" />
+## Ní ṣókí
 
+| | |
+|---|---|
+| **Ẹni tó ń darí** | Dev Ojha, olùdásílẹ̀ Osmosis |
+| **Àfojúsùn** | Ìṣàkóso aládàáni fún àwọn olùní owó, sọ́fítíwọ́ọ̀kì Nódù Kíkún, ìmúṣiṣẹpọ̀ Àpò Owó àti Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì |
+| **Àwọn iṣẹ́ àkọ́kọ́** | Shielded Vote, Zakura, Ìwádìí Aládàáni fún Ìwífún (Private Information Retrieval, PIR) |
+| **Ó ń ṣiṣẹ́ pẹ̀lú** | Project Tachyon, ZODL, Zcash Foundation àti Shielded Labs |
 
-## Àlàyé Ìpolongo Iṣẹ́-Ìyanu
+Valar Group ń ṣiṣẹ́ gẹ́gẹ́ bí olùkópa olómìnira, kò sì ni ìlànà náà. Àwọn àyípadà sí ìlànà náà ṣì ń gba ọ̀nà ZIP, ìmúṣẹ, àtúnyẹ̀wò àti ìfihàn èrò láti ọ̀dọ̀ àwùjọ. Iṣẹ́ rẹ̀ ni láti ṣe àgbékalẹ̀, kọ́ àti tẹ àwọn ètò tó mú kí àwọn ìlànà wọ̀nyí ṣeé lò jáde.
 
-Ẹgbẹ Valar jẹ agbari onimọ-ẹrọ ominira ti o dojukọ lori titobi Zcash, mu iṣakoso alakoso owo lagbara, ati imudarasi aṣiri, iṣẹ ṣiṣe, ati agbara gigun igba pipẹ ti ilana naa.
+## Shielded Vote
 
-Iṣẹ rẹ ni idojukọ lori amayederun ipele ilana: idibo ti o jẹ oniwun ami-ašẹ, sọfitiwia nodu kikun giga iṣẹ ṣiṣe, imọ-ẹrọ wallet-sync, ati awọn igbesoke nẹtiwọọki eyiti o mu ki Zcash aabo le ṣee lo diẹ sii ni iwọn nla.
+Zcash kò ní Ìṣàkóso on-chain aládàáṣe. Àwọn ìdìbò àwọn olùní owó jẹ́ ìfihàn èrò ìmọ̀ràn tí ó ń ṣèrànwọ́ fún ìlànà Ìfohùnṣọ̀kan gbogbogbòò tó túbọ̀ gbòòrò. Valar Group kọ **Shielded Vote** kí àwọn olùní lè dìbò láti inú ìwọ̀ntúnwọ̀nsì Tí a dáàbò bò láìṣí ẹni tí wọ́n jẹ́ tàbí iye tí wọ́n ní payá.
 
-Àjọ náà ní láti fún àwọn olùkó ZEC ni ọ̀nà kan láti sọ ohun tí wọ́n fẹ́ láìsí ìfọ̀rọ̀wérọ, kí ó sì pèsè software tó yá jù àti èyí tó lágbára sí i fáwọn òṣìṣẹ́ node, kó tún fi irin-iṣẹ́ àpò owó sílẹ̀ tí yóò dáàbò bo àṣírí ẹni nígbàtí ó ń dín iye náa lọ nínú nẹtiwọki.
+Bí ó ṣe ń ṣiṣẹ́ ní ṣókí:
 
-## Àwọn Ohun Tó Ṣẹlẹ̀
+- **ZEC kan, ìdìbò kan.** Ironwood ZEC kọ̀ọ̀kan tí a ní ní gíga àwòrán ìgbà kan (snapshot height) ni a kà sí ìdìbò kan. Àwọn olùdìbò jẹ́rìí pé wọ́n ní ìwọ̀ntúnwọ̀nsì tí a kò ná ní gíga yẹn, wọ́n sì ṣẹ̀dá Ẹyọ-owó ìdìbò tí kọ́kọ́rọ́ Ìṣàkóso ọ̀tọ̀ ń darí.
+- **Àwọn iye tí a ti fi ṣàmìpamọ́.** A pín ìdìbò kọ̀ọ̀kan sí àwọn ìpín tí a fi ṣàmìpamọ́ 16, a sì fi ránṣẹ́ sí àwọn ẹ̀rọ ìpèsè ìdìbò ní àwọn àkókò àìròtẹ́lẹ̀, kí ó má ṣeé ṣe láti so ìdìbò mọ́ àwọn Ẹyọ-owó tó wà lẹ́yìn rẹ̀. A ń kó àwọn iye náà jọ nípa lílo Ìṣàmìpamọ́ homomorphic.
+- **Àwọn proof aládàáni.** A ń lo Ìwádìí Aládàáni fún Ìwífún láti fi hàn pé a kò ná Ẹyọ-owó kan láìṣí nullifier rẹ̀ payá. Ìfìwéránṣẹ́ àgbègbè ìjíròrò náà sọ pé Zellic ṣe àyẹ̀wò apá PIR náà.
+- **Ìṣàkóso pínpín.** Nínú àpẹẹrẹ tí a dábàá, multisig olùṣàkóso ti 2 nínú 5 àwọn aṣojú láti Project Tachyon, Zcash Foundation, ZODL, Shielded Labs àti Valar Group ló ṣẹ̀dá àwọn ìpele ìdìbò, tó sì gba àwọn olùfọwọ́sí wọlé. Ó kéré tán, àwọn olùfọwọ́sí 10 ló ń ṣiṣẹ́ chain náà, wọ́n sì ní àwọn ìpín kọ́kọ́rọ́ ìtúṣàmìpamọ́; ìpín méjì nínú mẹ́ta nínú wọn gbọ́dọ̀ fọwọ́sí kí a tó lè tú àpapọ̀ ìdìbò, nítorí náà kò sí ẹgbẹ́ kan ṣoṣo tó lè ka àwọn ìdìbò ẹnìkọ̀ọ̀kan.
 
-Ẹgbẹ Valar ni Dev Ojha (ValarDragon) n ṣe olori, alabaṣiṣẹpọ ti Osmosis ati ọmọ ẹgbẹ kan ninu egbe ti o bẹrẹ Cosmos. Ni ọdun mẹwa to kọja o ṣiṣẹ jakejado zk-SNARKs, ifọkanbalẹ BFT, ati awọn ọna ṣiṣe DeFi iṣelọpọ.
+### Ìdìbò NU7
 
-The group’s public work in Zcash became prominent as the ecosystem shifted toward independent protocol teams after the 2026 reorganization of core development. Valar Group emerged as one of the organizations building the next generation of Zcash infrastructure alongside Project Tachyon, Shielded Labs, ZODL, and the Zcash Foundation.
+Ètò Valar Group ló ṣiṣẹ́ ìdìbò àwọn olùní owó NU7 ní 2026. ZEC tí ó ṣeé ná nínú Ironwood ní àkókò àwòrán ìgbà ọjọ́ 24 Oṣù Kẹjọ nìkan ló lè dìbò, ìdìbò sì wáyé láti ọjọ́ 25 Oṣù Kẹjọ títí dé ọjọ́ 14 Oṣù Kẹsán. Ó fẹ́rẹ̀ẹ́ tó 2.4 mílíọ̀nù nínú nǹkan bí 3.6 mílíọ̀nù ZEC tó lẹ́tọ̀ọ́ sí i ló kópa, èyí tó ju ààlà ìkópa ZEC ti mílíọ̀nù 1 lọ. Wo [Ìdìbò Àwọn Olùní Owó Tí a dáàbò bò](/zcash-tech/shielded-coinholder-voting) láti mọ ohun tí ìdìbò náà pinnu àti bí o ṣe lè kópa.
 
-A recurring theme in its work is that Zcash’s privacy properties should extend beyond payments. If holders are asked to vote on issuance, block times, or network-upgrade scope, they should be able to do so from shielded balances without revealing identities, balances, or individual votes. That requirement led Valar Group to design and ship a dedicated coinholder voting chain.
+## Zakura
 
-Awọn ohun elo ti o yara ju, awọn apoti owo kekere ati iṣiro kikun diẹ sii ni a ṣe itọju bi awọn ibeere fun owo aladani eyiti o le ṣee lo lori iwọn nẹtiwọọki isanwo dipo ki o jẹ ibi ipamọ iye nikan.
+**Zakura** jẹ́ Nódù Kíkún Zcash tí a kọ́ lórí kódù ìpilẹ̀ Zebra, ó sì bá àwọn òfin Ìfohùnṣọ̀kan rẹ̀ mu. Valar Group àti Project Tachyon ló ń ṣàkóso rẹ̀ papọ̀. A ṣe ìtújáde ẹ̀yà 1.0.0 ní ọjọ́ 15 Oṣù Keje 2026, ṣáájú òpin ìgbésí ayé zcashd ní ọjọ́ 18 Oṣù Keje. Ó ṣe àtìlẹ́yìn fún Ironwood, ó ní ipò ìbáramu tó tẹ̀lé ìfọwọ́sí zcashd, ó sì lè bẹ̀rẹ̀ láti inú àwòrán ìpamọ́ ìbẹ̀rẹ̀ (snapshot). Wo [Zakura Nódù](/zcash-tech/zakura-node) fún àwọn ẹ̀yà àti ìṣètò, àti [Àwọn Nódù Kíkún](/zcash-tech/full-nodes) láti mọ bí ó ṣe yàtọ̀ sí Zebra.
 
-## Ìran ojú òfuurufú
+## Ìwádìí Aládàáni fún Ìwífún
 
-Awọn ohun elo gbangba ti Valar Group ati iṣẹ akanṣe tọka si nẹtiwọọki Zcash eyiti o le:
+Àwọn Àpò Owó Tí a dáàbò bò ní láti ṣàyẹ̀wò ọ̀pọ̀ dátà chain. Valar Group ń kọ́ àwọn iṣẹ́ PIR àti àwọn ìkàwé kódù kí Àpò Owó lè gba àwọn proof tó nílò láì ṣe àgbàsílẹ̀ gbogbo àwọn àkójọpọ̀ nullifier, láì sì ṣí àwọn Ẹyọ-owó tó nífẹ̀ẹ́ sí payá. PIR jẹ́ apá pàtàkì Shielded Vote, ó sì tún ń ran lọ́wọ́ láti mú kí ìmúṣiṣẹpọ̀ Àpò Owó aládàáni yára sí i lápapọ̀.
 
-- A ó ṣe àtìlẹyìn fún dídìbò àwọn oníbàárà tí wọ́n jẹ́ olùkópa owó, èyí tó ṣeé ṣàyẹ̀wò bí ètò ìṣàkóso kan.
-- Máa sanwó tó máa fi hàn pé o ti ń ṣiṣẹ́ láìṣe ohunkóhun nípa ìpamọ́ rẹ.
-- Ṣe àtúnṣe sí àwọn ìdìpọ̀ àti òpó-ìdílé nípa PIR, fífi nǹkan dídánlẹ̀, ati kíkọ́ ẹyọ lọna tó yá.
-- Ṣe alekun iyatọ ninu awọn ohun elo nipa gbigbe ọkọ ti o ni ominira.
-- Ṣíṣe àfikún sí ìmúrasílẹ̀ lẹ́yìn-ìwòye àti àwọn ètò tí a ṣe lábẹ́ òfin.
+## Ironwood
 
-Àjọ náà ń ṣiṣẹ́ gẹ́gẹ́ bí ẹni tí ó dáwọ̀ ara rẹ̀ sílẹ̀, kìí ṣe gẹ́gẹ́ bíi onípèsè ìlànà. Ìyípadà ètò òfin ṣì máa n lọ nípasẹ ZIPs, ìmúṣẹ, àyẹwò àti àmì àwùjọ. Ipa Valar Group ni láti ṣe ètò, múlẹ̀ṣe, ṣisẹ́, kí o sì ṣí àwọn ọ̀nà tó jẹ ki ìgbésè wọnyẹn ṣeé lò fún ìlò ènìyàn.
+Lẹ́yìn àléébù Orchard, Project Tachyon, Valar Group àti ZODL ṣèrànwọ́ láti ṣàlàyé àwòrán ètò [Ironwood](/zcash-tech/ironwood), kọ àwọn òfin Ìfohùnṣọ̀kan rẹ̀, wọ́n sì ṣe iṣẹ́ ìjẹ́rìí òfin ní ìṣirò. Shielded Labs àti Zcash Foundation náà kópa, Foundation sì ṣe Ironwood ní Zebra.
 
-## Àwọn Àgbègbè Tó Ṣe Pàtàkì
+## Àwọn ojú-ewé tó jọmọ́
 
-Àwọn iṣẹ́ tí Ẹgbẹ Valar ń ṣe dá lórí àwọn ẹ̀ka mẹrin.
+- [Zakura Nódù](/zcash-tech/zakura-node): Nódù Kíkún tí Valar Group ń ṣàkóso papọ̀
+- [Ìdìbò Àwọn Olùní Owó Tí a dáàbò bò](/zcash-tech/shielded-coinholder-voting): bí àwọn ìdìbò náà ṣe ń ṣiṣẹ́ àti bí o ṣe lè dìbò
+- [Project Tachyon](/zcash-tech/project-tachyon): iṣẹ́ Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì tí Valar Group ń bá ṣiṣẹ́
+- [Shielded Labs](/zcash-organizations/shielded-labs): ọ̀kan lára àwọn àjọ márùn-ún tó wà nínú multisig Shielded Vote
+- [ZODL](/zcash-organizations/zodl): àjọ mìíràn nínú multisig Shielded Vote
 
-### Ìdarí Àwọn Olùnípèsè Owó-ìṣírò Àdáni
+## Àwọn orísun
 
-Zcash does not use automatic on-chain protocol control. Coinholder polls are advisory signals that feed a broader rough-consensus process. Valar Group built the Tokenholder Voting Chain so those signals can be collected from shielded balances without exposing voter identity or individual vote size.
-
-Àwòrán tí a ń lò báyìí:
-
-- Aṣayan ohun elo SDK Cosmos ti a ṣe iyasọtọ lati ṣakoso awọn iyipo idibo.
-- Àmì ojú-ìwòye lòdì sí àwọn owó Ironwood tí a lè ná.
-- Àkọsílẹ̀ homomorphic ti iye ìbò.
-- Ìwífún Àkọsílẹ̀ fún àwọn ẹrí tí kò jẹ́ ọmọ ẹgbẹ́.
-- Olùṣètò aláfọwọ́sípò àti ẹ̀ka ìdìbò tí a pín.
-
-The goal is to replace earlier token-holder voting processes with a reusable, audited, wallet-integrable system that other organizations can operate and independently tally.
-
-### Ẹrọ-ìmọ̀nà àti Ìmúlọ́po Àjọṣepọ̀ Nẹtiwọọki
-
-Valar Group collaborates with Project Tachyon on Zakura, a Zcash full node built from the Zebra codebase. A gbe Zakura kalẹ bi oju opo giga fun awọn oniṣẹ ti o nilo isopọpọ ibẹrẹ iyara, gige, igbekale aworan ati ọna ibaramu fun iṣaaju `zcashd` àwọn olùṣàmúlò.
-
-Iṣẹ́ tí ó ní í ṣe pẹ̀lú dídínká ni:
-
-- Awọn akoko ti o yara ju, pẹlu awọn idanwo idaji-mejila 25 lori NU7 testnets.
-- Àtúnṣe sí ìmúgbòòrò àlàfo-sí-àlàfo.
-- Awọn ẹya-ara ti o ni kikun lati tọju Zcash ṣee lo bi iṣẹ aabo ṣe n dagba.
-
-### Àlàfo àti Ìpèsè-ìṣàmúlò Ẹ̀rọ (Wallet and Sync Infrastructure)
-
-Shielded wallets historically have to scan large amounts of chain data. Valar Group develops PIR systems so wallets can fetch the proofs they need without downloading full nullifier sets or revealing which notes they care about.
-
-Iṣẹ yii han mejeeji ni apo ibo ati ninu iwadii apamọwọ-sink ti o gbooro sii. Ẹgbẹ naa tun ṣe alabapin iṣẹ igbẹkẹle apamọ, pẹlu ifisilẹ iṣowo pupọ olupin ati awọn ilọsiwaju yiyan olupin ti a lo ninu apọju alagbeka ZODL's .
-
-### Àtúnṣe sí Ìlànà àti Iṣètò Ilẹ̀ Ayé
-
-Valar Group was one of the organizations that publicly committed to the Ironwood response after the Orchard circuit vulnerability. Ironwood introduced a new shielded pool, sealed the original Orchard pool behind a turnstile, and restored a path to independently verifying circulating supply. Valar Group worked with Project Tachyon, Shielded Labs, ZODL, and the Zcash Foundation on architecture, consensus-rule implementation, and ecosystem coordination.
-
-Ẹgbẹ naa tun kopa ninu NU7 scoping, iṣẹ idanwo net ati ṣiṣatunkọ ZIP. Dev Ojha wa ni atokọ bi olootu ti o ṣe atunṣe ZIP kan .
-
-## Àwọn Ìṣèlú Tó Wà Lóde Òní
-
-### Ẹya-ara ti o ni ẹri / Iboju iboji
-
-Shielded Vote jẹ Valar Group's private governance protocol for Zcash. Awọn oniwun dibo pẹlu awọn iwontunwonsi ti a fi pamọ laisi fifihan iye kọọkan tabi sisopọ awọn ibo si idanimọ.
-
-Àwọn ohun-ìní pàtàkì rèé:
-
-- Ìgbìmọ̀ kan lórí ayélujára láti dìbò, dípò ètò tí yóò gba ọ̀pọ̀lọpọ̀ ọjọ́.
-- Àkọlé ìmúdàgba-Keystone tí ó ń fi ẹ̀tọ́ díbò fún hotkey láìfi owó sínú ewu.
-- Àwọn ìdìbò tí a fi kọ́kó́róǹtì ṣe nípa lílo ElGamal oníṣekúṣe.
-- Awọn ibeere PIR ki awọn oludasile ko ni jo lakoko idanwo ayẹwo.
-- Ìdìbò pín-in àti ìmúkúrò àtúnṣe láti dín àkókò tí ó bá ń lọ.
-- Àwọn ìsọfúnni tí wọ́n lè ṣàyẹ̀wò ní gbangba.
-
-Ni August 2026, Valar Group ati Project Tachyon lo stack yii fun ibo ti oniwun owo NU7. Iboju-aṣẹ nilo awọn ohun elo ZEC ni Ironwood ni giga 3,459,350. Odi ran lati Oṣu Kẹjọ Ọjọ 25 si Oṣu Kẹsan ọjọ 14, ọdun 2026, pẹlu opin ikopa 1,000,000 ZEC fun abajade lati ṣe itọju bi aṣoju. Awọn ibeere bo NSM iṣedede idasilẹ, akoko atunṣe, Sprout / v4 deprecation, igba pipin 25-keji, ati agbegbe NU7 / igbaradi.
-
-Àjọṣepọ̀ àlàfo-ìpínlẹ̀ ńlo ìdìbò méjì nínú márùn ún láàárín Project Tachyon, Valar Group, Zcash Foundation, ZODL àti Shielded Labs. Ẹgbẹ́ àwọn olùdásítọ̀ọ́ yàtọ̀ ní ìpín kókó ìdánilẹkọ̀rọ fún gbogbo ìgbésẹ̀ dídíje. Kò sí ẹnìkan tó lè gba ẹyọ oyè kan ṣoṣo padà; a nílò iye ènìyàn tí ó yẹ láti ṣe ìdáhùn kí wọ́n sì mú àkọsílẹ̀ ìkẹyìn jáde.
-
-Awọn oniṣẹ ati awọn olutọju ti gbogbo eniyan pẹlu:
-
-- [Ìtòlẹ́sẹẹsẹ ìdìbò (voting chain)](https://setup.valargroup.org)
-- [Olùṣirò ìsọfúnni](https://tally.valargroup.org)
-- [Olùṣètò UI](https://svote.valargroup.org/)
-- [Àtòjọ àwọn PIR server](https://setup-pir.valargroup.org)
-- [Àwọn ìwé ìdìbò tí a fi ààbò bo (Shielded Vote documentation)](https://valargroup.gitbook.io/shielded-vote-docs)
-
-### Zakura
-
-Zakura jẹ Zcash full node ti a ṣe agbekalẹ bi ifowosowopo laarin Valar Group ati Project Tachyon. O wa lati Zebra o si ṣafikun isopọpọ iyara, gige abinibi, bootstrapping snapshot, `zcashd` awọn ọna ibaramu, ati iṣẹ P2P ti o ni agbara giga.
-
-The Zcash Foundation publicly welcomed the project, noting that Zebra was released under permissive licenses so independent teams could fork and improve it, and that several Zakura contributors had already contributed upstream to Zebra.
-
-### Gbígba Ìsọfúnni Àdáni Pa Dà
-
-Ẹgbẹ Valar n ṣetọju awọn iṣẹ PIR ati awọn ile-ikawe fun awọn iṣoro meji ti o ni ibatan:
-
-- Fi ẹri pe a ko lo iwe kan ni giga aworan laisi fi han olutọju rẹ.
-- Ṣiṣejade awọn apamọwọ data gbọdọ mu lati le ṣe isọdọkan tabi dibo.
-
-Eyi jẹ ipilẹ ti o gbẹkẹle Iboju iboji ati ohun elo fun UX apamọwọ ikọkọ to yara.
-
-### Ironwood ati Imọ-ẹrọ NU7
-
-Valar Group je ara ti June 2026 apapọ ifaramọ to Ironwood ati ki o si fi ipa ninu awọn idajọ-igbimọ imuse ati onibara ise ni ayika titun pool. O tun ṣiṣẹ NU7 testnet amayederun, pẹlu darapo iwe afọwọkọ ati gbangba nodes gbalejo labẹ aarin ajo fun irufẹ kan bi ile igbimọ oludari lati ṣe iwadii ohun elo lori rẹ nlo nipa lilo ọna asopọ ayelujara (NAS) lati mu wọn jade kuro ninu awọn oniwe-aaye data. `nu7.valargroup.dev`.
-
-### Àwọn Àkójọ Ìlànà Òǹkà-ìmọ̀ Ọfẹ́ (Open Source Protocol Libraries)
-
-Àwọn ohun tó ń ṣẹlẹ̀: `valargroup` Ẹgbẹ GitHub ṣe atẹjade ibo ati akopọ node bi awọn ibi ipamọ gbangba, pẹlu:
-
-- [`vote-sdk`](https://github.com/valargroup/vote-sdk)  Àlàfo tó jẹ́ ti ohun èlò kan fún ìdìbò àdáni lórí ẹ̀rọ-ìpínlẹ̀ (on-chain voting)
-- [`zcash_voting`](https://github.com/valargroup/zcash_voting)  Ile-ikawe idibo ti o ni aabo, awọn ẹri, ibi ipamọ ati FFI ẹgbẹ alabara.
-- [`voting-circuits`](https://github.com/valargroup/voting-circuits)  Àṣẹ Halo2 àti ìdìbò àwọn ìgbìmọ̀ olùdíje
-- [`vote-nullifier-pir`](https://github.com/valargroup/vote-nullifier-pir)  PIR fún àwọn ẹ̀rí tí kò bá jẹ́ ọmọ ẹgbẹ́ tó ń sọ di aláìníláárí
-- [`token-holder-voting-config`](https://github.com/valargroup/token-holder-voting-config)  ìtòlẹ́sẹẹsẹ iṣẹ-ìwárí àpamọ̀ owó (wallet service discovery configuration)
-- [`zebra`](https://github.com/valargroup/zebra)  Ìdàgbàsókè ẹgbẹ́ Valar's Zebra/Zakura fork
-
-## Àwọn Ẹgbẹ́ Tó Wà Nínú Ìjà náà
-
-Ẹgbẹ Valar ni olori nipasẹ ** Dev Ojha** (ValarDragon). Awọn oju-iwe ẹgbẹ gbangba ti o sopọ mọ Zakura ṣe atokọ awọn onimọ-ẹrọ alafaramo wọnyi:
-
-- **Dev Ojha**  Olutọju; O nṣakoso Valar Group. Awọn agbegbe idojukọ pẹlu idibo ti o ni ami-ami, iṣẹ lẹhin-iye, Zakura ati PIR .
-- **Roman Akhtariev**  Oludari onise-ẹrọ. Ni iṣaaju oludari oniṣẹ ni Osmosis; iṣẹ pẹlu PIR wallet sync, idibo ti o jẹ aami ati ṣiṣe isopọpọ Zakura .
-- **Evan Forbes**  Oludari onise-ẹrọ. O jẹ olori iṣọkan Celestia ati ẹlẹdẹ ẹrọ; iṣẹ naa pẹlu igbaradi akoko pipin ti o yara ju ati apapo P2P QUIC kan .
-- **Adam Tucker**  Oludari onise-ẹrọ. Onisẹ Osmosis tẹlẹ; iṣẹ pẹlu idibo ti o ni aami pẹlu Roman Akhtariev, igbẹkẹle apamọwọ, ati isopọ Ironwood kọja apọju naa.
-
-Zakura ara rẹ ni a tọju papọ pẹlu Ise agbese Tachyon, ti Sean Bowe ṣe olori. Awọn ajo meji naa ṣiṣẹ pọ pẹkipẹki ṣugbọn o wa lọtọ.
-
-## Ìṣètò Ètò Àjọṣe
-
-Ẹgbẹ Valar n ṣiṣẹ bi agbari imọ-ẹrọ ominira. Ko jẹ apakan ti Zcash Foundation, ZODL, Shielded Labs, tabi Awọn ẹbun Agbegbe Zcash .
-
-Ni awọn dìbò-chain oniru, Valar Group jẹ ọkan ninu marun alabojuto ajo. ti ipa ni a paramita ti awọn dípò eto, ko kan ẹtọ ti iyasoto Iṣakoso lori Zcash governance. miiran egbe le ṣiṣe validators, duro soke yiyan ìdìbo pq, tabi ayẹwo atejade tallies lati gbangba tooling.
-
-Alaye afikun nipa iru ile-iṣẹ ofin, akopọ igbimọ ati iṣakoso inu ko ti tẹjade ni alaye kanna bi awọn ajo Zcash agbalagba.
-
-## Ìpèsè owó
-
-Awọn alaye ti gbangba lati arin 2026 ṣe apejuwe Valar Group ati Ise agbese Tachyon bi o ni owo nipasẹ awọn ẹbun aladani. Ko dabi ZODL's ṣafihan iyipo iṣowo tabi Shielded Labs 'awọn ikede ifunni gbogbo eniyan, Ẹgbẹ Valar ko tẹjade atokọ onigbọwọ to jinlẹ tabi eto ipese.
-
-Àpẹẹrẹ ìfúnnilókun yìí mú kí ẹgbẹ́ náà wà ní òmìnira kúrò nínú Ìpèsè fún Idagbasoke àti ọ̀nà èrè-ìdílé, ṣùgbọ́n ó tún túmọ̀ sí pé kò fi bẹ́ẹ̀ hàn gbangba nípa bí owó tí wọ́n ń ná ṣe pọ̀ tó àtàwọn ibi tí wọn ti ń rí àkànlò owó.
-
-## Ipa ninu Eto Ilẹ-aye Zcash
-
-Ẹgbẹ Valar jẹ ọkan ninu awọn ajo ilana ominira ti o ṣẹda ni ayika iwoye idagbasoke 2026 Zcash. Ninu oju-aye yẹn:
-
-- Ìsókè Zcash Foundation ń bá ìtọ́jú àwùjọ àti Zebra lọ.
-- **ZODL** n dojukọ ọja apamọwọ ati itẹsiwaju ilana lẹhin pipin ECC.
-- **Shielded Labs** n tẹnu mọ́ ìmúgbòòrò, ààbò àti àwárí tí ó bá èrò mu.
-- ** Project Tachyon** n tẹnu mọ́ àtúnṣe, ìwádìí tí ó ṣe é fọwọ́ sí àti agbára láti yípò ní pẹ̀lú.
-- ** Valar Group** n fojusi lori idibo ti awọn oniwun owo aladani, iṣẹ node, PIR, ati imọ-ẹrọ ti o nilo lati ṣiṣẹ awọn ọna ṣiṣe wọnyẹn ni iṣelọpọ.
-
-Ìpín tirẹ̀ tó ṣe pàtàkì ni ṣíṣe ìṣàkóso tí a fi ààbò bo iṣẹ́. Odibo NU7 jẹ lilo akọkọ ti o tobi julọ ti iṣiro yẹn: awọn oniwun fihan idaduro Ironwood, apamọwọ bii ZODL ati Vizor le ṣajọpọ ṣiṣan naa, ẹnikẹni si le ṣayẹwo iye laisi imọ bi oluwa kan pato ṣe dibo.
-
-Awọn ẹgbẹ kanna ti n ṣe akopọ ati iṣẹ iṣọkan ni a pinnu lati ṣakoso idaji keji ti aworan yẹn. Odibo ikọkọ jẹ diẹ wulo bi awọn apamọwọ ko ba le muuṣiṣẹpọ, awọn isẹpo ko le tọju, tabi igbesoke ko le ṣee lo yarayara. Ẹgbẹ Valar wo ilana ijọba, sọfitiwia node, ati amayederun apo-owo gẹgẹbi iṣoro kan: mu Zcash aladani ṣiṣẹ lori iwọn laisi idojukọ agbara ṣiṣe ninu agbari kan ṣoṣo.
-
-## Àwọn Owó-ìṣúnná owó
-
-- [Ojú-ìwé àjọ Valar Group](https://valargroup.dev/)
-- [Ẹgbẹ́ Valar GitHub](https://github.com/valargroup)
-- [Àwọn ìwé ìdìbò tí a fi ààbò bo (Shielded Vote documentation)](https://valargroup.gitbook.io/shielded-vote-docs)
-- [Ìtòlẹ́sẹẹsẹ ìdìbò (voting chain)](https://setup.valargroup.org)
-- [Olùṣirò ìsọfúnni](https://tally.valargroup.org)
-- [Olùṣètò UI](https://svote.valargroup.org/)
-- [Zakura](https://zakura.com/)
-- [Zakura nípa / ẹgbẹ́](https://zakura.com/about/)
-- [Àwòrán ìdìbò fún àwọn oníwó-ìṣírò NU7](https://forum.zcashcommunity.com/t/nu7-token-holder-vote/56912)
-- [Olùgbówó Ètò Ìdìbò Àlàfo ìjíròrò àpéjọpòpọ̀](https://forum.zcashcommunity.com/t/the-coinholder-voting-chain/56925)
-
-
-
+- [Chain Ìdìbò Àwọn Olùní Owó](https://forum.zcashcommunity.com/t/the-coinholder-voting-chain/56925), Zcash Àgbègbè Ìjíròrò, Oṣù Kẹjọ 2026
+- [Zcash Ìròyìn Q3: Zakura Ti Ṣẹ̀ṣẹ̀ Jáde, Ìpèsè Púùlù Àṣírí Padà Sí 29%](https://www.techflowpost.com/en-US/article/34628), TechFlow
+- [Ironwood](https://shieldedlabs.net/ironwood/), Shielded Labs

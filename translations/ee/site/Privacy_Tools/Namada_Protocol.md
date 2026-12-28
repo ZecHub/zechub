@@ -1,66 +1,61 @@
 [![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Namada_Protocol.md)
 
-# Namada Ɖoɖoɖo
+# Namada Mɔnu [Protocol]
 
-![Namada Logo](/content-images/logo-2067e2533d.webp)
+Namada nye ga ƒuƒoƒo ƒe ɖaseɖigbalɛ ƒe Layer 1 gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain], si wòɖo ɖe ɖoɖonuwo dome ƒe nuɖoɖo, eye nuŋuɖoɖo aɖeke meɖe asi le eŋu o, ƒe ɣaɣla [privacy] ŋuti. Nuŋuɖoɖo sia nu sia si va ɖo Namada, si wòate ŋu axɔ fɔm alo mɛ, ate ŋu azɔ le gaƒuƒoƒo ɣaɣla [shielded pool] ɖeka me, si zã Zcash ƒe Sapling ɖoɖo ƒe ɖoɖo yeyee.
 
-
-## Nukae nye Namada?
+> **Nɔnɔme.** Namada ƒe mainnet, si nye gaɖoɖonu si wowɔ ɖe agbe le kɔkɔme, dze egɔme le 2024 ƒe December me. Kpekpeɖeŋu si woɖo ɖe Zcash kple si le ete me la dze egɔme abe 2023 ƒe ɖoɖo ene. ZEC–NAM ɣaɣla airdrop la le ɖoɖo me le Zcash Community Forum ƒe nyadɔdrɔ̃wo me le 2025 kple 2026, eye Zcash–Namada ga ƒe lẽ [bridge] la, womete ŋu ɖe eŋu be wòle dɔ wɔm o. Kpɔ [forum](https://forum.zcashcommunity.com) kple [namada.net](https://namada.net/blog) hafi nàwɔ dɔ ɖe wo evea ŋu.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/Wg_WtPdBig0"
-    title="Zcash Woɖe Egɔme: Namada-Zcash Ƒomevi Ƒe Kadodo"
+    title="Zcash ƒe ŋuɖoɖo: Namada-Zcash ƒe kpekpeɖeŋu si woɖo ɖe mɔ"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
-Namada Protocol nye Layer 1 ƒe nɔnɔme si wotu ɖe proof-of-stake gbegbɔgblɔ ɖi [consensus] dzi, eye woɖe eŋu be wòana ɣaɣla [privacy] na nunɔamesiwo siwo tso ɖoɖonu vovovowo me. Tso Inter-Blockchain Communication (IBC) protocol me la, Namada ƒoa eɖokui kple ɖoɖonu siwo wɔnɔƒe gbɔna kaba, eye wòna woƒe dɔwɔwɔ kple wo nɔewo zɔ nyuie. Kpe ɖe eŋu la, Namada ƒo ga ƒe lẽ [bridge] eve si me dzixɔse mele o kple Ethereum, si wɔ be kadodo si le network eveawo dome nanye dedie eye wòanyo.
+## Ale si privacy la wɔna
 
-Namada na ɣaɣla ŋgɔgbɔgblɔ to Multi-Asset Shielded Pool (MASP) circuit ƒe ɖoɖo si wotsɔ nyuie wu me. Version yeye sia na nunɔamesi ƒomevi katã, si me token siwo ƒe asixɔxɔ sɔ kple token siwo ƒe asixɔxɔ mesɔ hã le, be woazã ɣaɣla [shielded] set ɖeka, abe Zcash tɔ ene. Eya ta, nunɔamesi siwo woɖe mɔ na le Namada dzi ƒe gaɖoɖo [transaction] na vovototo eye wòzu sesẽ be ame nadze sii, elabena ɣaɣla le eme ŋutɔ. Hã, Multi Asset Shielded Pool circuit ƒe update yeye na ɣaɣla set ƒe fetuɖeɖe, si nye nu yeye aɖe alo dzidzedze si maa nuwo be woakpe ɖe ɣaɣla ŋu abe dukɔ ƒe nyui ene.
-
-## Ethereum Ga Ƒe Lẽ + IBC Si Wòate Ŋu Awɔ Dɔ Kplii
-
-Ethereum ga ƒe lẽ ƒe tsɔtsɔ ɖe Namada me la, meehiã be protocol bubu nanɔ o, elabena wòzu Namada ecosystem ƒe akpa vevi. Validators siwo le Namada me la, wode wɔnuku na wo be woawɔ ga ƒe lẽ la kple Namada protocol gɔme. Validators siawo hã wɔa dɔ abe relayers ene ne wole nunɔamesiwo ɖo ɖe Namada, eye esia meehiã be ame bubuwo hã nanɔ eme o. Ke ne wole nunɔamesiwo ɖo ɖe Ethereum la, amedzrowo, si woayɔ be relayers, nɔa eme, togbɔ be wometsɔ wɔnuku de ga ƒe lẽ la ƒe asixɔxɔ alo dedienɔnɔ me o.
-
-![Ethereum Bridge Diagram](/content-images/image-0fd8f754ba.webp)
-
-Namada Protocol hã ate ŋu aƒo eɖokui kple ɖoɖonu si wɔnɔƒe gbɔna kaba, si de mɔ na Inter-Blockchain Communication (IBC) protocol, eye wòawɔ dɔ kplii nyuie. Ne woɖe eƒe dɔwɔwɔ kple Ethereum la, Namada zã Ethereum ga ƒe lẽ si wotu ɖe eŋu tɔxɛ eye wòle dedie, si wɔa dɔ me dzixɔse o. Woɖo ga ƒe lẽ sia ɖe mɔ si de asi ɖe dedienɔnɔ ŋu, to flow controls ƒe wɔwɔ na ga ƒe lẽ ƒe kadodo katã me, eye wòbu Ethereum gaɖoɖo siwo gblẽa be wonye nu vevi si ate ŋu ahia be woatso adzɔ.
-
-## Ɣaɣla Set Ƒe Fetuɖeɖe
-
-Le [Namada Protocol](https://namada.net/blog/what-is-namada) ƒe update yeye me la, woɖe dzidzedze na zãlawo siwo ƒe ɣaɣla nunɔamesiwo le, be woakpɔ gome vevie le ɣaɣla set sia me. Esia dzɔ to MASP circuit si woɖo ɖe eme la me, si me Convert Circuit yeye le fifia. To feature yeye sia ƒe zazã me la, Namada de dzidzedze na zãlawo be woatsɔ ɣaɣla nunɔamesiwo awɔ ɣaɣla set sia ƒe akpa.
-
-Le Namada me la, wobu ɣaɣla set la be nye dukɔ ƒe nyui si ame ɖeka meɖe eɖokui le eŋu o eye ame aɖe ƒe zazã medzea eƒe asixɔxɔ ɖe bubuawo ŋu o. Esia fia be ne amewo geɖe zã ɣaɣla gaɖoɖowo la, ɣaɣla ƒe wɔnuku sɔ gbɔ wu na ame sia ame si le eme. Protocol la kpɔ be dukɔ bliboa ƒe xɔse kple gomekpɔkpɔ le vevie be ɣaɣla nanɔ nyuie na zãla katã. Eya ta, to dzidzedze ƒe nana na zãlawo be woalé ɣaɣla nunɔamesiwo eye woakpe ɖe ɣaɣla set sia ŋu me la, Namada wɔa ɣaɣla ecosystem si sesẽ wu eye wònɔ anyi nyuie.
-
-## Ɣaɣla Nunɔamesiwo Ƒe Gaɖoɖo
-
-MASP ([Multi-Asset Shielded Pool](https://docs.namada.net/users/shielded-accounts)) doa Zcash ƒe Sapling circuit ɖe edzi be wòakpe ɖe ɣaɣla gaɖoɖowo, le nunɔamesi siwo tso eya ŋutɔ me kple esiwo metso eya ŋutɔ me o, ŋu. Gaƒuƒoƒo ɖeka mamama menye be ɣaɣla mele nunɔamesi aɖe zaza ŋu o. Namada ƒe ŋlɔŋlɔwo gblɔ be nunɔamesi siwo ƒomevi ɖeka nana mɛɖeɖe set [anonymity set] ɖeka, eye duto katã ƒe ɣaɣla kple ɣaɣla tata ƒe nɔnɔmewo hã ate ŋu aɖe nunɔamesi aɖe ƒe afisi wòtso la afia.
+Namada zã **Multi-Asset ɣaɣla ƒe gaƒuƒoƒo (MASP)**, si nye Zcash Sapling sircuit [circuit] ƒe ɖoɖo yeyee. Nuŋuɖoɖo sia nu si woɖe mɔ nam, siwo dometɔwoe nye ETH-bridged NFTs, ATOM kple NAM, le ɣaɣla ƒe set ɖeka me, eye ɣaɣla nuɖoɖo la nena wòanɔ abe nuɖoɖo ɖeka ene, nu si wòle wɔm megblẽna o.
 
 ![Shielded Assets Transaction Diagram](/content-images/image-1-512c639d56.webp)
 
-Le kpɔɖeŋu me, ne account ɖeka koe wɔ BTC ɣaɣla eye emegbe wòɖe asi le eŋu ɖe account ma ke me, woate ŋu aka dzeƒe kple doƒe si ame katã ate ŋu akpɔ lawo ɖe asi, togbɔ be ga la zɔ le ɣaɣla me le MASP la me. Ne accounts geɖe wɔ BTC ɣaɣla, eye emegbe woɖe asi le eŋu, ate ŋu nye accounts ma dometɔ aɖeke tɔ. Hãhĩã ƒe nye amewo ƒe gomekpɔkpɔ kple gaɖoɖo ƒe nɔnɔme; gaƒuƒoƒo si woama ƒe lolome ɖe eɖokui ŋu menana be nunɔamesi ɖe sia ɖe nanɔ ɣaɣla ɖeka me o.
+- **Set ɖeka si wogbɔna.** Ɖeɖe ɣaɣla la me ma ɖe nuŋuɖoɖowo dome o. Token si nuɖoɖo sue le la xɔa dedienɔnɔ ma ke abe esi wogbɔna ŋutɔ ene, eye amewo bubuwo kpena ɖe set la ŋu na ame sia ame.
+- **zk-SNARKs na tokenwo katã.** Namada wɔa gaɖoɖowo siwo le eŋu kple siwo mele eŋu o, token siwo ate ŋu axɔ fɔm kple esiwo mete ŋu axɔ fɔm o katã, le ɣaɣla me kple zk-SNARKs, abe ale si Zcash wɔna na ZEC ene.
+- **Ɖoɖo ɣaɣla ƒe set ƒe fetuwo.** MASP sircuit yeye la wɔ Convert Circuit si dea fetu na ame siwo léa nuŋuɖoɖo ɣaɣla me. Namada bua ɣaɣla ƒe set la be enye nuŋuɖoɖo si ame sia ame ate ŋu azã, si mewɔa ŋutsuviɖeɖe o, eye fetuawo dea asi na ɣaɣla si wòanye nuŋuɖoɖo ɖeka.
 
-## Adzɔ Sue Kple Gaɖoɖowo Siwo Kabaa
+Xlẽ nu bubuwo le Namada ƒe [protocol ŋuti nyatakakawo ƒe gɔmedzedze](https://namada.net/blog/what-is-namada).
 
-Namada ƒoa nu vevi eve siwo na gaɖoɖo ƒe kabakaba kple wɔnɔƒe gbɔna: ɖaseɖigbalɛ [proof] si wogbɔna kaba kple Byzantine Fault Tolerant (BFT) gbegbɔgblɔ ɖi. Features eve siawo na Namada be wòakpɔ gaɖoɖowo wɔwɔ ƒe lolome si sɔ kple Visa tɔ, si nye fexexe [payment] network si amewo ka ɖe eŋu be eƒe dɔwɔwɔ ƒe lolome le dzi. Ɖaseɖigbalɛ si wogbɔna kaba fia cryptographic ɖaseɖigbalɛwo ƒe gbɔgbɔ kaba siwo doa go be gaɖoɖowo le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [Blockchain] dzi la le nyateƒe eye womegblẽ o. To mɔ siwo le ŋgɔ kple ɖoɖo nyuitɔwo ƒe zazã me la, Namada Protocol dzia computation ƒe dɔ si hiã be woagbɔ ɖaseɖigbalɛwo siawo ɖe, eye esia wɔa be gaɖoɖowo ƒe kpekpeɖeŋu kple wɔnɔƒe nyanyui nanɔ kaba.
+## Kɔkɔ ɖe ɖoɖonu bubuwo ŋu
 
-Kpe ɖe eŋu la, Namada zã BFT gbegbɔgblɔ ɖi algorithms yeye, siwo wɔa be gaɖoɖowo ƒe nyateƒe kple ɖoɖo ɖeka nanɔ network la katã me. Gbegbɔgblɔ ɖi ƒe mɔ siawo naa Namada be wòakpɔ gbegbɔgblɔ ɖi ɖe gaɖoɖowo ƒe ɖoɖo kple wɔnɔnyateƒe ŋu, eye wònaa wɔnɔƒe gbɔna ƒe wɔnuku sesẽ. Ne gaɖoɖo de wɔnɔƒe gbɔ la, wòzu nu si womate ŋu atrɔ o, eye esia dzia gaɖoɖo eve ƒe wɔwɔ alo gaɖoɖo ƒe gɔmedzedze ɖe megbe ƒe afɔku. Namada zã mɔ si sɔ kple Anoma tɔ, protocol bubu si amewo ka ɖe eŋu be wòna nu ƒe dziyiyi [scaling] ƒe λύσεις. Namada zã fractal instances, siwo de mɔ na ɖoɖonu siwo nɔ eme na woawɔ wo le blockchain gã la me. Fractal ƒe ɖoɖo sia na nu ƒe dziyiyi le gbɔgbɔ me to dɔ ƒe mama ɖe instances geɖe dzi me, eye wòdoa network la ƒe ŋusẽ kple dɔwɔwɔ ɖe dzi.
+- **IBC.** Namada kɔa ɖe ɖoɖonu siwo katã wɔa nu ɖe vɔvɔ̃ ɖeɖe me, eye siwo zã Inter-Blockchain Communication protocol la ŋu.
+- **Ethereum bridge.** Ga ƒe lẽ si le mɔ ɖe eve dzi, eye mebia be wòatsɔ ame aɖe ƒe dzixɔse o, le protocol la me ke, eye menye ɖoɖo bubu aɖe o. Namada validators wɔe kple software si nye dɔwɔnu si dzi wòtu, eye wozãa wo abe relayerwo ene na gaɖoɖo siwo yina Namada me. Gaɖoɖo siwo yina Ethereum la zãa relayer bubuwo, siwo mewɔa nu aɖeke le ga ƒe lẽ la ƒe ɖoɖo alo dedienɔnɔ ŋu o.
+- **Dedienɔnɔ.** Ga ƒe lẽ la ɖoa mɔ siwo ɖoa asi na nuɖoɖo ƒe ɖoɖo le kɔkɔ ɖesiaɖe dzi, eye gaɖoɖo siwo mewɔ le mɔ nyui dzi o le Ethereum la wobu wɔn abe nu vɔ̃ ene, si ate ŋu ana woaɖe ga le ame siwɔe la ƒe asi me.
 
-## Namada Kple Zcash Ƒe Kadodo Ƒe Ƒomevi
+![Ethereum Bridge Diagram](/content-images/image-0fd8f754ba.webp)
 
-Le nyadzɔdzɔ yeye aɖe si wòate ŋu akpɔ le [Namada Protocol Blog](https://namada.net/blog/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash) me nu la, Namada Protocol ƒe team la dzɔa ɖe eŋu be yewoatsɔ proposal kple request-for-comment (RFC) aɖe ava, si nye kadodo ƒe ƒomevi na Namada kple Zcash nunɔamesiwo, ɖoɖonuwo, kple communities.
+## Dɔwɔwɔ ƒe gaʋoʋo kple adzɔwo
+
+Namada ƒoa proof ƒe ɖoɖo ƒe gaʋoʋo kple Byzantine Fault Tolerant (BFT) consensus [consensus] yeye. Proof siwo ƒe asiʋu le la na ɣaɣla gaɖoɖowo wòakpɔ ɖa kaba, eye BFT consensus na wòate ŋu agblɔ be nu la va yi: ne woɖo gaɖoɖo aɖe ɖe asi me vɔ la, womate ŋu atrɔe o, eye esia ɖea agɔ si le gaɖoɖo eve ƒe wɔwɔ alo ɖoɖo ƒe trɔtrɔ me la ɖa. Dɔwɔƒe la gblɔ be esia na adzɔ [fee] sesẽ o, eye wòna woɖoa gaɖoɖo ɖe asi me kaba.
+
+## Namada kple Zcash
+
+Le [kpekpeɖeŋu si woɖo ɖe mɔ RFC](https://namada.net/blog/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash) me la, Namada team la ɖo nu etɔ̃ ɖe mɔ ɖe nuŋuɖoɖo evea, ɖoɖonu evea kple ƒuƒoƒo evea dome:
+
+1. **Ga ƒe kpekpeɖeŋu ƒuƒoƒo** si ana ga na dɔwɔwɔ siwo kpena ɖe Zcash kple Namada ŋu.
+2. **NAM airdrop** na ZEC ƒe asitsanyawo.
+3. **Ga ƒe lẽ si mewɔna be wòaxɔ ame aɖe ƒe dzixɔse le eŋu o** si le Zcash kple Namada dome. Ekema ZEC ƒe asitsanyawo (Zolders) ate ŋu azã ZEC le Namada, eye wòakɔ wo ɖe Cosmos kple Ethereum ƒe ɖoɖonu gãwo me to esia dzi.
 
 ![Namada-Zcash Strategic Alliance Diagram](/content-images/image-2-68804c60f3.webp)
 
-Kadodo si wotsɔ do ŋgɔ la ƒe akpa vevi atọ le eme. Gbãtɔ la, woawɔ ga ƒe kpekpeɖeŋu [grant] gaƒuƒoƒo [pool] aɖe be wòana ga na dɔwo siwo ava na Zcash kple Namada evea siaa vi. Evelia, woama NAM tokens le airdrop me na ZEC holders. Etɔlia, ɖoɖo aɖe le be woawɔ ga ƒe lẽ si me dzixɔse sue le, si aƒo Zcash kple Namada. Ne woɖo ga ƒe lẽ sia ɖe anyi vɔ la, anana ZEC holders, si woyɔ be Zolders, be woazã wɔnɔ ZEC le Namada dzi. Kpe ɖe eŋu la, Zolders akpɔ mɔ ayi Cosmos kple Ethereum ecosystems si lolo wu la to Namada. Àte ŋu asrɔ̃ nu geɖe tso kadodo ƒe ƒomevi sia ŋu le [Zcash Community Forum](https://forum.zcashcommunity.com/t/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash/44372)
+Woɖoa nya ŋu le [Zcash Community Forum](https://forum.zcashcommunity.com/t/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash/44372).
 
-## Ɖeɖefia Ƒe Kadodowo
+## Ɖoɖoɖo
 
-- [Namada Protocol ƒe Video Nyateƒetɔ](https://www.youtube.com/watch?v=Wg_WtPdBig0)
-- [Namada Protocol ƒe Website Nyateƒetɔ](https://namada.net/)
-- [Namada Blog](https://namada.net/blog)
-- [Namada Docs](https://docs.namada.net/)
+- [Namada website](https://namada.net/)
+- [Namada blog](https://namada.net/blog)
+- [Namada nyatakakawo](https://docs.namada.net/)
+- [Video si woɖe ɖe mɔ: Namada–Zcash kpekpeɖeŋu si woɖo ɖe mɔ](https://www.youtube.com/watch?v=Wg_WtPdBig0)

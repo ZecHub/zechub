@@ -85,13 +85,13 @@ Her madenci, tamamlanmış işin “share” adı verilen küçük parçaların�
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Antpool Logosu" width="200" height="100"/>
 </a>
 
-- Web sitesi: [Antpool](https://v3.antpool.com/home)
+- Web sitesi: [AntPool](https://v3.antpool.com/home)
 - Gizli Ödemeler: Hayır
 - Havuz Türü: Pay Per Share
 - Havuz ücreti: %3
@@ -161,6 +161,16 @@ Her madenci, tamamlanmış işin “share” adı verilen küçük parçaların�
 - Havuz Türü: Pay Per Last N Shares (PPLNS)
 - Havuz Ücreti: %1
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="MineZec Logo" width="200" height="100"/>
+</a>
+
+- Web sitesi: [MineZec](https://minezec.org/)
+- Özel Ödemeler: Korumalı ödemeleri, Birleşik Adresleri (Unified Addresses, u1) ve korumalı coinbase ödüllerini destekleyen havuzları listeler
+- Havuz Türü: Madencilik Havuzu Dizini / Bağımsız Eğitim Kaynağı
+- Havuz Ücreti: %0 - %3
 
 ---
 

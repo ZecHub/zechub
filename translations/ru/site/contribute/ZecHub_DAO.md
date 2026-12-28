@@ -2,8 +2,8 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
-# DAO ZecHub
+# ZecHub DAO
 
-![Управление](/content-images/https-3A-2F-2Fsubstack-post-media.s3.ama-710a149234.webp)
+![Governance](/content-images/https-3A-2F-2Fsubstack-post-media.s3.ama-710a149234.webp)
 
-=> [DAO ZecHub](https://zechub.wiki/governance-howto)
+=> [ZecHub управление DAO](https://zechub.wiki/governance-howto)

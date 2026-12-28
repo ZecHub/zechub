@@ -1,7 +1,5 @@
-# Galeria la Mandhari ya Zcash
+# Zcash Matunzio ya Mandhari
 
-[Infografiki](/glossary-and-faqs/gallery/infographics)
+Mandhari za bure za Zcash kwa kompyuta yako ya mezani, kila moja ikiwa picha ya 1920 × 1080. Chagua moja ili kuiona kabla ya kuipakua, kisha upakue faili yenye ukubwa kamili.
 
 <Gallery />
-
----

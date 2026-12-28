@@ -16,7 +16,7 @@ Wona IPFS me filewo ƒe gaɖoƒe ƒe dzesi [address] kple *content-addressing*, 
 
 IPFS dzraa nyatakakawo ɖo abe gaɖoɖowo ƒuƒoƒe [blocks] siwo wodzea si to CID wo dzi ene. Ne èɖe file aɖe kpe ɖe eŋu la, edzraa ɖoe ɖe wò ɣaɣla dzesi ŋɔŋlɔ [node] dzi; meɖoa eƒe kɔpi ɖe ɣaɣla dzesi ŋɔŋlɔ bubuwo dzi le eɖokui si o. Na eƒe kɔpi aɖe si ŋu woate ŋu aɖo la nanɔ online, alo wɔ ɖoɖo na dzraɖoɖo le adzɔge [remote pinning], ale be exlẽla bubuwo nate ŋu axɔe. Kpɔ [IPFS ƒe anyinɔnɔ ɖaa](https://docs.ipfs.tech/concepts/persistence/).
 
-Xlẽ [Nyaɖeɖe tso IPFS ŋu](https://blog.infura.io/post/an-introduction-to-ipfs)
+Xlẽ [Nyaɖeɖe tso IPFS ŋu](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs)
 
 
 
@@ -24,7 +24,7 @@ Xlẽ [Nyaɖeɖe tso IPFS ŋu](https://blog.infura.io/post/an-introduction-to-ip
 
 Le kpɔɖeŋu sia me la, míele website bɔbɔe aɖe wɔm. 
 
-[Kpɔɖeŋu Site](https://squirrel.surf)
+[Kpɔɖeŋu ƒe nyatakakadzraɖoƒe](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **Afɔ 1:** Ne mènya web design nyuie o la, ŋlɔ emetsonu vevi na wò website, si me Title, nuŋlɔŋlɔ vevi, linkwo ɖe axa bubuwo/site bubuwo kple footerwo le.
@@ -88,7 +88,7 @@ Le míatɔ ƒe nɔnɔme me la, CID = "QmW2UEfap1vrRRvS5H9wed8qmsx4WsvXBk3GPGVVfW
 
 ## IPNS 
 
-Interplanetary Naming System (IPNS) na mɔ wò be nàtrɔ IPFS CID siwo wotsi kple wò website la, eye nàɖe link ɖeka si metsrɔna o afia. Wonae abe key ene. 
+InterPlanetary Naming System (IPNS) na mɔ wò be nàtrɔ IPFS CID siwo wotsi kple wò website la, eye nàɖe link ɖeka si metsrɔna o afia. Wonae abe key ene.
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 
@@ -126,4 +126,4 @@ Míele wò dzi! Èɖo website si womeate ŋu awɔ dɔ vɔ̃ ɖe eŋu bɔbɔe o.
 
 [IPNS ƒe Dokumentiwo](https://docs.ipfs.tech/concepts/ipns/)
 
-[DNS link ƒe Dokumentiwo](https://dnslink.io/#introduction)
+[DNS link Docs](https://dnslink.io/#introduction)

@@ -1,140 +1,75 @@
-# <img src="/content-images/journalist-host-profession-interview-svg-2eb63ae5c9.svg" width="24" height="24" alt="Journalist icon"/> Mipangilio ya Faragha kwa Waandishi wa Habari kwa kutumia Zcash
+# Mipangilio ya Faragha kwa Waandishi wa Habari kwa kutumia Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Anayeanza - Dakika 7
-</span>
+<span>Hatua ya kati - dakika 8</span>
 
-## Kwa ufupi
+Fanya na upokee malipo kwa kazi nyeti bila kuacha rekodi ya umma inayoonyesha nani alimlipa nani, lini na kiasi gani. Mwongozo huu ni wa waandishi wa habari, wachunguzi, wanaharakati na mtu mwingine yeyote ambaye malipo yake yanaweza kufichua chanzo au mradi.
 
-- Tumia anwani za faragha [shielded addresses] kwa miamala yote
-- Kamwe usifichue utambulisho wa pochi hadharani
-- Linda vyanzo kwa kuepuka malipo yanayoweza kufuatiliwa
-- Tumia jumbe [memos] kwa uangalifu kwa mawasiliano salama
+> Zcash ya faragha huficha maelezo ya malipo kwenye blockchain. Haifichi wewe ni nani kwenye mtandao, soko la kubadilishana sarafu linajua nini kukuhusu, wala kilicho kwenye kifaa chako. Soma mipaka iliyo hapa chini kabla ya kutegemea huduma hii.
 
-<br/>
+## Kwa nini sarafu za kidijitali za uwazi zina hatari katika kazi nyeti
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Hii ni kwa ajili ya nani?
+Kwenye blockchain ya uwazi, mtu yeyote anayejua mojawapo ya anwani zako anaweza kufuatilia mtiririko wa fedha: nani alikulipa, ulimlipa nani, lini na kiasi gani. Kwa mwandishi wa habari, jambo hili linaweza kumwelekeza mpinzani kwenye chanzo, mfanyakazi huru au mteja. Miamala ya faragha ya Zcash payments husimba fiche mtumaji, mpokeaji na kiasi, kwa hiyo mtu anayeangalia mnyororo hapati habari yoyote kati ya hizo.
 
-- Waandishi wa habari
-- Wachunguzi
-- Wanaharakati
-- Watu walio katika hatari kubwa wanaoshughulikia malipo nyeti
+## Mambo ambayo uwekaji wa faragha (shielding) haulindi
 
+- **Mahali ulipo kwenye mtandao.** Pochi yako huunganishwa na seva ili kusawazisha taarifa, na seva hiyo inaweza kuona anwani yako ya IP. Fikiria kuelekeza trafiki ya pochi yako kupitia Tor au VPN unayoamini.
+- **Akaunti yako ya soko la kubadilishana sarafu.** Soko la kubadilishana sarafu linalothibitisha utambulisho wako linajua unapotoa au kuweka ZEC na kiasi gani.
+- **Kifaa chako.** Mtu yeyote aliye na simu au kompyuta yako ambayo haijafungwa, au maneno yako ya urejeshaji, anaweza kuona pochi yako.
+- **Unachosema nje ya mnyororo.** Kuchapisha kuhusu malipo, au kuyathibitisha hadharani, kunakuunganisha nayo.
 
-<br/>
+## Unachohitaji
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Tatizo
+- Pochi inayotumia Zcash za faragha. Tazama [orodha ya pochi](/wallets).
+- Njia salama ya mawasiliano nje ya blockchain, kama vile programu ya kutuma ujumbe yenye usimbaji fiche kutoka mwisho hadi mwisho.
+- Kifaa kinacholindwa kwa nambari ya siri imara na nakala rudufu iliyosimbwa fiche ya maneno yako ya urejeshaji.
 
-Waandishi wa habari hukabiliwa na:
-- Ufuatiliaji
-- Hatari za kufichuliwa kwa vyanzo
-- Ufuatiliaji wa kifedha unaofanywa na wapinzani
+## Jinsi ya kusanidi
 
-Kutumia sarafu za kidijitali za uwazi [transparent] kunaweza kufichua:
-- Nani aliyekulipa
-- Nani uliyemlipa
-- Lini na kiasi gani
+### Hatua ya 1: Tumia pochi maalumu
 
-<br/>
+Tumia pochi moja kwa kazi nyeti pekee. Usiichanganye na matumizi binafsi, wala usihamishe fedha kati yake na pochi zinazohusishwa na jina lako.
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Kwa nini Zcash?
+### Hatua ya 2: Fanya miamala kwenye anwani za faragha pekee
 
+Tumia anwani moja iliyounganishwa yenye kipokezi cha faragha, na utume kutoka anwani ya faragha kwenda anwani ya faragha. Muamala wa uwazi katika upande wowote huweka kiasi hicho kwenye mnyororo wa umma.
 
-Zcash hutoa:
-- Faragha thabiti ya kifedha [financial privacy]
-- Ulinzi kwa miamala nyeti
-- Hatari iliyopunguzwa ya kuwaunganisha waandishi wa habari na vyanzo
+### Hatua ya 3: Lipa vyanzo kwa uangalifu
 
-<br/>
+- Tuma kutoka salio lako la faragha kwenda kwenye anwani ya faragha ya chanzo.
+- Tumia anwani mpya kwa kila mtu ili malipo moja yasiweze kuhusishwa na jingine.
+- Epuka ratiba na kiasi cha kawaida ambavyo vinaweza kutambuliwa baadaye.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Unachohitaji
+### Hatua ya 4: Weka ujumbe usio na maelezo nyeti
 
-- Pochi [wallet] ya Zcash inayotumia anwani za faragha
-- Njia salama ya mawasiliano (nje ya blockchain)
-- Nidhamu ya kiutendaji
+Ujumbe husimbwa fiche, lakini mtu yeyote aliye na pochi au ufunguo wa kutazama wa mpokeaji anaweza kuusoma. Usiweke majina, maeneo au maelezo nyeti kwenye ujumbe. Tumia rejeleo lisilo na maelezo nyeti ikiwa unahitaji.
 
-<br/>
+### Hatua ya 5: Fuata taratibu bora za usalama wa kiutendaji
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Mwongozo wa Hatua kwa Hatua
+- Usihusishe utambulisho wako na pochi: usiweke jina, barua pepe au jina la mtumiaji linalohusishwa na anwani hiyo.
+- Usithibitishe wala kujadili malipo hadharani.
+- Kubalianeni kuhusu maelezo ya malipo kupitia njia yenu salama ya mawasiliano, si kupitia blockchain.
+- Hifadhi nakala rudufu ya maneno yako ya urejeshaji nje ya mtandao na uiweke mbali na vifaa vyako.
 
+## Makosa ya Kawaida ya Kuepuka
 
-### Hatua ya 1: Unda Pochi Maalumu
+- **Kutumia anwani za uwazi.** Kiasi na historia huwa za umma.
+- **Kutumia tena anwani moja kwa vyanzo kadhaa.** Hilo huunganisha malipo hayo.
+- **Kuweka taarifa nyeti kwenye ujumbe.** Mtu yeyote anayeweza kufikia pochi anaweza kuisoma.
+- **Kuihusisha pochi na utambulisho wako wa umma.** Chapisho moja la umma linaweza kuondoa faragha yako.
+- **Kuweka fedha kwenye pochi moja kwa moja kutoka soko la kubadilishana sarafu lililothibitisha utambulisho wako.** Soko hilo linaweza kuona fedha zimeenda wapi.
 
-- Tumia pochi kwa kazi nyeti pekee
-- Usiichanganye na miamala ya kibinafsi [personal transactions]
+## Vinavyohusiana
 
-### Hatua ya 2: Tumia Anwani za Faragha Pekee
+- [Nani anaweza kuona Zcash payment](/start-here/who-can-see-your-zcash-payment) yako
+- [Tuma Fedha Bila Kuunganisha na Utambulisho](/zcash-use-cases/send-money-without-linking-identity)
+- [Pochi](/wallets)
 
-- Daima fanya miamala kwa kutumia anwani za z
-- Epuka kabisa miamala ya uwazi
+## Maendeleo
 
+**Hatua ya 8 kati ya 8**
 
-### Hatua ya 3: Linda Malipo kwa Vyanzo
+Umekamilisha njia inayopendekezwa na unajua jinsi ya kutumia Zcash kwa faragha katika hali halisi.
 
-Ikiwa unawalipa vyanzo:
-- Tumia miamala ya faragha (z → z)
-- Epuka mifumo ya muda inayotabirika
-- Usitumie anwani tena
+## Hatua Inayofuata
 
-
-### Hatua ya 4: Kuwa Makini na Jumbe
-
-- USIJUMUISHE taarifa nyeti katika jumbe
-- Tumia marejeleo yasiyoegemea upande wowote au yenye msimbo ikihitajika
-
-
-### Hatua ya 5: Dumisha Usalama wa Kiutendaji
-
-- Epuka kuunganisha pochi na utambulisho wako
-- Usithibitishe miamala hadharani
-- Tumia njia tofauti kwa mawasiliano
-
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Makosa ya Kawaida ya Kuepuka
-
-- Kutumia anwani za uwazi  
-- Kutumia anwani tena kwa vyanzo tofauti  
-- Kujumuisha data nyeti katika jumbe  
-- Kuunganisha pochi na utambulisho wa umma  
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Matokeo
-
-Unaweza:
-- Kulinda vyanzo vyako
-- Kupunguza hatari za ufuatiliaji
-- Kudumisha faragha ya kifedha katika kazi nyeti
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Yanayohusiana
-
-- [Nani anaweza kuona malipo yako ya Zcash](/start-here/who-can-see-your-zcash-payment)
-- [Tuma pesa bila kuunganisha utambulisho wako](/zcash-use-cases/send-money-without-linking-identity)
-
- <br/>
-
-## <img src="/content-images/celebration-spark-svgrepo-com-bc98dec7c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="celebration icon"/> Kukamilisha
-
-**Hatua ya 6 kati ya 6 — Imekamilika**
-
-Umefikia kiwango cha juu zaidi cha matumizi ya Zcash.
-
-Sasa unaelewa:
-- Miamala ya faragha
-- Ulinzi wa utambulisho
-- Usalama wa kiutendaji
-
-<br/> 
-
-## Nini Kinafuata?
-
-- [Nenda kwenye ukurasa wa nyumbani](/)
-- [Chunguza njia za wasanidi programu](/developers)
-- [Changia kwa ZecHub](/contribute/help-build-zechub)
-
-<br/>
+- [Chunguza matumizi yote](/zcash-use-cases/about)

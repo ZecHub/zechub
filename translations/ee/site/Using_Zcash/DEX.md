@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Websaịtị: https://github.com/firoorg/FiroDEX-Desktop
 - Nuxlɔɖi: Atomic-swap ƒe desktop app. Womegale edzi wɔwɔ o: Firo ɖo FiroDEX-Desktop repository la ɖe archive me, eye eƒe release mamlɛtɔe nye 0.8.2-beta (February 2025).
@@ -118,3 +118,21 @@ ___
 
 - Websaịtị: https://zcashto.cash/
 - Nuxlɔɖi: ZEC-tso-fiat cash out si menye asikplɔ-dzralá o to Peer dzi. Ɖo ZEC ɣaɣla eye nàxɔ fexexe le fexexe ƒe app siwo amewo zãa gbe sia gbe, abe Venmo, Cash App, Revolut, Zelle, Chime, kple Monzo ene, le anyigba teƒe 100+ me. CEX ƒe akɔnt mele be wòhiã o; escrow la wɔna vɔ ne fiat fexexe ƒe ɖaseɖigbalɛ [proof] va.
+
+___
+
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- Internet ƒe nɔnɔƒe: https://swap.shieldz.cash/swap/btc-to-zec
+- Ɖeɖeɖe: Ɖɔli ɖɔli (swap) le ɖoɖonu geɖe dome (cross-chain) yi ZEC me eye wòtso eme hã, ke menye asikplɔ-dzralá (custodial) tɔ o. Gaɖoɖo ƒe asixexlẽ siwo woana la ƒe ɖesiaɖe dea NEAR Intents kple Maya Protocol ɖe etɔ̃ kpɔ eye wòfia mɔ sia mɔ hafi nàɖo ga la. Akaunti mele o; adzɔ (fee) si nye 0.15% la dze fía le asixexlẽ la dzi. Woɖoa ZEC ɖe nuwo ƒe ʋuʋuɖi (transparent) gaɖoƒe ƒe dzesi (address) (t1, t3 alo tex1) dzi, eya ta nàɖe asi eme wòatrɔe azu ɣaɣla (shielded) le wò ŋutɔ ƒe gakotoku (wallet) me emegbe.
+
+___
+
+### Unpair
+
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
+
+- Website: https://unpair.xyz
+- Ɖeɖeɖe: Ɖɔli ɖɔli asset aɖe ɖe bubu me to Zcash ƒe ɣaɣla gaƒuƒoƒo me. Ɖo ame si akpɔ ZEC le zɔɖoƒe eveawo dome: gakotoku si woazã zi ɖeka le wò browser me, Unpair ƒe server, alo wò ŋutɔ ƒe Zcash gakotoku. Akaunti mele o. Eƒe source le ʋuʋu.

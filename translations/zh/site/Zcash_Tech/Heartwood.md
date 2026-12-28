@@ -4,133 +4,148 @@
 
 # Heartwood
 
-> Heartwood 于 Zcash 主网的区块 903,000（2020 年 7 月 16 日 UTC）上线。
+Heartwood于Zcash主网上线，激活高度为区块（block）903,000（2020年7月16日 UTC）。
 
-你将了解：Heartwood 如何让矿工直接将区块奖励领取至屏蔽地址，以及它如何让轻量级客户端能够验证 Zcash 的工作量证明 [proof-of-work]。
+> **历史记录。** 本页面描述的是Heartwood于2020年7月16日激活时的情况。后续网络升级（network upgrade）可能已经改变了这些规则。有关当前状态，请参阅[网络升级](/start-here/network-upgrades)。
 
-Heartwood 是一次 Zcash [网络升级 network upgrade](../start-here/network-upgrades)，即一次共识规则硬分叉，其部署由 [ZIP 250](https://zips.z.cash/zip-0250) 定义。它包含两项功能变更：[ZIP 213](https://zips.z.cash/zip-0213)（屏蔽 Coinbase）以及 [ZIP 221](https://zips.z.cash/zip-0221)（FlyClient）。Heartwood 是 Zcash 的第四次重大网络升级，并获得了 [Electric Coin Company](../zcash-organizations/electric-coin-company) 和 [Zcash Foundation](../zcash-organizations/zcash-foundation) 的共同支持。与每次 Zcash 升级一样，它设定了一个新的共识分支 ID，即一个提供双向重放保护的标签，因此依据新规则构建的交易无法在旧链上重放，反之亦然。
+Heartwood是一项Zcash[网络升级](../start-here/network-upgrades)，也是一次共识（consensus）规则硬分叉，其部署由[ZIP 250](https://zips.z.cash/zip-0250)定义。它包含了两项功能变更：[ZIP 213](https://zips.z.cash/zip-0213)（屏蔽（shielded）Coinbase）和[ZIP 221](https://zips.z.cash/zip-0221)（FlyClient）。Heartwood是Zcash的第4次重大网络升级，由[Electric Coin Company](../zcash-organizations/electric-coin-company)和[Zcash Foundation](../zcash-organizations/zcash-foundation)共同支持。与每次Zcash升级一样，它设置了新的共识分支 ID，这个标记提供双向重放保护，使得按照新规则构建的交易（transaction）无法在旧链（chain）上重放，反之亦然。
 
-Heartwood 在设定的区块高度（903,000）激活，而非固定时钟时间，因此你在仪表板 [dashboard] 上看到的确切分钟数可能因地点而略有不同。区块和时刻是相同的。
+Heartwood在预设的区块高度（903,000）激活，而不是在某个固定时刻激活。
 
-这为何重要。矿工每挖出一个区块都会获得新铸造的 ZEC。在 Heartwood 之前，这笔收入必须进入一个公开的透明地址。任何人都可以查看矿工赚取了多少以及这些币随后流向何处。Heartwood 让该奖励能够直接进入屏蔽地址，因此矿工的收入可以保持私密。它还使轻量级钱包和其他链能够在无需下载整条链的情况下验证 Zcash 的工作量证明。
+## 概览
+
+| | |
+|---|---|
+| **激活时间** | 主网区块 903,000，2020年7月16日（UTC） |
+| **部署依据** | [ZIP 250](https://zips.z.cash/zip-0250) |
+| **共识分支 ID** | f5b9230b |
+| **屏蔽 coinbase** | [ZIP 213](https://zips.z.cash/zip-0213)：矿工（miner）可以将奖励支付到Sapling输出。地址（address）和金额公开。 |
+| **FlyClient** | [ZIP 221](https://zips.z.cash/zip-0221)：区块头通过 commitment 提交至Merkle Mountain Range，以提供更小的轻客户端证明 |
+| **支持方** | Electric Coin Company和Zcash Foundation |
+| **透明 coinbase** | 仍然允许，因此屏蔽支付是可选的 |
+
+## 为什么重要
+
+矿工每挖出（mining）一个区块，都会获得新铸造的ZEC。在Heartwood之前，这笔收入必须进入透明（transparent）地址，而该地址是公开的。任何人都可以查看矿工赚了多少，以及这些币之后去了哪里。Heartwood允许将这笔奖励存入屏蔽Sapling地址。奖励本身并不隐藏：ZIP 213要求地址和金额公开。屏蔽所改变的是，之后花费这笔奖励时，不会暴露它何时转移。Heartwood还更改了区块头，以支持FlyClient，让轻客户端能够用小得多的证明验证工作量证明。
 
 ## 屏蔽 coinbase
 
-coinbase 交易是发放区块奖励的特殊交易。在 Heartwood 之前，其输出必须是透明的，因此矿工新铸造的 ZEC 总是从一个公开地址开始。Heartwood 修改了共识规则，因此按照 ZIP 213 的说法，coinbase 交易可以包含 Sapling 输出。简单来说，矿工现在可以直接将奖励领取至屏蔽 Sapling 地址。透明 coinbase 输出仍然受到支持，因此这是一项新选择，而不是强制变更。
+coinbase 交易是用于支付区块奖励的特殊交易。在Heartwood之前，它的输出必须是透明的，因此矿工新铸造的ZEC一开始总是进入公开地址。Heartwood更改了共识规则，正如ZIP 213所述，coinbase 交易可以包含Sapling输出。简单来说，矿工现在可以直接在屏蔽Sapling地址中接收奖励。透明 coinbase 输出仍受支持，因此这是一项新选项，而非强制变更。不过，这些新输出并非隐藏：ZIP 213要求它们能够通过固定的出站 viewing key 恢复，因此目标地址和金额都是公开的，矿工也可以在备忘录字段中写入可识别的文本。只有之后花费奖励的行为不会被关联起来。NU5之后，Orchard地址也可用于 coinbase。
 
 ![Before Heartwood a miner's block reward had to go to a transparent public address. After Heartwood coinbase transactions may contain Sapling outputs, so the reward can go straight to a shielded address](/content-images/heartwood-shielded-coinbase-3bf38ae60d.webp)
 
-## 为什么先使用 Sapling
+## 为什么先支持Sapling
 
-屏蔽 coinbase 专门针对 Sapling 输出，这是有原因的。ZIP 213 说明，Sapling 升级带来了架构变更和性能改进，使得在 coinbase 交易中直接屏蔽资金变得可行。原始的 Sprout 屏蔽 pool 资源消耗过高，无法直接在 coinbase 中进行屏蔽。Sapling 更高效的证明系统和 note 格式使其变得实用。Sapling 本身曾扩展禁止屏蔽 coinbase 输出的旧规则，使该规则也涵盖 Sapling 输出，而 Heartwood 放宽了该规则以允许它们。这很好地说明了 Zcash 升级如何彼此构建：一次升级的基础设施会成为下一次升级的基础。
+屏蔽 coinbase 专门针对Sapling输出，这是有原因的。ZIP 213解释说，Sapling升级带来的架构变更和性能改进，使得直接在 coinbase 交易中屏蔽资金成为可行方案。此前，屏蔽 coinbase 之所以受阻，部分原因是为了让实现保持简单，也因为屏蔽交易会消耗大量资源。Sapling的性能改进使其成为可行方案。Sapling本身扩展了原先禁止屏蔽 coinbase 输出的规则，将Sapling输出也纳入其中；而Heartwood放宽了这项规则，允许这些输出。这很好地说明了Zcash升级如何相互依托：一项升级搭建的基础设施，成为下一项升级的基石。
 
 ## FlyClient
 
-Heartwood 还改变了区块头所 commitment 的内容。此前名为 hashFinalSaplingRoot 的区块头字段被重新用于并更名为 hashLightClientRoot。它现在 commitment 于 Merkle Mountain Range（MMR）的根，该结构是基于先前区块的区块头数据和元数据构建的持续结构，例如时间戳、难度目标、Sapling 根、累计工作量和交易数量。该 commitment 让轻客户端或外部链能够使用一个大小仅随链长度对数增长的小型证明来验证 Zcash 的工作量证明。其好处是更好的轻客户端钱包，以及更容易的第三方和跨链集成，因为客户端不再需要下载每个区块来信任该链背后的工作量。
+Heartwood还改变了区块头 commitment 的内容。原名为 hashFinalSaplingRoot 的区块头字段被重新赋予用途，并更名为 hashLightClientRoot。现在，该字段 commitment 到Merkle Mountain Range（MMR）的根。MMR 是一种持续更新的数据结构，基于上次网络升级激活以来各区块的区块头数据和元数据构建，例如时间戳、难度目标、Sapling根、累计工作量和交易数量。ZIP 221指出，这使轻客户端所需的区块头数量从线性增长降为相对于链长度的对数增长，同时仍能以高概率正确验证。该提案还指出，较小的证明可能使其他链上的Zcash SPV 证明成为可能。之后，NU5再次更改了该字段的名称，改为 hashBlockCommitments（ZIP 244）。
 
 ![FlyClient flow: each block's header data is committed into a Merkle Mountain Range root (hashLightClientRoot), which lets a light client verify proof-of-work with a small logarithmic-size proof](/content-images/heartwood-flyclient-0c6b5bda0d.webp)
 
-## Heartwood 的位置
+## Heartwood的定位
 
-Heartwood 是一系列 Zcash 升级中的一步，每次升级都增加下一次升级所依赖的组成部分。Overwinter 和 Sapling 于 2018 年推出，Blossom 于 2019 年推出，Heartwood 于 2020 年在区块 903,000 推出。Canopy 随后于 2020 年晚些时候在区块 1,046,400 推出。Sapling 是这条链中与 Heartwood 相关的关键环节：其高效的屏蔽交易机制是使屏蔽 coinbase 成为可能的技术前提。
+Heartwood是Zcash一系列升级中的一步，每项升级都会加入下一项升级所依赖的一部分功能。Overwinter和Sapling于2018年推出，Blossom于2019年推出，Heartwood则于2020年在区块高度 903,000 激活。Canopy随后于2020年晚些时候在区块高度 1,046,400 激活。对于Heartwood来说，Sapling是这条升级链上的关键一环：ZIP 213正是以它的性能改进作为屏蔽 coinbase 可行的依据。
 
 ![Timeline of Zcash upgrades: Overwinter and Sapling in 2018, Blossom in 2019, and Heartwood in 2020](/content-images/heartwood-timeline-99bc79b6e9.webp)
 
-## 太长不看（TL;DR）
+## 核心说明
 
-- Heartwood 于主网区块 903,000（2020 年 7 月 16 日 UTC）激活，由 ZIP 250 部署，并采用新的共识分支 ID（consensus branch id）以实现双向重放保护。
-- ZIP 213（屏蔽 Coinbase）：Coinbase 交易可以包含 Sapling 输出，因此矿工可以将区块奖励直接接收到屏蔽地址中。
-- ZIP 221（FlyClient）：区块头中的 hashLightClientRoot 现在 commitment 一个 Merkle Mountain Range，使轻客户端能够使用仅呈对数增长的证明来验证工作量证明。
-- 透明 coinbase 输出仍然完全受支持——屏蔽 coinbase 是一个新选项，而非强制要求。
-- 激活以区块高度为准，而非时钟时间，因此不同仪表板和时区显示的确切分钟会有所不同。
+在Heartwood之前，矿工新铸造的ZEC必须先进入透明地址，因此任何人都可以查看矿工的收入，并追踪资金的去向。ZIP 213放宽了共识规则，允许 coinbase 交易支付Sapling输出，使矿工的收入从产生之初就保持隐私（privacy）。它专门针对Sapling，因为Sapling高效的证明机制让在 coinbase 交易中进行屏蔽变得切实可行；Sprout繁重的证明则不适用于此处。
 
-## 核心解释
-
-在 Heartwood 之前，矿工新铸造的 ZEC 必须首先进入透明地址，因此任何人都可以监视矿工的收入并追踪其去向。ZIP 213 放宽了共识规则，使 coinbase 交易可以支付 Sapling 输出，从而让矿工的收入从诞生的第一刻起就保持隐私。它专门针对 Sapling，因为 Sapling 的高效证明使得在 coinbase 中进行屏蔽变得切实可行；而 Sprout 繁重的证明在那里并不可行。
-
-ZIP 221 将区块头字段 hashFinalSaplingRoot 重新用作 hashLightClientRoot。它现在对基于先前区块的区块头数据构建的 Merkle Mountain Range 作出 commitment，这些数据包括时间戳、难度目标、Sapling 根、累计工作量和交易数量。这样，轻客户端（light client）或另一条链只需一个很小的证明即可验证 Zcash 的工作量证明（proof-of-work），而无需下载每一个区块。
+ZIP 221将区块头字段 hashFinalSaplingRoot 改作 hashLightClientRoot。现在，该字段 commitment 到Merkle Mountain Range，该结构基于之前区块的区块头数据构建——包括时间戳、难度目标、Sapling根、累计工作量和交易数量。这样，轻客户端或其他链就可以通过一个小型证明验证Zcash的工作量证明，而不必下载每个区块。
 
 ## 形象类比
 
-以前：每位矿工（miner）的收入都张贴在公共告示板上，任何人都能看到金额和资金流向。现在：收入可以装在密封的信封里送达。而且现在每个新区块（block）都带有一枚小巧的火漆印，概括了它之前的每一个区块，因此陌生人只需看一眼，就能确认整条链（chain）上的工作，而不必逐页阅读。
+之前：每位矿工的薪酬都张贴在公共告示板上——金额和资金流向都能被任何人看到。之后：薪酬可以装在密封信封中送达。而每个新区块现在都带有一枚简洁的蜡封，用来概括它之前的所有区块，因此陌生人只需一眼就能确认整条工作量链，而不必逐页阅读。
 
-## 深入探讨
+## 深入探究
 
-这项规则变更有其历史渊源：Sapling 曾将最初对屏蔽 coinbase 的禁令扩展到 Sapling 输出，而 Heartwood 解除了这一限制，允许此类输出。这是一个很好的例子，说明一次升级的底层机制如何成为下一次升级的基础。MMR commitment 在轻量级钱包和跨链 (cross-chain) 集成中发挥了作用，因为以前验证 Zcash 的工作量需要下载完整的链。激活时新增的共识 (consensus) 分支 ID 提供了双向重放保护：按新规则构建的交易无法在旧链上重放，反之亦然。
+这项规则变更有其历史背景：Sapling扩展了最初对屏蔽 coinbase 的禁令，将Sapling输出也纳入其中；Heartwood则取消了这一限制，允许这些输出——这清楚地展示了一项升级搭建的基础设施如何成为下一项升级的基石。MMR commitment 有利于轻量级钱包和跨链整合；此前，要验证Zcash的工作量，需要下载完整链。激活时新增的共识分支 ID 提供双向重放保护：按照新规则构建的交易无法在旧链上重放，反之亦然。
 
-## 常见错误
+## 常见误区
 
-- **误以为屏蔽 coinbase 已成为强制要求。** 透明 coinbase 输出仍然有效；由矿工 (miner) 自行选择。
-- **以为 Sprout 可以接收屏蔽 coinbase。** 只允许 Sapling 输出——Sprout 的证明 (proof) 生成过于消耗资源。
-- **认为 FlyClient 让全节点 (full node) 不再必要。** 它服务于轻客户端 (light client) 和跨链 (cross-chain) 验证者；全节点仍然是网络的基础。
-- **寻找固定的激活时钟时间。** 激活被定义在区块 (block) 903,000，因此实际激活的具体分钟会有所不同。
-- **把 hashLightClientRoot 与旧的 hashFinalSaplingRoot 混淆。** 这是同一个字段，只是被改作他用并重新命名。
+- **以为屏蔽 coinbase 已成为强制要求。** 透明 coinbase 输出仍然有效；矿工可以自行选择。
+- **以为Sprout可以接收屏蔽 coinbase。** 只允许Sapling输出——Sprout的证明机制消耗资源过多。
+- **认为FlyClient消除了对全节点的需求。** 它服务于轻客户端和跨链验证者；全节点仍然是网络的基础。
+- **寻找固定的激活时刻。** 激活条件定义为区块高度 903,000，因此对应的实际时间会有所不同。
+- **混淆 hashLightClientRoot 和旧字段 hashFinalSaplingRoot。** 两者指的是同一个经过重新赋予用途并更名的字段。
+
 
 ## 术语表
 
-| 术语 | 通俗含义 |
+| 术语 | 通俗解释 |
 |---|---|
-| Network upgrade (NU) | 对 Zcash 共识规则的协调变更，在设定区块高度激活 |
-| Coinbase transaction | 每个区块中发放区块奖励的特殊交易 |
-| Shielded Sapling address | 由 Sapling 升级引入的私密 Zcash 地址类型 |
-| Shielded coinbase | 让区块奖励可以支付至屏蔽 Sapling 地址的 Heartwood 变更 |
-| FlyClient | 一种让轻客户端使用小型证明验证工作量证明的方法 |
-| Merkle Mountain Range (MMR) | 区块头所 commitment 的过去区块持续摘要 |
-| Consensus branch id | 标识交易遵循哪次升级规则、用于重放保护的标签 |
+| 网络升级（NU） | 对Zcash共识规则进行协调变更，并在预设区块高度激活 |
+| Coinbase交易 | 每个区块中的特殊交易，用于支付区块奖励 |
+| 屏蔽Sapling地址 | 由Sapling升级引入的一种隐私型Zcash地址 |
+| 屏蔽 coinbase | Heartwood变更，允许将区块奖励支付到屏蔽Sapling地址 |
+| FlyClient | 一种让轻客户端通过小型证明验证工作量证明的方法 |
+| Merkle Mountain Range（MMR） | 对过去区块的持续汇总，并由区块头 commitment |
+| 共识分支 ID | 用于标识交易遵循哪次升级的规则的标记，可用于重放保护 |
 
 ## 常见问题
 
-Heartwood 会改变我的 ZEC 或隐私吗？不会。Heartwood 没有触及你现有的资金。它增加了矿工将奖励领取至屏蔽地址的选项，并改善了对轻客户端的支持。你自己的余额和屏蔽交易不受影响。
+<FaqItem q="Heartwood会改变我的ZEC或隐私吗？">
 
-什么是屏蔽 coinbase？coinbase 是支付区块奖励的交易。Heartwood 让该奖励可以进入屏蔽 Sapling 地址而非透明地址，因此矿工收入可以保持私密。
+不会。Heartwood没有触及你现有的资金。它新增了让矿工在屏蔽地址中接收奖励的选项，并改进了对轻客户端的支持。你的余额和屏蔽交易不会受到影响。
 
-矿工现在必须以屏蔽方式领取奖励吗？不必。屏蔽 coinbase 是可选的。透明 coinbase 输出仍然受到支持，因此矿工可以任选其一。
+</FaqItem>
 
-为什么屏蔽 coinbase 使用 Sapling 而不是较旧的 Sprout pool？因为 Sapling 更高效的设计使直接在 coinbase 中进行屏蔽变得实用。较早的 Sprout pool 资源消耗过高，无法做到这一点。
+<FaqItem q="什么是屏蔽 coinbase？">
 
-轻客户端发生了什么变化？区块头现在通过 hashLightClientRoot 字段 commitment 于包含过去区块的 Merkle Mountain Range。这让轻客户端和其他链能够使用小型、对数大小的证明来验证 Zcash 的工作量证明，而不是使用整条链。
+coinbase 是支付区块奖励的交易。Heartwood允许将奖励存入屏蔽Sapling地址，而不是透明地址。输出的地址和金额是公开的。
 
-## 测试你的理解
+</FaqItem>
 
-在 Heartwood 之前，为什么支付给矿工的区块奖励会公开显示，而 Heartwood 又改变了什么？
+<FaqItem q="矿工现在必须在屏蔽地址中接收奖励吗？">
 
-<details>
-<summary>答案</summary>
+不必。屏蔽 coinbase 是可选的。透明 coinbase 输出仍受支持，因此矿工可以自行选择。
 
-Coinbase 输出必须是透明的，因此矿工新铸造的奖励总会进入任何人都可查看的公开透明地址。Heartwood 修改了共识规则（ZIP 213），使 coinbase 交易可以包含 Sapling 输出，让矿工能够直接将奖励领取至屏蔽地址。
-</details>
+</FaqItem>
 
-### 资源
+<FaqItem q="为什么屏蔽 coinbase 使用Sapling，而不使用较早的Sprout pool？">
 
-[ZIP 250：Heartwood 网络升级的部署](https://zips.z.cash/zip-0250)
+因为Sapling的性能改进使其成为可行方案。为了让上一项升级保持简单，早先针对屏蔽 coinbase 的禁令也扩展到了Sapling输出，而Heartwood取消了这项禁令。
 
-[ZIP 213：屏蔽 Coinbase](https://zips.z.cash/zip-0213)
+</FaqItem>
 
-[ZIP 221：FlyClient - 共识层变更](https://zips.z.cash/zip-0221)
+<FaqItem q="轻客户端有哪些变化？">
 
-[Heartwood 网络升级](https://z.cash/upgrade/heartwood/)
+区块头现在通过 hashLightClientRoot 字段 commitment 到涵盖过去区块的Merkle Mountain Range。这样，轻客户端和其他链就可以通过对数大小的证明验证Zcash的工作量证明，而不必检查每个区块头。
 
-### 另请参阅
+</FaqItem>
 
-[Zcash 网络升级](../start-here/network-upgrades)
+## 检查理解情况
 
-[屏蔽池](../using-zcash/shielded-pools)
+**在Heartwood之前，为什么支付给矿工的区块奖励会公开显示？Heartwood又做了哪些改变？**
 
-[钱包](../using-zcash/wallets)
+Coinbase输出必须是透明的，因此矿工新铸造的奖励总是会进入公开的透明地址，任何人都可以查看。Heartwood更改了共识规则（ZIP 213），允许 coinbase 交易包含Sapling输出，让矿工可以直接在屏蔽地址中接收奖励。
 
-[zk-SNARKs](../zcash-tech/zk-snarks)
+## 资源
 
-[Electric Coin Company](../zcash-organizations/electric-coin-company)
+- [ZIP 250：Heartwood网络升级](https://zips.z.cash/zip-0250)的部署
+- [ZIP 213：屏蔽Coinbase](https://zips.z.cash/zip-0213)
+- [ZIP 221：FlyClient - 共识层变更](https://zips.z.cash/zip-0221)
+- [Heartwood网络升级](https://z.cash/upgrade/heartwood/)
 
-[Zcash Foundation](../zcash-organizations/zcash-foundation)
+## 另请参阅
 
----
+- [Zcash网络升级](../start-here/network-upgrades)
+- [屏蔽池](../using-zcash/shielded-pools)
+- [钱包](../using-zcash/wallets)
+- [zk-SNARKs](../zcash-tech/zk-snarks)
+- [Electric Coin Company](../zcash-organizations/electric-coin-company)
+- [Zcash Foundation](../zcash-organizations/zcash-foundation)
 
 ## 相关页面
 
-- [Sapling](./Sapling.md) — 让屏蔽 coinbase 成为可能的高效机制
-- [Canopy](./Canopy.md) — 该系列中的下一次升级
-- [全节点 (Full Nodes)](./Full_Nodes.md) — 完整验证仍然提供的功能
-- [区块浏览器能看到什么](./What_a_Block_Explorer_Can_See.md) — 透明 coinbase 与屏蔽 coinbase 各自暴露哪些信息
+- [Sapling](./Sapling.md) — 让屏蔽 coinbase 成为可行方案的高效机制
+- [Canopy](./Canopy.md) — 系列中的下一次升级
+- [全节点](./Full_Nodes.md) — 完整验证仍能提供什么
+- [区块浏览器能看到什么](./What_a_Block_Explorer_Can_See.md) — 透明与屏蔽 coinbase 分别会透露什么
+
+---
 
 系列：[网络升级索引](../start-here/network-upgrades) · 上一篇：[Blossom](../zcash-tech/blossom) · 下一篇：[Canopy](../zcash-tech/canopy)

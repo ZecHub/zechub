@@ -9,7 +9,7 @@
 > Àwọn tó ṣẹ̀ṣẹ̀ dé tí wọ́n ti ka àwọn Àpilẹ̀kọ 0 sí 5.
 > **What you'll leave with:** a complete, correct mental model of a shielded Zcash transaction, with every concept from the series in its proper place, and every loop from Article 0 closed.
 
-A bẹ̀rẹ̀, nínú [Àpilẹ̀kọ 0](article-0-shielded-transaction.md), with a paradox and a story about sealed envelopes on a public board. Then we spent five articles building the parts: finite fields, elliptic curves, commitments, Merkle trees, and zero-knowledge proofs. Now we put them together and watch a real private payment work, start to finish.
+A bẹ̀rẹ̀, nínú [Àpilẹ̀kọ 0](../article-0/article-0-shielded-transaction), pẹ̀lú ìtakora kan àti ìtàn nípa àwọn àpò ìwé tí a fi èdìdì dì lórí pátákó ìkéde gbangba. Lẹ́yìn náà, a lo àpilẹ̀kọ márùn-ún láti kọ àwọn èròjà náà: àwọn pápá oníwọ̀n òpin, àwọn ìsépo elíptíkì, commitment, Merkle àwọn igi, àti àwọn ẹ̀rí zero-knowledge. Ní báyìí, a so wọ́n pọ̀, a sì wo bí Ìsanwó Àṣírí gidi kan ṣe ń ṣiṣẹ́ láti ìbẹ̀rẹ̀ dé òpin.
 
 ---
 

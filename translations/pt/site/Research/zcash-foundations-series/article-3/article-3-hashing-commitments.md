@@ -6,10 +6,10 @@
 ### Como trancar um segredo em público sem nunca poder mentir sobre ele
 
 > **Série:** *Zcash a partir dos primeiros princípios* . **Artigo 3 . Hashing e compromissos**
-> **Público:** iniciantes. Partimos do [Artigo 1 (corpos finitos)](article-1-finite-fields.md) e do [Artigo 2 (curvas elípticas)](article-2-elliptic-curves.md), mas a intuição se sustenta sozinha.
+> **Público:** iniciantes. Partimos do [Artigo 1 (corpos finitos)](../article-1/article-1-finite-fields) e do [Artigo 2 (curvas elípticas)](../article-2/article-2-elliptic-curves), mas a intuição se sustenta sozinha.
 > **O que você vai levar daqui:** uma compreensão clara das funções hash, do que "ocultação" e "vinculação" realmente significam e de como o Zcash constrói os compromissos de note que ancoram todo pagamento privado.
 
-No [Artigo 0](article-0-shielded-transaction.md), descrevemos um "envelope selado mágico": algo que você pode fixar em um quadro público, que prova que um envelope existe enquanto esconde o que há dentro, e que você nunca poderá trocar depois. Prometemos explicar como isso é possível. Este é esse artigo. Precisamos de dois ingredientes: **funções hash** e **compromissos**.
+No [Artigo 0](../article-0/article-0-shielded-transaction), descrevemos um "envelope selado mágico": algo que você pode fixar em um quadro público, que prova que um envelope existe enquanto esconde o que há dentro, e que você nunca poderá converter depois. Prometemos explicar como isso é possível. Este é esse artigo. Precisamos de dois ingredientes: **funções hash** e **compromissos**.
 
 ---
 

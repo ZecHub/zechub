@@ -100,7 +100,7 @@ Zcash henüz Monero kadar büyük bir topluluğa ya da geniş bir tüccar taban�
 - Electric Coin Company. (2025). Zcash 6.2.0 sürüm notları. https://electriccoin.co/blog/
 - Messari. (2025). Messari ZEC panosu. https://messari.io/asset/zcash
 - Shawn; Lead moderator Zcash Community Forum. (2025). 
-- X Platform Duyarlılık Analizi. (2025, Temmuz). İç veri kümesi. 
+- X Platform Sentiment Analysis. (2025, Temmuz). İç veri kümesi. 
 - Zcash Community Hub. (2025). Topluluk güncellemeleri ve etkileşim istatistikleri. https://z.cash
-- Zcash Foundation. (2025). Zashi 2.0 cüzdan sürümü. https://zcashfoundation.org/blog/
+- Zcash Foundation. (2025). Zashi 2.0 cüzdan sürümü. https://zfnd.org/blog/
 - ZecHub. (2025).  ZecHub dashboard grafiği.

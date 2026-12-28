@@ -1,126 +1,62 @@
-# Zero to Zero Knowledge: Mpaghara Mmezu A Tụkwasịrị Obi (Trusted Execution Environments, TEEs)
+# Zero to Zero Knowledge: Ebe Mgbakọ E Tụkwasịrị Obi (TEEs)
 
-**Usoro:** Zero to Zero Knowledge
+**Usoro:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Zero to Zero Knowledge alọtala na isiokwu ọhụrụ!  
-N’izu a, anyị na-enyocha **Mpaghara Mmezu A Tụkwasịrị Obi (TEEs)** — otu e si eji ha na mkpụrụ ego Nzuzo [privacy] na ngwa blockchain ndị ọzọ.
+Ebe Mgbakọ E Tụkwasịrị Obi (Trusted Execution Environment, TEE) bụ mpaghara e chebere n'ime processor ebe koodu nwere ike ịrụ ọrụ na data nke akụkụ ndị ọzọ nke igwe ahụ, gụnyere onye nwe ya na sistemụ arụmọrụ, na-enweghị ike ịgụ. Ụfọdụ blockchain na-eji TEEs nweta Nzuzo. Zcash anaghị eji ha: ọ na-adabere na proof zero-knowledge. Ibe a na-akọwa otú TEEs si arụ ọrụ, ebe blockchain na-eji ha, na ihe ndị a na-ahapụ iji ha.
 
-![Trusted Execution Environments intro](/content-images/Fquj-h2WcAIgSnL-b80c8614cd.webp)
+## Ihe mere e ji ejikọta blockchain na TEEs
 
----
+Teknụzụ abụọ a nwere ike dị iche iche na-emegide onwe ha:
 
-## TEEs na Blockchain: Njirimara Ndị Na-akwado Onwe Ha
+| | Blockchain | TEE |
+|---|---|---|
+| Ịdị na-arụ ọrụ na idobe ọnọdụ | Ee | Mba: enclave anaghị edobe ọnọdụ nke ya |
+| Nyocha ọha nke ọnọdụ dum | Ee | Mba |
+| Mgbakọ nzuzo siri ike | Nwere oke | Ee |
 
-Blockchain na TEE nwere ike dị iche iche na-akwado ibe ha nke ukwuu:
+Nhazi jikọtara ha nwere ike ime mgbakọ nzuzo n'ime enclaves, ebe chain na-edobe ọnọdụ na ndekọ ọha.
 
-- **Blockchain** na-ekwe nkwa na ihe ga-adị, ịdịgide nke ọnọdụ, ma na-enye ohere ka ọha nyochaa ọnọdụ dum — mana ha nwere ikike mgbakọ dị ntakịrị.  
-- **TEE** nwere ike ịrụ ọrụ mgbakọ siri ike na nzuzo — mana ha enweghị nchekwa ọnọdụ e wuru n’ime ha.
+## Otú TEE si arụ ọrụ
 
-Mgbe ejikọtara ha, ha nwere ike ịmepụta usoro dị ike na-echekwa Nzuzo.
+- **Enclave.** A na-ezo koodu na data dị n'ime enclave n'ime ebe nchekwa, a na-emeghekwa ya naanị n'ime processor.
+- **Nkwenye dịpụrụ adịpụ.** Enclave nwere ike igosi ndị nọ n'ebe dị anya na ọ bụ ngwaike nchebe n'ezie, na ngwa a tụrụ anya ya na-arụ ọrụ, nakwa na emetụbeghị ya aka. Nkwenye a na-adabere na igodo nzuzo ngwaike ahụ ji, nke a na-apụghị ịgụ site n'èzí.
+- **Ichekwa data n'enweghị nsogbu.** Ebe enclave enweghị ebe nchekwa na-adịgide adịgide, ọ na-eji igodo e si na CPU nweta ezobe data tupu o chekwaa ya n'èzí. Ọ bụ naanị otu sistemụ ahụ nwere ike imeghe ya.
 
----
+## Ihe atụ na blockchain
 
-## Secret Network: Nzuzo Nke TEE Na-akwado
+**Secret Network** bụ chain Cosmos SDK nke ndị na-akwado ya na-arụ Intel SGX enclaves. A na-ahazi Azụmahia n'ime enclaves, a na-emeghekwa data naanị n'ebe ahụ, ya mere nkwekọrịta nwere ike iji data ntinye, data mmepụta na ọnọdụ ndị e zoro ezo rụọ ọrụ. A na-edobe mkpụrụ izo-ezo consensus n'ime TEE nke onye nkwado ọ bụla, nkwekọrịta na-ejikwa igodo izo-ezo pụrụ iche.
 
-**Secret Network** na-eji teknụzụ TEE (karịchaa Intel SGX) arụ mgbakọ n’elu ntinye, mmepụta, na ọnọdụ e zoro ezo.
+**Oasis Network** na-enye smart contract nzuzo site na Sapphire ParaTime. Data e zoro ezo na-abanye na TEE ya na nkwekọrịta ahụ, a na-emeghe ma hazie ya n'ebe ahụ, ma ezobeghachi ya tupu ọ pụọ.
 
-Node validator ọ bụla na-agba mgbawa Intel SGX. A na-ejikọta oyi akwa consensus na mgbakọ:
+## TEEs na igodo ndị na-akwado netwọkụ
 
-- A na-ahazi Azụmahia [transaction] n’ime enclaves echekwara.  
-- A na-akọwapụta data naanị **n’ime TEE**.
+Ndị na-akwado proof-of-stake ga-edobe igodo mbinye aka ha na nzuzo, nọrọ n'ịntanetị, ma zere ịbanye ozi na-emegiderịta onwe ha, nke nwere ike ibute ibelata ego ha. TEE nwere ike ijide ma jiri igodo ndị ahụ n'emeghị ka ha pụta n'ụdị ederede a pụrụ ịgụ, nke a bụ otu ihe mere TEEs ji apụta na nhazi proof-of-stake.
 
-Nke a dị iche na Zcash, nke na-eji **zero-knowledge proof** maka Nzuzo. Na Zcash, a na-ebipụta Azụmahia nke e chebere echebe [shielded] ma na-akwado ha n’ihu ọha na-enweghị ikpughere netwọkụ data ọzọ. Zcash Shielded Assets na-agbasokwa otu ụkpụrụ ahụ.
+## Ihe mgbochi na ihe ize ndụ
 
-![Secret Network TEE diagram](/content-images/FqulPjNX0AEfjRp-c7085732a2.webp)
+Nzuzo dabere na TEE na-adaberekwa n'ịtụkwasị onye na-ere chip na ngwaike obi. A nwalela ntụkwasị obi a:
 
-Maka nkọwa zuru ezu banyere otú e si etinye TEEs n’ọrụ na Secret Network, gụọ edemede a magburu onwe ya nke @l_woetzel:  
-https://carter-woetzel.medium.com/secret-network-tees-lets-talk-fud-vulnerability-33ca94b6df38
+- **Mwakpo site n'akụkụ na mwakpo anụ ahụ.** Ndị nchọpụta ewepụtala ihe nzuzo n'ime TEEs ugboro ugboro. N'ọnwa Ọktoba 2025, mwakpo *TEE.Fail* gosiri na, site n'itinye ngwaọrụ ahaziri iche n'etiti processor na ebe nchekwa DDR5, onye mwakpo nwere ohere anụ ahụ nwere ike wepụ igodo na Intel SGX na TDX, nakwa na AMD SEV-SNP. Igodo nkwenye e wepụtara nwere ike ime ka onye mwakpo mee ka ngwaike nchebe adịgboroja dị ka nke bụ eziokwu. Lee [Akụkọ The Hacker News](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html).
+- **Ọnọdụ ndị na-ere ngwaike.** Intel na AMD ekwuola na mwakpo anụ ahụ abụghị ihe ngwaahịa ndị a na-echebe megide ya. Ndị nchọpụta kwuru na ha ahụghị ihe akaebe na e ji mwakpo ahụ mee ihe n'ezie.
+- **Ihe nke a pụtara.** TEE kacha sie ike megide ndị mwakpo dịpụrụ adịpụ. Onye na-arụ node nke nwere ohere anụ ahụ na igwe ahụ bụ ụdị ihe iyi egwu dị iche.
 
----
+## Ntụnyere na Zcash
 
-## Otu Secret Network Si Echekwa Igodo na Ọnọdụ
+| | Nzuzo dabere na TEE | Zcash pool ndị e chebere echebe |
+|---|---|---|
+| Ebe Nzuzo si abịa | Ikewapụ ngwaike | proof zero-knowledge |
+| Ihe ị ga-atụkwasị obi | Onye na-ere chip, nkwenye na nchekwa anụ ahụ nke nodes | Usoro nzuzo na mmejuputa protocol |
+| Data ndị na-akwado netwọkụ pụrụ ịhụ | A na-emeghe ya n'ime enclaves | Ha enweghị ike ịnweta ya: ndị na-akwado netwọkụ na-enyocha proofs naanị |
+| Ọ bụrụ na ngwaike agbajie | Enwere ike ikpughe data | Ọ naghị emetụta |
 
-- A na-echekwa **mkpụrụ Nzobe ederede [encryption] consensus** nke netwọkụ n’ime TEE nke validator ọ bụla.  
-- Contracts na-eji igodo Nzobe ederede pụrụ iche nke enweghị ike ịgha.  
-- Secret contracts na-agba n’elu modul mgbakọ SDK nke Cosmos mana ha na-akwado ntinye/mmepụta na ọnọdụ e zoro ezo.
+Na Zcash, a na-agbasa Azụmahia ndị e chebere echebe ma nyochaa ha n'ihu ọha, proof anaghị ekpughe ihe ọ bụla karịa na Azụmahia ahụ ziri ezi. Zcash Shielded Assets na-agbaso otu usoro ahụ.
 
----
+## Zcash na proof of stake
 
-## Nkwenye Ime Obodo
+Zcash nchọpụta banyere proof of stake ewepụtala [Crosslink](/zcash-tech/crosslink-protocol), protocol ngwakọ a tụrụ aro nke na-agbakwunye oyi akwa nkwenye ikpeazụ proof-of-stake na chain proof-of-work nke Zcash. Lee ibe ahụ maka nhazi ya na ọnọdụ ọ dị ugbu a.
 
-**Nkwenye Ime Obodo (Remote Attestation)** bụ usoro igosi na enclave na-agba n’ezigbo gburugburu ngwaike echekwara.
+## Ihe ọzọ a ga-agụ
 
-Ọ na-enye akụkụ dị anya ohere ịchọpụta:
-- Na ngwa ziri ezi na-agba  
-- Na emetụbeghị ngwa ahụ n’ụzọ na-adịghị mma  
-- Na ọ na-arụ ọrụ n’enweghị nsogbu n’ime enclave Intel SGX
-
-![Remote Attestation explanation](/content-images/FqumRjoWwAAeT-M-6eff73af4d.webp)
-
-Enclaves nwekwara igodo nzuzo maka ịbịanye aka na nkwenye nke enweghị ike ịnweta site n’èzí.
-
-![Enclave key protection](/content-images/Fqumv83XoAQq-MO-47c3ab77e0.webp)
-
----
-
-## Ikpuchi Data
-
-Ebe enclaves enweghị ọnọdụ echekwara, mgbe ụfọdụ a ga-echekwa data n’èzí, n’ebe nchekwa a na-apụghị ịtụkwasị obi.  
-
-**Ikpuchi Data (Data Sealing)** na-eji igodo sitere na CPU zochie data n’ime enclave. Enwere ike ikpughe block e zoro ezo naanị n’otu **usoro ahụ**.
-
-![Data Sealing diagram](/content-images/FqunBwyWYAA-TR3-933c2b0e6f.webp)
-
----
-
-## Oasis Network
-
-**Oasis Network** na-ejikwa TEEs site na ParaTime nzuzo ya (dịka Sapphire na Cipher).
-
-Data e zoro ezo na-abanye na TEE tinyere smart contract. A na-akọwapụta ya, ahazie ya, ma zookwa ya ọzọ tupu ọ hapụ enclave.
-
-![Oasis Network TEE flow](/content-images/FqunJRDXwAMt4Ob-0e7969c7a8.webp)
-
----
-
-## TEEs na Netwọkụ Proof-of-Stake
-
-Ọtụtụ blockchain Proof-of-Stake (gụnyere Secret na Oasis) na-eji **Tendermint** dịka usoro consensus ha.
-
-Maka validators PoS:
-- A ghaghị ijikwa igodo n’enweghị nsogbu, ghara ikpughe ha n’edemede nkịtị.  
-- Validators ga-anọrịrị n’ịntanetị (ntaramahụhụ maka ịnọghị n’ọrụ na-adị).  
-- Ịbịanye aka n’ozi ndị na-emegiderịta onwe ha nwere ike ibute mwepụ ego.
-
-**TEEs** dị mma maka imepụta na iji igodo validator n’enweghị nsogbu.
-
-![Tendermint & PoS security](/content-images/Fqun0HEX0AAooxW-7f6163ae1e.webp)
-
----
-
-## Zcash na Nnyocha Proof-of-Stake
-
-Zcash na-eme nnyocha nke ọma gbasara ịkwaga na Proof-of-Stake.
-
-- Gụọ nyocha ahụ: https://electriccoin.co/blog/zcash-proof-of-stake-research/  
-- Lelee ngalaba a sitere na Community Call nke Zcash Foundation nke na-akọwa atụmatụ PoS dị iche iche na mmetụta ha na Nzuzo:
-  
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/22a-ROcb3AQ"
-    title="PoS designs"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
----
-
-**Eriri Ozi Mbụ nke ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1633579659282587651
-
----
-
-*A chịkọtara ibe a site n’eriri ozi mbụ nke Zero to Zero Knowledge maka wiki ZecHub.*
+- [Crosslink Protocol](/zcash-tech/crosslink-protocol)
+- [The Hacker News: Mwakpo akụkụ TEE.Fail](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): usoro dum

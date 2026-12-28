@@ -3,30 +3,39 @@
 </a>
 
 
-# Àwọn ẹ̀rọ aṣàwákiri wẹ́ẹ̀bù
 
-1. **Brave:** Ọ̀kan lára àwọn aṣàwákiri tó gbajúmọ̀ jùlọ àti tó ní ààbò jùlọ lórí ọjà lónìí. Ó ń dí àwọn ìpolówó àti àwọn olùtọpa ìpamọ́ tí ó lè fa ìpamọ́. Ó ń dí ìpamọ́ data ẹni-kẹta. 
+# Àwọn Aṣàwákiri Wẹ́ẹ̀bù
 
-2. **Mulvad:** Ẹ̀rọ lilọ kiri ayelujara kan tí ó da lórí ìpamọ́ ni a ṣe ní ìfọwọ́sowọ́pọ̀ láàárín Mullvad VPN àti Tor Project. A ṣe é láti dín ìtọ́pinpin àti ìtẹ̀lé ìka kù
+Aṣàwákiri rẹ rí gbogbo ohun tí o ń ṣe lórí ayélujára, ó sì tún jẹ́ ibi tó rọrùn jù lọ fún àwọn ojúlé láti tọpinpin rẹ. Ojú-ewé yìí ṣe àfiwé àwọn aṣàwákiri mẹ́ta tó dojú kọ Àṣírí (privacy), ó ṣe àkójọ àwọn ohun tó yẹ kí o ṣàyẹ̀wò nígbà tí o bá ń yan ọ̀kan, ó sì ṣàlàyé ibi tí Zcash wà nínú rẹ̀.
 
-3. **Tor:** Ẹ̀rọ aṣàwákiri yìí ń dí àwọn afikún bíi Flash, RealPlayer, QuickTime, àti àwọn mìíràn: a lè lò wọ́n láti fi àdírẹ́sì IP rẹ hàn. A kò gbà ọ́ nímọ̀ràn láti fi àwọn afikún tàbí afikún sínú ẹ̀rọ aṣàwákiri Tor
+## Àfiwé àwọn àṣàyàn mẹ́ta
 
+| Aṣàwákiri | Ó dára jù fún | Ohun tó ń ṣe |
+| --- | --- | --- |
+| [Brave](https://brave.com/) | Lílo ojoojúmọ́ | Ó dí àwọn ìpolówó àti àwọn olùtọpinpin tó ń rú Àṣírí, àti ìpamọ́ dátà ẹnikẹta. Ó ní Àpò Owó (wallet) kírípítò tí a ti ṣe sínú rẹ̀, pẹ̀lú àtìlẹ́yìn fún Zcash. |
+| [Mullvad Browser](https://mullvad.net/en/browser) | Dídín ìtọpinpin àti ìdámọ̀ nípasẹ̀ àpẹẹrẹ ẹ̀rọ kù | Mullvad VPN àti Tor Project ló ṣe é papọ̀. Ó lo àpẹẹrẹ ìdènà ìdámọ̀ nípasẹ̀ àpẹẹrẹ ẹ̀rọ ti Tor Browser, ṣùgbọ́n kò lo nẹ́tíwọ́ọ̀kì Tor, nítorí náà a ṣe é láti lò pọ̀ mọ́ VPN. |
+| [Tor Browser](https://www.torproject.org/download/) | Àìdánimọ̀ | Ó máa ń fi ìrìnàjò dátà rẹ ránṣẹ́ gba nẹ́tíwọ́ọ̀kì Tor, èyí tó ń fi Àdírẹ́sì Kírípítò IP rẹ (address) pamọ́ fún àwọn ojúlé tí o bá ṣèbẹ̀wò sí. |
 
-## Kí ni àwọn ohun tí ó yẹ kí a kíyèsí nígbà tí a bá ń yan ẹ̀rọ amóhùnmáwòrán wẹ́ẹ̀bù?
+Lórí Tor Browser, má ṣe fi àwọn àfikún tàbí àwọn plug-in míì kún un. Wọ́n lè yí bí aṣàwákiri rẹ ṣe ń hàn sí ojúlé kan padà, èyí tó mú kó rọrùn láti dá ọ mọ̀ lọ́tọ̀, àwọn kan sì lè ṣí Àdírẹ́sì Kírípítò IP gidi rẹ payá. Fún àlàyé sí i nípa Tor, wo [Tor àti I2P](/privacy-tools/tor-and-i2p). Lórí fóònù, aṣàwákiri náà máa ń wà nínú ètò ìṣiṣẹ́ rẹ; wo [GrapheneOS](/privacy-tools/grapheneos).
 
-Nígbà tí o bá ń yan ẹ̀rọ amóhùnmáwòrán ayélujára, àwọn nǹkan díẹ̀ ló yẹ kí o fi sọ́kàn: Àwọn ìṣòro ààbò àti ìlòkulò ni a sábà máa ń rí nígbà gbogbo. Àwọn ẹ̀rọ amóhùnmáwòrán kan wà tí a lè tọ́pasẹ̀ wọn ní ọ̀nà kan, ṣùgbọ́n àwọn ẹ̀rọ amóhùnmáwòrán kan wà tí ó ń jẹ́ kí àwọn olùlò máa wo kiri láìsí orúkọ wọn - [Ẹ̀rọ lilọ kiri ayelujara Tor](https://download.torproject.org/) fun apere. 
+## Ohun tó yẹ kí o wá nínú aṣàwákiri
 
-**Ìtẹ̀wé ìka**: Tí o bá fẹ́ pa àwọn nǹkan mọ́ ní ìkọ̀kọ̀ bíi, àwọn sọ́fítíwè tí a fi sínú ẹ̀rọ rẹ, ìṣètò ohun èlò, àti bẹ́ẹ̀ bẹ́ẹ̀ lọ, ronú láti wá ẹ̀rọ aṣàwárí wẹ́ẹ̀bù tí ó ń ṣe àtìlẹ́yìn fún ìdènà ìka ìka. 
+- **Ìtakò sí ìdámọ̀ nípasẹ̀ àpẹẹrẹ ẹ̀rọ.** Àwọn ojúlé lè dá ọ mọ̀ láti inú sọ́fitiwia, ẹ̀rọ àti àwọn ètò rẹ. Yan aṣàwákiri tó ń mú kí àwọn olùlò jọra, tàbí tó ń dín ohun tí àwọn ojúlé lè kà kù.
+- **HTTPS níbi gbogbo.** HTTPS ń fi ìsopọ̀ náà pamọ́, nítorí náà àwọn ènìyàn tó wà lórí nẹ́tíwọ́ọ̀kì kò lè ka àkóónú náà tàbí rí àwọn ojú-ewé tàbí àwọn kúkì tí o lò. Yan aṣàwákiri tó lè fipá mú lílo HTTPS, tó sì lè kìlọ̀ fún ọ nígbà tí ojúlé kan kò bá ṣe àtìlẹ́yìn fún un.
+- **Dídí àwọn olùtọpinpin àti kúkì.** Ọ̀pọ̀ ojú-ewé ló ní àwọn olùtọpinpin ẹnikẹta tí a fi pamọ́, tí wọ́n ń ka àti kọ kúkì láti tọpinpin rẹ káàkiri àwọn ojúlé. Yan aṣàwákiri tó ń dí wọn.
+- **Ààbò kúrò lọ́wọ́ ìtọpinpin káàkiri ojúlé.** Nígbà tí o bá tẹ ìjápọ̀ kan, àwọn ẹ̀yà ara aṣàwákiri lè sọ fún ojúlé kejì ibi tí o ti wá. Yan aṣàwákiri tó ń dí àwọn ojúlé lọ́wọ́ pípín dátà ìtọpinpin lọ́nà yìí.
+- **Ṣọ́ra pẹ̀lú àwọn àfikún.** Àwọn àfikún lè dá àlàfo ààbò sílẹ̀. Fi wọ́n sórí ẹ̀rọ láti orísun tí o gbẹ́kẹ̀lé nìkan, kí o sì mú kí àkójọ wọn kúrú.
+- **Àwọn àtúnṣe.** A máa ń ṣàwárí àwọn àìlera ààbò inú aṣàwákiri déédéé, nítorí náà máa ṣe àtúnṣe aṣàwákiri rẹ sí ẹ̀dà tuntun.
 
-**Ìdánwò HTTPS**: Ààbò mìíràn tí a gbọ́dọ̀ kíyèsí nígbà tí a bá ń yan ẹ̀rọ aṣàwárí wẹ́ẹ̀bù ni ìlànà ìdánwò HTTPS tí ó ń ran lọ́wọ́ láti fi ìpamọ́ ìsopọ̀ wẹ́ẹ̀bù àti láti fi àwọn kúkì, URL àti àwọn irú ìwádìí míràn tí ó ṣe pàtàkì pamọ́. Pẹ̀lú HTTPS, ìsopọ̀ ni a ń fi ìpamọ́ pamọ́ àti pé kò sí ẹni kẹta lórí nẹ́tíwọ́ọ̀kì tí ó lè ka àkóónú tí a ń gbé láàrín ẹ̀rọ aṣàwárí àti ẹ̀rọ aṣàwárí rẹ. 
+## Brave àti Zcash
 
-**Ààbò Ìtọ́pasẹ̀ Kúkì**: Jù bẹ́ẹ̀ lọ, apá púpọ̀ nínú àwọn ojú ìwé wẹ́ẹ̀bù ní gbogbo àgbáyé ní àwọn olùtọ́pasẹ̀ ẹni-kẹta tí a fi pamọ́; àwọn olùtọ́pasẹ̀ wọ̀nyí ń ka àti kọ àwọn kúkì nínú ẹ̀rọ aṣàwákiri rẹ. Àwọn kúkì wọ̀nyí lè fa àwọn ohun búburú nítorí wọ́n lè ṣeé lò láti tọ́pasẹ̀ ìtọ́pasẹ̀ ìtọ́pasẹ̀ rẹ káàkiri àwọn ojú ìwé wẹ́ẹ̀bù; láti dènà ìtọ́pasẹ̀ yìí, yan ẹ̀rọ aṣàwákiri wẹ́ẹ̀bù kan tí ó ń dí àwọn kúkì ìtọ́pasẹ̀ ...
+Brave Wallet ni Àpò Owó tí a ṣe sínú aṣàwákiri Brave, ó sì ń ṣe àtìlẹ́yìn fún Zcash Tí a dáàbò bò (shielded). Gẹ́gẹ́ bí Brave ṣe kéde nínú [ìkéde](https://brave.com/blog/shielded-zcash/) rẹ̀, àwọn Ìṣípò Owó (transaction) Tí a dáàbò bò dé sí ẹ̀dà kọ̀ǹpútà orí tábìlì ní Oṣù Kẹrin ọdún 2025 pẹ̀lú ẹ̀dà 1.77, wọ́n sì kéde pé Android àti iOS yóò dé lẹ́yìn náà. Brave Wallet tún ń ṣe àtìlẹ́yìn fún àwọn swap cross-chain tó ní Zcash nínú, nípasẹ̀ NEAR Intents.
 
-**Ìdánwò Ìlọsíwájú**: Bí o ṣe ń lọ láti ojú ìwé wẹ́ẹ̀bù kan sí òmíràn, o máa rí ọ̀pọ̀lọpọ̀ ìjápọ̀ (àwọn kan jẹ́ ìjápọ̀ inú nígbà tí àwọn mìíràn ń so mọ́ ojú ìwé wẹ́ẹ̀bù mìíràn). Bí o ṣe ń tẹ àwọn ìjápọ̀ wọ̀nyí, àwọn API aṣàwákiri kan ń jẹ́ kí ojú ìwé àkọ́kọ́ bá ojú ìwé kejì sọ̀rọ̀. Láti yanjú èyí, yan aṣàwákiri wẹ́ẹ̀bù kan tí ó ń dènà àwọn ojú ìwé wẹ́ẹ̀bù láti pín ìtọ́pinpin ìtọ́pinpin nígbà tí o bá tẹ ìjápọ̀ kan. Nígbà tí o bá ń yan aṣàwákiri yẹn tí o rò pé ó lè bá àìní rẹ mu, rí i dájú pé ó pèsè àwọn ẹ̀yà ìpamọ́ tó lágbára àti àwọn ẹ̀yà pàtàkì bíi àwọn ìdènà ìpolówó tí a ṣe sínú àti àwọn nǹkan mìíràn tí kò bá a mu. Ní àfikún, ọ̀pọ̀lọpọ̀ nínú àwọn aṣàwákiri wẹ́ẹ̀bù wọ̀nyí ń ṣe àtìlẹ́yìn fún àwọn afikún àti àwọn afikún àti nígbà míìrán àwọn afikún wọ̀nyí lè fa ewu ààbò, rí i dájú pé o máa ń fi àwọn afikún wọ̀nyí sori ẹrọ láti inú ètò ìṣiṣẹ́ tàbí àwọn orísun tí a gbẹ́kẹ̀lé.
- 
-## Ìṣọ̀kan Àpò Ìpamọ́ Aláwòrán Brave Zcash
+Àwọn olùlò ròyìn àwọn ààlà kan lórí Zcash Community Forum ní Oṣù Kẹjọ ọdún 2025, ó sì ṣeé ṣe kí wọ́n ti yí padà láti ìgbà náà: pípadà mú Àpò Owó kan padà láti inú Ọ̀rọ̀ Ìmúpadàbọ̀ (seed phrase) rẹ mú owó Gbangba nìkan padà; Àkántì Tí a dáàbò bò kan ṣoṣo ni a gba láyè; kò sì ṣeé ṣe láti fi owó ránṣẹ́ láti inú Àkántì Tí a dáàbò bò sí Àdírẹ́sì Kírípítò Gbangba ([ìfìwéránṣẹ́ àgbègbè](https://forum.zcashcommunity.com/t/current-limitations-of-zcash-support-in-brave-wallet/51908)). Ka ìtọ́sọ́nà [Brave Wallet](/guides/brave-wallet-guide), kí o sì ṣàyẹ̀wò ipò rẹ̀ lọ́wọ́lọ́wọ́ kí o tó fi owó sínú rẹ̀.
 
-Brave browser ń ṣí ọ̀nà fún ètò ìṣẹ̀dá ayélujára web3. Báwo? Àwọn agbègbè tó lé ní mílíọ̀nù méjì tí kò ṣeé dúró ni a lè lò báyìí láti fi àwọn ojú òpó wẹ́ẹ̀bù tí kò ní ìṣọ̀kan hàn. Pẹ̀lú àwọn ẹ̀yà ààbò tó lágbára ti Brave Browsers, àwọn ènìyàn lè ṣe àwárí ìkànnì ayélujára láìsí ìtọ́pasẹ̀ wọn. Brave àti Zcash ń dara pọ̀ mọ́ ara wọn láti mú àwọn irinṣẹ́ ìpamọ́ tuntun wá sí ètò ìṣẹ̀dá ayélujára Web3. Fún àǹfààní tó ga jù, Brave yóò ṣepọ pẹ̀lú ìlànà Zcash kíákíá nípasẹ̀ àpò owó crypto tí Brave's ṣe láti yí àwọn ìṣòwò crypto padà - Ìṣọ̀kan yìí yóò jẹ́ kí àwọn olùlò lè tọ́jú, fi ránṣẹ́, àti gba ZEC láìléwu pẹ̀lú àwọn owó crypto mìíràn pẹ̀lú. Ìṣọ̀kan láàárín ẹ̀rọ aṣàwárí ayélujára Brave àti Zcash yóò yí eré náà padà nítorí pé àwọn olùlò yóò ní ìṣàkóso tó ga jù lórí iṣẹ́ Web3 wọn. 
+## Àwọn ojú-ewé tó jọ mọ́ ọn
 
-Òtítọ́ mìíràn tó yani lẹ́nu nípa ẹ̀rọ amóhùnmáwòrán Brave àti ìṣọ̀kan Zcash ni ẹ̀yà ìfiránṣẹ́ ìkọ̀kọ̀ àti ti àìsí ìṣọ̀kan; Brave, ECC, àti ẹgbẹ́ Filecoin Foundation ń ṣí ọ̀nà sílẹ̀ fún ẹ̀yà ìpamọ́ nínú ẹ̀rọ amóhùnmáwòrán Brave - ìfọwọ́sowọ́pọ̀ yìí ní èrò láti pèsè àwọn ìránṣẹ́ ìkọ̀kọ̀ àti ìgbéjáde ìròyìn nípasẹ̀ ìlànà Zcash. Níbí, Ẹ̀rọ Amóhùnmáwòrán Interplanetary (IPFS) yóò kó ipa pàtàkì nínú fífúnni ní agbára ìpamọ́ ààbò fún àkóónú ìkọ̀kọ̀.
-
+- [Tor àti I2P](/privacy-tools/tor-and-i2p)
+- [VPN àti dVPN](/privacy-tools/vpn-and-dvpn)
+- [GrapheneOS](/privacy-tools/grapheneos)
+- [Àwọn Aṣojú Ìfiránṣẹ́ Ààbò](/privacy-tools/secure-messengers)

@@ -1,99 +1,64 @@
 # Zero to Zero Knowledge: Fungsi Hash
 
-**Pendahuluan Seri**  
-Selamat datang di seri baru: **Zero to Zero Knowledge**!
+**Seri:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Dalam seri ini, kita akan mempelajari dasar-dasar dari berbagai teknologi yang digunakan dalam protokol penjaga privasi kami.
+Seri ini membahas komponen dasar di balik protokol yang menjaga privasi. Bagian 1 membahas fungsi hash, alat dasar kriptografi yang digunakan blockchain untuk menghubungkan blok, membuat komitmen terhadap data, dan menghasilkan kunci. Halaman-halaman berikutnya dalam seri ini mengandalkan sifat-sifat yang dijelaskan di sini.
 
----
+## Fungsi hash
 
-## Bagian 1: Fungsi Hash
+Fungsi hash menerima masukan dengan panjang berapa pun dan menghasilkan keluaran dengan panjang tetap.
 
-Hari ini kita mulai dengan **Fungsi Hash** - sebuah komponen kunci kriptografi yang digunakan dalam blockchain. Nantinya dalam seri ini, kita akan membahas beberapa topik yang bergantung pada properti tersebut.
+| Istilah | Makna |
+|---|---|
+| Pesan | Masukan yang akan di-hash |
+| Fungsi hash | Algoritma yang memproses masukan |
+| Nilai hash (digest) | Keluaran dengan panjang tetap |
 
-### Apa itu Fungsi Hash?
+Ubah satu karakter pada masukan, maka keluarannya akan berubah sepenuhnya. Anda dapat mencobanya dengan [alat hash online](https://cryptii.com/pipes/hash-function): masukkan teks apa saja dan bandingkan keluaran dari berbagai algoritma.
 
-Fungsi Hash menerima input dengan panjang apa pun dan menghasilkan output dengan panjang tetap.
+## Sifat fungsi hash kriptografis
 
-- **Pesan yang akan di-hash** = Input  
-- **Algoritma yang digunakan** = Fungsi Hash  
-- **Hasil keluaran** = Nilai Hash
+| Sifat | Makna |
+|---|---|
+| Deterministik | Masukan yang sama selalu menghasilkan keluaran yang sama |
+| Tahan terhadap pencarian pra-citra (satu arah) | Dengan mengetahui nilai hash, menemukan masukan yang menghasilkannya mustahil dilakukan secara praktis |
+| Tahan terhadap pencarian pra-citra kedua | Dengan mengetahui satu masukan, menemukan masukan berbeda dengan hash yang sama mustahil dilakukan secara praktis |
+| Tahan terhadap kolisi | Menemukan dua masukan berbeda dengan hash yang sama mustahil dilakukan secara praktis |
 
+Fungsi hash yang sebenarnya dinilai berdasarkan sifat-sifat ini. Jika dalam praktiknya suatu fungsi kehilangan salah satu sifat tersebut, fungsi itu tidak boleh digunakan untuk keamanan.
 
-![Hash Function diagram](/content-images/Fn_NkFHXgAEtgse-474c24c373.webp)
+## Fungsi hash umum
 
-### Coba sendiri!
+| Fungsi | Catatan |
+|---|---|
+| SHA-256 (keluarga SHA-2) | Digunakan oleh Bitcoin; diterapkan secara luas |
+| SHA-3 (Keccak) | Standar NIST terbaru, dengan desain berbeda dari SHA-2 |
+| BLAKE2b | Cepat dan aman. Zcash menggunakannya, misalnya dalam derivasi kunci [ZIP 32](https://zips.z.cash/zip-0032) dan pengenal transaksi [ZIP 244](https://zips.z.cash/zip-0244). Lihat [blake2.net](https://www.blake2.net) |
+| MD5 | **Rusak.** Kolisi praktis dapat ditemukan, sehingga MD5 tidak boleh digunakan untuk keamanan. MD5 hanya digunakan sebagai checksum cepat yang tidak ditujukan untuk keamanan |
 
-Mari kita dapatkan pemahaman praktis menggunakan alat ini!  
-Masukkan teks sembarang apa pun untuk menghasilkan output dengan panjang tetap. Perhatikan bagaimana output bervariasi tergantung pada algoritma hashing yang berbeda.
+## Penggunaan fungsi hash
 
-**Coba sekarang:** https://cryptii.com/pipes/hash-function
+### Pemeriksaan integritas
 
----
+Checksum memungkinkan Anda memastikan bahwa suatu file tidak diubah atau rusak. Saat mengunduh perangkat lunak dompet, membandingkan hash yang dipublikasikan dengan hash file Anda menunjukkan apakah keduanya cocok.
 
-### Properti Fungsi Hash Kriptografi
+### Pohon Merkle
 
-Fungsi Hash Kriptografi harus memiliki **3 properti** ini:
+Pohon Merkle (hash) memberi label pada setiap daun dengan hash sebuah blok data, dan pada setiap cabang dengan hash anak-anaknya. Akar pohon menjadi komitmen singkat terhadap seluruh data: keanggotaan daun mana pun dapat dibuktikan dengan jalur hash yang pendek. Pohon Merkle memungkinkan peer di jaringan memeriksa bahwa data yang mereka terima tidak berubah.
 
-1. **Satu arah** - Harus tidak mungkin untuk membalikkan fungsi hash  
-2. **Resisten terhadap kolisi** - Dua input yang berbeda tidak boleh menghasilkan hash ke output yang sama  
-3. **Deterministik** - Untuk input apa pun, fungsi hash harus selalu memberikan hasil yang sama
+### Pohon komitmen note Zcash
 
----
+Pool terlindungi menyimpan komitmen note-nya dalam pohon Merkle. Pengguna yang membelanjakan note membuktikan, dengan proof zero-knowledge, bahwa note mereka adalah daun di pohon tersebut tanpa mengungkap daun yang mana. Pohon ini dibangun menggunakan hash yang dirancang agar murah diperiksa di dalam proof: hash Pedersen di Sapling dan Sinsemilla di Orchard. Privasi berasal dari komitmen dan proof; pohon digunakan sebagai acuan pemeriksaan proof.
 
-### Fungsi Hash Umum
+### Hash blok
 
-Ada beberapa kelas Fungsi Hash. Beberapa contohnya:
+Dalam chain bergaya Bitcoin, setiap header blok memuat hash blok sebelumnya, akar Merkle transaksi blok tersebut, stempel waktu, target kesulitan, dan nonce. Header di-hash menggunakan SHA-256 ganda. Mengubah blok sebelumnya akan mengubah setiap hash setelahnya, sehingga dalam praktiknya chain menjadi tidak dapat diubah.
 
-- Secure Hashing Algorithm (**SHA-3**)  
-- Message Digest Algorithm 5 (**MD5**)  
-- **BLAKE2b** - Digunakan dalam derivasi kunci Zcash
+### Proof of work: Equihash
 
-**Pengenalan BLAKE2**: https://www.blake2.net
+Penambangan Zcash menggunakan Equihash, algoritma proof-of-work yang membutuhkan banyak memori dan dibangun berdasarkan masalah ulang tahun tergeneralisasi. Lihat [Equihash](/zcash-tech/equihash) untuk mengetahui cara kerja teka-teki tersebut dan cara Zcash menggunakannya. Lihat [Equihash: Proof-of-Work Asimetris Berdasarkan Masalah Ulang Tahun Tergeneralisasi](https://eprint.iacr.org/2015/946).
 
----
+## Bacaan lebih lanjut
 
-### Penggunaan Fungsi Hash di Dunia Nyata
-
-#### 1. Integrity Hashing (Pemeriksaan Integritas Data)
-Pemeriksaan integritas data adalah salah satu contoh dari "Integrity Hashing". Hal ini digunakan untuk menghasilkan checksum pada file data dan memberikan jaminan kebenaran kepada pengguna.
-
-![Integrity Hashing example](/content-images/Fn_Or0MWIAI6sgx-9aab89b808.webp)
-
-#### 2. Merkle Trees (Hash Trees)
-Sebuah **hash tree** atau **Merkle tree** terdiri dari cabang-cabang dan node daun yang diberi label dengan hash kriptografis dari sebuah blok data.
-
-![Merkle Tree diagram](/content-images/Fn_O7ndWIAY5PA-8e30e442ed.webp)
-
-Merkle tree adalah sebuah contoh dari **skema komitmen kriptografi**. Root dari tree tersebut dianggap sebagai sebuah komitmen, dan node daun yang terbukti merupakan bagian dari komitmen asli.
-
-Mereka memverifikasi data yang disimpan atau ditransfer pada jaringan P2P, memastikan data yang diterima dari peer tidak berubah.
-
-#### 3. Note Commitment Tree dalam Zcash
-Dalam pool terlindungi Zcash **Sapling** & **Orchard**, **Note Commitment Tree** digunakan untuk memverifikasi bahwa transaksi valid terhadap konsensus sambil menyembunyikan pengirim, penerima & jumlah yang digunakan secara sempurna.
-
-#### 4. Signature Hash (blok gaya Bitcoin)
-**SHA256** adalah contoh dari "Signature hash" yang digunakan untuk menegakkan imutabilitas setiap blok dalam rantai Bitcoin. Penambang menggunakan hash dari blok sebelumnya + Sebuah hash dari semua transaksi dalam blok saat ini (hashMerkleRoot) + Timestamp + nilai acak / kesulitan jaringan untuk blok baru.
-
-![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
-
-#### 5. Equihash (Penambangan Zcash)
-**Equihash** adalah algoritma hashing yang digunakan dalam penambangan Zcash. Algoritma ini juga digunakan oleh jaringan seperti Komodo & Horizen.
-
-**Equihash: Asymmetric Proof-of-Work Berdasarkan Generalized Birthday Problem** (Biryukov dan Khovratovich): https://eprint.iacr.org/2015/946
-
----
-
-### Bacaan Lebih Lanjut
-
-Untuk membangun pemahaman yang lebih mendalam tentang berbagai jenis fungsi hash dan kegunaan terkaitnya, ini adalah sumber daya yang sangat baik:  
-https://en.wikipedia.org/wiki/Hash_function
-
----
-
-**Utas oleh ZecHub (@ZecHub)**  
-Utas X asli: https://x.com/ZecHub/status/1621240109663227906
-
----
-
-*Halaman ini disusun dari utas asli Zero to Zero Knowledge untuk wiki ZecHub.*
+- [Fungsi hash (Wikipedia)](https://en.wikipedia.org/wiki/Hash_function)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): seri lengkap

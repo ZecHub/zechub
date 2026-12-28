@@ -1,161 +1,188 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/NU7.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Page Ŋutɔŋutɔ"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # NU7
 
-> NU7 ŋdi e le Mainnet le Zcash gaƒuƒoƒo 3,543,405 le November 6, 2026 (02:34 UTC; le November 5 ŋdi le US ƒe ɣeyiɣiwo me), eye wòli tegbee tso esia megbe.
+NU7 ɖo eŋu le Zcash Mainnet dzi le gaƒuƒoƒe 3,543,405 dzi le November 6, 2026 (02:34 UTC; November 5 ƒe fiẽ le US ƒe ɣeyiɣi nutomewo me), eye wòle dɔ wɔm tso esia dzi.
 
-Nukunu si nànya: nu siwo NU7 trɔ (gaƒuƒowo bɔbɔ wu, ɣaɣla dɔwɔwɔ ƒe sewo, adzɔ ƒe trɔtrɔ, version 4 gaɖoɖowo ƒe nuwuwu), nu siwo wòtrɔ me, kple nu siwo ɣaɣla dzesi ŋɔŋlɔ ƒe dɔwɔla, gakotokuwo, gatrɔƒewo kple nukulawo wɔ.
+> **Ŋkɔmɔ ŋuɖoɖo.** Akɔta sia le ŋu kpɔa nu siwo NU7 wɔna esi wò dze egɔme le November 6, 2026. Mɔ̃ ƒe sewo trɔtrɔ siwo va emegbe ate ŋu atrɔ se siawo. Ne èdi nu si le fifia la, kpɔ [Mɔ̃ ƒe sewo trɔtrɔ](/start-here/network-upgrades).
 
-NU7 nye Zcash [mɔ̃ ƒe sewo trɔtrɔ](../start-here/network-upgrades), si [ZIP 259](https://zips.z.cash/zip-0259) de edzi. Etrɔ gaƒuƒowo dome ƒe ɣeyiɣi tso sekɔnd 75 yi sekɔnd 25, de ɖoɖoɖe ɖe ɣaɣla dɔwɔwɔ siwo ate ŋu akpe ɖe gaƒuƒoƒo ɖeka ŋu ŋu, eye wòdze adzɔ ƒe 60% ɖe dzodzo me, be woate ŋu agbugbɔe ana nukulawo le etsɔ. Etrɔ version 4 gaɖoɖowo hã zu nu siwo nye nu vɔ̃, eye wòtsɔ xexlẽƒe la de Sprout gaƒuƒoƒo xoxo la nu. Meɖo gaɖoɖo ƒe nɔnɔme yeye aɖeke ɖe eme o. Eƒe gbegbɔgblɔ ɖi ƒe ɖoƒe nye `0x77190ad9`.
+NU7 nye Zcash [mɔ̃ ƒe sewo trɔtrɔ](../start-here/network-upgrades), si [ZIP 259](https://zips.z.cash/zip-0259) wɔ dɔ. Eɖe ɣeyiɣi si le gaƒuƒoƒewo dome tso sekonde 75 yi sekonde 25, ɖo gaɖoɖo kɔkɔe siwo ate ŋu ade gaƒuƒoƒe ɖeka me, dze adzɔ 60% si tso gaɖoɖowo me le agbalẽtɔ me ɖa ale be woate ŋu agbugbɔ woatsɔ na nukula siwo ava, eye wòwɔ gaɖoɖo xexlẽme 4 siwo nye nu vɔ̃, si ɖe xoxo Sprout gaƒuƒoƒo la ɖa. Medɔ gaɖoɖo ƒe nɔnɔme yeye aɖeke va eme o. Eƒe gbegbɔgblɔ ɖi branch ID nye `0x77190ad9`.
 
-Nu ka ta esia le vevie. Le NU7 ŋgɔ la, nèlea ɣeyiɣi sekɔnd 75 abe edziɖoɖo gbãtɔ ƒe ɣeyiɣi ene, eye esia le bɔbɔe wu na nudzraƒe, gatrɔƒe ƒe deposit alo ɖoɖonu geɖe dome ɖɔli ɖɔli. NU7 ɖeɖe sia ɖe ɣeyiɣi sekɔnd 25 gbɔ, eye wòmekpɔ ZEC bubu ɖe eme o: gaƒuƒoƒo ɖeka ƒe fetu ɖe afã etɔ̃ me, ale be dɔgbeba ƒe ɖoɖoɖe kple esime xoxo. Eya hã nye mɔ̃ ƒe sewo trɔtrɔ gbãtɔ si tsɔ mɔ̃ aɖe ɖoɖe eme, si le ŋuɖoɖo le mɔ̃ ƒe dedie ŋu esime gaƒuƒoƒo ƒe fetuwo dze ɖeɖe.
+## Le kpɔɖeŋu me
 
-Èle Zcash me yeye? Dze egɔme kple [ZEC ka nye, eye Zcash](../start-here/what-is-zec-and-zcash) kple [gaƒuƒoƒo ɣaɣlawo](../using-zcash/shielded-pools), eye nàtrɔ ava afisia.
-
-## TL;DR
-
-Le nyagblɔɖi bɔbɔe me: gaƒuƒowo vaa le sekɔnd 25 siaa, ZEC yeye siwo tsɔna dɔgbeba me mele susɔ o, adzɔ ƒe akpa aɖe wotsɔna ɖoɖi na nukulawo le etsɔ, eye Sprout gaƒuƒoƒo xoxo la ku.
-
-- **Gaƒuƒowo le sekɔnd 25** ([ZIP 218](https://zips.z.cash/zip-0218)): edziɖoɖo gbãtɔ vaa le sekɔnd 25 me, eye le sekɔnd 75 me o. Gaƒuƒoƒo ɖeka ƒe sɔŋkɔ dzɔ tso 1.5625 yi 0.52083333 ZEC, ale be ZEC abe 1,800 ene ɖe fu na wò dɔgbeba siaa.
-- **Se siwo do ɖe ɣaɣla dɔwɔwɔ ŋu** (ZIP 218): gaƒuƒoƒo ɖeka me, ɣaɣla dɔwɔwɔ 330 gɔmeɖeɖe wu o le gaƒuƒoƒo katãwo me, eye gaƒuƒoƒo ɖeka-ɖeka ƒe gɔmeɖeɖe hã le, be gaƒuƒoƒo ƒe seŋkɔkɔ kple gakotokuwo ƒe sync ƒe asixɔxɔ le eme wu si wòle tsã.
-- **Mɔ̃ ƒe Dedie Ŋuɖoɖo Mɔ̃** ([ZIP 235](https://zips.z.cash/zip-0235) + [ZIP 237](https://zips.z.cash/zip-0237)): gaƒuƒoƒo ɖeka me la, transaction ƒe adzɔ 60% tsoa dzodzo me, eye woagbugbɔe ana nukulawo le etsɔ. Woawɔ esia tso gaƒuƒoƒo 8,939,664 (woɖo ŋu be around February 2031). Supply ƒe gɔmeɖeɖe 21 million mele trɔ o.
-- **Version 4 gaɖoɖowo nye nu siwo nye nu vɔ̃** ([ZIP 2003](https://zips.z.cash/zip-2003)): gakotokuwo ele be woawɔ v5 alo v6 gaɖoɖowo. Sprout ate ŋu awɔ dɔ kple v4 ko, ale be nuwo siwo susɔ le Sprout me fifia tsi tsitsi.
-- **Software:** [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) kple siwo va le megbe de NU7 ƒe sewo dzi. `zcashd` release aɖeke me li si NU7 ƒe kpekpeɖeŋu le eme o.
-
-## Nɔnɔmetata ƒe kɔkpɔe
-
-Bu ɖoɖonu la abe trɛn ƒe mɔ ene. Le NU7 ŋgɔ la, trɛn dzea mɔ le sekɔnd 75 siaa, eye ate ŋu atsɔ amewo siwo ate ŋu ade 2 MB me. NU7 ɖea trɛn ɖe mɔ dzi le sekɔnd 25 siaa, dea fetu na trɛn ƒe dɔwɔla siaa abe tsã ƒe fetu ƒe afã etɔ̃ me ene be dɔgbeba ƒe nu wòatsɔ esime xoxo, eye wòtsɔ se aɖe de eme ɖe ame siwo nye dzidzedze kpekpe (ɣaɣla dɔwɔwɔ) si ate ŋu akɔ trɛn ɖeka me ŋu, ale be trɛn aɖeke mate ŋu anɔ ŋuɖoɖo te sesẽ wu o.
-
-![NU7 le ɖe akpa ene me: gaɖoɖowo ƒuƒoƒeawo wɔa dɔ zi etɔ̃ sesẽ, eye ZEC yeyewo siwo doa ɖe ŋkeke sia ŋkeke me menɔa asi o; adzɔwo ƒe 60% doa ge ɖe ga si le ame sia ame ƒe asi me, eye wòana fetuwo tso 2031; Sprout gaƒuƒoƒo xoxo si tso 2016 me la, womate ŋu asɔ dɔ le edzi o; ZEC siwo wotsɔ 98.9% vote na la tia be yewoaɖu fetu ƒe afãmama dzi](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Zcash_Tech/assets/nu7-four-changes.png)
-
-## Nu siwo NU7 trɔ
-
-### Gaƒuƒoƒo ƒe gɔmeɖeɖe ƒe ɣeyiɣi sekɔnd 25 (ZIP 218)
-
-- Gãmeɖeɖe ƒe trɔtrɔ fifia ɖoa gaƒuƒoƒo ɖeka ɖe sekɔnd **25** me, eye le sekɔnd 75 me o, ale be gaƒuƒoƒo vaa zɔzɔ etɔ̃.
-- Gaƒuƒoƒo ɖeka ƒe sɔŋkɔ ɖe afã etɔ̃ me: **0.52083333 ZEC** gaƒuƒoƒo ɖeka le halving ƒe ɣeyiɣi si me míele fifia (esime wòle 1.5625 ZEC). Dɔgbeba ƒe ɖoɖoɖe le abe 1,800 ZEC ene (gaƒuƒowo 3,456 le dɔgbeba me, si ƒe xexlẽme tsã nye 1,152).
-- Halving vaa zɔ le ƒe ene siaa. Esi gaƒuƒowo bɔbɔ wu ta la, halving si gbɔna le gaƒuƒoƒo **6,132,390** me, woɖo ŋu be late November 2028 le gaƒuƒoƒo sekɔnd 25 ƒe ɣeyiɣi me (ZIP 259).
-- Gãmeɖeɖe ƒe averaging window to tso gaƒuƒowo 17 yi **102**, ale be trɔtrɔ la gɔmeɖeɖe la le abe ɣeyiɣi si sɔ tsã ene.
-- Transaction ƒe expiry default to tso gaƒuƒowo 40 yi **120**, ale be wòle abe miniti 50 ene.
-
-### Se siwo do ɖe ɣaɣla dɔwɔwɔ ŋu (ZIP 218)
-
-Gaƒuƒoƒo ɖeka sia sia le budget si wogbɔna kple gaƒuƒoƒo ɖeka ƒe gɔmeɖeɖe:
-
-| Se | Gaƒuƒoƒo ɖeka me |
+| | |
 |---|---|
-| ɣaɣla dɔwɔwɔ katã le gaƒuƒoƒowo dome | 330 |
-| Orchard dɔwɔwɔ | 330 |
-| Ironwood dɔwɔwɔ | 330 |
-| Sapling inputs + outputs | 300 |
-| Sprout JoinSplits | Womeɖe mɔ na wò o |
+| **ɖo eŋu** | Mainnet gaƒuƒoƒe 3,543,405, November 6, 2026, 02:34 UTC. Testnet: gaƒuƒoƒe 4,465,026, October 4, 2026 |
+| **Dɔwɔla** | [ZIP 259](https://zips.z.cash/zip-0259) |
+| **Gbegbɔgblɔ ɖi branch ID** | 77190ad9 |
+| **Trɔtrɔ veviwo** | Sekonde 25 ƒe gaƒuƒoƒewo ([ZIP 218](https://zips.z.cash/zip-0218)), gaɖoɖo kɔkɔe ƒe kpeɖodzi, Network Sustainability Mechanism ([ZIP 235](https://zips.z.cash/zip-0235), [ZIP 237](https://zips.z.cash/zip-0237)), gaɖoɖo xexlẽme 4 siwo medze o ([ZIP 2003](https://zips.z.cash/zip-2003)) |
+| **Gaƒuƒoƒe ƒe fetu** | 0.52083333 ZEC le gaƒuƒoƒe ɖeka me, tso 1.5625 gbɔ wòɖi. Le ŋkeke ɖeka me wotsɔna ZEC 1,800 hafi |
+| **Adzɔ** | Adzɔ 60% si le gaƒuƒoƒe ɖe sia ɖe me tso agbalẽtɔ me; woatsɔ agbugbɔ woana nukula tso gaƒuƒoƒe 8,939,664 dzi (woɖo eŋu le February 2031 ƒe ŋgɔdonya me) |
+| **Sprout** | Womeate ŋu asɔ e o, elabena gaɖoɖo xexlẽme 4 koe ate ŋu asɔe |
+| **Software** | Zebra 7.0.0 alo esi wu. zcashd ƒe release aɖeke mele si wɔa dɔ kple NU7 o |
 
-Le NU7 ŋgɔ la, gaƒuƒoƒo 2 MB blibo ate ŋu akpe abe Orchard 617 ene alo Ironwood dɔwɔwɔwo, alo Sapling outputs abe 2,107 ene, eye se aɖeke mele gaƒuƒoƒo-ɖeka-ɖeka ŋu o. ZIP 218 de se yeye la ɖe eme be, ne gaƒuƒowo zi etɔ̃ hã la, gaƒuƒoƒo si le sesẽ wu na ɣaɣla dzesi ŋɔŋlɔwo kple gakotokuwo ƒe sync le eme wu si wòle tsã (kpɔɖeŋu, nyatakaka si hiã ƒe mɔ ƒe ɣaɣla sync bandwidth ɖeɖe tso abe 271 yi 169 MB ɖe dɔgbeba me), eye Orchard-protocol ƒe dɔwɔwɔ ƒe nyawo bɔ wu enu (tso abe gaɖoɖowo 2 ƒe transactions 2.9 yi 6.6 gaɖoɖo ɖe sekɔnd ɖeka).
+## Nu ka ta wòle vevie
 
-### Mɔ̃ ƒe Dedie Ŋuɖoɖo Mɔ̃ (ZIP 235 + ZIP 237)
+Hafi NU7, wòle la sekonde 75 ƒe ŋu kpɔa xɔɖeɖe gbãtɔ, esia nye ɣeyiɣi didi na asitɔ, gatrɔƒe ɖoɖo alo ɖoɖonu geɖe dome ɖɔli ɖɔli. NU7 ɖeɣe ɣeyiɣi ma yi sekonde 25 ƒe ŋu, gake meŋlɔ ZEC geɖe o: gaƒuƒoƒe ɖeka ƒe fetu ɖi va afã etɔ̃ me, ale be ŋkeke ɖeka ƒe gaɖeɖe meva trɔ o. Eyae nye mɔ̃ ƒe sewo trɔtrɔ gbãtɔ si de mɔ̃ si ate ŋu axɔ mɔ̃ ƒe dedienɔnɔ ƒe agbalẽtɔ ŋu ne gaƒuƒoƒe ƒe fetuwo sɔe azɔ.
 
-- **Adzɔ ɖeɖe (ZIP 235):** Gaɖoɖo ƒe adzɔ 60% le gaƒuƒoƒo ɖeka me tsoa dzodzo me; 40% si susɔ la yi nukula gbɔ abe tsã ene. Le burn ƒe nɔnɔme me o la, ZEC si wotsɔ ɖe dzodzo me la le xexlẽme me be woate ŋu agbugbɔe ade eme le etsɔ.
-- **Gbugbɔɖeɖe (ZIP 237):** ZEC si wotsɔ ɖe dzodzo me la le mɔ̃ ƒe consensus state si nye amewo katã ƒe si woyɔna be NSM Value Balance me. Woɖe eƒe gɔmeɖeɖe ɖe NU7 me kple xɔxɔ si nukulawo ɖe ɖoɖi le tsã me. Tso gaƒuƒoƒo **8,939,664** (woɖo ŋu be February 2031 ŋu) me, gaƒuƒoƒo sia sia ɖea balance la ƒe akpa ɖoɖo aɖe kpe ɖe halving ƒe ɖoɖo dzi.
-- Supply ƒe gɔmeɖeɖe meɖe ɖe dzi o. Ne balance la meɖe eme ɖo la, ɖoɖoɖe la sɔ tsã ƒe halving ƒe ɖoɖo.
-- NU7 meɖe [ZIP 233](https://zips.z.cash/zip-0233) (ameawo ƒe ɖeɖe si womeɖo se ɖe eme o) alo [ZIP 234](https://zips.z.cash/zip-0234) (tsɔ halvingwo ɖeɖe ɖo, eye wòtsɔ curve si yɔna ɖe dzi ɖo). Coinholder ƒe pollwo tia halving si le edzi le ZIP 237 me.
-- Xexlẽmeawo (368.58 ZEC, akpa si wotsɔna gbugbɔ ɖe gaƒuƒoƒo sia sia me, eye nu si tae wòwɔna tso gaƒuƒoƒo 8,939,664 me) le [Network Sustainability Mechanism](./Network_Sustainability_Mechanism.md) axa dzi.
+Zcash ŋutɔwò nyo o? Dze egɔme kple [ZEC ka nye eye Zcash](../start-here/what-is-zec-and-zcash) kple [Shielded Pools](../using-zcash/shielded-pools), eye megbe wòatrɔ va afisia.
 
-### Version 4 gaɖoɖowo womeɖe mɔ na wò o (ZIP 2003)
+## Nɔnɔmetata
 
-- Tso NU7 megbe la, version 4 transaction sia sia nye nu siwo nye nu vɔ̃: menye Sprout transfers ko o, ke nuwo siwo nye transparent-only kple Sapling transactions hã, siwo wode v4 format me. Version 5 (NU5) kple version 6 ([Ironwood](../zcash-tech/ironwood)) transactions mele trɔ o.
-- Sprout transfers le v4 format me ko, ale be [Sprout](../zcash-tech/sprout) gaƒuƒoƒo la womate ŋu agbugbɔe aɖo o. Kpɔ [Nuwo Xɔxɔ Gbɔ](../using-zcash/recovering-funds).
+Bu ɖoɖonu la abe ọkọsinu ene. Hafi NU7, ọkọ ɖeɖea dzo le sekonde 75 ɖesiaɖe, eye wòate ŋu akplɔ ame siwo sɔ 2 MB me. NU7 dɔa ọkọ le sekonde 25 ɖesiaɖe, naa dɔwɔla ɖeka ƒe fetu afã etɔ̃ si tso xoxo la be ŋkeke ɖeka ƒe gaƒuƒoƒo sɔ, eye wòna kpeɖodzi si ɖo ame siwo ŋutɔ le kpekpeɖeŋu me (gaɖoɖo kɔkɔe) siwo ate ŋu ade ọkọ ɖeka me, ale be ọkọ ɖeka aɖeke mate ŋu atsɔ ɣeyiɣi didi akpɔ nu o.
 
-### Nu sue siwo wòtrɔ
+![NU7 in four panels: blocks are three times faster and new ZEC per day stays the same; 60% of fees go into a public reserve for rewards from 2031; the legacy Sprout pool from 2016 can no longer be spent; 98.9% of voting ZEC chose to keep halvings](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Zcash_Tech/assets/nu7-four-changes.png)
 
-- Development-fund ƒe sewo trɔ be funding streams nawɔ dɔ kple sekɔnd 25 gaƒuƒowo ([ZIP 207](https://zips.z.cash/zip-0207) Revision 2, [ZIP 214](https://zips.z.cash/zip-0214) Revision 3), eye funding-stream gaɖoƒe ƒe dzesiwo ƒe xexlẽme hã wòtrɔ ([ZIP 2008](https://zips.z.cash/zip-2008)).
-- NU7 ɣaɣla dzesi ŋɔŋlɔwo le Mainnet ŋu mɔ̃ ƒe protocol version **170190** ɖe go, eye wòdze peer xoxo siwo wòɖe le activation megbe.
+## Nu si NU7 trɔ
 
-## Nu siwo NU7 mewɔ o
+### Sekonde 25 ƒe gaƒuƒoƒe ƒe ɣeyiɣi (ZIP 218)
 
-- **Mewɔ transaction format yeye aɖeke o.** NU7 meɖe mɔ na wallet kple parser ƒe migration bubu o, esi Ironwood de v6 transactions ɖe eme vɔ ene.
-- **Metrɔ supply cap alo halving ƒe ɣeyiɣi ƒe ƒe ene o.**
-- **Metrɔ coinbase maturity o.** Ga si wotsɔ nukuku me kple nukula la ele be wòanɔ gaƒuƒoƒowo 100 te hafi wòate ŋu azã (fifia abe miniti 42 ene, eye tsã la abe ɣeyiɣi ga 2 ene).
-- **Meɖe ɣaɣla gaƒuƒoƒo yeye aɖeke ɖe eme o.** Ironwood (NU6.3) nye gaƒuƒoƒo si nye yeye wu; Orchard le spend-only, abe si wòle tso Ironwood ene.
+- Le fifia la, tɔtrɔ ƒe dzɔdzɔme dea gaƒuƒoƒe ɖeka le **sekonde 25** me, ke menye sekonde 75 o, ale be gaƒuƒoƒe vaa zi etɔ̃ wu.
+- Gaƒuƒoƒe ƒe fetu ɖi va afã etɔ̃ me: **0.52083333 ZEC** le gaƒuƒoƒe ɖeka me le halving ƒe ɣeyiɣi si me míele fifia (nɔ 1.5625 ZEC). Le ŋkeke ɖeka me gaɖeɖe li ɖe ZEC 1,800 ŋu (gaƒuƒoƒe 3,456 le ŋkeke ɖeka me, eye nɔ 1,152).
+- Halving yi edzi le ƒe ene ɖesiaɖe. Esi gaƒuƒoƒewo vaa kabakaba ta, halving si gbɔna la yi gaƒuƒoƒe **6,132,390** dzi; woɖo eŋu le November 2028 ƒe vɔvɔ me le sekonde 25 ƒe ɣeyiɣi me (ZIP 259).
+- Tɔtrɔ ƒe ŋuŋɔŋlɔ ƒe gaƒuƒoƒe ƒe kɔkɔe va tso 17 yi **102**, ale be tɔtrɔ la le ŋuŋlɔ ɣeyiɣi ɖeka si sɔ.
+- Gaɖoɖo ƒe ɣeyiɣi si wòwɔna la va tso gaƒuƒoƒe 40 yi **120**, ale be wòanɔ ɖe miniti 50 ŋu.
 
-## Nu si dɔwɔla ƒe akpa siawo wɔ
+### Gaɖoɖo kɔkɔe ƒe kpeɖodzi (ZIP 218)
 
-- **ɣaɣla dzesi ŋɔŋlɔ ƒe dɔwɔlawo:** zã [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) alo esi va le megbe. Zebra 7 trɔ eƒe database tso format v28 yi v29 le eƒe gɔmedzedze gbãtɔ me, eye Zebra 6.x mate ŋu axle v29 o, ale be ɖe eŋu kopi hafi wòatrɔ `state/v28`. `zcashd` meɖe NU7 release aɖeke ɖe go o (eƒe release si nyui wu nye 6.20.0, tso June 2026); Zebra ƒe book ƒe [zcashd API migration ƒe mɔfiafia](https://zebra.zfnd.org/user/zcashd-api-migration-guide.html) ɖe `zcashd` RPC sia sia ƒe trɔtrɔ ɖe Zebra, [Zallet](../zcash-tech/zallet) alo eƒe replace ƒe mɔ. Kpɔ [ɣaɣla dzesi ŋɔŋlɔwo blibowo](../zcash-tech/full-nodes) kple [Ŋuɖoɖo Ŋu Ɖoɖo Zebra mɔfiafia](../guides/hardened-zebrad).
-- **Gakotokuwo:** Ɖe nuwɔwɔ v4 transactions nu, zã 120-block expiry default, ɖo anchor depth ƒe gaƒuƒowo 3 dzi (fifia abe miniti 1.25 ene), eye wɔ gaƒuƒoƒo sia sia ƒe dɔwɔwɔ ƒe sewo dzi. Transaction si wòɖo se aɖe nu le eɖeka me mate ŋu azu nukuku me o.
-- **Gatrɔƒewo kple fexexe servicewo:** edziɖoɖo sia sia vaa le sekɔnd 25 me fifia, ale be edziɖoɖo xexlẽme si sɔ la le ɣeyiɣi ƒe afã etɔ̃ me. Gbugbɔ deposit ƒe edziɖoɖo ƒe xexlẽme kpɔ, ɖeɖe ɣeyiɣi kple dedie si wòdi ŋu, eye mègalé xexlẽme xoxo la ɖe asi kple ɖeɖe ɖeɖe o.
-- **Nukulawo kple gaƒuƒowo:** nukuku ƒe software kple template ele be woazã sɔŋkɔ yeye, adzɔ ƒe maɖeɖe kple dɔwɔwɔ ƒe sewo; gaƒuƒowo si wotsɔ se xoxo wɔ la wogbea.
+Gaƒuƒoƒe ɖe sia ɖe le fifia si ŋu wɔ ƒuƒoƒo si wɔnɔa kpeɖodzi kple kpeɖodzi siwo le gaƒuƒoƒo siawo nu:
 
-## Nuwɔwɔ vɔ̃ siwo dzea edzi
-
-- **"Nye ɣaɣla dzesi ŋɔŋlɔ xoxo la le dɔ wɔm, ale be nuwo le nyuie."** NU7 ko, ZIP 259 ɖe se si wònye tsã, be software si wòva hafi mɔ̃ ƒe sewo trɔtrɔ la nàna eɖokui nàdzudzɔ dɔ hafi activation, ɖa. 6.x Zebra alo `zcashd` ɣaɣla dzesi ŋɔŋlɔ ate ŋu anɔ dɔwɔm le se xoxo me, eye wòanye dzesi me o be wòɖe le ɖoɖonu ma ŋu. Kpɔ be gaƒuƒoƒo si wòɣla la le 3,543,405 ɖɔɖɔ ɖe dzi, eye wòle mɔfiaɖe aɖe ƒe gaƒuƒoƒo kple vɔ ɖeka.
-- **"Gaƒuƒowo bɔbɔ wu la, ZEC yeye siwo tsɔna ɖe go."** Ao. Gaƒuƒoƒo ɖeka ƒe sɔŋkɔ ɖe afã etɔ̃ me, ale be dɔgbeba ƒe ɖoɖoɖe mele trɔ o.
-- **"Adzɔ ƒe 60% wotɔa forever."** Ao. Woɖea wo ɖe dzodzo me, eye NSM gbugbɔe ana nukulawo le etsɔ; supply ƒe gɔmeɖeɖe mele trɔ o.
-- **"Sprout users ko wòxɔ v4 ƒe trɔtrɔ ŋu."** Gakotoku alo script si le v4 transaction wɔm, siwo nye transparent-only kple Sapling hã, dɔ wɔwɔ vɔ. V4 transactions si nèle wòna la wòzu nu siwo nye nu vɔ̃ le activation me, eye asidede agbalẽ te yeye ko mate ŋu atrɔ wo zu nu siwo wòle o.
-- **"Gaƒuƒowo ƒe xexlẽme ɖoɖowo tsɔa ɖe dzi."** Nu siwo katã wotsɔna ɖe gaƒuƒowo me (confirmation, expiry, lock times, timeouts) vaa zɔ zɔ etɔ̃ le ɣeyiɣi vavã me fifia.
-
-## Gbegbɔgblɔ ƒe ŋɔŋlɔ
-
-| Nu | Gɔmeɖeɖe le English bɔbɔe me |
+| Kpeɖodzi | Le gaƒuƒoƒe ɖeka me |
 |---|---|
-| Block target spacing | Gaƒuƒoƒo dome ƒe ɣeyiɣi ƒe ɣeyiɣi si gãmeɖeɖe ƒe trɔtrɔ di be wòanye: sekɔnd 25 tso NU7 |
-| Block subsidy | ZEC yeyewo si wotsɔa wɔ gaƒuƒoƒo sia sia me, si woma na nukula kple development-fund ƒe streamwo |
-| Shielded action | ɣaɣla dɔwɔwɔ ɖeka si wòwɔna le transaction me (Orchard alo Ironwood dɔwɔwɔ, alo Sapling input alo output) |
-| Network Sustainability Mechanism (NSM) | Se siwo tsɔa adzɔ ƒe akpa aɖe tsoa dzodzo me, eye wogbugbɔna wo ɖe nukulawo gbɔ le etsɔ |
-| NSM Value Balance | Xexlẽme si wotsɔa dzra ɖo le public me, si nye ZEC siwo wotsɔ tsoa dzodzo me, eye wole gbugbɔɖeɖe la lalam |
-| Version 4 transaction | Transaction ƒe format tso Sapling, si NU7 trɔ zu nu si wòle o; v5 kple v6 le nu siwo wòle |
-| Consensus branch ID | Xexlẽme si tsɔa gbegbɔgblɔ ɖi ƒe se aɖe dzesi; asidede agbalẽ te wɔ ɖoɖo kple eƒe, ale be transaction si woɖo asidede kple se xoxo la nye nu si wòle o le se yeyewo me |
+| Gaɖoɖo kɔkɔe katã le gaƒuƒoƒoawo me | 330 |
+| Orchard ƒe kpeɖodzi | 330 |
+| Ironwood ƒe kpeɖodzi | 330 |
+| Sapling ƒe geɖeɖe + ƒe ɖeɖe | 300 |
+| Sprout JoinSplits | Womeɖe mɔ ɖe eŋu o |
 
-## Nyabiase kple ŋuɖoɖo
+Hafi NU7, gaƒuƒoƒe 2 MB si yɔ blibo ate ŋu axɔ Orchard alo Ironwood ƒe kpeɖodzi 617, alo Sapling ƒe ɖeɖe 2,107, eye kpeɖodzi siwo le gaƒuƒoƒo siawo nu mele o. ZIP 218 ɖo kpeɖodzi yeyeawo ale be, ne gaƒuƒoƒewo va zi etɔ̃ wu hã la, nu si ate ŋu adzɔ le ɣaɣla dzesi ŋɔŋlɔwo kple gakotoku siwo le ŋuŋlɔ me la nu le suetɔ wu esi nɔ xoxo (le kpɔɖeŋu me, nyatakaka si hiã ƒe mɔ ƒe ɣaɣla ƒe sync bandwidth gãtɔ ɖi tso 271 yi 169 MB le ŋkeke ɖeka me), eye Orchard-protocol ƒe mɔzɔzɔ wɔ gã wu zi enyɔ (tso gaɖoɖo 2-ƒe ɖesiaɖe kple gaɖoɖo 2.9 yi 6.6 le sekonde ɖeka me).
 
-**Ɣekaɣi NU7 dze dɔ?** Le Mainnet gaƒuƒoƒo 3,543,405 dzi le November 6, 2026, 02:34 UTC. Testnet dze dɔ earlier, le gaƒuƒoƒo 4,465,026 dzi le October 4, 2026.
+### Network Sustainability Mechanism (ZIP 235 + ZIP 237)
 
-**Gaƒuƒoƒo ƒe fetu trɔ?** Gaƒuƒoƒo ɖeka la, ee: 0.52083333 ZEC, esi wòle tsã 1.5625 ZEC. Dɔgbeba la, ao: abe ZEC 1,800 ene ɖe mɔ sia mɔ.
+- **Adzɔ ƒe ɖeɖe (ZIP 235):** Gaɖoɖowo ƒe adzɔ 60% le gaƒuƒoƒe ɖe sia ɖe me wotsɔa ɖa tso agbalẽtɔ me; 40% si susɔ la wòna nukula abe tsã ene. Le vɔ̃ɖi ene o, ZEC si woɖea ɖa la wotsɔa ŋuŋɔŋlɔe be woate ŋu agbugbɔ atsɔe ava emegbe.
+- **Agbugbɔ nana (ZIP 237):** ZEC si woɖea ɖa la dzra ɖo le consensus state si le gbɔna kple ame katã si woyɔna NSM Value Balance. Woɖe eƒe gɔme tso NU7 kple nusiwo nukula ɖe asi le tsã me. Tso gaƒuƒoƒe 8,939,664 dzi (woɖo eŋu le February 2031 ƒe ŋgɔdonya me), gaƒuƒoƒe ɖe sia ɖe tsɔa eƒe afã ɖeka si wòɖo le eŋu kpe ɖe halving ƒe mɔ nu.
+- Gaɖeɖe ƒe kpeɖodzi gãtɔ meɖe o. Ne balance la sɔ 0, gaɖeɖe la ɖea halving ƒe mɔ xoxo la nu pɛ.
+- NU7 medɔ [ZIP 233](https://zips.z.cash/zip-0233) va eme o (amewo ƒe ɖeɖe ɖa siwo wòwɔna be amewo tsɔ wo ɖe asi) alo [ZIP 234](https://zips.z.cash/zip-0234) (tsɔ halvingwo ɖe asi eye atsɔ ɣeyiɣi didi ƒe mɔ ɖe eƒe teƒe). Coinholder ƒe kpɔɖeŋuwo ɖo halving si wòle edzi la ɖo le ZIP 237 me.
+- Xexlẽmeawo (ZEC 368.58 ƒe gɔmeɖeɖe, gaƒuƒoƒe ɖe sia ɖe ƒe agbugbɔ nana ƒe afã, eye nu ka ta wòdze le gaƒuƒoƒe 8,939,664 dzi) le [Network Sustainability Mechanism](./Network_Sustainability_Mechanism.md) axadzɔxɔ la dzi.
 
-**Nye Sprout ZEC ku?** Womate ŋu atrɔe o, elabena Sprout ƒe ɖoɖowo hia v4 transactions, eye fifia womeɖe mɔ na wo o. Kpɔ [Nuwo Xɔxɔ Gbɔ](../using-zcash/recovering-funds) be nànya nu si esia fia le nuwɔwɔ me.
+### Gaɖoɖo xexlẽme 4 siwo medze o (ZIP 2003)
 
-**Ele be nàxɔ gakotoku yeye?** Ele be gakotoku version si dze NU7 dzi nàzã. ZecHub ƒe [Gakotokuwo](../using-zcash/wallets) ƒe axa fia gakotoku siwo le NU7 ƒe ɖoɖo dzi.
+- Tso NU7 dzi, gaɖoɖo xexlẽme 4 ɖesiaɖe nye nu vɔ̃: menye Sprout transfers ko o, ke transparent-only kple Sapling gaɖoɖowo hã siwo wɔ le v4 format me. Gaɖoɖo xexlẽme 5 (NU5) kple xexlẽme 6 ([Ironwood](../zcash-tech/ironwood)) medɔ o.
+- Sprout transfers li le v4 format ko me, ta [Sprout](../zcash-tech/sprout) gaƒuƒoƒo la mate ŋu asɔ o. Kpɔ [Recovering Funds](../using-zcash/recovering-funds).
 
-**Ɣekaɣi fee ƒe gbugbɔɖeɖe dzea egɔme?** Mainnet gaƒuƒoƒo 8,939,664 me, woɖo ŋu be around February 2031, ne gaƒuƒowo ɖo ɣeyiɣi sekɔnd 25 ƒe average dzi.
+### Nu sue siwo kpee
 
-**Nu ka ta NU7 skip transaction format yeye?** Be wòatsɔ wallet kple parserwo si second migration megbe Ironwood ƒe v6 format la nàdzudzɔ dɔ, eye elabena fee split xexlẽme wòwɔna le gaƒuƒoƒo ɖeka sia sia, ale be transaction ƒe field yeye aɖeke mehiã o.
+- Dɔwɔƒe ƒe sika ƒe seawo trɔtrɔ ale be gaɖeɖe siwo doa dɔwɔƒe la dɔ le sekonde 25 ƒe gaƒuƒoƒewo me ([ZIP 207](https://zips.z.cash/zip-0207) Revision 2, [ZIP 214](https://zips.z.cash/zip-0214) Revision 3), eye woɖe gaɖoƒe ƒe dzesi ƒuƒoƒo aɖe hã ([ZIP 2008](https://zips.z.cash/zip-2008)).
+- NU7 ɣaɣla dzesi ŋɔŋlɔwo ɖe network protocol version **170190** ɖa le Mainnet eye wòna peer xoxoawo be woaɖe asi le eme ne activation va.
 
-## Ɖo ŋku ɖe wò nyanya ŋu
+## Nu si NU7 mewɔ o
 
-1. Nu ka ta dɔgbeba ZEC ƒe ɖoɖoɖe mele trɔ o le NU7 megbe?
-2. Nu ka dzɔna kple adzɔ ƒe 60% si wotsɔna tsoa dzodzo me?
-3. Nu ka ta womate ŋu aspend Sprout nuwo o le NU7 megbe?
-4. Nu ka ta ɣaɣla dzesi ŋɔŋlɔ si womeɖe mɔ na wò ƒe dɔwɔwɔ kpɔe hafi wò nyo wu le mɔ̃ ƒe sewo trɔtrɔ sia me?
+- **Gaɖoɖo ƒe nɔnɔme yeye aɖeke mewɔ o.** NU7 kpɔ egbɔ be womegbugbɔ gakotoku kple parser ƒe migration yeye aɖe wɔ enume o le esime Ironwood dɔ v6 ƒe gaɖoɖowo va emegbe.
+- **Gaɖeɖe ƒe kpeɖodzi alo ƒe ene ƒe halving ƒe ɣeyiɣi meva trɔ o.**
+- **Coinbase maturity meva trɔ o.** Nukuku me ga si woxɔ la ele gaƒuƒoƒe 100 hafi wòate ŋu asɔe (le fifia miniti 42 ƒe ŋu, ke menye miniti 2 ƒe ŋu o).
+- **Gaƒuƒoƒo ɣaɣla yeye aɖeke mewɔ o.** Ironwood (NU6.3) enye gaƒuƒoƒo si nye yeyetɔ wu; Orchard le spend-only ŋu, abe esi wònɔ tso Ironwood ene.
 
-Ŋuɖoɖowo: (1) gaƒuƒoƒo ɖeka ƒe sɔŋkɔ ɖe afã etɔ̃ me, eye gaƒuƒowo zi etɔ̃ wu; (2) woɖea wo ɖe NSM Value Balance me, eye wogbugbɔna wo ana nukulawo tso gaƒuƒoƒo 8,939,664; (3) Sprout ƒe spend le v4 format me ko, si NU7 trɔ zu nu si wòle o; (4) ZIP 259 ɖe automatic shutdown ƒe se la ɖa, ale be ɣaɣla dzesi ŋɔŋlɔ xoxo ate ŋu anɔ dɔwɔm le ɖoɖonu si menye dzesi o ŋu.
+## Nu si amegroup ɖe sia ɖe hiã be wòwɔ
 
-### Nunya Ƒe Nyawo
+- **ɣaɣla dzesi ŋɔŋlɔ ƒe dɔwɔlawo:** zã [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) alo esi wu. Zebra 7 trɔa database ƒe format tso v28 yi v29 le eƒe gɔmedzedze gbãtɔ me, eye Zebra 6.x mate ŋu axlẽ v29 o, ta wòawɔ `state/v28` ƒe backup hafi wòatrɔ. `zcashd` mele NU7 release o (eƒe release yeye wu enye 6.20.0, tso June 2026); Zebra book ƒe [zcashd API migration guide](https://zebra.zfnd.org/user/zcashd-api-migration-guide.html) ɖe ale si `zcashd` RPC ɖe sia ɖe trɔna yi Zebra, [Zallet](../zcash-tech/zallet) alo esi wòle etea ŋu la fia. Kpɔ [Full Nodes](../zcash-tech/full-nodes) kple [Hardened Zebra guide](../guides/hardened-zebrad).
+- **Gakotokuwo:** dzudzɔ v4 gaɖoɖowo wɔ ge, zã gaƒuƒoƒe 120 ƒe ɣeyiɣi si wòwɔna, dzra gaƒuƒoƒe 3 ƒe anchor ƒe dziɖuɖu (le fifia miniti 1.25 ƒe ŋu) eye wòwɔ kpeɖodzi siwo le gaƒuƒoƒe ɖe sia ɖe me. Gaɖoɖo si wòɖu kpeɖodzi aɖe si le kɔkɔe ɖesiaɖe me la, womeate ŋu akuku o.
+- **Asikplɔwo dzra mɔ zãlawo:** asidede device la hiã NU7 ƒe kpekpeɖeŋu hã, menye phone alo desktop app ko o. Keystone mate ŋu asɔ Zcash gaɖoɖowo le activation megbe vase firmware [3.2.2](https://github.com/KeystoneHQ/keystone3-firmware/releases/tag/3.2.2) (November 11, 2026); kpɔ [Keystone guide](../guides/keystone-zashi).
+- **Gatrɔƒewo kple fexexe ƒe servicewo:** xɔɖeɖe la xɔna sekonde 25 fifia, ta xɔɖeɖe siwo sɔ xoxo la xɔna ɣeyiɣi afã etɔ̃ ko. Gbugbɔ kpɔ deposit confirmation ƒe xexlẽmeawo, eye wòawɔ wo le ɣeyiɣi kple dedienɔnɔ si wòdi la nu, ke megbe ɖe xexlẽme xoxoawo ŋu ko o.
+- **Nukula kple gaƒuƒoƒowo:** nukuku software kple templates hiã be woazã fetu yeye, adzɔ ƒe maɖeɖe kple gaɖoɖo kɔkɔe ƒe kpeɖodzi; gaƒuƒoƒe siwo wòwɔ kple se xoxoawo la womexɔa o.
 
-[ZIP 259: NU7 Mɔ̃ ƒe sewo trɔtrɔ](https://zips.z.cash/zip-0259) ƒe dedziɖeɖe
+## Vɔ̃ɖi siwo amewo wɔna
 
-[ZIP 218: Gaƒuƒoƒo ƒe Gɔmeɖeɖe Ƒe ɣeyiɣi sekɔnd 25](https://zips.z.cash/zip-0218)
+- **"Nye ɣaɣla dzesi ŋɔŋlɔ xoxo la le dɔ wɔm, ekema nu nyo."** NU7 ko me, ZIP 259 ɖe se si wòwɔna le xoxo me, si gblɔ be software si wòxɔ mɔ̃ ƒe sewo trɔtrɔ ŋgɔ la wòɖea eƒe dɔ ɖa hafi activation va, la ɖa. 6.x Zebra alo `zcashd` ɣaɣla dzesi ŋɔŋlɔ ate ŋu anɔ online le se xoxoawo nu eye wòatrɔ dzo tso ɖoɖonu si nye eŋu la me. Kpɔ be wòdzesi fia gaƒuƒoƒe ƒe dzi si wu 3,543,405, eye wòɖo ɖe block explorer ɖeka dzi.
+- **"Gaƒuƒoƒewo va kabakaba la, woŋlɔ ZEC geɖe."** Ao. Gaƒuƒoƒe ɖeka ƒe fetu ɖi va afã etɔ̃ me, ta ŋkeke ɖeka ƒe gaɖeɖe meva trɔ o.
+- **"Wotsɔ adzɔ ƒe 60% vɔ̃ ɖe mavɔ."** Ao. NSM ɖea wo ɖa, eye emegbe wòagbugbɔ woana nukula; gaɖeɖe ƒe kpeɖodzi gãtɔ meva trɔ o.
+- **"Sprout zãlawo koe ɖu v4 ƒe trɔtrɔ ŋu."** Gakotoku alo script ɖe sia ɖe si le v4 gaɖoɖowo wɔm, kpe ɖe transparent-only kple Sapling gaɖoɖowo ŋu, dzudzɔ dɔ wɔm. V4 gaɖoɖo siwo le ŋu la nye nu vɔ̃ le activation me, eye asidede yeye ko mate ŋu awɔ woanɔ dɔ me o.
+- **"Gaƒuƒoƒe ƒe xexlẽme ƒe settings siawo le edzi."** Nu siwo woxɔna le gaƒuƒoƒe me (xɔɖeɖe, expiry, lock times, timeouts) tsɔa ɣeyiɣi zi etɔ̃ le ŋkekevi ƒe nɔnɔme me.
 
-[ZIP 235: Tsɔ Transaction Ƒe Adzɔ 60% Tso Dzodzo Me](https://zips.z.cash/zip-0235)
+## Gɔmeɖeɖe ƒe glosari
 
-[ZIP 237: Mɔ̃ ƒe Dedie Ŋuɖoɖo Mɔ̃: Halving Si Le Edzi Ŋu Ɖoɖo](https://zips.z.cash/zip-0237)
-
-[ZIP 2003: Meɖe Mɔ Na Version 4 Transactions O](https://zips.z.cash/zip-2003)
-
-[Zebra 7.0.0 ƒe release ƒe nyatakaka](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)
-
-[Zcash Community Forum: NU7 Ɣeyiɣi ƒe ɖoɖo](https://forum.zcashcommunity.com/t/nu7-timeline/57655)
-
-## Axa bubu siwo do ƒome
-
-| Axa | Nu ka ta wòdo ƒome |
+| Gɔmeɖeɖe | Gɔme si me nyawo wɔa |
 |---|---|
-| [Ironwood](./Ironwood.md) | mɔ̃ ƒe sewo trɔtrɔ si va tsã le series la me, si de v6 gaɖoɖowo ɖe eme |
-| [Gaƒuƒowo ƒe sekɔnd 25 ƒe Trɔtrɔ Vavã](../research/what-25-second-blocks-actually-change) | gãmeɖeɖe le gaƒuƒowo ƒe ɣeyiɣi bɔbɔ wu ŋu |
-| [Mɔ̃ ƒe Nɔnɔme Ɖoɖo Ƒe Mɔ](./Network_Sustainability_Mechanism.md) | ale si adzɔ ƒe ɖeɖe kple agbagbaɖoɖo gbugbɔwɔwɔ NU7 siwo wòwɔ dɔ la nye, kple xexlẽdzesiwo |
-| [Sprout](./Sprout.md) | gaƒuƒoƒo si NU7 ɖe xexlẽme |
-| [Gaɖoɖowo ƒe Gbugbɔxɔxɔ](../using-zcash/recovering-funds) | nu si Sprout ƒe freeze fia na nu xoxo |
-| [Gaɖoɖowo](../using-zcash/transactions) | expiry kple edziɖoɖo le NU7 megbe |
+| Gaƒuƒoƒe ƒe ɣeyiɣi | ɣeyiɣi si ɖo gaƒuƒoƒe ɖe sia ɖe dome ƒe ŋuŋɔŋlɔ la le dzi: sekonde 25 tso NU7 |
+| Gaƒuƒoƒe ƒe fetu | ZEC yeye si wòwɔna le gaƒuƒoƒe ɖe sia ɖe me, eye nukula kple development-fund ƒe gaɖeɖe dome womae |
+| Gaɖoɖo kɔkɔe ƒe kpeɖodzi | Gaɖoɖo kɔkɔe ƒe dɔwɔwɔ ɖeka le gaɖoɖo me (Orchard alo Ironwood ƒe kpeɖodzi, alo Sapling ƒe geɖeɖe alo ɖeɖe) |
+| Network Sustainability Mechanism (NSM) | Se siwo ɖea adzɔ ƒe akpa aɖe ɖa tso agbalẽtɔ me, eye wòagbugbɔ woana nukula siwo ava |
+| NSM Value Balance | ZEC ƒe xexlẽme si wotsɔ ɖa tso agbalẽtɔ me eye wo le agbugbɔ nana ŋu |
+| Gaɖoɖo xexlẽme 4 | Gaɖoɖo ƒe format si va tso Sapling, si NU7 wɔ nu vɔ̃; v5 kple v6 le dɔ wɔm |
+| Consensus branch ID | Xexlẽme si de dzesi set si ƒe sewo le consensus me; asidede agbalẽ te ɖoa eŋu, ta gaɖoɖo si wosii kple se xoxoawo nye nu vɔ̃ le se yeyewo nu |
+
+## Biabia siwo amewo dina
+
+<FaqItem q="Ɣekaɣi NU7 ɖo eŋu?">
+
+Le Mainnet gaƒuƒoƒe 3,543,405 dzi le November 6, 2026 le 02:34 UTC. Testnet ɖo eŋu tsã, le gaƒuƒoƒe 4,465,026 dzi le October 4, 2026.
+
+</FaqItem>
+
+<FaqItem q="Gaƒuƒoƒe ƒe fetu trɔ?">
+
+Le gaƒuƒoƒe ɖeka me, ee: 0.52083333 ZEC eye menye 1.5625 ZEC o. Le ŋkeke ɖeka me, ao: ZEC 1,800 ɖe ɖoɖo ɖeka ko.
+
+</FaqItem>
+
+<FaqItem q="Nye Sprout ZEC bu?">
+
+Womeate ŋu atsɔe ayi afi aɖeke o, elabena Sprout ƒe sɔsɔ hiã v4 gaɖoɖowo, eye wo nye nu vɔ̃ fifia. Kpɔ [Recovering Funds](../using-zcash/recovering-funds) be nàse nu si wòwɔna le agbe me.
+
+</FaqItem>
+
+<FaqItem q="Gakotoku yeye aɖe hiã na nyea?">
+
+Wòle gakotoku ƒe version si wɔa dɔ kple NU7 la hiã. ZecHub ƒe [Wallets](../using-zcash/wallets) axadzɔxɔ fia gakotoku siwo kple NU7 wɔa dɔ.
+
+</FaqItem>
+
+<FaqItem q="Ɣekaɣi fee reissuance dze egɔme?">
+
+Le Mainnet gaƒuƒoƒe 8,939,664 dzi; woɖo eŋu le February 2031 ƒe ŋgɔdonya me ne gaƒuƒoƒewo le sekonde 25 ƒe ŋu ƒe average nɔnɔme me.
+
+</FaqItem>
+
+<FaqItem q="Nu ka ta NU7 meɖe gaɖoɖo ƒe nɔnɔme yeye va eme o?">
+
+Be wòakpɔ gakotokuwo kple parsers ŋu le migration evelia me le Ironwood ƒe v6 format megbe pɛ, eye elabena wòwɔa adzɔ ƒe maɖeɖe le gaƒuƒoƒe ɖe sia ɖe nu, ta transaction field yeye aɖeke mehiã o.
+
+</FaqItem>
+
+## Kpɔ be wòse eŋu
+
+1. Nu ka ta ŋkeke ɖeka ƒe ZEC gaɖeɖe meva trɔ o le NU7 megbe?
+2. Nu ka wòdzɔna na adzɔ ƒe 60% si wotsɔ ɖa tso agbalẽtɔ me?
+3. Nu ka ta womeate ŋu asɔ Sprout ƒe ga o le NU7 megbe?
+4. Nu ka ta ɣaɣla dzesi ŋɔŋlɔ si womegbugbɔ ɖe mɔ̃ ƒe sewo trɔtrɔ me kpɔ kpɔ la nye vɔ̃ ŋutɔ le mɔ̃ ƒe sewo trɔtrɔ sia me?
+
+**Nyabiasewo:** (1) gaƒuƒoƒe ɖeka ƒe fetu ɖi va afã etɔ̃ me esi gaƒuƒoƒewo va zi etɔ̃ wu; (2) wòyi NSM Value Balance me, eye woagbugbɔ wòana nukula tso gaƒuƒoƒe 8,939,664 dzi; (3) Sprout ƒe sɔsɔ le v4 format ko me, si NU7 wɔ nu vɔ̃; (4) ZIP 259 ɖe automatic shutdown si wòwɔna la ɖa, ta ɣaɣla dzesi ŋɔŋlɔ xoxo ate ŋu ayi edzi le ɖoɖonu si menye eŋu o me.
+
+## Nuxlɔ̃amewo
+
+- [ZIP 259: NU7 Network Upgrade](https://zips.z.cash/zip-0259) ƒe dɔwɔwɔ
+- [ZIP 218: Sekonde 25 ƒe Gaƒuƒoƒe ƒe ɣeyiɣi](https://zips.z.cash/zip-0218)
+- [ZIP 235: Tsɔ Gaɖoɖowo ƒe Adzɔ 60% ɖa tso Agbalẽtɔ me](https://zips.z.cash/zip-0235)
+- [ZIP 237: Network Sustainability Mechanism: Halving si Wòle Edzi ƒe Gaɖeɖe](https://zips.z.cash/zip-0237)
+- [ZIP 2003: Mena gaɖoɖo xexlẽme 4 o](https://zips.z.cash/zip-2003)
+- [Zebra 7.0.0 release ƒe nyatakaka](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)
+- [Zcash Community Forum: NU7 Timeline](https://forum.zcashcommunity.com/t/nu7-timeline/57655)
+- [NU7 readiness board](https://cryppit.github.io/nu7-readiness/): wallets, libraries, bridges kple swaps ka siwo ate ŋu adɔa dɔ le NU7 megbe, le gbɔ nyatakaka siwo amewo ka la nu (Cryppit; free, keyless, read-only)
+
+## Axadzɔxɔ siwo kpe ɖe eŋu
+
+| Axadzɔxɔ | Nu ka ta wòkpe ɖe eŋu |
+|---|---|
+| [Ironwood](./Ironwood.md) | mɔ̃ ƒe sewo trɔtrɔ si va tsã le ɖoɖo sia me; eyae wɔ v6 gaɖoɖowo |
+| [Sekonde 25 ƒe Gaƒuƒoƒewo Trɔ Nu Ka Ŋutɔ](../research/what-25-second-blocks-actually-change) | kpɔkpɔ ɖe ɣeyiɣi si gaƒuƒoƒe va kplikpaa la ŋu |
+| [Network Sustainability Mechanism](./Network_Sustainability_Mechanism.md) | ale si adzɔ ƒe ɖeɖe kple agbugbɔ nana NU7 trɔtrɔ va eme dɔna, kple xexlẽmeawo |
+| [Sprout](./Sprout.md) | gaƒuƒoƒo si NU7 ɖe ɖa |
+| [Recovering Funds](../using-zcash/recovering-funds) | nu si Sprout ƒe ƒuƒoƒo ɖi na ga xoxo la |
+| [Transactions](../using-zcash/transactions) | ɣeyiɣi nɔxɔxɔ kple xɔɖeɖe siwo wòxɔ le NU7 megbe |
 
 ---
 
-Series: [Mɔ̃ ƒe sewo trɔtrɔ ƒe xexlẽme](../start-here/network-upgrades) · Esi va tsã: [Ironwood](../zcash-tech/ironwood)
+---
+
+Series: [Network Upgrades index](../start-here/network-upgrades) · Previous: [Ironwood](../zcash-tech/ironwood)

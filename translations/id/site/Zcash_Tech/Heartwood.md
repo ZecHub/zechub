@@ -1,136 +1,151 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Heartwood.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Halaman"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Heartwood
 
-> Heartwood diluncurkan pada mainnet Zcash di blok 903.000 (16 Juli 2020 UTC).
+Heartwood aktif di mainnet Zcash pada blok 903.000 (16 Juli 2020 UTC).
 
-Apa yang akan Anda pelajari: bagaimana Heartwood memungkinkan penambang menerima hadiah blok mereka secara langsung ke alamat terlindungi, dan bagaimana hal itu membuat proof-of-work Zcash dapat diperiksa oleh light client.
+> **Catatan historis.** Halaman ini menjelaskan Heartwood sebagaimana keadaannya saat diaktifkan pada 16 Juli 2020. Peningkatan jaringan berikutnya mungkin telah mengubah aturan ini. Untuk mengetahui kondisi terkini, lihat [Peningkatan Jaringan](/start-here/network-upgrades).
 
-Heartwood adalah Zcash [peningkatan jaringan](../start-here/network-upgrades), sebuah hard fork aturan konsensus yang penerapannya ditentukan dalam [ZIP 250](https://zips.z.cash/zip-0250). Ini menggabungkan dua perubahan fitur: [ZIP 213](https://zips.z.cash/zip-0213) (Shielded Coinbase) dan [ZIP 221](https://zips.z.cash/zip-0221) (FlyClient). Heartwood adalah Zcashpeningkatan jaringan utama keempat, dan ini didukung bersama oleh [Electric Coin Company](../zcash-organizations/electric-coin-company) dan [Zcash Foundation](../zcash-organizations/zcash-foundation). Seperti setiap peningkatan Zcash, ini menetapkan id cabang konsensus baru, sebuah tag yang memberikan perlindungan replay dua arah sehingga transaksi yang dibuat di bawah aturan baru tidak dapat di-replay pada chain lama, dan sebaliknya.
+Heartwood adalah Zcash [peningkatan jaringan](../start-here/network-upgrades), hard fork aturan konsensus yang penerapannya ditetapkan dalam [ZIP 250](https://zips.z.cash/zip-0250). Peningkatan ini menggabungkan dua perubahan fitur: [ZIP 213](https://zips.z.cash/zip-0213) (Coinbase Terlindungi) dan [ZIP 221](https://zips.z.cash/zip-0221) (FlyClient). Heartwood adalah peningkatan jaringan besar keempat Zcash, dan didukung bersama oleh [Electric Coin Company](../zcash-organizations/electric-coin-company) dan [Zcash Foundation](../zcash-organizations/zcash-foundation). Seperti setiap peningkatan Zcash, peningkatan ini menetapkan id cabang konsensus baru, yaitu penanda yang memberikan perlindungan replay dua arah sehingga transaksi yang dibuat berdasarkan aturan baru tidak dapat diputar ulang di chain lama, dan sebaliknya.
 
-Heartwood aktif pada ketinggian blok yang telah ditentukan (903.000), bukan pada waktu jam yang tetap, sehingga menit tepat yang Anda lihat pada sebuah dashboard dapat sedikit berbeda dari satu tempat ke tempat lainnya. Blok tersebut, dan momennya, adalah sama.
+Heartwood diaktifkan pada ketinggian blok tertentu (903.000), bukan pada waktu tertentu.
 
-Mengapa ini penting. Penambang mendapatkan ZEC yang baru dicetak setiap kali mereka menambang sebuah blok. Sebelum Heartwood, pendapatan tersebut harus masuk ke alamat transparan, yang bersifat publik. Siapa pun dapat melihat berapa banyak yang diperoleh penambang dan ke mana koin tersebut pergi selanjutnya. Heartwood memungkinkan imbalan tersebut langsung masuk ke alamat terlindungi sebagai gantinya, sehingga pembayaran penambang dapat tetap privat. Hal ini juga memungkinkan dompet ringan dan chain lainnya untuk memeriksa proof-of-work dari Zcash tanpa perlu mengunduh seluruh chain.
+## Sekilas
+
+| | |
+|---|---|
+| **Diaktifkan** | Blok mainnet 903.000, 16 Juli 2020 (UTC) |
+| **Diterapkan melalui** | [ZIP 250](https://zips.z.cash/zip-0250) |
+| **Id cabang konsensus** | f5b9230b |
+| **Coinbase terlindungi** | [ZIP 213](https://zips.z.cash/zip-0213): penambang dapat menerima pembayaran ke output Sapling. Alamat dan nilainya bersifat publik. |
+| **FlyClient** | [ZIP 221](https://zips.z.cash/zip-0221): header blok berkomitmen pada Mountain Range Merkle agar proof untuk light client lebih kecil |
+| **Didukung oleh** | Electric Coin Company dan Zcash Foundation |
+| **Coinbase transparan** | Tetap diizinkan, jadi pembayaran terlindungi bersifat opsional |
+
+## Mengapa ini penting
+
+Penambang memperoleh ZEC yang baru dicetak setiap kali mereka menambang sebuah blok. Sebelum Heartwood, penghasilan tersebut harus masuk ke alamat transparan yang bersifat publik. Siapa pun dapat melihat jumlah penghasilan penambang dan ke mana koin itu dikirim selanjutnya. Heartwood memungkinkan imbalan tersebut masuk ke alamat Sapling terlindungi. Imbalannya sendiri tidak disembunyikan: ZIP 213 mewajibkan alamat dan nilainya bersifat publik. Perubahan yang dibawa perlindungan adalah bahwa saat imbalan itu dibelanjakan kemudian, waktu pemindahannya tidak terungkap. Heartwood juga mengubah header blok untuk mendukung FlyClient, yang memberi light client cara untuk memverifikasi proof-of-work dengan proof yang jauh lebih kecil.
 
 ## Coinbase terlindungi
 
-Transaksi coinbase adalah transaksi khusus yang membayarkan imbalan blok. Sebelum Heartwood, outputnya harus transparan, sehingga ZEC milik penambang yang baru dicetak selalu dimulai di alamat publik. Heartwood mengubah aturan konsensus sehingga, dalam kata-kata ZIP 213, transaksi coinbase dapat berisi output Sapling. Dalam istilah sederhana, penambang sekarang dapat menerima imbalan secara langsung ke alamat Sapling terlindungi. Output coinbase transparan masih didukung, jadi ini adalah opsi baru, bukan perubahan paksaan.
+Transaksi coinbase adalah transaksi khusus yang membayarkan imbalan blok. Sebelum Heartwood, output-nya harus transparan, sehingga ZEC yang baru dicetak milik penambang selalu bermula di alamat publik. Heartwood mengubah aturan konsensus sehingga, menurut ZIP 213, transaksi coinbase boleh berisi output Sapling. Sederhananya, penambang kini dapat menerima imbalan langsung ke alamat Sapling terlindungi. Output coinbase transparan tetap didukung, jadi ini merupakan pilihan baru, bukan perubahan yang diwajibkan. Namun, output baru ini tidak disembunyikan: ZIP 213 mewajibkan agar output tersebut dapat dipulihkan dengan viewing key keluar tetap, sehingga alamat tujuan dan nilainya bersifat publik, dan penambang dapat memasukkan teks identifikasi di kolom memo. Hanya pembelanjaan imbalan selanjutnya yang tidak dapat ditautkan. Setelah NU5, alamat Orchard juga dapat digunakan untuk coinbase.
 
 ![Before Heartwood a miner's block reward had to go to a transparent public address. After Heartwood coinbase transactions may contain Sapling outputs, so the reward can go straight to a shielded address](/content-images/heartwood-shielded-coinbase-3bf38ae60d.webp)
 
-## Mengapa Sapling yang pertama
+## Mengapa Sapling terlebih dahulu
 
-Coinbase terlindungi menargetkan output Sapling secara spesifik, dan ada alasan untuk itu. ZIP 213 menjelaskan bahwa peningkatan Sapling membawa perubahan arsitektural dan peningkatan performa yang membuat proses shielding dana secara langsung dalam transaksi coinbase menjadi layak. Pool terlindungi Sprout yang asli terlalu intensif sumber daya untuk melakukan shielding tepat di dalam coinbase. Sistem proving dan format note milik Sapling yang lebih efisien membuatnya menjadi praktis. Sapling sendiri telah memperluas aturan lama yang melarang output coinbase terlindungi sehingga aturan tersebut juga mencakup output Sapling, dan Heartwood melonggarkan aturan tersebut untuk mengizinkannya. Ini adalah contoh yang baik tentang bagaimana peningkatan Zcash saling membangun satu sama lain: infrastruktur dari satu peningkatan menjadi fondasi bagi peningkatan berikutnya.
+Coinbase terlindungi secara khusus menargetkan output Sapling, dan ada alasannya. ZIP 213 menjelaskan bahwa peningkatan Sapling membawa perubahan arsitektur dan peningkatan performa yang memungkinkan dana dilindungi langsung dalam transaksi coinbase. Coinbase terlindungi sebelumnya tidak diizinkan, sebagian untuk menjaga implementasi tetap sederhana dan karena transaksi terlindungi membutuhkan banyak sumber daya. Peningkatan performa Sapling membuatnya layak dilakukan. Sapling sendiri telah memperluas aturan lama yang melarang output coinbase terlindungi sehingga aturan itu juga mencakup output Sapling, dan Heartwood melonggarkan aturan tersebut untuk mengizinkannya. Ini merupakan contoh bagus tentang bagaimana peningkatan Zcash dibangun di atas satu sama lain: infrastruktur dari satu peningkatan menjadi fondasi bagi peningkatan berikutnya.
 
 ## FlyClient
 
-Heartwood juga mengubah apa yang dikomitmenkan oleh sebuah header blok. Field header yang sebelumnya bernama hashFinalSaplingRoot digunakan kembali dan diubah namanya menjadi hashLightClientRoot. Sekarang, field ini mengomitmenkan root dari Merkle Mountain Range (MMR), sebuah struktur berjalan yang dibangun di atas data header dan metadata dari blok-blok sebelumnya, seperti timestamp, target kesulitan, root Sapling, accumulated work, dan jumlah transaksi. Komitmen tersebut memungkinkan sebuah light client, atau rantai eksternal, untuk memverifikasi proof-of-work milik Zcash menggunakan sebuah proof kecil yang ukurannya hanya tumbuh secara logaritmik seiring dengan panjang rantai. Hasilnya adalah dompet light-client yang lebih baik dan integrasi pihak ketiga serta cross-chain yang lebih mudah, karena sebuah client tidak lagi harus mengunduh setiap blok untuk mempercayai work di balik rantai tersebut.
+Heartwood juga mengubah komitmen dalam header blok. Kolom header yang sebelumnya bernama hashFinalSaplingRoot dialihfungsikan dan diganti namanya menjadi hashLightClientRoot. Kini kolom itu berkomitmen pada root Mountain Range Merkle (MMR), struktur berkelanjutan yang dibangun dari data header dan metadata blok sejak peningkatan jaringan sebelumnya diaktifkan, seperti stempel waktu, target kesulitan, root Sapling, akumulasi kerja, dan jumlah transaksi. ZIP 221 menyatakan bahwa perubahan ini mengurangi jumlah header yang dibutuhkan light client dari linear menjadi logaritmik terhadap panjang chain, dengan verifikasi yang benar berprobabilitas tinggi. Proposal itu juga mencatat bahwa proof yang lebih kecil dapat memungkinkan proof SPV Zcash di chain lain. NU5 kemudian mengganti nama kolom itu lagi menjadi hashBlockCommitments (ZIP 244).
 
 ![FlyClient flow: each block's header data is committed into a Merkle Mountain Range root (hashLightClientRoot), which lets a light client verify proof-of-work with a small logarithmic-size proof](/content-images/heartwood-flyclient-0c6b5bda0d.webp)
 
-## Di mana posisi Heartwood
+## Posisi Heartwood
 
-Heartwood adalah satu langkah dalam rangkaian peningkatan Zcash, di mana masing-masing menambahkan bagian yang menjadi tumpuan bagi tahap berikutnya. Overwinter dan Sapling hadir pada tahun 2018, Blossom pada tahun 2019, dan Heartwood pada tahun 2020 pada blok 903.000. Canopy menyusul kemudian pada tahun 2020 pada blok 1.046.400. Sapling adalah tautan kunci dalam rantai ini untuk Heartwood: mekanisme transaksi terlindungi yang efisien darinya merupakan prasyarat teknis yang memungkinkan coinbase terlindungi.
+Heartwood adalah satu langkah dalam rangkaian peningkatan Zcash, yang masing-masing menambahkan bagian yang dibutuhkan oleh peningkatan berikutnya. Overwinter dan Sapling hadir pada 2018, Blossom pada 2019, dan Heartwood pada 2020 di blok 903.000. Canopy menyusul pada akhir 2020 di blok 1.046.400. Sapling adalah penghubung utama dalam rangkaian ini untuk Heartwood: peningkatan performanya menjadi alasan ZIP 213 menyatakan bahwa coinbase terlindungi dapat dilakukan.
 
 ![Timeline of Zcash upgrades: Overwinter and Sapling in 2018, Blossom in 2019, and Heartwood in 2020](/content-images/heartwood-timeline-99bc79b6e9.webp)
 
-## TL;DR
-
-- Heartwood diaktifkan pada blok mainnet 903.000 (16 Juli 2020 UTC), diterapkan oleh ZIP 250 dengan consensus branch id baru untuk perlindungan replay dua arah.
-- ZIP 213 (Coinbase Terlindungi): transaksi coinbase dapat berisi output Sapling, sehingga penambang dapat menerima imbalan blok langsung ke alamat terlindungi.
-- ZIP 221 (FlyClient): hashLightClientRoot pada header kini dikomit ke Merkle Mountain Range, sehingga light client dapat memverifikasi proof-of-work dengan proof yang ukurannya hanya bertambah secara logaritmik.
-- Output coinbase transparan tetap didukung sepenuhnya. Coinbase terlindungi adalah opsi baru, bukan kewajiban.
-- Aktivasi terjadi pada ketinggian blok, bukan pada waktu jam tertentu, sehingga menit pastinya berbeda antar-dashboard dan zona waktu.
-
 ## Penjelasan Inti
 
-Sebelum Heartwood, ZEC yang baru dicetak milik seorang penambang harus mengawali keberadaannya di alamat transparan, sehingga siapa pun dapat mengamati pendapatan penambang dan melacak ke mana dana tersebut mengalir. ZIP 213 melonggarkan aturan konsensus sehingga transaksi coinbase dapat membayar ke output Sapling, menjaga bayaran penambang tetap privat sejak saat pertama keberadaannya. Aturan ini secara khusus menargetkan Sapling karena pembuktian Sapling yang efisien membuat proses melindungi dana di dalam coinbase menjadi praktis; proof Sprout yang berat tidak memungkinkan untuk digunakan di sana.
+Sebelum Heartwood, ZEC yang baru dicetak milik penambang harus bermula di alamat transparan, sehingga siapa pun dapat melihat penghasilan penambang dan melacak ke mana dana itu dikirim. ZIP 213 melonggarkan aturan konsensus agar transaksi coinbase boleh membayar output Sapling, sehingga pembayaran kepada penambang tetap privat sejak pertama kali diterima. Peningkatan ini secara khusus menargetkan Sapling karena pembuktian yang efisien dari Sapling menjadikan perlindungan dalam transaksi coinbase praktis; proof yang berat dari Sprout tidak memungkinkan hal itu.
 
-ZIP 221 mengubah fungsi field header hashFinalSaplingRoot menjadi hashLightClientRoot. Field ini kini melakukan commit terhadap Merkle Mountain Range yang dibangun dari data header blok-blok sebelumnya, yaitu timestamp, target kesulitan, root Sapling, akumulasi kerja, dan jumlah transaksi. Dengan begitu, light client atau chain lain dapat memverifikasi proof-of-work Zcash menggunakan proof berukuran kecil tanpa harus mengunduh setiap blok.
+ZIP 221 mengalihfungsikan kolom header hashFinalSaplingRoot menjadi hashLightClientRoot. Kini kolom itu berkomitmen pada Mountain Range Merkle yang dibangun dari data header blok sebelumnya — stempel waktu, target kesulitan, root Sapling, akumulasi kerja, dan jumlah transaksi. Dengan begitu, light client atau chain lain dapat memverifikasi proof-of-work Zcash dengan proof kecil, tanpa harus mengunduh setiap blok.
 
-## Analogi visual
+## Analogi Visual
 
-Sebelumnya, setiap hari gajian penambang diumumkan di papan pengumuman publik, sehingga jumlah dan jejaknya dapat dibaca oleh siapa saja. Sesudahnya, gaji dapat tiba dalam amplop tertutup. Selain itu, setiap blok baru kini membawa segel lilin ringkas yang merangkum semua blok sebelumnya, sehingga orang asing dapat memastikan seluruh rantai kerja hanya dengan sekali lihat tanpa harus membaca setiap halaman.
+Sebelumnya: hari gajian setiap penambang diumumkan di papan pengumuman publik — jumlah dan jejaknya dapat dibaca siapa saja. Sesudahnya: gaji dapat diterima dalam amplop tertutup. Selain itu, setiap blok baru kini membawa segel lilin ringkas yang merangkum semua blok sebelumnya, sehingga orang asing dapat mengonfirmasi seluruh rangkaian kerja sekilas saja, tanpa harus membaca setiap halaman.
 
-## Pendalaman
+## Penjelasan Mendalam
 
-Perubahan aturan ini memiliki sejarah: Sapling telah memperluas larangan awal terhadap coinbase terlindungi agar juga mencakup output Sapling, dan Heartwood mencabut pembatasan tersebut sehingga output tersebut diizinkan. Ini adalah contoh nyata bagaimana infrastruktur dari satu peningkatan jaringan menjadi fondasi bagi peningkatan berikutnya. Komitmen MMR memberikan manfaat pada dompet ringan dan integrasi lintas rantai, karena sebelumnya verifikasi kerja Zcash mengharuskan pengunduhan seluruh rantai. Consensus branch id yang ditambahkan saat aktivasi memberikan perlindungan replay dua arah: transaksi yang dibuat berdasarkan aturan baru tidak dapat diputar ulang di rantai lama, begitu pula sebaliknya.
+Perubahan aturan ini memiliki latar belakang: Sapling telah memperluas larangan awal atas coinbase terlindungi agar juga mencakup output Sapling, lalu Heartwood mencabut pembatasan itu untuk mengizinkannya — contoh nyata bagaimana infrastruktur dari satu peningkatan menjadi fondasi bagi peningkatan berikutnya. Komitmen MMR bermanfaat bagi dompet ringan dan integrasi lintas chain, yang sebelumnya mengharuskan pengunduhan seluruh chain untuk memverifikasi kerja Zcash. Id cabang konsensus yang ditambahkan saat aktivasi memberikan perlindungan replay dua arah: transaksi yang dibuat berdasarkan aturan baru tidak dapat diputar ulang di chain lama, dan sebaliknya.
 
 ## Kesalahan Umum
 
-- **Mengira coinbase terlindungi menjadi wajib.** Output coinbase transparan tetap valid; penambang yang memilih.
-- **Menganggap Sprout dapat menerima coinbase terlindungi.** Hanya output Sapling yang diizinkan, karena pembuatan proof Sprout terlalu boros sumber daya.
-- **Meyakini bahwa FlyClient menghilangkan kebutuhan akan full node.** Ia melayani light client dan pemverifikasi lintas chain; full node tetap menjadi jangkar jaringan.
-- **Mencari waktu aktivasi pada jam yang tetap.** Aktivasi ditetapkan pada blok 903.000, sehingga menit aktivasinya menurut jam dinding bervariasi.
-- **Mengacaukan hashLightClientRoot dengan hashFinalSaplingRoot yang lama.** Field yang sama digunakan kembali untuk tujuan lain dan diganti namanya.
+- **Mengira coinbase terlindungi menjadi wajib.** Output coinbase transparan tetap valid; penambang bebas memilih.
+- **Menganggap Sprout dapat menerima coinbase terlindungi.** Hanya output Sapling yang diizinkan — pembuktian Sprout membutuhkan terlalu banyak sumber daya.
+- **Mengira FlyClient menghilangkan kebutuhan akan full node.** Fitur ini ditujukan untuk light client dan verifikator lintas chain; full node tetap menjadi jangkar jaringan.
+- **Mencari waktu aktivasi yang pasti.** Aktivasi ditetapkan pada blok 903.000, sehingga menit pada jam dindingnya berbeda-beda.
+- **Mencampuradukkan hashLightClientRoot dengan hashFinalSaplingRoot yang lama.** Kolom yang sama dialihfungsikan dan diganti namanya.
+
 
 ## Glosarium
 
-| Istilah | Makna dalam Bahasa Inggris Sederhana |
+| Istilah | Makna sederhana |
 |---|---|
 | Peningkatan jaringan (NU) | Perubahan terkoordinasi pada aturan konsensus Zcash, yang diaktifkan pada ketinggian blok tertentu |
-| Transaksi Coinbase | Transaksi khusus dalam setiap blok yang membayarkan imbalan blok |
-| Alamat Sapling terlindungi | Tipe alamat Zcash pribadi yang diperkenalkan oleh peningkatan Sapling |
+| Transaksi Coinbase | Transaksi khusus di setiap blok yang membayarkan imbalan blok |
+| Alamat Sapling terlindungi | Jenis alamat Zcash privat yang diperkenalkan oleh peningkatan Sapling |
 | Coinbase terlindungi | Perubahan Heartwood yang memungkinkan imbalan blok dibayarkan ke alamat Sapling terlindungi |
-| FlyClient | Sebuah metode yang memungkinkan light client memverifikasi proof-of-work dengan proof kecil |
-| Merkle Mountain Range (MMR) | Ringkasan berkelanjutan dari blok-blok sebelumnya yang dikomit oleh header blok |
-| Consensus branch id | Sebuah tag yang mengidentifikasi aturan peningkatan mana yang diikuti oleh sebuah transaksi, digunakan untuk perlindungan replay |
+| FlyClient | Metode yang memungkinkan light client memverifikasi proof-of-work dengan proof berukuran kecil |
+| Mountain Range Merkle (MMR) | Ringkasan berkelanjutan dari blok-blok sebelumnya yang menjadi komitmen header blok |
+| Id cabang konsensus | Penanda yang mengidentifikasi aturan peningkatan yang diikuti suatu transaksi, digunakan untuk perlindungan replay |
 
-## FAQ
+## Pertanyaan umum
 
-Apakah Heartwood mengubah ZEC saya atau privasi saya? Tidak. Heartwood tidak menyentuh dana Anda yang sudah ada. Ini menambahkan opsi bagi penambang untuk menerima imbalan ke dalam alamat terlindungi dan meningkatkan dukungan untuk light client. Saldo Anda sendiri dan transaksi terlindungi tidak terpengaruh.
+<FaqItem q="Apakah Heartwood mengubah ZEC saya atau privasi saya?">
 
-Apa itu coinbase terlindungi? Coinbase adalah transaksi yang membayar imbalan blok. Heartwood memungkinkan imbalan tersebut masuk ke alamat Sapling terlindungi alih-alih ke alamat transparan, sehingga pendapatan penambang dapat tetap terjaga privasinya.
+Tidak. Heartwood tidak mengubah dana Anda yang sudah ada. Peningkatan ini menambahkan pilihan bagi penambang untuk menerima imbalan ke alamat terlindungi dan meningkatkan dukungan bagi light client. Saldo dan transaksi terlindungi Anda tidak terpengaruh.
 
-Apakah penambang harus menerima imbalan secara terlindungi sekarang? Tidak. Coinbase terlindungi bersifat opsional. Output coinbase transparan tetap didukung, sehingga penambang dapat memilih salah satu di antaranya.
+</FaqItem>
 
-Mengapa coinbase terlindungi menggunakan Sapling dan bukan pool Sprout yang lebih lama? Karena desain Sapling yang lebih efisien membuat proses shielding secara langsung di dalam coinbase menjadi praktis. Pool Sprout sebelumnya terlalu boros sumber daya untuk melakukannya.
+<FaqItem q="Apa itu coinbase terlindungi?">
 
-Apa yang berubah bagi light client? Header blok kini melakukan komitmen terhadap Merkle Mountain Range atas blok-blok sebelumnya melalui field `hashLightClientRoot`. Hal ini memungkinkan light client dan chain lainnya memverifikasi proof-of-work dari Zcash dengan proof berukuran kecil secara logaritmik, alih-alih menggunakan seluruh chain.
+Coinbase adalah transaksi yang membayarkan imbalan blok. Heartwood memungkinkan imbalan itu masuk ke alamat Sapling terlindungi, bukan alamat transparan. Alamat dan nilai output tersebut bersifat publik.
+
+</FaqItem>
+
+<FaqItem q="Apakah penambang kini harus menerima imbalan secara terlindungi?">
+
+Tidak. Coinbase terlindungi bersifat opsional. Output coinbase transparan tetap didukung, sehingga penambang dapat memilih salah satunya.
+
+</FaqItem>
+
+<FaqItem q="Mengapa coinbase terlindungi menggunakan Sapling, bukan pool Sprout yang lebih lama?">
+
+Karena peningkatan performa Sapling membuatnya layak dilakukan. Larangan coinbase terlindungi sebelumnya juga telah diperluas hingga mencakup output Sapling, untuk menjaga peningkatan sebelumnya tetap sederhana, dan Heartwood mencabut larangan itu.
+
+</FaqItem>
+
+<FaqItem q="Apa yang berubah bagi light client?">
+
+Kini header blok berkomitmen pada Mountain Range Merkle dari blok-blok sebelumnya melalui kolom hashLightClientRoot. Dengan begitu, light client dan chain lain dapat memverifikasi proof-of-work Zcash menggunakan proof berukuran logaritmik, alih-alih mengunduh setiap header.
+
+</FaqItem>
 
 ## Uji pemahaman Anda
 
-Sebelum Heartwood, mengapa imbalan blok yang dibayarkan kepada penambang muncul secara publik, dan apa yang diubah oleh Heartwood?
+**Sebelum Heartwood, mengapa imbalan blok yang dibayarkan kepada penambang terlihat oleh publik, dan apa yang diubah oleh Heartwood?**
 
-<details>
-<summary>Jawaban</summary>
+Output Coinbase harus transparan, sehingga imbalan yang baru dicetak untuk penambang selalu masuk ke alamat transparan publik yang dapat diperiksa siapa saja. Heartwood mengubah aturan konsensus (ZIP 213) sehingga transaksi coinbase boleh berisi output Sapling, memungkinkan penambang menerima imbalan langsung ke alamat terlindungi.
 
-Output dari Coinbase harus bersifat transparan, sehingga imbalan yang baru dicetak oleh penambang selalu masuk ke alamat transparan publik yang dapat diperiksa oleh siapa saja. Heartwood mengubah aturan konsensus (ZIP 213) sehingga transaksi coinbase dapat berisi output Sapling, yang memungkinkan penambang menerima imbalan mereka secara langsung ke alamat terlindungi.
-</details>
+## Sumber
 
-### Sumber Daya
+- [ZIP 250: Penerapan Peningkatan Jaringan Heartwood](https://zips.z.cash/zip-0250)
+- [ZIP 213: Coinbase Coinbase Terlindungi](https://zips.z.cash/zip-0213)
+- [ZIP 221: FlyClient - Perubahan pada Lapisan Konsensus](https://zips.z.cash/zip-0221)
+- [Heartwood peningkatan jaringan](https://z.cash/upgrade/heartwood/)
 
-[ZIP 250: Penerapan Peningkatan Jaringan Heartwood](https://zips.z.cash/zip-0250)
+## Lihat juga
 
-[ZIP 213: Coinbase Terlindungi ](https://zips.z.cash/zip-0213)
-
-[ZIP 221: FlyClient - Perubahan Lapisan Konsensus](https://zips.z.cash/zip-0221)
-
-Peningkatan jaringan [ Heartwood ](https://z.cash/upgrade/heartwood/)
-
-### Lihat juga
-
-[Zcash Peningkatan Jaringan](../start-here/network-upgrades)
-
-[Pool terlindungi](../using-zcash/shielded-pools)
-
-Dompet [](../using-zcash/wallets)
-
-[zk-SNARKs](../zcash-tech/zk-snarks)
-
-[Electric Coin Company](../zcash-organizations/electric-coin-company)
-
-[Zcash Foundation](../zcash-organizations/zcash-foundation)
-
----
+- [Zcash Peningkatan Jaringan](../start-here/network-upgrades)
+- [Pool Terlindungi](../using-zcash/shielded-pools)
+- [Dompet](../using-zcash/wallets)
+- [zk-SNARKs](../zcash-tech/zk-snarks)
+- [Electric Coin Company](../zcash-organizations/electric-coin-company)
+- [Zcash Foundation](../zcash-organizations/zcash-foundation)
 
 ## Halaman Terkait
 
-- [Sapling](./Sapling.md) — mekanisme efisien yang membuat coinbase terlindungi menjadi mungkin
+- [Sapling](./Sapling.md) — mekanisme efisien yang memungkinkan coinbase terlindungi
 - [Canopy](./Canopy.md) — peningkatan berikutnya dalam rangkaian ini
-- [Full Node](./Full_Nodes.md) — apa yang masih diberikan oleh verifikasi penuh
-- [Apa yang Dapat Dilihat oleh Block Explorer](./What_a_Block_Explorer_Can_See.md) — apa yang diungkapkan oleh coinbase transparan dibandingkan coinbase terlindungi
+- [Full Node](./Full_Nodes.md) — fungsi yang tetap disediakan oleh verifikasi penuh
+- [Yang Dapat Dilihat Penjelajah Blok](./What_a_Block_Explorer_Can_See.md) — informasi yang diungkap coinbase transparan dibandingkan coinbase terlindungi
 
-Seri: Indeks Peningkatan Jaringan [](../start-here/network-upgrades) · Sebelumnya: [Blossom](../zcash-tech/blossom) · Berikutnya: [Canopy](../zcash-tech/canopy)
+---
+
+Seri: [Indeks Peningkatan Jaringan](../start-here/network-upgrades) · Sebelumnya: [Blossom](../zcash-tech/blossom) · Berikutnya: [Canopy](../zcash-tech/canopy)

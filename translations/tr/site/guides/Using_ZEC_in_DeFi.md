@@ -120,11 +120,9 @@ Daha fazla bilgi için: <br /> 1. [THORChain Görüş](https://thorchain.org/vis
 
 ## Templar Protokolü
 
-[Templar Protokolü](https://www.templarfi.org/), gizliliği koruyan finansal çözümler geliştirmeye odaklanan bir DeFi protokolüdür.
+[Templar Protocol](https://app.templarfi.org/), NEAR üzerinde aşırı teminatlandırılmış bir kredi protokolüdür. Her piyasa, bir teminat varlığını bir borç alma varlığıyla eşleştiren, yalıtılmış ve değiştirilemez bir akıllı sözleşmedir (smart contract). Diğer Zincirlerde tutulan teminatlar, [NEAR Intents](https://docs.near.org/chain-abstraction/intents/overview) aracılığıyla NEAR’a ulaşır.
 
-DeFi kavramlarını blokzincir gizlilik teknolojisiyle birleştiren Templar Protokolü, kullanıcıların hassas verilerini korurken açık kalan finansal uygulamalar oluşturmayı amaçlar.
-
-Zcash ekosistemi açısından bu yaklaşım, sıfır bilgi teknolojisine dayalı gizliliği koruyan finans geliştirme vizyonuyla örtüşür. Gizlilik teknolojisinin DeFi ile entegrasyonu, daha güvenli, gizli ve kullanıcı odaklı finansal hizmetlerin oluşturulmasını sağlar.
+Zcash ekosistemi için Templar, Stellar üzerinde USDC borç almak üzere ZEC varlığını (NEAR Intents aracılığıyla) teminat (collateral) olarak kabul eden bir piyasa listeler. Bu, ZEC sahiplerinin pozisyonlarını satmadan pozisyonlarına karşı borç almalarını sağlar. Kullanmadan önce [Templar risk parametrelerindeki](https://docs.templarfi.org/guide/risk-parameters.html) güncel teminat oranlarını ve oracle kaynaklarını kontrol edin ve teminat değeri düşerse borç verme pozisyonlarının tasfiye edilebileceğini unutmayın.
 
 Daha fazla bilgi için: [Templar Protokolü Bilgi](https://docs.templarfi.org/guide/)
 
@@ -172,7 +170,7 @@ Daha fazla bilgi: [Aerodrome Slipstream](https://aerodrome.finance/swap?from=0x8
 
 Base ağında Uniswap V3, likidite sağlayıcılarının sermayeyi belirli bir fiyat aralığında tahsis etmesine olanak tanıyan yoğunlaştırılmış likidite sistemi sunar.
 
-Uniswap V3Base üzerinde cbZEC desteği, kullanıcıların şunları yapmasını sağlar:
+Uniswap V3 Base üzerinde cbZEC desteği, kullanıcıların şunları yapmasına olanak tanır:
 
 - cbZEC izin gerektirmeden alıp satmak.
 - cbZEC işlem çiftleri için likidite sağlamak.

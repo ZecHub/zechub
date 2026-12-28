@@ -1,142 +1,66 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Creators_and_Tips.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Editar página"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash Herramientas [Tools] para creadores: Plataformas de propinas y perfiles
+# Zcash Herramientas para creadores
 
-> **Una guía completa sobre herramientas de propinas y perfiles que preservan la privacidad, creadas en Zcash para creadores de contenido, cypherpunks y la comunidad consciente de la privacidad [privacy].**
+Dos herramientas de la comunidad permiten que los creadores reciban pagos en ZEC sin revelar sus ingresos. Zcash.me publica un perfil con tu dirección, y TIPZ permite que tus fans te den propinas en otras criptomonedas mientras tú recibes ZEC blindado. Ambos son proyectos de terceros, así que revisa los sitios por tu cuenta antes de enviar fondos.
 
----
+## De un vistazo
 
-## Tabla de contenidos
+| | Zcash.me | TIPZ |
+|---|---|---|
+| **Qué es** | Directorio de perfiles verificados de Zcash | Enlace privado para recibir propinas |
+| **Sitio web** | [zcash.me](https://zcash.me/) | [tipz.cash](https://tipz.cash/) |
+| **Cuenta de X** | [@zcashme](https://x.com/zcashme) | [@tipz_cash](https://x.com/tipz_cash) |
+| **Tu enlace** | `zcash.me/[username]` | `tipz.cash/@[username]` |
+| **Quién paga** | El remitente usa su propia cartera y envía ZEC | El fan paga en ETH, USDC, USDT o SOL, que se convierten a ZEC |
+| **Comisión de la plataforma** | No se indica ninguna | 0% de comisión de la plataforma |
 
-1. [Zcash.me](#zcashme)
-2. [TIPZ](#tipz)
-   - [Por qué la privacidad es importante para los creadores](#why-privacy-matters-for-creators)
-3. [Visual / Analogía](#visual--analogy)
-4. [Páginas relacionadas](#related-pages)
+## Zcash.me
 
----
+Zcash.me es un directorio de perfiles, un «Linktree de Zcash». Cada perfil muestra un nombre, una breve biografía, enlaces a redes sociales y una dirección unificada que se puede copiar, además de una insignia de verificación para las cuentas confirmadas.
 
-## En resumen
+### Configurar un perfil
 
-* Dos herramientas Zcash ayudan a los creadores a recibir pagos de forma privada. Zcash.me te ofrece una página de perfil con tu dirección blindada [shielded], y TIPZ permite que los seguidores te envíen propinas.
-* Con Zcash.me, compartes un enlace, `zcash.me/[username]`, que muestra tu dirección unificada y tus cuentas sociales.
-* Con TIPZ, los seguidores pueden dar propinas en otras criptomonedas, y cada propina te llega como ZEC blindado.
-* Ambas herramientas solicitan tu dirección unificada (`u1...`).
-* Las propinas a una dirección blindada mantienen tus ingresos y saldo fuera de la vista pública.
+1. Abre [zcash.me](https://zcash.me/) y selecciona **Unirse**.
+2. Elige un nombre de usuario y añade una biografía y una foto de perfil.
+3. Pega tu dirección unificada (`u1...`). Usa un receptor blindado para que los pagos sigan siendo privados.
+4. Vincula tu cuenta de X y otros perfiles para obtener la insignia de verificación.
+5. Comparte tu enlace, `zcash.me/[yourusername]`.
 
-## Explicación principal
+## TIPZ
 
-### Zcash.me
+TIPZ es un protocolo privado para que los creadores reciban propinas. Los fans abren tu enlace, eligen una cantidad y, si quieren, añaden una nota cifrada. Pueden pagar en ETH, USDC, USDT o SOL; el pago se enruta y se convierte para que tú recibas ZEC blindado.
 
-![Zcash.me Logo](/content-images/_unavailable.svg)
+| El fan paga con | Red |
+|---|---|
+| ETH | Ethereum |
+| USDC, USDT | Varias cadenas |
+| SOL | Solana |
+| ZEC | Zcash directamente |
 
-#### Descripción general
+Lo que anuncia el proyecto:
 
-**Zcash.me** es un directorio de perfiles y plataforma de descubrimiento que facilita a cualquiera encontrar y enviar ZEC a usuarios de Zcash. Funciona como el «Linktree para Zcash»: una forma sencilla de compartir tu dirección blindada y tu presencia social con un único enlace.
+- **Sin comisión de la plataforma**, y las propinas no son custodiadas, así que los fondos van a tu propia cartera.
+- **Entrega blindada**, para que tu saldo y tus ingresos no sean visibles en la cadena.
+- **Notas privadas** que acompañan a la propina.
+- **Sin KYC** y sin una cuenta que puedan suspender.
 
-| Elemento              | Detalles |
-|-------------------|---------|
-| **Sitio web**       | [https://zcash.me/](https://zcash.me/) |
-| **Twitter**       | [@zcashme](https://x.com/zcashme) |
-| **Formato de perfil**| `zcash.me/[username]` |
-| **Estado**        | Activo (con funciones en desarrollo) |
+La conversión se realiza a las tasas del mercado y la liquidación tarda unos minutos, según el sitio. El fan podría tener que pagar igualmente las comisiones de red y de puente.
 
-#### Características principales
+## Cómo fluyen las propinas
 
-##### Actualmente disponibles
-- **Páginas de perfil personalizadas** - Página personalizada con nombre de usuario, biografía, avatar y ubicación
-- **Visualización de dirección blindada** - Botón para copiar con un clic tu dirección unificada
-- **Integración de enlaces sociales** - X, LinkedIn, Telegram y sitios web personalizados
-- **Sistema de verificación** - Insignia de verificación para la confianza de la comunidad
-- **Clasificación de referidos** - Sigue a los principales referidores y líderes de la comunidad
-- **Estado de actividad** - Muestra la última hora de actividad.
-
-##### Próximamente
-| Función            | Descripción |
-|--------------------|-------------|
-| Mapa de ubicaciones       | Encuentra usuarios de Zcash cercanos |
-| Estadísticas de la plataforma| Consulta métricas de crecimiento |
-| Encuestas comunitarias    | Vota sobre temas del ecosistema |
-| Noticias y anuncios | Actualizaciones oficiales |
-| Foro              | Debate comunitario |
-| Aplicación móvil         | Experiencia móvil completa |
-
-#### Primeros pasos
-1. Visita [https://zcash.me/](https://zcash.me/) y haz clic en **Unirse**.
-2. Elige un nombre de usuario único, añade una biografía y una foto de perfil.
-3. Pega tu dirección unificada de Zcash (`u1...`)
-4. Conecta tus cuentas sociales.
-5. Comparte tu enlace: `zcash.me/[yourusername]`
-
----
-
-### TIPZ
-
-![TIPZ Logo](/content-images/BbXM8cDV_400x400-e6071ba983.webp)
-
-#### Descripción general
-
-**TIPZ** es un **protocolo privado de propinas** diseñado específicamente para creadores y cypherpunks. Los seguidores dan propinas en cualquier criptomoneda importante; se convierte automáticamente y se entrega como **ZEC blindado**.
-
-| Elemento              | Detalles |
-|-------------------|---------|
-| **Sitio web**       | [https://tipz.cash/](https://tipz.cash/) |
-| **Twitter**       | [@tipz_cash](https://x.com/tipz_cash) |
-| **Formato de perfil**| `tipz.cash/@[username]` |
-| **Estado**        | Activo |
-
-> *«tipz.cash es un protocolo privado de propinas para creadores y cypherpunks.»*
-
-#### Por qué la privacidad es importante para los creadores
-
-##### Libertad financiera
-- 0 % de tarifas de plataforma
-- Sin custodia y autocustodia
-- Sin intermediarios
-
-##### Diseño centrado en la privacidad
-- Cada propina llega como ZEC blindado.
-- Saldo privado de la billetera [wallet]
-- Mensajería cifrada [encryption] con propinas
-- Opción de anonimato completo para el creador
-
-##### Pagos cross-chain
-| Moneda | Red [chain] |
-|----------|---------|
-| ETH      | Ethereum |
-| USDC     | Múltiples cadenas |
-| SOL      | Solana |
-| ZEC      | Zcash directo |
-
-##### Protección del creador
-- Sin riesgo de desplatformación
-- Resistente a la censura
-- No se requiere KYC
-
----
-
-## Visual / Analogía
-
-Un tarro de propinas sobre el mostrador de una cafetería es de vidrio. Todos en la sala ven quién deja una moneda y cuán lleno está el tarro.
-
-Una dirección blindada funciona como un buzón cerrado con una ranura. Los seguidores dejan un sobre con una moneda y una nota [note], y solo el creador abre la caja. TIPZ añade un exchange de divisas en la puerta: un seguidor puede llegar con ETH o SOL, y lo que termina en el buzón es ZEC.
+Un frasco para propinas en el mostrador de una cafetería es de vidrio: todos ven quién echa una moneda y cuánto contiene. Una dirección blindada es como un buzón cerrado con una ranura. Los fans echan una moneda y una nota, y solo el propietario abre el buzón. TIPZ añade un cambio de divisas en la puerta, así que un fan puede llegar con ETH o SOL y lo que acaba en el buzón es ZEC.
 
 ```
-TIPZ Payment Flow
-
-Fan -> tipz.cash Protocol -> Creator's Wallet (Shielded ZEC)
-
-Fan selects amount + message -> Protocol auto-converts -> Creator receives private shielded ZEC.
+Fan (ETH / USDC / USDT / SOL)  ->  TIPZ routing and conversion  ->  Your shielded ZEC address
 ```
 
 ## Páginas relacionadas
 
-- [Direcciones unificadas](/using-zcash/unified-addresses): la dirección de `u1...` que solicitan ambas herramientas.
-- [Billeteras](/using-zcash/wallets): elige una billetera para recibir propinas blindadas.
-- [Memos](/using-zcash/memos): cómo una nota privada viaja con un pago blindado.
-- [URI de solicitud de pago](/using-zcash/payment-request-uris): un enlace de `zcash:` o código QR que solicita una cantidad determinada.
-- [Procesadores de pago](/using-zcash/payment-processors): herramientas para vender bienes y servicios por ZEC.
-
-**Última actualización:** Octubre de 2026
+- [Direcciones unificadas](/using-zcash/unified-addresses): la dirección `u1...` que piden ambas herramientas.
+- [Monederos](/using-zcash/wallets): elige una cartera para recibir propinas blindadas.
+- [Notas](/using-zcash/memos): cómo se transmite una nota privada con un pago blindado.
+- [URI de solicitudes de pago](/using-zcash/payment-request-uris): un enlace o código QR de `zcash:` que solicita una cantidad fija.
+- [Procesadores de pagos](/using-zcash/payment-processors): herramientas para vender productos y servicios por ZEC.

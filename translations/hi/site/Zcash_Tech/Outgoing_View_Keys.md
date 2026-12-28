@@ -1,4 +1,4 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Outgoing_Viewing_Keys.md" target="_blank">
+<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Outgoing_View_Keys.md" target="_blank">
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
@@ -30,7 +30,7 @@
 
 एक सुविधाजनक कंस्ट्रक्टर किसी एकल 32-बाइट मान से `Custom` नीति बनाता है, ताकि बाहरी और आंतरिक दोनों OVK एक ही की हों।
 
-![आउटगोइंग व्यूइंग की नीतियों की तुलना](/content-images/ovk-policies.webp)
+![Outgoing Viewing Key policy comparison](/content-images/ovk-policies.webp)
 
 [OvkPolicy दस्तावेज़ीकरण](https://zcash.github.io/librustzcash/rustdoc/latest/zcash_client_backend/wallet/enum.OvkPolicy.html) और [ZIP 310](https://zips.z.cash/zip-0310) देखें।
 

@@ -1,86 +1,62 @@
-# Mantener registros con ZEC blindado [shielded]
+# Llevar registros con ZEC protegido
 
-## TL;DR
+<span>Principiante - 6 min</span>
 
-- Los fondos blindados son privados, pero aún puedes mantener registros financieros completos y ordenados
-- Los memos actúan como partidas en tu libro mayor, como un número de factura o el motivo de un pago
-- Una clave de visualización [viewing key] te permite a ti, o a alguien que elijas como un contador, revisar tu historial sin hacerlo público
-- Puedes sumar los ingresos y gastos de cualquier período, que es lo que necesitas para informes o impuestos
-- Nada de esto debilita tu privacidad [privacy], porque tú decides quién ve qué
+ZEC protegido es privado para el público, pero no para ti. Tu cartera puede mostrarte todo tu historial, y una clave de visualización te permite compartirlo con un contador según tus propias condiciones. Puedes llevar una contabilidad ordenada y declarar tus ingresos sin hacer pública ninguna transacción.
 
-<br/>
+Esta guía está dirigida a trabajadores independientes y pequeñas empresas que reciben pagos en ZEC, y a cualquiera que necesite preparar registros para un contador o para efectos fiscales.
 
-## ¿Para quién es esto?
+## Lo que necesitas
 
-- Trabajadores autónomos y pequeñas empresas que reciben pagos en ZEC
-- Cualquier persona que necesite llevar la contabilidad mientras mantiene su privacidad
-- Personas que preparan registros para un contador o para impuestos
+- Una cartera que muestre tu historial completo de transacciones y los memos. Consulta [directorio de billeteras](/wallets).
+- Una hoja de cálculo o una herramienta de contabilidad para llevar tu libro mayor.
+- El hábito de añadir un [nota](/using-zcash/memos) claro a los pagos que puedas etiquetar.
 
-<br/>
+## Cómo llevar tus registros
 
-## El desafío
+### Paso 1: Acuerda un formato para los memos
 
-La privacidad y el mantenimiento de registros pueden parecer opuestos. Si tus transacciones [transactions] están blindadas, las cantidades y direcciones están ocultas al público, así que ¿cómo mantienes una contabilidad adecuada o muestras tus ingresos a un contador?
+Una transacción protegida puede incluir un memo cifrado. Úsalo como una partida en tu libro mayor: un número de factura, un código de proyecto o una nota breve, como «alquiler de marzo». Acuerda el formato con tus clientes, por ejemplo, usar solo el número de factura, para que luego sea sencillo asociar los pagos con las facturas. No incluyas datos sensibles en los memos, porque cualquiera que tenga acceso a la cartera o a una clave de visualización puede leerlos.
 
-Con Zcash esto es una falsa disyuntiva. Las transacciones blindadas ocultan tu actividad de todos de forma predeterminada, pero Zcash también te ofrece herramientas [tools] para divulgar tus propios registros a las personas que los necesitan, según tus condiciones. Mantienes tu privacidad ante el mundo y eres transparente con tu contador al mismo tiempo.
+### Paso 2: Separa clientes y propósitos
 
-<br/>
+Usa una dirección distinta para cada cliente o propósito. Así, cada flujo de pagos queda separado en tu historial y no tendrás que desenredarlos al final del año.
 
-## Los memos son tu libro mayor
+### Paso 3: Revisa tu historial con regularidad
 
-Cada transacción blindada (z a z) puede incluir un [memo](/using-zcash/memos) cifrado [encrypted]. Para el mantenimiento de registros, el memo es donde escribes el motivo del pago: un número de factura, el nombre de un cliente, un código de proyecto o una nota breve como «Alquiler de marzo».
+Tu cartera guarda las claves que descifran tus transacciones protegidas, así que puede mostrar cada pago con su fecha, importe, dirección y memo. Revísalo cada mes, no solo al final del año, para detectar errores mientras aún recuerdas el contexto.
 
-Como el memo viaja con la transacción y solo puede ser leído por las partes involucradas, se convierte en una partida privada de tus libros. Cuando tú o tu cliente incluís un memo claro en cada pago, tu historial de transacciones se transforma en un libro mayor utilizable en lugar de una lista de cantidades sin contexto.
+### Paso 4: Registra cada pago en tus libros
 
-Un hábito sencillo: acuerda con los clientes incluir siempre el número de factura en el memo. Más adelante, relacionar los pagos con las facturas se vuelve sencillo.
+Para cada pago, anota:
 
-<br/>
+- La fecha y la hora
+- El importe en ZEC
+- El valor en tu moneda local en ese momento y la fuente del precio que utilizaste
+- El memo o la referencia de la factura
+- El ID de la transacción
 
-## Revisar tu propio historial
+### Paso 5: Calcula los totales por período
 
-Para llevar la contabilidad, necesitas ver tu propia actividad. Tu billetera [wallet] contiene las claves que descifran tus transacciones blindadas, por lo que puede mostrarte la imagen completa: fechas, cantidades, cuáles fueron recibidas, cuáles fueron enviadas y los memos adjuntos.
+Suma lo que recibiste y enviaste durante cualquier período que necesites: un mes, un trimestre o un año. Los memos uniformes te permiten agrupar los pagos por propósito, no solo por fecha e importe.
 
-Esta es la parte que el público no puede ver, pero tú sí, porque los datos son tuyos. Revisar tu historial regularmente, en lugar de hacerlo al final del año, mantiene tus registros precisos y facilita detectar errores.
+### Paso 6: Comparte la información con tu contador mediante una clave de visualización
 
-<br/>
+Cuando otra persona necesite ver tu actividad, comparte un [clave de visualización](/zcash-tech/viewing-keys). Una clave de visualización completa es de solo lectura: muestra las transacciones entrantes y salientes de la cuenta, con sus importes y memos, pero no permite mover tus fondos. Esto se denomina divulgación selectiva. Tu contador ve lo que necesita, tu dinero sigue bajo tu control y el público no ve nada. Nunca compartas tu clave de gasto ni tu frase de recuperación.
 
-## Compartir registros con un contador
+## Una nota sobre los impuestos
 
-Cuando necesitas que otra persona vea tu actividad blindada, como un contador o auditor, no tienes que entregar tus claves de gasto [spending key] ni hacer público nada. Compartes una [clave de visualización](/zcash-tech/viewing-keys).
-
-Una clave de visualización completa es de solo lectura. Permite a quien la posee ver las transacciones entrantes y salientes de una dirección, incluidas las cantidades y los memos, pero nunca le permite mover tus fondos. Eso la convierte en lo seguro para entregar a un contador. Obtiene exactamente la visibilidad que necesita, tu dinero sigue bajo tu control y el resto del mundo sigue sin ver nada.
-
-Esto se llama divulgación selectiva [selective disclosure], y es una de las razones prácticas por las que Zcash blindado funciona a favor de una contabilidad honesta en lugar de en su contra.
-
-<br/>
-
-## Sumar un período
-
-Para la mayoría de los informes, necesitas totales de un período: cuánto recibiste este trimestre, cuánto enviaste, tu posición neta. Como puedes revisar tu propio historial completo, puedes sumarlos para cualquier período que elijas: un mes, un trimestre o un año.
-
-Mantener los memos coherentes lo facilita, porque puedes agrupar los pagos según su motivo, no solo por fecha y cantidad.
-
-<br/>
-
-## Una nota sobre impuestos
-
-Las normas fiscales difieren según el país y cambian con el tiempo, por lo que esta es información general y no asesoramiento fiscal. En muchos lugares, recibir o disponer de criptomonedas puede tener consecuencias fiscales, y es posible que debas mantener registros de lo que recibiste, cuándo lo recibiste y su valor en ese momento.
-
-La buena noticia es que Zcash blindado no te impide cumplir estas obligaciones. Puedes mantener registros privados completos, sumarlos para el período que exija tu autoridad fiscal y divulgarlos a un contador o autoridad fiscal mediante una clave de visualización, sin hacer pública tu actividad. Si no estás seguro de cuáles son tus obligaciones, habla con un profesional cualificado en tu país.
-
-<br/>
+Las normas fiscales varían según el país y cambian con el tiempo, por lo que esto es información general, no asesoramiento fiscal. En muchos lugares, recibir o disponer de criptomonedas puede tener consecuencias fiscales, y es posible que debas llevar un registro de lo que recibiste, cuándo lo recibiste y cuánto valía en ese momento. Zcash protegido no te impide cumplir con esas obligaciones: puedes llevar registros privados completos, calcular los totales del período que exija la autoridad correspondiente y divulgarlos con una clave de visualización. Si no tienes claro qué se aplica en tu caso, consulta a un profesional cualificado de tu país.
 
 ## Errores comunes que debes evitar
 
-- Omitir los memos, lo que te deja con cantidades y sin contexto al final del año
-- Reutilizar una dirección para todo, lo que dificulta separar clientes o propósitos
-- Esperar hasta la temporada de impuestos para revisar un año de historial en vez de mantener los registros sobre la marcha
-- Compartir una clave de gasto cuando una clave de visualización de solo lectura es todo lo que necesita un contador
+- **Omitir los memos.** Al final del año tendrás importes, pero ningún contexto.
+- **Reutilizar una sola dirección para todo.** Cuesta más separar los clientes y los propósitos.
+- **Esperar a la temporada de impuestos.** Revisar todo un año de una vez lleva tiempo y propicia errores.
+- **Compartir una clave de gasto.** Una clave de visualización de solo lectura es todo lo que necesita un contador.
 
-<br/>
+## Relacionado
 
-## Páginas relacionadas
-
-- [Memos](/using-zcash/memos) - cómo funcionan los memos cifrados
-- [Claves de visualización](/zcash-tech/viewing-keys) - cómo exportar y compartir acceso de solo lectura
-- [Configuración de privacidad para trabajadores autónomos](/zcash-use-cases/freelance-privacy-setup) - recibir ingresos de forma privada, el paso previo a mantener registros
+- [Notas](/using-zcash/memos): cómo funcionan los memos cifrados
+- [Claves de visualización](/zcash-tech/viewing-keys): cómo exportar y compartir acceso de solo lectura
+- [Configuración de privacidad para freelancers](/zcash-use-cases/freelance-privacy-setup): recibir ingresos de forma privada, el paso previo a llevar registros

@@ -4,55 +4,41 @@
 
 # Arborist Calls
 
-Les Zcash Arborist Calls sont des réunions récurrentes consacrées au développement du protocole. Elles portent sur la planification des mises à niveau du réseau, sur le travail d'implémentation des nœuds de consensus, sur les dépendances des portefeuilles et de l'infrastructure, ainsi que sur la recherche autour du protocole.
+Les Arborist Calls sont des réunions récurrentes consacrées au développement du protocole, organisées par le Zcash Foundation. Elles portent sur la planification des mises à niveau du réseau, le travail d’implémentation des nœuds de consensus, les dépendances des portefeuilles et de l’infrastructure, ainsi que la recherche sur le protocole. Tout le monde peut suivre les discussions, et chaque appel est enregistré.
 
-La page officielle des Arborist Calls est tenue à jour par la Zcash Foundation :
+<LinkButton href="/arborist-calls" label="Rechercher dans les archives des appels" emphasis="strong" />
 
-**[https://zfnd.org/arborist-calls/](https://zfnd.org/arborist-calls/)**
+<OrgLinks items='[{"label":"Page de la fondation","href":"https://zfnd.org/arborist-calls/"},{"label":"Meeting notes","href":"https://github.com/ZcashCommunityGrants/arboretum-notes"},{"label":"YouTube liste de lecture","href":"https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"},{"label":"Zcash R&D Discord","href":"https://discord.gg/xpzPR53xtU"},{"label":"Community forum","href":"https://forum.zcashcommunity.com/"}]' />
 
-<p>
-  <a
-    href="/arborist-calls"
-    className="inline-flex items-center rounded-lg bg-yellow-400 px-4 py-2 font-semibold text-black hover:bg-yellow-300"
-  >
-    Rechercher dans les archives des appels
-  </a>
-</p>
+## Sujets abordés lors des appels
+
+- Planification des mises à niveau du réseau et logistique de déploiement
+- Problèmes d’implémentation des nœuds de consensus
+- Dépendances liées aux portefeuilles, aux SDK et à l’infrastructure lightwallet
+- Recherche sur le protocole et propositions ouvertes
+
+## Enregistrements
+
+<VideoCarousel list="PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G" label="Enregistrements de la chaîne Zcash Foundation" compact="true" />
 
 ## Comment participer
 
-Les appels alternent entre deux créneaux horaires récurrents afin que des contributeurs de différentes régions puissent y prendre part. Consultez la page officielle des Zcash Foundation pour obtenir les fichiers de calendrier et les liens Zoom à jour :
+Les appels alternent entre deux créneaux récurrents afin que les contributeurs de différentes régions puissent y participer. L’un d’eux a lieu à **15:00 UTC**. La page [Zcash Foundation de Arborist Calls](https://zfnd.org/arborist-calls/) fait foi pour les fichiers de calendrier, les inscriptions et les liens de réunion, car ces liens peuvent changer.
 
-- Créneau de **15:00 UTC**
+## Notes et ordres du jour
 
-La page de la Fondation fait foi pour les liens d'inscription, les fichiers de calendrier et l'accès aux réunions, car les liens des réunions peuvent changer.
-
-## Notes, ordres du jour et enregistrements
-
-- Ordres du jour complets et comptes rendus : [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes)
-- Archives consultables sur ce wiki : [archives des Arborist Calls](/arborist-calls)
-- Enregistrements récents : [playlist des Arborist Calls Zcash](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G)
-- Discussions R&D sur Zcash : [Zcash R&D Discord](https://discord.gg/xpzPR53xtU)
-- Discussions approfondies : [forum communautaire Zcash](https://forum.zcashcommunity.com/)
+- [notes de l’arboretum](https://github.com/ZcashCommunityGrants/arboretum-notes) : ordres du jour complets et comptes rendus
+- [Arborist Calls archives](/arborist-calls) : liste consultable de tous les appels de ce wiki, avec leurs notes
+- [Zcash liste de lecture des appels Arborist](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G) : enregistrements sur YouTube
 
 ## Qui devrait participer
 
-Les Arborist Calls sont utiles pour :
+- Ingénieurs et chercheurs spécialisés dans les protocoles
+- Développeurs d’infrastructures pour les nœuds, les portefeuilles, les SDK et lightwallet
+- Bénéficiaires de subventions dont le travail concerne le consensus, les mises à niveau du réseau ou les dépendances du protocole
+- Membres de la communauté qui souhaitent suivre la prise de décision technique en public
 
-- Les ingénieurs et chercheurs spécialisés dans le protocole
-- Les développeurs de nœuds, de portefeuilles, de SDK et d'infrastructures de portefeuilles légers
-- Les bénéficiaires de subventions dont les travaux touchent au consensus, aux mises à niveau du réseau ou aux dépendances du protocole
-- Les membres de la communauté qui souhaitent suivre publiquement les prises de décision techniques
+## Participer à la discussion
 
-## Playlist
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=lFFtNRmUsdmSQ1qM&list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"
-    title="Zcash Arborist Call Playlist"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+- [Zcash R&D Discord](https://discord.gg/xpzPR53xtU)
+- [Zcash forum communautaire](https://forum.zcashcommunity.com/) pour les discussions approfondies

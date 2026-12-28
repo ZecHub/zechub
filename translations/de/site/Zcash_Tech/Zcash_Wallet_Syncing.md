@@ -1,95 +1,135 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Zcash_Wallet_Syncing.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Seite bearbeiten"/>
 </a>
 
-# Synchronisierung von Zcash Wallets
+# Zcash Wallet-Synchronisierung
 
-## TL;DR
+> Durch die Synchronisierung findet eine Wallet ihre eigenen geschützten Guthaben. Sie ist langsam, weil Zcash einen Server nicht für sich suchen lassen kann und daher jede Wallet einen Teil der Arbeit selbst erledigen muss.
 
-* Da abgeschirmte Zcash Transaktionen ihre Details verbergen, kann ein Server nicht einfach den Kontostand eines Wallets abfragen, wie er es bei transparenten Coins wie Bitcoin oder Ethereum kann.
-* Light Wallets laden kleine „Compact Blocks“ von einem spezialisierten Server (lightwalletd) herunter und entschlüsseln die relevanten Daten selbst mit ihren privaten Schlüsseln.
-* Das Entschlüsseln und Verarbeiten dieser Blöcke braucht Zeit, daher verwenden Wallets schnellere Synchronisierungsmethoden, damit du deine Gelder früher nutzen kannst.
-* Bemerkenswerte Ansätze: Warp Sync (YWallet), Spend-before-sync (Zcash Mobile Wallet SDK V2), Blaze Sync (Zecwallet) und das vorgeschlagene DAGSync.
-* Diese Methoden tauschen im Allgemeinen zusätzlichen Speicher oder Rechenleistung gegen eine schnellere Synchronisierung ein.
+## Kurzfassung
 
-## Grundlegende Erklärung
+- Ein Server kann ein geschütztes Guthaben nicht so abfragen wie bei Bitcoin, weil geschützte Transaktionen ihre Details verbergen.
+- Light-Wallets laden kleine kompakte Blöcke von einem Server wie lightwalletd herunter und entschlüsseln die relevanten Daten lokal mit ihren Schlüsseln.
+- Das Entschlüsseln und Verarbeiten dieser Blöcke dauert, deshalb nutzen Wallets schnellere Methoden, damit du früher Geld ausgeben kannst.
+- Die meisten dieser Methoden tauschen zusätzlichen Speicher- oder Rechenaufwand gegen mehr Geschwindigkeit ein.
 
-### Wie die Zcash Synchronisierung funktioniert
+## Warum die Synchronisierung schwierig ist
 
-Zcash verwendet Zero-Knowledge-Proofs, um Transaktionsdetails vor unbefugten Parteien abzuschirmen. Diese Privatsphäre erschwert die Synchronisierung für Light Wallets, da sie die vollständige Blockchain nicht lokal speichern und sich stattdessen auf einen Server für die notwendigen Informationen verlassen. Bei Bitcoin oder Ethereum können Server die Blockchain indexieren und Kontodaten schnell zurückgeben. Bei Zcash kann der Server jedoch keine Transaktionsdetails sehen. Wie kann ein Light Wallet also seinen Kontostand und Verlauf synchronisieren, ohne die gesamte Blockchain selbst herunterzuladen und zu entschlüsseln?
+Zcash verwendet Zero-Knowledge-Beweise, um Transaktionsdetails vor Außenstehenden zu verbergen. Stell dir die Blockchain als riesigen Postraum voller verschlossener Boxen vor. Bei einer transparenten Coin kann der Angestellte die Beschriftungen lesen und dir sagen, welche Boxen dir gehören. Bei Zcash sind die Beschriftungen verborgen, also muss deine Wallet ihre Schlüssel nehmen und die Boxen selbst unauffällig ausprobieren.
 
-Zcash löst dieses Problem durch die Kombination mehrerer Ansätze. Es verfügt über einen spezialisierten Server, lightwalletd, der Daten von einem vollständigen Knoten filtert und nur das für die Transaktionsidentifikation Erforderliche behält. Diese Daten werden Compact Blocks genannt und sind viel kleiner als die ursprünglichen Blöcke. Light Wallets laden diese Compact Blocks zunächst vom lightwalletd-Server herunter und entschlüsseln sie dann mit ihren privaten Schlüsseln.
+Eine Light-Wallet speichert nicht die gesamte Blockchain. Sie verlässt sich auf einen Server, aber der Server kann die Transaktionsdetails nicht sehen und daher nicht die Frage „Wie hoch ist mein Guthaben?“ beantworten. Zcash löst das, indem die Arbeit aufgeteilt wird:
 
-Selbst das Entschlüsseln und Verarbeiten dieser Compact Blocks kann viel Zeit in Anspruch nehmen, besonders wenn es viele Transaktionen pro Block gibt. Daher nutzen Wallets unterschiedliche Methoden, um die Synchronisierung zu beschleunigen und dir die Nutzung deiner Gelder so schnell wie möglich zu ermöglichen.
+1. **Kompakte Blöcke.** Ein Server wie lightwalletd übernimmt Daten von einem vollständigen Knoten und behält nur das, was eine Wallet braucht, um ihre Transaktionen zu erkennen. Diese kompakten Blöcke sind viel kleiner als vollständige Blöcke.
+2. **Lokale Entschlüsselung.** Die Wallet lädt die kompakten Blöcke herunter und versucht, jede geschützte Ausgabe mit ihren eigenen Schlüsseln zu entschlüsseln. Die erfolgreich entschlüsselten Ausgaben sind ihre Zahlungen. Das nennt man versuchsweise Entschlüsselung.
+3. **Lokale Buchführung.** Um eine Note auszugeben, bewahrt die Wallet außerdem einen Witness auf, einen Nachweis dafür, dass die Note im Commitment-Baum enthalten ist. Die Witnesses aktuell zu halten, gehört zur Synchronisierungsarbeit.
 
-## Visualisierung / Analogie
+<div className="my-5 mx-auto" style={{ maxWidth: 640 }}><img src="/content-images/wallet-sync-merkle-tree.svg" alt="Ein Merkle-Baum: Acht Transaktionen werden einzeln gehasht, dann paarweise, bis ein einzelner Root-Hash entsteht" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
-Stell dir die Blockchain als riesige Poststelle voller verschlossener Kisten vor. Bei einem transparenten Coin kann die Person am Schalter die Etiketten lesen und dir sofort sagen, welche Kisten dir gehören. Bei Zcash sind die Etiketten verborgen — daher muss dein Wallet seine Schlüssel nehmen und die Kisten selbst diskret prüfen, um diejenigen zu finden, die es öffnen kann. Die folgenden Synchronisierungsmethoden sind unterschiedliche Strategien, um diese Kisten schneller zu prüfen.
+Auch die Verarbeitung kompakter Blöcke braucht Zeit, besonders wenn die Blöcke viele Transaktionen enthalten. Jede der folgenden Methoden verkürzt diese Wartezeit auf andere Weise. Informationen zur Serverseite findest du unter [Lightwallet-Knoten](/zcash-tech/lightwallet-nodes).
 
-## Detaillierter Einblick
+## Methoden im Überblick
 
-### Warp Sync
+| Methode | Grundidee | Wo sie vorkommt | Status |
+|---|---|---|---|
+| Nichtlineares Scannen und Ausgeben vor Abschluss der Synchronisierung | Zuerst die Bereiche scannen, in denen wahrscheinlich ausgebbare Notes liegen | Zcash Android SDK (instabiles Feature), Zingos [Pepper Synchronisierung](/zcash-tech/pepper-sync) | Pepper Synchronisierung ist veröffentlicht; das SDK-Feature befand sich laut README noch in Entwicklung |
+| Slipstream | Paralleles Abrufen von Blöcken, ein dünn besetzter Commitment-Baum und verzögerte Speicherung | Veröffentlicht von Znewco, dem Unternehmen hinter Zodl (AGPL-3.0) | Veröffentlicht, Benchmarks laut eigenen Angaben |
+| Warp Sync | Neu implementierte versuchsweise Entschlüsselung, günstigere Witness-Aktualisierungen und ein serverseitiger Spam-Filter | Ywallet und Zkool („Warp Sync 2“) | Ywallet wird nicht mehr gewartet; die Angaben von Zkool stammen vom Anbieter selbst |
+| Blaze Sync | Rückwärts vom neuesten Block scannen und die Synchronisierungsphasen parallel ausführen | Zecwallet | Historisch: Der Maintainer zog sich 2022 zurück |
+| DAGSync | Der Kette der Ausgaben von bekannten Notes hin zu aktuell nicht ausgegebenen Notes folgen | Vorschlag von Jack Grigg (str4d), Juli 2022 | Vorschlag; Veröffentlichung nicht bestätigt |
+| Abruf ohne Offenlegung | Nur die eigenen Daten abrufen und dabei verbergen, wonach gefragt wurde | [PIR](/zcash-tech/private-information-retrieval), [Tachyon](/zcash-tech/project-tachyon), OMR | Forschung |
 
-Warp Sync ist eine YWallet-Funktion, die die Zwischenschritte des Entschlüsselns und Verarbeitens jedes einzelnen Compact Blocks überspringt und direkt zum Endergebnis gelangt.
+## Ausgeben vor Abschluss der Synchronisierung und nichtlineares Scannen
 
-Dazu verwendet sie Mathematik und Kryptografie, um das Endergebnis zu berechnen, ohne jeden Schritt durchlaufen zu müssen.
+Ausgeben vor Abschluss der Synchronisierung ermöglicht es, kurz nach dem Öffnen der Wallet Geld auszugeben, ohne auf eine vollständige Synchronisierung zu warten. Dazu werden Blöcke in einer nichtlinearen Reihenfolge gescannt. Statt die Kette vom ältesten zum neuesten Block zu verarbeiten, scannt die Wallet mehrere Bereiche und sucht üblicherweise nach aktuellen Transaktionen, während ältere Blöcke noch heruntergeladen werden. Findet sie eine aktuelle, nicht ausgegebene Note, kann diese sofort ausgegeben werden. Dafür braucht sie etwas mehr Speicher und Rechenleistung.
 
-Warp Sync kann Tausende von Blöcken pro Sekunde verarbeiten, deutlich schneller als die übliche Synchronisierungsmethode. Das bedeutet, dass YWallet-Nutzer eine schnelle und reibungslose Leistung genießen können, selbst mit Hunderttausenden von Transaktionen und empfangenen Notes in ihren Konten.
+Die README des Zcash Android SDK führt unter den instabilen Features einen „Spend-before-Sync“-Algorithmus auf. Darin steht, dass der Compact-Block-Prozessor Blöcke vom Server lightwalletd in nichtlinearer Reihenfolge verarbeitet und dass sich das Feature noch in Entwicklung befindet. Dieselbe README enthält einen Hinweis zum Supportende: Version 4.0.0 ist die letzte SDK-Version. Prüfe daher, welches SDK deine Wallet verwendet.
 
-Neben dieser Technik des Überspringens von Schritten kann YWallet mehrere Blöcke gleichzeitig verarbeiten und die Last auf die verfügbare Hardware verteilen, um den Prozess noch weiter zu beschleunigen.
+Zingos [Pepper Synchronisierung](/zcash-tech/pepper-sync) ist eine veröffentlichte Umsetzung dieser Idee. Der Crate weist Blockbereichen Prioritäten zu und scannt zuerst den Bereich mit der höchsten Priorität. Der Vorgang kann pausiert und fortgesetzt werden.
 
-Lies mehr über [Warp Sync](https://ywallet.app/warp/)
+## Slipstream
 
-> Warp Sync wird hier als Synchronisierungstechnik beschrieben. Ywallet selbst wird nicht mehr gepflegt und nicht für Ironwood aktualisiert, daher ist es heute kein Wallet, das installiert werden sollte.
+Slipstream ist eine quelloffene Synchronisierungs-Engine für Zcash Light-Wallets, geschrieben in Rust und von Znewco, Inc. (Zcash Open Development Lab) unter der Organisation zodl-inc auf GitHub gepflegt. Die Kryptografie und Wallet-Logik überlässt sie den unveränderten librustzcash Crates und übernimmt die Ablaufsteuerung: paralleles Abrufen von Blöcken, einen dünn besetzten Commitment-Baum, verzögerte Speicherung, das Folgen der aktuellen Blockspitze und Tor-Transportregeln. Laut README erzeugt sie dieselbe Wallet-Datenbank wie der Referenzpfad.
 
-### Spend-before-sync
+Die README enthält Benchmarks einer Wallet auf vier Geräten. Für ein MacBook Pro mit M4-Chip wird eine Synchronisierung in etwa 20 Sekunden angegeben, verglichen mit 22 Minuten und 30 Sekunden beim Referenz-SDK. Auf einem iPad von 2016 waren es 4 Minuten und 43 Sekunden gegenüber 1 Stunde. Das sind projektinterne Messungen, keine unabhängigen Tests, und die Ergebnisse hängen von Wallet und Gerät ab. Das Projekt ist ausschließlich unter AGPL-3.0 lizenziert; kommerzielle Lizenzen sind ebenfalls erhältlich.
 
-Spend-before-sync ist eine neue Funktion im Zcash Mobile Wallet SDK V2, die es Nutzern ermöglicht, Gelder direkt beim Öffnen ihres Wallets auszugeben, ohne auf die vollständige Wallet-Synchronisierung zu warten. Diese Funktion beschleunigt die Ermittlung des ausgebbaren Kontostands des Wallets und verbessert die Nutzererfahrung.
+Unabhängig davon berichtete ein ZecHub-Newsletter vom 25. Juni 2026, dass Zodl 3.6.0 neue Wallets ab der aktuellen Blockspitze synchronisiert und unnötiges Scannen überspringt.
 
-Spend-before-sync funktioniert mithilfe eines Compact-Blocks-Synchronisierungsalgorithmus, der Blöcke vom lightwalletd-Server in einer nichtlinearen Reihenfolge verarbeitet. Das bedeutet, dass Wallets nicht darauf warten müssen, dass ein Block vollständig verarbeitet wird, bevor sie fortfahren, sondern etwas mehr Speicher und Rechenleistung nutzen können, um verschiedene Abschnitte der Blockchain zu durchsuchen. Üblicherweise durchsucht es verschiedene Bereiche und sucht nach neueren Transaktionen, während die älteren Blöcke heruntergeladen und verarbeitet werden. Wird eine kürzlich erstellte, nicht ausgegebene Note entdeckt, wird sie sofort verfügbar gemacht.
+## Warp Sync
 
-<a href="">
-    <img src="/content-images/363d08df-b7b7-461b-a386-251d9ad702ca-a857cd8385.webp" alt="" width="140" height="150"/>
-</a>
+Warp ist eine Synchronisierungs-Engine des Entwicklers von Ywallet, Hanh. Sie wurde am 6. September 2024 im Early Access im Zcash Community Forum angekündigt, als Ersatz für die Engine in Ywallet. Den Beiträgen zufolge wurde die versuchsweise Entschlüsselung neu implementiert. Außerdem werden Spam-Note-Commitments nicht mehr gesendet und gehasht, nur um Witnesses zu aktualisieren. Ein serverseitiger Spam-Filter verwirft Transaktionen mit mehr als 32 Ausgaben. Auch werden große Blockbereiche in kleinere Abschnitte unterteilt.
 
-### Blaze Sync
+Im eigenen Test des Autors wurde eine Wallet ab der Aktivierung von Sapling auf einem Mac Air M1 mit lokalem Server in etwa 5 Minuten synchronisiert. Ohne Spam-Filter dauerte es 1 Stunde und 26 Minuten. Ein Forum-Nutzer berichtete von etwa 8 Minuten auf einem Intel i7 mit einem entfernten Server. Bei diesem Test verwarf der Filter auch fälschlicherweise 7 Transaktionen. Das zeigt den Nachteil des Filterns. Diese Zahlen stammen vom Entwickler und einem Nutzer, nicht aus einem unabhängigen Benchmark. Siehe den [Forenthread](https://forum.zcashcommunity.com/t/warp-the-next-engine-for-ywallet/48722) und [Warp Sync](https://ywallet.app/warp/).
 
-Blaze Sync wurde vom Zecwallet-Team entwickelt und ist ein Synchronisierungsalgorithmus für Light Wallets, der die Blockchain rückwärts durchsucht, beginnend mit dem höchsten, neuesten Block und dann rückwärts fortschreitend.
+> Ywallet wird nicht mehr gewartet und nicht für Ironwood aktualisiert. Daher solltest du die Wallet heute nicht mehr installieren. Der Nachfolger ist Zkool, das sich selbst als Nachfolger von Ywallet bezeichnet und angibt, mit „Warp Sync 2“ zu synchronisieren. Diese Geschwindigkeitsangabe stammt von den Entwicklern selbst.
 
-Dadurch kann das Wallet ausgegebene Notes vor den empfangenen finden und gleichzeitig zuvor nicht ausgegebene Notes verfügbar machen, ohne auf den Abschluss des vollständigen Synchronisierungsprozesses zu warten.
+## Blaze Sync
 
-Darüber hinaus verwendet es Out-of-Order Sync, indem es die Komponenten der Synchronisierung voneinander entkoppelt — Blöcke herunterladen, Testentschlüsselungen durchführen und Witnesses aktualisieren — und sie parallel verarbeitet. Dies benötigt mehr Speicher- und CPU-Ressourcen, erhöht aber die Synchronisierungsgeschwindigkeit um das Fünffache.
+Blaze Sync wurde vom Zecwallet-Team entwickelt und scannte die Blockchain rückwärts, beginnend beim neuesten Block. So konnte die Wallet ausgegebene Notes vor empfangenen Notes finden und nicht ausgegebene Notes verfügbar machen, ohne auf die vollständige Synchronisierung zu warten. Außerdem entkoppelte sie die Synchronisierungsphasen (Blöcke herunterladen, versuchsweise entschlüsseln und Witnesses aktualisieren) und führte sie parallel aus. Das kostete mehr Speicher und CPU-Leistung, brachte aber mehr Geschwindigkeit. Das ist Geschichte: Im Mai 2022 kündigte der Maintainer von Zecwallet an, sich zurückzuziehen. Ohne neues Team sollte die Wallet in den folgenden sechs Monaten eingestellt werden ([Forenthread](https://forum.zcashcommunity.com/t/future-of-zecwallet/41681)). Im Juni 2022 entstand ein Community-Fork unter der Organisation zingolabs.
 
-### DAGSync
+## DAGSync
 
-DAGSync ist ein vorgeschlagener Synchronisierungsalgorithmus, der die Nutzererfahrung von abgeschirmten Zcash Wallets durch eine schnellere Synchronisierung verbessern soll.
+DAGSync ist ein Synchronisierungsalgorithmus für Wallets, den Jack Grigg (str4d) am 20. Juli 2022 vorschlug. Die Transaktionen einer Wallet bilden einen gerichteten azyklischen Graphen (DAG): Geld fließt von Quelltransaktionen über Ausgaben zu nicht ausgegebenen Notes. Statt die Kette linear zu scannen, folgt DAGSync mit gezielter Entschlüsselung dieser Ausgabenkette von bekannten Notes zu den aktuell nicht ausgegebenen Notes der Wallet. Das Ziel ist, früher eine ausgebbare Untergrenze des Guthabens anzugeben und das vollständige Guthaben später zu ermitteln. Bei der Veröffentlichung hieß es im Beitrag, das ECC-Core-Team arbeite an der Implementierung in den Zcash Rust Crates. Im Beitrag steht nicht, ob die Funktion veröffentlicht wurde, und diese Seite konnte das nicht bestätigen. Siehe den [Originalbeitrag](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/).
 
-Er verwendet einen [gerichteten azyklischen Graphen (DAG)](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/), um die Abhängigkeiten zwischen Notes, Witnesses und Nullifiers in einem Zcash Wallet darzustellen.
+<div className="my-5 mx-auto" style={{ maxWidth: 380 }}><img src="/content-images/wallet-sync-dag.svg" alt="Ein gerichteter azyklischer Graph mit fünf Knoten von a bis e, bei dem Pfeile nur vorwärts und nie zurück zu einem Knoten zeigen" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
-Ein DAG ist eine Datenstruktur, die aus Knoten und Kanten besteht, wobei jede Kante eine Richtung hat, die eine Beziehung zwischen zwei Knoten angibt. Ein DAG hat keine Zyklen, das heißt, es gibt keine Möglichkeit, von einem Knoten aus den Kanten zu folgen und wieder zum selben Knoten zurückzukehren.
+## Verlangsamen 25-Sekunden-Blöcke die Synchronisierung?
 
-<a href="">
-    <img src="/content-images/eee7e08d-5c98-4c88-a48e-12f7a92a195f-316493530f.webp" alt="" width="110" height="230"/>
-</a>
+NU7 senkte die angestrebte Blockzeit von 75 auf 25 Sekunden, wodurch Wallets dreimal so viele Blöcke sehen. Ein Community-Benchmark, der für den 25-Sekunden-Vorschlag veröffentlicht wurde, maß die Scanzeit im Swift-SDK von Zodl (v0.18.1-beta) auf einem iPhone-17-Simulator mit einem simulierten lightwalletd, das echte Mainnet-Transaktionen enthielt. Bei gleicher Anzahl an Orchard-Aktionen verlängerte die verdreifachte Blockanzahl die Scanzeit um etwa 18 Millisekunden (etwa 2 %). Der Autor folgerte daraus, dass die Scan-Kosten eher von der Anzahl der Aktionen als von der Anzahl der Blöcke abhängen. Der Autor war Mitverfasser des Vorschlags, testete auf einem Simulator statt auf echter Hardware und maß nicht die Downloadzeit. Daher ist das Ergebnis begrenzt aussagekräftig ([HackMD](https://hackmd.io/@FK8-oLpkSJ6U-VQEemQY7A/HkqDYuy2bg)).
 
-## Praktische Auswirkungen
+## Über schnelleres Scannen hinaus
 
-Interessanterweise zielen all diese Mechanismen darauf ab, die Fragen aufzugreifen, die Zcash Security in seinem Beitrag über [Scalable Private Messaging](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/) und dessen Beziehung zu privaten Zahlungssystemen aufwirft. Einige gehen sogar noch einen Schritt weiter und laden alle Memo-Daten von Servern herunter, ausgenommen Daten, die ausschließlich einer Adresse zugeordnet sind. Das erhöht die Privatsphäre auf Kosten einiger zusätzlicher Ressourcen.
+Schnelleres Scannen bedeutet weiterhin, dass die Wallet viele Daten verarbeiten muss. Zwei Forschungsrichtungen versuchen, das zu vermeiden.
 
-Auch die Zcash Foundation untersucht andere Alternativen, um die Leistung von Light Wallets zu verbessern. Dazu gehört [Oblivious Message Retrieval (OMR)](https://zfnd.org/oblivious-message-retrieval/), eine Konstruktion, die die Foundation untersucht, „um festzustellen, ob sie eine mögliche Lösung für die jüngsten Leistungsprobleme bietet, von denen Zcash Wallet-Nutzer betroffen waren.“
+- **Abruf ohne Offenlegung.** Das Zcash Foundation hat [Oblivious Message Retrieval (OMR)](https://zfnd.org/oblivious-message-retrieval/) untersucht, um herauszufinden, ob sich damit die jüngsten Leistungsprobleme von Wallet-Nutzern lösen lassen. Mit [Privater Informationsabfrage](/zcash-tech/private-information-retrieval) kann eine Wallet einen Eintrag abrufen, ohne dass der Server erfährt, um welchen es sich handelt.
+- **Zahlungsdetails aus der Blockchain heraus verlagern.** [Project Tachyon](/zcash-tech/project-tachyon) ist ein Vorschlag, Zahlungsgeheimnisse nicht mehr über die Blockchain zu übertragen. Dadurch müssten Wallets gar keine versuchsweise Entschlüsselung mehr durchführen. Das Projekt ist noch nicht live.
+
+Der Beitrag von Zcash Security über [skalierbare private Nachrichtenübermittlung](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/) beschreibt dasselbe Problem. Manche Wallets laden außerdem alle Memo-Daten herunter, mit Ausnahme der Daten, die zu einer Adresse gehören. Das verbessert den Datenschutz, kostet aber zusätzliche Ressourcen.
 
 ## Häufige Fehler
 
-**Anzunehmen, dass der lightwalletd-Server deinen Kontostand kennt.** Der Server liefert nur Compact Blocks; dein Wallet entschlüsselt und interpretiert sie lokal mit deinen eigenen Schlüsseln.
+- **Annehmen, dass der Server dein Guthaben kennt.** Er liefert nur kompakte Blöcke. Deine Wallet entschlüsselt und interpretiert sie lokal mit deinen eigenen Schlüsseln.
+- **Die Synchronisierung zu früh abbrechen.** Manche Methoden machen aktuelle ausgebbare Guthaben verfügbar, bevor die Synchronisierung abgeschlossen ist. Ältere Historie und Notes werden möglicherweise noch verarbeitet.
+- **Zcash-Synchronisierung mit der Synchronisierung einer transparenten Blockchain vergleichen.** Ein langsamerer Ablauf kann der Preis für den Erhalt der Privatsphäre sein. Die Wallet erledigt Arbeit, die ein Server für öffentliche Coins durch das offene Auslesen deines Kontos übernehmen würde.
 
-**Die Synchronisierung zu früh abzubrechen.** Einige Methoden stellen kürzlich verfügbare ausgebbare Gelder bereit, bevor eine vollständige Synchronisierung abgeschlossen ist, aber der ältere Verlauf und Notes können noch verarbeitet werden.
+## Häufige Fragen
 
-**Die Zcash Synchronisierung direkt mit der Synchronisierung transparenter Chains zu vergleichen.** Ein langsamerer Weg kann der Preis für den Erhalt der Privatsphäre sein, kein Fehler — das Wallet erledigt Arbeit, die ein Server für öffentliche Coins sonst durch das offene Lesen deines Kontos erledigen würde.
+<FaqItem q="Warum dauert die Synchronisierung meiner Wallet so lange?">
 
+Die Wallet muss geschützte Ausgaben selbst zu entschlüsseln versuchen. Der Aufwand hängt von der Größe der Blockchain ab, nicht davon, wie viele Zahlungen du erhalten hast. Eine Wallet, die eine Weile geschlossen war, muss mehr aufholen.
+
+</FaqItem>
+
+<FaqItem q="Erfährt der Server bei der Synchronisierung mein Guthaben?">
+
+Nein. Der Server sendet kompakte Blöcke und sieht nicht, welche Ausgaben sich für dich entschlüsseln lassen. Was ein Light-Wallet-Server trotzdem beobachten kann, wird auf der Seite [Lightwallet-Knoten](/zcash-tech/lightwallet-nodes) behandelt.
+
+</FaqItem>
+
+<FaqItem q="Kann ich Geld ausgeben, bevor die Synchronisierung abgeschlossen ist?">
+
+Bei Wallets, die nichtlinear scannen, ja: mit Notes, die die Wallet bereits gefunden hat. Ältere Historie wird möglicherweise noch geladen.
+
+</FaqItem>
+
+<FaqItem q="Wird die Synchronisierung schneller werden?">
+
+Mehrere Teams arbeiten daran und veröffentlichen teilweise Benchmarks. Diese Zahlen stammen jedoch von den Projekten selbst. Methoden, die das Scannen ganz vermeiden, etwa Abruf ohne Offenlegung und Tachyon, sind Forschungsarbeiten oder Vorschläge und noch nicht live.
+
+</FaqItem>
 
 ## Verwandte Seiten
 
-- [Lightwallet-Knoten](/zcash-tech/lightwallet-nodes) — die lightwalletd-Infrastruktur, auf die Light Wallets angewiesen sind.
-- [Viewing Keys](/zcash-tech/viewing-keys) — die Schlüssel, mit denen Wallets ihre eigenen Notes erkennen und entschlüsseln.
-- [Pepper Sync](/zcash-tech/pepper-sync) — ein weiterer Ansatz zur Synchronisierung von Zcash Wallets.
-- [FROST](/zcash-tech/frost) — verteilte Signaturbefugnis für abgeschirmte ZEC.
+- [Lightwallet-Knoten](/zcash-tech/lightwallet-nodes) – die lightwalletd-Infrastruktur, auf die Light-Wallets angewiesen sind
+- [Viewing Keys](/zcash-tech/viewing-keys) – die Schlüssel, mit denen Wallets ihre eigenen Notes erkennen und entschlüsseln
+- [Pepper Synchronisierung](/zcash-tech/pepper-sync) – die Synchronisierungs-Engine von Zingo mit nichtlinearem Scannen
+- [Private Informationsabfrage](/zcash-tech/private-information-retrieval) – Daten abrufen, ohne offenzulegen, wonach gefragt wurde
+- [Project Tachyon](/zcash-tech/project-tachyon) – ein Vorschlag, versuchsweise Entschlüsselung überflüssig zu machen
+- [Wallet Birthday Height](/using-zcash/wallet-birthday-height) – der Block, ab dem eine Wallet nach einer Wiederherstellung zu scannen beginnt
+- [FROST](/zcash-tech/frost) – verteilte Signaturberechtigung für geschützte ZEC
+
+## Ressourcen
+
+- [Slipstream zu GitHub](https://github.com/zodl-inc/slipstream)
+- [DAGSync: Graphbewusste Zcash-Wallets](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/)
+- [Oblivious Message Retrieval](https://zfnd.org/oblivious-message-retrieval/)
+- [Skalierbares privates Geld braucht skalierbare private Nachrichtenübermittlung](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/)

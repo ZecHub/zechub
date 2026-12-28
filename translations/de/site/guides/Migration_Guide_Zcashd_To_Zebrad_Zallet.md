@@ -19,6 +19,7 @@ Dieser Leitfaden führt Sie durch die Migration von **zcashd** zu **Zebrad** und
 
 - zcashd erreichte seinen Support-Ende-Stopp am 18. Juli 2026. Es wird nicht erneut bis zur Spitze der Chain synchronisieren und kann weder Guthaben senden noch empfangen. Dies ist abgeschlossen, nicht geplant.
 - Die zwei Aufgaben von zcashd sind nun aufgeteilt: **zebrad** ist der Vollknoten und **Zallet** ist die Wallet.
+- Wenn Ihre Systeme auf die RPC-Schnittstelle von zcashd angewiesen sind, gibt es als weitere Option [Zakura](/zcash-tech/zakura-node), eine Abspaltung von Zebra, die als Vollknoten dient. Der [zcashdKompatibilitätsmodus](https://github.com/zakura-core/zakura/blob/main/docs/zcashd-compat.md) bildet die ältere RPC-Schnittstelle von zcashd nach, sodass bestehende Wallets und Integrationen weiter funktionieren.
 - Zallet befindet sich in der **Beta-Phase**. Zwischen Releases können inkompatible Änderungen auftreten, und einige zcashd-JSON-RPC-Methoden sind noch nicht implementiert. Prüfen Sie die [Methodenstatus-Matrix](https://zcash.github.io/zallet/), bevor Sie sich auf einen bestimmten Aufruf verlassen.
 - Wenn Sie weiterhin **Sprout**-Guthaben besitzen, lesen Sie zuerst die Warnung in Schritt 6. Zallet unterstützt den Sprout-Pool nicht, und die übliche Methode zum Verschieben dieser Guthaben erforderte einen laufenden zcashd.
 

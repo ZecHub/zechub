@@ -1,140 +1,76 @@
-# <img src="/content-images/people-community-add-svgrepo-com-3c6ac75333.svg" width="24" height="24" alt="Journalist icon"/>  Jalankan Treasury Komunitas yang Privat dengan Zcash
+# Jalankan Treasury Privat Komunitas dengan Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Menengah - 7 menit
-</span>
+<span>Menengah - 7 menit</span>
 
-## Ringkasan Singkat
+Simpan dan belanjakan dana bersama tanpa memublikasikan saldo, riwayat pengeluaran, atau siapa saja anggota tim. Panduan ini ditujukan untuk DAO, program hibah, tim open-source, dan kelompok lain yang mengelola uang bersama.
 
-- Gunakan alamat terlindungi untuk menyimpan dana bersama
-- Batasi visibilitas saldo dan transaksi
-- Pisahkan peran operasional dari identitas publik
-- Gunakan memo untuk akuntabilitas internal
+## Mengapa treasury publik berisiko
 
-<br/>
+Di blockchain transparan, siapa pun bisa melihat saldo treasury, setiap pembayaran yang dilakukan, dan sering kali orang-orang di baliknya. Hal ini membuat dana rentan menjadi sasaran, menekan keputusan yang seharusnya dibuat secara internal, dan membocorkan strategi kelompok kepada siapa pun yang mengawasi.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Ini untuk siapa?
+Treasury terlindungi menjaga saldo, pembayaran, dan pihak-pihak yang bertransaksi tetap privat. Anggota tetap bisa meminta pertanggungjawaban kelompok melalui catatan yang kamu pilih untuk dibagikan.
 
-- DAO dan komunitas
-- Program hibah
-- Tim open-source
-- Kolektif kripto
-  
+## Yang Kamu Butuhkan
 
-<br/>
+- Dompet yang mendukung penggunaan Zcash secara terlindungi, idealnya dengan penandatanganan threshold atau multisig agar tidak ada satu orang pun yang mengendalikan dana sendirian. Lihat direktori [dompet](/wallets).
+- Aturan internal yang jelas tentang siapa yang bisa mengajukan, menyetujui, dan mengirim pembayaran.
+- Tempat bersama untuk menyimpan catatan treasury, seperti spreadsheet yang dikelola kelompok.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Masalahnya
+## Cara menyiapkannya
 
-Dana komunitas dalam blockchain publik mengekspos:
-- Total saldo kas
-- Riwayat pengeluaran
-- Identitas kontributor
+### Langkah 1: Tentukan siapa yang mengendalikan dana
 
-Ini menciptakan risiko:
-- Penargetan dana
-- Konflik internal akibat tekanan transparansi
-- Hilangnya privasi strategis
+Jika hanya satu orang yang memegang satu-satunya kunci, orang tersebut menjadi satu titik kegagalan, baik karena kehilangan maupun tekanan. Untuk dana bersama, pilih dompet yang memungkinkan beberapa orang menyetujui pembayaran, seperti dompet dengan dukungan multisig FROST. Jika kamu memulai dengan satu bendahara, catat hal itu dan rencanakan untuk beralih ke kendali bersama.
 
-<br/>
+### Langkah 2: Buat alamat treasury
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Mengapa Zcash?
+Buat dompet khusus dan hasilkan alamat terpadu dengan receiver terlindungi. Simpan frasa pemulihan secara offline, dan pastikan setidaknya dua anggota tepercaya tahu tempat menyimpannya.
 
-Zcash memungkinkan komunitas untuk:
-- Menyimpan dana secara privat
-- Melakukan transaksi tanpa mengekspos detailnya
-- Menjaga akuntabilitas internal tanpa eksposur publik
+### Langkah 3: Tetapkan peran
 
-<br/>
+Pisahkan tanggung jawab:
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Apa yang Kamu Butuhkan
+- **Bendahara:** mengendalikan dana dan mengirim pembayaran yang telah disetujui
+- **Kontributor:** mengajukan pengeluaran
+- **Peninjau:** menyetujui permintaan di dalam kelompok
 
-- Sebuah dompet Zcash (atau beberapa dompet untuk pemisahan peran)
-- Proses internal yang jelas untuk mengelola dana
-- Opsional: dokumentasi bersama untuk pelacakan
+Kaitkan peran-peran ini dengan nama samaran atau nama internal, bukan identitas publik.
 
-<br/>
+### Langkah 4: Terima dana secara privat
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Panduan Langkah demi Langkah
+Publikasikan alamat terlindungi dan minta kontributor mengirim dana dari dompet terlindungi. Kontributor yang mengirim dari alamat transparan akan mengekspos sisi transaksi mereka sendiri.
 
-### Langkah 1: Buat Alamat Treasury Terlindungi
+### Langkah 5: Catat setiap pergerakan dana secara internal
 
-- Buat sebuah **z-address** untuk kas
-- Ini akan menjadi akun penyimpanan utama
+Gunakan memo dan catatan off-chain secara bersamaan. Memo seperti Hibah #12 - Pembayaran developer mengaitkan setiap pembayaran dengan suatu keputusan. Cocokkan saldo dompet dengan catatanmu setiap bulan.
 
+### Langkah 6: Bayar secara privat
 
-### Langkah 2: Tentukan Peran
+Setelah pembayaran disetujui, kirim dari saldo terlindungi ke alamat terlindungi penerima. Jangan umumkan jumlah atau penerima di kanal publik.
 
-Pemisahan tanggung jawab:
-- Bendahara (mengendalikan dana)
-- Kontributor (mengajukan pengeluaran)
-- Peninjau (menyetujui secara internal)
+### Langkah 7: Laporkan kepada anggota tanpa mengekspos treasury
 
-Hindari menghubungkan peran-peran ini dengan identitas publik.
+Bagikan ringkasan pemasukan dan pengeluaran secara berkala. Jika anggota atau auditor perlu memverifikasi angka-angkanya, berikan [viewing key](/zcash-tech/viewing-keys) kepada mereka. Kunci ini menampilkan aktivitas, tetapi tidak bisa digunakan untuk membelanjakan dana.
 
+## Kesalahan Umum yang Perlu Dihindari
 
+- **Menggunakan alamat transparan untuk treasury.** Saldo dan riwayatnya menjadi publik.
+- **Memublikasikan saldo atau alamat beserta nama anggota tim.** Hal ini mengaitkan treasury dengan individu.
+- **Memberikan satu-satunya kunci kepada satu orang.** Kehilangan, tekanan, atau perselisihan dapat membuat dana tidak bisa diakses.
+- **Melewatkan pencatatan internal.** Privat bukan berarti tidak terlacak.
 
-### Langkah 3: Menerima Dana Secara Privat
+## Terkait
 
-- Terima kontribusi melalui alamat terlindungi
-- Dorong kontributor untuk mengirim dari dompet terlindungi
+- [Siapa yang bisa melihat Zcash payment](/start-here/who-can-see-your-zcash-payment)
+- [Kirim Uang Tanpa Mengaitkannya dengan Identitas](/zcash-use-cases/send-money-without-linking-identity)
+- [Menyimpan catatan dengan ZEC terlindungi](/zcash-use-cases/keeping-records-with-shielded-zec)
 
+## Progres
 
-
-### Langkah 4: Melacak Transaksi Secara Internal
-
-Gunakan:
-- Memo dompet
-- Log off-chain (misalnya, dokumen bersama)
-
-Contoh memo: 
- - Hibah #12 - Pembayaran Developer
-
-
-
-### Langkah 5: Melakukan Pembayaran Secara Privat
-
-- Kirim dana melalui transaksi terlindungi (z → z)
-- Hindari mengekspos identitas penerima secara publik
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Kesalahan Umum yang Harus Dihindari
-
-- Menggunakan alamat transparan untuk kas
-- Mempublikasikan saldo dompet secara publik
-- Tidak melacak transaksi secara internal
-- Menghubungkan alamat kas ke individu yang dapat diidentifikasi
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Hasil
-
-Komunitas kamu dapat:
-- Mengelola dana dengan aman
-- Melindungi kontributor dan penerima
-- Beroperasi tanpa mengekspos strategi keuangan
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Terkait
-
-- [Siapa yang dapat melihat pembayaran Zcash kamu](/start-here/who-can-see-your-zcash-payment)
-- [Kirim uang tanpa menghubungkan identitas](/zcash-use-cases/send-money-without-linking-identity)
- 
-
-<br/>
-
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progres
-
-**Langkah 5 dari 6**
+**Langkah 5 dari 8**
 
 Kamu memahami cara mengelola dana bersama secara privat.
 
-<br/>
+## Langkah Berikutnya
 
-## Langkah Selanjutnya
-
-- [Pengaturan Privasi Jurnalis](/zcash-use-cases/journalist-privacy-setup)
+- [Terima Donasi Privat sebagai Organisasi Nirlaba AS](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)

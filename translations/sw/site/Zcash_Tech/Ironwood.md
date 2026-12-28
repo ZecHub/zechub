@@ -1,137 +1,163 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Ironwood.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Hariri Ukurasa"/>
 </a>
 
 # Ironwood
 
-> Ironwood ilianzishwa kwenye mainnet ya Zcash katika block 3,428,143 mnamo Julai 28, 2026 UTC, na imekuwa ikitumika tangu wakati huo.
+Ironwood iliwashwa kwenye mainnet ya Zcash katika block 3,428,143 tarehe 28 Julai 2026 UTC, na imekuwa ikifanya kazi tangu wakati huo.
 
-Utakachojifunza: kile ambacho Ironwood inabadilisha, kwa nini hitilafu katika fedha zilizofichwa ni kubwa, na jinsi turnstile inavyomwezesha yeyote kuthibitisha kwamba hakuna ZEC iliyoghushiwa.
+> **Uboreshaji wa sasa.** Vifaa vya kuhamisha pochi bado vinabadilika, kwa hiyo fuata mwongozo wa pochi yako.
 
-Ironwood ni Zcash [uboreshaji wa mtandao](../start-here/network-upgrades) [network upgrade], unaoitwa rasmi NU6.3, unaoanzisha bwawa jipya la faragha lenye jina hilo hilo. [Bwawa la faragha](../using-zcash/shielded-pools) [shielded pool] ni mkusanyiko wa fedha ambao kiasi na wamiliki wake hubaki wamefichwa kwa [kriptografia ya maarifa sifuri](../zcash-tech/zk-snarks) [zero-knowledge cryptography]. Ironwood ipo ili kudhibiti na kukagua hitilafu ya uthabiti iliyopatikana katika bwawa la faragha la Orchard lililopo, na kuipa jumuiya njia thabiti zaidi ya kuthibitisha kwamba jumla ya ugavi wa ZEC ni sahihi. Kanuni zake za makubaliano [consensus] zimeainishwa katika [ZIP 258](https://zips.z.cash/zip-0258).
+Ironwood ni Zcash [uboreshaji wa mtandao (network upgrade)](../start-here/network-upgrades), unaoitwa rasmi NU6.3, unaoanzisha bwawa jipya la faragha lenye jina hilohilo. [Bwawa la faragha](../using-zcash/shielded-pools) ni mkusanyiko wa fedha ambao kiasi na wamiliki wake hufichwa kwa [kriptografia ya maarifa sifuri (zero-knowledge cryptography)](../zcash-tech/zk-snarks). Ironwood ipo ili kudhibiti na kukagua hitilafu ya uthabiti (soundness bug) iliyopatikana kwenye bwawa la faragha la Orchard, na kuipa jamii njia imara zaidi ya kuthibitisha kwamba jumla ya usambazaji wa ZEC ni halali. Kanuni zake za makubaliano zimeainishwa katika [ZIP 258](https://zips.z.cash/zip-0258).
 
-Kwa nini hili ni muhimu. Kwa fedha za uwazi [transparent] kama Bitcoin, yeyote anaweza kuthibitisha kwamba hakuna sarafu zilizoghushiwa kwa kusoma leja ya umma. Fedha za faragha huficha kiasi, kwa hiyo huwezi kutazama tu. Badala yake, kriptografia yenyewe lazima ihakikishe kwamba hakuna anayeweza kuunda fedha kwa siri. Ironwood ni muhimu kwa sababu hitilafu ilipatikana katika dhamana hiyo kwa bwawa la Orchard. Uboreshaji huu unaziba pengo hilo na humpa yeyote njia ya kuthibitisha kwamba jumla ya ugavi wa ZEC bado ni sahihi.
+## Kwa muhtasari
 
-Je, wewe ni mpya kwa Zcash? Anza na [ZEC ni nini na Zcash](../start-here/what-is-zec-and-zcash) na [Mabwawa ya Faragha](../using-zcash/shielded-pools), kisha rudi hapa.
+| | |
+|---|---|
+| **Iliwashwa** | Block 3,428,143 ya mainnet, 28 Julai 2026 (UTC) |
+| **Jina rasmi** | NU6.3, lililoainishwa katika [ZIP 258](https://zips.z.cash/zip-0258) |
+| **Bwawa jipya** | Ironwood, lenye muundo sawa wa wapokeaji na Orchard, kwa hiyo anwani zilizopo zinaweza kuelekeza fedha humo |
+| **Orchard** | Kwa matumizi ya kutoa pekee: thamani inaweza kutoka humo, lakini thamani mpya haiwezi kuingia |
+| **Madokezo** | Madokezo ya Ironwood hutumia muundo unaoweza kurejeshwa kwa kutumia kompyuta za quantum ([ZIP 2005](https://zips.z.cash/zip-2005)) |
+| **Sababu** | Hitilafu ya uthabiti katika saketi ya Orchard, iliyopatikana mwishoni mwa Mei 2026 (CVE-2026-54496) na kurekebishwa katika NU6.2 |
+| **Kutumiwa vibaya** | Hakuna ushahidi kwamba iliwahi kutumiwa vibaya, na hakuna mabadiliko katika jumla ya usambazaji |
+| **Kuhamisha thamani** | Hatua kwa hatua. Kiasi kinachovuka kutoka Orchard hadi Ironwood huwekwa wazi |
+
+## Kwa nini ni muhimu
+
+Kwa pesa zinazoonekana kama Bitcoin, mtu yeyote anaweza kuangalia daftari la umma ili kuthibitisha kwamba hakuna sarafu zilizoghushiwa. Pesa za faragha huficha kiasi, kwa hiyo huwezi kuangalia tu. Badala yake, ni lazima kriptografia yenyewe ihakikishe kwamba hakuna mtu anayeweza kuunda pesa kwa siri. Ironwood ni muhimu kwa sababu hitilafu ilipatikana katika hakikisho hilo kwenye bwawa la Orchard. Uboreshaji huu huziba pengo hilo na kumpa mtu yeyote njia ya kuthibitisha kwamba jumla ya usambazaji wa ZEC bado ni halali.
+
+Je, wewe ni mgeni katika Zcash? Anza kwa kusoma [Zcash ni niniZEC na Zcash](../start-here/what-is-zec-and-zcash) na [Mabwawa ya Faragha](../using-zcash/shielded-pools), kisha urudi hapa.
 
 ![Ironwood value migration flow: value leaves the Orchard pool, passes through the turnstile checkpoint, and enters the new Ironwood pool](/content-images/ironwood-flow-8af7a58b99.webp)
 
 ## Kwa nini Ironwood ilihitajika
 
-Mwishoni mwa Mei 2026, mtafiti huru wa usalama Taylor Hornby, wakati wa ukaguzi wa itifaki kwa [Shielded Labs](../zcash-organizations/shielded-labs), alifichua kwa uwajibikaji hitilafu ya uthabiti katika bwawa la faragha la Orchard. Orchard lilikuwa bwawa jipya zaidi la faragha la Zcash wakati huo, na kasoro hiyo ilikuwa katika sehemu ya mviringo duara ya sakiti yake ya maarifa sifuri, inayotumia mfumo wa uthibitishaji wa [Halo](../zcash-tech/halo) 2.
+Mwishoni mwa Mei 2026, mtafiti huru wa usalama Taylor Hornby alifichua kwa uwajibikaji hitilafu ya uthabiti katika bwawa la faragha la Orchard, wakati wa ukaguzi wa itifaki kwa ajili ya [Shielded Labs](../zcash-organizations/shielded-labs). Orchard lilikuwa bwawa jipya zaidi la faragha la Zcash wakati huo, na dosari hiyo ilikuwa katika sehemu ya mkunjo duaradufu ya saketi yake ya maarifa sifuri, inayotumia mfumo wa uthibitishaji wa [Halo](../zcash-tech/halo) 2.
 
-1. Hitilafu ya uthabiti inamaanisha kwamba hesabu inayothibitisha muamala [transaction] ni halali haiuhakikishii kikamilifu.
-2. Kinadharia, mshambulizi angeweza kutumia kasoro hiyo kughushi thamani batili ndani ya bwawa la Orchard na kutumia fedha ambazo hazikuwa zake hasa, bila kuacha alama ambayo node ya kawaida ingeweza kugundua.
-3. Turnstile ya Zcash bado iliweka kikomo cha thamani ambayo ingeweza kutoka kwenye Orchard, hivyo jumla ya ugavi isingeweza kuongezwa, lakini kriptografia ya bwawa lenyewe haikuhakikisha tena kwamba kila sarafu iliyofichwa ndani yake ilikuwa halisi.
+1. Hitilafu ya uthabiti inamaanisha kwamba hisabati inayothibitisha uhalali wa muamala haihakikishi kikamilifu uhalali wake.
+2. Kinadharia, mshambulizi angeweza kutumia dosari hiyo kughushi thamani batili ndani ya bwawa la Orchard na kutumia fedha ambazo hazikuwa zake, bila kuacha alama ambayo node ya kawaida ingeweza kugundua.
+3. Turnstile ya Zcash bado iliweka kikomo cha thamani ambayo ingeweza kutoka Orchard, kwa hiyo jumla ya usambazaji isingeweza kuongezeka; hata hivyo, kriptografia ya bwawa lenyewe haikuhakikisha tena kwamba kila sarafu iliyofichwa ndani yake ilikuwa halisi.
 
 ![The bug explained: a transaction puts in 5 ZEC, but the flawed proof still passes when 7 ZEC come out, creating 2 ZEC from nothing](/content-images/ironwood-bug-8f689d6f61.webp)
 
-Namba zilizo hapo juu ni picha iliyorahisishwa. Kasoro halisi ilikuwa katika sehemu maalumu ya hesabu ya sakiti, wala si hesabu halisi ya sarafu zinazoingia na kutoka. Jambo la kuelewa ni tu kwamba hitilafu ya uthabiti inaweza kuruhusu thamani kuundwa ndani ya bwawa bila kugunduliwa.
+Nambari zilizo hapo juu ni mfano uliorahisishwa. Dosari halisi ilikuwa katika sehemu mahususi ya hisabati ya saketi, wala si idadi halisi ya sarafu zilizoingia na kutoka. Jambo la kukumbuka ni kwamba hitilafu ya uthabiti inaweza kuruhusu thamani kuundwa ndani ya bwawa bila kugunduliwa.
 
-Muhimu, hakuna ushahidi kwamba hitilafu hiyo iliwahi kutumiwa vibaya, hakuna ushahidi wa athari kwa fedha za watumiaji, na hakuna ushahidi kwamba jumla ya ugavi wa ZEC ilibadilika. Ilipatikana kupitia utafiti wa usalama na kurekebishwa kabla ya madhara yoyote yanayojulikana.
+Muhimu zaidi, hakuna ushahidi kwamba hitilafu hiyo iliwahi kutumiwa vibaya, kwamba fedha za watumiaji ziliathiriwa, au kwamba jumla ya usambazaji wa ZEC ilibadilika. Ilipatikana kupitia utafiti wa usalama na kurekebishwa kabla ya madhara yoyote yanayojulikana kutokea.
 
-## Mwitikio
+## Hatua zilizochukuliwa
 
-Jumuiya ya Zcash ilitoa marekebisho kwa hatua badala ya yote kwa wakati mmoja.
+Jamii ya Zcash ilitoa marekebisho kwa hatua badala ya kuyatoa yote kwa wakati mmoja.
 
 ![Ironwood response timeline: the Orchard bug is found in May 2026, the pool is paused in June 2026, the circuit is fixed in NU6.2, and Ironwood activated at block 3,428,143 on July 28, 2026](/content-images/ironwood-timeline-36243f0cd7.webp)
 
-1. Mapema Juni 2026, hatua ya muda ilizima bwawa la Orchard huku marekebisho kamili yakitayarishwa.
-2. Uboreshaji wa NU6.2 ulisahihisha sakiti yenyewe ya Orchard, ukiziba udhaifu wa msingi wa uthabiti.
-3. Uboreshaji wa NU6.3, Ironwood, unaanzisha bwawa jipya la faragha na alama ya ukaguzi wa umma ili thamani iweze kutoka kwenye bwawa la zamani la Orchard chini ya ukaguzi kamili.
+1. Tarehe 2 Juni 2026, soft fork ya dharura ilizima kwa muda miamala ya Orchard wakati marekebisho kamili yalipokuwa yakiandaliwa.
+2. Tarehe 3 Juni, hard fork ya NU6.2 ilirekebisha saketi ya Orchard yenyewe, na hivyo kufunga mwanya wa msingi uliosababisha hitilafu ya uthabiti.
+3. Uboreshaji wa NU6.3, Ironwood, unaanzisha bwawa jipya la faragha na kituo cha ukaguzi cha umma ili thamani iweze kutoka kwenye bwawa la zamani la Orchard huku ikikaguliwa kikamilifu.
 
 ![The fix in NU6.2: the corrected proof requires inputs to equal outputs, so a valid 5 ZEC output passes while an attempt to output 7 ZEC is rejected](/content-images/ironwood-fix-bb4f70ddc9.webp)
 
-## Bwawa la Ironwood hufanya nini
+## Kazi ya bwawa la Ironwood
 
-NU6.2 ililinda sakiti ya Orchard kwa miamala yote mipya, lakini thamani iliyoundwa chini ya kanuni za zamani bado ipo katika bwawa la Orchard. Ironwood huipa thamani hiyo mahali safi pa kuelekea na njia ya kuikagua inapohama.
+NU6.2 ililinda saketi ya Orchard kwa miamala yote mipya, lakini thamani iliyoundwa chini ya kanuni za zamani bado iko kwenye bwawa la Orchard. Ironwood huipa thamani hiyo mahali safi pa kuhamia na njia ya kuikagua inaposogezwa.
 
-Bwawa la Ironwood ni bwawa la thamani ya faragha lililoundwa na NU6.3 katika block 3,428,143. Limejengwa juu ya sakiti iliyosahihishwa na hutumia muundo wa dokezo [note] linaloweza kurejeshwa kwa enzi ya quantum (muundo unaoruhusu fedha kurejeshwa ikiwa [kompyuta za quantum](../zcash-tech/post-quantum-security) [quantum computers] zitavunja kriptografia ya leo), uliofafanuliwa katika [ZIP 2005](https://zips.z.cash/zip-2005).
+Bwawa la Ironwood ni bwawa la thamani ya faragha lililoundwa na NU6.3 kwenye block 3,428,143. Limejengwa kwa kutumia saketi iliyorekebishwa na hutumia muundo wa dokezo linaloweza kurejeshwa kwa kutumia kompyuta za quantum (hatua ya kujiandaa kwa uoanifu wa baadaye: iwapo [kompyuta za quantum](../zcash-tech/post-quantum-security) zitavunja kriptografia ya mkunjo duaradufu inayotumika leo, muundo huu utawezesha mtandao kuangalia kwamba dokezo lililorejeshwa linalingana na dokezo halisi badala ya lililoghushiwa. Haufanyi matumizi ya fedha kuwa salama dhidi ya mashambulizi ya kompyuta za quantum, na mchakato wa kurejesha wenyewe bado haujaainishwa), lililoainishwa katika [ZIP 2005](https://zips.z.cash/zip-2005).
 
-1. Baada ya uanzishaji, bwawa [pool] la zamani la Orchard huwa la matumizi pekee, hivyo hakuna thamani mpya inayoweza kuingia ndani yake.
-2. Thamani mpya ya faragha [shielded] badala yake huingia katika Ironwood.
-3. Ndani ya Ironwood, ZEC ya faragha hudumisha faragha [privacy] inayomficha mtumaji, mpokeaji, na kiasi. Kuhamisha ZEC kutoka Orchard hadi Ironwood huonyesha kiasi kilichohamishwa.
+1. Baada ya kuwashwa, bwawa la zamani la Orchard litakuwa la matumizi ya kutoa pekee, kwa hiyo thamani mpya haiwezi kuingia humo.
+2. Badala yake, thamani mpya inayofichwa huhamishiwa kwenye Ironwood.
+3. Ndani ya Ironwood, miamala ya faragha ya ZEC huhifadhi faragha inayoficha mtumaji, mpokeaji na kiasi. Kuhamisha ZEC kutoka Orchard hadi Ironwood huonyesha kiasi kilichohamishwa.
 
 ## Turnstile
 
-Wazo kuu katika Ironwood ni turnstile, kituo cha ukaguzi wa hesabu ambacho kila sarafu lazima ipitie inapohama kutoka bwawa la zamani la Orchard kwenda Ironwood.
+Wazo kuu katika Ironwood ni turnstile, kituo cha ukaguzi wa hesabu ambacho kila sarafu lazima kipitie inapohamishwa kutoka kwenye bwawa la zamani la Orchard hadi Ironwood.
 
-> Turnstile hufanya kwa fedha zilizofichwa kile ambacho mlango wa kioo hufanya kwa ghala la benki. Bado huwezi kuona ndani, lakini unaweza kuhesabu kwa usahihi kinachoingia na kinachotoka.
+> Turnstile hufanya kazi kwa pesa zilizofichwa kama mlango wa kioo unavyofanya kazi kwenye ghala la benki. Bado huwezi kuona kilicho ndani, lakini unaweza kuhesabu kwa usahihi kinachoingia na kinachotoka.
 
-1. Fedha zinazotoka Orchard huhesabiwa katika sehemu ya uthibitishaji ya umma kabla ya kuingia Ironwood.
-2. Hii humwezesha yeyote kukagua kiasi cha ZEC kinachohama, na kuimarisha imani katika ugavi halisi unaozunguka.
-3. Ikiwa ZEC yoyote bandia ingeundwa kupitia hitilafu ya awali, uhasibu huu wa uhamishaji ndio ungeifunua.
+1. Fedha zinazotoka Orchard huhesabiwa katika kituo cha umma cha uthibitishaji kabla ya kuingia Ironwood.
+2. Hii humwezesha mtu yeyote kukagua kiasi cha ZEC kinachohamishwa, na hivyo kuongeza imani katika kiasi halisi cha fedha zinazozunguka.
+3. Ikiwa sarafu yoyote bandia ya ZEC iliundwa kupitia hitilafu ya awali, hesabu hii ya uhamishaji ndiyo ingeionyesha.
 
-Turnstile si mpya kwa Zcash. Mtandao umewahi kuzitumia katika mipaka kati ya mabwawa ya Sprout, Sapling, na Orchard, ili thamani inayohama kati ya mabwawa ibaki ikikaguliwa na hakuna bwawa linaloweza kutoa zaidi ya thamani iliyoingia kihalali.
+Turnstile si jambo geni katika Zcash. Mtandao umeitumia hapo awali kwenye mipaka kati ya mabwawa ya Sprout, Sapling na Orchard, ili thamani inayohamishwa kati ya mabwawa iweze kukaguliwa na hakuna bwawa linaloweza kutoa zaidi ya thamani iliyoingia kihalali.
 
-Kanuni za makubaliano huweka kila bwawa la thamani, ikiwemo Ironwood, chini ya kikomo cha juu cha fedha cha mtandao, hivyo salio la mabwawa haliwezi kamwe kuwa hasi.
+Kanuni za makubaliano pia zinahitaji kwamba salio la thamani la Orchard lisiwe hasi kamwe, jambo linalozuia thamani mpya kuingia humo.
 
-## Watumiaji wanahitaji kufanya nini
+## Watumiaji wanapaswa kufanya nini
 
-Pochi [wallet] na programu ya node hushughulikia mengi ya haya kiotomatiki, lakini mabadiliko ya vitendo ni rahisi: kadiri muda unavyopita, hamisha akiba za faragha kutoka bwawa la zamani la Orchard kupitia turnstile hadi bwawa la Ironwood. Kila uhamisho huonyesha kiasi chake kwenye blockchain, hivyo pochi zinazofuata [ZIP 318](https://zips.z.cash/zip-0318) hugawanya kiasi hicho katika viwango vya kawaida na kuvituma kadiri muda unavyopita. Fuata mwongozo kutoka kwa mtoa pochi wako, na udumishe programu yako katika toleo linalotumika.
+Pochi na programu za node hushughulikia sehemu kubwa ya mchakato huu kiotomatiki, lakini hatua ya vitendo ni rahisi: baada ya muda, hamisheni mali zenu za faragha kutoka kwenye bwawa la zamani la Orchard, kupitia turnstile, hadi kwenye bwawa la Ironwood. Kila uhamisho huonyesha kiasi chake kwenye blockchain. Baadhi ya pochi, kama vile Cake Wallet, hugawanya salio katika kiasi cha duara na kusambaza uhamisho kwa muda ili iwe vigumu zaidi kuihusisha na mtumiaji. Fuata mwongozo kutoka kwa mtoa huduma wa pochi yako, na hakikisha programu zako zinatumia toleo linalotumika.
 
-## Fahirisi ya istilahi
+## Kamusi ya istilahi
 
 | Istilahi | Maana kwa lugha rahisi |
 |---|---|
-| Shielded pool | Mkusanyiko wa fedha ambazo kiasi na wamiliki wake wamefichwa kwa kriptografia ya maarifa sifuri |
-| Soundness bug | Kasoro inayoruhusu muamala batili kupita ukaguzi wa thibitisho kana kwamba ni halali |
-| Turnstile | Kituo cha ukaguzi wa umma kinachohesabu thamani inayohama kati ya mabwawa ili ugavi ubaki ukikaguliwa |
-| Spend-only | Bwawa ambalo unaweza kutumia fedha kutoka humo, lakini huwezi kuongeza thamani mpya |
-| Network upgrade (NU) | Mabadiliko yaliyoratibiwa kwa kanuni za makubaliano za Zcash, yanayoanzishwa katika urefu maalumu wa block |
-| Quantum-recoverable note | Muundo wa dokezo ulioundwa ili fedha ziweze kurejeshwa iwapo kompyuta za quantum zitavunja kriptografia ya leo |
+| Bwawa la faragha | Mkusanyiko wa fedha ambao kiasi na wamiliki wake hufichwa kwa kriptografia ya maarifa sifuri |
+| Hitilafu ya uthabiti | Dosari inayoruhusu muamala batili kupita ukaguzi wa thibitisho kana kwamba ni halali |
+| Turnstile | Kituo cha ukaguzi cha umma kinachohesabu thamani inayohamishwa kati ya mabwawa ili usambazaji uweze kukaguliwa |
+| Kwa matumizi ya kutoa pekee | Bwawa ambalo unaweza kutoa fedha kutoka humo, lakini huwezi kuongeza thamani mpya ndani yake |
+| Uboreshaji wa mtandao (NU) | Mabadiliko yaliyoratibiwa ya kanuni za makubaliano za Zcash, yanayoanzishwa kwenye urefu maalumu wa block |
+| Dokezo linaloweza kurejeshwa kwa kutumia kompyuta za quantum | Muundo wa dokezo unaowezesha mtandao kukagua baadaye madokezo yaliyorejeshwa dhidi ya madokezo halisi iwapo kompyuta za quantum zitavunja kriptografia inayotumika leo. Mchakato wa kurejesha bado haujaainishwa |
 
-## Maswali yanayoulizwa mara kwa mara
+## Maswali ya kawaida
 
-Je, ZEC yangu iliathirika? Hapana. Hakuna ushahidi kwamba hitilafu hiyo iliwahi kutumiwa, hakuna athari kwa fedha za watumiaji, na hakuna mabadiliko katika jumla ya ugavi.
+<FaqItem q="Je, pochi yangu ya ZEC imeathiriwa?">
 
-Je, ninahitaji kufanya chochote? Dumisha pochi yako na programu ya node katika toleo linalotumika. Kutumia fedha za Orchard huzihamisha kwenda Ironwood, na kiasi kinachovuka ni cha umma. Baadhi ya pochi hutoa uhamishaji unaotuma kiasi cha kawaida kadiri muda unavyopita, ili iwe vigumu zaidi kuunganisha salio lako. Fuata mwongozo wa mtoa pochi wako.
+Hapana. Hakuna ushahidi kwamba hitilafu hiyo iliwahi kutumiwa, kwamba fedha za watumiaji ziliathiriwa, au kwamba jumla ya usambazaji ilibadilika.
 
-Je, Zcash bado ni ya faragha? Ndiyo. Malipo ndani ya Ironwood huficha mtumaji, mpokeaji, na kiasi, kama malipo ya Orchard yalivyofanya. Kiasi kinachohama kati ya mabwawa, kama vile kutoka Orchard hadi Ironwood, ni cha umma. Uboreshaji huu unahusu uadilifu wa ugavi.
+</FaqItem>
 
-Je, hitilafu hiyo iliwahi kutumiwa vibaya? Hakuna ushahidi kwamba ilitumika. Ilipatikana kupitia utafiti wa usalama, ikafichuliwa kwa uwajibikaji, na kurekebishwa kabla ya madhara yoyote yanayojulikana.
+<FaqItem q="Je, ninahitaji kufanya jambo lolote?">
 
-Nini hutokea kwa bwawa la zamani la Orchard? Linakuwa la matumizi pekee. Hakuna thamani mpya inayoweza kuingia ndani yake, na thamani iliyopo huhamia Ironwood kupitia turnstile, ambako uhamishaji huo hukaguliwa hadharani.
+Hakikisha pochi na programu ya node yako zinatumia toleo linalotumika. Kutumia fedha za Orchard huzihamisha hadi Ironwood, na kiasi kinachovuka huwekwa wazi. Baadhi ya pochi hutoa huduma ya uhamishaji inayotuma kiasi cha kawaida baada ya muda, ili iwe vigumu zaidi kuhusisha salio lako na wewe. Fuata mwongozo wa mtoa huduma wa pochi yako.
 
-## Jaribu uelewa wako
+</FaqItem>
 
-Ikiwa ZEC ndani ya mabwawa ya faragha imefichwa, yeyote anawezaje kuthibitisha kwamba hitilafu ya Orchard haikuongeza kwa siri jumla ya ugavi?
+<FaqItem q="Je, ninaweza kuacha ZEC zangu katika Orchard?">
 
-<details>
-<summary>Jibu</summary>
+Fedha zilizo katika Orchard zinaendelea kuwa zako na unaweza kuzitoa kwa kuzitumia, lakini thamani mpya haiwezi kuingia humo. Vyanzo vilivyoangaliwa kwa ajili ya ukurasa huu havitaji tarehe ya mwisho ya uhamishaji, kwa hiyo angalia mwongozo wa pochi yako.
 
-Kupitia turnstile. Kila sarafu inayotoka katika bwawa la zamani la Orchard huhesabiwa katika kituo cha ukaguzi wa umma inapoingia Ironwood. Ikiwa thamani zaidi ingejaribu kutoka kuliko iliyoingia kihalali, uhasibu haungelingana, hivyo thamani yoyote bandia ambayo hitilafu ingeweza kuunda ingefichuliwa katika lango hilo.
-</details>
+</FaqItem>
 
-### Rasilimali
+<FaqItem q="Je, Zcash bado ni ya faragha?">
 
-[ZIP 258: Utekelezaji wa Uboreshaji wa Mtandao wa NU6.3](https://zips.z.cash/zip-0258)
+Ndiyo. Malipo ndani ya Ironwood huficha mtumaji, mpokeaji na kiasi, kama vile malipo ya Orchard yalivyofanya. Kiasi kinachohamishwa kati ya mabwawa, kwa mfano kutoka Orchard hadi Ironwood, huwekwa wazi. Uboreshaji huu unahusu uadilifu wa usambazaji.
 
-[ZIP 257: Utekelezaji wa Upunguzaji wa Muda wa Udhaifu wa Orchard na Uboreshaji wa Mtandao wa NU6.2](https://zips.z.cash/zip-0257)
+</FaqItem>
 
-[ZIP 2005: Uwezo wa Kurejeshwa kwa Quantum wa Ironwood](https://zips.z.cash/zip-2005)
+<FaqItem q="Je, hitilafu hiyo iliwahi kutumiwa vibaya?">
 
-[ZIP 229: Muundo wa Muamala wa Toleo la 6](https://zips.z.cash/zip-0229)
+Hakuna ushahidi kwamba ilitumiwa vibaya. Ilipatikana kupitia utafiti wa usalama, ikafichuliwa kwa uwajibikaji, na kurekebishwa kabla ya madhara yoyote yanayojulikana kutokea.
 
-[ZIP 318: Uhamishaji kutoka Orchard hadi Ironwood](https://zips.z.cash/zip-0318)
+</FaqItem>
 
-[Ironwood: Bwawa Jipya la Faragha kwa Zcash](https://zodl.com/ironwood-a-new-shielded-pool-for-zcash/)
+<FaqItem q="Nini kitatokea kwa bwawa la zamani la Orchard?">
 
-### Tazama pia
+Litakuwa la matumizi ya kutoa pekee. Thamani mpya haiwezi kuingia humo, na thamani iliyopo itahamishiwa kwenye Ironwood kupitia turnstile, ambapo uhamishaji huo utakaguliwa hadharani.
 
-[Maboresho ya Mtandao wa Zcash](../start-here/network-upgrades)
+</FaqItem>
 
-[Mabwawa ya Faragha](../using-zcash/shielded-pools)
+## Hakiki uelewa wako
 
-[Halo](../zcash-tech/halo)
+**Ikiwa ZEC ndani ya mabwawa ya faragha imefichwa, mtu yeyote anawezaje kuthibitisha kwamba hitilafu ya Orchard haikuongeza jumla ya usambazaji kisiri?**
 
-[zk-SNARKs](../zcash-tech/zk-snarks)
+Kupitia turnstile. Kila sarafu inayotoka kwenye bwawa la zamani la Orchard huhesabiwa katika kituo cha ukaguzi cha umma inapoingia Ironwood. Ikiwa thamani zaidi ingejaribu kutoka kuliko ile iliyoingia kihalali, hesabu zisingelingana, kwa hiyo sarafu yoyote bandia ambayo hitilafu ingeweza kuunda ingegunduliwa kwenye kituo hicho.
 
-[Usalama wa Baada ya Quantum](../zcash-tech/post-quantum-security)
+## Nyenzo
 
-[Shielded Labs](../zcash-organizations/shielded-labs)
+- [ZIP 258: Utekelezaji wa Uboreshaji wa Mtandao wa NU6.3](https://zips.z.cash/zip-0258)
+- [ZIP 257: Utekelezaji wa Hatua ya Muda ya Kupunguza Athari za Udhaifu ya Orchard na Uboreshaji wa Mtandao wa NU6.2](https://zips.z.cash/zip-0257)
+- [ZIP 2005: Ironwood Uwezo wa Kurejesha kwa Kutumia Kompyuta za Quantum](https://zips.z.cash/zip-2005)
+- [Ironwood nyaraka](https://zcash.github.io/ironwood/)
+- [ZIP 229: Muundo wa Muamala wa Toleo la 6](https://zips.z.cash/zip-0229)
+- [Ironwood: Bwawa Jipya la Faragha la Zcash](https://zodl.com/ironwood-a-new-shielded-pool-for-zcash/)
 
-[ZEC ni nini na Zcash](../start-here/what-is-zec-and-zcash)
+## Tazama pia
+
+- [Zcash Maboresho ya Mtandao](../start-here/network-upgrades)
+- [Mabwawa ya Faragha](../using-zcash/shielded-pools)
+- [Halo](../zcash-tech/halo)
+- [zk-SNARKs](../zcash-tech/zk-snarks)
+- [Usalama Baada ya Enzi ya Quantum](../zcash-tech/post-quantum-security)
+- [Shielded Labs](../zcash-organizations/shielded-labs)
+- [Zcash ni niniZEC na Zcash](../start-here/what-is-zec-and-zcash)
 
 ---
 

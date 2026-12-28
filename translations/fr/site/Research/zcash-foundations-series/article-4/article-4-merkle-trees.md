@@ -6,10 +6,10 @@
 ### Résumer des millions d'engagements en une minuscule empreinte
 
 > **Série :** *Zcash à partir des principes fondamentaux* . **Article 4 . Arbres de Merkle**
-> **Public :** débutants. Nous nous appuyons sur l'[Article 3 (hachage et engagements)](article-3-hashing-commitments.md). Si vous savez ce que sont une empreinte et un engagement, vous êtes prêt.
+> **Public :** débutants. Nous nous appuyons sur l'[Article 3 (hachage et engagements)](../article-3/article-3-hashing-commitments). Si vous savez ce que sont une empreinte et un engagement, vous êtes prêt.
 > **Ce que vous en retirerez :** une image intuitive et exacte des arbres de Merkle, la manière de prouver l'appartenance sans révéler de quel élément il s'agit, et comment, précisément, cela devient l'arbre des engagements de notes de Zcash.
 
-L'[Article 0](article-0-shielded-transaction.md) décrivait un « tableau public » qui contient chaque note jamais créée et ne fait que grandir. Vous pouvez désormais deviner ce qui y est épinglé : des **engagements** (Article 3), les enveloppes scellées. Mais un vrai tableau en contiendrait *des centaines de millions*. Comment le réseau stocke-t-il tout cela, le vérifie-t-il, et vous permet-il de prouver que votre enveloppe se trouve sur le tableau sans la désigner ? La réponse est l'une des structures les plus élégantes de l'informatique : l'**arbre de Merkle.**
+[Article 0](../article-0/article-0-shielded-transaction) décrivait un « tableau public » qui contient chaque note jamais créée et ne fait que grandir. Vous pouvez désormais deviner ce qui y est épinglé : des **engagements** (Article 3), les enveloppes scellées. Mais un vrai tableau en contiendrait *des centaines de millions*. Comment le réseau stocke-t-il tout cela, le vérifie-t-il, et vous permet-il de prouver que votre enveloppe se trouve sur le tableau sans la désigner ? La réponse est l'une des structures les plus élégantes de l'informatique : l'**arbre de Merkle.**
 
 ---
 

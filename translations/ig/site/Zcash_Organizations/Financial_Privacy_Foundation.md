@@ -1,40 +1,69 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Financial_Privacy_Foundation.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+# Ntọala Nzuzo [privacy] Ego
 
-# Financial Privacy Foundation (FPF)
-![FPF](/content-images/FPFgrants-226bdea4bb.webp)
+**Ntọala Nzuzo Ego (FPF)** bụ ụlọ ọrụ anaghị achụ uru nọọrọ onwe ya, nke dị na Cayman Islands. Ọ na-arụ ọrụ iwu, ego na nhazi maka otu Zcash ndị na-enweghị ụlọ ọrụ nke ha, ọ na-anata ma na-akwụkwa ego maka [Zcash Community Grants](/zcash-organizations/zcash-community-grants).
 
-## Banyere FPF
-Financial Privacy Foundation (FPF) bụ òtù na-adịghị akwụ ụgwọ e hibere na Cayman Islands. Ebumnuche bụ isi FPF bụ ịkụziri na inye ndị mmadụ n'otu n'otu na obodo ike ka ha chịkwaa Nzuzo ego [financial privacy] na nchekwa ha. FPF kwenyekwara n'ịkwalite usoro ego ziri ezi na nke nhatanha nke na-akwanyere Nzuzo onwe onye ùgwù. Ọrụ bụ isi FPF metụtara Nzuzo ego bụ inye ndị mmadụ n'otu n'otu na obodo ozi, akụrụngwa na nkwado iji chebe ma bulie Nzuzo ego ha elu. Financial Privacy Fund (FPF) na-emepụta ugbu a mmemme ikike [grant] akpọrọ FPF X FPF.
+<OrgLinks items='[{"label": "Weebụsaịtị", "href": "https://www.financialprivacyfoundation.org"}, {"label": "Ikike", "href": "https://www.financialprivacyfoundation.org/grants"}]' />
 
-##  Ozi gbasara FPF X FPF
+## Ihe FPF na-eme
 
- FPF X FPF gbasara mmemme ikike nnwale mbụ FPF, Financial Privacy Fund (FPF x FPF). Mmemme a ga-akwado ego maka ọrụ injinịa dị n'ime usoro gburugburu ebe obibi Zcash ndị fọrọ obere ka ha gwụchaa, ma ọ bụ ọrụ ndị ga-enye aka ozugbo na usoro gburugburu ebe obibi ahụ ma nwee ike gwụchaa n'ime oge na oke ego akọwapụtara. FPF X FPF ji ego pere mpe malite iji mee ka usoro inye ikike dị mma, ma nwee olileanya ịmalite agba n'ọdịnihu. 
+| Ọrụ | Ihe FPF na-eme | Ihe ndabere |
+|---|---|---|
+| Zcash Community Grants | Na-anata ma na-elekọta 8% nke ụgwọ enyemaka block e wepụtara maka ZCG, na-akwụkwa ikike [grant] na ụgwọ ndị e kwenyere na ha ga-akwụ n’oge dị iche iche | [ZIP 1015](https://zips.z.cash/zip-1015) na [ZIP 1016](https://zips.z.cash/zip-1016) |
+| Ikike ndị ndị ji mkpụrụ ego nyere ntụziaka maka ya, a na-akwụghachi ha azụ | Na-ahazi usoro itinye akwụkwọ: ntinye akwụkwọ, ịkọ akụkọ, nchịkọta tupu ntuli aka ọ bụla na nyocha KYC | [Mmemme ikike a na-akwụghachi azụ](/zcash-organizations/coinholder-directed-retroactive-grants) |
+| Ọrụ nhazi azụ maka otu Zcash | Na-enye ọrụ iwu, ego na nhazi ka otu ndị na-enweghị ụlọ ọrụ aha ha nwee ike ilekwasị anya n’ịrụ ọrụ | [Akụkọ FPF Q1 2026](https://forum.zcashcommunity.com/t/fpf-q1-report-supplements/55722) |
 
+## Zcash Community Grants
 
-## [Mmemme Ọrụ Ọgwọ FPF x ZecHub - Edemede Blọọgụ](https://www.financialprivacyfoundation.org/post/partnership-announcement-zechub)
+ZIP 1015 kọwara ọrụ FPF gbasara usoro ego ZCG, ZIP 1016 na-aga n’ihu na usoro ego 8% ahụ n’okpuru otu iwu ahụ mgbe usoro mbụ ahụ gwụsịrị. Ọ bụ ụlọ ọrụ e debanyere aha na Cayman Islands, nke ndị òtù ya ji nkwa ha kpachie ibu ọrụ ya. N’okpuru ZIP, FPF:
 
-## Nkọwa Mmemme FPF X FPF 
+- na-anata ma na-elekọta ego ZCG, ma nwee ike iji ya naanị n’ịkwụ ikike na mmefu ndị metụtara n’ụzọ kwesịrị ekwesị ịrụ ọrụ ZCG, ọ bụghị n’ọrụ nke ya;
+- na-edekọ ego ndị ahụ dị ka ego amachibidoro iji mee ihe ọzọ ma na-edobe akaụntụ dị iche iche maka ha;
+- na-elekọta ụgwọ ndị otu Kọmitii ZCG na-anata;
+- na-ebipụta dashboard ZCG, nkeji nzukọ, akụkọ nkeji afọ na nke afọ, nakwa akụkọ ego kwa afọ;
+- ga-enyocha ma ọ ga-eme ka ZCG bụrụ òtù nọọrọ onwe ya ma ọ bụrụ na nke ahụ ga-ekwe omume n’ụzọ akụ na ụba.
 
-Nkọwa Mmemme FPF X FPF: FPF nwere ọtụtụ nkọwa n'ime mmemme ya, ndị a bụ:
+Kọmitii ZCG na-eme mkpebi gbasara ego. Mkpebi ndị ahụ bụ nke ikpeazụ, ha achọghịkwa ka bọọdụ FPF kwado ha, mana FPF nwere ike ịjụ mkpebi ga-emebi iwu Cayman ma ọ bụ ọrụ ya gbasara ịkọ akụkọ. Usoro ZCG ga-aga n’ihu ruo halving nke atọ nke Zcash. Lee [Zcash Community Grants](/zcash-organizations/zcash-community-grants) maka otu esi etinye akwụkwọ.
 
-- Ọnụ Ego: Ruo $50,000 USD
-- Arịrịọ Kachasị Elu: $25,000 USD
-- Ihe KYC Chọrọ: Ọ dịghị
-- Ụdị Ọrụ: Naanị ọrụ injinịa ndị nwere ike ịbara usoro gburugburu ebe obibi Zcash uru kpọmkwem ma nwee ike gwụchaa nke ọma ka a ga-atụle.
-- Kwụọ ụhwọ [Payment]: Mgbe arụchara ọrụ ahụ nke ọma
-- Ụbọchị Mmalite: March 18, 2024
+## Ikike a na-akwụghachi azụ
 
-## Usoro Itinye Akwụkwọ Maka Ikike 
+FPF na-elekọtakwa [Mmemme Ikike A Na-akwụghachi Azụ nke Ndị Ji Mkpụrụ Ego Na-eduzi](/zcash-organizations/coinholder-directed-retroactive-grants). Ọ na-ahụ maka ntinye akwụkwọ na ịkọ akụkọ, na-ebipụta nchịkọta nke agba ọ bụla tupu ndị ji ZEC emee ntuli aka, ma na-eme nyocha KYC tupu a kwụọ ego karịrị USD 50,000. Ndị ji ZEC na-ekpebi ikike ndị a ga-enye ego.
 
-Usoro itinye akwụkwọ maka ikike FPF X FPF gụnyere ọtụtụ usoro. Nke mbụ, ndị na-achọ itinye akwụkwọ ga-etinye akwụkwọ maka ikike ahụ site n'ụdị echekwara enyere. Mgbe ahụ, FPF ga-enyocha akwụkwọ arịrịọ ahụ maka ntozu, a ga-agwakwa ndị na-achọ itinye akwụkwọ ọnọdụ ha n'ime ụbọchị kalenda 5 mgbe oge njedebe itinye akwụkwọ gachara. Ọzọ, kọmitii nyocha pụrụ iche ga-enyocha ma kpebie maka onyinye ikike n'ime ụbọchị kalenda 20 mgbe oge njedebe nnyefe gachara. A ga-ebipụta nkọwa ikike e nyere na webụsaịtị FPF maka nghọta na ịza ajụjụ.
+## Akụkọ
 
-## Ozi Ndị Ọzọ Banyere FPF X FPF 
+FPF na-ebipụta akụkọ nkeji afọ na Zcash Mgbakọ Ndị Ọrụ Zcash. Akụkọ Q1 2026 ya gụnyere:
 
-Enwere ike ịhụ ozi ndị ọzọ gbasara FPF X FPF na webụsaịtị Financial Privacy Fun (FPF) [ebe a](https://www.financialprivacyfoundation.org/grants); ọ bụrụkwa na ị ka nwere mmasị ịmata gbasara mmemme FPF X FPF, ị nwere ike ịga na akwụkwọ Ajụjụ A Na-ajụkarị ebe a: [Ajụjụ A Na-ajụkarị](https://www.financialprivacyfoundation.org/_files/ugd/9ba471_16b6c85b5eb645c9847536d2fdb72434.pdf). 
+- ikike 14 na nkwekọrịta ndị ọrụ nkwekọrịta nọọrọ onwe ha e kwadoro n’ime nkeji afọ ahụ, ebe a kwadoro ikike ọhụrụ ruru ihe dị ka USD 650,000;
+- ntinye akwụkwọ 68 e nwetara na ụgwọ ọkwa ọrụ 62 e kwụrụ;
+- ọmụmụ gbasara ma ọ ga-ekwe omume ime ka ZCG bụrụ òtù nọọrọ onwe ya, dịka ZIP 1015 rịọrọ FPF ka ọ nyochaa. Ọmụmụ ahụ chọpụtara na Ntọala ZCG dị iche ga-ekwe omume, mana a tụrụ anya na mmefu nhazi ga-abawanye site na pasent 50 ruo 70, FPF tụkwara aro ka e debe usoro dị ugbu a ma nyochaa ya ọzọ n’akụkụ halving nke 2028.
 
-Ọ bụrụ na ị nwere mmasị ịbụ Onye Nyocha Afọ Ofufo maka agba a nke mmemme FPF X FPF, biko gaa na [njikọ](https://www.financialprivacyfoundation.org/_files/ugd/9ba471_679a364148984518be3b728cf1df04d8.pdf) a. Maka ajụjụ ndị ọzọ gbasara Mmemme Ikike FPF X FPF, ị nwere ike ịjụ ozugbo site n'iziga ozi-e [FPF](mailto:info@financialprivacyfoundation.org).
+Gụọ akụkọ [Q1 2026 zuru ezu na mgbakwunye](https://forum.zcashcommunity.com/t/fpf-q1-report-supplements/55722) na forum.
 
-## Akụrụngwa 
-[Financial Privacy Fund](https://www.financialprivacyfoundation.org/_files/ugd/9ba471_679a364148984518be3b728cf1df04d8.pdf)
+## Mmemme ikike FPF x FPF (2024)
+
+FPF malitere mmemme ikike nnwale na 18 Maachị 2024, nke a kpọrọ FPF x FPF, jiri ego pere nnọọ mpe ka o wee nwee ike imezi usoro ikike ya. O nyere ego maka ọrụ injinia na-abara gburugburu ebe obibi Zcash uru, nke nwekwara ike imecha kpamkpam n’ime oke mmemme ahụ.
+
+| Nkọwa | FPF x FPF (agba 2024) |
+|---|---|
+| Ego niile e nyere | Ruo USD 50,000 |
+| Ego kacha elu a ga-arịọ | USD 25,000 |
+| KYC | Ọ dịghị |
+| Kwụọ ụhwo [payment] | Mgbe arụchara ọrụ ahụ nke ọma |
+
+A gwara ndị tinyere akwụkwọ ma ha tozuru ntozu n’ime ụbọchị kalenda 5 site n’ụbọchị ngwụcha, kọmitii nyocha pụrụ iche kpebiri ndị a ga-enye ego n’ime ụbọchị kalenda 20. Nke a na-akọwa agba 2024. Lee [ibe ikike FPF](https://www.financialprivacyfoundation.org/grants) maka ọnọdụ mmemme ọ bụla, na [ọkwa onyinye na ZecHub onyinye](https://www.financialprivacyfoundation.org/post/partnership-announcement-zechub) gbasara mmekorita ya na ZecHub.
+
+## Kpọtụrụ
+
+Enwere ike iziga ajụjụ gbasara mmemme FPF na info@financialprivacyfoundation.org.
+
+## Ibe ndị metụtara ya
+
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): mmemme ikike FPF na-elekọta
+- [Ikike Ndị Ji Mkpụrụ Ego Na-eduzi, A Na-akwụghachi Azụ](/zcash-organizations/coinholder-directed-retroactive-grants): ikike maka ọrụ e mechara, nke ndị ji ZEC na-ekpebi
+- [Ego Mmepe](/start-here/development-fund): otu ụgwọ block si kwado mmepe Zcash
+- [Zcash Nchịkọta Ego na Gọọmentị](/zcash-community/zcash-governance) [governance]: ndị na-enye ego ma na-ahụ maka Gọọmentị Zcash taa
+
+## Ebe e si nweta ozi
+
+- [ZIP 1015: Nkesa Ego Enyemaka Block Maka Ego Mmepe Na-abụghị Nke A Na-enye Kpọmkwem](https://zips.z.cash/zip-1015) na [ZIP 1016](https://zips.z.cash/zip-1016)
+- [Akụkọ FPF Q1 na Mgbakwunye](https://forum.zcashcommunity.com/t/fpf-q1-report-supplements/55722), Zcash Mgbakọ Ndị Ọrụ
+- [Oku Maka Atụmatụ: Mmemme Ikike Ndị Ji Mkpụrụ Ego Na-eduzi, A Na-akwụghachi Azụ, Q3](https://forum.zcashcommunity.com/t/call-for-proposals-coinholder-directed-retroactive-grants-program-q3/56885)

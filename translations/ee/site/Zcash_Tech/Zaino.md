@@ -2,121 +2,133 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zaino Nyatakaka ƒe Xexlẽla
+# Zaino Ŋɔŋlɔɖoɖonu
 
-## Nyatakaka Kpuie
+## Nyatakakaa
 
-* **Zebra** dea Zcash ƒe ɖoɖonu dzi.
-* **Zaino** xlea Zebra ƒe ɖoɖonu ƒe nyatakakawo eye wòna API siwo le client ƒe ŋgɔ.
-* **Zallet** nye gakotoku ƒe akpa le Z3 ƒe ɖoɖo me. Le Z3 ƒe ɖoɖo si wowɔ do ŋgɔ la me, Zallet ƒoa nu kple Zebra tẽ, eye wòmehia be woawɔ Zaino dɔwɔƒe si le eƒe ŋutɔ.
-* Zaino dɔwɔƒe si le eƒe ŋutɔ la wɔnɛ na dɔwɔlawo ne wohia gRPC ƒe teƒe si sɔ kple lightwalletd, JSON-RPC ƒe proxy, alo ɖoɖo na gakotoku siwo me, explorers, ga suewo nanaƒewo, kple dɔwɔƒe siwo sɔ kple wo.
-* Zaino nye ɖoɖo si le dɔ wɔm fifia, gake dɔwɔlawo ele be woakpɔ Zaino kple Z3 ƒe nyatakaka si le zãm fifia hafi woawɔe le production me.
+* **Zebra** Léa ƒe Zcash ɖoɖonu.
+* **Zaino** Ɖoa Zebra ƒe ɖoɖonu nyatakaka ɖe eme eye wòna API si klientowo ate ŋu azã.
+* **Zallet** Nye gakotoku ƒe akpa le Z3 stack me. Le Z3 ƒe ɖoɖo si wòle na ŋgɔ la, Zallet kɔa nu tso Zebra gbɔ tẽtẽ, eye mehiã be wòazã Zaino ƒe dɔwɔƒe si le anyi ɖe eŋu o.
+* Zaino ƒe dɔwɔƒe si le anyi ɖe eŋu la wɔa dɔ ne dɔwɔla hiã lightwalletd-compatible gRPC endpoint, JSON-RPC proxy, alo mɔ̃ siwo light walletwo, exploro, ga suewo nanaƒe kple dɔwɔƒe bubuwo azã.
+* Zaino tsɔ Ironwood (NU6.3) kpekpeɖeŋu kpe ɖe version 0.6.0 ŋu. Woŋlɔ NU7 ɖe eƒe release ƒe nyatakakawo me o, eye wòle be nàkpɔ release si nye yeyee wu hafi nàzãe.
 
-## Nyatakakadzro Ŋutɔ
+## Nyatakaka Siwo Wòle Be Wònya
 
-Zaino nye Rust ɖoɖoŋlɔ si ɖo Zcash blockchain ŋu. Eƒoa ɖoɖonu ƒe nyatakakawo tso Zebra full node gbɔ. Ena nyatakakawo si gakotokuwó, ŋkuɖoɖoƒewo, ga suewo nanaƒewo kple dɔwɔƒe bubuwo hiã; emegblɔna be Zebra nàɖo clientwo ƒe ɖoɖonu ƒe ɖoɖoŋlɔ blibo ŋu o.
+Zaino nye Rust ŋɔŋlɔɖoɖonu si le Zcash blockchain ŋu. Ekɔa ɖoɖonu ƒe nyatakaka tso Zebra ɣaɣla dzesi ŋɔŋlɔ blibo gbɔ. Ena nyatakaka siwo gakotokuwɔlawo, exploro, ga suewo nanaƒe kple dɔwɔƒe bubuwo hiã, eye megblɔna be Zebra nawo ɖe asi na ŋɔŋlɔɖoɖonu sia ƒe ŋusẽ ɖe klientowo ŋu o.
 
-### Nu Ka Ŋuti Wɔna Zaino
+### Nu Siwo Zaino Wɔna
 
-Zaino nɔa Zebra kple client ƒe mɔ̃wo dome. Zebra nye gbegbɔgblɔ ɖi [consensus] ƒe ɣaɣla dzesi ŋɔŋlɔ [node]: ewɔ download, ekpɔ ɖoɖonu ƒe nyateƒe, eye wòzɔ ɖe Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dzi. Zaino zãa Zebra abe eƒe ɖoɖonu ƒe nyatakaka ƒe teƒe ene, eye wòdzra nyatakaka si woexlẽ ɖo be client ƒe applicationwo ate ŋu abiabia wo bɔbɔe.
+Zaino le Zebra kple klient ƒe software dome. Zebra nye gbegbɔgblɔ ɖi ƒe dzesi: etsoa nu, léa nu ƒe nyateƒe me, eye kplɔa Zcash blockchain ɖo. Zaino zãa Zebra abe ɖoɖonu ƒe nyatakaka ƒe mɔxenu ene, eye eɖoa nyatakaka siwo woɖo ɖe eme, siwo klient ƒe applikaɖewo ate ŋu abia bɔbɔe.
 
-Mama wɔnɛ be dɔwɔƒeawo ƒe dɔwo nɔ kɔ:
+Esia ma dɔ wɔwɔ ƒe ŋkeke eve me:
 
-| Akpa | Eƒe Dɔ |
+| Akpa | Dɔ |
 |:--|:--|
-| Zebra | Ɣaɣla dzesi ŋɔŋlɔ blibo kple nyateƒe ƒe kpɔla |
-| Zaino | Nyatakaka ƒe xexlẽla kple API dɔwɔƒe si le client ƒe ŋgɔ |
-| Zallet | Gakotoku ƒe dɔwɔƒe |
-| lightwalletd | Gakotoku si me ƒe server xoxotɔ si Zaino woɖoe be wòatsɔ teƒe na alo wòakpe ɖe eŋu |
+| Zebra | ɣaɣla dzesi ŋɔŋlɔ blibo kple nyateƒe ɖemɔla |
+| Zaino | Ŋɔŋlɔɖoɖonu kple API dɔwɔƒe si klientowo ate ŋu azã |
+| Zallet | Gakotoku dɔwɔƒe |
+| lightwalletd | Light wallet ƒe server xoxo si Zaino wɔ ɖoɖo be wòaxɔ teƒe alo awɔ dɔ kpli e |
 
-Zaino naa dɔwɔwɔwo na light clients, full clients alo gakotokuwó kple block ŋu ŋkuɖoɖoƒewo. Ena mɔ be woakpɔ ɖoɖonu si wɔ na nu, ɖoɖonu si menɔ nu wɔ geɖe o si nye best chain, kple mempool ƒe nyatakakawo si Zebra lé.
+Zaino naa dɔwɔwɔ na light clientwo, full clientwo alo gakotokuwɔlawo, kple gaɖoɖowo ƒe exploro. Ena mɔ be woakpɔ ɖoɖonu si woɖo nu vɔ, ɖoɖonu si nye nyateƒe siwo katã menɔ te anyi o ƒe ŋgɔgbe, kple mempool ƒe nyatakaka si Zebra le asi.
 
-### Ale Si Wòle le Ƒuƒoƒe Si Wozãna Fifia Zcash Stack Me
+### Ale Si Eƒoa Akpa Le Zcash Stack Si Wòle Fifia Me
 
-Z3 ƒe ɖoɖo si le zãm fifia tu ɖe Zebra, Zallet, kple Zaino si wòate ŋu anya la dzi.
+Z3 stack si wòle fifia la ɖo anyi ɖe Zebra, Zallet, kple Zaino si mewɔna ɖe ɖoɖo me o ŋu.
 
-Le Z3 ƒe ɖoɖo si wowɔ do ŋgɔ la me, Zebra kple Zallet wɔa dɔ ɖekae. Zallet va ɖe Zebra tẽ, eyata dɔwɔla si le gakotoku ƒe ɖoɖo le eƒe teƒe ko wɔm la mehia be wòadzɔ Zaino dɔwɔƒe si le eƒe ŋutɔ o.
+Le Z3 ƒe ɖoɖo si wòle na ŋgɔ la, Zebra kple Zallet zɔa dɔ ɖe ɖokuiwo ŋu. Zallet ɖoa Zaino ƒe ŋɔŋlɔɖoɖonu ƒe dɔwɔɖoɖowo ɖe eme, eye wòkɔa nu tso Zebra ƒe JSON-RPC gbɔ, eyata dɔwɔla si le gakotoku stack si le eƒe teƒe ko wɔm la mehiã be wòazã Zaino ƒe dɔwɔƒe si le anyi ɖe eŋu o. Kpɔ [Z3 Stack](/zcash-tech/z3-stack) kple [Zallet](/zcash-tech/zallet).
 
-Woɖea Zaino kpe ɖe eŋu ne dɔwɔla di be yeana dɔ na client siwo le afima. Le Z3 me, wɔa dɔ le `indexer` Compose profile megbe eye wòkpea ɖe eŋu be:
+Woŋlɔ Zaino ɖe eme ne dɔwɔla di be yeana dɔwɔwɔ na klient siwo le xɔ me. Le Z3 me la, ewɔa dɔ le `indexer` Compose profile ƒe megbe eye wòtsɔ esiwo kpe ɖe eŋu vɛ:
 
-* GRPC ƒe teƒe si sɔ kple lightwalletd na gakotoku si me ƒe clientwo
-* JSON-RPC ƒe proxy na explorers, ga suewo nanaƒewo, kple service backendwo
-* Xexlẽla ƒe database si to vovo na Zebra ƒe ɖoɖonu ƒe nɔnɔme
+* gRPC endpoint si le lightwalletd-compatible, na light wallet klientwo
+* JSON-RPC proxy na exploro, ga suewo nanaƒe kple dɔwɔƒe bubuwo ƒe backend
+* ŋɔŋlɔɖoɖonu ƒe database si meɖo ɖe Zebra ƒe ɖoɖonu ƒe teƒe o
 
-Eya ta Zaino le vevie na gakotoku ƒe backendwo, dɔwɔla siwo le dukɔ blibo ƒe ɖoɖo wɔm, explorers, ga suewo nanaƒewo, kple mɔ̃ ƒe ɖoɖoŋlɔlawo [developer] siwo le dɔwɔƒe siwo hia Zcash ƒe ɖoɖonu nyatakaka si woexlẽ ɖo la dometɔwo kpɔm.
+Esia na Zaino wòle vevie ŋutɔ na gakotoku backend, dɔwɔla siwo le mɔ̃ siwo amewo katã ate ŋu azã la ŋu, exploro, ga suewo nanaƒe, kple mɔ̃ ƒe ɖoɖoŋlɔlawo siwo le dɔwɔƒe siwo hiã Zcash ɖoɖonu ƒe nyatakaka si woɖo ɖe eme la ƒe dzodzro wɔm.
 
-### Zaino kple lightwalletd
+### Release ƒe nɔnɔme
 
-lightwalletd nye gakotoku si me ƒe server gãtɔ. Zaino nye mɔ si doa ɖe Rust dzi na dɔ sia. Eƒe taɖodzinu nye be wòana API siwo sɔ kple wo le afi si wòate ŋu, ale be gakotokuwɔ kple dɔwɔƒeawo nate ŋu atrɔ va eŋu mekpɔ be woagblẽ wo katã gake ɖe kɔkɔe.
+Zaino ƒe ha la ɖea release ƒe nyatakakawo ɖe [Zcash Community Forum](https://forum.zcashcommunity.com/t/zainod-release-announcements/55845) dzi. Esiwo le ŋɔŋlɔɖoɖonu mɔ̃ ƒe sewo trɔtrɔ ŋu la:
 
-Esia mefia be lightwalletd ƒe ɖoɖowo katã trɔ va Zaino dzi xoxo o. Dɔwɔlawo ele be woakpɔ Zaino abe Zebra-based ɖoɖo si le zãm fifia ƒe akpa ene, eye woakpɔ project ƒe nyatakaka yeyewo, releases, kple service ɖoɖowo ƒe ɖoɖowo ƒuƒopé [dashboard] hafi woatia nu si woawɔ.
+| Version | Ɣleti kple ŋkeke | Trɔtrɔ si wòle vevie |
+|---|---|---|
+| 0.4.0 | June 18, 2026 | NU6.2 kpekpeɖeŋu, si woɖe fia be eƒe nɔnɔme ɖo lightwalletd ŋu |
+| 0.6.0 | July 13, 2026 | Ironwood (NU6.3) kpekpeɖeŋu blibo, si wòtsɔ Zebra 6.0.0 wɔ. Dɔwɔlawo hiã be woatrɔ mɔ̃wo hafi gaɖoɖowo ƒe 3,428,143 |
+| 0.8.0 | August 14, 2026 | Mempool mɔ̃ ƒe trɔtrɔ kple nuwɔna siwo le vɔ̃ɖiɖi ɖeɖe ŋu |
 
-## Nɔnɔme / Nɔnɔmetata
+Nyatakaka siwo katã woɖe fia la meɖo NU7 ŋu o. Kpɔ release si nye yeyee wu le GitHub hafi nàzã Zaino le mɔ̃ ƒe sewo trɔtrɔ me.
 
-Bu Zcash blockchain ŋu abe ledger ƒe agbalẽ akpa geɖe le eve me ene.
+## Zaino kple lightwalletd
 
-Zebrae nye agbalẽdzikpɔla. Exɔa agbalẽ akpa yeye ɖesiaɖe, kpɔa eƒe nu nyateƒe, eye ɖoa eƒe teƒe nyuitɔ me.
+[lightwalletd](/zcash-tech/lightwallet-nodes) nye light wallet server si wodo ŋgɔ. Zaino nye Rust-based mɔ yeye si wòaxɔ eƒe teƒe. Eƒe taɖodzinu nye be yeana API siwo ate ŋu awɔ dɔ kple esiwo xoxo le esiwo ate ŋu, ale be gakotokuwɔlawo kple dɔwɔƒe ate ŋu atrɔ mɔ bɔbɔe, ne womeɖoe be woagbugbɔ wo katã awɔ o hã.
 
-Zainoe nye ŋkuɖoɖoƒe le agbalẽdzikpɔƒea ŋgɔ. Ekpɔa nu siwo Zebra ɖo, wɔa katalog siwo na woate ŋu adi nu bɔbɔe, eye ƒoa ɖe ame siwo va gbɔa ŋu kaba. Light gakotokuwó, ŋkuɖoɖoƒewo kple ga suewo nanaƒewo vaa ŋkuɖoɖoƒe sia me bia biabia abe "Nu kae le gaɖoɖo sia me?" alo "Gaɖoɖowo kae le mempool la me le mɔ kpɔm?" ene. Ŋkuɖoɖoƒea mebiaa agbalẽ akpa siwo nye nyateƒe o. Dɔ sia nye agbalẽdzikpɔla la tɔ.
+Esia mele fia be ɖoɖo siwo katã wɔ le lightwalletd me la trɔ yi Zaino gbɔ xoxo o. Dɔwɔlaawo ele be woabu Zaino abe current Zebra-based stack ƒe akpa ene, eye woakpɔ project ƒe nyatakakawo, releasewo kple service dashboardwo yeye la hafi woatia nu si woazã.
 
-Zallet, le Z3 ƒe ɖoɖo si wozãna zi geɖe me la, wòwɔa dɔ le xɔ ɖeka me, eye wòzɔa mɔ tsitre yi agbalẽdzikpɔla la gbɔ. Mehiã be wòayi ŋkuɖoɖoƒea o.
+## Nɔnɔme / Kpɔɖeŋu
 
-### Nɔnɔmetata aɖewo si fia ale si wòwɔna Zaino
+Bu Zcash blockchain abe ledger ƒe agbalẽ aɖe ƒe archive gã aɖe ene.
 
-#### Zaino ƒe ŋutɔŋutɔ ƒe Ƒuƒoƒe
+Zebra nye agbalẽdzraɖola. Exɔa agbalẽ yeye ɖesiaɖe, léa eƒe nyateƒe me be yeakpɔe ɖa, eye wòɖoa e ɖe teƒe si wòle.
 
-![Zaino ƒe ɖoɖo me](/content-images/image-2025-01-02-190143429-3f3cc78fa5.webp)
+Zaino nye nyatakakagbeƒe si le archive ƒe ŋgɔ. Ekplɔa nyatakaka siwo Zebra ɖo ɖe teƒe, wòwɔa nyatakaka ƒe agbale siwo ame ate ŋu adzro nu le wo me kaba, eye wòɖoa ɖoɖo na amewo kaba. Light walletwo, exploro kple ga suewo nanaƒe vaa nyatakakagbeƒe sia gbɔ kple biabiawo abe "Nu ka le gaɖoɖowo ƒuƒoƒe sia me?" alo "Gaɖoɖowo kawoe le mɔ kpɔm le mempool me?" Nyatakakagbeƒe la meɖoa ta na amewo be agbalẽ ɖeka nye nyateƒe o. Agbalẽdzraɖola lae wɔa dɔ ma.
 
-#### Zaino ƒe Dɔwɔƒe Si Le Dɔ Wɔm Architecture
+Zallet, le Z3 ƒe ɖoɖo si wòle na ŋgɔ me la, wɔa dɔ le xɔ ma ke me, eye wòyina agbalẽdzraɖola gbɔ tẽtẽ. Mehiã nyatakakagbeƒe la o.
 
-![Zebra ƒe dɔwɔwɔ le esime](/content-images/image-2025-01-02-190349017-892cb409ea.webp)
+### Nɔnɔmeɖeɖe aɖewo siwo ɖea ale si Zaino wɔa dɔ fia
 
-#### Zaino ƒe System Ƒe Architecture
+#### Zaino ƒe Dɔwɔwɔ Ƒe Tɔtrɔ
 
-![Zaino ƒe ɖoɖo](/content-images/image-2025-01-02-190448037-1e4e675ccb.webp)
+![Zaino Internal Architecture](/content-images/image-2025-01-02-190143429-3f3cc78fa5.webp)
 
-## Nyatakakadzro Blibo
+#### Zaino Ƒe Dɔwɔƒe Si Wòle Dzi Ƒe Tɔtrɔ
+
+![Zebra Live Service Architecture](/content-images/image-2025-01-02-190349017-892cb409ea.webp)
+
+#### Zaino Ƒe Mɔ̃ Tɔtrɔ
+
+![Zaino System Architecture](/content-images/image-2025-01-02-190448037-1e4e675ccb.webp)
+
+## Nyatakaka Si De Dɔ Me
 
 ### Dɔwɔla Ƒe Nyatakakawo
 
-Mɔ bɔbɔe si wɔa dɔ le authority me na deployment nye Z3 ƒe repository. Z3 tsɔa Zaino dea eme abe service si wòate ŋu anya ene:
+Mɔ si ŋu wòle bɔbɔe eye wòɖo dɔwɔƒe ɖe anyi nyateƒe la nye Z3 repository. Z3 tsɔ Zaino vɛ abe dɔwɔƒe si mewɔna ɖe ɖoɖo me o ene:
 
 ```bash
 docker compose --env-file .env.<network> --profile indexer up -d
 ```
 
-Wɔ Z3 ƒe ɖoɖo si wozãa ɣea gbã do ŋgɔ, eye nɔ anyi ne Zebra ade sync hafi nàdzɔ dɔwɔƒe siwo ɖe eŋu le mainnet alo testnet dzi.
+Wɔ Z3 ƒe ɖoɖo si woazã zi geɖe la gbã, eye lɔ̃ be Zebra nakɔ nu ɖe eme hafi nàdze dɔwɔƒe siwo ɖoa eŋu la gɔme le mainnet alo testnet dzi.
 
-Zaino ɖea network ƒe dɔwɔwɔ ƒomevi eve. gRPC dɔwɔwɔa nye API si lightwallet zãna. JSON-RPC dɔwɔwɔa ɖo loopback alo network si me kpɔa nu le le amesiwo ŋu wòɖo ŋu me, negbe ɖoɖo si le bɔbɔe la na kɔkɔe o. Mègana JSON-RPC endpoint si mewɔ authenticate alo encrypt o nàɖe go ɖe public internet ŋu o.
+Zaino naa dɔwɔwɔ ƒe mɔ ve eve siwo zãa internet. gRPC dɔwɔƒe la nye API si lightwalletwo zãna. JSON-RPC dɔwɔƒe la woɖo be woazãe le loopback alo xexeme si me dɔwɔla siwo woɖo ta la koe ate ŋu akpɔ, negbe be mɔ bubu aɖe de ɖe eŋu vevie. Mèɖe JSON-RPC endpoint si me womeɖo ŋu ɖo alo si me dɔwɔwɔ ƒe nyatakaka le ɣaɣla me o la ɖe internet ƒe ŋgɔ o.
 
-## Vodada Siwo Dzɔna Zi Geɖe
+## Vodadawo Siwo Wona Zi Geɖe
 
-**Be woatrɔ Zaino abe ɣaɣla dzesi ŋɔŋlɔ blibo ene.** Zaino menye nyateƒe ƒe kpɔla o. Zebra kpɔa ɖoɖonu ƒe nyateƒe; Zaino xlea nyatakaka tso Zebra me.
+**Bubu be Zaino nye ɣaɣla dzesi ŋɔŋlɔ blibo.** Zaino menye nyateƒe ɖemɔla o. Zebra léa ɖoɖonu ƒe nyateƒe me; Zaino ɖoa nyatakaka si tso Zebra gbɔ ɖe eme.
 
-**Be woabu be Z3 ƒe ɖoɖo sia sia hia Zaino si le eƒe ŋutɔ.** Zallet ate ŋu ava ɖe Zebra tẽ le Z3 ƒe ɖoɖo si wowɔ do ŋgɔ la me. Dzɔ Zaino ne wòhia xexlẽla ƒe dɔwɔƒe si le eƒe ŋutɔ na client siwo le afima.
+**Bu be Z3 ɖoɖo ɖe anyi sia sia hiã Zaino si le anyi ɖe eŋu.** Zallet ate ŋu akɔ nu tso Zebra gbɔ tẽtẽ le Z3 stack si wòle na ŋgɔ la me. Dze Zaino gɔme ne ehia be nàzã ŋɔŋlɔɖoɖonu ƒe dɔwɔƒe si le anyi ɖe eŋu na klient siwo le xɔ me.
 
-**Be woagblɔ nu si woɖoe be woawɔ la abe nu si wode dɔm xoxo ene.** Zaino le mɔ̃ ƒe ɖoɖo me sesĩe, eyata kplɔ release ƒe nyatakakawo kple docs si le zãm fifia ɖo hafi nàgblɔ be feature aɖe li.
+**Tsɔ ɖoɖo siwo wòle na ŋgɔ ko na abe nu siwo ɖo dɔwɔƒe me xoxo ene.** Zaino README la ɖea gRPC kple JSON-RPC kpekpeɖeŋu fia abe nu si wòle be woawɔ ene. Kpɔ release ƒe nyatakakawo kple dɔwɔwɔ ƒe agbalẽ siwo le fifia hafi nàgblɔ be dɔwɔwɔ aɖe le mɔ.
 
-**Be woaɖe JSON-RPC fia keŋkeŋ.** Zaino ƒe JSON-RPC ƒe interface nye loopback alo private network siwo wobɔ ŋu ko, negbe be akpa bubu aɖe le eŋu dom.
+**Tsɔ JSON-RPC ɖe internet ŋu bɔbɔe o.** Zaino ƒe JSON-RPC dɔwɔƒe la nye esi wozãna le loopback alo xexeme si me dɔwɔla siwo woɖo ta la koe ate ŋu akpɔ, negbe be mɔ bubu aɖe de ɖe eŋu vevie.
 
-## Page Siwo Kpɔ ɖe Eŋu
+## Agbalẽ Siwo Ɖoa Eŋu
 
-- [Nodowo Na Lightwallet](/zcash-tech/lightwallet-nodes): server siwo light gakotokuwó ƒoa nu kple wo, lightwalletd kple Zaino, kple ale si nàatrɔ tso wo dome.
-- [Zinder](/zcash-tech/zinder), Zcash Foundation (alpha) ƒe Rust ɖoɖoŋlɔ bubu
-- [Zebra Full Node](/zcash-tech/zebra-full-node): node si Zaino xɔa eƒe ɖoɖonu ƒe nyatakakawo tso.
-- [Zallet](/zcash-tech/zallet): full-node gakotoku le Z3 stack me.
-- [Z3 Stack](/zcash-tech/z3-stack): Zebra, Zallet kple indexer Zaino si wotsɔ ƒo ƒu.
-- [Indexer ƒe KPI: Zaino kple Ztreamer](/zcash-tech/indexer-benchmark-zaino-vs-ztreamer): ŋkuɖoɖo si me woate ŋu awɔ ɖoɖo dzi le lightwallet indexer eve ŋu.
-- [Full Nodes](/zcash-tech/full-nodes): nyatakakadzro tso Zcash ƒe full node software ŋu.
-- [Zcash Gakotoku Ƒe Nu Ɖoɖo](/zcash-tech/zcash-wallet-syncing): taɖodzinu si ta gakotoku ɣaɣla hiã ƒe nu ɖoɖo gɔmeŋu.
+- [Lightwallet Nodes](/zcash-tech/lightwallet-nodes): server siwo light walletwo kɔa nu tso wo gbɔ, lightwalletd kple Zaino, kple ale si woatrɔ tso wo dome.
+- [Zinder](/zcash-tech/zinder), ŋɔŋlɔɖoɖonu bubu si le Rust ƒe dɔ, tso Zcash Foundation gbɔ (alpha)
+- [Zebra Full Node](/zcash-tech/zebra-full-node): ɣaɣla dzesi ŋɔŋlɔ si Zaino kɔa ɖoɖonu ƒe nyatakaka tso egbɔ.
+- [Zallet](/zcash-tech/zallet): full-node gakotoku si le Z3 stack me.
+- [Z3 Stack](/zcash-tech/z3-stack): Zebra, Zallet kple Zaino ŋɔŋlɔɖoɖonu si mewɔna ɖe ɖoɖo me o, siwo woɖo ɖe xɔ ɖeka me.
+- [Indexer Benchmark: Zaino vs Ztreamer](/zcash-tech/indexer-benchmark-zaino-vs-ztreamer): dzroɖoɖo si woate ŋu awɔ zi bubu la tso lightwallet ŋɔŋlɔɖoɖonu eve ŋu.
+- [Full Nodes](/zcash-tech/full-nodes): nyatakaka si ɖe Zcash ɣaɣla dzesi ŋɔŋlɔ blibo ƒe softwarewo ŋu.
+- [Zcash Wallet Syncing](/zcash-tech/zcash-wallet-syncing): nu si ta gakotoku ɣaɣla hiã be woatsɔ sync awɔ la.
 
-### Resources
+### Nyatakaka Ƒe Nuxlẽ
 
 * [Zaino GitHub repository](https://github.com/zingolabs/zaino)
-* [Zaino releases](https://github.com/zingolabs/zaino/releases)
-* [Zaino ŋɔŋlɔ si wotu](https://zingolabs.github.io/zaino/)
-* [Z3 deployment repository](https://github.com/ZcashFoundation/z3)
-* [Zebra ŋɔŋlɔ](https://zebra.zfnd.org/)
-* [Zaino ga ƒe kpekpeɖeŋu kple project ƒe nyati wɔwɔ](https://forum.zcashcommunity.com/t/zingo-labs-accelerates-zcashd-deprecation-with-zaino/48545)
+* [Zaino release](https://github.com/zingolabs/zaino/releases)
+* [Zaino ŋɔŋlɔ si woŋlɔ ɖe mɔ̃ me](https://zingolabs.github.io/zaino/)
+* [Z3 ƒe ɖoɖo ɖe anyi ƒe repository](https://github.com/ZcashFoundation/z3)
+* [Zebra dɔwɔwɔ ƒe agbalẽ](https://zebra.zfnd.org/)
+* [Zaino ga ƒe kpekpeɖeŋu kple project ŋu nyagblɔɖi](https://forum.zcashcommunity.com/t/zingo-labs-accelerates-zcashd-deprecation-with-zaino/48545)
 
-**Ɣeyiɣi si wogbugbɔ ɖo ŋu:** November 2026
+**Trɔtrɔ mamlɛtɔ:** November 2026

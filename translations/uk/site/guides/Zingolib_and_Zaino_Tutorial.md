@@ -1,10 +1,10 @@
 # Z3: (zebrad)(zaino)(zingo-cli)
 
-**zebrad**    : повний вузол zcash
+**zebrad**    : повний вузол Zcash
 
-**zaino**     : індексатор блокчейну zcash
+**zaino**     : індексатор блокчейну Zcash
 
-**zingo-cli** : клієнт командного рядка zaino-proxy для zcash (підмножина Zingolib)
+**zingo-cli** : клієнт zaino-proxy для командного рядка Zcash (підмножина Zingolib)
 
 ## Відео
 
@@ -12,7 +12,7 @@
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/b5dIuGstMvI"
-    title="An introduction to Zingolib + Zaino"
+    title="Вступ до Zingolib + Zaino"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -25,16 +25,16 @@
 [Архітектура системи](https://github.com/zingolabs/zaino/blob/dev/docs/zaino_live_system_architecture.pdf)
 
 
-- Користувач Zcash встановлює/компілює Zingolib, що надає доступ до zingo-cli. За потреби він може надсилати/отримувати ZEC.
-- zingo-cli підключається до zaino або локально, або через захищений канал онлайн (користувача Zcash не хвилює, як саме це працює!)
+- Zcash Користувач встановлює/компілює Zingolib, що надає доступ до zingo-cli. За потреби можна надсилати й отримувати ZEC.
+- zingo-cli підключається до zaino локально або через захищений онлайн-канал (Zcash користувачеві не важливо, як це працює!)
 - Zaino надає доступ або до zebrad, або до zcashd            
-- Повністю синхронізований zebrad є джерелом істини (гаманців тут більше немає!)
+- Повністю синхронізований zebrad є джерелом достовірних даних (більше жодних гаманців тут!)
 
 
 
 ## Встановлення
 
-Щоб усе це працювало правильно, вам потрібно буде встановити 3 речі. Я також рекомендую `screen` або щось подібне для зручного керування екранами
+Щоб усе працювало правильно, потрібно встановити 3 компоненти. Також рекомендую screen або щось подібне для керування вікнами термінала
 
 `sudo apt install screen`
 
@@ -46,16 +46,17 @@ cd zebra
 cargo install --git https://github.com/ZcashFoundation/zebra --tag v7.0.0 zebrad
 ```
 
-Використовуйте Zebra 7.0.0 або новішу версію: NU7 активовано в Mainnet на блоці 3,543,405, а старіші версії `zebrad` не можуть відстежувати ланцюг вище цього блоку ([примітки до випуску](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)).
+Використовуйте Zebra версії 7.0.0 або новішої: NU7 активовано в Mainnet на блоці 3,543,405, і старіші версії `zebrad` не можуть продовжувати ланцюг після цього блоку ([примітки до випуску](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)).
 
-*необов’язково* (створіть screen-сесію для zebrad)
+ 
+*необов'язково* (створіть сеанс screen для zebrad)
 
 ```
 screen -S zebra
 zebrad start
 ```
 
-примітка: це потрібно буде повністю синхронізувати! 
+Примітка: потрібна повна синхронізація! 
 
 ### zaino
 
@@ -67,7 +68,7 @@ PATH=$PATH:~/Desktop/zaino/target/release/
 ```
 
 
-*необов’язково* (створіть screen-сесію для zaino)
+*необов'язково* (створіть сеанс screen для zaino)
 
 ```
 screen -S zaino
@@ -85,16 +86,16 @@ cd zingolib
 cargo build --release --package zingo-cli
 ```
 
-*необов’язково* (створіть screen-сесію для zingo-cli)
+*необов'язково* (створіть сеанс screen для zingo-cli)
 
 ```
 screen -S zingo
 ./zingo-cli --server http://127.0.0.1:8137 --data-dir /media/zebra5/zebra/.cache/lightwalletd
 ```
 
-примітка: це також потрібно буде повністю синхронізувати, так само, як і lightwalletd. Я рекомендую використовувати зовнішній диск, щоб заощадити час :)
+Примітка: цей компонент також потрібно повністю синхронізувати, так само як lightwalletd. Рекомендую використовувати зовнішній диск, щоб заощадити час :)
 
 
 ## Запуск
 
-Якщо ви запускаєте все це в screen-сесіях, `screen -r` покаже вам кожну сесію, щоб ви могли перейти до потрібної за потреби
+Якщо ви запускаєте їх у screen, `screen -r` покаже всі сеанси, щоб за потреби можна було перейти до потрібного.

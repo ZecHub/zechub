@@ -87,7 +87,7 @@ Zcash ile ilgili temel terimlerin, kavramların ve kaynakların kapsamlı bir s�
 | Terim | Tanım |
 |------|-----------|
 | Index | CoinDesk ZCX Endeksi, Zcash için ABD dolarına eşdeğer, gerçek zamanlı bir spot kuru gösterir. [Fiyat Endeksi](https://www.coindesk.com/indices/zcx/) |
-| Integrations | Zcash ödemelerini çeşitli üçüncü taraf sağlayıcılar aracılığıyla kabul edebilirsiniz. [Ödeme İşlemcileri](https://z.cash/zcash-for-business/) |
+| Integrations | Zcash ödemelerini çeşitli üçüncü taraf sağlayıcılar aracılığıyla kabul edebilirsiniz. [Ödeme İşlemcileri](/using-zcash/payment-processors) |
 | Interactive Proof System | Hesaplamayı bir İspatçı ile bir Doğrulayıcı arasındaki mesaj alışverişi olarak modelleyen soyut bir makine. |
 | Investment | Zcash'a yatırım yapmak isteyen kurumsal yatırımcılar veya aile ofisleri için çeşitli finansal seçenekler mevcuttur. [Tam liste](https://z.cash/investors/) |
 | Ironwood | Ana ağda 28 Temmuz 2026'da 3.428.143. bloktan beri etkin olan NU6.3 ağ yükseltmesi. Ironwood, düzeltilmiş Orchard devresi üzerine kurulu yeni bir korumalı havuz ekler ve orijinal Orchard havuzunu mühürler; böylece herkes dolaşımdaki arzın doğru olduğunu denetleyebilir. Konsensüs kuralları [ZIP 258](https://zips.z.cash/zip-0258) içinde belirtilmiştir. [Ironwood](/zcash-tech/ironwood) |
@@ -187,7 +187,7 @@ Zcash ile ilgili temel terimlerin, kavramların ve kaynakların kapsamlı bir s�
 | Trailing Finality Layer (TFL) | Madenciliğin yerini almadan yakın tarihli blokların kesinleştirilebilmesi için Zcash'in iş kanıtı zincirinin arkasına bir kesinlik katmanı eklenmesine yönelik araştırma. Crosslink, bu çalışmadan ortaya çıkan tasarımdır. |
 | Transaction | Kullanıcılar arasındaki, ağa gönderilen ve sonunda bir blokta onaylanan ödeme. |
 | Transaction Expiry | Madenciliği yapılmamış bir ödemenin hangi zamana kadar dahil edilebileceğini belirleyen blok yüksekliği sınırı. Sıfır olmayan N son kullanım yüksekliğine sahip sıradan bir ödeme N bloğunda veya daha önce madenciliğe dahil edilebilir, ancak N+1 bloğunda edilemez. 0 yüksekliği son kullanım süresini devre dışı bırakır. Bu, otomatik bir para iadesi zamanlayıcısı değildir. [ZIP 203](https://zips.z.cash/zip-0203) |
-| Transaction Fee | Varsayılan ücret 0,0001 ZEC'tir. Daha yüksek ücretler öncelik sağlar; çok düşük ücretler gecikmelere veya sürenin dolmasına neden olabilir. |
+| Transaction Fee | Ücret, cüzdan tarafından işlemin mantıksal eylem sayısından hesaplanır ([ZIP 317](https://zips.z.cash/zip-0317)). Mainnet 3.590.000 bloğundan (19 Kasım 2026) itibaren eylem başına 1.000 zatoshi, yani en az 0,00002 ZEC’tir ([ZIP 2009](https://zips.z.cash/zip-2009)); öncesinde eylem başına 5.000 ve en az 0,0001 ZEC idi. Düğümler daha düşük ücretli işlemi aktarmayı reddedebilir. [Daha fazla bilgi](/using-zcash/transactions#zcash-fees) |
 | Transparent Address | taddr olarak da adlandırılır. Bu adres türü t ile başlar. Tamamen herkese açıktır (Bitcoin gibi). |
 | Transparent Transaction | Yalnızca şeffaf adresler arasında gerçekleşen bir işlem; her şey herkes tarafından görülebilir. |
 | Turnstile | Her korumalı havuza ne kadar değerin girip çıktığını izleyen muhasebe kuralıdır; böylece hiçbir havuz, içine girenden fazlasını serbest bırakamaz. Zcash'in geçmişindeki her havuz geçişinde kullanılmıştır ve şu anda Orchard'den Ironwood'e geçişi korumaktadır. [Daha fazla bilgi](/zcash-tech/the-turnstile) |

@@ -14,7 +14,7 @@ Le poste de responsable de la sécurité de l'écosystème Zcash a été créé 
 
 ## Initiative de sécurité et de divulgation des vulnérabilités de ZCG
 
-L'[initiative de sécurité et de divulgation des vulnérabilités de ZCG](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) fournit un cadre pour la divulgation coordonnée des vulnérabilités de sécurité dans l'ensemble de l'écosystème Zcash.
+L'[initiative de sécurité et de divulgation des vulnérabilités de ZCG](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) a pris fin le 26 mai 2026, en même temps que son programme de récompenses pour les vulnérabilités. Les signalements soumis avant sa clôture restent soumis aux conditions initiales. Le processus de divulgation responsable reste ouvert aux signalements de vulnérabilités de bonne foi par les canaux privés appropriés. Consultez l'annonce de clôture de [ZCG](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855) pour plus de détails.
 
 ## Mises à jour de sécurité récentes (2026)
 

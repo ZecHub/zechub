@@ -1,139 +1,79 @@
-# <img src="/content-images/shopping-cart-free-15-svgrepo-com-991c5b52e9.svg" width="24" height="24" alt="finance icon"/> Nabata Kwụọ ụhwọ dịka onye ahịa na Zcash
+# Nabata Ịkwụ Ụgwọ dịka Onye Ahịa na Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Onye mbido - nkeji 5
-</span>
+<span>Onye Mbido - nkeji 5</span>
 
-## Na nkenke
+Nabata ZEC n’ụlọ ahịa gị n’agbasaghị ego ị na-enweta, ihe ndị ahịa gị zụtara ma ọ bụ akụkọ iwu ha. Na blockchain Oha, onye ọ bụla nwere ike ịgụ ihe atọ ndị a niile. Azụmahia nke e chebere echebe Zcash payment adịghị egosi onye kwụrụ ụgwọ, onye natara ya ma ọ bụ ego ole, ya mere ndekọ ego gị na-adị nke gị.
 
-- Nabata Kwụọ ụhwọ site n'iji Adreesị akpa ego nke e chebere echebe
-- Zere ikpughe data Azụmahia nke ndị ahịa
-- Jiri memo ma ọ bụ sistemụ off-chain maka nsuso iwu ahịa
-- Debe ego azụmahịa gị na Nzuzo
+Ntuziaka a bụ maka ụlọ ahịa dị n’ịntanetị, ndị na-enye ọrụ na obere azụmahịa chọrọ ịnabata crypto n’agbasaghị azụmahịa ha n’ihu ọha.
 
-<br/>
+## Ihe mere ịkwụ ụgwọ nke e chebere echebe ji dabara ndị ahịa
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Ònye ka nke a bụ maka ya?
+Blockchain ọha na-eme ka ire ọ bụla bụrụ ozi ọha. Onye ọ bụla mụtara Adreesị akpa ego ịkwụ ụgwọ gị nwere ike iso ego ị na-enweta, ụbọchị azụmahịa gị kacha jupụta na ndị ahịa na-alọghachi, ma jikọta ihe onye ahịa zụtara na akụkọ ndị ọzọ dị na e-akpa ego ya.
 
-- Ndị na-ere ahịa n'ịntanetị
-- Ndị na-enye ọrụ
-- Obere azụmahịa
-- Ụlọ ahịa na-anabata crypto
+Azụmahia nke e chebere echebe Zcash payments na-ezo onye zitere, onye natara na ego ole. Ndị ahịa na-edobe ihe ha zụtara na nzuzo, ndị asọmpi enweghịkwa ike ịgụ ego ị na-enweta site na chain.
 
-<br/>
+## Ihe Ị Ga-achọ
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Nsogbu ahụ
+- E-akpa ego na-akwado Azụmahia nke e chebere echebe Zcash na Adreesị jikọtara ọnụ. Lee ndekọ e-akpa ego [](/wallets).
+- Ụzọ igosi nkọwa ịkwụ ụgwọ: usoro aka maka iwu ole na ole, ma ọ bụ onye nhazi ịkwụ ụgwọ maka ụlọ ahịa na-arụsi ọrụ ike.
+- Ụzọ dị mfe isi jikọta ịkwụ ụgwọ ọ bụla na iwu.
 
-Ụzọ Kwụọ ụhwọ crypto ọdịnala na-ekpughe:
-- Omume ịzụta ngwaahịa nke ndị ahịa
-- Ego onye ahịa na-enweta
-- Akụkọ Azụmahia
+## Otu e si anabata ịkwụ ụgwọ
 
-Nke a na-eduga na:
-- Ọnwụ Nzuzo nke ndị ahịa
-- Mgbapụ ozi asọmpi
-- Nghọta ego nke ị nwere ike ghara ịchọ
+### Nzọụkwụ 1: Họrọ usoro ịkwụ ụgwọ gị
 
-<br/>
+Maka iwu ole na ole n’izu, e-akpa ego ezuola. Maka ụlọ ahịa dị n’ịntanetị, jiri onye nhazi na-emepụta akwụkwọ ịkwụ ụgwọ ma na-enyocha ịkwụ ụgwọ ahụ maka gị. Ngwa mgbakwunye [BTCPay Server Zcash](/guides/btcpayserver-zcash-plugin) na [](/payment-processors) ndị e depụtara na wiki na-akwado ịkwụ ụgwọ nke e chebere echebe.
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Gịnị mere Zcash?
+### Nzọụkwụ 2: Mepụta Adreesị nnata nke e chebere echebe
 
-Zcash na-eme ka o kwe omume:
-- Kwụọ ụhwọ Nzuzo nke ndị ahịa
-- Nsuso ego na Nzuzo
-- Nchedo ọrụ azụmahịa
+Mepụta Adreesị jikọtara ọnụ nke nwere onye nnata nke e chebere echebe, debe ya iche n’Adreesị Oha. Ọ bụrụ na e-akpa ego gị nwere ike ịmepụta Adreesị ọhụrụ maka iwu ọ bụla, jiri ya. Iwu ọ bụla ga-enwe Adreesị nke ya, ị ga-enwekwa ike ịmata ịkwụ ụgwọ dị iche iche n’enweghị ngwá ọrụ mgbakwunye.
 
+### Nzọụkwụ 3: Nye ntụziaka ịkwụ ụgwọ doro anya
 
-<br/>
+Maka iwu ọ bụla, nye onye ahịa:
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Ihe Ị Chọrọ
+- Adreesị ahụ, dịka ederede na dịka koodu QR
+- Ego ole kpọmkwem na ZEC, tinyere nkọwa oge ọnụ ahịa e kwuru ga-adị irè
+- Nọmba njirimara iwu, ma ọ bụrụ na ịchọrọ ka ha tinye memo
 
-- e-akpa ego Zcash na-akwado Azụmahia nke e chebere echebe
-- Usoro Kwụọ ụhwọ dị mfe (aka ma ọ bụ nke ejikọrọ)
-- Nhọrọ: sistemụ nsuso iwu ahịa
+### Nzọụkwụ 4: Jikọta ịkwụ ụgwọ na iwu
 
+Jiri otu n’ime ụzọ ndị a, malite na nke a pụrụ ịtụkwasị obi karịa:
 
-<br/>
+- Adreesị dị iche maka iwu ọ bụla
+- Ego pụrụ iche maka iwu ọ bụla
+- Memo nwere njirimara iwu, dịka Iwu #4821
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Ntuziaka Nzọụkwụ-site-na-Nzọụkwụ
+A naghị achọ ka ndị zitere tinye memo, ya mere atụkwasịla memo naanị obi.
 
-### Nzọụkwụ 1: Hazie Adreesị akpa ego Maka Kwụọ ụhwọ
+### Nzọụkwụ 5: Kwenye ịkwụ ụgwọ ahụ
 
-- Mepụta Adreesị akpa ego nke e chebere echebe (z)
-- Jiri nke a maka ịnata Kwụọ ụhwọ
+Lelee e-akpa ego gị ma ọ bụ onye nhazi gị maka ịkwụ ụgwọ nke e chebere echebe na-abata, jikọta ya na iwu ahụ. Zcash na-emepụta block ihe dị ka sekọnd 25 ọ bụla. Kpebie nkwenye ole ị chọrọ tupu izipu ngwongwo, rịọkwa maka ndị ọzọ n’iwu ndị bara uru karịa.
 
+### Nzọụkwụ 6: Debe ndekọ ego gị
 
-### Nzọụkwụ 2: Gosipụta Ntuziaka Kwụọ ụhwọ
+Ọ dịghị mkpa ikpughe akwụkwọ ndekọ gị iji jikwaa akaụntụ gị. Viewing key na-enye onye na-edekọ ego ohere naanị ịgụ ịkwụ ụgwọ na-abata, ọ pụghịkwa imefu ego gị. [](/zcash-use-cases/keeping-records-with-shielded-zec) na-akọwa otu esi edozi nke a.
 
-Maka Azụmahia ọ bụla:
-- Gosipụta z-adreesị gị
-- Nye ọnụego Kwụọ ụhwọ
-- Ị nwere ike itinye ntụaka memo
+## Mmejọ A Na-emekarị Ka A Zere
 
-### Nzọụkwụ 3: Soro Iwu Ahịa
+- **Ịnabata ịkwụ ụgwọ na Adreesị Oha.** Ego na akụkọ ịkwụ ụgwọ na-aghọ ihe ọha.
+- **Izipụ njirimara Azụmahia ma ọ bụ proof ịkwụ ụgwọ n’ihu ọha.** Proof e kesara nwere ike jikọta onye ahịa na ịkwụ ụgwọ kpọmkwem.
+- **Ijikọ njirimara onye ahịa na data on-chain.** Debe nkọwa iwu n’usoro nke gị, etinyela ha n’akwụkwọ ozi ọha.
+- **Ịtụkwasị memo naanị obi.** Ndị ahịa nwere ike ichefu ha, ya mere jikọta ha na Adreesị ma ọ bụ ego pụrụ iche maka iwu ọ bụla.
+- **Izipu ego ị nwetara nke e chebere echebe na Adreesị Oha.** Nke a na-ekpughe ego ole mgbe ego ahụ na-agagharị.
 
-Jiri:
-- Memo (dịka ọmụmaatụ, ID iwu ahịa)
-- Ma ọ bụ nsuso off-chain (database, spreadsheet)
-
-
-Ọmụmaatụ:
-- Iwu ahịa #4821
-
-
-### Nzọụkwụ 4: Kwenye Kwụọ ụhwọ
-
-- Lekwasị Azụmahia nke e chebere echebe na-abata anya
-- Jikọta memo ma ọ bụ ọnụego na iwu ahịa
-
-
-### Nzọụkwụ 5: Debe Omume Nzuzo
-
-- Zere iji Adreesị akpa ego ọzọ n'ihu ọha, ma ọ bụrụ na o kwe omume
-- Ekpughela akụkọ Azụmahia
-- Kewaa e-akpa ego maka ngalaba azụmahịa dị iche iche ma ọ bụrụ na ọ dị mkpa
-
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Mmehie Ndị A Na-ahụkarị A Ga-ezere
-
-- Iji Adreesị akpa ego Oha maka Kwụọ ụhwọ  
-- Ibipụta proof Azụmahia n'ihu ọha  
-- Ijikọta njirimara onye ahịa na data blockchain  
-- Ịghara isoro Kwụọ ụhwọ nke ọma  
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Nsonaazụ
-
-Ị nwere ike:
-- Ịnabata Kwụọ ụhwọ na Nzuzo
-- Ichebe ndị ahịa gị
-- Idebe data azụmahịa gị na Nzuzo
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Ihe Metụtara Nke A
-
+## Ndị Njikọ
 
 - [E-akpa ego](/wallets)
-- [Ònye nwere ike ịhụ Kwụọ ụhwọ Zcash gị](/start-here/who-can-see-your-zcash-payment)
+- [Ndị nhazi ịkwụ ụgwọ](/payment-processors)
+- [Ònye pụrụ ịhụ Zcash payment](/start-here/who-can-see-your-zcash-payment)
 
-<br/>
+## Ọganihu
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Ọganihu
+**Nzọụkwụ 4 n’ime 8**
 
-**Nzọụkwụ 4 n'ime 6**
+Ị nwere ike ugbu a ịhazi usoro ịkwụ ụgwọ nzuzo maka azụmahịa gị.
 
-Ị nwere ike ugbu a ịrụ usoro Kwụọ ụhwọ Nzuzo maka azụmahịa.
+## Nzọụkwụ Ọzọ
 
-<br/>
-
-## Nzọụkwụ na-eso
-
-- [Gbaa Private Community Treasury](/zcash-use-cases/private-community-treasury)
-<br/>
+- [](/zcash-use-cases/private-community-treasury)

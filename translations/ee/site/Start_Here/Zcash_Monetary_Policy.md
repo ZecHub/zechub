@@ -2,76 +2,83 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash Ƒe Gaɖoɖo Ƒe Mɔ̃
+# Zcash Ga ƒe mɔ̃ɖoɖo
 
-## TL;DR
+## Nya veviwo
 
-* Zcash ƒe agbɔsɔsɔ si wòate ŋu axɔ la nye 21 million ZEC, eye Bitcoin hã ƒe agbɔsɔsɔ ƒe se sia tɔ.
-* Tso esime NU7 dze egɔme le 6 November 2026 la, gaɖoɖowo ƒuƒoƒe yeye vaa zi 25 seconds ɖesiaɖi eye wòtona 0.52083333 ZEC.
-* Esia tsɔa ZEC yeye 1,800 ɖo ŋkume le ŋkeke ɖesiaɖi, eye woƒe agbɔsɔsɔ sɔ kple esi nɔ anyi hafi NU7.
-* Gaɖoɖowo ƒuƒoƒe ɖesiaɖi ƒe fetu maɖo 80% na nukula la, 8% na Zcash Community Grants, eye 12% na lockbox la.
-* Gaɖoɖowo ƒuƒoƒe ƒe fetu la ƒe afãa vaa le afɔdɔdzesi 4 ɖesiaɖi. Wobu be fetu ƒe afãmama si kplɔe ɖo ava le November 2028 ƒe nuwuwu.
+* Zcash ƒe dodokpɔ le 21 million ZEC, eye Bitcoin hã ƒe dodokpɔ le nenema.
+* Le esime NU7 dze egɔme le 6 November 2026 megbe la, gaɖoɖowo ƒuƒoƒe yeye vaa zi 25 seconds ɖe sia ɖe eye wòŋlɔa 0.52083333 ZEC.
+* Esia tsɔa ZEC yeye bɔ 1,800 ɖe sia ɖe ŋkeke me, eye esi nye ŋkeke sia ŋkeke ƒe nunana si nɔ tsã le NU7 hafi.
+* Le NU8 (gaɖoɖowo ƒuƒoƒe 3,685,000 le 17 December 2026) megbe la, gaɖoɖowo ƒuƒoƒe ɖe sia ɖe ƒe fetu ma 80% na nukula la, 8% na Future Dev and Legal Defense Fund Lockbox, eye 12% na Deferred Dev Fund Lockbox.
+* Gaɖoɖowo ƒuƒoƒe ƒe fetu la trɔa afã bɔ ɣleti ene siwo wòva yi. Fetumama si kplɔe la ava le November 2028 ƒe megbe.
 
-## Nyatakakadzro Ƒe Xexlẽme
+## Nya siwo kpe ɖe eŋu
 
-### Nu ka nye Zcash ƒe ɖoɖo?
+### Ga ƒe ɖoɖo ka kee le Zcash?
 
-Zcash ƒe ga ƒe agbɔsɔsɔ ƒe mɔ̃ sɔ kple Bitcoin ƒe agbɔsɔsɔ si le 21 million ZEC ƒe gaɖoɖo ƒuƒoƒo ƒe se me. Le seconds 25 ɖesiaɖi (seconds 75 hafi NU7 dze egɔme le 6 November 2026) la, [gaɖoɖowo ƒuƒoƒe](https://zcash.readthedocs.io/en/latest/rtd_pages/glossary.html#:~:text=Block,mempool%20in%20an%20unconfirmed%20state.) yeye wònukukua ɖe Zcash blockchain la me, eye gaɖoɖowo ƒuƒoƒe ƒe fetu 0.52083333 ZEC vaa ɖe amewo siwo ƒe asi me. Hafi NU7 va, fetu la nye 1.5625 ZEC le gaɖoɖowo ƒuƒoƒe ɖesiaɖi; [ZIP 218](https://zips.z.cash/zip-0218) ɖe eƒe agbɔsɔsɔ ƒe etɔ̃ me, eye wòɖe gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi hã ƒe etɔ̃ me, ale be ZEC yeye siwo vaa le ŋkeke ɖesiaɖi me metrɔ o. Tso NU7, 0.52083333 ZEC la maa ɖe ale: 80% na nukula la (0.41666668 ZEC, kple gaɖoɖo ƒe adzɔwo), 8% na Zcash Community Grants (0.04166666 ZEC), eye 12% na lockbox la (0.06249999 ZEC), le [ZIP 1015](https://zips.z.cash/zip-1015) nu.
+Zcash ƒe ga siwo ŋu womate ŋu asɔe ɖo la sɔ kple Bitcoin ƒe ga siwo le 21 million ZEC ƒe gaɖoɖo. Ɣeyiɣi 25 ɖe sia ɖe me le ɣeawo dometɔ geɖe me (ɣeyiɣi 75 va se ɖe ŋkeke 6 November 2026, hafi NU7 dze egɔme), woɖoa [gaɖoɖowo ƒuƒoƒe](https://zcash.readthedocs.io/en/latest/rtd_pages/glossary.html#:~:text=Block,mempool%20in%20an%20unconfirmed%20state.) yeye ɖe Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu me, eye gaƒoƒo ƒe fetu si nye 0.52083333 ZEC vaa eme. Hafi NU7, fetu la nye 1.5625 ZEC le gaɖoɖowo ƒuƒoƒe ɖe sia ɖe ta; [ZIP 218](https://zips.z.cash/zip-0218) tsɔe ÷ 3, eye wotsɔ gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi hã ÷ 3, ale be ZEC yeye siwo wodoa gbe ɖe sia ɖe me la medzɔ o.
 
-Gaɖoɖowo ƒuƒoƒe ƒe fetu la ƒe afãa vaa le afɔdɔdzesi 4 ɖesiaɖi, va se ɖe esime ZEC 21 million blibo nɔ amewo siwo ƒe asi me. Zcash ƒe ga ƒe asixɔxɔ ƒe tsɔtsɔe sɔ kple Bitcoin ƒe tɔ hafi tɔ. Wòle be nàde dzesi be ne ga yeyewo wɔa la, ga ƒe asixɔxɔ ƒe tsɔtsɔe nana wòɖea ɖe edzi, eye fetu ƒe afãmama ɖesiaɖi ƒe ɖoɖo ɖea asi le afɔdɔdzesi geɖe.
+Esiawo le esime NU8 dze egɔme le gaɖoɖowo ƒuƒoƒe 3,685,000 me le 17 December 2026, 0.52083333 ZEC ma ɖe 80% na nukula (0.41666668 ZEC, kple gaɖoɖowo ƒe adzɔwo), 8% na Future Dev and Legal Defense Fund Lockbox (0.04166666 ZEC), eye 12% na Deferred Dev Fund Lockbox (0.06249999 ZEC). Zcash Community Grants ƒe 8% sɔsɔ la wɔ nu le NU8 ([ZIP 1018](https://zips.z.cash/zip-1018)). Deferred lockbox ƒe 12% metrɔ o.
 
-## Nɔnɔmetata / Kpɔɖeŋu
+Gaɖoɖowo ƒuƒoƒe ƒe fetu la ƒe asixɔxɔ fɔa afã le ŋkeke 4 ƒe ɖoɖo me, va se ɖe esime ZEC 21 million blibo la le asi me. Zcash ƒe ga ƒe agbɔsɔsɔ le abe Bitcoin tɔ ene. Ele vevie be nàɖo ŋku edzi be esime wotsɔa ga yeyewo vaa dzraa ɖe asi me la, agbɔsɔsɔ le edzi, eye fetu ƒe afãmama ɖesiaɖe dzi la, agbɔsɔsɔ ƒe dzidzemea ɖea akpa geɖe.
 
-Bu afɔku si doa ga yeye ɖe ameƒe vault si woɖe ƒo la ŋu. Vault la me 21 million ZEC le, eye ame aɖeke mate ŋu atsɔ ga ɖeka akpe eŋu o.
+## Nɔnɔmetata / Nɔnɔmetata si dze sii
 
-Le seconds 25 ɖesiaɖi, afɔku la doa ga yeye sue aɖe, si nye 0.52083333 ZEC. Nukula si kɔ gaɖoɖowo ƒuƒoƒe la ƒe 80% le afɔku la me. Zcash Community Grants xɔa 8%. 12% mamlɛtɔ la yia lockbox la me.
+Bu ɖe gaɖoɖeɖe ƒe kplɔ la ŋu le kplɔ si wotu ɖe eme la ŋgɔ. Kplɔa me la, ZEC 21 million le blibo, eye ame aɖeke mate ŋu atsɔ ga ɖeka kpe eŋu o.
 
-Le afɔdɔdzesi 4 ɖesiaɖi, ga si doa la ƒe akpa ƒe afãa zu. Esiae nye fetu ƒe afãmama.
+Le seconds 25 ɖesiaɖe me, kplɔ la tsɔa ga yeye sue ƒuƒu ɖeka do go, si nye 0.52083333 ZEC. Nukula si kpɔ gaɖoɖowo ƒuƒoƒe la ɖu ƒuƒu la ƒe 80%. 8% yia Future Dev and Legal Defense Fund Lockbox me. 12% mamlɛa yia Deferred Dev Fund Lockbox me.
 
-NU7 wɔe be afɔku la doa ga zi etɔ̃ wu tsã, eye afɔku ɖesiaɖi doa ga ƒe akpa ƒe afãa. Ga yeye siwo doa le ŋkeke ɖesiaɖi me nɔ abe tsã ene.
+Le ŋkeke 4 ƒe ɖoɖo me, ƒuƒu la ƒe lolomea fɔa afã. Esiae nye fetu ƒe afãmama.
 
-## Nyatakakadzro Ƒe Dedie
+NU7 wɔe be ƒuƒuwo va zi etɔ̃ wu tsã, eye ƒuƒu ɖesiaɖe ƒe lolome fɔ afã zi etɔ̃. Ga yeyewo ƒe xexlẽme le ŋkeke ɖesiaɖe me metrɔ o.
 
-### ZEC Yeye le Ŋkeke ɖesiaɖi, Ɣeyiɣi Ƒe Akpa ɖesiaɖi
+## Nya me kɔkɔe
 
-Fetu ƒe afãmama ɖea fetu si woxɔna le gaɖoɖowo ƒuƒoƒe ɖesiaɖi me ƒe afã. Gaɖoɖowo ƒuƒoƒe siwo vaa kabakaba (Blossom le 2019, NU7 le 2026) hã ɖea gaɖoɖowo ƒuƒoƒe ɖesiaɖi ƒe fetu ƒe afã, eye wotsɔe ɖea gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi hã ƒe afã, ale be woɖea ŋkeke ɖesiaɖi ƒe agbɔsɔsɔ ɖe esi nɔ tsã.
+### ZEC yeyewo le ŋkeke ɖesiaɖe, ɣeyiɣi sia ɣeyiɣi
 
-| Ɣeyiɣi | Gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi | Fetu le gaɖoɖowo ƒuƒoƒe ɖesiaɖi | ZEC Yeye le ŋkeke ɖesiaɖi |
+Fetu ƒe afãmama ɖea gaɖoɖowo ƒuƒoƒe ɖesiaɖe ƒe fetu ɖe afã. Gaɖoɖowo ƒuƒoƒe siwo vaa kabakaba (Blossom le 2019, NU7 le 2026) hã ɖea gaɖoɖowo ƒuƒoƒe ɖesiaɖe ƒe fetu ɖe afã, kple gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi, ale be wòle ga siwo wotsɔna dzraa ɖe asi me le ŋkeke ɖesiaɖe la ɖeka ko.
+
+| ɣeyiɣi | Gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi | Gaɖoɖowo ƒuƒoƒe ɖesiaɖe ƒe fetu | ZEC yeyewo le ŋkeke ɖesiaɖe |
 |:--|:--|:--|:--|
-| Dɔwɔwɔ ƒe gɔmedzedze, 2016 va 2019 | seconds 150 | 12.5 ZEC | 7,200 |
-| [Blossom](/zcash-tech/blossom), December 2019 va November 2020 | seconds 75 | 6.25 ZEC | 7,200 |
-| Fetu ƒe afãmama gbãtɔ ([Canopy](/zcash-tech/canopy)), November 2020 va November 2024 | seconds 75 | 3.125 ZEC | 3,600 |
-| Fetu ƒe afãmama evelia ([NU6](/zcash-tech/nu6)), November 2024 va November 2026 | seconds 75 | 1.5625 ZEC | 1,800 |
-| [NU7](/zcash-tech/nu7), November 2026 va November 2028 ƒe nuwuwu | seconds 25 | 0.52083333 ZEC | 1,800 |
-| Fetu ƒe afãmama etɔ̃lia, wobu be ava le November 2028 ƒe nuwuwu | seconds 25 | Fetu si le fifia ƒe afã | abe 900 ene |
+| Dzedze ƒe ɣeyiɣi, 2016 va 2019 | seconds 150 | 12.5 ZEC | 7,200 |
+| [Blossom](/zcash-tech/blossom), Dec 2019 va Nov 2020 | seconds 75 | 6.25 ZEC | 7,200 |
+| Fetu ƒe afãmama gbãtɔ ([Canopy](/zcash-tech/canopy)), Nov 2020 va Nov 2024 | seconds 75 | 3.125 ZEC | 3,600 |
+| Fetu ƒe afãmama evelia ([NU6](/zcash-tech/nu6)), Nov 2024 va Nov 2026 | seconds 75 | 1.5625 ZEC | 1,800 |
+| [NU7](/zcash-tech/nu7), Nov 2026 va late 2028 | seconds 25 | 0.52083333 ZEC | 1,800 |
+| Fetu ƒe afãmama etɔ̃lia, wòle be late Nov 2028 | seconds 25 | fetu si le fifia ƒe afã | abe 900 ene |
 
-Ŋkeke ɖesiaɖi ƒe xexlẽme siawo katã nye fetu le gaɖoɖowo ƒuƒoƒe ɖesiaɖi me ƒe xexlẽme si woɖo ɖe gaɖoɖowo ƒuƒoƒe siwo ava le ŋkeke me (seconds 86,400 ƒe maɖoɖo kple gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi). Gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi ƒoa viɖe, eya ta ga si wodoa le ŋkeke ɖesiaɖi me trɔa viɖe le xexlẽme siawo ŋu.
+Ŋkeke ɖesiaɖe ƒe xexlẽme ɖesiaɖe nye gaɖoɖowo ƒuƒoƒe ɖesiaɖe ƒe fetu si wotsɔ ɣleti ɖeka ƒe gaɖoɖowo ƒuƒoƒe ƒe xexlẽme (seconds 86,400 ÷ gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi) nu. Gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi trɔna vi vie, ale be ga si woɖea le ŋkeke ɖesiaɖe la trɔna vi vie le xexlẽme siawo ƒe kɔnu.
 
-### Fetu ƒe Afãmama si Kplɔe ɖo Ƒe Ɣeyiɣi
+Le NU8 megbe la, 8% ƒe akpa la megayi Zcash Community Grants me o. Wòle Future Dev and Legal Defense Fund Lockbox me, eye le afi ma wòle va se ɖe fetu ƒe afãmama etɔ̃lia. Deferred lockbox ƒe 12% metrɔ o.
 
-NU7 wɔe be gaɖoɖowo ƒuƒoƒe vaa zi etɔ̃ wu tsã, eya ta fetu ƒe afãmama si kplɔe ɖo ƒe gaɖoɖowo ƒuƒoƒe ƒe nɔmba hã trɔ. Fetu ƒe afãmama si kplɔe ɖo le gaɖoɖowo ƒuƒoƒe nɔmba 6,132,390 dzi, eye wobu be ava le November 2028 ƒe nuwuwu ([ZIP 259](https://zips.z.cash/zip-0259)). Nyatakakadzro xoxoawo ɖea gaɖoɖowo ƒuƒoƒe nɔmba 4,406,400. Nɔmba ma nyo hafi NU7 va.
+### Fetu ƒe afãmama si kplɔe ava
 
-### Adzɔwo kple Network Sustainability Mechanism
+NU7 wɔe be gaɖoɖowo ƒuƒoƒewo va zi etɔ̃ kabakaba, ale be fetu ƒe afãmama si kplɔe va ƒe gaɖoɖowo ƒuƒoƒe xexlẽme trɔ. Fetu ƒe afãmama si kplɔe ava le gaɖoɖowo ƒuƒoƒe 6,132,390, eye wòle be wòava le late November 2028 ([ZIP 259](https://zips.z.cash/zip-0259)). Nyagblɔɖi xoxoawo doa gaɖoɖowo ƒuƒoƒe 4,406,400. Xexlẽme ma nyo hafi NU7.
 
-Tso NU7, gaɖoɖo ƒe adzɔwo siwo le gaɖoɖowo ƒuƒoƒe ɖesiaɖi me ƒe 60% wòtsɔna le amewo ƒe asi me, eye wòtsɔna ɖo ga xɔxɔ si le gbɔna na ame sia ame. Tso gaɖoɖowo ƒuƒoƒe nɔmba 8,939,664, si wobu be ava le February 2031 me la, gaɖoɖowo ƒuƒoƒe ɖesiaɖi de ga si wòna nukulawo tso ga xɔxɔ sia me la ƒe akpa ɖo, eye wòtsɔna kpe ɖe gaɖoɖowo ƒuƒoƒe ƒe fetu si wòna ɖesiaɖi ŋu. 21 million ƒe agbɔsɔsɔ ƒe se la metrɔ o. [Network Sustainability Mechanism](/zcash-tech/network-sustainability-mechanism) ƒe axa la ɖe alesi wòwɔna ŋu nyatakakadzro.
+### Adzɔwo kple Mɔ̃ ƒe Sustainaɖo ƒe ɖoɖo
 
-## Axa Siwo Sɔ Kplii
+Esiawo le esime NU7, gaɖoɖowo ƒe adzɔwo ƒe 60% le gaɖoɖowo ƒuƒoƒe ɖesiaɖe me ɖea le ga siwo le asi me me, eye wotsɔna ɖe asi le xɔxɔŋuti. Le gaɖoɖowo ƒuƒoƒe 8,939,664, si wòle be wòava le February 2031 ƒe ɣeyiɣi me, gaɖoɖowo ƒuƒoƒe ɖesiaɖe naa ga siwo le xɔxɔŋuti la ƒe akpa ɖoɖi na nukulawo, kpe ɖe gaɖoɖowo ƒuƒoƒe ƒe fetu si wòna le kpɔkpɔ me ŋu. Ga ƒe se 21 million la metrɔ o. [Network Sustainability Mechanism](/zcash-tech/network-sustainability-mechanism) ƒe axa la ɖe alesi wòwɔna fia.
 
-- [NU7](/zcash-tech/nu7): mɔ̃ ƒe sewo trɔtrɔ si va 25-seconds gaɖoɖowo ƒuƒoƒe kple gaɖoɖowo ƒuƒoƒe ƒe fetu si le fifia.
-- [Network Sustainability Mechanism](/zcash-tech/network-sustainability-mechanism): afi si 60% le gaɖoɖowo ƒuƒoƒe ɖesiaɖi ƒe adzɔwo yina, eye ɣeyiɣi si wògatrɔna.
-- [Development Fund](/start-here/development-fund): gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe akpa si wotsɔna ɖe ŋgɔɖoɖo ŋu ƒe ŋutinya.
-- [Network Upgrades](/start-here/network-upgrades): Zcash ƒe mɔ̃ ƒe sewo trɔtrɔwo katã, kple ŋkeke kple gaɖoɖowo ƒuƒoƒe ƒe nɔmbawo.
-- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): ɖoɖo si xɔa 8% ƒe akpa la.
-- [Zcash Nukukula Ƒe Gaƒuƒoƒowo](/using-zcash/zcash-mining-pools): afi si nukulawo geɖe xɔa gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe akpa.
+## Axa siwo kpe ɖe eŋu
 
-### Nyatakakadzro
+- [NU7](/zcash-tech/nu7): Mɔ̃ ƒe sewo trɔtrɔ si kplɔ gaɖoɖowo ƒe 25 sƲkɔsƲkɔ va, eye si wɔ gaɖoɖowo ƒe fetu si le fifia.
+- [NU8](/zcash-tech/nu8): Mɔ̃ ƒe sewo trɔtrɔ si trɔ asi le ZCG ƒe 8% ƒe sɔsɔe ƒuƒoƒo la ŋu, heɖo Future Dev and Legal Defense Fund Lockbox me.
+- [Network Sustainability Mechanism](/zcash-tech/network-sustainability-mechanism): afi si gaɖoɖowo ƒe adzɔ 60% nɔa yi, eye ɣe ka tututu wòatrɔ ava.
+- [Development Fund](/start-here/development-fund): gbeɖeɖe tso gaɖoɖowo ƒe fetu me ƒe development ƒe akpa ŋuti.
+- [Network Upgrades](/start-here/network-upgrades): mɔ̃ ƒe sewo trɔtrɔ Zcash katã, kple ŋkekeawo kple gaɖoɖowo ƒe ƒuƒoƒe ƒe xexlẽme.
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): ƒuƒoƒo si xɔa akpa 8% la va se ɖe NU8.
+- [Zcash Gaƒuƒoƒo siwo ƒe nukuku](/using-zcash/zcash-mining-pools): afi si nukula geɖewo xɔa woawo ƒe gaɖoɖowo ƒe fetu ƒe akpa.
 
-[Zcash ƒe gaɖoɖonuwo kae?](https://z.cash/support/faq/#:~:text=Zcash's%20monetary%20base%20is%20the,3.125%20ZEC%20comes%20into%20circulation.)
+### Nunyaƒe
 
-[ZIP 218: Gaɖoɖowo ƒuƒoƒe ƒe taɖoɖo ƒe ɣeyiɣi 25 seconds](https://zips.z.cash/zip-0218)
+[Ga ƒe ɖoɖo ka kee le Zcash?](https://z.cash/support/faq/#:~:text=Zcash's%20monetary%20base%20is%20the,3.125%20ZEC%20comes%20into%20circulation.)
 
-[ZIP 259: NU7 Mɔ̃ Ƒe Se Trɔtrɔ](https://zips.z.cash/zip-0259)
+[ZIP 218: Gaɖoɖowo ƒuƒoƒe ɖesiaɖe ƒe ɣeyiɣi seconds 25](https://zips.z.cash/zip-0218)
+
+[ZIP 259: NU7 Mɔ̃ ƒe Trɔtrɔ](https://zips.z.cash/zip-0259)
 
 [ZIP 1015](https://zips.z.cash/zip-1015)
 
-**Wotrɔ nyatakakadzro la mlɔetɔ:** November 2026
+[ZIP 1018: Future Dev and Legal Defense Fund Lockbox](https://zips.z.cash/zip-1018)
+
+**Wòtrɔ ɖe megbe:** December 2026

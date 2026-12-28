@@ -9,7 +9,7 @@
 > **Público:** iniciantes que leram os Artigos 0 a 5. É aqui que tudo se conecta.
 > **O que você vai levar daqui:** um modelo mental completo e correto de uma transação Zcash blindada, com cada conceito da série no seu devido lugar e cada questão do Artigo 0 respondida.
 
-Começamos, no [Artigo 0](article-0-shielded-transaction.md), com um paradoxo e uma história sobre envelopes lacrados em um quadro público. Depois, passamos cinco artigos construindo as partes: corpos finitos, curvas elípticas, compromissos, árvores de Merkle e provas de conhecimento zero. Agora vamos juntar tudo e ver um pagamento privado real funcionar, do início ao fim.
+Começamos, no [Artigo 0](../article-0/article-0-shielded-transaction), com um paradoxo e uma história sobre envelopes lacrados em um quadro público. Depois, passamos cinco artigos construindo as partes: corpos finitos, curvas elípticas, compromissos, árvores de Merkle e provas de conhecimento zero. Agora vamos juntar tudo e ver um pagamento privado real funcionar, do início ao fim.
 
 ---
 

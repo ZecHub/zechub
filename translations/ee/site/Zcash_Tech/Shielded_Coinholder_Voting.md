@@ -2,153 +2,191 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# ɣaɣla (Shielded) Kɔin ƒe Nɔlawo ƒe Akɔtaɖoɖo
+# Gaɖoɖoƒe ƒe gaɣaɣla dzidodo
 
-> Le August 2026 me la, Zcash wɔ kɔin ƒe nɔlawo ƒe akɔtaɖoɖo si me akɔtawo nɔ ɣaɣlaŋlɔŋlɔ te eye woɖe mamleawo ƒe xexlẽ bliboa ko fia, esi wowɔ ɣaɣla akɔtaɖoɖo ƒe ɖoɖo si Valar Group tu.
+> Le August 2026 me la, Zcash wɔ gaɖoƒe ƒe gaɖoɖoɖe si me gaɖoɖoawo nɔ ɣaɣlaŋlɔŋlɔ me, eye wogblɔ eƒe nuɖoɖo gbogbɔ ko, zã ɣaɣla gaɖoɖoƒe ƒe mɔ̃ si Valar Group tu.
 
-Nusi nàse egɔme: ale si woate ŋu ada akɔta ƒe kpekpeɖeŋu ɖe ZEC si nèle asiwò ƒe lolome, ana nàganɔ ɣaɣla me, eye woaxlẽe nyuie hã, ne ame aɖeke maɖe nusi nèɖo akɔta ɖo o alo nusi nèle asiwò o.
+Nu si nànya: ale si ʋɔ̃a ƒe ŋusẽ ate ŋu awɔ ɖe ZEC si nèdzɔ la dzi, woaɣaɣlae, eye woaxɔ xexlẽ nyuie, evɔ ame aɖeke manya ale si nèʋɔ̃ alo nu siwo le asiwò.
 
-ɣaɣla kɔin ƒe nɔlawo ƒe akɔtaɖoɖo na Zcash ƒe nɔlawo nɔ akɔta ɖe ecosystem ƒe biabiawo ŋu kple woƒe ɣaɣla ZEC. Ame aɖeke mate ŋu anya nusi ame ɖeka sia ɖo akɔta ɖo alo ZEC aleke wòle asime o, gake ame sia ame ate ŋu akpɔe ɖa be xexlẽwo le eteŋu. Ewɔa dɔ le akɔtaɖoɖo ƒe ɖoɖonu si Valar Group tu ŋu, si maɖe le Zcash mainnet ŋu o, eye wòƒe ga vavã mele ɖe asi o. Ne èdi be nànya ale si Zcash wɔa ɖoɖo le gbogblɔ me la, kpɔ [Zcash Ga ƒe Nadzɔdzɔ kple Dziɖuɖu ƒe Nɔnɔmetata](../zcash-community/zcash-governance). Axa sia ƒe nya koe nye ɣaɣlaŋlɔŋlɔ ƒe akɔtaɖoɖo ƒe ɖoɖo.
+Gaɣaɣla gaɖoƒe ƒe gaɖoɖoɖe na Zcash ƒe amewo ate ŋu aɖo gaɖoɖo ɖe ecosystem ƒe nyawo ŋu zã woƒe gaɣaɣla ZEC. Ame aɖeke manya nu si ame sia ame ɖo, alo ga si le ZEC ƒe asime o, gake ame sia ame ate ŋu akpɔe be woxlẽ nuɖoɖoawo nyuie. Ewɔa dɔ le gaɖoɖoɖe ƒe ɖoɖonu si Valar Group tu, si le Zcash ƒe mainnet gbɔ, eye wò ga nyateƒetɔwo mele tsitre o. Ne èdi be yease ale si Zcash wɔa ɖoɖowo bɔkɔɔ la, kpɔ [Zcash Funding and Governance overview](/zcash-community/zcash-governance). Axawo ƒe ŋutinya ko le afi sia.
 
-Èya yeyee le Zcash ŋu oa? Dze egɔme kple [Nukae nye ZEC eye Zcash](../start-here/what-is-zec-and-zcash), [Ɣaɣla gaƒuƒoƒowo](../using-zcash/shielded-pools), eye [zk-SNARKs](../zcash-tech/zk-snarks), eye va megbe afisia.
+Èle Zcash ŋutɔme? Dze egɔme kple [What is ZEC and Zcash](/start-here/what-is-zec-and-zcash), [Shielded Pools](/using-zcash/shielded-pools), kple [zk-SNARKs](/zcash-tech/zk-snarks), eye gaɖo yi afisia.
 
 ![Shielded voting flow: a voter proves their Ironwood balance at a snapshot, casts an encrypted ballot split into shares, which are homomorphically tallied and then threshold-decrypted into totals only](/content-images/shielded-voting-flow.webp)
 
-## Nu ka ta ɣaɣla akɔtaɖoɖo sesẽ
+## TL;DR
 
-Kɔin ƒe nɔlawo ƒe akɔtaɖoɖo nyui di nu ene le ɣeyiɣi ɖeka me, eye mɔ siwo dze ŋgɔ be woatsɔ akpɔ wo la ƒoa ɣli kple wo nɔewo.
+<FaqGlance items='[{"label":"Nu ka wònye","text":"Gaɖoɖoɖe si ɣaɣla, eye wò ŋusẽ tu ɖe gaɣaɣla ZEC ƒe amewo ƒe ga si le asime ŋu"},{"label":"Ŋusẽ","text":"Ironwood ZEC ɖeka si le snapshot ƒe gaɖoɖowo ƒuƒoƒe me la nye gaɖoɖo ɖeka"},{"label":"Nu si wɔe","text":"Valar Group, le gaɖoɖoɖe ƒe ɖoɖonu bubu dzi"},{"label":"NU7 ƒe gaɖoɖoɖe","text":"NU7 ƒe ŋutinya gaɖoɖoɖe, eye woda eƒe nuɖoɖoawo ɖe go le September 2026 me"}]' />
 
-1. Kpekpeɖeŋu nanɛ le ga ƒe ƒuƒoƒo nu, ale be ZEC geɖe si wòlé la na kpekpeɖeŋu geɖe.
-2. Tiaɖoɖo ƒe ɣaɣla, ale be ame aɖeke manya ale si nèɖo akɔta ɖo o.
-3. Ga ƒe ƒuƒoƒo ƒe ɣaɣla, ale be ame aɖeke manya ZEC aleke nèle asiwò o.
-4. Xexlẽ si le eteŋu eye woate ŋu akpɔe ɖa, si ame sia ame ate ŋu akpɔe ɖa.
+## NU7 ƒe gaɖoɖoɖe ƒe nuɖoɖoawo
 
-Ne woadzro kpekpeɖeŋu le ga ƒe ƒuƒoƒo nu la, ekema wòle be woanya ame sia ame ƒe ga ƒe ƒuƒoƒo. Ne woadzro akɔtawo la, wòle be woaʋu wo. Ne wowɔ esia le mɔ bɔbɔe nu la, ekema edoa ŋutinya si ɣaɣla gaƒuƒoƒo [ɣaɣla gaƒuƒoƒo](../using-zcash/shielded-pools) le be wòakpɔ ɖa la fia, eye kɔin ƒe akɔtaɖoɖo siwo va yi hã ɖe ga ƒe ƒuƒoƒo ƒe nyawo fia le ta sia nu. ɣaɣla akɔtaɖoɖo wɔa ɖe dzɔdzɔ sia ŋu kple dɔwɔnu mawo ke siwo wɔa ɣaɣla fexexe dɔ: [zero-knowledge ɖaseɖigbalɛwo](../zcash-tech/zk-snarks), nullifiers, kple ɣaɣlaŋlɔŋlɔ.
+Wotu NU7 ƒe gaɖoɖoɖe ƒe nuwuwu le September 14, 2026. Le [CoinDesk](https://www.coindesk.com/tech/2026/09/16/zcash-holders-overwhelmingly-back-faster-transactions-and-bitcoin-style-halvings) ƒe nyawo nu la, ZEC ƒe agbɔsɔsɔ 2.4 million ɖo gaɖoɖo, si nye nu abe gaɖoƒe 3.6 million ZEC siwo wɔ ɖoɖe le snapshot la ƒe afã eve ƒe afã ene. Esia sɔ gbɔ wu 1,000,000 ZEC si wode ɖe dzi.
 
-## Nuxlɔ̃ame: akɔta ƒe aɖaka si xlẽa eɖokui
+| Nyabiase | Nuɖoɖo |
+|---|---|
+| Gaɖoɖowo ƒe ɣeyiɣi | 99.9% de asi be woaɖe eƒe ɣeyiɣi tso second 75 dzi va se 25 |
+| Fetu ƒe afãmama | 98.9% ɖo gaɖoɖo be woatsɔ bitcoin ƒe fetu ƒe afãmama si tso ɣeyiɣi gbãtɔ me la ayi edzi, eye woagbe ga nana ƒe ʋɔnudɔdrɔ̃ bɔbɔe |
+| Adzɔ ƒe gagbɔgbɔ (Mɔ̃ ƒe Seawo Trɔtrɔ ƒe mɔ̃) | 96.6% ɖo gaɖoɖo be woaɖe adzɔ siwo woxɔ la ŋu gagbɔgbɔ ɖe megbe va se 2031 February |
+| NU7 ƒe ɣeyiɣi | Abe 99.3% ɖo gaɖoɖo be woaɖo NU7 ɖe go kaba; woaɖe dɔwɔna ɖe sia ɖe si womese te ɖo September 30 ƒe taɖodzinu la ŋu |
+| Sprout | Gaɖoɖolaawo de asi be woatu Sprout ƒe gaɖoɖowo (womegblɔ ƒe agbɔsɔsɔ aɖeke o) |
 
-> Gaƒe ƒe xexlẽdzikpɔɖeƒe na wòate ŋu nàxlẽ nusi to gaƒe me la ne mèkpɔ eme o. ɣaɣla akɔta ƒe aɖaka yi edzi ɖeka: exlẽa akɔta siwo woƒo ɣaɣla la ƒe xexlẽ ne meʋu wo kpɔ o.
+[Decrypt](https://decrypt.co/378460/zcash-closes-on-1400-after-coinholders-vote-to-keep-bitcoin-style-halvings) gblɔ nuɖoɖo siawo ke, eye egblɔ be advisory panelawo di be woaɖo adzɔ ƒe gagbɔgbɔ gɔme earlier. NU7 wotu eŋu le November 6, 2026 kple gaɖoɖowo ƒe taɖodzinu second 25, eye woɖe gaɖoɖo ƒe adzɔ ma ɖe akpa eve; akpa ɖeka yi ɖe dzɔtsoƒe si adzɔ ƒe gagbɔgbɔ dze egɔme le abe February 2031 ene ([CoinDesk](https://www.coindesk.com/tech/2026/11/06/zcash-s-landmark-nu7-upgrade-goes-live-speeding-up-private-payments)). Kpɔ [NU7](/start-here/network-upgrades) hena mɔ̃ ƒe seawo trɔtrɔ la ŋutɔ.
 
-Bu akɔta ƒe aɖaka aɖe si si ŋusẽ tɔxɛ lɔ̃. Ete ŋu atsɔ envelop si woƒo ɣaɣla akpe ɖe xexlẽ si le edzi yim la ŋu ne meʋu eƒe eme o. Dɔdzikpɔlawo ƒe ha aɖe, ame ɖeka mele wo dome si le kplɔɖeƒe la o, va ɖe mamleawo ƒe xexlẽ bliboa ko fia. Eye hafi nàte ŋu atsɔ envelop aɖe ade eme la, èɖe ɖase le ɣaɣla me be nèlé ZEC le ɣeyiɣi si va yi aɖe me eye mèɖo akɔta ɖo kpɔ o, ne mèfia kɔin kawoe nye tɔwò o. Nusiwo katã le ete lae nye ale si wotu aɖaka sia vavã.
+## Nu ka ta gaɣaɣla gaɖoɖoɖe sesẽ
 
-## Ɖeɖe te ŋu akɔtaɖoɖo kple snapshot
+Gaɖoƒe ƒe gaɖoɖoɖe nyuie di nu ene ɣesiaɣi, eye mɔ̃ siwo bɔbɔe la wɔa wo nɔa tsitre ɖe wo nɔewo ŋu.
 
-Akɔtaɖoɖo ƒe ƒeɖeɖe aɖe tsɔa snapshot ƒe kɔkɔƒe, Zcash mainnet gaɖoɖowo ƒuƒoƒe ɖeka, ɖo anyi, eye wòƒe kpekpeɖeŋu nye wòƒe ɣaɣla ga si nàte ŋu azã le [Ironwood](../zcash-tech/ironwood) gaƒuƒoƒo me le gaɖoɖowo ƒuƒoƒe ma dzi. Se la bɔbɔe: Ironwood ƒe ZEC ɖeka le snapshot la dzi sɔ kple akɔta ɖeka. Na NU7 ƒe scope akɔtaɖoɖo la, snapshot la nye mainnet gaɖoɖowo ƒuƒoƒe 3,459,350, le August 24, 2026 ƒe 19:00 UTC ƒe ƒome, eye akɔtaɖoɖo la ʋu va se ɖe September 14, 2026 ƒe 19:00 UTC. Nuwo ƒe ʋuʋuɖi ZEC woatsɔ mɔ xoxo la wɔe le vovo me, menye ɖoɖo sia ŋu o.
+1. Na ŋusẽa tu ɖe ga si le asime ŋu, ale be ZEC si le asiwò la ana ŋusẽ geɖe.
+2. Gaɖoɖoɖe ƒe ɣaɣla, ale be ame aɖeke manya ale si nèɖo gaɖoɖo o.
+3. Gaɣaɣla si tu ɖe ga si le asiwò ŋu, ale be ame aɖeke manya ZEC si le asiwò o.
+4. Woxlẽ nuɖoɖoawo nyuie, eye ame sia ame ate ŋu akpɔe.
 
-1. Wòƒe ga mele ɖe asi o eye woƒoa eƒe mɔ o. Woɖo ame siate ŋu akɔtaɖoɖo le snapshot la dzi, eya ta nàte ŋu azã alo atsrɔ̃ ZEC enumake emegbe ne wòmeɖe wòƒe akɔta ŋu o.
-2. Ŋkɔŋlɔɖeɖe ƒe afɔɖeɖe aɖeke mele o. Snapshot ƒe kɔkɔƒe ko hiã, si nana dɔa le bɔbɔe eye wòna ame siwo di be woaɖo akɔta ɖo la ƒe nyawo menɔ ʋuʋuɖi o.
+Ne wòle gaɖoƒe ƒe gaɖoɖoɖe ƒe ŋusẽ tu ɖe ga si le ame sia ame ƒe asime ŋu la, ele be yeanya ga si le woƒe asime. Ne wòdi be yeaxlẽ gaɖoɖoawo la, ele be yeawu woƒe ɣaɣla. Ne wòwɔ nu siawo le mɔ si bɔbɔe ko nu la, ekpɔa gaɣaɣla nyawo gɔme pɛpɛɛpɛ si [shielded pool](/using-zcash/shielded-pools) wɔ be yeakpɔ ɖa, eye gaɖoƒe ƒe gaɖoɖoɖe siwo do ŋgɔ la, woɖe ga si le amewo ƒe asime ɖe go le esia ta. Gaɣaɣla gaɖoɖoɖe ɖe gɔmeɖeɖe siawo ƒe tsitretsitsi kple dɔwɔnua siwo na gaɣaɣla fexexe dzɔ: [zero-knowledge proofs](/zcash-tech/zk-snarks), gaɣaɣla ɖeɖe dzesiwo, kple ɣaɣlaŋlɔŋlɔ.
 
-## Ale si nàɖe wòƒe ga ƒe ƒuƒoƒo fia ne mèfia eya o
+## Nu si si wòate ŋu akpɔ: dɔwɔƒe si wòɖoa gaɖoɖo le eɖokui si
 
-Ne nèɖo akɔta ɖo la, wòƒe gakotoku wɔa zero-knowledge ɖaseɖigbalɛ be le snapshot la me nèkplɔ ɣaɣla ZEC aɖewo siwo menye zãtɔ o. Eɖea ga ƒe ƒuƒoƒo si le eteŋu kple eƒe lolome fia na xexlẽ ƒe mɔ̃ɖaŋu si le ɣaɣla me, gake mefia didienu aɖeke o eye mewɔa gaɖoɖo aɖeke le Zcash mainnet ŋu o.
+> Gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe na wò ate ŋu axlẽ nu siwo doa ɖe banki ƒe dzɔtsoƒe me, negbe wòakpɔ eme. Gaɣaɣla gaɖoɖoɖe ƒe dɔwɔƒe zã mɔ aɖeke dzi: Eƒoa gaɖoɖo siwo woto ɣaɣla me ƒu, eye womeɖea ɖe go kpɔ o.
 
-Ɖaseɖigbalɛ ma wɔa akɔtaɖoɖo ƒe credit le akɔtaɖoɖo ƒe ɖoɖonu la dzi, si sɔ kple wòƒe snapshot ga ƒe ƒuƒoƒo, eye akɔtaɖoɖo ƒe kplɔɖeƒe yeye si wòƒe gakotoku wɔ ɖe ƒeɖeɖe sia ta ko lae le eŋu. Esi kplɔɖeƒe la yeye eye womeɖo eƒe kadodo kple wòƒe Zcash ƒe gaɖoƒe ƒe dzesiwo o ta la, nu aɖeke le akɔtaɖoɖo ƒe ɖoɖonu la dzi mate ŋu ade mɔ ɖe wòƒe didienu vavãwo gbɔ o. Wòƒe ɖoɖonu dzi ame ƒe nyenye kple wòƒe akɔta le kadodo manɔ anyi le woƒe tututu me.
+Bu dɔwɔƒe aɖe si le ŋusẽ etɔ̃ siwo menɔa vevie o ŋu. Ete ŋu atsɔ nusi woto ɣaɣla me aƒo eƒu kple xexlẽ si le edzi, negbe wòawu ɖe go. Daɖi la, dɔwɔla ƒe ʋu aɖe, si ame ɖeka aɖeke mele eƒe klí maba asi o, ɖea nuɖoɖo gbogbɔawo ɖe go ko. Eye hafi nèate ŋu aɖe nu aɖe ɖe eme la, èɖoa ɖaseɖigbalɛ le ɣaɣla me be nèle ZEC le ɣeyiɣi si va yi tɔ aɖe me, eye mèɖo gaɖoɖo haɖe kpɔ o, negbe wòafɔ ga siwo nɔ asiwò la ɖe go. Nu siwo katã le anyi la ɖe fia ale si wotu dɔwɔƒe ma nyateƒetɔe.
 
-## Akɔtaɖoɖo zi eve ƒe nuxtɔxɔ, le ɣaɣla me
+## Gaɖoɖoɖe ƒe ɖoɖe kple snapshot
 
-Be woaxɔ mɔ na ame aɖeke megaɖo akɔta zi eve kple kɔin ɖeka mawo o la, ele be ɖoɖoa na akpe be didienu siwo le wòƒe ga ƒe ƒuƒoƒo megbe la menye zãtɔ le snapshot la dzi. Le mainnet la dzi la, wowɔa esia to didienu ƒe gaɣaɣla ɖeɖe dzesi, eƒe zãzã dzesi tɔxɛ, ƒe ɖeɖefia me, si ɣaɣla dzesi ŋɔŋlɔ blibowo kpɔa be woatsɔ zãe ake o. Gake ne woɖe wòƒe gaɣaɣla ɖeɖe dzesi fia afii la, ekema woado wòƒe akɔtaɖoɖo ɖe didienuwo gbɔ enumake.
+Gaƒuƒoƒo ƒe ʋoʋo ƒe ɣeyiɣi ɖeka ɖoa snapshot ƒe dziɖeƒe, Zcash mainnet ƒe gaɖoɖowo ƒuƒoƒe ɖeka, eye wò ŋusẽ nye wò gakotoku me ƒe gaɖoɖo si ate ŋu azã, si ɣaɣla le [Ironwood](/zcash-tech/ironwood) gaƒuƒoƒo la me le gaɖoɖowo ƒuƒoƒe ma dzi. Se lae nye be Ironwood ZEC ɖeka le snapshot la ƒe ɣeyiɣi me nye ʋo ɖeka. Le NU7 scope ƒe ɖoɖo ŋu ɖeɖe la, snapshot la nye mainnet ƒe gaɖoɖowo ƒuƒoƒe 3,459,350, le August 24, 2026 ƒe 19:00 UTC ŋutɔ, eye ʋoɖoɖo la li va se September 14, 2026 ƒe 19:00 UTC. Ga si wò ate ŋu azã ko wɔa ŋudɔ, eye nuwo ƒe ʋuʋuɖi ƒe ZEC mekpɔa eme o.
+
+1. Wò ga melia gbe o, eye womedzra ɖe anyi o. Wotsɔ snapshot ƒe ɣeyiɣi wɔ ɖoɖe ɖe gaɖoɖoɖe ƒe ga si mate ŋu ayɔe ŋu, eya ta wòate ŋu aƒle alo aɖe ZEC ɖe teƒe bubu le esia megbe kabakaba, nenye be mele wò gaɖoɖo ŋu o.
+2. Mewɔa registration ƒe akpa aɖeke o. Snapshot ƒe dzi teƒe ko wòhiã, si na mɔ la bɔbɔe, eye wòna amewo meɖea ame siwo le susu be yewo aɖo gaɖoɖo ɖe go o.
+
+## Ale si nèɖoa wò ga si le asiwò ƒe ɖaseɖigbalɛ le ɣaɣla me
+
+Ne èɖo gaɖoɖo la, wò gakotoku na ɖaseɖigbalɛ le zero-knowledge me be nèkpɔ ŋusẽ ɖe gaɣaɣla ZEC si womeɖe ɖe teƒe aɖeke o dzi le snapshot ƒe ɣeyiɣi me. Enye ɖaseɖigbalɛ na ga si le asiwò ƒe nyateƒe kple eƒe agbɔsɔsɔ na ga si le gaɖoɖoɖe ƒe dɔwɔnua ƒe ɣaɣla, gake meɖea didienu aɖeke ɖe go o, eye mewɔa gaɖoɖo aɖeke ɖe Zcash mainnet o.
+
+ɖaseɖigbalɛ ma doa gaɖoɖoɖe ƒe akɔntabɔ ɖe gaɖoɖoɖe ƒe ɖoɖonu dzi, si sɔ kple wò ga si le asiwò le snapshot me, eye eya nye gaɖoƒe ƒe klí yeyea si wò gakotoku ɖoa le eɖokui si hena ɣeyiɣi sia. Esia ta klí la yeye eye mede kadodo ɖe wò Zcash gaɖoƒe ƒe dzesiwo ŋu o, eya ta nu aɖeke si le gaɖoɖoɖe ƒe ɖoɖonu dzi mate ŋu akpɔ wò didienu nyateƒetɔwo gɔme o. Wò ɖoɖoɖe si le ɖoɖonu dzi kple wò gaɖoɖoɖe mekpɔa kadodo o.
+
+## Ale si wòana be ame aɖeke maɖo gaɖoɖo eve le ɣaɣla me o
+
+Hena be amewo maɖo gaɖoɖo eve kple gaɖoɖoawo siawo la, ele be mɔ̃a ka ɖase be didienu siwo wotu ga si le asiwò tso la, womemɔ o le snapshot ƒe ɣeyiɣi me. Le mainnet dzi la, wowɔe ne woda didienu aɖe ƒe gaɣaɣla ɖeɖe dzesi, si nye eƒe gaɖeɖe ƒe dzesi vevi; ɣaɣla dzesi ŋɔŋlɔ blibowo kpɔa be womagazãe ake o. Gake ne woda wò gaɣaɣla ɖeɖe dzesi ɖe go le afi sia la, wò gaɖoɖoɖe kple wò didienuwo anɔ kadodo me tẽ.
 
 ![Private double-vote prevention: instead of revealing a nullifier, the wallet uses Private Information Retrieval to fetch proof material while hiding which nullifier it asked about, then proves the note was unspent](/content-images/shielded-voting-pir.webp)
 
-Eyata ɖoɖoa ɖea nu si to vovo me fia le ɣaɣla me. Ewɔa gaɣaɣla ɖeɖe dzesiwo katã siwo wozã xoxo le snapshot la dzi ƒe xexlẽ, eye wòƒe gakotoku ɖea ɖase fia le zero-knowledge me be wòƒe didienu ƒe gaɣaɣla ɖeɖe dzesi mele xexlẽ ma me o, si fia be didienu la menye zãtɔ ne mefia didienu kae o.
+Eya ta mɔ̃a ɖea nu si le eŋu la fiana le ɣaɣla me. Ewɔa gaɣaɣla ɖeɖe dzesi siwo katã wogazã la ƒe ƒuƒoƒo le snapshot ƒe ɣeyiɣi me, eye wò gakotoku ɖea ɖaseɖigbalɛ le zero-knowledge me be wò didienu ƒe gaɣaɣla ɖeɖe dzesi mele ƒuƒoƒo ma me o; esia fia be womemɔ didienua o, negbe wòagblɔ didienu si wònye o.
 
-Nuxaxa ɖeka gale. Ne woaxɔ xexlẽ ma ƒe akpa si hiã tso server aɖe gbɔ la, ekema woaɖe wòƒe gaɣaɣla ɖeɖe dzesi fia na server la, eye xexlẽ bliboa lolo, le GB 2 ƒe ƒome na Orchard-me ƒe data, eye wòanɔ gã wu esia le Zcash ƒe tsitsi me. [Nya ƒe Xɔxɔ ɣaɣla Me (Private Information Retrieval)](../zcash-tech/private-information-retrieval) (PIR) ɖɔa nya evea sia: wòƒe gakotoku xɔa data si hiãe tututu, esi ɣaɣlaŋlɔŋlɔ tsɔ fia data si wobia la ɣaɣla. Wokpɔa emetsonu la ɖe gaɣaɣla ɖeɖe dzesi ƒe xexlẽ ƒe nɔnɔmetata si woɖe fia la ŋu, ale be server si menyo o mate ŋu awɔ emetsonu aɖe si menye vavã o.
+Nu vevi ɖeka galẽ. Ne èxɔa akpa si wòhiã tso server aɖe gbɔ la, server la anya wò gaɣaɣla ɖeɖe dzesi, eye ƒuƒoƒo blibo la sɔ ŋutɔ. [Private Information Retrieval](/zcash-tech/private-information-retrieval) (PIR) ɖea nuvevi eve siawo ɖe gɔme: Wò gakotoku xɔa nyatakakawo siwo wòhiã pɛpɛɛpɛ, eye wòzã cryptography ɣaɣla nu siwo wobia tsoe la. Wotsɔ nuɖoɖoawo de asi le gaɣaɣla ɖeɖe dzesiwo ƒe nyatakaka si woɖe ɖe go ta la ŋu, eya ta server si meɖoɖe o mate ŋu wɔ nuɖoɖo maŋlɔmaŋlɔ o.
 
-## Akɔta si woŋlɔ ɣaɣla ƒe ɖoɖo
+## Ale si wòɖoa gaɖoɖo si wotsɔ ɣaɣlaŋlɔŋlɔ wɔ
 
-Na biabia sia biabia la, wòƒe gakotoku wɔa nu etɔ.
+Nyabiase ɖeka sia ɖeka ta la, wò gakotoku wɔa nu etɔ̃.
 
-1. Eŋlɔa wòƒe akɔta ƒe kpekpeɖeŋu ɣaɣla na xexlẽ ƒe komiti la kple homomorphic encryption, ɣaɣlaŋlɔŋlɔ ƒe ƒome si me woate ŋu akpe ciphertexts ɖe wo nɔewo ŋu ne woaɖe wo ƒe ɣaɣla kpɔ o. Esiae na aɖaka la ate ŋu axlẽ akɔtawo siwo mate ŋu exlẽ o.
-2. Ema wòƒe akɔta ƒe akpa 16 vovovo, ale be hã ne komiti bliboa wɔ ɖeka la, nanɔ sesẽ be woaƒo nusi ame ɖeka ɖo akɔta ɖo kplee la ƒe lolome ake.
-3. Edoa akpa mawo ɖe ɣeyiɣi siwo woɖe ɖe vovo me la dzi to servers geɖewo dzi, ale be nukpɔla aɖeke mate ŋu anya be akpa mawo tso akɔtaɖola ma ke gbɔ to ɣeyiɣi si wova me o.
+1. Etsɔ homomorphic ɣaɣlaŋlɔŋlɔ na wò gaɖoɖo ƒe ŋusẽ ɣaɣla, eye eɖea eƒe gaɖoɖoɖe ɖe gaɖoɖoɖe ƒe ʋu ŋu. Homomorphic ɣaɣlaŋlɔŋlɔ nye ɣaɣlaŋlɔŋlɔ ƒe ɖoɖo aɖe, si ƒe ciphertextwo ate ŋu aƒo ƒu le wo ɖokui me, negbe woaɖe wo ɖe go hafi. Esia na dɔwɔƒea ate ŋu axlẽ gaɖoɖo siwo mate ŋu axlẽ o la ƒe ƒuƒoƒo.
+2. Ema wò gaɖoɖo me ɖe akpa 16 siwo le wo ɖokui si, ale be ʋu ƒe amewo ɖesiaɖe, ne wo katã wɔa dɔ le ʋu me la, wɔa nu sesẽ na wo be woagbugbɔ amesiame ƒe gaɖoɖo ƒe ŋusẽ ɖeɖe.
+3. Eɖo akpawo le ɣeyiɣi siwo woɖe ŋkɔ le wo ɖokui si la me zã server geɖe, ale be ame si kpɔa dɔwɔwɔa ŋu mate ŋu anya be akpawo le gaɖoɖola ɖeka ƒe la o, le esime wova se.
 
-Akpa sia akpa tsɔa eya ŋutɔ ƒe zero-knowledge ɖaseɖigbalɛ be enye akpa si le eteŋu tso akɔta vavã aɖe me, ale be ame aɖeke mate ŋu akpe akɔtawo siwo meɖo ɖase me o. Woakpe akpa siwo woakpɔe ɖa be wole eteŋu la ɖe xexlẽ si woŋlɔ ɣaɣla na wòƒe ŋuɖoɖo si nètsɔ tia la dzi kple homomorphic mɔ.
+Akpa sia akpa le eŋu kple zero-knowledge ɖaseɖigbalɛ si ɖea fia be enye gaɖoɖo si sɔ, eya ta ame aɖeke mate ŋu atsɔ gaɖoɖo si mekpɔ ga ɖe megbe o. Akpa siwo wogbe la, wofɔa ƒu kple homomorphic ɣaɣlaŋlɔŋlɔ ɖe wò nyabiase ƒe ŋuɖoɖo ƒe ɣaɣlaŋlɔŋlɔ ƒe xexlẽ ƒuƒoƒo dzĩa ŋu.
 
-## Xexlẽ ne woaʋu akɔta aɖeke kpɔ o
+## Ale si wòaxlẽ gaɖoɖoawo, negbe wòawu gaɖoɖoɖe aɖeke ɖe go o
 
-Xexlẽa wɔa dɔ kple akɔtaɖoɖo ƒe ŋusẽmama si woama le vovototo me: akɔtaɖoɖo-ɖoɖonu ƒe dɔdzikpɔla 10 alo sɔe kple esia wu, eye ame ɖeka aɖeke le wo dome mate ŋu aɖe nu aɖeke ƒe ɣaɣla kpɔ o. Le ƒeɖeɖe aɖe ƒe gɔmedzedze la, wo katã wɔa kplɔɖeƒe-wɔwɔ ƒe kpekpe ɖeka si wɔa ɣaɣlaŋlɔŋlɔ ƒe kplɔɖeƒe, si eƒe ɣaɣla-ɖeɖe kplɔɖeƒe si sɔ kplee la mamla wo dome eye womeƒoa eƒe akpa katã ɖe teƒe ɖeka o.
+Gaɖoɖoawo ƒe xexlẽ dzɔa le gaɖoɖoɖe ƒe ɖoɖoŋudɔwɔha si le ŋgɔ: gaɖoɖoɖe ƒe ɣaɣla dzesi ŋɔŋlɔ 10 alo geɖe, ame aɖeke mele wo dome si ate ŋu aɖe nu aɖe ɖe ɣaɣla me o. Le gaɖoɖoɖe ƒe ɣeyiɣi ƒe gɔmedzedze la, wo katã wɔa klí dzɔdzɔ ƒe ɖoɖo ɖekae, si doa ɣaɣlaŋlɔŋlɔ ƒe klí aɖe; klí si ɖua ɣaɣlaŋlɔŋlɔa la ma ɖe wo katã dome, eye womeƒoa nu ɖekae le teƒe aɖeke o.
 
-> Dɔdzikpɔla ɖeka aɖeke mele si le kplɔɖeƒe la o. Aɖaka la ʋua ne woƒe akpa etɔ le ene me trɔ woƒe kplɔɖeƒewo ɖeka, eye hã le ɣeyiɣi ma me la, mamleawo ƒe xexlẽ koe wòɖea fia.
+> Gaɖoɖola aɖeke mekplɔa klí la o. Dɔwɔƒea ɖea eƒe nuwo ɖe go ko ne woƒe afã geɖe ƒo woƒe klíwo ƒu, eye le esia megbe hã la, nuɖoɖoawo ko wòɖea ɖe go.
 
-Ne ƒeɖeɖe la ƒo nu la, xexlẽ siwo woŋlɔ ɣaɣla la le afi ma xoxo tso homomorphic kpekpeɖeŋu si le etame. Dɔdzikpɔla sia sia ɖea ɣaɣla ƒe akpa aɖe kple ɖaseɖigbalɛ be eɖe ɣaɣla la nyuie fia. Ne woƒe akpa etɔ le ene me dze eme la, woƒe akpa mawo ƒoa ɖeka wɔa xexlẽ si mewoŋlɔ ɣaɣla o na biabia sia biabia, eye womeɖea nu bubu aɖeke ƒe ɣaɣla kpɔ o. ɣaɣla dzesi ŋɔŋlɔ blibo sia sia ate ŋu akpɔ ɖaseɖigbalɛ si woƒo ɖeka ƒe nyonyo ɖa, ale be dukɔ la ate ŋu akpɔ xexlẽa ɖa ne womekplɔ dzidzɔ ɖe dɔdzikpɔlawo ŋu o.
+Ne ɣeyiɣia wu la, ɣaɣlaŋlɔŋlɔ ƒe xexlẽ ƒuƒoƒo si wogblɔ tsoe le etsɔme la, enɔ anyi kpɔ. Gaɖoɖeɖe siaa na ɣaɣla dzesi ŋɔŋlɔ ɖeka ɖea gaɖeɖe ƒe akpa aɖe kple eƒe ɖaseɖigbalɛ si ɖea fia be ewɔe nyuie. Ne ɣaɣla dzesi ŋɔŋlɔwo ƒe afã geɖe wɔ dɔ la, woƒe akpawo ƒoa ƒu wònye ŋuɖoɖo si wotsɔ wɔ gbɔdɔdɔ na nyabiase sia sia, eye womeɖea nu bubu aɖeke ɖe ɣaɣla me o. ɣaɣla dzesi ŋɔŋlɔ blibo siaa ate ŋu akpɔ ŋuɖoɖo si akpawo ƒoa ƒu la ƒe nyateƒea, eya ta amewo ate ŋu akpɔ be woxlẽ gaɖoɖoawo nyuie, negbe woaɖo ɖe ɣaɣla dzesi ŋɔŋlɔawo dzi o.
 
-## Ame kawoe wɔa dɔa, eye nusi womate ŋu awɔ o
+## Ame ka wɔa dɔe, eye nu ka siwo womate ŋu awɔ
 
-Nɔnɔmetata la ma dɔwɔƒe eve ɖe vovo me, ale be ha aɖeke magakpɔ ŋusẽ geɖe akpa o.
+Dɔwɔnu sia ma role eve le wo ɖokui si, ale be dɔwɔha aɖeke manɔ ŋusẽ geɖe si o.
 
 ![Separation of powers: a coordinator multisig sets which questions appear but cannot see votes, while a validator set counts but cannot read individual ballots or forge a tally](/content-images/shielded-voting-roles.webp)
 
-Coordinator multisig la nye ame 2 tso ame 5 ƒe ha, si me ame tso Project Tachyon, [Zcash Foundation](../zcash-organizations/zcash-foundation), ZODL, [Shielded Labs](../zcash-organizations/shielded-labs), kple Valar Group le. Wòɖoa nya siwo adze ɖoɖonu la dzi kple wòɖea ɖase na ƒeɖeɖe sia ƒe ɣaɣlaŋlɔŋlɔ ƒe kplɔɖeƒe, gake mate ŋu akpɔ, atrɔ, alo axɔ mɔ na akɔta ɖekaɖeka o. Ame sia ame si melɔ̃ biabiawo o ate ŋu awɔ eya ŋutɔ ƒe akɔtaɖoɖo ƒe ɖoɖonu, elabena software la le ʋuʋuɖi eye zãzã faa.
+Coordinator multisig la nye 2-of-5 dɔwɔha, si me Project Tachyon, [Zcash Foundation](/zcash-organizations/zcash-foundation), ZODL, [Shielded Labs](/zcash-organizations/shielded-labs), kple Valar Group ƒe ʋuwo le. Eya ɖoa ɖoɖo be nyabiase ka woaɖo ɖe ɖoɖonu dzi, eye wòɖea ɖase be gaɖoɖoɖe ƒe ɣeyiɣi sia ɣaɣlaŋlɔŋlɔ ƒe klí ƒe nyateƒe le; gake mate ŋu akpɔ, atrɔ, alo atsia gaɖoɖola ɖeka ƒe gaɖoɖo o. Ame si mewɔa dɔ kple nyabiasewo o la, ate ŋu awɔ gaɖoɖoɖe ƒe ɖoɖonu bubu si le eya ŋutɔ ƒe la, elabena dɔwɔnua le go, eye ame sia ame ate ŋu azãe faa.
 
-Dɔdzikpɔlawo nye ɣaɣla dzesi ŋɔŋlɔwo 10 alo sɔe kple esia wu siwo le ɣaɣla-ɖeɖe kplɔɖeƒe si woema dome la eye wowɔa threshold ɣaɣla-ɖeɖe. Womate ŋu aɖe akɔta ɖekaɖeka ƒe ɣaɣla kpɔ alo awɔ xexlẽ aɖe si menye vavã o, elabena ɣaɣla-ɖeɖe sia sia tsɔa nyonyo ƒe ɖaseɖigbalɛ na dukɔ la.
+ɣaɣla dzesi ŋɔŋlɔawo nye dzesi ŋɔŋlɔ 10 alo geɖe siwo kpɔa ɣaɣlaŋlɔŋlɔ klí si ma ɖe akpa me, eye wozãa ɣaɣlaŋlɔŋlɔ ƒe ŋusẽ ƒuƒoƒo. Womate ŋu aɖe gaɖoɖoɖe ɖeka ɖe ɣaɣla me alo awɔ ŋuɖoɖo si meɖo ɖase o o, elabena gaɖeɖe sia ɖesiaɖe kplɔa nyateƒe ƒe ɖaseɖigbalɛ si amewo katã kpɔa kple eƒe vɔ la.
 
-## Nusi ta quorum le
+## Nu ka ta quorum hiã
 
-Dɔwɔlawo ɖoa ame siwo ɖo akɔta ƒe lolome ɖe anyi: woabua akɔtaɖoɖo ƒe emetsonu be ena kɔin ƒe nɔlawo ƒe susu ko ne ZEC 1,000,000 le akpa le biabia aɖe me hã, ne woate ŋu agblɔ be wometsɔ akɔta ɖo o hã. Quorum la meɖoa biabia aɖeke o eye wometsɔe wɔa dɔ na biabia sia biabia o. Enye akpɔkpɔ ɖeka le akɔtaɖoɖo bliboa ŋu, ale be woabua emetsonu aɖe be ele vevie ko ne ZEC geɖe aɖe va le eme. Ne edze teƒe ma nu la, womabu emetsonu la be enye dzesi si le gɔme o.
+Dɔwɔlaawo ɖoa gaɖoɖoɖe ƒe akpa si míeɖo ɖe dzi: woɖoa gaɖoɖoɖe ƒe nuɖoɖoawo ɖe gaɖoƒe ƒe amewo ƒe ŋutinya nu ko ne ga si sɔ gbɔ wu 1,000,000 ZEC kpɔ akpa le nyabiase ɖeka me ke (woɖoe ŋuɖoɖo aɖeke kpɔ hã). Quorum la meɖoa nyabiase aɖeke ŋu o, eye womeɖoa eŋu le nyabiase ɖeka ɖeka nu o. Eɖoa gaɖoɖoɖe blibo la ƒe nyateƒe la kpɔɖeŋu ɖeka ko; eya ta woaxɔ nuɖoɖo ɖe asi ko ne ZEC si sɔ gbɔ ƒo ƒu. Ne eɖo eƒe dzidzedzeƒe te la, womebua nuɖoɖo la be enye nyatakaka vevi o.
 
-## Nusi ɖoɖo sia mekɔ ɖa o
+## Nu si mɔ̃ sia mekpɔa ta o
 
-Nɔnɔmetata la ƒe gbɔgbɔwo ƒe gblɔɖe nyuie nye ƒe akpa aɖe.
+Nu siwo dɔwɔnua mewɔa o la gɔmeɖeɖe kɔkɔe hã nye eƒe seɖoƒe ƒe seŋuɖoɖo.
 
-1. Enye dzesi, menye ɖoɖo si wòle be woawɔ tututu o. Kɔin ƒe nɔlawo ƒe akɔtaɖoɖo ɖea amewo ƒe susu si woɖo kple ga ƒe ƒuƒoƒo fia eye wòdea eme le Zcash ƒe [dziɖuɖu ƒe mɔƉoɖo](../zcash-community/zcash-governance) me, le teƒe be wòatrɔe o.
-2. Woɖoa akɔta ɖe kɔin ƒe lolome nu, eya ta ŋusẽ dze ɖe nɔnɔwo ŋu. Mɔ faƒe wu ate ŋu awɔ be ame geɖe aɖo akɔta ɖo, gake ema trɔ ZEC ƒe ƒoƒo ɖe teƒe ɖeka o.
-3. Coordinator multisig lae ɖoa agenda la, si tia biabia siwo ado ɖe eme. Mate ŋu akpɔ akɔtawo o, eye ame sia ame ate ŋu awɔ ɖoɖonu si ana tsitretsitsi, gake agenda ƒe ɖoɖo gale abe ŋusẽ ƒe teƒe aɖe ene.
-4. Xexlẽa hiã be dɔdzikpɔlawo nanɔ internet dzi. Mamlea ƒe wɔwɔ hiã be woƒe akpa etɔ le ene me nɔ kpe ɖe eŋu, eya ta internet dɔƒe ŋutɔƒe ƒe gbegblẽ gã aɖe alo tɔtrɔ ƒe agbe gbɔɖeɖe ate ŋu aɖe emetsonu aɖe ɖe megbe.
-5. Ga ƒe ƒuƒoƒo ƒe ɣaɣla ne ame katã wɔ ɖeka nye ɖeɖekpɔɖeŋu si wotsɔ kpe ɖe eŋu, menye nu si woɖe fia be wòle eteŋu o. Ne komiti bliboa ƒo kplɔɖeƒe la ɣaɣla, akpa-ma-ma kple ɖoɖe ɣeyiɣi siwo wotsɔ do akɔta lae akɔ wòƒe ga ƒe ƒuƒoƒo ɖa, eye nɔnɔmetata ƒe dɔwɔlawo gblɔ be esiawo sɛ gbɔ vie ne ame katã wɔ ɖeka. Traffic ƒe dzodzro si le nunya me kpɔtɔ nye afɔku.
-6. Dɔwɔnu geɖe wu nɔnɔmetata xoxo la. PIR servers, submission servers, akɔtaɖoɖo ƒe kplɔɖeƒe yeye, kple ɖaseɖigbalɛ ƒe afɔafɔ geɖewo nye teƒe si bug alo ɖoɖo si menyo o ate ŋu adze. Ɖoɖoa le open source, eye woakpɔ eƒe akpa aɖewo ɖa le woŋutɔ ŋu, si dzea afɔku sia ŋu le teƒe be wòatsrɔ̃e katã o.
+1. Enye ɖaseɖe, menye ɖoɖo si wotsɔ wò ŋusẽ wɔe o. Gaɖoƒe ƒe gaɖoɖoɖe meɖea susu ƒe ŋusẽ si tu ɖe ga si le asime ŋu ɖe go, eye wòna Zcash ƒe [governance process](/zcash-community/zcash-governance) si nɔa edzi la nyatakaka, eƒe teƒe mewɔ o.
+2. Wotsɔ ga ƒe agbɔsɔsɔ wɔa ŋusẽ ƒe ɖoɖo, eya ta ŋusẽa tu ɖe ga si le asime ŋu. Nusi na gaɖoɖoɖe mewɔa ya bɔbɔe la ate ŋu ana gaɖoɖola geɖe, gake metrɔ ŋusẽ ƒe ɖoɖo si le ZEC me o.
+3. Coordinator multisig la ɖoa nyabiaseawo ŋu; eya wòɖoa ɖoɖo be nyabiase ka woaɖo. Mate ŋu adzra gaɖoɖoɖeawo o, eye ame sia ame ate ŋu awɔ ɖoɖonu bubu si dze nya, gake amesi ɖoa nyabiaseawo ŋu la, esi wòanye ŋusẽ ƒe akpa aɖe.
+4. Hena gaɖoɖoawo ƒe xexlẽ la, ele be ɣaɣla dzesi ŋɔŋlɔawo nɔ dɔ me. Hena be woada ŋuɖoɖoa ɖe go la, ele be woƒe afã geɖe wɔ dɔ, eya ta dɔwɔƒe geɖe ƒe gbagbã alo wo katã ƒe ɖekawɔwɔ meɖe ŋuɖoɖoa ɖe go o ate ŋu aɖe ɣeyiɣi geɖe.
+5. Ne ʋu la ƒo ƒu blibo la, ga si le asime ƒe gaɣaɣla nye akɔta si tso ŋgɔ, menye seɖoɖo aɖe o. Ne ʋu blibo la ƒe amewo ƒo klí la ƒu le ɣaɣla me la, ga si le asiwò ƒe ŋu kpɔkpɔa tu ɖe akpa siwo woma le akpa me kple ɣeyiɣi si woɖo gaɖoɖoawo ŋu, eye dɔwɔnua ƒe ŋutɔwo gblɔ be esiawo ŋusẽ le sue wu ne ʋu la ƒo ƒu. Nuwo dzro dɔdɔ la nye ŋusẽ si galẽ.
+6. Dɔwɔnua ƒe nu geɖe wu ɖoɖo xoxo la. PIR serverwo, dɔwɔ server siwo dɔa gaɖoɖoawo ɖe, gaɖoɖoɖe ƒe klí yeye, kple ɖaseɖigbalɛ ƒe akpa geɖe la, wo ɖesiaɖe nye afi si mɔ̃mɔ̃ɖeɖe alo ɖoɖo si meɖo la ate ŋu adze. Dɔwɔnua le go, eye woɖo dɔwɔnu ƒe akpa aɖewo kpɔ le wo ɖokui si, si kpɔa ŋusẽ siwo do ŋgɔ la ɖe ɖoɖo me, gake meɖea ŋusẽ siawo ɖa o.
 
-Nusi wòkɔ ɖa sesĩe kple si woate ŋu akpɔ ɖa la nye nu eve siwo le vevie wu: womate ŋu ado wòƒe akɔta ɖe wòƒe ame-nyenye ŋu o, eye mamleawo ƒe xexlẽ bliboa koe woɖea fia.
+Nu siwo eɖea ta, eye wòate ŋu aɖo ɖase le eŋu la, nye nu vevi eve: Womate ŋu akɔ wò gaɖoɖoɖe ɖe wò ɖoɖoɖe ŋu o, eye gaɖoɖoɖe ƒe nuɖoɖo gbogbɔawo ko wòɖea ɖe go.
 
-## Nyawo ƒe Gɔme
+## Gɔmeɖoɖo ƒe glɔsari
 
-| Nya | Gɔme le English bɔbɔe me |
+| Term | Gɔmeɖeɖe bɔbɔe |
 |---|---|
-| Voting chain | Blockchain vovovo si Valar Group tu, si wɔa akɔtaɖoɖo la; wòƒe Zcash didienuwo mele ɖe eŋu o |
-| Snapshot height | Mainnet gaɖoɖowo ƒuƒoƒe si ƒe ga ƒe ƒuƒoƒowo ɖoa akɔta ƒe kpekpeɖeŋu (gaɖoɖowo ƒuƒoƒe 3,459,350 na NU7 ƒe akɔtaɖoɖo) |
-| Nullifier | Didienu ƒe zãzã dzesi tɔxɛ; ne woɖe eya fia la, wòado akɔta aɖe ɖe didienu aɖe ŋu, eya ta akɔtaɖoɖo ɖea ɖase be mele xexlẽ me o le teƒe ma |
-| Private Information Retrieval (PIR) | Data ƒe xɔxɔ tso server aɖe gbɔ ne èɣla data kae nèbia |
-| Homomorphic encryption | Ɣaɣlaŋlɔŋlɔ si ƒe ciphertexts woate ŋu akpe ɖe wo nɔewo ŋu ne woaɖe wo ƒe ɣaɣla kpɔ o |
-| Coordinator multisig | Ame 2 tso ame 5 ƒe ha si na mɔ na biabiawo kple ƒeɖeɖe ƒe kplɔɖeƒe, gake mate ŋu akpɔ alo atrɔ akɔtawo o |
-| Election authority | Dɔdzikpɔla 10 alo sɔe kple esia wu siwo le ɣaɣla-ɖeɖe kplɔɖeƒe si woema dome la eye woɖea mamle bliboa ko fia |
-| Threshold decryption | Emetsonu ƒe xɔxɔ ne kplɔɖeƒe ƒe akpa ƒe nɔlawo ƒe lolome de eme, afii la woƒe akpa etɔ le ene me |
-| Quorum | ZEC 1,000,000 ƒe ame siwo le akpa le akɔtaɖoɖo me ƒe lolome si woabua be ena kɔin ƒe nɔlawo ƒe susu |
+| Gaɖoɖoɖe ƒe ɖoɖonu | Gaɖoɖowo ƒe ƒuƒoƒo ƒe ɖoɖonu bubu si Valar Group tu, eye wòwɔa gaɖoɖoɖea; wò Zcash didienuwo melia yi edzi o |
+| Snapshot ƒe dzi teƒe | Mainnet gaɖoɖowo ƒuƒoƒe si ƒe ga siwo le amewo ƒe asime ƒoa gaɖoɖoɖe ƒe ŋusẽ ƒu (NU7 ƒe gaɖoɖoɖe la, gaɖoɖowo ƒuƒoƒe 3,459,350) |
+| Gaɣaɣla ɖeɖe dzesi | Didienu ƒe gaɖeɖe ƒe dzesi vevi; ne wodae ɖe go la, eɖoa gaɖoɖoɖe kple didienu ɖe kadodo me, eya ta le gaɖoɖoɖea me la, wotsɔ ɖaseɖigbalɛ wɔe be yeɖe kadodo me o |
+| Private Information Retrieval (PIR) | Nyatakakawo ƒe xɔxɔ tso server aɖe gbɔ, eye wòɣaɣla nyatakaka si wobia tsoe |
+| Homomorphic ɣaɣlaŋlɔŋlɔ | ɣaɣlaŋlɔŋlɔ si ƒe ciphertextwo ate ŋu aƒo ƒu le wo ɖokui me, negbe woaɖe wo ɖe ɣaɣla me hafi |
+| Coordinator multisig | Dɔwɔha 2-of-5 si ɖoa nyabiaseawo kple gaɖoɖoɖe ƒe klí ƒe ɖoɖo, gake mate ŋu akpɔ alo atrɔ gaɖoɖoɖeawo o |
+| Gaɖoɖoɖe ƒe ɖoɖoŋudɔwɔha | ɣaɣla dzesi ŋɔŋlɔ 10 alo geɖe siwo ƒoa ɣaɣlaŋlɔŋlɔ ƒe klí si ma ɖe akpa me ƒu, eye woɖea xexlẽ ƒuƒoƒo vɔ la ɖe go ko |
+| ɣaɣlaŋlɔŋlɔ ƒe tɔtrɔ si kpe ɖe ɖe dzi | Nuɖoɖo ƒe xɔxɔ, ne klí ƒe akpa siwo sɔ gbɔ, le afi sia la woƒe afã geɖe, wɔ dɔ ɖekae |
+| Quorum | ZEC ƒe fexexe ƒe agbɔsɔsɔ 1,000,000 si wòhiã hafi woaxɔ gaɖoɖoɖe la ƒe nuɖoɖo be wòfia gaɖoƒe ƒe amewo ƒe susu |
 
-## Biabia siwo wobia zi geɖe
+## Biabia siwo amewo bia zi geɖe
 
-Le nye kɔinwo ɖea asi alo woƒoa wo ƒe mɔ ne meɖo akɔta ɖo? Ao. Woɖea ame siate ŋu akɔtaɖoɖo le snapshot gaɖoɖowo ƒuƒoƒe la dzi, eya ta wòƒe ZEC nɔa afi ma eye nàte ŋu azãe. Akɔtaɖoɖo wɔa ɖaseɖigbalɛwo le ɖoɖonu vovovo aɖe dzi, menye Zcash gaɖoɖo o.
+<FaqItem q="Ne meɖo gaɖoɖo la, nye ga liana alo wotsɔe ana anyi?">
 
-Ame aɖeke ate ŋu anya ale si meɖo akɔta ɖo alo ga aleke le asinyea? Ao. Woŋlɔ akɔtawo ɣaɣla eye mamle ƒe xexlẽwo koe woɖea ɣaɣla. Wòƒe akɔta le kadodo manɔ anyi kple wòƒe ame-nyenye, eye woema wòƒe ga ƒe ƒuƒoƒo akpa 16 siwo woɖoa le ɣeyiɣi vovovowo me be woakɔe ɖa hã ne komiti aɖe wɔ ɖeka.
+Ao. Wotsɔ snapshot ƒe gaɖoɖowo ƒuƒoƒe mea ɖoɖe ɖe gaɖoɖoɖe ƒe ga si le asiwò ŋu, eya ta wò ZEC le teƒe si nèle, eye wòate ŋu ayɔe. Gaɖoɖoɖe wɔa ɖaseɖigbalɛwo le ɖoɖonu bubu dzi, menye Zcash gaɖoɖo o.
 
-Nu kae na ame aɖeke mete ŋu aɖo akɔta zi eve, alo aɖo akɔta kple kɔin siwo mele asime o? Akɔta sia sia tsɔa zero-knowledge ɖaseɖigbalɛwo be woɖo eŋu kple snapshot ga ƒe ƒuƒoƒo vavã si menye zãtɔ, eye PIR-ɖoɖo ƒe ɖase be mele xexlẽ me o fia be didienu si le eƒe megbe la menye zãtɔ kpɔ o, ne mefia didienu kae o.
+</FaqItem>
 
-Ame kawoe xlẽa akɔtawo? Dɔdzikpɔla 10 alo sɔe kple esia wu ƒe ha si woama le vovototo me, eye ame aɖeke le wo dome mate ŋu aɖe nu aɖeke ƒe ɣaɣla kpɔ eya ɖeka o. Woƒe akpa etɔ le ene me le be woawɔ ɖeka hafi woaɖe mamleawo fia, eye ɣaɣla-ɖeɖe sia sia tsɔa nyonyo ƒe ɖaseɖigbalɛ na dukɔ la.
+<FaqItem q="Ame aɖe ate ŋu anya ale si meɖo gaɖoɖo alo ga si le asinye?">
 
-Emeɖoɖo la le be woawɔe tututua? Enye kɔin ƒe nɔlawo ƒe susu ƒe dzesi si woɖo kple ga ƒe ƒuƒoƒo. Edea eme le Zcash ƒe dziɖuɖu ƒe mɔƉoɖo me le teƒe be wòawɔ tɔtrɔ aɖe enumake o.
+Ao. Woɣaɣla gaɖoɖoɖeawo, eye woɖea xexlẽ ƒuƒoƒo gbogbɔawo ɖe ɣaɣla me ko. Womate ŋu akɔ wò gaɖoɖoɖe ɖe wò ɖoɖoɖe ŋu o, eye woma wò ga si le asiwò me ɖe akpa 16 siwo woɖo ɣeyiɣi na, be wòakpɔ ŋu hã ne ʋu ƒe amewo ƒo ƒu.
 
-Mate ŋu awɔ alo akpɔ esia ɖa nye ŋutɔa? Ẽ. Akɔtaɖoɖo-ɖoɖonu ƒe software, circuits, PIR ƒe ɖoɖo, kple mamle ƒe dɔdzikpɔla la katã Valar Groupeɖe fia be ame sia ame nakpɔ wo ɖa eye wòawɔ wo.
+</FaqItem>
 
-## Ɖe wòƒe gɔmesese kpɔ
+<FaqItem q="Nu ka si tsi tsitre na ame aɖe be maɖo gaɖoɖo eve, alo aɖo gaɖoɖo kple ga si mele eƒe asime o?">
 
-Ne woŋlɔ akɔta sia sia ɣaɣla eye akɔtaɖola sia sia ƒe ŋkɔ mele ɣla, aleke ame aɖeke ate ŋu aka ɖe edzi be mamle si woɖe fia la le eteŋu eye ame aɖeke meɖo akɔta zi eve o?
+Gaɖoɖoɖe ɖesiaɖe le zero-knowledge ɖaseɖigbalɛ siwo ɖea fia be ga si le asime le snapshot me ƒe nyateƒe ta, eye PIR ƒe mɔ dzi wotsɔ ɖaseɖigbalɛ si ɖea fia be didienu si le eme la, womeɖe ɖe teƒe aɖeke o, eya ta wogbe gaɖoɖoɖe eve, negbe wòagblɔ didienu si wònye o.
 
-<details>
-<summary>Ŋuɖoɖo</summary>
+</FaqItem>
 
-Ɖaseɖigbalɛ atọe wɔa dɔa. Akɔta sia sia tsɔa zero-knowledge ɖaseɖigbalɛ be woɖo eŋu kple snapshot ga ƒe ƒuƒoƒo vavã, ale be womexlẽa akɔta siwo meɖo ɖase me o. PIR-ɖoɖo ƒe ɖase be mele xexlẽ me o fia be didienu si le eƒe megbe la menye zãtɔ, si xɔa mɔ na akɔtaɖoɖo zi eve ne mefia didienu la o. Eye ne dɔdzikpɔlawo ɖe mamleawo ƒe ɣaɣla kpɔ la, ame sia sia ɖea nyonyo ƒe ɖaseɖigbalɛ fia, ale be ɣaɣla dzesi ŋɔŋlɔ blibo sia sia ate ŋu aka ɖe edzi be woɖe mamle ƒe xexlẽ siwo mlɔ o tso akɔta siwo woŋlɔ ɣaɣla la me.
-</details>
+<FaqItem q="Ame ka xɔla gaɖoɖoawo ƒe xexlẽ?">
 
-## Nuɖeɖewo
+ɣaɣla dzesi ŋɔŋlɔ 10 alo geɖe ƒe ɖoɖoŋudɔwɔha si woma dɔ la, ame aɖeke meɖea nu aɖeke ɖe ɣaɣla me le eɖokui si o. Ele be woƒe afã geɖe wɔ dɔ ɖekae hafi woaɖe xexlẽ ƒuƒoƒoawo ɖe go, eye gaɖeɖe ɖesiaɖe kplɔa nyateƒe ƒe ɖaseɖigbalɛ si amewo katã kpɔa kple eƒe vɔ.
 
-- [NU7 Kɔin ƒe Nɔlawo ƒe Akɔtaɖoɖo ƒe gblɔɖeɖe (Valar Group kple Project Tachyon)](https://forum.zcashcommunity.com/t/nu7-coinholder-vote/56912) - forum ƒe nuŋɔŋlɔ si ɖoa akɔtaɖoɖo la ƒe teƒe, snapshot ƒe kɔkɔƒe, kple ɣeyiɣi ƒe ɖoɖo
-- [Kɔin ƒe Nɔlawo ƒe Akɔtaɖoɖo ƒe Ɖoɖonu: nɔnɔmetata ƒe ɖoɖo](https://forum.zcashcommunity.com/t/the-coinholder-voting-chain/56925) - ɖoɖo ƒe nuŋɔŋlɔ si axa sia dze egɔme tsoe
-- [Valar Group ɣaɣla akɔtaɖoɖo ƒe nukuɖeɖewo](https://valargroup.gitbook.io/shielded-vote-docs) - nuɖeɖe si wowɔ ɣeyiɣi sia me na akɔtaɖoɖo ƒe ɖoɖonu
-- [Valar Group akɔtaɖoɖo ƒe code kple dɔdzikpɔwo (GitHub)](https://github.com/valargroup/vote-sdk) - open-source ƒe wɔwɔ kple eƒe dɔdzikpɔwo
+</FaqItem>
 
-## Axa siwo ka ɖe eŋu
+<FaqItem q="Nuɖoɖoa de asi na amewo?">
 
-- [Nya ƒe Xɔxɔ ɣaɣla Me](../zcash-tech/private-information-retrieval) - ɖase be mele xexlẽ me o ƒe mɔ si le double-vote ɣaɣla me ƒe nuxtɔxɔ megbe
-- [Ironwood](../zcash-tech/ironwood) - ɣaɣla gaƒuƒoƒo si ƒe ga ƒe ƒuƒoƒowo ɖoa akɔta ƒe kpekpeɖeŋu
-- [zk-SNARKs](../zcash-tech/zk-snarks) - ɖaseɖigbalɛ ƒe ɖoɖo si le ga ƒe ƒuƒoƒo kple ame siate ŋu akɔtaɖoɖo ƒe ɖasewo megbe
-- [ɣaɣla Gaƒuƒoƒowo](../using-zcash/shielded-pools) - nukae nye ɣaɣla ga ƒe ƒuƒoƒo eye nu ka ta wònɔa ɣla
-- [Zcash Ga ƒe Nadzɔdzɔ kple Dziɖuɖu ƒe Nɔnɔmetata](../zcash-community/zcash-governance) - ale si susu ƒe dzesi sia dea eme le Zcash ƒe ɖoɖo ƒe mɔ blibo me
-- [Shielded Labs](../zcash-organizations/shielded-labs) - coordinator multisig ƒe ame atɔwo dometɔ ɖeka
+Enye gaɖeƒe ƒe amewo ƒe susu ƒe nyatakaka, si ŋusẽa tu ɖe ga si le asime ŋu. Ena Zcash ƒe dziɖuɖu si nɔa edzi la nyatakaka, eye mewɔa tɔtrɔ aɖeke le eɖokui si o.
+
+</FaqItem>
+
+<FaqItem q="Mawɔe alo makpɔ nu le eme nyateƒetɔe?">
+
+Ɛ̃. Valar Group da gaɖoɖoɖe ƒe ɖoɖonu ƒe software, circuits, PIR system, kple xexlẽ ƒuƒoƒo ƒe dɔdzrala ɖe go, ale be ame sia ame ate ŋu akpɔ wo me, eye wòazã wo.
+
+</FaqItem>
+
+## Kpɔ wò sidzedze
+
+**Ne woɣaɣla gaɖoɖoɖe ɖesiaɖe, eye gaɖoɖola ɖesiaɖe le ɣaɣla me la, aleke ame sia ame ate ŋu anya be xexlẽ ƒuƒoƒo si woɖe ɖe go la nyateƒe, eye ame aɖeke meɖo gaɖoɖo eve o?**
+
+ɖaseɖigbalɛ etɔ̃ wɔa dɔa. Gaɖoɖoɖe ɖesiaɖe kplɔa zero-knowledge ɖaseɖigbalɛ si ɖea fia be ga si le snapshot me le eƒe akpa, eya ta womebua gaɖoɖo si mekpɔ ga ɖe megbe o. PIR ƒe mɔ dzi wotsɔ ɖaseɖigbalɛ si ɖea fia be didienu si le eƒe teƒe la, womemɔe o, eye womana ame aɖeke maɖo gaɖoɖo eve kple gaɖoɖo si meɖe didienua ɖe go o. Eye ne ɣaɣla dzesi ŋɔŋlɔawo ɖea xexlẽ ƒuƒoƒoawo ɖe go la, wo ɖesiaɖe ɖea nyateƒe ƒe ɖaseɖigbalɛ aɖe ɖe go, eya ta ɣaɣla dzesi ŋɔŋlɔ blibo siaa ate ŋu akpɔ be wotsɔ gaɖoɖoɖe siwo wotsɔ ɣaɣlaŋlɔŋlɔ wɔ la ɖe xexlẽ ƒuƒoƒoa gɔme le nyateƒe me.
+
+## Nu siwo míeɖe ɖe go
+
+- [NU7 Coinholder Vote announcement (Valar Group and Project Tachyon)](https://forum.zcashcommunity.com/t/nu7-coinholder-vote/56912) - forum ƒe nyatakaka si ɖo gaɖoɖeɖe ƒe ŋutinya, snapshot ƒe dzi teƒe, kple ɖoɖo ɖe anyi
+- [The Coinholder Voting Chain: technical design](https://forum.zcashcommunity.com/t/the-coinholder-voting-chain/56925) - mɔ̃ sia ƒe ŋutinya kɔkɔe si míesɔ axa sia ŋu
+- [Valar Group shielded voting documentation](https://valargroup.gitbook.io/shielded-vote-docs) - nyatakaka si wotsɔa ŋuɖoɖo na ɖoɖonu ƒe gaɖoɖoɖe, eye wòle ɣe sia ɣi
+- [Valar Group voting code and audits (GitHub)](https://github.com/valargroup/vote-sdk) - dɔwɔnua ƒe code si le go, kple eƒe dzro kpɔkpɔ
+
+## Axawo siwo kpe ɖe esia ŋu
+
+- [Private Information Retrieval](/zcash-tech/private-information-retrieval) - didienu mekpɔkpɔ ƒe ɖaseɖigbalɛ ƒe mɔ si tsi tre na gaɖoɖoɖe eve le ɣaɣla me
+- [Ironwood](/zcash-tech/ironwood) - gaɣaɣla gaƒuƒoƒo si ƒe ga si le asime wɔa gaɖoɖoɖe ƒe ŋusẽ ƒu
+- [zk-SNARKs](/zcash-tech/zk-snarks) - ɖaseɖigbalɛ ƒe ɖoɖo si wotsɔ na ga si le asime kple gaɖoɖoɖe ƒe ɖoɖe ƒe ɖaseɖigbalɛ
+- [Shielded Pools](/using-zcash/shielded-pools) - nu ka wòanye gaɣaɣla si le asime, eye nu ka ta wòanɔ ɣaɣla me
+- [Zcash Funding and Governance overview](/zcash-community/zcash-governance) - ale si gaɖoɖeƒe ƒe susu ƒe nyatakaka sia dea akpa le Zcash ƒe ɖoɖo ƒe dɔwɔwɔ bɔkɔɔ me
+- [Shielded Labs](/zcash-organizations/shielded-labs) - coordinator multisig ƒe ʋu atɔ̃awo dometɔ ɖeka

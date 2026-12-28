@@ -1,155 +1,107 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/FROST.md" target="_blank">
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
+
 # FROST
 
+FROST jẹ́ kí àwùjọ àwọn ènìyàn pín àkóso kọ́kọ́rọ́ kan. Olúkúlùkù ní apá kan, àwọn iye kan lára wọn (fún àpẹẹrẹ, 3 nínú 5 èyíkéyìí) sì gbọ́dọ̀ fọwọ́sowọ́pọ̀ láti fọwọ́sí. Abájáde rẹ̀ jẹ́ àmì-ìfọwọ́sí Kíríptógíràfì kan ṣoṣo (signature) tí ó wọ́pọ̀, nítorí náà, kò sí ẹni tó ń wo Nẹ́tíwọ́ọ̀kì (network) tí yóò mọ̀ pé ó ju ẹnì kan lọ tó kópa.
 
-## TL;DR
+## Ní ṣókí
 
-* FROST (Flexible Round-Optimised Schnorr Threshold Signatures) is a threshold signature and distributed key generation protocol: several signers each hold a share of a common private key, and a threshold number of them must cooperate to produce one signature.
-* Nitoripe abajade jẹ iwe-aṣẹ Schnorr kan, iṣowo ti a ṣe ni ọna yii dabi iṣowo deede lori nẹtiwọọki naa.
-* Ó máa ń gba ìjùmọ̀sọ̀rọ̀ díẹ̀, ó lè máa bára ṣe, ó sì lè dá ẹni tó bá hùwà àìdáa mọ̀ kó sì yọ ọ́ kúrò nínú ètò náà.
-* For Zcash, this means FROST enables multiple, geographically separated parties to control the spend authority of shielded ZEC — useful for custody, escrow, non-custodial services, and Zcash Shielded Assets (ZSA).
-* O ti ṣẹda nipasẹ Chelsea Komlo (Yunivesiti ti Waterloo, Zcash Foundation) ati Ian Goldberg (Yunivesiti ti waterloo).
+| | |
+|---|---|
+| **Orúkọ kíkún** | Flexible Round-Optimised Schnorr Threshold signatures |
+| **Ẹni tó ṣẹ̀dá rẹ̀** | Chelsea Komlo (University of Waterloo, Zcash Foundation) àti Ian Goldberg (University of Waterloo) |
+| **Ohun tí ó jẹ́** | Ètò àmì-ìfọwọ́sí ààlà àti ìran kọ́kọ́rọ́ pínpín (DKG) |
+| **Ìpele** | Ìfọwọ́sí ìpele 2, tàbí ìpele kan ṣoṣo pẹ̀lú ìpele ìmúrasílẹ̀ |
+| **Àbájáde** | Àmì-ìfọwọ́sí Schnorr kan, nítorí náà Ìṣípò Owó (transaction) dà bí èyí tó wọ́pọ̀ |
+| **Ìlànà ìtọ́kasí** | [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html), Okudu 2024 |
+| **Nínú Zcash** | Àkóso àpapọ̀ lórí àṣẹ lílo owó ti ZEC Tí a dáàbò bò (shielded), fún ìtọ́jú owó, ìmú owó sílẹ̀ lọ́wọ́ ẹni tó gbẹ́kẹ̀ lé e, iṣẹ́ tí kò gba àkóso owó àwọn oníbàárà àti Zcash Shielded Assets (ZSA) |
 
-## Àlàyé Ìjìnlẹ̀
+## Ìpìlẹ̀: Àmì-ìfọwọ́sí Schnorr
 
-### Kí ni àmì Schnorr?
+Àmì-ìfọwọ́sí oní-nọ́ńbà ti Schnorr jẹ́ àkójọpọ̀ àwọn algorithm mẹ́ta: `KeyGen`, `Sign` àti `Verify`. Àǹfààní pàtàkì wọn níbí ni pé tí ọ̀pọ̀ kọ́kọ́rọ́ bá fọwọ́sí ìfiránṣẹ́ kan náà, a lè so àwọn àmì-ìfọwọ́sí wọn pọ̀ di ọ̀kan. Èyí lè dín ìsanwó multisig àti àwọn Ìṣípò Owó oníẹni-púpọ̀ mìíràn kù gidigidi.
 
-Àmì ọ̀rọ̀ dígítálì Schnorr jẹ́ àpapọ̀ àwọn ìlànà: (KeyGen, Sign, Verify).
+## Ohun tí FROST ń fi kún un
 
-Schnorr signatures have several advantages. One key advantage is that when multiple keys are used to sign the same message, the resulting signatures can be combined into a single signature. This can significantly reduce the size of multisig payments and other multisig-related transactions.
+FROST jẹ́ ẹ̀dà ààlà ti ètò Schnorr. Nínú ètò ààlà, iye àwọn tó ń fọwọ́sí tí a ti pinnu tẹ́lẹ̀, tí olúkúlùkù wọn ní ìpín kan nínú kọ́kọ́rọ́ àṣírí àpapọ̀, gbọ́dọ̀ fọwọ́sowọ́pọ̀ láti fọwọ́sí. Fífọwọ́sowọ́pọ̀ ń ná ìpele ìbánisọ̀rọ̀ lórí Nẹ́tíwọ́ọ̀kì, èyí sì máa ń fa ìṣòro nígbà tí àwọn ìpín bá wà lórí ẹ̀rọ tí agbára rẹ̀ mọ́ tàbí tí Nẹ́tíwọ́ọ̀kì kò bá ṣeé gbẹ́kẹ̀ lé. FROST dín ìnáwó yìí kù:
 
-### Kí ni FROST?
+- **Ìpele díẹ̀.** Ó ń ṣiṣẹ́ gẹ́gẹ́ bí ìlànà ìpele 2, tàbí gẹ́gẹ́ bí ìpele ìfọwọ́sí kan ṣoṣo lẹ́yìn ìpele ìmúrasílẹ̀.
+- **Ìfọwọ́sí ní ìṣọ̀kan.** Àwọn iṣẹ́ ìfọwọ́sí tí kò ní ààlà lè máa lọ lẹ́ẹ̀kan náà láìléwu, ọpẹ́ sí ọ̀nà kan tó tún ń dáàbò bò wọ́n lọ́wọ́ ìkọlù èké.
+- **Bíbójútó ìwà àìtọ́.** Ètò náà lè dáwọ́ dúró tí ẹnì kan bá hùwà àìtọ́, a ó sì dá ẹni náà mọ̀, a ó sì yọ ọ́ kúrò nínú àwọn iṣẹ́ ọjọ́ iwájú.
+- **Ààbò tí a ti fi ẹ̀rí rẹ̀ múlẹ̀.** [Ìwé ìwádìí náà](https://eprint.iacr.org/2020/852.pdf#page=16) fi ààbò hàn lòdì sí àwọn ìkọlù ìfiránṣẹ́ tí a yàn, ní àbá pé ìṣòro ìṣirò logarithm ọ̀tọ̀ọ̀tọ̀ le, àti pé ọ̀tá ń ṣàkóso àwọn olùkópa tí iye wọn kéré ju ààlà lọ.
 
-** Awọn ami-aṣẹ Iwọn Schnorr ti o dara julọ ti o wa ni iyipo ** -
-*Awon ti o da nipa Chelsea Komlo (Yunivesiti ti Waterloo, Zcash Foundation) & Ian Goldberg (Yunivesiti ti waterloo).*
+Fídíò: [Kí ni Àmì-ìfọwọ́sí Ààlà? Chelsea Komlo ní Zcon3](https://youtu.be/cAfTTfblzoU?t=110).
 
-FROST is a threshold signature and distributed key generation protocol that requires minimal communication rounds and can be run in parallel. FROST protocol is a threshold version of the Schnorr signature scheme.
+## Bí ó ṣe ń ṣiṣẹ́
 
-Unlike signatures in a single-party setting, threshold signatures require cooperation among a threshold number of signers, each holding a share of a common private key.
+1. **Ìran kọ́kọ́rọ́.** Àwọn olùkópa *n* ń ṣiṣẹ́ ìlànà ìran kọ́kọ́rọ́ pínpín (DKG) láti ṣẹ̀dá kọ́kọ́rọ́ ìjẹ́rìísí àpapọ̀. Olúkúlùkù wọn máa ní ìpín kọ́kọ́rọ́ àṣírí tirẹ̀ àti ìpín kọ́kọ́rọ́ ìjẹ́rìísí gbogbogbòò.
+2. **Ìfọwọ́sí.** Èyíkéyìí *t* lára àwọn olùkópa *n* náà á ṣiṣẹ́ ìlànà ìfọwọ́sí ààlà, wọ́n á sì jọ ṣe àmì-ìfọwọ́sí Schnorr tó bófin mu.
 
-[Kí ni Àwọn Àmì Ìlàjú? Chelsea Komlo - Zcon3](https://youtu.be/cAfTTfblzoU?t=110)
+![FROST overview: key generation followed by threshold signing](/content-images/1634081807-frost-flexible-round-optimize-3697a713d9.webp)
 
-Consequently, generating signatures in a threshold setting incurs overhead due to network rounds among signers, making it costly when secret shares are stored on network-limited devices or when coordination occurs over unreliable networks.
+## Àpèjúwe
 
-Nẹtiwọọki overhead nigba ti wole isẹ ti wa ni din nipa lilo a titun imuposi ti o dabobo lodi si forgery kolu ati ki o jẹ wulo si miiran eto bi daradara.
+FROST dà bí àpótí ìpamọ́ tí kì í ṣí àyàfi tí iye tó tó àwọn oníkọ́kọ́rọ́ tí a fún ní àṣẹ bá yí kọ́kọ́rọ́ wọn pa pọ̀. Kì í ṣe pé gbogbo àwọn oníkọ́kọ́rọ́ ni a nílò; iye kan tí a ti pinnu tẹ́lẹ̀ nìkan ni, bíi 3 nínú 5 èyíkéyìí. Tí ó bá ti ṣí, ẹni tó ń wò ó láti òde kò lè mọ̀ àwọn oníkọ́kọ́rọ́ tó wà níbẹ̀, tàbí pé ó ju ẹnì kan lọ tó kópa. Bákan náà, àwùjọ kan lè fọwọ́sí Ìṣípò Owó Zcash papọ̀, nígbà tí Nẹ́tíwọ́ọ̀kì rí àmì-ìfọwọ́sí kan ṣoṣo tó dà bí èyí tó wọ́pọ̀.
 
-FROST ṣe ilọsiwaju awọn ilana ibuwọlu ti o ni opin nipa gbigba nọmba ailopin ti awọn iṣẹ ibuwọlẹ lati ṣee ṣe lailewu ni igbakanna (iṣọkan).
+## Ìwádìí jíjìn
 
-O le ṣee lo bi boya a 2-ipo ilana, ibi ti awọn onisowo firanṣẹ ki o si gba 2 ifiranṣẹ ni lapapọ, tabi bi ohun iṣapeye single-ipo wole ilana pẹlu kan preprocessing ipele.
+### Ìran kọ́kọ́rọ́ (DKG)
 
-FROST ṣe aṣeyọri awọn ilọsiwaju ṣiṣe rẹ ni apakan nipasẹ gbigba ilana lati fagile niwaju olukopa ti ko tọ, ẹniti o jẹ idanimọ ati yọ kuro ninu awọn iṣẹ iwaju.
+Ìpele yìí ló ń ṣẹ̀dá àwọn ìpín kọ́kọ́rọ́ àṣírí tó wà pẹ́ àti kọ́kọ́rọ́ ìjẹ́rìísí àpapọ̀, àwọn olùkópa *n* sì ni ó ń ṣe é.
 
-Awọn ẹri aabo ti o fihan pe FROST ni aabo lodi si awọn ikọlu ifiranṣẹ ti o yan, ti o gba pe iṣoro logarithm iyatọ jẹ lile, ati pe alatako n ṣakoso awọn olukopa diẹ sii ju opin lọ, ni a pese [nibi](https://eprint.iacr.org/2020/852.pdf#page=16).
+- FROST gbára lé DKG ti Pedersen (GJKR03), èyí tó ń lo pínpín àṣírí ti Shamir àti pínpín àṣírí tó ṣeé ṣàyẹ̀wò ti Feldman gẹ́gẹ́ bí àwọn ìlànà ìrànlọ́wọ́.
+- Olùkópa kọ̀ọ̀kan tún ń fi proof zero-knowledge kan ti àṣírí tirẹ̀ ránṣẹ́, èyí tí í ṣe àmì-ìfọwọ́sí Schnorr fúnra rẹ̀. Èyí ń dáàbò bò wọ́n lọ́wọ́ ìkọlù kọ́kọ́rọ́ èké nígbà tí *t* ≥ *n*/2.
+- Ní òpin rẹ̀, kọ́kọ́rọ́ ìjẹ́rìísí àpapọ̀ `vk` wà. Olùkópa kọ̀ọ̀kan Pᵢ ní ìpín àṣírí tó wà pẹ́ `(i, skᵢ)` àti ìpín kọ́kọ́rọ́ ìjẹ́rìísí `vkᵢ = skᵢ·G`. Àwọn yòókù ń lo `vkᵢ` láti ṣàyẹ̀wò àwọn ìpín àmì-ìfọwọ́sí Pᵢ, àwọn ẹni tó wà lóde àwùjọ náà sì ń lo `vk` láti ṣàyẹ̀wò àwọn àmì-ìfọwọ́sí àwùjọ náà.
 
-### How does FROST work?
+### Ìfọwọ́sí ààlà
 
-Àkọsílẹ̀ FROST ní àwọn apá pàtàkì méjì nínú:
+Ìpele yìí ń lo pínpín àṣírí àfikún àti yíyí àwọn ìpín padà láti ṣe nonce àmì-ìfọwọ́sí kọ̀ọ̀kan láìsí ìbánisọ̀rọ̀ àfikún. Ó tún ń lo àwọn ọ̀nà ìdè láti dí àwọn ìkọlù ìfọwọ́sí èké tí a ti mọ̀ tẹ́lẹ̀ lọ́wọ́ láìdín agbára láti ṣe ọ̀pọ̀lọpọ̀ iṣẹ́ ní àkókò kan kù.
 
-First, n participants run a distributed key generation (DKG) protocol to generate a common verification key. At the end, each participant obtains a private secret key share and a public verification key share.
+**Ìmúrasílẹ̀ (ẹ̀ẹ̀kan ṣoṣo, a tún lò ó fún ọ̀pọ̀lọpọ̀ àmì-ìfọwọ́sí).** Olùkópa kọ̀ọ̀kan ń pèsè iye méjì tí a ti pinnu tẹ́lẹ̀ ti àwọn ojúami elliptic curve (EC) fún lílò lẹ́yìn náà.
 
-Lẹ́yìn náà, ẹnikẹ́ni t-out-of-n tó bá kópa lè lo ìlànà ìforúkọsílẹ̀ láti fi ṣe ìfọ̀rọ̀wánilẹ́nuwò tí yóò jẹ́ kí wọ́n lè ṣe ìfọwọ́sí Schnorr tó tọ́.
+![FROST preprocessing stage: each participant prepares pairs of elliptic curve points](/content-images/preprocess-5cbb14f892.webp)
 
-<a href="">
-    <img src="/content-images/1634081807-frost-flexible-round-optimize-3697a713d9.webp" alt="" width="400" height="300"/>
-</a>
+**Ìpele ìfọwọ́sí 1.** Olùkópa kọ̀ọ̀kan Pᵢ ń ṣe nonce aládàáni méjì `(dᵢ, eᵢ)` àti àwọn ojúami EC tó bá wọn mu `(Dᵢ, Eᵢ)`, lẹ́yìn náà ó ń fi àwọn ojúami náà ránṣẹ́ sí gbogbo ènìyàn, ó sì ń tọ́jú àwọn méjì tó gbà.
 
-## Àwòrán / Àfiwé
+**Ìpele ìfọwọ́sí 2.** Èyí ni iṣẹ́ tí àwọn olùkópa *t* nínú *n* ń fọwọ́sowọ́pọ̀ láti ṣe àmì-ìfọwọ́sí. Ọ̀nà pàtàkì rẹ̀ ni pínpín àṣírí àfikún *t*-out-of-*t*, èyí tó ń dí ìfọwọ́sí èké lọ́wọ́ nítorí pé àwọn olùkọlù kò lè so àwọn ìpín àmì-ìfọwọ́sí pọ̀ láàárín àwọn iṣẹ́ ìfọwọ́sí tó yàtọ̀, tàbí tún ètò àwọn tó ń fọwọ́sí tàbí àwọn ojúami tí a tẹ̀ jáde ṣe.
 
-Think of FROST like a safe-deposit box that opens only when several authorised keyholders turn their keys together — but not every keyholder is required; just a set number (for example, any 3 of 5). Once the box is open, an outside observer cannot tell which keyholders showed up, or even that more than one was involved. In the same way, a group can jointly authorise a Zcash transaction while the network sees only one ordinary-looking signature.
+![FROST signing: participants combine signature shares into one Schnorr signature](/content-images/sign-402794d36a.webp)
 
-## Wọ inú Òkun Jìn
+Tí a ti ṣírò ìpèníjà náà `c`, olùkópa kọ̀ọ̀kan yóò ṣírò ìdáhùn `zᵢ` láti inú àwọn nonce ìlò ẹ̀ẹ̀kan rẹ̀ àti ìpín rẹ̀ tó wà pẹ́ (ìpín ìpele *t*−1 Shamir ti kọ́kọ́rọ́ àwùjọ), yóò sì tẹ `zᵢ` jáde.
 
-**Igbesile bọtini ti a pin kaakiri (DKG) **
+Ka [ìwé ìwádìí kíkún](https://eprint.iacr.org/2020/852.pdf).
 
-Ìlépa ìgbésẹ̀ yìí ni láti dá àwọn kókó ìpamọ́ tí ó wà fún ìgbà pípẹ́ àti kókó ìdánilójú tí a jọ ṣe.
+## FROST nínú àyíká gbogbogbòò
 
-FROST builds its own key generation phase on Pedersen's DKG (GJKR03), which uses both Shamir's secret sharing and Feldman's verifiable secret sharing schemes as subroutines. In addition, each participant must demonstrate knowledge of their own secret by sending a zero-knowledge proof to the other participants, which is itself a Schnorr signature. This additional step protects against rogue-key attacks when t ≥ n/2.
+- **[Coinbase](https://github.com/coinbase/kryptology/tree/master/pkg/dkg/frost)** ṣe ẹ̀dà tirẹ̀ fún àwọn ètò ìfọwọ́sí ààlà rẹ̀. Ó yọ ipa olùṣàkójọ àmì-ìfọwọ́sí kúrò, nítorí náà olùkópa kọ̀ọ̀kan ń ṣàyẹ̀wò iṣẹ́ àwọn yòókù, ó sì fi ìpele ìfọwọ́sí kẹta rọ́pò ìpele ìmúrasílẹ̀ ìlò-ẹ̀ẹ̀kan.
+- **[ROAST](https://eprint.iacr.org/2022/550.pdf) (Blockstream)** jẹ́ àpò ìdìpọ̀ fún àwọn ètò ààlà bíi FROST, tí a dábàá fún ẹ̀wọ̀n ẹ̀gbẹ́ [Liquid](https://blog.blockstream.com/roast-robust-asynchronous-schnorr-threshold-signatures/). Ó ń ṣe ìdánilójú pé ẹgbẹ́ àwọn olùfọwọ́sí olóòótọ́ lè rí àmì-ìfọwọ́sí tó bófin mu nígbà gbogbo, kódà bí àwọn olùfọwọ́sí tó ń dá ìṣòro sílẹ̀ bá wà, tí ìdádúró Nẹ́tíwọ́ọ̀kì sì ga gan-an.
+- **IETF.** A tẹ ẹ̀dà ìpele méjì jáde gẹ́gẹ́ bí [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) ní Okudu 2024, lẹ́yìn àyẹ̀wò láti ọwọ́ IRTF Crypto Forum Research Group. Èyí sọ ọ́ di ètò tí a ti ṣe ìlànà rẹ̀ déédéé, èyí tí sọ́fítíwè, ẹ̀rọ alágbèéká àti iṣẹ́ lè ṣe àgbékalẹ̀.
 
-At the end of the DKG protocol, a joint verification key vk is generated. Each participant Pᵢ holds a value (i, skᵢ ) that is their long-lived secret share and a verification key share vkᵢ = skᵢ *G. Participant Pᵢ's verification key share vkᵢ is used by other participants to verify the correctness of Pᵢ's signature shares during the signing phase, while the verification key vk is used by external parties to verify signatures issued by the group.
+## Ohun tí ó túmọ̀ sí fún Zcash
 
-**Ìmúṣẹ Ìlàlóye**
+FROST ń jẹ́ kí ọ̀pọ̀lọpọ̀ ẹni ní àwọn ibi ọ̀tọ̀ọ̀tọ̀ máa darí àṣẹ lílo owó ti ZEC Tí a dáàbò bò papọ̀. Kò sí ẹnì kan ṣoṣo tó ní gbogbo kọ́kọ́rọ́ náà, Ìṣípò Owó náà sì dà bí Ìṣípò Owó mìíràn èyíkéyìí tí a dáàbò bò. Èyí ń pa agbára ìdènà títọpa Ìsanwó mọ́, ó sì ń dín dátà blockchain tí a lè ṣe àyẹ̀wò kù.
 
-Ipele yii kọ lori awọn ilana ti a mọ ti o lo pinpin aṣiri afikun ati iyipada pinpin lati ṣe agbekalẹ nonce fun ibuwọlu kọọkan. O tun nlo awọn imọ-ẹrọ asopọ lati yago fun awọn ikọlu ẹtan ti o mọ laisi ihamọ concurrency.
+Ó ń ṣe àtìlẹ́yìn fún àwọn olùpèsè iṣẹ́ ìmú owó sílẹ̀ lọ́wọ́ ẹni tó gbẹ́kẹ̀ lé e, àwọn Àpótí Owó DAO àti ẹgbẹ́, àwọn olùtọ́jú àti àwọn iṣẹ́ mìíràn tí kò gba àkóso owó àwọn oníbàárà. Ó tún bá mu fún ṣíṣàkóso àṣẹ lílo owó àti àṣẹ ìtújáde tó ní í ṣe pẹ̀lú Zcash Shielded Assets (ZSA).
 
-Ni ipele iṣaaju, olukopa kọọkan ṣetan nọmba ti o wa titi ti awọn orisii ti Elliptic Curve (EC) fun lilo nigbamii.
+Fún ìgbà tó yẹ kí o lò ó, àwọn àdéhùn tó wà láàárín àǹfààní àti àléébù rẹ̀ àti àwọn irinṣẹ́ tó ń ṣe àtìlẹ́yìn fún un, ka [FROST & Ìtọ́jú Owó Ààlà](/zcash-tech/frost-threshold-custody). Fún àwọn ìtọ́sọ́nà tó ń fi bí a ṣe ń lò ó hàn ní ṣíṣe, wo àwọn ìtọ́sọ́nà [Zkool multisig](/guides/zkool-multisig) àti [YWallet FROST ìfihàn](/guides/ywallet-frost-demo).
 
-<a href="">
-    <img src="/content-images/preprocess-5cbb14f892.webp" alt="" width="400" height="300"/>
-</a>
+## Àṣìṣe tí a sábà máa ń ṣe
 
-Signing Round 1: Each participant Pᵢ begins by generating a single private nonce pair (dᵢ, eᵢ) and corresponding pair of EC points (Dᵢ, Eᵢ), then broadcasts this pair of points to all other participants. Each participant stores these pairs of EC points for later use. Signing rounds 2 and 3 are the actual operations in which t-out-of-n participants cooperate to create a valid Schnorr signature.
+- **Dída FROST dà pọ̀ mọ́ multisig on-chain ìbílẹ̀**. Multisig ìbílẹ̀ lè ṣí àwọn olùfọwọ́sí púpọ̀ tàbí àmì-ìfọwọ́sí púpọ̀ hàn lórí chain. FROST ń ṣe àmì-ìfọwọ́sí Schnorr kan ṣoṣo tí a so pọ̀, nítorí náà a kò lè fi Ìṣípò Owó náà yàtọ̀ sí Ìṣípò Owó tí àmì-ìfọwọ́sí kan ṣoṣo ní.
+- **Rírò pé iye tó kéré ju ààlà lọ lè fọwọ́sí**. Iye àwọn olùkópa tó bá ààlà mu nìkan (t-out-of-n) ni ó lè fọwọ́sowọ́pọ̀ láti ṣe àmì-ìfọwọ́sí tó bófin mu; ẹgbẹ́ èyíkéyìí tó kéré sí i kò lè ṣe é.
+- **Rírò pé FROST ń fi gbogbo ohun tó wà lẹ́yìn ìtàkùn pamọ́**. FROST ń dáàbò bo àmì-ìfọwọ́sí on-chain, ṣùgbọ́n ìṣọ̀kan láàárín àwọn olùfọwọ́sí ṣì ń ṣẹlẹ̀ lẹ́yìn ìtàkùn, ó sì nílò àwọn ìṣàkóso Àṣírí àti ààbò tirẹ̀.
 
-Ìforúkọsílẹ̀ Ìyí 2: Àwọn olùkópa ṣiṣẹ́ pọ̀ láti dá ìforúkọsórí Schnorr tó bágbà mu.
+## Àwọn ojú ìwé tó jọ mọ́ ọn
 
-This step prevents forgery attacks because attackers cannot combine signature shares across distinct signing operations or permute the set of signers or published points for each signer.
+- [FROST & Ìtọ́jú Owó Ààlà](/zcash-tech/frost-threshold-custody): ìgbà tó yẹ kí o lò ó àti àwọn irinṣẹ́ tó ń ṣe àtìlẹ́yìn fún un.
+- [Halo](/zcash-tech/halo): ètò proof tí kò nílò ẹni tí a gbẹ́kẹ̀ lé, tí ó sì tún ara rẹ̀ ṣe, tí a lò nínú Púùlù Zcash's Orchard.
+- [Àwọn Kọ́kọ́rọ́ Wiwo](/zcash-tech/viewing-keys): ìṣàfihàn Àṣàyàn fún àwọn Ìṣípò Owó Tí a dáàbò bò.
+- [Zcash Àwọn Ohun-ìní Tí a dáàbò bò](/zcash-tech/zcash-shielded-assets): ibi tí FROST ti ń ṣèrànwọ́ láti ṣàkóso àṣẹ lílo owó àti àṣẹ ìtújáde.
+- [Zcash Ìmúṣiṣẹ́ Àpò Owó](/zcash-tech/zcash-wallet-syncing): apá pàtàkì mìíràn nínú ètò ìpìlẹ̀ Àṣírí Zcash.
 
-<a href="">
-    <img src="/content-images/sign-402794d36a.webp" alt="" width="400" height="300"/>
-</a>
+## Kíkẹ́kọ̀ọ́ síwájú
 
-Having computed the challenge c, each participant can compute the response zᵢ using the single-use nonces and the long-term secret shares, which are t-out-of-n (degree t-1) Shamir secret shares of the group's long-lived key. At the end of signing round 2, each participant broadcasts zᵢ to other participants.
-
-[Ka ìwé ìròyìn náà látòkèdélẹ̀](https://eprint.iacr.org/2020/852.pdf)
-
-### Lílo FROST nínú ètò àyíká tó gbòòrò
-
-**FROST nínú [Coinbase](https://github.com/coinbase/kryptology/tree/master/pkg/dkg/frost)**
-
-Lati mu ilọsiwaju ti awọn eto ibuwọlu ti Coinbase pọ si, wọn ṣe agbekalẹ ẹya kan ti FROST. Imuse Coinbase yii ṣe awọn ayipada kekere lati inu apẹrẹ FROST atilẹba.
-
-wọ́n yàn láti má ṣe lo iṣẹ́ àpapọ̀ ìforúkọsílẹ̀. dípò bẹ́ẹ̀, olùkópa kọ̀ọ̀kan jẹ́ olùkópọ̀ ìfọwọ́sí. àtúnṣe yìí jẹ́ ààbò púpọ̀: gbogbo àwọn tó ń kópa nínú ìlànà náà ṣàyẹ̀wò àwọn ìṣirò àwọn ẹlòmíràn, nípa bẹ́ẹ̀ ó ń mú ààbò tí ó ga jùlọ dé àti dín ewu kù. a tún yọ ìgbésẹ̀ ìdásílẹ̀ ìgbàkan náà kúrò láti mú kí ìmúṣẹ náà yára kánkán, pẹ̀lú ìyípadà ìsọ̀rí ìdìbò kẹta tí a lò dípò.
-
----
-
-**[Ìdáná](https://eprint.iacr.org/2022/550.pdf) nipasẹ Blockstream**
-
-A ṣe iṣeduro ilọsiwaju kan pato fun ohun elo lori FROST fun lilo lori [Blockstream Liquid Sidechain](https://blog.blockstream.com/roast-robust-asynchronous-schnorr-threshold-signatures/) fún Bitcoin.
-
-“ROAST is a simple wrapper around threshold signature schemes like FROST. It guarantees that a quorum of honest signers, e.g., the Liquid functionaries, can always obtain a valid signature even in the presence of disruptive signers when network connections have arbitrarily high latency.”
-
----
-
-**FROST nínú IETF**
-
-The Internet Engineering Task Force, founded in 1986, is the premier standards development organisation for the Internet. The IETF develops voluntary standards that are often adopted by Internet users, network operators, and equipment vendors, helping shape the Internet's trajectory.
-
-Àdàkọ FROST 11 (àdàkọ tó ní ìpele méjì) ni a [fi ránṣẹ́ sí IRTF](https://datatracker.ietf.org/doc/draft-irtf-cfrg-frost/11/)Eyi jẹ igbesẹ pataki si igbelewọn pipe ti FROST bi eto eto ibuwọlu tuntun fun lilo kọja intanẹẹti, ninu awọn ẹrọ ohun elo, ati fun awọn iṣẹ miiran ni awọn ọdun to nbo.
-
-
-## Àwọn Ohun Tó Yẹ Ká Ṣe
-
-Absolutely yes. The introduction of FROST to Zcash will allow multiple parties, separated geographically, to control the spend authority of shielded ZEC. Transactions broadcast using this signature scheme will be indistinguishable from other transactions on the network, maintaining strong resistance to payment tracking and limiting the amount of blockchain data available for analysis.
-
-Ni iṣe, eyi jẹ ki ọpọlọpọ awọn ohun elo tuntun lati kọ lori nẹtiwọọki, ti o wa lati awọn olupese idogo si awọn iṣẹ miiran ti kii ṣe idaduro.
-
-FROST will also become an essential component in the secure issuance and management of Zcash Shielded Assets (ZSA), enabling safer management of spend authority within development orgs & ZEC custodians such as exchanges, while also providing this capability to Zcash users.
-
-## Àwọn Àṣìṣe Tó Máa Ń Ṣẹlẹ̀
-
-**Confusing FROST with traditional on-chain multisig**. Traditional multisig can reveal multiple signers or multiple signatures on-chain. FROST produces a single aggregated Schnorr signature, so a transaction is indistinguishable from a single-signature transaction.
-
-Nìkan nọmba ti o kere ju (t-out-of-n) ti awọn olukopa ti n ṣiṣẹ papọ le ṣe agbewọle to wulo; eyikeyi ẹgbẹ kekere ko le.
-
-** Ifá pé FROST fi ohun gbogbo pamọ ní ìta-ìpínlẹ̀**. FROST dáàbò bo ìforúkọsílẹ̀ on-chain, sùgbọ́n àjùmọ̀sọ̀kan láàrin àwọn tó fọwọ́ sí ìwé náà ṣì ń ṣẹlẹ̀ ní òde-ìpamọ́ tí ó sì nílò ìkápá ìpamọ̀ àti ààbò tirẹ̀.
-
-
-## Àwọn ojúewé tó tan mọ́ ọn
-
-- [Halo](/zcash-tech/halo)  ètò ìdánilójú tí kò ní ìfọkàntánni, tí ó jẹ́ àtúnyẹ̀wò tí a lò nínú ikọ̀ Orchard ti Zcash.
-- [Àwọn Kọ́kọ́rọ́ Ìwòye](/zcash-tech/viewing-keys)  ìfilọ́lẹ̀ ààyò fún àwọn àdéhùn tí a fi ààbò bo.
-- [Awọn ohun-ini ti o ni aabo Zcash](/zcash-tech/zcash-shielded-assets)  níbi tí FROST ti ń ṣèrànwọ́ láti ṣakoso àṣẹ ìnáwó/ìfilọlẹ.
-- [Ìmúṣiṣẹ́pọ̀ àpò Zcash](/zcash-tech/zcash-wallet-syncing)  apá pàtàkì mìíràn nínú ètò ìpamọ́ Zcash.
-
-
-## Mímọ̀ Sí I
-
-[Àpilẹ̀kọ Coinbase - Àwọn Ìbúwọ́lù Ààlà](https://www.coinbase.com/blog/threshold-digital-signatures)
-
-[Shamir Ìjìnlẹ̀ pínpín - Explainer & Àpẹẹrẹ](https://www.geeksforgeeks.org/shamirs-secret-sharing-algorithm-cryptography/)
-
-[Àwòkẹ́kọ̀ọ́ Kúrú Nípa Àwọn Àmì Ọwọ́ Tí Wọ́n Fi Orí Íńtánẹ́ẹ̀tì Ṣe](https://youtu.be/r9hJiDrtukI?t=19)
-
-___
-___
+- [Coinbase: Àmì-ìfọwọ́sí Ààlà](https://www.coinbase.com/blog/threshold-digital-signatures)
+- [Shamir Pínpín Àṣírí: àlàyé àti àpẹẹrẹ](https://www.geeksforgeeks.org/shamirs-secret-sharing-algorithm-cryptography/)
+- [Fídíò kúkúrú nípa àmì-ìfọwọ́sí oní-nọ́ńbà ti Schnorr](https://youtu.be/r9hJiDrtukI?t=19)

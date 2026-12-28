@@ -1,4 +1,4 @@
-[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/guides/Free2z_Live.md)
+[![Редактировать страницу](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/guides/Free2z_Live.md)
 
 # Free2Z: Настройка аккаунта + руководство по прямым трансляциям
 
@@ -18,11 +18,11 @@ Free2Z — это платформа, где авторы и сторонник�
 
 В браузере появится форма входа/регистрации. Выберите имя пользователя и надежный пароль — это будут ваши данные для входа. Решите captcha и нажмите кнопку 'Enter', чтобы создать аккаунт.
 
-![Username and password entry form](/content-images/image-2023-11-19-133141052-0387984be1.webp)
+![Форма ввода имени пользователя и пароля](/content-images/image-2023-11-19-133141052-0387984be1.webp)
 
 Кроме того, вы можете создать аккаунт Free2Z, подключив свой аккаунт Twitter. Для этого нажмите на логотип Twitter рядом с 'Login With', после чего вам будет предложено подключить ваш аккаунт Twitter.
 
-![Twitter login option](/content-images/image-2023-11-19-133210103-f65246bbee.webp)
+![Вход через Twitter](/content-images/image-2023-11-19-133210103-f65246bbee.webp)
 
 Нажмите **Authorize app**, чтобы подключить свой аккаунт Twitter к Free2Z.
 
@@ -30,27 +30,27 @@ Free2Z — это платформа, где авторы и сторонник�
 
 После создания аккаунта вы будете перенаправлены на страницу своего профиля Free2Z. Если вы создали аккаунт, подключив Twitter, большинство полей будет заполнено автоматически. Если вы создали аккаунт, введя имя пользователя и пароль, вам следует указать здесь свою информацию. Вместо настоящего имени можно использовать псевдоним.
 
-![Default empty profile header](/content-images/default-header-a11eb8328f.webp)
+![Пустая шапка профиля по умолчанию](/content-images/default-header-a11eb8328f.webp)
 
 Сейчас это выглядит довольно скучно, так что давайте сделаем профиль интереснее, установив аватар и баннер. Интерфейс Free2Z делает этот шаг очень простым благодаря кнопке загрузки (стрелка вверх справа).
 
-![Avatar and banner upload buttons](/content-images/avatar-and-banner-bd20d0bbfb.webp)
+![Кнопки загрузки аватара и баннера](/content-images/avatar-and-banner-bd20d0bbfb.webp)
 
 Результат можно увидеть в верхней части страницы.
 
-![Profile page after customization](/content-images/resultatpage-f4ddacb8b8.webp)
+![Страница профиля после настройки](/content-images/resultatpage-f4ddacb8b8.webp)
 
 А, так гораздо лучше! Если у вас есть художественные навыки, вы можете сделать страницу своего профиля Free2Z просто потрясающей! Напишите хорошее описание для своей страницы. Вы можете рассказать о себе или описать тип контента, который другие могут от вас ожидать. (Совет: используйте синтаксис markdown, чтобы персонализировать описание!)
 
-![Editing the description field](/content-images/edit-description-b52afabec1.webp)
+![Редактирование описания](/content-images/edit-description-b52afabec1.webp)
 
 Не забудьте указать свой защищенный адрес Zcash, чтобы сторонники могли отправлять пожертвования напрямую вам!
 
-![Zcash shielded address field](/content-images/p2p-address-b89f035bd9.webp)
+![Поле защищённого адреса Zcash](/content-images/p2p-address-b89f035bd9.webp)
 
 Последний шаг в настройке страницы — установить 'Member Price'. Это цена в 2Zs (Tuzies), которую другие пользователи будут платить за подписку на вашу страницу! (Подробнее о 2Zs позже).
 
-![Member price setting](/content-images/member-price-2dafd7e399.webp)
+![Настройка стоимости подписки](/content-images/member-price-2dafd7e399.webp)
 
 Наконец, нажмите кнопку 'Update Profile', чтобы завершить настройку профиля!
 
@@ -69,31 +69,31 @@ Free2Z позволяет пользователям подписываться 
 
 Вы можете купить больше 2Zs за Zcash, нажав на свой баланс 2Zs. Минимальная сумма покупки составляет 0.05 ZEC, а текущий курс конвертации — 0.05 ZEC = 10 2Zs.
 
-![Buying 2Zs interface](/content-images/buy-tuzies-e82c626047.webp)
+![Интерфейс покупки 2Zs](/content-images/buy-tuzies-e82c626047.webp)
 
 ## Пожертвования и подписка
 
 Когда вы находите автора, который вам нравится, вы можете выразить свою поддержку, отправив пожертвование и оформив подписку. Все пожертвования направляются напрямую в кошелек автора. В качестве примера давайте подпишемся на [собственную страницу Free2Z](https://free2z.cash/free2z).
 
-![Free2Z official page](/content-images/free2z-page-94c5fd5f4f.webp)
+![Официальная страница Free2Z](/content-images/free2z-page-94c5fd5f4f.webp)
 
 Чтобы подписаться на страницу, вам нужно всего лишь нажать на значок подписки в заголовке страницы.
 
-![Subscribe button on creator page](/content-images/subscribe-to-creator-76c306d924.webp)
+![Кнопка подписки на странице автора](/content-images/subscribe-to-creator-76c306d924.webp)
 
 Вы увидите минимальную сумму для подписки. Проверьте, достаточно ли у вас tuzis, и нажмите subscribe.
 
-![Confirm subscription popup](/content-images/confirm-subscribe-7381923e36.webp)
+![Окно подтверждения подписки](/content-images/confirm-subscribe-7381923e36.webp)
 
 ### Пожертвование с помощью 2Zs или Zcash
 
 Вы можете сделать пожертвование прямо на странице автора, нажав на значок Fund creator.
 
-![Fund creator button](/content-images/fund-creator-ac59aee7bf.webp)
+![Кнопка поддержки автора](/content-images/fund-creator-ac59aee7bf.webp)
 
 Или внутри поста найдите плавающую кнопку с плюсом. Отсюда вы можете сделать пожертвование автору или продвинуть пост на Free2Z.
 
-![Floating action buttons inside a post](/content-images/post-floating-buttons-a1e2ef1102.webp)
+![Плавающие кнопки действий внутри публикации](/content-images/post-floating-buttons-a1e2ef1102.webp)
 
 ## Прямые трансляции
 
@@ -122,19 +122,19 @@ Free2Z Live — это мощный инструмент, позволяющий
 
 Если автор выполняет **оба** условия выше, на странице его профиля будет доступен значок **Go Live**.
 
-![Go Live button](/content-images/go-live-4c8ac67505.webp)
+![Кнопка начала прямой трансляции](/content-images/go-live-4c8ac67505.webp)
 
 Чтобы начать прямую трансляцию, просто нажмите кнопку **Go Live**, и приложение Free2Z запросит разрешение на использование микрофона и веб-камеры (если она у вас есть). После предоставления необходимых разрешений Free2Z попросит вас ввести псевдоним, который вы хотите использовать во время прямой трансляции. После выбора псевдонима нажмите **Join**, чтобы начать трансляцию.
 
-![Select nickname for live stream](/content-images/select-nickname-414444b992.webp)
+![Выбор псевдонима для прямой трансляции](/content-images/select-nickname-414444b992.webp)
 
 И готово! Когда вы начинаете прямую трансляцию, в вашем профиле появляется значок, указывающий, что вы в эфире, и ваши подписчики могут присоединиться к трансляции.
 
-![Joining a livestream](/content-images/join-livestream-679334ba53.webp)
+![Присоединение к прямой трансляции](/content-images/join-livestream-679334ba53.webp)
 
 Когда люди присоединяются к прямой трансляции, они могут общаться в чате, просить вывести их на сцену, взаимодействовать через голосование в опросах и многое другое.
 
-![Example of a Free2Z Live session](/content-images/free2z-live-example-eecb2ae553.webp)
+![Пример прямой трансляции Free2Z](/content-images/free2z-live-example-eecb2ae553.webp)
 
 _(Пример сессии Free2Z Live)_
 
@@ -146,13 +146,13 @@ Free2Z Live — универсальный и мощный инструмент.
 
 В нижнем левом углу экрана мы видим несколько кнопок.
 
-![Bottom left controls](/content-images/free2z-live-left-60b450b01c.webp)
+![Элементы управления внизу слева](/content-images/free2z-live-left-60b450b01c.webp)
 
 Одна из полезных функций здесь — возможность делиться своим экраном, чтобы другие пользователи могли видеть, что вы делаете.
 
 Внизу можно найти параметры прямой трансляции.
 
-![Bottom toolbar](/content-images/free2z-live-bottom-ae64a6960c.webp)
+![Нижняя панель инструментов](/content-images/free2z-live-bottom-ae64a6960c.webp)
 
 Некоторые из ключевых опций здесь:  
 - Выключить / включить микрофон  
@@ -163,7 +163,7 @@ Free2Z Live — универсальный и мощный инструмент.
 
 Чтобы завершить прямую трансляцию, нажмите кнопку 'Leave', а затем 'End meeting for all', чтобы остановить встречу для всех участников.
 
-![Bottom right interaction panel](/content-images/free2z-live-right-c83cb6d209.webp)
+![Панель взаимодействия внизу справа](/content-images/free2z-live-right-c83cb6d209.webp)
 
 Кнопки в правом нижнем углу содержат функции, связанные с взаимодействием во время прямой трансляции, такие как:  
 - **Chat**: позволяет участникам общаться друг с другом и с ведущим во время прямой трансляции.  
@@ -171,7 +171,7 @@ Free2Z Live — универсальный и мощный инструмент.
 - **List of participants**: показывает список участников прямой трансляции.  
 - **Plugins**: позволяет ведущему добавлять плагины и расширения для улучшения опыта прямой трансляции.
 
-![Plugins panel](/content-images/free2z-live-plugins-e9a30ee355.webp)
+![Панель плагинов](/content-images/free2z-live-plugins-e9a30ee355.webp)
 
 Цель этого wiki-doc — не объяснить все плагины, но я действительно рекомендую вам попробовать каждый из них, так как все они предлагают отличные возможности для взаимодействия между авторами и зрителями. Чтобы запустить плагин, просто нажмите кнопку 'rocket' справа.
 

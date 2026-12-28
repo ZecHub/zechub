@@ -1,265 +1,296 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Post_Quantum_Security.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Ṣàtúnṣe Ojúewé"/>
 </a>
 
-# Ààbò Lẹ́yìn-Ìwọ̀n-Owó ní Zcash
+# Ààbò Lẹ́yìn Quantum ní Zcash
 
-## TL;DR
+## Ní ṣókí
 
-- Àwọn kọ̀ǹpútà Quantum jẹ́ ewu ọjọ́ iwájú nítorí wọ́n lè fọ́ àwọn ìkọ̀kọ̀ gbogbogbò tí àwọn blockchains ń lò lónìí.
-- "Post-quantum" túmọ̀ sí ìkọ̀kọ̀ tí ó ń ṣiṣẹ́ lórí àwọn kọ̀ǹpútà lásán ṣùgbọ́n tí a ṣe láti dènà àwọn ìkọlù láti ọ̀dọ̀ àwọn kọ̀ǹpútà quantum ọjọ́ iwájú.
-- Zcash kò tíì dé ìpele-pípé lónìí.
-- Zcash ti a daabobo dinku iye data iṣowo gbogbogbo ti awọn olujako iwaju le kẹkọọ, ṣugbọn lilo aabo ko jẹ kanna bi resistance kuatomu kikun.
-- Zcash ń múra sílẹ̀ nípasẹ̀ ìwádìí, àwọn ZIP, àti àwọn àbá ìgbéga bíi ZIP 2005 àti Project Tachyon.
-- Ìrìnàjò lẹ́yìn-ìwọ̀n-ọrọ̀ gbọ́dọ̀ dáàbò bo owó, ìpamọ́, àpò owó, pàṣípààrọ̀ owó, àti àwọn òfin ìfohùnṣọ̀kan ní àkókò kan náà.
+- Àwọn kọ̀ǹpútà quantum jẹ́ ewu ọjọ́ iwájú nítorí wọ́n lè fọ́ díẹ̀ lára ìmọ̀-ẹ̀rọ ìkọ̀kọ́ bọ́tìnì gbogbogbòò tí àwọn blockchain ń lò lónìí.
+- “Post-quantum” túmọ̀ sí ìmọ̀-ẹ̀rọ ìkọ̀kọ́ tó ń ṣiṣẹ́ lórí àwọn kọ̀ǹpútà déédéé, ṣùgbọ́n tí a ṣe láti dènà àwọn ìkọlù láti ọ̀dọ̀ àwọn kọ̀ǹpútà quantum ọjọ́ iwájú.
+- Zcash kò tíì jẹ́ post-quantum pátápátá lónìí.
+- Zcash Tí a dáàbò bò dín iye dátà Ìṣípò Owó gbangba tí àwọn olùkọlù ọjọ́ iwájú lè ṣàyẹ̀wò kù, ṣùgbọ́n lílo ohun tí a dáàbò bò kì í ṣe ohun kan náà pẹ̀lú ìdènà ìkọlù quantum pátápátá.
+- Zcash ń múra sílẹ̀ nípasẹ̀ ìwádìí, ZIPs, àti àwọn àbá ìmúdójúìwọ̀n bíi ZIP 2005, Project Tachyon, àbá ìfọwọ́sí **Bonsai** tó sún mọ́lé fún Púùlù Gbangba, àti iṣẹ́ àkànṣe **Epoch** ìgbà pípẹ́ fún ìmọ̀-ẹ̀rọ ìkọ̀kọ́ post-quantum tó dáàbò bò.
+- Ìyípadà post-quantum tó ní ààbò gbọ́dọ̀ dáàbò bo owó, Àṣírí, Àwọn Àpò Owó, àwọn Pẹpẹ Pàṣípààrọ̀, àti àwọn òfin Ìfohùnṣọ̀kan lẹ́ẹ̀kan náà.
 
-Fun ohun ti Ironwood yipada ati ipo ọjọ ti nkan kọọkan, wo [Ṣé Zcash Post-Quantum ni?](/zcash-tech/is-zcash-post-quantum).
+Fún ohun tí Ironwood ti yí padà àti àkójọ ipò tí ọjọ́ wà fún apá kọ̀ọ̀kan, wo [Ṣé Zcash Lẹ́yìn Quantum?](/zcash-tech/is-zcash-post-quantum).
 
-## Kí ni Kọ́mútímù Kọ́mútímù?
+## Kí Ni Iṣirò Quantum?
 
-Kọ̀ǹpútà déédéé máa ń tọ́jú ìwífún gẹ́gẹ́ bí bit. Ìwọ̀n kọ̀ọ̀kan jẹ́ yálà `0` or `1`.
+Kọ̀ǹpútà déédéé máa ń tọ́jú ìwífún gẹ́gẹ́ bí àwọn bit. Bit kọ̀ọ̀kan jẹ́ `0` tàbí `1`.
 
-Kọ̀ǹpútà quantum kan máa ń lo àwọn ìdìpọ̀ quantum, tí a ń pè ní qubits. Àwọn algoridimu pàtàkì kan lè lo Qubits tí ó máa ń yanjú àwọn ìṣòro ìṣirò kíákíá ju àwọn kọ̀ǹpútà déédéé lọ.
+Kọ̀ǹpútà quantum máa ń lo àwọn bit quantum, tí a ń pè ní qubit. A lè lo àwọn qubit pẹ̀lú àwọn algoridimu pàtàkì tó ń yanjú díẹ̀ lára àwọn ìṣòro ìṣirò lọ́nà tó yára ju àwọn kọ̀ǹpútà déédéé lọ.
 
-Iyẹn kò túmọ̀ sí pé kọ̀ǹpútà quantum yára ju gbogbo nǹkan lọ. Ewu náà ṣe pàtàkì. Àwọn ìṣòro ìṣirò kan sinmi lórí àwọn ìṣòro ìṣirò tó ṣòro fún àwọn kọ̀ǹpútà déédéé ṣùgbọ́n ó rọrùn fún kọ̀ǹpútà quantum tó tóbi tó.
+Ìyẹn kò túmọ̀ sí pé kọ̀ǹpútà quantum yára sí i nínú gbogbo nǹkan. Ewu náà ní ààlà pàtó. Dìẹ̀ lára ìkọ̀kọ̀ dá lórí àwọn ìṣòro ìṣirò tó nira gan-an fún àwọn kọ̀ǹpútà déédéé, ṣùgbọ́n tó rọrùn sí i fún kọ̀ǹpútà quantum tó tóbi tó.
 
-Fún àwọn blockchains, àpẹẹrẹ pàtàkì jùlọ ni ìkọ̀kọ̀-kíkọ̀-kíkọ̀-sí-public. Àwọn kọ́kọ́rọ́ àti ìfọwọ́sowọ́pọ̀ gbogbogbò ni a lò láti fi hàn pé a gbà láàyè fún olùlò láti ná owó.
+Fún blockchain, àpẹẹrẹ tó ṣe pàtàkì jù ni ìkọ̀kọ̀ kọ́kọ́rọ́ gbogbogbò. A ń lo àwọn kọ́kọ́rọ́ gbogbogbò àti àwọn ìfọwọ́sí láti fi hàn pé aṣẹ wà fún olùlò láti ná owó.
 
-## Kílódé tí a fi ń tọ́jú Blockchain
+## Ìdí Tí Blockchain Fi Ka Eleyi sí Pàtàkì
 
-Àwọn Blockchain ń lo ìkọ̀kọ̀ fún ọ̀pọ̀lọpọ̀ iṣẹ́:
+Blockchain ń lo ìkọ̀kọ̀ fún onírúurú iṣẹ́:
 
-| Irinṣẹ́ ìkọ̀wé-kíríǹkì | Ohun tí ó ṣe | Ipa kuatomu |
+| Irinṣẹ́ ìkọ̀kọ̀ | Ohun tí ó ń ṣe | Ipa quantum |
 | --- | --- | --- |
-| Àwọn ìfọwọ́sowọ́pọ̀ oní-nọ́ńbà | Fi hàn pé ẹni tó ni ilé náà fún ni àṣẹ láti náwó | Ewu giga fun awọn eto elliptic-curve ti o wọpọ |
-| Àwọn iṣẹ́ Hash | Kọ awọn adirẹsi, awọn ileri, awọn igi Merkle, ati awọn italaya | Ewu kekere, ṣugbọn awọn ala aabo ṣe pataki |
-| Àwọn ẹ̀rí àìmọ̀ | Fi hàn pé àwọn ìṣòwò tí a dáàbò bo wúlò láìsí àwọn àlàyé tó wà nínú rẹ̀ | Da lori eto ẹri ati awọn arosinu |
-| Àdéhùn pàtàkì | Ṣe iranlọwọ fun awọn apamọwọ lati fi data akọsilẹ pamọ fun awọn olugba | Ó nílò àtúnyẹ̀wò kíákíá lábẹ́ àpẹẹrẹ ewu kuatomu |
+| Àwọn ìfọwọ́sí oní-nọ́ńbà | Fi hàn pé oní owó náà fún ní àṣẹ láti ná an | Ewu gíga fún àwọn ètò elliptic-curve tí a sábà máa ń lò |
+| Àwọn iṣẹ́ hash | Ṣẹ̀dá àwọn àdírẹ́sì, commitments, àwọn igi Merkle, àti àwọn ìpèníjà | Ewu rẹ̀ kéré sí i, ṣùgbọ́n ìwọ̀n ààbò ṣì ṣe pàtàkì |
+| Àwọn ẹ̀rí zero-knowledge | Fi hàn pé àwọn Ìṣípò Owó tí a dáàbò bò bófin mu láì ṣí kúlẹ̀kúlẹ̀ payá | Ó sinmi lórí ètò ẹ̀rí àti àwọn àfojúsùn |
+| Ìbámu kọ́kọ́rọ́ | Ó ń ran Àpò Owó lọ́wọ́ láti ṣe ìkọ̀kọ̀ dátà Ẹyọ-owó fún àwọn olùgbà | Ó nílò àyẹ̀wò pẹ̀lẹ́pẹ̀lẹ́ lábẹ́ àwòṣe ewu quantum |
 
-Kọ̀ǹpútà quantum tó lágbára tó lè halẹ̀ mọ́ ọ̀pọ̀lọpọ̀ ètò ìfọwọ́sowọ́pọ̀ tí a ń lò lónìí, títí kan àwọn ìfọwọ́sowọ́pọ̀ onígun elliptic. Èyí ṣe pàtàkì nítorí pé ìfọwọ́sowọ́pọ̀ ni ohun tó ń jẹ́ kí nẹ́tíwọ́ọ̀kì mọ̀ pé ìṣòwò kan jẹ́ èyí tí a fọwọ́ sí nípasẹ̀ kọ́kọ́rọ́ ọ̀tún.
+Kọ̀ǹpútà quantum tó lágbára tó lè wu ọ̀pọ̀lọpọ̀ ètò ìfọwọ́sí tí a ń lò lónìí, títí kan àwọn ìfọwọ́sí elliptic-curve. Èyí ṣe pàtàkì nítorí ìfọwọ́sí ni ohun tó ń jẹ́ kí nẹ́tíwọ́ọ̀kì mọ̀ pé kọ́kọ́rọ́ tó tọ́ ló fún ní àṣẹ fún Ìṣípò Owó náà.
 
-Àwọn iṣẹ́ Hash yàtọ̀ síra. Algorithm Grover lè mú kí ìwádìí agbára brute yára, ṣùgbọ́n kò ba àwọn iṣẹ́ hash jẹ́ ní ọ̀nà tààrà kan náà. Àwọn àlàfo ààbò tó tóbi jù lè ran lọ́wọ́.
+Àwọn iṣẹ́ hash yàtọ̀. Algoridimu Grover lè mú kí wíwá agbára lórí gbogbo àṣàyàn yára sí i, ṣùgbọ́n kò fọ́ àwọn iṣẹ́ hash lọ́nà tààrà bákan náà. Ìwọ̀n ààbò tó tóbi sí i lè ṣèrànwọ́.
 
-## Kí ni ìkọ̀kọ̀ Post-Quantum?
+## Kí Ni Ìkọ̀kọ̀ Lẹ́yìn Quantum?
 
-A ṣe àgbékalẹ̀ ìkọ̀kọ̀ post-quantum láti dáàbò bo àwọn kọ̀ǹpútà déédéé àti àwọn kọ̀ǹpútà quantum ọjọ́ iwájú.
+Ìkọ̀kọ̀ lẹ́yìn quantum ni ìkọ̀kọ̀ tí a ṣe kí ó lè wà ní ààbò lọ́wọ́ àwọn kọ̀ǹpútà déédéé àti àwọn kọ̀ǹpútà quantum ọjọ́ iwájú.
 
-Kò túmọ̀ sí pé ìkọ̀kọ̀ kọ̀ǹpútà lo kọ̀ǹpútà quantum. Ó túmọ̀ sí pé ètò náà dá lórí onírúurú ìṣòro ìṣirò líle.
+Kò túmọ̀ sí pé ìkọ̀kọ̀ náà ń lo kọ̀ǹpútà quantum. Ó túmọ̀ sí pé ètò náà dá lórí àwọn ìṣòro ìṣirò líle mìíràn.
 
-Ni ọdun 2024, NIST tu awọn ipele post-quantum akọkọ ti a pari jade:
+Ní 2024, NIST ṣe àgbéjáde àwọn ìlànà lẹ́yìn quantum àkọ́kọ́ tí a parí:
 
 - **ML-KEM** fún ìdásílẹ̀ kọ́kọ́rọ́
-- **ML-DSA** fún àwọn ìfọwọ́sowọ́pọ̀ oní-nọ́ńbà
-- **SLH-DSA** fún àwọn ìfọwọ́sowọ́pọ̀ oní-nọ́ńbà tí a fi hash ṣe
+- **ML-DSA** fún àwọn ìfọwọ́sí oní-nọ́ńbà
+- **SLH-DSA** fún àwọn ìfọwọ́sí oní-nọ́ńbà tó dá lórí hash
 
-Àwọn ìlànà wọ̀nyí jẹ́ àmì pàtàkì, ṣùgbọ́n blockchain kò le ṣe àyípadà algorithm kan fún òmíràn ní alẹ́ kan. Àwọn òfin ìfọwọ́sowọ́pọ̀, àpò owó, àpò owó ohun èlò, ìwọ̀n ìṣòwò, owó tí a ń gbà, àti ìpamọ́ gbogbo wọn ni a gbọ́dọ̀ gbé yẹ̀wò.
+Àwọn ìlànà wọ̀nyí jẹ́ ìṣẹ̀lẹ̀ pàtàkì, ṣùgbọ́n blockchain kò lè kàn yí algoridimu kan padà sí òmíràn lójijì. A gbọ́dọ̀ ronú nípa àwọn òfin Ìfohùnṣọ̀kan, Àpò Owó, hardware wallet, ìwọ̀n Ìṣípò Owó, Owó Nẹ́tíwọ́ọ̀kì, àti Àṣírí.
 
-## Báwo ni ewu kuatomu ṣe ń farahàn lórí ẹ̀wọ̀n
+## Bí Ewu Quantum Ṣe Farahàn Lórí On-chain
 
-Ọ̀nà tó rọrùn láti ronú nípa ewu náà ni:
+Ọ̀nà tó rọrùn láti lóye ewu náà ni:
 
-1. Olùlò kan ṣẹ̀dá bata bọtini kan.
-2. Kọ́kọ́rọ́ gbogbogbò tàbí ìwífún ìfọwọ́sí lè hàn lórí ẹ̀wọ̀n.
-3. Ẹni tí ó bá fẹ́ lu quantum ní ọjọ́ iwájú lè lo àwọn ohun èlò ìta gbangba yẹn láti kọ́ kọ́kọ́rọ́ ìkọ̀kọ̀ náà.
-4. Tí kọ́kọ́rọ́ yẹn bá ṣì ń darí owó, wọ́n lè wà nínú ewu.
+1. Olùlò kan ṣẹ̀dá méjìlá kọ́kọ́rọ́.
+2. Kọ́kọ́rọ́ gbogbogbò tàbí dátà ìfọwọ́sí lè farahàn lórí on-chain.
+3. Olùkọlù quantum ọjọ́ iwájú lè lo ohun gbogbogbò yẹn láti mọ kọ́kọ́rọ́ àṣírí náà.
+4. Tí kọ́kọ́rọ́ yẹn bá ṣì ń ṣàkóso owó, owó náà lè wà nínú ewu.
 
-Àwọn ẹ̀rọ blockchain tí ó hàn gbangba máa ń fi ọ̀pọ̀lọpọ̀ ìwífún hàn nípa ìṣètò. Àwọn àdírẹ́sì, iye owó, àti àwọn ìjápọ̀ ìṣòwò jẹ́ ti gbogbo ènìyàn. Àwọn ohun èlò pàtàkì gbogbo ènìyàn tún lè hàn nígbà tí a bá ná owó.
+Blockchain gbangba máa ń ṣí ọ̀pọ̀lọpọ̀ ìwífún payá nípa àpẹrẹ rẹ̀. Àwọn àdírẹ́sì, iye owó, àti ìjápọ̀ Ìṣípò Owó jẹ́ ohun gbogboogbò. Dátà kọ́kọ́rọ́ gbogbogbò tún lè hàn nígbà tí a bá ná owó.
 
-Èyí ni ọ̀kan lára ìdí tí àtúnlo àdírẹ́sì fi léwu. Àtúnlo fún àwọn olùwòran ní ìwífún púpọ̀ sí i láti so pọ̀ lónìí, ó sì fún àwọn olùkọlù ọjọ́ iwájú ní àwọn ohun ìtàn púpọ̀ sí i láti ṣàyẹ̀wò.
+Ìdí nìyẹn tí lílo àdírẹ́sì kan léraléra fi ń ṣe ìpalára. Lílo àdírẹ́sì kan léraléra fún àwọn olùwòran ní dátà sí i láti so pọ̀ lónìí, ó sì fún àwọn olùkọlù ọjọ́ iwájú ní àwọn ohun ìtàn sí i láti ṣe àyẹ̀wò.
 
-## Kini o yatọ si Zcash?
+## Kí Ni Ìyàtọ̀ Nípa Zcash?
 
-Zcash ṣe atilẹyin fun awọn iṣowo ti o han gbangba ati ti a daabobo.
+Zcash ń ṣe àtìlẹ́yìn fún àwọn Ìṣípò Owó gbangba àti àwọn tí a dáàbò bò.
 
-Zcash Transparent n ṣiṣẹ bi lilo blockchain gbogbogbo ti Bitcoin. Awọn adirẹsi, iye owo, ati awọn ibatan iṣowo han gbangba.
+Zcash gbangba ń ṣiṣẹ́ bí lílo blockchain gbogbogbò irú ti Bitcoin. Àwọn àdírẹ́sì, iye owó, àti ìbáṣepọ̀ Ìṣípò Owó hàn gbangba.
 
-Zcash tí a dáàbò bo yàtọ̀. Àwọn ìṣòwò tí a dáàbò bo máa ń lo ẹ̀rí àìmọ̀ kí nẹ́tíwọ́ọ̀kì lè fìdí rẹ̀ múlẹ̀ pé ìṣòwò kan tẹ̀lé àwọn òfin láìsí fífi olùránṣẹ́, olùgbà, tàbí iye owó hàn.
+Zcash tí a dáàbò bò yàtọ̀. Àwọn Ìṣípò Owó tí a dáàbò bò ń lo àwọn ẹ̀rí zero-knowledge kí nẹ́tíwọ́ọ̀kì lè ṣàyẹ̀wò pé Ìṣípò Owó kan tẹ̀lé àwọn òfin láì ṣí olùránṣẹ́, olùgbà, tàbí iye owó payá.
 
-Èyí fún Zcash ní àǹfààní ìpamọ́ pàtàkì kan:
+Èyí fún Zcash ní àǹfààní Àṣírí pàtàkì:
 
-- A ti tẹ data iṣowo diẹ sii fun gbogbo eniyan lati rii.
-- Àwọn olùlò yẹra fún ṣíṣẹ̀dá àwòrán ìsanwó gbogbogbò nígbà tí wọ́n bá wà ní ààbò.
-- Àwọn olùwòran ọjọ́ iwájú kò ní ìtàn ìnáwó gbogbogbò tí a lè ṣàyẹ̀wò.
-- Ìfihàn àṣàyàn lè ṣẹlẹ̀ nípasẹ̀ àwọn kọ́kọ́rọ́ wíwo dípò àwọn àkọsílẹ̀ gbogbogbòò.
+- A máa ń tẹ dátà Ìṣípò Owó tó kéré sí i jáde fún gbogbo ènìyàn láti rí.
+- Àwọn olùlò kì í dá àwòrán ìsanwó gbogbogbò sílẹ̀ nígbà tí wọ́n bá ń lo ohun tí a dáàbò bò.
+- Àwọn olùwòran ọjọ́ iwájú ní ìtàn owó gbogbogbò tó kéré sí i láti ṣe àyẹ̀wò.
+- Ìṣàfihàn Àṣàyàn lè wáyé nípasẹ̀ viewing key dípò àkọsílẹ̀ tó máa ń jẹ́ gbogbogbò láti ìbẹ̀rẹ̀.
 
-Ṣùgbọ́n Zcash tí a dáàbò bo kò ní àfọwọ́kọ lẹ́yìn ìsanwó. Àwọn adágún tí a dáàbò bo ṣì gbára lé àwọn àbá ìkọ̀kọ̀. Ìfọwọ́sowọ́pọ̀ ìnáwó, àkọsílẹ̀ àwọn ìlérí, àwọn ohun tí kò ṣeé yẹ̀ sílẹ̀, àwọn ètò ìdánilójú, ìfọwọ́sowọ́pọ̀, àti àwọn kọ́kọ́rọ́ àpò owó gbogbo wọn nílò àtúnyẹ̀wò pẹ̀lẹ́pẹ̀lẹ́.
+Ṣùgbọ́n Zcash tí a dáàbò bò kò túmọ̀ sí pé ó ní ààbò lẹ́yìn quantum láìsí ìsapá míì. Àwọn Púùlù tí a dáàbò bò ṣì dá lórí àwọn àfojúsùn ìkọ̀kọ̀. Àṣẹ láti ná owó, àwọn commitment Ẹyọ-owó, nullifier, àwọn ètò ẹ̀rí, ìṣàmìpamọ́, àti àwọn kọ́kọ́rọ́ Àpò Owó gbogbo wọn nílò àyẹ̀wò pẹ̀lẹ́pẹ̀lẹ́.
 
-Ẹ̀yà kúkúrú náà:
+Àkótán rẹ̀:
 
-> Lílo ààbò dín ìfarahàn gbogbogbò kù, ṣùgbọ́n Zcash ṣì nílò àtúnṣe lẹ́yìn-ìwọ̀n.
+> Lílo ohun tí a dáàbò bò dín ohun tí gbogbo ènìyàn lè rí kù, ṣùgbọ́n Zcash ṣì nílò àwọn Ìmúdójúìwọ̀n lẹ́yìn quantum tí a ronú dáadáa.
 
-## Máàpù Ewu Zcash
+## Zcash Àwòrán Ewu
 
-| Agbègbè | Àlàyé olùbẹ̀rẹ̀ | Àníyàn lẹ́yìn-ìwọ̀n-owó |
+| Agbègbè | Àlàyé fún olùbẹ̀rẹ̀ | Àníyàn lẹ́yìn quantum |
 | --- | --- | --- |
-| Àwọn àdírẹ́sì tí ó hàn gbangba | Awọn adirẹsi gbogbogbo ati aworan iṣowo gbogbo eniyan | Àwọn ewu tó jọra sí àwọn blockchain mìíràn tó hàn gbangba |
-| Na àṣẹ ìnáwó | Ẹ̀rí pé a gba olùlò láàyè láti náwó | Àwọn ètò ìfọwọ́sowọ́pọ̀ lè nílò ìyípadà tàbí ìṣípòpadà |
-| Àwọn àkọsílẹ̀ tí a dáàbò bò | Àwọn àkọsílẹ̀ iye ara ẹni nínú àwọn adágún tí a dáàbò bò | Àwọn ohun èlò kan lè nílò àwọn àbá tuntun tàbí àwọn irinṣẹ́ ìgbàpadà |
-| zk-SNARKs | Àwọn ẹ̀rí tó fi hàn pé àwọn ìṣòwò tó ní ààbò wúlò | Àwọn àbá ètò ẹ̀rí nílò àtúnyẹ̀wò |
-| Ṣíṣàyẹ̀wò Àpò Owó | Báwo ni àwọn àpò owó ṣe ń rí àti ṣe ń yí àwọn àkọsílẹ̀ tí a gbà padà | Àdéhùn pàtàkì àti ìfipamọ́ àkọsílẹ̀ nílò àtúnyẹ̀wò |
-| Ìṣílọ | Gbigbe awọn owo si cryptography ailewu | Ó gbọ́dọ̀ yẹra fún pípadánù owó àti jíjò ìpamọ́ |
+| Àwọn àdírẹ́sì gbangba | Àwọn àdírẹ́sì gbogbogbò àti àwòrán Ìṣípò Owó gbogbogbò | Ewu jọ ti àwọn blockchain gbangba mìíràn |
+| Àṣẹ láti ná owó | Ẹ̀rí pé aṣẹ wà fún olùlò láti ná owó | Ó lè nílò láti rọ́pò tàbí ṣí lọ sí àwọn ètò ìfọwọ́sí tuntun |
+| Àwọn Ẹyọ-owó tí a dáàbò bò | Àwọn àkọsílẹ̀ àṣírí nípa iye owó nínú àwọn Púùlù tí a dáàbò bò | Dìẹ̀ lára àwọn èròjà lè nílò àwọn àfojúsùn tuntun tàbí irinṣẹ́ ìgbàpadà |
+| zk-SNARKs | Àwọn ẹ̀rí pé àwọn Ìṣípò Owó tí a dáàbò bò bófin mu | A nílò láti ṣe àyẹ̀wò àwọn àfojúsùn ètò ẹ̀rí |
+| Ṣíṣàyẹ̀wò Àpò Owó | Bí Àpò Owó ṣe ń rí tí ó sì ń tú àwọn Ẹyọ-owó tí wọ́n gbà | A nílò láti ṣe àyẹ̀wò ìbámu kọ́kọ́rọ́ àti ìṣàmìpamọ́ Ẹyọ-owó |
+| Ìṣípadà | Gbigbe owó sí ìkọ̀kọ̀ tó ní ààbò sí i | Ó gbọ́dọ̀ dènà pípadánù owó àti jíjá Àṣírí ní àkókò kan náà |
 
-## Báwo ni Zcash ṣe ń ṣẹ̀dá
+## Bí Zcash Ṣe Ń Múra Sílẹ̀
 
-### Zcash ní ilana igbesoke nẹtiwọọki kan
+### Zcash Ní Ètò Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì
 
-Zcash ti yi eto ìkọ̀kọ̀ rẹ̀ pada tẹ́lẹ̀. Sapling mú kí àwọn ìṣòwò tí a dáàbò bo rọrùn láti lò. NU5 ṣe àgbékalẹ̀ Orchard, Unified Addresses, àti Halo 2.
+Zcash ti yí ìkọ̀kọ̀ rẹ̀ padà tẹ́lẹ̀. Sapling mú kí lílo àwọn Ìṣípò Owó tí a dáàbò bò rọrùn sí i. NU5 mú Orchard, Unified Addresses, àti Halo 2 wá.
 
-Èyí ṣe pàtàkì nítorí pé ìmúrasílẹ̀ lẹ́yìn-ìwọ̀n kìí ṣe àtúnṣe sọ́fítíwèlì oní-ìlà kan. Ó nílò àtúnṣe nẹ́tíwọ́ọ̀kì tí a ṣètò, àyípadà àpò owó, àyẹ̀wò, àti àkókò fún àwọn olùlò láti ṣí lọ sí ibòmíràn.
+Èyí ṣe pàtàkì nítorí imúrasílẹ̀ lẹ́yìn quantum kì í ṣe àtúnṣe sọ́fítíwè lẹ́sẹ̀ kan. Ó nílò àwọn Ìmúdójúìwọ̀n nẹ́tíwọ́ọ̀kì tí a ṣètò pọ̀, àwọn àyípadà sí Àpò Owó, àyẹ̀wò ààbò, àti àkókò fún àwọn olùlò láti ṣí lọ.
 
-Àwọn àtúnṣe Zcash tó ti kọjá fihàn pé àyíká náà ní ìrírí láti ìgbà àtijọ́ sí àwọn àwòṣe tuntun.
+Àwọn Ìmúdójúìwọ̀n Zcash ti ìgbà àtijọ́ fi hàn pé ilé-iṣẹ́ náà ní ìrírí ṣíṣí kúrò nínú ìkọ̀kọ̀ àtijọ́ sí àwọn àpẹrẹ tuntun.
 
-### Àwọn Èrò Àtijọ́ Nínú Halo àti Orchard Dínkù
+### Halo àti Orchard Dín Àwọn Àfojúsùn Àtijọ́ Kù
 
-Orchard, adágún òde òní tí a fi ààbò bo Zcash's, ló ń lo Halo 2. Ìdàgbàsókè pàtàkì kan ni pé Halo ti mú àìní fún ètò ìgbẹ́kẹ̀lé fún ètò ìdáàbòbò Orchard.
+Halo 2 ni Orchard ń lò, Púùlù òde òní tí a dáàbò bò ti Zcash. Ìlọsíwájú pàtàkì kan ni pé Halo mú àìní trusted setup kúrò fún ètò ẹ̀rí Orchard.
 
-Iyẹn kìí ṣe ohun kan náà pẹ̀lú ààbò post-quantum. Ó ṣì ṣe pàtàkì nítorí ó fihàn pé Zcash lè rọ́pò àwọn ohun èlò ìkọ́lé pàtàkì nígbà tí àwọn àwòrán tó dára jù bá wà.
+Èyí kì í ṣe ohun kan náà bí ààbò lẹ́yìn quantum. Síbẹ̀ ó ṣe pàtàkì nítorí ó fi hàn pé Zcash lè rọ́pò àwọn èròjà ìkọ̀kọ̀ pàtàkì nígbà tí àwọn àpẹrẹ tó dára sí i bá wà.
 
-### ZIP 2005 Fojusi lori Imupadabọsipo Quantum
+### ZIP 2005 Dá Lórí Ìgbàpadà Ní Àkókò Quantum
 
-Àkọlé ZIP 2005 ni "Orchard Quantum Recoverability." Ó dábàá àwọn àyípadà tí a ṣe láti ran àwọn olùlò Orchard lọ́wọ́ láti gba owó padà tàbí láti ṣí lọ síbòmíràn tí àwọn ìkọlù quantum lòdì sí àwọn àbá àtijọ́ bá di ohun tí ó wúlò.
+Àkọlé ZIP 2005 ni “Ìgbàpadà Quantum ti Orchard.” Ó dábàá àwọn àyípadà tí a pinnu láti ran àwọn olùlò Orchard lọ́wọ́ láti gba owó padà tàbí ṣí lọ bí ìkọlù quantum sí àwọn àfojúsùn àtijọ́ bá di ohun tí a lè ṣe.
 
-Àtúnṣe kò dọ́gba pẹ̀lú ààbò post-quantum kíkún. Ó kéré sí i, ó sì tún wúlò:
+Ìgbàpadà kì í ṣe ohun kan náà bí ààbò lẹ́yìn quantum ní kíkún. Ó ní ààlà tó kéré sí i, ó sì ṣì wúlò:
 
-- Ààbò ìpamọ́ lẹ́yìn-ìwọ̀n ...
-- Àtúnṣe ara ẹni fún àwọn olùlò olóòótọ́ ní ọ̀nà tó dára jù tí ìkọ̀sílẹ̀ àtijọ́ bá di èyí tí kò léwu.
+- Ààbò lẹ́yìn quantum ní kíkún ń gbìyànjú láti dènà kí ìkọlù quantum lè ṣiṣẹ́.
+- Ìgbàpadà ń fún àwọn olùlò olóòótọ́ ní ọ̀nà tó dára sí i tí ìkọ̀kọ̀ àtijọ́ kò bá ní ààbò mọ́.
 
-Fún àwọn olùbẹ̀rẹ̀, ẹ ronú nípa èyí gẹ́gẹ́ bí ètò ìjádelọ pajawiri. Kì í rọ́pò gbogbo ilé náà, ṣùgbọ́n ó ń ran àwọn ènìyàn lọ́wọ́ láti jáde kúrò ní yàrá àtijọ́ láìléwu tí ìdènà àtijọ́ náà bá di aláìlera.
+Fún àwọn olùbẹ̀rẹ̀, ronú nípa èyí gẹ́gẹ́ bí ọ̀nà àbáyọ pàjáwìrì. Kò rọ́pò gbogbo ilé náà, ṣùgbọ́n ó ń ran àwọn ènìyàn lọ́wọ́ láti jáde kúrò nínú yàrá àtijọ́ láìléwu bí titiipa àtijọ́ bá sọ agbára nù.
 
-### Iṣẹ́ Tachyon Ń Wo Àwọn Ìmúdàgbàsókè Ìlànà Tóbi Jù
+Ironwood (NU6.3) gbé àwọn Ẹyọ-owó tí a lè gbà padà ní àkókò quantum jáde gẹ́gẹ́ bí afárá blockchain. Èyí fún ọ̀pọ̀ jù lọ àwọn oní ZEC tí a dáàbò bò ní ọ̀nà ìgbàpadà bí àwọn àfojúsùn elliptic-curve kò bá ní ààbò mọ́, nígbà tí a ń ṣe àgbékalẹ̀ àwọn àpẹrẹ lẹ́yìn quantum tó máa wà fún àkókò pípẹ́ sí i.
 
-Iṣẹ́ àgbékalẹ̀ Tachyon jẹ́ àtúnṣe Zcash tí a dámọ̀ràn tí ó dá lórí ìwọ̀n, ìṣọ̀kan, àti ìdàgbàsókè ìpínlẹ̀. Ojú òpó wẹ́ẹ̀bù gbogbogbòò rẹ̀ sọ pé àbá náà fẹ́ dín àwọn ìṣòwò kù, dín ìdàgbàsókè ìpínlẹ̀ ìfìdí múlẹ̀ kù, àti láti gba ìpamọ́ lẹ́yìn-ìwọ̀n gẹ́gẹ́ bí àbájáde ẹ̀gbẹ́.
+### Bonsai: NEAR-Àmì-ìfọwọ́sí Kíríptógíràfì lẹ́yìn quantum fún Púùlù Gbangba
 
-Nítorí pé Tachyon jẹ́ àbá, ó ṣì sinmi lórí iṣẹ́ ẹ̀rọ, àtúnyẹ̀wò, àti ìfọwọ́sowọ́pọ̀ àwùjọ kí a tó bẹ̀rẹ̀ sí í ṣiṣẹ́. Ó dára jù láti lóye rẹ̀ gẹ́gẹ́ bí apá kan nínú ìwádìí àti ìtọ́sọ́nà ìgbéga Zcash's, kì í ṣe gẹ́gẹ́ bí ohun tí àwọn olùlò ti ní lónìí.
+Ní ìbẹ̀rẹ̀ Oṣù Kejìlá 2026, Zakura (project Nódù Kíkún Zcash tí Project Tachyon àti Valar Group ṣe àgbékalẹ̀) ṣe àgbékalẹ̀ **Bonsai**, ètò ìfọwọ́sí lẹ́yìn quantum tí a dábàá ní pàtó fún Púùlù gbangba ti Zcash.
 
-### Iwadi ati Awọn Ilana n lọ siwaju
+Bonsai jẹ́ àyípadà ààbò 160-bit ti ìdílé àwọn ìfọwọ́sí tó dá lórí hash ti SPHINCS (àmì ìdánimọ̀ ìmọ̀-ẹ̀rọ ZPQ-SHA2-160). A ṣe é lórí àwọn èrò inú ìlànà SLH-DSA ti NIST (FIPS 205), ṣùgbọ́n a ṣàtúnṣe àwọn pàrámítà rẹ̀ fún lílo lórí blockchain. Àwọn ohun pàtàkì rẹ̀ ni:
 
-Ayé ìkọ̀kọ̀ tó gbòòrò náà tún ń lọ síwájú. Àwọn ìlànà post-quantum ti NIST fún àwọn olùṣe iṣẹ́ ní àwọn ìpìlẹ̀ tó lágbára fún ìfọwọ́sowọ́pọ̀ àti ìdásílẹ̀ pàtàkì. Àwọn olùwádìí tí kò ní ìmọ̀ ń tẹ̀síwájú láti kẹ́kọ̀ọ́ nípa àwọn ètò ẹ̀rí tí ó lè dúró lábẹ́ àwọn àbá ìkùùn.
+- Ìwọ̀n kọ́kọ́rọ́ gbogbogbò: 40 byte
+- Ìwọ̀n ìfọwọ́sí: 7,812 byte (ó tó ìdajì ìwọ̀n díẹ̀ lára àwọn àkójọpọ̀ pàrámítà tó jọra tí a ṣe ìwọ̀n rẹ̀)
+- Iṣẹ́ ìfọwọ́sí tó ṣeé lò lórí hardware wallet àti ẹ̀rọ alágbèéká
+- Àwòṣe méjì: àwòṣe déédéé tó yẹ fún àwọn olùlò ojoojúmọ́ àti hardware wallet (tí ó ṣe àtìlẹ́yìn fún nǹkan bíi mílíọ̀nù àwọn ìfọwọ́sí fún kọ́kọ́rọ́ kọ̀ọ̀kan) àti àwòṣe ìwọ̀n gíga fún àwọn ilé paṣípààrọ̀, àwọn Púùlù mining, àti àwọn iṣẹ́ tó jọ wọ́n
 
-Zcash le ṣe anfaani lati inu iṣẹ yẹn, ṣugbọn o tun ni lati ṣe atunṣe rẹ si blockchain ti o tọju asiri.
+Zakura sọ pé ète wọn ni láti gbé Bonsai jáde sí Zcash láàárín ọ̀sẹ̀ díẹ̀. Ní ọjọ́ ìkéde náà, wọ́n ròyìn pé ìfohùnṣọ̀kan gbòòrò wà láàárín àwọn onímọ̀ ẹ̀rọ àti àwọn onímọ̀ ìkọ̀kọ̀ káàkiri ilé-iṣẹ́ náà láti fi ètò irú ti SPHINCS bíi Bonsai sí iṣẹ́ ní Oṣù Kejìlá 2026.
 
-## Awọn ọna igbesoke ti o ṣeeṣe ni ojo iwaju
+**Àwọn àkíyèsí pàtàkì nípa ipò rẹ̀**: Bonsai jẹ́ àbá ìwádìí lọ́wọ́lọ́wọ́. Ní ìbẹ̀rẹ̀ Oṣù Kejìlá 2026, kò tíì ní ẹ̀rí ààbò àdáṣe, àyẹ̀wò òmìnira láti òde, ZIP, tàbí gíga ìmúṣiṣẹ́. Kódà lẹ́yìn tí a bá fi í sí iṣẹ́, àwọn oní owó gbangba yóò ní láti gbé owó lọ sí àwọn àdírẹ́sì tuntun tí Bonsai dáàbò bo fúnra wọn; Ìmúdójúìwọ̀n náà kò dáàbò bo àwọn owó gbangba tó ti wà tẹ́lẹ̀ láìsí ìsapá wọn.
 
-### Àṣẹ Ìnáwó Lẹ́yìn-Kọ́mbà
+Bonsai ń kojú ewu Púùlù gbangba (àwọn ìfọwọ́sí elliptic-curve) ní àkókò tó kúkúrú díẹ̀. Kò kan àwọn Ìṣípò Owó tí a dáàbò bò.
 
-Zcash le nilo aṣẹ inawo nikẹhin ti ko gbẹkẹle awọn eto ibuwọlu ti o le ṣe ipalara fun kuatomu.
+### Epoch: Ìkọ̀kọ̀ Lẹ́yìn Quantum Fún Zcash Tí A Dààbò Bò Ní Àkókò Gígùn
 
-Èyí lè lo àwọn àmì ìfọwọ́sowọ́pọ̀ lẹ́yìn-ìwọ̀n, àmì ìfọwọ́sowọ́pọ̀, tàbí àwòrán mìíràn. Apẹẹrẹ ìfọwọ́sowọ́pọ̀ máa ń lo àwọn àyẹ̀wò ìṣàyẹ̀wò àti ti ìyípadà nígbà àkókò ìyípadà, nítorí náà ètò náà kò sinmi lórí èrò kan ṣoṣo.
+Ní Oṣù Kẹwàá 2026, Shielded Labs kéde **Epoch**, Project ìwádìí àti iṣẹ́ ẹ̀rọ pàtó kan láti ṣe àgbékalẹ̀ ìkọ̀kọ̀ lẹ́yìn quantum tó ti ṣetán fún iṣẹ́ gidi, tó ní ìdánilójú gíga, fún Zcash.
 
-Ìpèníjà náà ni ìwọ̀n àti iye owó. Àwọn ìfọwọ́sowọ́pọ̀ lẹ́yìn-ìwọ̀n le tóbi ju àwọn ìfọwọ́sowọ́pọ̀ òde òní lọ, èyí tí ó ní ipa lórí ìwọ̀n ìṣòwò, ìwọ̀n ìlọ́po méjì, owó oṣù, àwọn àpò ìfọ́wọ́pamọ́ alágbèéká, àti àwọn àpò ìfọ́wọ́pamọ́ ohun èlò.
+Ète Epoch ni láti mú kí Zcash wà ní ààbò lọ́jọ́ iwájú lòdì sí ìṣirò quantum, AI tó túbọ̀ lágbára sí i, àwọn agbékòró tó ní ọgbọ́n, àti àwọn ìjọba ọ̀tá. Project náà fẹ́ ní ìmúṣẹ ìkọ̀kọ̀ tó ṣetán fún iṣẹ́ gidi ní òpin 2027, tó pèsè ó kéré tán 128 bit ààbò fún ìkọ̀kọ̀ àti ìpéye, tó dá lórí àwọn àfojúsùn díẹ̀ tí a lóye dáadáa, tí ó sì ní ìjẹ́rìí fọ́ọ̀mù. A pinnu rẹ̀ láti ṣàfikún iṣẹ́ mìíràn (pẹ̀lú Project Tachyon) àti láti mú kí àìdánilójú nípa àkókò ìṣẹ̀lẹ̀ quantum má ṣe kan owó àti Àṣírí àwọn olùlò Zcash ní pàtàkì.
 
-### Àdírẹ́sì Tuntun àti Àwọn Fọ́ọ̀mù Pàtàkì
+Ẹgbẹ́ ìkọ̀kọ̀ Epoch ní Ulrich Haböck (Olórí Onímọ̀ Ìkọ̀kọ̀), Luke Edwards, àti Suyash Bagad.
 
-Ìkọ̀sílẹ̀ tuntun sábà máa ń nílò àwọn kọ́kọ́rọ́ àti àdírẹ́sì tuntun. Àwọn olùlò yóò nílò ọ̀nà ìṣíkiri tí ó ṣe kedere láti àwọn ọ̀nà ìkọ̀wé àtijọ́ sí àwọn ọ̀nà ìkọ̀wé tí ó ní ààbò.
+### Project Tachyon Fojú Sí Àwọn Ìlọsíwájú Ìlànà Pípúpọ̀
 
-Ìṣíkiri náà yẹ kí ó rọrùn nínú àpò owó. Ọ̀pọ̀lọpọ̀ àwọn olùlò kò gbọ́dọ̀ lóye gbogbo kúlẹ̀kúlẹ̀ ìkọ̀kọ̀ kí wọ́n tó lè wà ní ààbò.
+Project Tachyon jẹ́ Ìmúdójúìwọ̀n Zcash tí a dábàá, tó dá lórí ìwọ̀n, ìmúdójúìwọ̀n, àti bí ipò ṣe ń dàgbà. Ojú òpó gbogbogbò rẹ̀ sọ pé àbá náà fẹ́ dín ìwọ̀n àwọn Ìṣípò Owó kù, dín bí ipò olùfọwọ́sí ṣe ń dàgbà kù, kí ó sì ní Àṣírí lẹ́yìn quantum ní kíkún gẹ́gẹ́ bí àbájáde kejì.
 
-### Ìṣíkiri-Ààbò
+Nítorí Tachyon jẹ́ àbá, ó ṣì sinmi lórí iṣẹ́ ẹ̀rọ, àyẹ̀wò, àti ìfọwọ́sí láti ọ̀dọ̀ àwùjọ kí a tó mú un ṣiṣẹ́. Ó dára jù láti lóye rẹ̀ gẹ́gẹ́ bí ara ìwádìí àti ìtọ́sọ́nà Ìmúdójúìwọ̀n tí Zcash ń tẹ̀ lé, kì í ṣe gẹ́gẹ́ bí ẹ̀yà ara tí àwọn olùlò ti ní lónìí.
 
-Ìṣíkiri jẹ́ ohun tó ṣe pàtàkì jùlọ fún Zcash. Tí ọ̀pọ̀ àwọn olùlò bá ń gbé owó láti inú àwọn adágún àtijọ́ sí àwọn adágún tuntun ní àwọn àpẹẹrẹ tó hàn gbangba, ìṣíkiri náà fúnra rẹ̀ lè máa yọ ìwífún jáde.
+### Ìwádìí àti Àwọn Ìlànà Ń Tẹ̀ Síwájú
 
-Ètò ìrìnàjò tó dára gbọ́dọ̀ dáàbò bo:
+Ayé ìkọ̀kọ̀ tó gbòòrò tún ń tẹ̀ síwájú. Àwọn ìlànà lẹ́yìn quantum ti NIST fún àwọn tó ń mú ètò ṣiṣẹ́ ní àwọn èròjà ìkọ́lé tó lágbára sí i fún ìfọwọ́sí àti ìdásílẹ̀ kọ́kọ́rọ́. Àwọn olùwádìí zero-knowledge ń bá a lọ láti kẹ́kọ̀ọ́ àwọn ètò ẹ̀rí tó lè fara da àwọn àfojúsùn quantum.
 
-- Awọn owo olumulo
-- Ìpamọ́ olùlò
-- Ibamu pẹlu apamọwọ
-- Àtìlẹ́yìn pàṣípààrọ̀
-- Atilẹyin apamọwọ ohun elo
-- Ààbò ìfọwọ́sowọ́pọ̀ nẹ́tíwọ́ọ̀kì
+Zcash lè jàǹfààní nínú iṣẹ́ yẹn, ṣùgbọ́n ó ṣì ní láti mú un bá blockchain tó ń dáàbò bo Àṣírí mu.
 
-### Àtúnyẹ̀wò Ètò Ìdánilójú Lẹ́yìn-Ìṣirò
+## Àwọn Ọ̀nà Ìmúdójúìwọ̀n Ọjọ́ Iwájú Tó Ṣeé Ṣe
 
-Rírọ́pò àwọn ìfọwọ́sowọ́pọ̀ kò tó. Apẹrẹ ààbò Zcash's tún sinmi lórí ẹ̀rí àìmọ̀ àti àwọn ìlérí.
+### Àṣẹ Lẹ́yìn Quantum Láti Ná Owó
 
-Iṣẹ́ ọjọ́ iwájú lè nílò àtúnyẹ̀wò tàbí rọ́pò:
+Zcash lè nílò àṣẹ láti ná owó ní ọjọ́ iwájú tí kò sinmi lórí àwọn ètò ìfọwọ́sí tí quantum lè fọ́.
 
-- awọn iṣeduro zk-SNARK
-- Àwọn ìlérí Polynomial
-- Àwọn ìpèníjà Fiat-Shamir
-- Ṣe àkíyèsí àwọn ìlérí
-- Ìkọ́lé nullifia
-- Àwọn àbájáde igi Merkle
-- Ṣe akiyesi ìfipamọ́ àti ìwà bọtini wíwo
+Èyí lè lo àwọn ìfọwọ́sí lẹ́yìn quantum, àwọn ìfọwọ́sí àdàpọ̀, tàbí àpẹrẹ mìíràn. Àpẹrẹ àdàpọ̀ máa ń lo àwọn àyẹ̀wò ìbílẹ̀ àti lẹ́yìn quantum ní àkókò ìyípadà kan, kí ètò náà má bàa sinmi lórí àfojúsùn kan ṣoṣo.
 
-Àwọn ẹ̀yà ara kan lè jẹ́ ohun tí a lè gbà pẹ̀lú àwọn pàrámítà tí a ti ṣàtúnṣe. Àwọn ẹ̀yà ara mìíràn lè nílò àwọn àwòrán tuntun.
+Ìṣòro náà ni ìwọ̀n àti iye owó. Àwọn ìfọwọ́sí lẹ́yìn quantum lè tóbi ju àwọn ìfọwọ́sí òde òní lọ, èyí tó ní ipa lórí ìwọ̀n Ìṣípò Owó, agbára ìfiránṣẹ́, Owó Nẹ́tíwọ́ọ̀kì, Àpò Owó alágbèéká, àti hardware wallet.
 
-## Àwọn Àpẹẹrẹ Olùbẹ̀rẹ̀
+Bonsai jẹ́ àpẹẹrẹ tó ṣeé fọwọ́ kàn fún ọ̀nà yìí ní àkókò kúkúrú, tí a fi sí Púùlù gbangba: ètò ìfọwọ́sí tó dá lórí hash tí a ṣe fún ìfọwọ́sí tó ṣeé lò lórí hardware wallet àti fún ìwọ̀n ìfọwọ́sí tó bójú mu lórí on-chain.
 
-### Àpẹẹrẹ 1: Ìdènà Àtijọ́
+### Àwọn Ọ̀nà Ìkọ́lé Àdírẹ́sì àti Kọ́kọ́rọ́ Tuntun
 
-Fojú inú wo àpótí ààbò kan tí ó ní ìdènà tó lágbára lónìí. Ohun èlò tuntun tí a ṣe ní ọjọ́ iwájú lè ṣí ìdènà àtijọ́ náà kíákíá.
+Ìkọ̀kọ̀ tuntun sábà máa ń nílò àwọn kọ́kọ́rọ́ àti àdírẹ́sì tuntun. Àwọn olùlò yóò nílò ọ̀nà tó ṣe kedere láti ṣí kúrò nínú àwọn ọ̀nà ìkọ́lé àtijọ́ sí àwọn ọ̀nà ìkọ́lé tó ní ààbò sí i.
 
-Àkọsílẹ̀ ìkọ̀sílẹ̀ lẹ́yìn-ìwọ̀n dà bí ìgbà tí a fi àwòrán tí a kò retí pé irinṣẹ́ tuntun náà yóò fọ́ rọ́pò titiipa náà.
+Ìṣípadà náà gbọ́dọ̀ rọrùn nínú Àpò Owó. Kò yẹ kí ọ̀pọ̀ jù lọ àwọn olùlò nílò láti lóye gbogbo kúlẹ̀kúlẹ̀ ìkọ̀kọ̀ kí wọ́n tó lè wà ní ààbò.
 
-Fún blockchain, yíyípadà titiipa náà ṣòro nítorí pé gbogbo àpò owó, nódù, pàṣípààrọ̀, àti ẹ̀rọ hardware gbọ́dọ̀ lóye àwòrán tuntun náà.
+### Ìṣípadà Tí Ó Ń Dáàbò Bo Àṣírí
 
-### Àpẹẹrẹ 2: Àpótí Ìwé Ìsanwó Gbogbogbò
+Ìṣípadà ṣe pàtàkì gan-an fún Zcash. Bí ọ̀pọ̀lọpọ̀ olùlò bá gbé owó kúrò nínú àwọn Púùlù àtijọ́ sí àwọn Púùlù tuntun ní àwọn àpẹẹrẹ tó hàn gbangba, ìṣípadà náà fúnra rẹ̀ lè ṣí ìwífún payá.
 
-Àwọn ìwífún blockchain tí ó hàn gbangba dà bí fífi gbogbo ìwé ẹ̀rí ìsanwó sínú àpótí gbogbogbòò títí láé. Bí ẹnikẹ́ni kò bá tilẹ̀ lè ka gbogbo ìlànà lónìí, àwọn irinṣẹ́ ọjọ́ iwájú lè kọ́ ẹ̀kọ́ sí i nígbà tó bá yá.
+Ètò ìṣípadà tó dára gbọ́dọ̀ dáàbò bo:
 
-Ààbò Zcash gbìyànjú láti yẹra fún títẹ̀ àwọn ìwé ẹ̀rí ìsanwó wọ̀nyẹn jáde ní àkọ́kọ́. Èyí ń ran ìpamọ́ ìgbà pípẹ́ lọ́wọ́, ṣùgbọ́n ìdènà tí ó ń dáàbò bo ètò ààbò náà ṣì ní láti ṣe àtúnyẹ̀wò fún ọjọ́ iwájú tó dára.
+- Owó olùlò
+- Àṣírí olùlò
+- Ìbámu Àpò Owó
+- Àtìlẹ́yìn àwọn ilé paṣípààrọ̀
+- Àtìlẹ́yìn hardware wallet
+- Ààbò Ìfohùnṣọ̀kan nẹ́tíwọ́ọ̀kì
 
-### Àpẹẹrẹ 3: Ètò Ìjáde
+### Àyẹ̀wò Ètò Ẹ̀rí Lẹ́yìn Quantum
 
-Àtúnṣe ara ẹni dà bí ìgbà tí a bá ń gbèrò ọ̀nà àbájáde kí iná tó bẹ̀rẹ̀. O nírètí pé o kò ní nílò rẹ̀, àmọ́ ó dára jù láti ṣe é ní kùtùkùtù ju nígbà pàjáwìrì lọ.
+Rírí àwọn ìfọwọ́sí tuntun kò tó. Àpẹrẹ tí a dáàbò bò ti Zcash tún dá lórí àwọn ẹ̀rí zero-knowledge àti commitments.
 
-ZIP 2005 bá èrò yìí mu fún àwọn àkọsílẹ̀ Orchard.
+Iṣẹ́ ọjọ́ iwájú lè nílò àyẹ̀wò tàbí ríròpò:
 
-## Ohun ti Awọn olumulo le Ṣe Loni
+- Àwọn àfojúsùn zk-SNARK
+- Àwọn commitment polynomial
+- Àwọn hash ìpèníjà Fiat-Shamir
+- Àwọn commitment Ẹyọ-owó
+- Ṣíṣe nullifier
+- Àwọn àfojúsùn igi Merkle
+- Ìṣàmìpamọ́ Ẹyọ-owó àti bí viewing key ṣe ń ṣiṣẹ́
 
-Àwọn olùlò kò nílò láti bẹ̀rù. Àwọn kọ̀ǹpútà quantum gbogbogbòò tó tóbi tó lè fọ́ ìkọ̀ǹpútà blockchain tí a ti gbé kalẹ̀ kò sí lónìí.
+Dìẹ̀ lára àwọn èròjà lè yẹ kí a lò pẹ̀lú àwọn pàrámítà tí a túnṣe. Àwọn mìíràn lè nílò àpẹrẹ tuntun. Àwọn iṣẹ́ bíi Epoch dá lórí àwọn ìpèníjà tí ó ní í ṣe pẹ̀lú ohun tí a dáàbò bò fún àkókò gígùn.
 
-Àwọn ìwà rere ṣì ń ranni lọ́wọ́:
+## Àwọn Àpẹẹrẹ Fún Olùbẹ̀rẹ̀
 
-- Fẹ́ràn lílo Zcash tí a dáàbò bo nígbà tí ó bá ṣeé ṣe.
-- Yẹra fún àtúnlo àwọn àdírẹ́sì.
-- Jẹ́ kí àwọn àpò owó máa wà ní àtúnṣe.
-- Tẹ̀lé àwọn ìkéde ìdàgbàsókè nẹ́tíwọ́ọ̀kì Zcash.
-- Ṣọ́ra fún àwọn ìtọ́sọ́nà fún àwọn ZIP àti àpò owó nípa bí a ṣe lè mú padà tàbí ṣíṣí lọ.
-- Má ṣe rò pé ìgbòkègbodò tí ó ṣe kedere jẹ́ ìkọ̀kọ̀.
-- Má ṣe gbé owó kiri nítorí àhesọ; dúró de ìtọ́sọ́nà tó ṣe kedere láti ọ̀dọ̀ àwọn olùgbékalẹ̀ Zcash àti àwọn ẹgbẹ́ àpò owó tí a gbẹ́kẹ̀lé.
+### Àpẹẹrẹ 1: Titiipa Àtijọ́
 
-## Àwọn ìpèníjà
+Fojú inú wo àpótí ìṣúra kan tó ní titiipa tó lágbára lónìí. Irinṣẹ́ tuntun tí wọ́n ṣe ní ọjọ́ iwájú lè ṣí titiipa àtijọ́ yẹn kíákíá.
 
-Àwọn àtúnṣe lẹ́yìn-ìwọ̀n jẹ́ ohun tó ṣòro fún gbogbo blockchain.
+Ìkọ̀kọ̀ lẹ́yìn quantum dà bí fífi titiipa tuntun sípò èyí tó ní àpẹrẹ tí a kò retí pé irinṣẹ́ tuntun yóò lè fọ́.
 
-Awọn italaya ti o wọpọ pẹlu:
+Fún blockchain, ríròpo titiipa náà ṣòro nítorí gbogbo Àpò Owó, nódù, ilé paṣípààrọ̀, àti ẹ̀rọ hardware gbọ́dọ̀ lóye àpẹrẹ tuntun náà.
 
-- Awọn bọtini ati awọn ibuwọlu ti o tobi ju
-- Awọn iṣowo nla
-- Awọn idiyele idanwo ti o ga julọ
-- Lilo bandiwidi diẹ sii
-- Awọn ayẹwo aabo tuntun
-- Atilẹyin apamọwọ ohun elo
-- Iṣẹ́ àpò owó alagbeka
-- Ìṣọ̀kan pàṣípààrọ̀ àti ìtọ́jú
-- Àwọn ìpamọ́ tí ń jó nígbà ìṣíkiri
-- Àdéhùn àwùjọ lórí àwọn àyípadà ìfohùnṣọ̀kan
+### Àpẹẹrẹ 2: Àpótí Ẹ̀rí Ìsanwó Gbogbogbò
 
-Fún Zcash, apá tó ṣòro jùlọ kì í ṣe pé kí owó náà ṣeé ná nìkan ni. Apá tó ṣòro jùlọ ni kí owó náà ṣeé ná nígbà tí a bá ń pa àṣírí mọ́, èyí tó mú kí Zcash yàtọ̀.
+Dátà blockchain gbangba dà bí fífi gbogbo ẹ̀rí ìsanwó sínú àpótí gbogbogbò títí láé. Bí kò tilẹ̀ sí ẹni tó lè ka gbogbo àpẹẹrẹ rẹ̀ lónìí, àwọn irinṣẹ́ ọjọ́ iwájú lè mọ̀ sí i lọ́jọ́ iwájú.
+
+Zcash tí a dáàbò bò ń gbìyànjú láti yẹra fún títẹ àwọn ẹ̀rí ìsanwó wọ̀nyẹn jáde láti ìbẹ̀rẹ̀. Èyí ń ran Àṣírí fún àkókò gígùn lọ́wọ́, ṣùgbọ́n a ṣì gbọ́dọ̀ ṣe àyẹ̀wò titiipa tó ń dáàbò bo ètò tí a dáàbò bò fún ọjọ́ iwájú quantum.
+
+### Àpẹẹrẹ 3: Ètò Ọ̀nà Àbáyọ
+
+Ìgbàpadà dà bí ṣíṣe ètò ọ̀nà àbáyọ kí iná tó ṣẹlẹ̀. O nírètí pé o kò ní nílò rẹ̀, ṣùgbọ́n ó láàbò pọ̀ sí i láti ṣe é ní kùtùkùtù dípò nígbà pàjáwìrì.
+
+ZIP 2005 bá èrò yìí mu fún àwọn Ẹyọ-owó Orchard.
+
+## Ohun Tí Àwọn Olùlò Lè Ṣe Lónìí
+
+Kò sí ìdí tí àwọn olùlò fi yẹ kí wọ́n bẹ̀rù. Àwọn kọ̀ǹpútà quantum gbogbogbò tó tóbi tó láti fọ ìkọ̀kọ̀ blockchain tí a ti fi sí iṣẹ́ kò sí lónìí.
+
+Síbẹ̀, àwọn ìṣe tó dára ṣì ń ṣèrànwọ́:
+
+- Bí ó bá ṣeé ṣe, lo Zcash tí a dáàbò bò.
+- Má ṣe tún lo àdírẹ́sì kan.
+- Máa ṣe àtúnṣe Àpò Owó.
+- Máa tẹ̀lé àwọn ìkéde Ìmúdójúìwọ̀n nẹ́tíwọ́ọ̀kì Zcash.
+- Máa ṣọ́ra fún ZIP àti ìtọ́sọ́nà Àpò Owó nípa ìgbàpadà tàbí ìṣípadà.
+- Má ṣe rò pé iṣẹ́ gbangba ní Àṣírí.
+- Má ṣe gbé owó lọ nítorí ọ̀rọ̀ tí kò dájú; dúró de ìtọ́sọ́nà tó ṣe kedere láti ọ̀dọ̀ àwọn Olùdàgbàsókè Sọ́fítíwè Zcash àti àwọn ẹgbẹ́ Àpò Owó tí a fọkàntán.
+
+## Àwọn Ìpèníjà
+
+Ìmúdójúìwọ̀n lẹ́yìn quantum ṣòro fún gbogbo blockchain.
+
+Àwọn ìpèníjà tí ó wọ́pọ̀ ni:
+
+- Àwọn kọ́kọ́rọ́ àti ìfọwọ́sí tó tóbi sí i
+- Àwọn Ìṣípò Owó tó tóbi sí i
+- Owó ìfìdí múlẹ̀ tó ga sí i
+- Lílo agbára ìfiránṣẹ́ tó pọ̀ sí i
+- Àwọn àyẹ̀wò ààbò tuntun
+- Àtìlẹ́yìn hardware wallet
+- Iṣẹ́ Àpò Owó alágbèéká
+- Ìṣọ̀kan àwọn ilé paṣípààrọ̀ àti ìtọ́jú owó
+- Jíjá Àṣírí nígbà ìṣípadà
+- Ìfohùnṣọ̀kan àwùjọ lórí àwọn àyípadà Ìfohùnṣọ̀kan
+
+Fún Zcash, apá tó nira jù kì í ṣe mímú kí owó ṣì ṣeé ná nìkan. Apá tó nira ni mímú kí owó ṣì ṣeé ná nígbà tí a ń pa Àṣírí tí ó sọ Zcash yàtọ̀ mọ́.
 
 ## Àkótán
 
-Àwọn kọ̀ǹpútà Quantum lè ní ewu ìkọ̀ǹpútà kan tí àwọn blockchain ń lò nígbẹ̀yìn gbẹ́yín. Ìkọ̀ǹpútà post-quantum ni ìdáhùn pípẹ́, ṣùgbọ́n ó gbọ́dọ̀ wà ní ìṣọ́ra.
+Àwọn kọ̀ǹpútà quantum lè halẹ̀ sí díẹ̀ lára ìkọ̀kọ̀ tí blockchain ń lò ní ọjọ́ iwájú. Ìkọ̀kọ̀ lẹ́yìn quantum ni ìdáhùn fún àkókò gígùn, ṣùgbọ́n a gbọ́dọ̀ fi í sí iṣẹ́ pẹ̀lú ìṣọ́ra.
 
-Zcash kò tíì dé ìpele-ìpele-ìpele mọ́ lónìí. Síbẹ̀síbẹ̀, Zcash ní àwọn agbára tó wúlò: àwọn ìṣòwò tí a dáàbò bo dín ìfarahàn gbogbo ènìyàn kù, nẹ́tíwọ́ọ̀kì náà ní ìtàn àwọn àtúnṣe ìkọ̀kọ̀, àti ìwádìí lọ́wọ́lọ́wọ́ bíi ZIP 2005 àti Project Tachyon ti wà fún àwọn ewu quantum lọ́jọ́ iwájú.
+Zcash kò tíì ní ààbò lẹ́yìn quantum ní kíkún lónìí. Síbẹ̀, Zcash ní àwọn agbára tó wúlò: àwọn Ìṣípò Owó tí a dáàbò bò dín ohun tí gbogbo ènìyàn lè rí kù, nẹ́tíwọ́ọ̀kì náà ní ìtàn àwọn Ìmúdójúìwọ̀n ìkọ̀kọ̀, àti pé ìwádìí àti àwọn àbá lọ́wọ́lọ́wọ́—pẹ̀lú ZIP 2005 / ìgbàpadà Ironwood, àbá ìfọwọ́sí gbangba Bonsai, Project Tachyon, àti Project Epoch—ti ń múra sílẹ̀ fún àwọn ewu quantum ọjọ́ iwájú.
 
-Fún àwọn olùbẹ̀rẹ̀, èrò pàtàkì náà rọrùn: ìpamọ́ lónìí dín ìfarahàn dátà lọ́jọ́ iwájú kù, àti àwọn àtúnṣe oníṣọ̀ọ́ra lè ran Zcash lọ́wọ́ láti gbéra sí ààbò tó lágbára ní àkókò quantum láìsí ìyípadà lílò.
+Fún àwọn olùbẹ̀rẹ̀, èrò pàtàkì náà rọrùn: Àṣírí lónìí dín dátà ọjọ́ iwájú tí a lè rí kù, àwọn Ìmúdójúìwọ̀n tó ní ìṣọ́ra sì lè ran Zcash lọ́wọ́ láti lọ sí ààbò tó lágbára sí i ní àsìkò quantum láì fi ìrọ̀rùn lílo rúbọ.
 
-## Àwọn ojú ìwé tó jọra
+## Àwọn Ojúewé Tó Jọmọ́
 
-- [Ṣé Zcash Post-Quantum ni?](/zcash-tech/is-zcash-post-quantum) - Ohun ti Ironwood yipada, ohun ti o tun han, ati tabili ipo ọjọ kan
-- [Àwọn Adágún Tí A Dáàbò Bo](/using-zcash/shielded-pools) - Báwo ni àwọn ìṣòwò tí a fi ààbò Zcash ṣe ń dáàbò bo àwọn àlàyé ìṣòwò náà
-- [Halo](/zcash-tech/halo) - Eto ẹri Zcash's laisi eto ti o gbẹkẹle
-- [Àwọn ZKP àti zk-SNARKs](/zcash-tech/zk-snarks) - Bawo ni awọn ẹri imọ-odo ṣe n ṣiṣẹ ni Zcash
-- [Àwọn Kọ́kọ́rọ́ Wíwo](/zcash-tech/viewing-keys) - Bawo ni ifihan yiyan ṣe n ṣiṣẹ fun Zcash ti a daabobo
-- [Àwọn Ohun Ìní tí a fi ààbò Zcash ṣe](/zcash-tech/zcash-shielded-assets) - Awọn ohun-ini aabo ọjọ iwaju ati atilẹyin dukia ikọkọ
+- [Ṣé Zcash Lẹ́yìn Quantum?](/zcash-tech/is-zcash-post-quantum) - Ohun tí Ironwood ti yí padà, ohun tí kò tíì ní ààbò, àti tábìlì ipò tó ní ọjọ́
+- [Àwọn Púùlù Tí A Dààbò Bò](/using-zcash/shielded-pools) - Bí àwọn Ìṣípò Owó Zcash tí a dáàbò bò ṣe ń dáàbò bo kúlẹ̀kúlẹ̀ Ìṣípò Owó
+- [Halo](/zcash-tech/halo) - Ètò ẹ̀rí Zcash láìsí trusted setup
+- [ZKP àti zk-SNARKs](/zcash-tech/zk-snarks) - Bí àwọn ẹ̀rí zero-knowledge ṣe ń ṣiṣẹ́ ní Zcash
+- [Viewing Key](/zcash-tech/viewing-keys) - Bí Ìṣàfihàn Àṣàyàn ṣe ń ṣiṣẹ́ fún Zcash tí a dáàbò bò
+- [Zcash Àwọn Dúkìá Tí A Dààbò Bò](/zcash-tech/zcash-shielded-assets) - Àwọn dúkìá ọjọ́ iwájú tí a dáàbò bò àti àtìlẹ́yìn dúkìá aládàáni
 
-## Àwọn ìtọ́kasí
+## Àwọn Ìtọ́kasí
 
-- [NIST: Àwọn ìlànà ìfipamọ́ lẹ́yìn-ìwọ̀n àkọ́kọ́ tí a parí](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
-- [Iṣẹ́ Àgbékalẹ̀ Ìkọ̀kọ̀ NIST Post-Quantum](https://csrc.nist.gov/projects/post-quantum-cryptography)
-- [ZIP 2005: Àtúnṣe Orchard Quantum](https://zips.z.cash/zip-2005)
-- [Iṣẹ́ Tachyon](https://tachyon.z.cash/)
-- [Ìlànà Ìlànà Zcash](https://zips.z.cash/protocol/protocol.pdf)
+- [NIST: Àwọn ìlànà ìkọ̀kọ̀ lẹ́yìn quantum àkọ́kọ́ tí a parí](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
+- [Project Ìkọ̀kọ̀ Lẹ́yìn Quantum ti NIST](https://csrc.nist.gov/projects/post-quantum-cryptography)
+- [ZIP 2005: Ìgbàpadà Quantum ti Orchard](https://zips.z.cash/zip-2005)
+- [Project Tachyon](https://tachyon.z.cash/)
+- [Bonsai (àbá Zakura)](https://bonsai.zakura.com/)
+- [Epoch: Ìkọ̀kọ̀ Tí Yóò Wà Ní Ààbò Ọjọ́ Iwájú fún Zcash (Shielded Labs)](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/)
+- [Sipesifikesonu Ìlànà Zcash](https://zips.z.cash/protocol/protocol.pdf)
 - [Ìwé Halo 2](https://zcash.github.io/halo2/)

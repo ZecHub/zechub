@@ -2,75 +2,54 @@
 
 # Shade Protocol
 
-![Shade Protocol Logo](/content-images/Af8EzlNiwGr4FTFX7oqdBuE-71316827d0.webp)
+Shade Protocolは、Secret Network上に構築されたプライバシー保護型（privacy-preserving）のDeFiエコシステムでした。ガバナンスおよびトレジャリー用トークン、プライバシー重視のステーブルコイン、レンディング、スワップを提供し、残高とトランザクションは暗号化された状態に保たれていました。
 
-## Shade Protocolとは何ですか？
+> **ステータス：縮小中です。** 2026年6月、Shadeチームは、プロトコルがメンテナンスモードに移行すると発表しました。ShadeX、SILKの発行、ボンド、分析機能、SHDのステーキングは段階的に終了され、チームは別個のレンディング製品であるFeatherに注力しています（[Featherへの道](https://forum.shadeprotocol.io/t/the-road-to-feather/593)）。SHD保有者はトークンをバーンして、将来のFeatherの割り当てに登録できましたが、割り当て量の保証はありませんでした。この登録期間はその後前倒しされ、終了しています（[CryptoSlate、2026年8月21日](https://cryptoslate.com/holders-face-permanent-token-destruction-with-no-guarantee-of-value-as-immediate-deadline-looms-for-shades-privacy-protocol/)）。これとは別に、SCRT Labsは2026年9月1日にSecret L1の独自開発を終了すると発表しました。このページは、Shadeがどのようなものだったかを記録するために残されています。現在利用できるプライバシーツールのガイドとして使用しないでください。
 
-Shade Protocolは、ユーザーのプライバシー（privacy）とセキュリティを確保しながら、金融商品の一式を提供することを目指すプライバシー保護型DeFi（分散型金融）のエコシステムです。Secret Network上に構築されたShade Protocolは、ステーブルコイン、合成資産、レンディングプラットフォームなどのツール（tools）をユーザーに提供する、プライバシー重視の金融環境の構築に焦点を当てています。Shade Protocolの主力商品は、プライバシー機能と価格安定性を組み合わせたSilk Stablecoinです。
+## Shadeとは
 
-## 使用技術
-
-**Secret Network**
-
-Shade Protocolは、プライバシー保護型スマートコントラクトを提供するレイヤー1ブロックチェーン（blockchain）、Secret Network上に構築されています。Secret Networkは暗号化（encryption）された入力、出力、状態を使用してトランザクション（transaction）のプライバシーを確保し、ユーザーデータが公開台帳にさらされないよう保護します。
+Shadeは、Cosmosベースのレイヤー1であるSecret Network上で稼働していました。Secret Networkは**暗号化されたスマートコントラクト**を備えていました。コントラクトの入力、出力、状態は暗号化されるため、データは公開台帳に記録されません。開発者はSecret上で暗号化データを扱うアプリを構築でき、クロスチェーンメッセージングを通じて、ほかのブロックチェーン上にも構築できました。
 
 ![Secret Network Diagram](/content-images/1-yyZ5hFOw6z8zXX_rgJn5iw-9091067aa1.webp)
 
-Secret Networkにより、developerはSecret上でネイティブに、またクロスチェーン（cross-chain）通信を通じて他のブロックチェーン上でも、暗号化されたデータを用いる分散型アプリケーションを構築でき、Web3の強力な新たなユースケース（use case）を実現できます。
+また、標準的なCosmosの2つのコンポーネントも使用していました。
 
-**Cosmos SDKとTendermint Core**
-
-Cosmosは、TendermintやCosmos SDKといった新しいツールを用いて、これらのブロックチェーンを構築するためのより優れた現代的な方法を定義することで、異種ブロックチェーンを相互接続するために作られました。  
-このプロトコルは、スケーラブルで相互運用可能なブロックチェーンアプリケーションを構築するためのモジュラー型フレームワークであるCosmos SDKを使用しています。これによりShade Protocolは、Cosmosエコシステムの堅牢性と相互運用性の恩恵を受けられます。
+- **Cosmos SDK**は、相互運用可能なブロックチェーンを構築するためのモジュール式フレームワークです。
+- **Tendermint Core**は、高速なファイナリティを備えたビザンチン障害耐性（BFT）コンセンサスを提供します。
 
 ![Cosmos SDK and Tendermint Core Diagram](/content-images/83dfbb311bfd6ce22d1c9468160d8e33b4c5ce8e-ed16bb7658.webp)
 
-コンセンサス（consensus）とネットワークセキュリティのために、Shade Protocolはビザンチン障害耐性（BFT）コンセンサスを提供するTendermint Coreを採用し、高いセキュリティと迅速なファイナリティを確保しています。
+これらを組み合わせることで、Shadeは、より広範なCosmosエコシステムの一員であり続けながら、暗号化されたトランザクション、プライベートな資産管理、選択的開示を提供できました。
 
-**プライバシー保護型分散型金融**
+## 2種類のトークン
 
-プライバシー保護型DeFiは、暗号化されたトランザクション、ゼロ知識（zero-knowledge）proof、プライベートスマートコントラクトといった高度な暗号技術を活用し、ブロックチェーンネットワーク上でユーザーのプライバシーとデータの機密性を維持します。Secret Networkのsecret contractsや、相互運用性のためのCosmos SDKなどの技術を用いることで、これらのソリューションは機密トランザクション、プライベートな資産管理、選択的開示（selective disclosure）を可能にし、金融活動の安全性を維持しつつプライバシー規制への準拠を実現します。このアプローチは、プライバシー基準を守りながら、ユーザーを追跡や不正から保護し、分散型の金融的自由を提供します。
+| トークン | 役割 |
+| --- | --- |
+| **Shade（SHD）** | トレジャリー、ガバナンス、収益分配のためのトークンです。ステーキング、ガバナンス提案、流動性提供、ボンドに使用されました。 |
+| **Silk（SILK）** | プライバシー重視のステーブルコインです。単一の通貨を追跡するのではなく、通貨（USD、CAD、EUR、JPY）に金とBitcoinを加えた加重バスケットにペッグされ、単一のペッグへの依存を避けていました。 |
 
-## アプリケーション
-
-**ShadeとSilkのトークン（token）**
-
-Shade Protocolは、2つの主要トークンであるShade（$SHD）とSilk（$SILK）にビューイングキー（viewing key）を利用しています。Shade（$SHD）は、エコシステム内でトレジャリー（treasury）、ガバナンス（governance）、収益分配トークンとして複数の役割を担います。ステーキング（staking）、ガバナンス提案、流動性の提供、トランザクション、ボンド（bond）に使用されます。一方、Silk（$SILK）はプロトコルのプライバシー重視のステーブルコインであり、金、Bitcoin、米ドル、ユーロ、円などの多様なグローバル通貨およびコモディティのバスケットにペッグされています。
+どちらのトークンも**ビューイングキー（viewing keys）**を使用していたため、所有者が共有を選ばない限り、残高は非公開でした。
 
 ![Shade and Silk Tokens - Part 1](/content-images/9wTrxCdx8AoRcCwsGub13QXuY-807ed3b400.webp)
 
 ![Shade and Silk Tokens - Part 2](/content-images/IUC9YWfErTebCBsMkdbCnjSWGEY-4ed6d5cedf.webp)
 
-### プライバシー
+## 提供していたもの
 
-ユーザーがShade Protocolを選ぶ主な理由の1つは、同サービスが提供するプライバシーです。Shade上のトランザクションは公開ビューからシールドされた状態に保たれ、金融データの機密性を確保します。トランザクションの詳細が誰にでも見える従来の公開型（transparent）ブロックチェーンとは異なり、Shade Protocolトークンは暗号化された入力、出力、状態を利用するため、機密情報は詮索の目から隠されます。これによりユーザーのプライバシーとセキュリティが強化され、個人情報やトランザクション履歴を公開することなく金融活動に参加できるようになり、潜在的な脅威から保護され、金融上の機密性が維持されます。
-
-### 安定した価値
-
-Silk Stablecoinは価格安定性を提供します。これは、暗号資産にしばしば伴うボラティリティを避けたいユーザーにとって重要です。Silkは資産のバスケットにペッグされており、長期にわたる価値の維持に役立ちます。すべてのステーブルコインは特定の源泉から価値を得ており、通常は米ドルにペッグされています。しかし、このアプローチには大きく、しばしば認識されていないリスクがあります。Silkは、米ドルのような単一の価値ペッグに依存せず、世界的なボラティリティの中でも安定性を維持することで、これらのリスクを軽減します。代わりに、Silkの価値はSilk Currency Basketとして知られる加重インデックスに基づいています。このバスケットには、グローバル通貨（USD、CAD、EUR、JPY）と、Bitcoinや金などのコモディティが含まれます。複数の通貨と資産を組み込むことで、Silkは個別の通貨と比較してより高いペッグ安定性を実現します。広範な研究とテストにより、信頼できる価値保存手段である金とBitcoinは従来の通貨を上回ることが示されており、バスケットへの採用が正当化されています。
-
-### 分散化
-
-DeFiプラットフォームとして、Shade Protocolは中央集権的な管理なしに運営され、ユーザーに金融上の自律性を提供します。Shade Protocolの分散型（decentralized）ガバナンスにより、トークン保有者のコミュニティは意思決定プロセスに直接参加できます。トークン保有者は変更を提案し、施策に投票し、プロトコルの開発と方向性に貢献できます。これにより、管理は中央機関に保持されるのではなく、多様な利害関係者グループに分散されます。ブロックチェーン技術を活用することで、ガバナンスプロセスは透明性、安全性、不変性を備え、より包括的で回復力のあるエコシステムを育みます。
-
-### 相互運用性
-
-Cosmosエコシステムの一部であることは、Shade Protocolが他のブロックチェーンと容易に相互作用できることを意味し、流動性を高め、ユーザーが異なるネットワーク間で資産を活用するより多くの機会を提供します。Secret Networkのプライバシー保護技術を活用することで、Shade Protocolはこれらのクロスチェーン活動において機密性と完全性を維持します。この相互運用性は、分散型アプリケーションの柔軟性と機能性を高めるだけでなく、より相互接続され堅牢なブロックチェーンエコシステムを育み、孤立したネットワークへの依存を減らし、分散型金融ソリューションのより幅広い採用を促進します。
+- **プライバシー。** 入力、出力、状態が暗号化され、残高やトランザクション履歴は公開台帳に記録されませんでした。
+- **安定した価値。** Silkは米ドルに依存せず、Silk通貨バスケットを利用して価値の維持を目指していました。チームは、金とBitcoinのほうが従来の通貨より価値を維持できると主張していました。
+- **分散型ガバナンス。** トークン保有者は変更を提案し、プロトコルの方針に投票できました。
+- **相互運用性。** Cosmosエコシステムの一員であることで、Shadeは、送金の機密性を保ちながら、ほかのチェーンとやり取りできました。
 
 ![Interoperability Diagram](/content-images/3zIwSJHEwP9tkn4aI0do0lhgFTE-2aed930de0.webp)
 
-## 結論
+## ここに掲載されている理由
 
-Shade ProtocolはDeFi分野における先駆的なプロジェクトであり、堅牢な技術に基づいて構築されたプライバシー重視の金融ソリューションを提供しています。プライバシー機能を備えたステーブルコインを提供し、包括的な金融ツール群を開発することで、Shade Protocolはセキュリティ、安定性、分散化を重視するユーザーのニーズに応えることを目指しています。
+ShadeはZcashとは別のプロジェクトです。DeFiに、同様の考え方である暗号化された状態と選択的開示を適用していたため、ほかのプライバシーツールとともに掲載されています。現在、プライベートにスワップしたり価値を保有したりする方法をお探しの場合は、利用する前に各プロジェクトの最新状況を確認し、検証できるツールを優先してください。
 
-Shade Protocolの結束性と価値捕捉の原則は、安定性とシームレスなユーザー体験のための強固な基盤を提供し、DeFiプロトコルにおける将来のリーダーとして位置付けています。適応性と拡張性を備えたガバナンス、および新たなShade Protocolプリミティブを導入するための明確に定義されたロードマップにより、急速な成長の可能性は間違いなく非常に大きいです。
+## リンク
 
-#### 参照リンク
- 
-[Shade Protocolウェブサイト](https://shadeprotocol.io/)
-
-[Medium（Shade Protocol）](https://medium.com/@shadeprotocoldevs/what-is-shade-protocol-efc1ef7aeabf)
-
-[Altcoin Buzz.io](https://web.archive.org/web/20250319054025/https://www.altcoinbuzz.io/reviews/what-is-shade-protocol/)
-
-[Messari.io](https://messari.io/project/shade/profile)
+- [Shade Protocolのウェブサイト](https://shadeprotocol.io/)
+- [Featherへの道](https://forum.shadeprotocol.io/t/the-road-to-feather/593)
+- [Shade Protocolとは？（Medium）](https://medium.com/@shadeprotocoldevs/what-is-shade-protocol-efc1ef7aeabf)
+- [Messariのプロフィール](https://messari.io/project/shade/profile)
