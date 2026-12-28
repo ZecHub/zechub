@@ -126,7 +126,7 @@ MPP follows the HTTP **402 Payment Required** flow:
 Sessions are the primary interaction pattern. The agent deposits a balance on-chain once, receives a bearer token, and uses it for all subsequent requests at zero latency.
 
 ```
-Agent  ->  deposit 100,000 zat           (on-chain, ~75s one-time)
+Agent  ->  deposit 100,000 zat           (on-chain, ~25s one-time)
 Agent  ->  open session                  (bearer token issued)
 Agent  ->  GET /api/query + bearer       (instant, balance deducted)
 Agent  ->  GET /api/query + bearer       (instant, balance deducted)
