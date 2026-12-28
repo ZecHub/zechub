@@ -45090,7 +45090,7 @@
       "src_commit": "d9c6b4df1c5f7e2798463d13a72b1fb9180650a8",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-6-luna",
       "edited": false
     }
   },
