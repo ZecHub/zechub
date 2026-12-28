@@ -15,7 +15,7 @@ O stack mudou bastante em 2026. O zcashd, que operou a rede durante a maior part
 |:--|:--|:--|
 | Nó integral | Zebra ou Zakura | [O livro do Zebra](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
 | Carteira de nó integral | Zallet, em beta | [O livro da Zallet](https://zcash.github.io/zallet/) |
-| Servidor de carteira leve | Zaino ou lightwalletd | [Zaino](https://github.com/zingolabs/zaino), [lightwalletd](https://github.com/zcash/lightwalletd) |
+| Servidores de carteira leve | Várias opções | [Página de carteiras leves](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
 | Bibliotecas de carteira | Os crates do librustzcash | [librustzcash](https://github.com/zcash/librustzcash) |
 | Mobile | SDKs para Android e iOS | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | Especificação | Especificação do protocolo e ZIPs | [zips.z.cash](https://zips.z.cash) |
@@ -74,23 +74,19 @@ Para a criptografia subjacente, leia [O livro do halo2](https://zcash.github.io/
 
 ## Testnet
 
-A testnet é uma chain separada com moedas sem valor, chamadas TAZ. Tanto o Zebra quanto o Zakura podem rodar nela, e o [guia da testnet](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html) aborda a configuração do nó.
+A testnet é uma chain separada com moedas sem valor, chamadas TAZ. Tanto o Zebra quanto o Zakura podem rodar nela, e o [guia da testnet](https://zechub.wiki/using-zcash/testnet) aborda a configuração do nó.
 
-O [testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/) é um explorador de blocos da testnet que funciona, com um equivalente para a mainnet em [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/).
+O [testnet.zecblock.com](https://testnet.zecblock.com/) é um explorador de blocos da testnet funcional, desenvolvido por ZecBlock (anteriormente CipherScan), com um equivalente para a mainnet em [zecblock.com](https://zecblock.com/). A [API REST](https://api.testnet.zecblock.com/v1/blocks) da testnet e o endpoint lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) estão listados no README [ZecBlock](https://github.com/Kenbak/zecblock#testnet).
 
-Obter TAZ é a parte complicada, porque os faucets indicados na documentação mais antiga pararam de responder. O [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz) é um faucet mantido pela comunidade que executa "seu próprio nó, carteira e minerador", paga "gotas blindadas z2z" e controla as solicitações com "prova de trabalho no navegador em vez de um fornecedor de captcha". Ele é open source sob a licença MIT. Se ele estiver indisponível, pergunte no Zcash de P&D Discord, que é o que a própria documentação do Zcash sugere.
-
-## Documentação geral
-
-A [documentação do Zcash](https://zcash.readthedocs.io/en/latest/) ainda é a fonte única mais abrangente, cobrindo conceitos do protocolo, integração e mineração. Leia-a com certo cuidado. Ela é versionada com base no zcashd, então partes dela descrevem um nó que não está mais em execução, enquanto as seções sobre o protocolo e sobre light client continuam úteis. O [modelo de ameaças do aplicativo de carteira Zcash](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html) que está lá vale a pena ser lido antes de projetar qualquer coisa que afete a privacidade do usuário.
-
-Se você é novo em blockchains em geral, [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook) é a recomendação habitual para os fundamentos comuns e pode ser lido gratuitamente na íntegra. Ele não aborda transações blindadas.
+Consulte nossa página Faucet para obter TAZ: [aqui](https://zechub.wiki/using-zcash/faucets)
 
 ## Outras ferramentas mencionadas por desenvolvedores
 
 O [Arti](https://docs.rs/arti/latest/arti/) é a implementação em Rust do Tor, usada pelo zcash_client_backend para rotear o tráfego da carteira. O [Tailscale](https://github.com/tailscale/tailscale) costuma ser citado para se conectar a um nó que você mesmo executa. O [warp2](https://github.com/hhanh00/warp2) é uma implementação de sincronização rápida feita por Hanh, embora não seja atualizado desde 2023.
 
 Se você desenvolve com um agente de programação de IA, [Zcash Habilidades de agente](/guides/zcash-agent-skills) abrange o zcash-skills de Zcash Labs: notas sobre a stack atual (Zakura, Ironwood, light clients, zcash.js) que o agente lê antes de escrever código. Confira as datas de verificação delas nas páginas de atualização da rede.
+
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) tem ZIP 320 vetores de teste de endereços TEX, incluindo as entradas inválidas que os parsers interpretam incorretamente, com um codec de referência (MIT).
 
 ## Comunidade e eventos
 
@@ -106,4 +102,4 @@ Mantidos porque artigos mais antigos apontam para eles e porque ainda são a ref
 
 Se você tem um recurso para adicionar ou encontrar algo aqui que esteja desatualizado, abra uma issue ou um pull request. As equipes nem sempre têm capacidade de manter tudo atualizado, e apontar os problemas que você encontrou ajuda a orientar os guias.
 
-**Última atualização:** agosto de 2026
+**Última atualização:** dezembro de 2026

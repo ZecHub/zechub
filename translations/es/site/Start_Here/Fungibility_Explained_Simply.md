@@ -81,7 +81,7 @@ ZEC comprado en un exchange suele llegar a una dirección transparente. Primero 
 
 ## Recursos
 
-- [Miller contra Race (1758) 1 Burr 452, resumen del caso](https://swarb.co.uk/miller-v-race-1758/)
+- [Miller contra Race (1758) 1 Burr 452, sentencia](https://vlex.co.uk/vid/miller-v-race-803121617)
 - [CoinDesk: Alguien está troleando a famosos al enviarles ETH desde Tornado Cash (agosto de 2022)](https://www.coindesk.com/policy/2022/08/09/someone-is-trolling-celebs-by-sending-eth-from-tornado-cash/)
 - [The Block: Aave afirma que censurar direcciones de billeteras on-chain requeriría el consenso de la DAO (agosto de 2022)](https://www.theblock.co/post/163586/aave-says-on-chain-wallet-address-censorship-will-require-dao-consensus)
 - [Tesoro de EE. UU.: Tornado Cash sale de la lista de sanciones (marzo de 2025)](https://content.govdelivery.com/accounts/USTREAS/bulletins/3d80cdc)
@@ -90,7 +90,7 @@ ZEC comprado en un exchange suele llegar a una dirección transparente. Primero 
 
 ## Páginas relacionadas
 
-- [¿Quién puede ver tu pago en Zcash?](/start-here/who-can-see-your-zcash-payment)
+- [¿Quién puede ver tu Zcash payment?](/start-here/who-can-see-your-zcash-payment)
 - [Pools blindados](/using-zcash/shielded-pools)
 - [Claves de visualización](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

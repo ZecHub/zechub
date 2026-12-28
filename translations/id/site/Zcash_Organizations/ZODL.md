@@ -62,6 +62,7 @@ ZODL adalah dompet seluler kustodial mandiri yang dirancang untuk transaksi Zcas
 - **Pesan Terenkripsi:** Privasi tingkat Zcash untuk memo terlindungi bersamaan dengan atau secara independen dari transaksi
 - **Alamat Terpadu:** Manajemen alamat yang disederhanakan di seluruh pool Transparan, Sapling, dan Orchard
 - **Dukungan Tor:** Peningkatan privasi tingkat jaringan untuk penyiaran transaksi
+- **Koneksi Privat (OHTTP):** Sejak Android 3.20.0, permintaan ke server dompet secara default melewati relay [Oblivious HTTP](/zcash-tech/oblivious-http), sehingga server ZODL tidak melihat alamat IP Anda
 
 **Komitmen Privasi:**
 - Tidak ada pelacakan aktivitas dompet, riwayat transaksi, atau perilaku pengguna

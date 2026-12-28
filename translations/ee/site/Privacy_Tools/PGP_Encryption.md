@@ -5,49 +5,49 @@
 
 # Pretty Good Privacy (PGP)
 
-Pretty Good Privacy (PGP) nye cryptographic software package si wɔa nɔnɔme si le dediee be ameawo naɖo ka ɖe wo nɔewo dzi le mɔ siwo menye dediee o dzi. PGP zã ɣaɣlaŋlɔŋlɔ [encryption] kple asidede agbalẽ te [signature] siwo le digital me ƒe ɖoɖo, be ɖeɖe ame si woɖo nu ɖo na la koe woate ŋu axlẽ nyawo, eye be ame si dɔe ɖo la nye ame si wòle be yeanye.
+Pretty Good Privacy (PGP) nyea ɖɔwɔnu si wɔa kɔdɔ wɔ nya ɣaɣlaŋlɔŋlɔ me, eye wòna be wòate ŋu ado go ɖe mɔ siwo me dedie mele o dzi. PGP zã ɣaɣlaŋlɔŋlɔ kple asidede agbalẽ te siwo le digital me ƒe nɔnɔme be wòakpɔ egbɔ be nuŋlɔɖi la ɖo ame si wòle be wòaxɔe la ko gbɔ, eye be ame si dɔe ɖo lae nye ame si wògblɔ be yewoe.
 
-> **Kpɔa eƒe mɔkpɔkpɔwo.** PGP ɣla nyagblɔɖi ƒe ŋutilã kple nu siwo woɖo kpe eŋu. Eŋla ame si le ŋlɔm na ame ka, alo nyagblɔɖi ƒe taɖodzinu la o, eye megana forward secrecy o: ne ame aɖe kpe wò private key le etsɔ megbe la, ate ŋu axlẽ nyagblɔɖi xoxo siwo wòɖe ɖe disk dzi. Ne èle nuƒoƒo le ɖoɖo me la, kpɔ [Secure Messengers](/privacy-tools/secure-messengers).
+> **Se nu siwo wòate ŋu awɔ o.** PGP ɣla nuŋlɔɖi ƒe akpa si ŋu wòŋlɔ nya la kple nu siwo wòtsɔ kpe ɖe eŋu. Eɣla ame si ŋlɔ na ame ka o, alo taƒoƒo la, eye wòna forward secrecy hã o: ame sia ame si te ŋu kpɔ wò asidede agbalẽ te ɣaɣlaɖoɖo la emegbe ate ŋu axlẽ nya siwo xɔ ɖe diski dzi. Be wòatsɔ awɔ dɔmeƒoƒo si le fifia, kpɔ [Dɔmeƒoƒo Dɔwɔnu siwo ɣla Nya](/privacy-tools/secure-messengers).
 
-## dɔwɔnu [Tools]
+## Dɔwɔnu
 
 | Dɔwɔnu | Platform | Notes |
 | --- | --- | --- |
-| [GnuPG](https://gnupg.org/) | Linux, macOS, Windows | Dɔwɔnu si le free, eye eƒe code le open-source me, si nye reference implementation. Le Windows la, eƒe package me le [Gpg4win](https://www.gpg4win.org/), eye le macOS la, eƒe package me le [GPG Suite](https://gpgtools.org/). |
-| [Thunderbird](https://www.thunderbird.net/) | Windows, macOS, Linux | Woŋlɔ OpenPGP ɖe eme tso version 78, eye mele be woaxɔ software bubu aɖeke o. |
-| [Mailvelope](https://mailvelope.com/) | Chrome, Edge, Firefox | Browser ƒe add-on si free, eye eƒe code le open-source me, si kpe PGP ɖe webmail abe Gmail ene. |
+| [GnuPG](https://gnupg.org/) | Linux, macOS, Windows | Dɔwɔnu si me fexexe mele o, eye wò nye open-source ƒe ŋgɔgbeɖeɖe. Le Windows la, eƒe me le [Gpg4win](https://www.gpg4win.org/), eye le macOS la, eƒe me le [GPG Suite](https://gpgtools.org/). |
+| [Thunderbird](https://www.thunderbird.net/) | Windows, macOS, Linux | OpenPGP ɖoɖo le eme tso version 78, eyata software bubu aɖeke hia o. |
+| [Mailvelope](https://mailvelope.com/) | Chrome, Edge, Firefox | Browser ƒe add-on si me fexexe mele o, eye wò nye open-source, eye wòtsɔa PGP kpe ɖe webmail abe Gmail ene ŋu. |
 
-Wòate ŋu akpɔ mɔ bubuwo le [openpgp.org/software](https://www.openpgp.org/software/).
+Wòakpɔ mɔ bubuwo le [openpgp.org/software](https://www.openpgp.org/software/).
 
 ![PGP Tools](/content-images/44984a75-800a-4f7a-94a5-88827e39b431-c66ef53a2b.webp)
 
-## Wɔ wò keys
+## Wɔ wò mɔxexlẽ ŋkɔwo
 
-PGP zã key eve ƒe ha: **public key** si nàma ame bubuwo, kple **private key** si nàɣla.
+PGP zã mɔxexlẽ ƒe sɔ: **ŋkɔ si le kɔkɔe** si wòna ame bubuwo, kple **ŋkɔ si le vɔvɔ̃ me** si wòɣla.
 
 <PointList>
 
-<PointItem n="1" title="Ɖe wò PGP software ɖe eme">
+<PointItem n="1" title="Ʋu wò PGP software">
 
-Zã dɔwɔnu ɖeka tso esiwo le etame.
-
-</PointItem>
-
-<PointItem n="2" title="Wɔ key yeye">
-
-Zi **Generate Key** dzi, eye ŋlɔ wò ŋkɔ kple wò email gaɖoƒe ƒe dzesi [address].
+Zã dɔwɔnu ɖeka le esiwo le dzi la me.
 
 </PointItem>
 
-<PointItem n="3" title="Tia key ƒomevi">
+<PointItem n="2" title="Wɔ mɔxexlẽ yeye">
 
-Ne wò software na wò mɔ la, zã modern default (Curve25519). Ne ètia RSA la, zã bit 3072 alo si wu; 4096 nye nu si wozãna. Key si lolo wu la sesẽ wu, gake va se ɖe afisia ko.
+Zi **Generate Key** dzi, eye ŋlɔ wò ŋkɔ kple email gaɖoƒe ƒe dzesi.
 
 </PointItem>
 
-<PointItem n="4" title="De passphrase ɖe eŋu">
+<PointItem n="3" title="Tia mɔxexlẽ ƒe nɔnɔme">
 
-Zi **Generate** dzi. Passphrase si nàɖo la ɣla wò private key le disk dzi, eya ta wɔe be wò passphrase nadidi eye wòanye tɔwò ko.
+Lɔ̃ nɔnɔme yeye si wò nye default (Curve25519) ne wò software la ɖo wò nu. Ne wòtia RSA la, zã bits 3072 ƒe susɔe; 4096 nye nu si wò ŋu wòna. Mɔxexlẽ si didi la lolo wu, gake ne wò ɖo va se ɖe te ma dzi ko.
+
+</PointItem>
+
+<PointItem n="4" title="Tsɔ passphrase ɣlae">
+
+Zi **Generate** dzi. Passphrase si wòna la ɣla wò ŋkɔ si le vɔvɔ̃ me la ɖe diski dzi, eyata wɔe didi eye wònyo ɖeka.
 
 </PointItem>
 
@@ -57,40 +57,40 @@ Zi **Generate** dzi. Passphrase si nàɖo la ɣla wò private key le disk dzi, e
 
 ## Zã PGP na email
 
-Ne èle ŋlɔm na ame aɖe la, ehia be nàxɔ eƒe **public key**. Wò PGP dɔwɔnu zãe be yeatsɔ ɣaɣlaŋlɔŋlɔ wɔ nyagblɔɖi la, eye ne wowɔe vɔ la, ame si mele recipient la **private key** o la mate ŋu axlẽe o. Recipient la ɣaɣlaŋlɔŋlɔ tɔe le eya ŋutɔ ƒe private key zazã me.
+Be wòŋlɔ na ame aɖe la, wòhiã eƒe **ŋkɔ si le kɔkɔe**. Wò PGP dɔwɔnu zãe be wòɣla nya la, eye ame si me **ŋkɔ si le vɔvɔ̃ me** tɔ o la mate ŋu axlẽe o. Ame si xɔe la ɖea ɣaɣlaɖoɖo la ɖe eme kple eƒe ŋkɔ si le vɔvɔ̃ me.
 
 ![PGP Email](/content-images/dafb761d-f399-40c9-9323-526ba3bd0bc4-98503ad98b.webp)
 
-### ɣla email
+### Ɣla email
 
-1. Ɖe wò PGP software kple email si nèdi be nàɣla la ɖe eme.
-2. Tia recipient la ƒe public key.
+1. Ʋu wò PGP software kple email si wòle be wòɣla.
+2. Tia ame si wòle be wòaxɔe ƒe ŋkɔ si le kɔkɔe.
 3. Zi **Encrypt** dzi.
 
 ![Encrypt Email](/content-images/a06cd9da-8bc8-45e0-ae2b-83e45aa8163e-6edd4a03ea.webp)
 
 ![Encryption Flow](/content-images/da1499e9-fc87-46b2-93ed-28d43cf1fd86-86fdc87d10.webp)
 
-### ɣaɣlaŋlɔŋlɔ email
+### Ɖe email ɣaɣlaɖoɖo la ɖe eme
 
-1. Ɖe wò PGP software kple email si woɣla la ɖe eme.
+1. Ʋu wò PGP software kple email si wòɣla.
 2. Zi **Decrypt** dzi.
-3. Ŋlɔ wò passphrase. Wò private key anɔ wò keyring me; mele be nàpastee ɖe teƒe aɖeke o.
+3. Ŋlɔ wò passphrase. Wò ŋkɔ si le vɔvɔ̃ me la nɔa wò keyring me; mètsɔa ɖo afi aɖeke o.
 
 ![Decrypt Email](/content-images/beae714c-020f-4c1e-aa4f-3dd9430670cc-1e9d38f1ef.webp)
 
-## Mɔ siwo nyo wu
+## Nɔnɔme nyuiwo
 
-- **Ɖo ŋku ɖe wò private key nu nyuie.** Eyae nye key eve ƒe ha la me nu si vevie wu. Ame sia ame si xɔe la ate ŋu axlẽ nyagblɔɖi ɖe sia ɖe si woɣla na wò public key.
-- **Tsɔ passphrase sesẽ wɔ eŋu dedie.** Passphrase lae wɔa be ame si copy wò key file la mate ŋu azãe o.
-- **Ma wò public key na ame siwo nèka ɖe dzi**, le wo ŋkume alo le PGP keyserver dzi, eye de dzesi eƒe fingerprint kple eƒe ta la le mɔ bubu dzi hafi nàɖo ŋu eŋu.
-- **Wɔ revocation certificate ne èwɔa key la**, eye ɖoe ɖe offline, ale be nàte ŋu aɖe key la ɖa ne bu alo fia.
-- **Zã wò software si le yeyem.** Updates doa bug kple dedieɖe ƒe nyawo ɖa.
+- **Kpɔ wò ŋkɔ si le vɔvɔ̃ me la ŋu.** E nye akpa vevitɔ le sɔa me. Ame sia ame si kpɔe la ate ŋu axlẽ nya sia nya si wòɣla kple wò ŋkɔ si le kɔkɔe la.
+- **Tsɔ passphrase sesẽ aɣlae.** Passphrase lae wɔa be ame si kopia wò mɔxexlẽ ƒe fail la mate ŋu azãe o.
+- **Na wò ŋkɔ si le kɔkɔe la ame siwo ŋu wò lé dzi se**, ŋutɔŋutɔ alo le PGP keyserver dzi, eye kpɔ eƒe fingerprint kple eƒe etɔ to mɔ bubu dzi hafi nètsɔe zã.
+- **Wɔ revocation certificate** ne wòwɔ mɔxexlẽ la, eye ɣlae le afi si mele internet dzi o, ale be wòate ŋu aɖe mɔxexlẽ la ɖa ne wòbu alo wòfie.
+- **Zã wò software yeyewo.** Updates ɖea bugwo kple dedie ƒe nuvɔ̃wo ɖa.
 
 ![Best Practices 1](/content-images/39a6fae4-a9a1-4061-a97c-4a9b975f6383-eced005c8b.webp)
 
 ![Best Practices 2](/content-images/6c15d6bb-556b-4ff5-b647-3363c8cbb8fd-50ca49a070.webp)
 
-## Teƒe siwo wòakpɔ PGP le Zcash
+## Afikae wòkpɔa PGP le Zcash
 
-PGP nye mɔ si wozãna hã be woasign software releases aɖewo siwo nye Zcash tɔ. [verification guide](/guides/verifying-zcash-releases) la fia ale si nàte ŋu akpɔ GPG ƒe asidede agbalẽ te hafi nàwɔ download la dɔ.
+PGP hã nye mɔ̃ siwo me wozãna ana Zcash software releases ŋu asidede agbalẽ te. [verification guide](/guides/verifying-zcash-releases) fia ale si nàdzɔ GPG asidede agbalẽ te hafi nàwɔ dɔ kple nu si wòɖe ɖe anyi la.

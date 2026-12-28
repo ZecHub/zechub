@@ -61,7 +61,7 @@ A taƙaice, abin da ya fi muhimmanci shi ne rage ko kawar da zubar bayanai da ba
 
 
 <a href="">
-    <img src="/content-images/257788813-509f1139-7daa-4f95-bbb4-c53564f815d11477.webp" alt="" width="400" height="200"/>
+    <img src="/content-images/257788813-509f1139-7daa-4f95-bbb4-c53564-f815d11477.webp" alt="" width="400" height="200"/>
 </a>
 
 

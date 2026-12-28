@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - الموقع الإلكتروني: https://github.com/firoorg/FiroDEX-Desktop
 - الوصف: تطبيق للمقايضات الذرية على سطح المكتب. لم يعد قيد الصيانة: أرشف Firo مستودع FiroDEX-Desktop، وكان آخر إصدار له 0.8.2-beta (فبراير 2025).
@@ -121,9 +121,18 @@ ___
 
 ___
 
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- الموقع الإلكتروني: https://swap.shieldz.cash/swap/btc-to-zec
+- الوصف: مبادلات عبر السلاسل غير وصائية إلى ZEC ومنها. يتسابق كل عرض أسعار بين NEAR Intents وMaya Protocol، ويعرض كل مسار قبل أن ترسل. لا حاجة إلى حساب؛ تُعرض رسوم بنسبة 0.15% في عرض الأسعار. يُسلَّم ZEC إلى عنوان شفاف (t1 أو t3 أو tex1)، لذا احمه في محفظتك بعد ذلك.
+
+___
+
 ### Unpair
 
-<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - الموقع الإلكتروني: https://unpair.xyz
 - الوصف: قم بمبادلة (Swap) أي أصل بأصل آخر عبر المجمّع المحمي (shielded pool) الخاص بـ Zcash. اختر من يحتفظ بـ ZEC بين القفزتين: محفظة تُستخدم لمرة واحدة في متصفحك، أو خادم Unpair، أو محفظتك الخاصة بـ Zcash. لا يوجد حساب. مفتوح المصدر.

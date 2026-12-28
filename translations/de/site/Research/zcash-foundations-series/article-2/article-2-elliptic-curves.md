@@ -6,10 +6,10 @@
 ### Eine Einbahnstraße, gebaut aus Punkten auf einer Kurve
 
 > **Reihe:** *Zcash von den ersten Prinzipien aus* . **Artikel 2 . Elliptische Kurven**
-> **Zielgruppe:** Einsteiger. Wir setzen nur [Artikel 1 (endliche Körper)](article-1-finite-fields.md) voraus: Arithmetik, die sich modulo einer Primzahl zyklisch wiederholt. Kein weiteres Vorwissen nötig.
+> **Zielgruppe:** Einsteiger. Wir setzen nur [Artikel 1 (endliche Körper)](../article-1/article-1-finite-fields) voraus: Arithmetik, die sich modulo einer Primzahl zyklisch wiederholt. Kein weiteres Vorwissen nötig.
 > **Was du mitnimmst:** ein intuitives und korrektes Bild von elliptischen Kurven, der „Falltür“, die sie nützlich macht, und genau wie Zcash daraus Schlüssel und Commitments macht.
 
-[Artikel 1](article-1-finite-fields.md) gab uns einen perfekten Spielplatz für Arithmetik: den endlichen Körper. Aber ein Körper für sich allein besteht nur aus Zahlen. Um Schlüssel und die „versiegelten Umschläge“ aus [Artikel 0](article-0-shielded-transaction.md) zu bauen, braucht Zcash ein Objekt mit einer besonderen, einseitigen Art von Schwierigkeit: vorwärts leicht zu berechnen, rückwärts praktisch unmöglich. Dieses Objekt ist eine **elliptische Kurve**. Dieser Artikel baut sie von Grund auf auf – Intuition vor Algebra.
+[Artikel 1](../article-1/article-1-finite-fields) gab uns einen perfekten Spielplatz für Arithmetik: den endlichen Körper. Aber ein Körper für sich allein besteht nur aus Zahlen. Um Schlüssel und die „versiegelten Umschläge“ aus [Artikel 0](../article-0/article-0-shielded-transaction) zu bauen, braucht Zcash ein Objekt mit einer besonderen, einseitigen Art von Schwierigkeit: vorwärts leicht zu berechnen, rückwärts praktisch unmöglich. Dieses Objekt ist eine **elliptische Kurve**. Dieser Artikel baut sie von Grund auf auf, Intuition vor Algebra.
 
 ---
 
@@ -166,7 +166,7 @@ Warum eine Kurve in das Feld einer anderen „eingebettet“ wird und warum ein 
 
 ## 7. Ein ehrlicher Hinweis
 
-Ein paar Vereinfachungen haben das hier lesbar gehalten. Wir haben die **kurze Weierstrass-Form** (`y^2 = x^3 + ax + b`) benutzt; Zcashs Kurven werden oft in anderen äquivalenten Formen geschrieben (Jubjub ist eine *twisted Edwards*-Kurve), die aus Effizienz- und Sicherheitsgründen gewählt werden, aber die Gruppenidee ist identisch. Wir haben die exakten Formeln für Punktaddition nicht definiert (sie sind die algebraische Version von „dritter Schnittpunkt, dann spiegeln“), und wir haben Feinheiten wie Kurvenordnung, Cofaktoren und „Pairings“ ausgeklammert, die in den Artikeln über Proof-Systeme wichtig werden. Nichts davon verändert die Intuition; es schärft sie.
+Ein paar Vereinfachungen haben den Text lesbar gehalten. Wir haben die **kurze Weierstrass-Form** (`y^2 = x^3 + ax + b`) verwendet; die Kurven von Zcash werden oft in anderen äquivalenten Formen geschrieben (Jubjub ist eine *twisted Edwards*-Kurve), die aus Effizienz- und Sicherheitsgründen gewählt werden, aber die Gruppenidee ist dieselbe. Wir haben die exakten Formeln für die Punktaddition nicht definiert (sie sind die algebraische Version von „dritter Schnittpunkt, dann spiegeln“) und Feinheiten wie Kurvenordnung, Cofaktoren und „Pairings“ ausgeklammert, die in den Artikeln über Proof-Systeme wichtig werden. Nichts davon verändert die Intuition; es schärft sie.
 
 ---
 
@@ -224,6 +224,6 @@ Unter Verwendung der verifizierten Tabelle in Abschnitt 3: Was ist `9G + 10G` au
 
 ### Was als Nächstes kommt
 
-**Artikel 3 . Hashing und Commitments:** Wir werden den „magischen versiegelten Umschlag“ richtig öffnen. Du hast jetzt eine Möglichkeit gesehen, ein Commitment aus Kurvenpunkten zu bauen; als Nächstes fragen wir, was Hiding und Binding wirklich bedeuten, lernen Hash-Funktionen kennen und verbinden beides mit den Note-Commitments, die jede Zcash-Zahlung verankern.
+**Artikel 3 . Hashing und Commitments:** Wir werden den „magischen versiegelten Umschlag“ richtig öffnen. Du hast jetzt eine Möglichkeit gesehen, ein Commitment aus Kurvenpunkten zu bauen; als Nächstes fragen wir, was Hiding und Binding wirklich bedeuten, lernen Hash-Funktionen kennen und verbinden beides mit den Note-Commitments, die jedes Zcash payment verankern.
 
 *Teil der Reihe* Zcash von den ersten Prinzipien aus *für [ZecHub](https://zechub.org). Lizenziert unter CC BY-SA 4.0.*

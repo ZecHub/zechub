@@ -85,13 +85,13 @@ Cada minerador envia ao pool pequenas partes do trabalho concluído, chamadas sh
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Logo de Antpool" width="200" height="100"/>
 </a>
 
-- Site: [Antpool](https://v3.antpool.com/home)
+- Site: [AntPool](https://v3.antpool.com/home)
 - Pagamentos privados: Não
 - Tipo de pool: pagamento por share
 - Taxa do pool: 3%
@@ -161,6 +161,16 @@ Cada minerador envia ao pool pequenas partes do trabalho concluído, chamadas sh
 - Tipo de pool: pagamento pelas últimas N shares (PPLNS)
 - Taxa do pool: 1%
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="MineZec Logo" width="200" height="100"/>
+</a>
+
+- Site: [MineZec](https://minezec.org/)
+- Pagamentos privados: Lista os pools que oferecem suporte a pagamentos blindados, endereços unificados (u1) e recompensas blindadas de coinbase
+- Tipo de pool: Diretório de pools de mineração / recurso educacional independente
+- Taxa do pool: 0% - 3%
 
 ---
 

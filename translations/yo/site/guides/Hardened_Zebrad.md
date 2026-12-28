@@ -1,34 +1,34 @@
-# Nódù Kíkún tí a ti mú ààbò rẹ̀ lágbára Zebra
+# Zebra Nódù Kíkún tí a ti mú ààbò rẹ̀ lágbára
 
-- Ó ń lo aṣàmúlò aláìní àṣẹ àkànṣe àti ìyàsọ́tọ̀ systemd ní ipele kernel (ìyàsọ́tọ̀ kan náà bíi ti Docker).  
-- RPC wà fún localhost nìkan, ó sì ń lo ìfọwọ́sí secure cookie (ètò àìyípadà àti èyí tí a dámọ̀ràn).  
-- Lórí NixOS, [zcash.nix](/guides/zcash-nixos) ń ṣètò iṣẹ́ `zebrad` kan tí a yà sọ́tọ̀ bákan náà pẹ̀lú àwọn ìlà díẹ̀ ti ìṣètò.  
-
+- Ó ń lo olùlò àkànṣe tí kò ní àṣẹ olùdarí àti ìyàsọ́tọ̀ systemd ní ìpele kernel (ìyàsọ́tọ̀ kan náà bíi Docker).  
+- RPC wà fún localhost nìkan, ó sì ń lo ìjẹ́rìí cookie tó ní ààbò (àṣàyàn àkọ́kọ́ àti èyí tí a ṣeduro).  
+- Lórí NixOS, [zcash.nix](/guides/zcash-nixos) ń ṣètò iṣẹ́ `zebrad` kan tí a tún ti ya sọ́tọ̀ bákan náà, pẹ̀lú ìlà ìṣètò díẹ̀.  
 
 ---
 
-## Àwọn ohun tí a nílò ṣáájú
+## Àwọn Ohun Tí A Nílò Ṣáájú
 
 - distro èyíkéyìí tó dá lórí Ubuntu
-- irinṣẹ́ ìkọ́lé Rust tí a ti fi sí ẹ̀rọ (`rustup` + `cargo`)
-- Ó kéré tán 300 GB ààyè disiki òfo (ìpín `/var`)
-
+- Àwọn irinṣẹ́ Rust tí a ti fi sí ẹ̀rọ (`rustup` + `cargo`)
+- Ó kéré tán 300 GB ààyè disk òfo (ìpín `/var`)
 
 ---
 
-## Ìṣètò Ìgbà Kan (Ṣe é gẹ́gẹ́ bí aṣàmúlò déédéé rẹ)
+## Ìṣètò Ìgbà Kan (Ṣe é gẹ́gẹ́ bí olùlò déédéé rẹ)
 
-### 1. Ṣe àtúnṣe ètò náà kí o sì fi àwọn ìgbẹ́kẹ̀lé ìkọ́lé sí i
+### 1. Ṣe àtúnṣe ètò náà kí o sì fi àwọn ìgbẹ́kẹ̀lé ìkọ́lé sí ẹ̀rọ
 
-```
+```bash
 sudo apt update && sudo apt install -y build-essential pkg-config libclang-dev clang libssl-dev protobuf-compiler
 ```
 
-## Ṣe àtúnṣe Rust kí o sì fi zebrad tuntun jù lọ sí i (7.0.0 tàbí tuntun jù bẹ́ẹ̀ lọ)
+### Ṣe àtúnṣe Rust kí o sì fi zebrad tuntun jù lọ sí ẹ̀rọ
 
-NU7 ti ṣiṣẹ́ lórí Mainnet ní Búlọ́ọ̀kù 3,543,405. [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) àti àwọn àtẹ̀lé rẹ̀ nìkan ló ń tẹ̀lé chain lẹ́yìn gíga yẹn, nítorí náà 6.x tàbí `zebrad` àtijọ́ jù bẹ́ẹ̀ lọ yóò di mọ́ àwọn òfin àtijọ́. Kí a tó lè kọ́ ọ, a nílò Rust 1.91 tàbí tuntun jù bẹ́ẹ̀ lọ, èyí tí `rustup update` ń fi sí ẹ̀rọ. Tí o bá ń ṣe àgbékalẹ̀ àtúnṣe fún nódù tó ti wà láti Zebra 6.x, kọ́kọ́ ṣe àfìyèsí ààbò fún `/var/lib/zebrad/state/v28`: Zebra 7 yóò yí i padà sí ìṣètò dátà v29 tuntun ní ìgbà àkọ́kọ́ tí ó bá bẹ̀rẹ̀, 6.x kò sì ní lè kà á lẹ́yìn náà.
+NU8 ti ṣiṣẹ́ lórí Mainnet ní Búlọ́ọ̀kù 3,685,000 ní ọjọ́ 17 Oṣù Kejìlá 2026. Zebra 8.0.0 àti àwọn ẹ̀yà tó tẹ̀lé nìkan ló ń tẹ̀lé chain lẹ́yìn gíga yẹn; `zebrad` 7.x tàbí àtijọ́ jù bẹ́ẹ̀ lọ yóò di mọ́ àwọn òfin àtijọ́. Ìkọ́lé nílò Rust 1.91 tàbí tuntun jù, èyí tí `rustup update` ń fi sí ẹ̀rọ.
 
-```
+Tí o bá ń ṣe àtúnṣe nódù tó ti wà láti Zebra 7.x, dá `zebrad` dúró àti ohunkóhun tó ń ka ipò rẹ̀ tààrà (bíi Zaino tàbí Zallet), lẹ́yìn náà ṣe àfikún ìpamọ́ fún `/var/lib/zebrad/state/v29`. Zebra 8 yóò yí i padà sí ọ̀nà ìṣètò dátà v30 ní ìgbà àkọ́kọ́ tí o bá bẹ̀rẹ̀ (kò nílò láti tún sync ṣe), 7.x kò sì lè kà á lẹ́yìn náà. Ṣíṣe àtúnṣe tààrà láti 6.x nílò láti tún sync gbogbo rẹ̀ ṣe.
+
+```bash
 rustup update
 cargo install --locked --force zebrad
 sudo cp ~/.cargo/bin/zebrad /usr/local/bin/zebrad
@@ -37,16 +37,17 @@ sudo chmod 755 /usr/local/bin/zebrad
 zebrad --version
 ```
 
-## Ṣẹ̀dá aṣàmúlò zebra àkànṣe tí kò ní àṣẹ àkànṣe
+`cargo install --locked --force zebrad` máa ń gba ìtújáde tuntun jù lọ tí a tẹ̀ jáde láti crates.io ní gbogbo ìgbà (kò dì mọ́ ẹ̀yà kan pàtó). Tún àwọn àṣẹ kan náà ṣiṣẹ́ nígbà tó bá yá láti ṣe àtúnṣe.
 
-```
+### Ṣẹ̀dá olùlò zebra àkànṣe tí kò ní àṣẹ olùdarí
+
+```bash
 sudo adduser --system --group --no-create-home --shell /usr/sbin/nologin zebra
 ```
 
+### Ṣẹ̀dá àkójọpọ̀ dátà tó ní ààbò
 
-## Ṣẹ̀dá àkójọpọ̀ dátà tó ní ààbò
-
-```
+```bash
 sudo mkdir -p /var/lib/zebrad
 sudo chown zebra:zebra /var/lib/zebrad
 sudo chmod 700 /var/lib/zebrad
@@ -55,11 +56,11 @@ sudo chown zebra:zebra /var/lib/zebrad-rpc
 sudo chmod 750 /var/lib/zebrad-rpc
 ```
 
-`/var/lib/zebrad-rpc` ló ń tọ́jú kuki ìfọwọ́sí RPC. Iṣẹ́ tó wà ní ìsàlẹ̀ yìí lè kọ sínú àwọn àkójọpọ̀ dátà méjèèjì wọ̀nyí nìkan, systemd yóò sì kọ̀ láti bẹ̀rẹ̀ iṣẹ́ náà tí ọ̀kan nínú wọn kò bá sí.
+`/var/lib/zebrad-rpc` ló ń tọ́jú cookie ìjẹ́rìí RPC. Iṣẹ́ tó wà ní ìsàlẹ̀ lè kọ sí àwọn àkójọpọ̀ méjèèjì wọ̀nyí nìkan, systemd kò sì ní bẹ̀rẹ̀ iṣẹ́ náà bí ọ̀kan nínú wọn kò bá sí.
 
-## Ṣẹ̀dá ìṣètò tó ní ààbò (/etc/zebrad/zebrad.toml)
+### Ṣẹ̀dá ìṣètò tó ní ààbò (`/etc/zebrad/zebrad.toml`)
 
-```
+```bash
 sudo mkdir -p /etc/zebrad
 sudo tee /etc/zebrad/zebrad.toml > /dev/null <<EOF
 [network]
@@ -86,9 +87,9 @@ sudo chown zebra:zebra /etc/zebrad/zebrad.toml
 sudo chmod 600 /etc/zebrad/zebrad.toml
 ```
 
-## Ṣẹ̀dá iṣẹ́ systemd tó mú ààbò lágbára
+### Ṣẹ̀dá iṣẹ́ systemd tó ní ààbò tó lágbára
 
-```
+```bash
 sudo tee /etc/systemd/system/zebrad.service > /dev/null <<EOF
 [Unit]
 Description=Zebra Zcash Full Node (zebrad)
@@ -121,20 +122,23 @@ EOF
 sudo systemctl daemon-reload
 ```
 
-Zebra ń kọ kuki tuntun ní gbogbo ìgbà tí ó bá bẹ̀rẹ̀, aṣàmúlò `zebra` nìkan ló lè kà á (mode 600), ó sì ń pa á rẹ́ nígbà tó bá dá iṣẹ́ dúró. Lo `sudo` láti kà á, gẹ́gẹ́ bí a ṣe ṣàlàyé ní ìsàlẹ̀. Má ṣe fi ìlà `ExecStartPost=` kún un tó ń yí mode kuki padà: ó lè ṣiṣẹ́ kí zebrad tó kọ kuki náà, àṣẹ `ExecStartPost=` tó bá kùnà sì máa dá iṣẹ́ náà dúró.
+Zebra ń kọ cookie tuntun ní gbogbo ìgbà tí ó bá bẹ̀rẹ̀; olùlò `zebra` nìkan ló lè kà á (mode 600), ó sì ń pa á rẹ́ nígbà tó bá dáwọ́ dúró. Kà á pẹ̀lú `sudo`, gẹ́gẹ́ bí a ṣe fi hàn ní ìsàlẹ̀. Má ṣe fi ìlà `ExecStartPost=` kún un tó ń yí mode cookie padà: ó lè ṣiṣẹ́ kí zebrad tó kọ cookie náà, àṣẹ `ExecStartPost=` tó bá kùnà á sì dá iṣẹ́ náà dúró.
 
-## Ìlò Ojoojúmọ́ - Ṣíṣàn Iṣẹ́ Pẹ̀lú Àṣẹ Kan
+---
 
-| Ìṣe                  | Àṣẹ                                      | Àlàyé |
+## Lílò Ojoojúmọ́ - Ṣíṣàn Iṣẹ́ Pẹ̀lú Àṣẹ Kan
+
+| Ìṣe                  | Àṣẹ                                      | Àwọn Àlàyé |
 |-------------------------|----------------------------------------------|-------|
 | **Bẹ̀rẹ̀**               | `sudo systemctl start zebrad`                | Àṣẹ kan |
-| **Dá dúró**                | `sudo systemctl stop zebrad`                 | Àṣẹ kan |
+| **Dáwọ́ dúró**                | `sudo systemctl stop zebrad`                 | Àṣẹ kan |
 | **Ipò**              | `sudo systemctl status zebrad`               | Ó fi hàn bóyá ó ń ṣiṣẹ́ |
-| **Àkọsílẹ̀ iṣẹ́ lọ́wọ́lọ́wọ́**           | `journalctl -u zebrad -f -o short-precise`  | Ó rọ́pò `screen -r` |
-| **Gba kuki RPC**      | `sudo cat /var/lib/zebrad-rpc/.cookie`           | Nígbà tó bá ń ṣiṣẹ́ nìkan |
+| **Àkọsílẹ̀ ìgbàlódé**           | `journalctl -u zebrad -f -o short-precise`  | Ó rọ́pò `screen -r` |
+| **Gba cookie RPC**      | `sudo cat /var/lib/zebrad-rpc/.cookie`       | Nígbà tó ń ṣiṣẹ́ nìkan |
 
-**Àwọn àṣẹ àfikún fún ìrọ̀rùn** (fi kún `~/.bashrc` tàbí `~/.zshrc`):
-```
+**Àwọn àṣẹ àtẹ̀lé fún ìrọ̀rùn** (fi kún `~/.bashrc` tàbí `~/.zshrc`):
+
+```bash
 alias zebra-start='sudo systemctl start zebrad'
 alias zebra-stop='sudo systemctl stop zebrad'
 alias zebra-status='sudo systemctl status zebrad'

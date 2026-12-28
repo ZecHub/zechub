@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Ojú-òpó wẹ́ẹ̀bù: https://github.com/firoorg/FiroDEX-Desktop
 - Àpèjúwe: App kọ̀ǹpútà fún atomic-swap. A kò tún ń ṣàkóso rẹ̀ mọ́: Firo ti fi ibi ìpamọ́ sí ibi ìkópamọ́ kóòdù FiroDEX-Desktop, ìtújáde rẹ̀ tó gbẹ̀yìn sì ni 0.8.2-beta (Oṣù Kejì 2025).
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Ojú-òpó wẹ́ẹ̀bù: https://ff.io
 - Àpèjúwe: Pẹpẹ Pàṣípààrọ̀ cryptocurrency lẹ́sẹ̀kẹsẹ̀, tó ń ṣiṣẹ́ fúnra rẹ̀ pátápátá, pẹ̀lú Lightning Network.
@@ -150,3 +150,12 @@ ___
 
 - Ojú-òpó wẹ́ẹ̀bù: https://ghostswap.io/zcash-exchange/
 - Àpèjúwe: Ṣe swap ZEC pẹ̀lú àwọn owó tó lé ní 1,600, títí kan BTC, ETH, USDT àti XMR. Láti bẹ̀rẹ̀ swap, o kò nílò àkántì, ímeèlì tàbí fífi ìwé ìdánimọ̀ ránṣẹ́, owó náà sì máa lọ tààrà sí Àpò Owó tìrẹ. Àwòrán onion Tor wà.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- Ojú-òpó wẹ́ẹ̀bù: https://zcashswap.app/
+- Àpèjúwe: Ṣe swap àwọn kọ́ọ̀nù 600+ lórí àwọn nẹ́tíwọ́ọ̀kì 60+, bíi BTC, ETH, SOL, USDT, USDC àti XMR, sí ZEC tàbí láti ZEC, láìsí KYC tàbí àkọọ́lẹ̀. Fi ránṣẹ́ láti inú Àpò Owó èyíkéyìí sí àdírẹ́sì ìdókòwò tí a ó lò lẹ́ẹ̀kan; ZEC yóò dé sí Àdírẹ́sì Kírípítò Gbangba (t1) tìrẹ, ní ọ̀pọ̀ ìgbà láàárín ìṣẹ́jú 1 sí 20. Àwọn aṣojú AI lè ṣe àwọn swap kan náà nípasẹ̀ sáàfà MCP rẹ̀.

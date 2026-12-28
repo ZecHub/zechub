@@ -17,10 +17,11 @@
 
 **这意味着什么**
 
-- zcashd 已于 2026 年 7 月 18 日达到停止支持的终止点。它将不再同步到链 [chain] 尖端，也无法发送或接收资金。这已经完成，并非计划中的事项。
+- zcashd 已于 2026 年 7 月 18 日达到停止支持的终止点。它将不再同步到链尖端，也无法发送或接收资金。这已经完成，并非计划中的事项。
 - zcashd 的两项职责现已拆分：**zebrad** 是全节点，而 **Zallet** 是钱包。
+- 如果您的系统依赖 zcashd RPC 接口，另一个选择是 [Zakura](/zcash-tech/zakura-node)，它是从 Zebra 分叉而来的全节点。其 [zcashd 兼容模式](https://github.com/zakura-core/zakura/blob/main/docs/zcashd-compat.md)可复现旧版 zcashd RPC 接口，因此现有钱包和集成仍可正常运行。
 - Zallet 处于 **beta** 阶段。版本之间可能发生破坏性变更，且部分 zcashd JSON-RPC 方法尚未实现。在依赖特定调用前，请查看 [方法状态矩阵](https://zcash.github.io/zallet/)。
-- 如果您仍持有 **Sprout** 资金，请先阅读第 6 步中的警告。Zallet 不支持 Sprout pool，通常移动这些资金的方式需要运行中的 zcashd。
+- 如果您仍持有 **Sprout** 资金，请先阅读第 6 步中的警告。Zallet 不支持 Sprout pool，通常转移这些资金的方式需要运行中的 zcashd。
 
 **为何迁移——超越弃用**
 

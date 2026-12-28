@@ -6,10 +6,10 @@
 ### Otu esi akpọchi ihe nzuzo n'ihu ọha ma ghara inwe ike ịgha ụgha banyere ya
 
 > **Usoro:** *Zcash site n'Ụkpụrụ Mbụ* . **Isiokwu 3 . Ịrụ Hash na Commitments**
-> **Ndị e mere ya maka ha:** ndị mbido. Anyị na-ewukwasị na [Isiokwu 1 (oghere nwere ngwụcha)](article-1-finite-fields.md) na [Isiokwu 2 (mgbanaka elliptic)](article-2-elliptic-curves.md), mana nghọta ahụ kwụụrụ onwe ya.
+> **Ndị e mere ya maka ha:** ndị mbido. Anyị na-ewukwasị na [Isiokwu 1 (oghere nwere ngwụcha)](../article-1/article-1-finite-fields) na [Isiokwu 2 (mgbanaka elliptic)](../article-2/article-2-elliptic-curves), mana nghọta ahụ kwụụrụ onwe ya.
 > **Ihe ị ga-apụ na ya:** nghọta doro anya banyere ọrụ hash, ihe “izochi” na “ijide n'aka” pụtara n'ezie, na otu Zcash si ewulite commitments note ndị na-agbado Kwụọ ụhwọ nzuzo ọ bụla.
 
-Na [Isiokwu 0](article-0-shielded-transaction.md) anyị kọwara “akwụkwọ ozi ime anwansi emechiri emechi”: ihe ị nwere ike ịkpọgide n'ọdụ ọkwa ọha nke na-egosi na akwụkwọ ozi dị ebe ahụ mgbe ọ na-ezo ihe dị n'ime ya, na nke ị gaghị enwe ike ịgbanwe ma emechaa. Anyị kwere nkwa ịkọwa otu ihe dị otu a ga-esi kwe omume. Nke a bụ isiokwu ahụ. Anyị chọrọ ihe abụọ: **ọrụ hash [hash functions]** na **commitments**.
+Na [Isiokwu 0](../article-0/article-0-shielded-transaction) anyị kọwara …akwụkwọ ozi ime anwansi emechiri emechi…: ihe unu nwere ike ịkpọgide n'ọdụ ọkwa ọha nke na-enye proof na envelopu dị ebe ahụ, ma na-ezo ihe dị n'ime ya, nke unu na-agaghị enwe ike ịgbanwe ma emechaa. Anyị kwere nkwa ịkọwa otu ihe dị otu a ga-esi kwe omume. Nke a bụ isiokwu ahụ. Anyị chọrọ ihe abụọ: **ọrụ hash [hash functions]** na **commitment**.
 
 ---
 

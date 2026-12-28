@@ -9,7 +9,7 @@
 > **Hedef kitle:** yeni başlayanlar. Önceki her makaleden (sonlu alanlar, eğriler, taahhütler, Merkle ağaçları) yararlanıyoruz, ancak her fikri ihtiyaç duydukça yeniden hatırlatıyoruz.
 > **Bu makaleden kazanacaklarınız:** bir sıfır bilgi kanıtının ne olduğuna, sağladığı üç güvenceye, keyfi ifadelerin nasıl kanıtlandığına ve Zcash'in Sapling ve Orchard yapılarının neyle çalıştığına dair sezgisel ve doğru bir anlayış.
 
-Bu, tüm serinin tırmandığı makale. [Makale 0](article-0-shielded-transaction.md)'dan itibaren, bir ödemenin "perde arkasında" doğrulandığını, hiçbir şey açığa çıkmadan doğru olduğunun kanıtlandığını durmadan söyledik. Sıfır bilgi kanıtı işte o perdedir. Başta ortaya koyduğumuz paradoksu nihayet çözen parçadır: *halk, görmesine izin verilmeyen bir işlemi nasıl doğrulayabilir?*
+Bu, tüm serinin tırmandığı makale. [Makale 0](../article-0/article-0-shielded-transaction)'dan itibaren, bir ödemenin “perde arkasında” doğrulandığını, hiçbir şey açığa çıkmadan doğru olduğunun kanıtlandığını durmadan söyledik. Sıfır bilgi kanıtı işte o perdedir. Başta ortaya koyduğumuz paradoksu nihayet çözen parçadır: *Halk, görmesine izin verilmeyen bir işlemi nasıl doğrulayabilir?*
 
 ---
 
@@ -18,7 +18,7 @@ Bu, tüm serinin tırmandığı makale. [Makale 0](article-0-shielded-transactio
 Zcash'in kalbindeki çelişkiyi hatırlayın:
 
 - Bir blokzincir, **herkes tarafından doğrulanabilir** olduğu için güvenilirdir.
-- Zcash ödemeleri **tamamen özeldir**: miktarlar, gönderen, alıcı, hepsi gizlidir.
+- Zcash payments **tamamen gizlidir**: miktarlar, gönderen ve alıcı; hepsi gizlidir.
 
 Bunlar birbirini dışlıyormuş gibi görünür. Doğrulama sanki *bakmayı* gerektirir. Gizlilik ise bakmayı *yasaklar*. İkisini uzlaştıramazsanız, kimsenin güvenebileceği özel paraya sahip olamazsınız.
 

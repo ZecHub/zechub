@@ -16,7 +16,7 @@ IPFS (InterPlanetary File System) هو بروتوكول وشبكة من نظير
 
 يخزّن IPFS المحتوى على شكل كتل (blocks) تُعرَّف بواسطة معرّفات CID. تؤدي إضافة ملف إلى تخزينه على عقدتك (node)؛ لكنها لا تنسخه تلقائياً إلى العقد الأخرى. أبقِ نسخة قابلة للوصول متصلة بالشبكة، أو رتّب التثبيت عن بُعد (remote pinning)، لكي يتمكن القرّاء الآخرون من استرجاعها. راجع [استمرارية IPFS](https://docs.ipfs.tech/concepts/persistence/).
 
-اقرأ [مقدمة إلى IPFS](https://blog.infura.io/post/an-introduction-to-ipfs)
+اقرأ [مقدمة إلى IPFS](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs)
 
 
 
@@ -24,7 +24,7 @@ IPFS (InterPlanetary File System) هو بروتوكول وشبكة من نظير
 
 في هذا المثال، سننشئ موقع ويب بسيطاً. 
 
-[موقع مثال](https://squirrel.surf)
+[موقع مثال](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **الخطوة 1:** إذا لم تكن على دراية بتصميم الويب، فاكتب المحتوى الرئيسي لموقعك بما في ذلك العنوان، والنص الرئيسي، مع روابط إلى صفحات/مواقع أخرى، والتذييلات.
@@ -91,7 +91,7 @@ ipfs pin ls YOUR_FOLDER_CID
 
 ## IPNS 
 
-يتيح لك نظام التسمية بين الكواكب (Interplanetary Naming System) (IPNS) تحديث معرّفات CID الخاصة بـ IPFS المرتبطة بموقعك مع الاستمرار في تقديم رابط ثابت. يُقدَّم على شكل مفتاح. 
+InterPlanetary نظام التسمية (IPNS) يتيح لك تحديث معرّفات CID المرتبطة بـ IPFS بموقعك مع الاستمرار في تقديم رابط ثابت. يُقدَّم على شكل مفتاح.
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 
@@ -129,4 +129,4 @@ ipfs pin ls YOUR_FOLDER_CID
 
 [توثيق IPNS](https://docs.ipfs.tech/concepts/ipns/)
 
-[وثائق DNS link](https://dnslink.io/#introduction)
+[DNS link Docs](https://dnslink.io/#introduction)

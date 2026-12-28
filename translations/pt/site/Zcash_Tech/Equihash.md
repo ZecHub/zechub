@@ -97,7 +97,7 @@ Outras regras importantes para os mineradores:
 
 - **Abril de 2016:** a publicação da Zcash Company, [Por que Equihash?](https://zodl.com/why-equihash/), dizia que a empresa considerava improvável haver ASICs com boa relação custo-benefício "no futuro previsível" e que talvez mudasse a prova de trabalho novamente caso encontrasse uma falha em Equihash.
 - **Novembro de 2016:** a análise [Openwall](https://www.openwall.com/articles/Zcash-Equihash-Analysis) observou que Equihash exige muita memória, mas não de forma sequencial, e previu que hardware de mineração personalizado surgiria "se/quando houvesse incentivo percebido suficiente".
-- **Maio de 2018:** Bitmain [anunciou](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) o Antminer Z9 mini, um ASIC para Equihash, com envio previsto para junho. A [Zcash Foundation](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/) disse que pesquisaria a resistência a ASICs e prepararia uma ZIP caso concluísse que isso era necessário. A Zcash Company [disse](https://zodl.com/zcash-company-statement-on-asics/) que não estava assumindo uma posição técnica enquanto enviava Overwinter e Sapling, mas consideraria uma atualização que passasse pelo processo ZIP.
+- **Maio de 2018:** Bitmain [anunciou](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) o Antminer Z9 mini, um ASIC para Equihash, com envio previsto para junho. A [Zcash Foundation](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/) disse que pesquisaria a resistência a ASICs e prepararia uma ZIP caso concluísse que isso era necessário. A Zcash Company [disse](https://zodl.com/zcash-company-statement-on-asics/) que não estava assumindo uma posição técnica enquanto enviava Overwinter e Sapling, mas consideraria uma atualização que passasse pelo processo ZIP.
 - **Junho de 2018:** em Zcon0, em Montreal, um painel de governança comunitária organizado pela Zcash Foundation votou 45 a 19 contra priorizar a resistência a ASICs e 38 a 26 a favor de pesquisar opções de longo prazo ([CoinDesk](https://www.coindesk.com/tech/2018/06/28/zcash-votes-against-asic-resistance-in-boon-for-big-miners/)).
 - **O resultado:** nenhuma mudança. A especificação atual do protocolo ainda define n = 200 e k = 9. Outras moedas que reutilizaram os parâmetros de Zcash fizeram suas próprias escolhas: Bitcoin Gold, por exemplo, [anunciou em junho de 2018](https://www.bitcoingold.org/equihash-btg-our-new-pow-algorithm/) que migraria para Equihash com n = 144 e k = 5.
 
@@ -177,7 +177,7 @@ Respostas: (1) 512 posições de 21 bits cada; 512 × 21 bits = 1.344 bytes; (2)
 
 [Bitmain ASIC de criptomoedas mais recente pode minerar Zcash (CoinDesk, maio de 2018)](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)
 
-[O papel de Zcash Foundation no debate sobre resistência a ASICs de Zcash (maio de 2018, arquivado)](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)
+[O papel de Zcash Foundation no debate sobre resistência a ASICs de Zcash (maio de 2018, arquivado)](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)
 
 [Zcash Comunicado da empresa sobre ASICs (maio de 2018)](https://zodl.com/zcash-company-statement-on-asics/)
 

@@ -1,136 +1,135 @@
-# Zcash Muhtasari wa Ufadhili [Funding] na Utawala [Governance]
+# Zcash Muhtasari wa Ufadhili na Utawala
 
-Muundo wa ufadhili wa on-chain wa Zcash, utaratibu wa tuzo za block, na majukumu ya mashirika makuu
+Muundo wa ufadhili wa Zcash wa on-chain, utaratibu wa zawadi za block, na majukumu ya mashirika makuu
 
-## 1. Jinsi Tuzo za Block za Zcash Zinavyofanya Kazi
+## 1. Jinsi Zawadi za Block za Zcash Zinavyofanya Kazi
 
-Zcash ni sarafu ya kidijitali ya Proof-of-Work. Kila block inayochimbwa husambaza **ruzuku yake ya block [block subsidy]** (ZEC mpya zinazoundwa) pamoja na ada za miamala kulingana na kanuni za itifaki zilizowekwa na maboresho ya mtandao.
+Zcash ni sarafu ya kidijitali ya Proof-of-Work. Kila block inayochimbwa hugawa **ruzuku ya block** (ZEC zinazoundwa upya) pamoja na ada za miamala kulingana na seti ya sheria za itifaki zilizowekwa na maboresho ya mtandao.
 
-- **Muundo wa sasa (NU6.1 / kuanzia Novemba 24, 2025)**  
-  Mgawanyo ni:
+### Muundo wa sasa (tangu NU8, 17 Desemba 2026, block ya 3,685,000)
 
-| Mpokeaji                      | Asilimia | Kinachofadhili / hali                                      |
-|--------------------------------|------------|-------------------------------------------------------------|
-| Wachimbaji                         | 80%        | Tuzo ya block inayotolewa moja kwa moja kwa wachimbaji                               |
-| Zcash Community Grants (ZCG)   | 8%         | Ruzuku za jamii (zinaendelea hadi takribani 2028)                  |
-| Mfuko Unaodhibitiwa na Wamiliki wa Sarafu (Coinholder-Controlled Fund)     | 12%        | Umeanzishwa kwa fedha za lockbox ya awali; wamiliki wa sarafu hupiga kura kuhusu ruzuku ([ZIP 1016](https://zips.z.cash/zip-1016)) |
+ZEC mpya za kila block hugawanywa kama ifuatavyo:
 
-- **Hazina ya kihistoria ya maendeleo kabla ya NU6 (2020-Nov 2024)**  
-  20% ya kila ruzuku ya block ilikwenda moja kwa moja kwa mashirika ya maendeleo:
+| Mpokeaji | Sehemu | Inafadhili nini |
+|--|--|--|
+| Wachimbaji | 80% | Zawadi ya moja kwa moja ya block kwa wachimbaji |
+| Hazina ya Akiba ya Uendelezaji wa Baadaye na Utetezi wa Kisheria | 8% | Hujikusanya kwa ajili ya uendelezaji wa baadaye na utetezi wa kisheria. Utaratibu wa kutoa fedha bado haujaainishwa ([ZIP 1018](https://zips.z.cash/zip-1018)). |
+| Hazina Inayodhibitiwa na Wamiliki wa Sarafu | 12% | Ruzuku za mfumo ikolojia chini ya sheria za ZIP 1016. Itaendelea hadi kupunguzwa kwa nusu kwa mara ya tatu. |
 
-  - 7% -> Electric Coin Company (ECC) / Mradi wa Bootstrap  
-  - 5% -> Zcash Foundation (ZF)  
-  - 8% -> Zcash Community Grants (ZCG)
+**Kabla ya NU6 (2020 hadi Novemba 2024):** 20% ya ruzuku ya kila block ilienda kwa mashirika ya uendelezaji.
 
-“Hazina ya maendeleo” hii ya 20% ilibadilishwa na muundo wa 8% wa ZCG + 12% wa lockbox kupitia [ZIP 1015](https://zips.z.cash/zip-1015) (NU6, Novemba 2024). Kuanzia Novemba 2024 hadi Novemba 2025, asilimia 12 zilikusanywa katika Lockbox ya Hazina ya Maendeleo Iliyoahirishwa (Deferred Dev Fund Lockbox) bila njia yoyote ya kuzitumia.
+- 7% → Electric Coin Company (ECC) / Mradi wa Bootstrap
+- 5% → Zcash Foundation (ZF)
+- 8% → Ruzuku Kuu (sasa ni Zcash Community Grants)
 
-### Muundo wa sasa: ZIP 1016 - Muundo wa Ufadhili wa Jamii na Wamiliki wa Sarafu
-ZIP 1016 (iliyoundwa Februari 2025) iliamilishwa kwenye mainnet na [NU6.1](/zcash-tech/nu6-1) kwenye block 3,146,400 tarehe 24 Novemba 2025 ([ZIP 255](https://zips.z.cash/zip-0255)). Inafanya yafuatayo:
-- Inaendeleza mgao wa 8% kwa ZCG.
-- Ilibadilisha lockbox ya 12% kuwa “Mfuko Unaodhibitiwa na Wamiliki wa Sarafu” (unaopandikizwa kwa fedha zilizopo za lockbox + ruzuku endelevu ya 12% ya block).
-- Inaendelea hadi kupunguzwa kwa nusu kwa tatu (ZIP inaruhusu tarehe hiyo kubadilika iwapo NU7 itabadilisha muda wa block).
-- Inawaruhusu wamiliki wa sarafu za ZEC kupiga kura kuhusu ruzuku (wingi rahisi, kiwango cha chini cha ZEC 420,000 zilizopigiwa kura).
-- Inahitaji Mashirika ya Wamiliki wa Funguo (ambayo kwa sasa yanajumuisha ZF na Shielded Labs, huku Bootstrap/ECC yakitajwa katika muktadha wa ruzuku) kusimamia utoaji wa fedha kupitia multisig, kwa kufungwa na makubaliano ya kisheria na maamuzi ya wamiliki wa sarafu.
-- Inadumisha mahitaji yote ya ZIP 1015 kuhusu matumizi ya lockbox (kufadhili ruzuku za mfumo ikolojia).
+### Jinsi muundo wa ufadhili ulivyobadilika
 
-Mfumo huu unahamisha utawala wa mgao wa 12% kutoka kwa udhibiti wa mashirika hadi utawala wa moja kwa moja wa wamiliki wa sarafu. Haubadilishi mchakato wa ZIP wala kanuni za alama ya biashara.
+- **NU6 (Novemba 2024, [ZIP 1015](https://zips.z.cash/zip-1015)):** ilimaliza hazina ya awali na kuunda mkondo wa 8% wa ZCG pamoja na mkondo wa 12% wa hazina ya akiba iliyoahirishwa.
+- **NU6.1 (Novemba 2025, [ZIP 1016](https://zips.z.cash/zip-1016)):** ilibadilisha mkondo wa 12% kuwa Hazina Inayodhibitiwa na Wamiliki wa Sarafu, iliyoanzishwa kwa yaliyokuwa kwenye hazina ya akiba.
+- **NU7 (Novemba 2026, [ZIP 214](https://zips.z.cash/zip-0214) rev 3):** ilihamisha viwango vyote viwili vya mwisho hadi block ya 6,132,390 ili kuzingatia block za sekunde 25, na kusasisha orodha ya anwani za ZCG ([ZIP 2008](https://zips.z.cash/zip-2008)).
+- **NU8 (17 Desemba 2026, block ya 3,685,000, [ZIP 1018](https://zips.z.cash/zip-1018)):** ilimaliza mkondo wa 8% wa ZCG. Kuanzia kiwango hicho hadi kupunguzwa kwa nusu kwa mara ya tatu, 8% hiyo hiyo itajikusanya katika Hazina ya Akiba ya Uendelezaji wa Baadaye na Utetezi wa Kisheria. Pia inaelekeza kuondolewa kwa mara moja kwa ZEC 50,000 kutoka ZCG na kuhamishiwa katika Utaratibu wa Uendelevu wa Mtandao.
 
-## 2. Mashirika ya Msingi na Vyanzo Vyake vya Ufadhili
+Hazina Inayodhibitiwa na Wamiliki wa Sarafu ya 12% itaendelea chini ya ZIP 1016 hadi block ya 6,132,390. Bado haijabainishwa jinsi fedha za hazina mpya ya akiba zitakavyotolewa; tazama [zips.z.cash](https://zips.z.cash) kwa hali ya sasa ya ZIP 1018.
+
+## 2. Mashirika Makuu na Vyanzo Vyake vya Ufadhili
 
 **Electric Coin Company (ECC) / Mradi wa Bootstrap**  
-- Waumbaji wa awali wa Zcash (2016).  
-- Kihistoria ilipokea takribani 7% ya hazina ya maendeleo hadi Novemba 2024.  
-- Januari 2026, timu kuu ya uhandisi na bidhaa ilijiuzulu kutoka Bootstrap/ECC kutokana na migogoro ya utawala na kuunda Maabara ya Maendeleo Huria ya Zcash (ZODL).  
-- ECC/Bootstrap haipokei tena ufadhili wa moja kwa moja wa itifaki na haiwaajiri tena timu kuu ya maendeleo. Inategemea michango, ufadhili wa wadhamini, na hazina yake yenyewe.  
-- Ina umuhimu wa kihistoria lakini si tena shirika linaloendesha maendeleo ya itifaki.  
--> Tazama wasifu kamili: [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company)
+![ECC](/content-images/image-2024-02-03-164918723-f59419848a.webp)  
+- Watengenezaji wa awali wa Zcash (2016).  
+- Kihistoria walipokea takriban 7% ya hazina ya uendelezaji hadi Novemba 2024.  
+- Mnamo Januari 2026, timu kuu ilijiuzulu na kuunda ZODL. ECC/Bootstrap haipokei tena ufadhili wa itifaki wala kuajiri timu kuu ya uendelezaji.  
+-> [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company)
 
-**Maabara ya Maendeleo Huria ya Zcash (ZODL)**  
-- Iliundwa Januari 2026 na wasanidi programu wa awali wa itifaki ya Zcash (timu kuu ya uhandisi na bidhaa ya ECC) baada ya kuondoka Bootstrap/ECC.  
-- Ilikusanya zaidi ya dola milioni 25 za ufadhili wa awali kutoka kwa wawekezaji wakuu wakiwemo a16z Crypto na Coinbase Ventures.  
-- Timu hii, inayojumuisha wavumbuzi na wasanidi programu wa awali wa itifaki ya Zcash, inaendelea na maendeleo ya msingi ya itifaki, michango kwa ZIP, na vifaa vinavyolenga faragha vikiwemo pochi ya simu ya Zodl (iliyopewa chapa mpya kutoka Zashi).  
-- Haina ufadhili wa moja kwa moja wa itifaki ya on-chain; inafanya kazi kama maabara huru inayoungwa mkono na VC na inayolenga kuendeleza miundombinu ya faragha ya Zcash.  
--> Tazama wasifu kamili: [ZODL](https://zechub.wiki/zcash-organizations/ZODL)  
--> Tovuti rasmi: [zodl.com](https://zodl.com/)
-  
+**Maabara ya Uendelezaji Huria ya Zcash (ZODL)**  
+![ZODL](/content-images/198608b2-9059-4cb7-aeb8-9354971376fd-d67c2d46f5.webp)  
+- Iliundwa Januari 2026 na timu ya zamani ya uhandisi na bidhaa ya ECC.  
+- Ilikusanya zaidi ya $25 milioni kutoka kwa wawekezaji, wakiwemo a16z Crypto na Coinbase Ventures.  
+- Inaendelea na uendelezaji wa itifaki kuu na kudumisha pochi ya Zodl (zamani Zashi). Haipokei ufadhili wa moja kwa moja wa itifaki ya on-chain.  
+-> [ZODL](https://zechub.wiki/zcash-organizations/zodl) · [zodl.com](https://zodl.com/)
+
 **Zcash Foundation (ZF)**  
-- Shirika huru lisilo la faida la 501(c)(3) linalolenga miundombinu, programu ya node, utafiti, na afya ya mfumo ikolojia.  
-- Kihistoria lilipokea 5% ya hazina ya maendeleo.  
-- Halipokei tena ufadhili wa moja kwa moja wa itifaki baada ya NU6. Linategemea michango na ruzuku.  
-- Linamiliki alama ya biashara ya Zcash (iliyotolewa na ECC mwaka 2019) na lina jukumu kuu katika utawala.  
-- Linaendesha Jopo la Ushauri la Jamii la Zcash (ZCAP) na husaidia kurahisisha upigaji kura wa jamii.  
-- Linafanya kazi kama Shirika la Mmiliki wa Funguo chini ya ZIP 1016.  
--> Tazama wasifu kamili: [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation)  
--> Tovuti rasmi: [zfnd.org](https://zfnd.org/)
+![ZF](/content-images/image-2024-02-03-165803028-2532c6c3ac.webp)  
+- Shirika huru lisilo la faida la 501(c)(3). Hudumisha Zebra na kuendesha ZCAP.  
+- Kihistoria lilipokea 5% ya hazina ya uendelezaji. Halipokei tena ufadhili wa moja kwa moja wa itifaki tangu NU6.  
+- Hufanya kazi kama Shirika Linaloshikilia Funguo chini ya ZIP 1016.  
+-> [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation) · [zfnd.org](https://zfnd.org/)
 
 **Zcash Community Grants (ZCG)**  
-- Mpango wa Zcash Community Grants hufadhili timu na miradi huru kutekeleza maendeleo makuu endelevu na kazi nyingine kwa manufaa ya umma ya mfumo ikolojia wa Zcash.  
-- Ruzuku huamuliwa na kamati iliyochaguliwa na jamii.  
-- Unaendelea kupokea 8% kamili ya tuzo za block (baada ya NU6), inayosimamiwa kupitia Financial Privacy Foundation.  
-- Ruzuku hutolewa kupitia mchakato wa uwazi wa maombi na upigaji kura ulio wazi kwa jamii.  
--> Tazama wasifu kamili: [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants)  
--> Tovuti rasmi: [zcashcommunitygrants.org/](https://zcashcommunitygrants.org/)
+- Kamati iliyochaguliwa na jamii inayofadhili timu na miradi huru.  
+- Ilipokea mkondo wa ruzuku ya block wa 8% hadi NU8 (17 Desemba 2026). Baada ya NU8, mkondo huo unaisha; 8% hiyo hiyo itajikusanya katika Hazina ya Akiba ya Uendelezaji wa Baadaye na Utetezi wa Kisheria chini ya ZIP 1018.  
+-> [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants)
 
-**Financial Privacy Foundation (FPF)**  
-- Shirika lisilo la faida lililosajiliwa katika Visiwa vya Cayman.  
-- Hupokea mgao wa 8% wa ruzuku ya block moja kwa moja kutoka kwenye itifaki (kwa mujibu wa ZIP 1015) na hushughulikia usimamizi wote wa kisheria, kifedha, na kiutendaji wa mpango wa Zcash Community Grants.  
-- Hutoa muundo mwavuli na msaada wa kiutawala kwa shughuli za ZCG, ikiwemo utoaji wa fedha, mikataba, na uzingatiaji wa kanuni.  
-- ZCG hufanya kazi kama taasisi huru iliyochaguliwa na jamii chini ya mwavuli wa FPF.  
--> Tazama wasifu kamili: [Financial Privacy Foundation](https://zechub.wiki/zcash-organizations/financial-privacy-foundation)  
--> Tovuti rasmi: [financialprivacyfoundation.org/](https://www.financialprivacyfoundation.org/)
+Wakfu wa Faragha ya Kifedha (FPF)  
+- Shirika lisilo la faida la Visiwa vya Cayman lililosimamia mkondo wa 8% wa ZCG.  
+- Baada ya NU8, halipokei tena mgao huo wa itifaki.  
+-> [Wakfu wa Faragha ya Kifedha](https://zechub.wiki/zcash-organizations/financial-privacy-foundation)
 
 **Shielded Labs**  
-- Shirika huru la msaada kwa Zcash linalofadhiliwa na michango na lenye makao yake Uswisi.  
-- Shirika la kwanza katika mfumo ikolojia wa Zcash ambalo halijawahi kupokea ufadhili wa moja kwa moja wala usio wa moja kwa moja kutoka Hazina ya Maendeleo au tuzo za block.  
-- Linaangazia mipango inayowanufaisha wamiliki wa ZEC na kuweka kipaumbele sauti ya wamiliki katika kuunda mwelekeo wa Zcash.  
-- Linafanya kazi kama Shirika la Mmiliki wa Funguo chini ya ZIP 1016 kwa usimamizi wa Mfuko Unaodhibitiwa na Wamiliki wa Sarafu.  
-- Linachangia maendeleo ya itifaki, mchakato wa ZIP, na utawala (uwakilishi wa wahariri wa ZIP).  
--> Tazama wasifu kamili: [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs)  
--> Tovuti rasmi: [shieldedlabs.net](https://shieldedlabs.net/)
+- Shirika huru nchini Uswisi, linalofadhiliwa na michango. Halijawahi kupokea ufadhili kutoka Hazina ya Uendelezaji au zawadi za block.  
+- Hufanya kazi kama Shirika Linaloshikilia Funguo chini ya ZIP 1016.  
+-> [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs) · [shieldedlabs.net](https://shieldedlabs.net/)
+
+**Valar Group**  
+![Valar Group](/content-images/valar-group.webp)  
+- Kikundi huru cha uhandisi kinachoongozwa na Dev Ojha.  
+- Lengo: utawala wa wamiliki wa sarafu wa faragha (Kura ya Faragha), programu ya full node (Zakura, kinachoongozwa kwa pamoja na Mradi wa Tachyon), PIR, na kupanua uwezo wa itifaki.  
+- Mchangiaji mkuu katika usanifu wa Ironwood na uthibitishaji rasmi. Hakipokei ufadhili wa moja kwa moja kutoka Hazina ya Uendelezaji.  
+-> [Valar Group](https://zechub.wiki/zcash-organizations/valar-group)
+
+Mradi wa Tachyon  
+![Project Tachyon](/content-images/project-tachyon.webp)  
+- Juhudi za kupanua uwezo na kriptografia zinazoongozwa na Sean Bowe.  
+- Unapendekeza usawazishaji usiofichua taarifa na itifaki ya faragha iliyosanifiwa upya kwa uwezo mkubwa wa kuchakata, pamoja na njia ya kufikia faragha ya baada ya kompyuta za quantum. Unaongoza kwa pamoja Zakura na Valar Group.  
+- Si kipengele kilichotolewa; si sehemu ya NU7. Haupokei ufadhili wa moja kwa moja kutoka Hazina ya Uendelezaji.  
+-> [Mradi wa Tachyon](https://zechub.wiki/zcash-tech/project-tachyon) · [tachyon.z.cash](https://tachyon.z.cash/)
 
 ## 3. Utawala - Jinsi Maamuzi Yanavyofanywa
 
-Utawala wa Zcash ni mchanganyiko wa “kanuni za itifaki za on-chain” na “makubaliano ya kijamii ya off-chain”:
+Utawala wa Zcash ni mchanganyiko wa “sheria za itifaki za on-chain” na “makubaliano ya kijamii ya off-chain”:
 
-1. **Mchakato wa ZIP (Mapendekezo ya Uboreshaji ya Zcash)**  
-   - Mtu yeyote anaweza kuwasilisha ZIP.  
-   - Mjadala wa umma kwenye mijadala, Discord, GitHub.  
-   - Wahariri wa sasa wa ZIP ni Jack Grigg, Daira-Emma Hopwood, na Kris Nuttycombe (kwa nyadhifa binafsi); Arya na Marek (Zcash Foundation); Mark Henderson na Sam H. Smith (Shielded Labs); Sean Bowe na Tal Derei (Mradi wa Tachyon); na Dev Ojha (Valar Group).
-   - Kuidhinishwa kwa ZIP hakupangi moja kwa moja kujumuishwa kwake katika uboreshaji unaofuata wa mtandao. ZIP za makubaliano (consensus) zinahitaji mpango wa utekelezaji na utekelezaji wenyewe, na kanuni zake huanza kutumika katika urefu wa block uliobainishwa kwa uboreshaji wa mtandao.
+1. **Mchakato wa ZIP (Mapendekezo ya Uboreshaji wa Zcash)**  
+   - Yeyote anaweza kuwasilisha ZIP.  
+   - Mijadala ya umma kwenye majukwaa, Discord, GitHub.  
+   - Wahariri wa sasa wa ZIP ni Jack Grigg, Daira-Emma Hopwood, na Kris Nuttycombe (kwa nafasi zao binafsi); Arya na Marek (Zcash Foundation); Mark Henderson na Sam H. Smith (Shielded Labs); Sean Bowe na Tal Derei (Mradi wa Tachyon); na Dev Ojha (Valar Group).  
+   - Kuidhinishwa kwa ZIP hakuweki kiotomatiki ratiba ya kujumuishwa katika uboreshaji wa mtandao unaofuata. ZIP za makubaliano zinahitaji mpango wa utekelezaji na usanidi, na sheria zake huanza kutumika katika kiwango maalum cha uboreshaji wa mtandao.
 
-2. **Makubaliano ya Alama ya Biashara (2019-2024)**  
-   - ECC ilitoa alama ya biashara ya Zcash kwa ZF mwaka 2019.  
-   - Makubaliano hapo awali yalihitaji idhini ya pamoja kutoka ECC na ZF kwa uboreshaji wowote wa mtandao unaounda itifaki mpya ya makubaliano.  
-   - Aprili 2024, ECC ilitangaza nia ya kusitisha; notisi rasmi ya kusitisha ilitolewa Agosti 2024.  
-   - Kufikia 2025, ZF ndiyo msimamizi pekee wa alama ya biashara ya Zcash na imepitisha sera mpya huria ya alama ya biashara inayoakisi ugatuzi wa mfumo ikolojia. Alama ya biashara haifanyi tena kazi kama utaratibu wa kura ya turufu wa utawala.
+2. **Mkataba wa Alama ya Biashara (2019-2024)**  
+   - ECC ilitoa alama ya biashara ya Zcash kwa ZF mnamo 2019.  
+   - Awali, mkataba ulihitaji ridhaa ya pande zote mbili, ECC na ZF, kwa uboreshaji wowote wa mtandao unaounda itifaki mpya ya makubaliano.  
+   - Mnamo Aprili 2024 ECC ilitangaza nia ya kusitisha mkataba; notisi rasmi ya kusitisha ilitolewa Agosti 2024.  
+   - Kufikia 2025, ZF ndiyo msimamizi pekee wa alama ya biashara ya Zcash na imepitisha sera mpya ya alama ya biashara inayoruhusu matumizi mengi, ikionyesha ugatuzi wa mfumo ikolojia. Alama ya biashara haitumiki tena kama njia ya kupinga maamuzi ya utawala.
 
 3. **Jopo la Ushauri la Jamii la Zcash (ZCAP)**  
    - Kikundi cha kujitolea cha wataalamu wa mfumo ikolojia.  
-   - Hutumika kwa upigaji kura wa jamii usio wa lazima kuhusu maamuzi makuu.
+   - Hutumika kwa kura za maoni zisizofunga za jamii kuhusu maamuzi makuu.
 
-4. **Uthibitishaji wa On-chain**  
-   - Maboresho ya mtandao huanza kutumika katika kimo cha block (block height) kilichoamuliwa mapema. Node zinazoendesha programu inayooana hutekeleza sheria mpya za makubaliano kuanzia kimo hicho. Node zisizoboreshwa zinaweza kuendelea kufuata tawi la makubaliano la kabla ya uboreshaji, jambo linaloweza kusababisha mgawanyiko wa mnyororo (chain split).
+4. **Uidhinishaji wa On-chain**  
+   - Maboresho ya mtandao huanza kutumika katika kiwango cha block kilichoamuliwa mapema. Node zinazoendesha programu inayooana hutekeleza sheria mpya za makubaliano kuanzia kiwango hicho. Node ambazo hazifanyi uboreshaji zinaweza kuendelea kufuata tawi la makubaliano la kabla ya uboreshaji, jambo linaloweza kusababisha mnyororo kugawanyika.
 
-5. **Lockbox na ZIP 1016**  
-   - Fedha za lockbox za 12% zilikusanywa kwenye itifaki kuanzia Novemba 2024 hadi Novemba 2025.  
-   - NU6.1 ilizibadilisha kuwa Mfuko Unaodhibitiwa na Wamiliki wa Sarafu, wenye upigaji kura wa wamiliki wa sarafu na usimamizi wa multisig unaofanywa na Mashirika ya Wamiliki wa Funguo (ZF na Shielded Labs zikitajwa kwa sasa).
+### Hazina Inayodhibitiwa na Wamiliki wa Sarafu na hazina mpya ya akiba
 
-## 4. Jedwali la Marejeleo ya Haraka - Mageuzi ya Ufadhili
+- 12% ya ZEC mpya za kila block zinaendelea kwenda kwenye Hazina Inayodhibitiwa na Wamiliki wa Sarafu chini ya [ZIP 1016](https://zips.z.cash/zip-1016). Ilianzishwa kwa yaliyokuwa kwenye hazina ya akiba iliyoahirishwa na itaendelea hadi kupunguzwa kwa nusu kwa mara ya tatu (block ya 6,132,390).
+- Kuanzia NU8 (block ya 3,685,000), mkondo wa zamani wa 8% wa ZCG utajikusanya katika Hazina ya Akiba ya Uendelezaji wa Baadaye na Utetezi wa Kisheria ([ZIP 1018](https://zips.z.cash/zip-1018)). Bado hakuna utaratibu wa kutoa fedha kutoka kwenye hazina hii ya akiba.
+- Maandishi ya ZIP kwenye zips.z.cash ndiyo mamlaka kuhusu sheria za sasa.
 
-| Kipindi           | Wachimbaji | ECC/Bootstrap | ZF   | ZCG  | Lockbox | Madokezo                                      |
-|------------------|--------|---------------|------|------|---------|--------------------------------------------|
-| 2020 - Nov 2024  | 80%    | 7%            | 5%   | 8%   | -       | Hazina ya kawaida ya maendeleo                           |
-| Nov 2024 - Nov 2025 | 80% | 0%            | 0%   | 8%   | 12%     | Muundo wa NU6 + nyongeza ya ZCG                  |
-| Nov 2025 - sasa (ZIP 1016) | 80% | 0%   | 0%   | 8%   | 12% (Inayodhibitiwa na Wamiliki wa Sarafu) | NU6.1; hadi kupunguzwa kwa nusu kwa tatu; upigaji kura wa wamiliki wa sarafu |
+### Jedwali la Marejeo ya Haraka - Mabadiliko ya Ufadhili
+
+| Kipindi | Wachimbaji | ECC/Bootstrap | ZF | ZCG / Hazina ya Akiba | Hazina ya Wamiliki wa Sarafu | Maelezo |
+|--|--|--|--|--|--|--|
+| 2020 – Nov 2024 | 80% | 7% | 5% | 8% (Ruzuku Kuu) | - | Hazina ya awali ya uendelezaji (ZIP 1014) |
+| Nov 2024 – Nov 2025 | 80% | 0% | 0% | 8% (ZCG) | 12% (hazina ya akiba iliyoahirishwa) | NU6, ZIP 1015 |
+| Nov 2025 – 17 Des 2026 | 80% | 0% | 0% | 8% (ZCG) | 12% (Hazina Inayodhibitiwa na Wamiliki wa Sarafu) | NU6.1, ZIP 1016. Kiwango cha mwisho kilihamishwa hadi 6,132,390 na NU7. |
+| 17 Des 2026 – kupunguzwa kwa nusu kwa mara ya tatu | 80% | 0% | 0% | 8% (Hazina ya Akiba ya Uendelezaji wa Baadaye na Utetezi wa Kisheria) | 12% (Hazina Inayodhibitiwa na Wamiliki wa Sarafu) | NU8, ZIP 1018. Mkondo wa ZCG unaisha; 8% inaingia kwenye hazina mpya ya akiba. |
 
 ## 5. Rasilimali Zinazohusiana
 
-- Maelezo rasmi ya ufadhili -> sehemu ya ufadhili ya [z.cash/network](https://z.cash/network/?funding=#funding)  
-- ZIP 1015 (mabadiliko ya ufadhili ya NU6) -> [zips.z.cash/zip-1015](https://zips.z.cash/zip-1015)  
-- ZIP 1016 (muundo wa wamiliki wa sarafu, unaotumika tangu NU6.1) -> [zips.z.cash/zip-1016](https://zips.z.cash/zip-1016)  
-- Mapendekezo ya Uboreshaji ya Zcash -> [zips.z.cash](https://zips.z.cash)  
-- Lango la Zcash Community Grants -> [zcashcommunitygrants.org](https://zcashcommunitygrants.org)
+- Maelezo rasmi ya ufadhili -> [Zcash muundo wa ufadhili wa NU6.1](https://z.cash/upgrade/nu6-1/)
+- ZIP 1015 (mabadiliko ya ufadhili ya NU6) -> [zips.z.cash/zip-1015](https://zips.z.cash/zip-1015)
+- ZIP 1016 (muundo wa wamiliki wa sarafu, unaotumika tangu NU6.1) -> [zips.z.cash/zip-1016](https://zips.z.cash/zip-1016)
+- ZIP 1018 (mabadiliko ya ufadhili ya NU8) -> [zips.z.cash/zip-1018](https://zips.z.cash/zip-1018)
+- Mapendekezo ya Uboreshaji wa Zcash -> [zips.z.cash](https://zips.z.cash)
+- Zcash Community Grants lango -> [zcashcommunitygrants.org](https://zcashcommunitygrants.org)
 
-## 6. Dashibodi ya Lockbox
+## 6. Dashibodi ya Hazina ya Akiba
 
-Dashibodi ya ZecHub inaonyesha kiasi cha sasa cha ZEC katika Lockbox na mfuko wa Wamiliki wa Sarafu [hapa](https://zechub.wiki/dashboard?tab=lockbox).
+Dashibodi ya ZecHub huonyesha kiasi cha sasa cha ZEC katika Hazina ya Akiba na hazina ya Wamiliki wa Sarafu [hapa](https://zechub.wiki/dashboard?tab=lockbox).

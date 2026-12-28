@@ -85,16 +85,16 @@ Zcash挖矿矿池是一种服务，让个人矿工可以汇集计算能力（算
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Antpool 标志" width="200" height="100"/>
 </a>
 
-- 网站：[Antpool](https://v3.antpool.com/home)
+- 网站：[AntPool](https://v3.antpool.com/home)
 - 隐私付款：否
-- 矿池类型：按份额支付
-- 矿池手续费：3%
+- 池类型：按份额支付
+- 池手续费：3%
 
 ---
 
@@ -161,6 +161,16 @@ Zcash挖矿矿池是一种服务，让个人矿工可以汇集计算能力（算
 - 矿池类型：按最近 N 个份额支付（PPLNS）
 - 矿池手续费：1%
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="MineZec Logo" width="200" height="100"/>
+</a>
+
+- 网站：[MineZec](https://minezec.org/)
+- 隐私支付：列出支持屏蔽支付、统一地址（Unified Addresses，u1）和屏蔽 coinbase 奖励的 pool
+- pool 类型：挖矿 pool 目录 / 独立教育资源
+- pool 手续费：0% - 3%
 
 ---
 

@@ -65,7 +65,7 @@ Zcash ist auf X weltweit aktiv präsent. Wichtige Accounts, denen du folgen soll
 - [Zcash Arabia](https://x.com/ZcashArabia) - arabischsprachige Community
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - nigerianische Community
 - [ruZcash](https://x.com/ruZCASH) - russischsprachige Zcash-Community
-- [Zcash Korea](https://x.com/zcash_korea) - koreanische Community
+- [Zcash Korea](https://x.com/zcashkorea) - koreanische Community
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - Südafrika und Ostafrika
 - [genzcash](https://x.com/genzcash) - auf Jugendliche fokussierte Zcash-Community
 

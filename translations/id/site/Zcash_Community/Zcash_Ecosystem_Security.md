@@ -14,7 +14,7 @@ Peran Zcash Ecosystem Security Lead dibentuk melalui hibah ZCG untuk menyediakan
 
 ## Inisiatif Pengungkapan Kerentanan & Keamanan ZCG
 
-Inisiatif Pengungkapan Keamanan & Kerentanan [ZCG](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) menyediakan kerangka kerja untuk pengungkapan kerentanan keamanan yang terkoordinasi di seluruh ekosistem Zcash.
+Inisiatif Pengungkapan Keamanan & Kerentanan [ZCG](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) ditutup pada 26 Mei 2026, bersamaan dengan program imbalan atas kerentanan. Laporan yang dikirim sebelum penutupan tetap tunduk pada ketentuan awal. Proses pengungkapan yang bertanggung jawab tetap terbuka untuk laporan kerentanan yang disampaikan dengan iktikad baik melalui saluran privat yang sesuai. Lihat pengumuman penutupan [ZCG](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855) untuk mengetahui detailnya.
 
 ## Pembaruan Keamanan Terbaru (2026)
 

@@ -18,6 +18,8 @@ Shirin bayar da lada na ZecHub shi ne hanyar biyan kuɗi don wannan aiki: [ZEC B
 
 - [Littafin Zebra](https://zebra.zfnd.org)
 
+- [Zakura](https://github.com/zakura-core/zakura)
+
 - [Akash Takardun Cibiyar Sadarwa](https://akash.network/docs/)
 
 - [Kafa Zebrad a Cibiyar Sadarwa ta Akash](https://zechub.wiki/guides/akash-network-zebra#content)

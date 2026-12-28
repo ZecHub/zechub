@@ -15,7 +15,7 @@ Yığın 2026'da büyük ölçüde değişti. Tarihinin büyük bölümünde ağ
 |:--|:--|:--|
 | Tam düğüm | Zebra veya Zakura | [The Zebra Book](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
 | Tam düğüm cüzdanı | Beta aşamasındaki Zallet | [The Zallet Book](https://zcash.github.io/zallet/) |
-| Hafif cüzdan sunucusu | Zaino veya lightwalletd | [Zaino](https://github.com/zingolabs/zaino), [lightwalletd](https://github.com/zcash/lightwalletd) |
+| Hafif cüzdan sunucuları | Birden fazla seçenek | [Lightwallet sayfası](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
 | Cüzdan kütüphaneleri | librustzcash crate'leri | [librustzcash](https://github.com/zcash/librustzcash) |
 | Mobil | Android ve iOS SDK'ları | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | Spesifikasyon | Protokol spesifikasyonu ve ZIP'ler | [zips.z.cash](https://zips.z.cash) |
@@ -74,23 +74,19 @@ Alttaki kriptografi için [The halo2 Book](https://zcash.github.io/halo2/index.h
 
 ## Testnet
 
-Testnet, TAZ adı verilen değersiz coin'lere sahip ayrı bir zincirdir. Hem Zebra hem de Zakura bunun üzerinde çalışabilir ve [testnet kılavuzu](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html) düğüm yapılandırmasını kapsar.
+Testnet, TAZ adı verilen değersiz coin'lere sahip ayrı bir Zincir'dir. Hem Zebra hem de Zakura bunun üzerinde çalışabilir ve [testnet kılavuzu](https://zechub.wiki/using-zcash/testnet) düğüm yapılandırmasını kapsar.
 
-[testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/), çalışan bir testnet blok gezginidir; ana ağ karşılığı [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/) adresindedir.
+[testnet.zecblock.com](https://testnet.zecblock.com/), ZecBlock (eski adıyla CipherScan) tarafından sunulan çalışan bir testnet blok gezginidir; ana ağ karşılığı [zecblock.com](https://zecblock.com/) adresindedir. Testnet [REST API](https://api.testnet.zecblock.com/v1/blocks) ve lightwalletd uç noktası (`lightwalletd.testnet.cipherscan.app:443`), [ZecBlock README](https://github.com/Kenbak/zecblock#testnet) dosyasında listelenmiştir.
 
-TAZ edinmek zor kısımdır, çünkü eski belgelerde bağlantısı verilen musluklar yanıt vermeyi bıraktı. [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz), “kendi düğümünü, cüzdanını ve madencisini” çalıştıran, “korumalı z2z damlaları” ödeyen ve talepleri “captcha sağlayıcısı yerine tarayıcı iş kanıtı” ile sınırlayan, topluluk tarafından işletilen bir musluktur. MIT lisansı altında açık kaynaklıdır. Kullanılamıyorsa, Zcash belgelerinin de önerdiği gibi Zcash R&D Discord'da sorun.
-
-## Genel belgeler
-
-[Zcash Documentation](https://zcash.readthedocs.io/en/latest/), protokol kavramlarını, entegrasyonu ve madenciliği kapsayan en geniş tek kaynak olmayı sürdürmektedir. Biraz dikkatle okuyun. zcashd'ye göre sürümlenmiştir; dolayısıyla bazı bölümleri artık çalışmayan bir düğümü açıklar, buna karşılık protokol ve hafif istemci bölümleri hâlâ faydalıdır. Orada bulunan [Zcash Wallet App Threat Model](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html), kullanıcı gizliliğine dokunan herhangi bir şey tasarlamadan önce okumaya değerdir.
-
-Genel olarak blok zincirlerine yeniyseniz, ortak temel kavramlar için her zamanki öneri [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook)'dir ve tamamı ücretsiz olarak okunabilir. Korumalı işlemleri kapsamaz.
+TAZ edinmek için Faucet sayfamıza bakın: [buraya](https://zechub.wiki/using-zcash/faucets)
 
 ## Geliştiricilerin bahsettiği diğer araçlar
 
 [Arti](https://docs.rs/arti/latest/arti/), cüzdan trafiğini yönlendirmek için zcash_client_backend tarafından kullanılan Tor'un Rust uygulamasıdır. Kendi çalıştırdığınız bir düğüme bağlanmak için [Tailscale](https://github.com/tailscale/tailscale) gündeme gelir. [warp2](https://github.com/hhanh00/warp2), Hanh tarafından geliştirilmiş hızlı bir senkronizasyon uygulamasıdır; ancak 2023'ten beri güncellenmemiştir.
 
 Bir AI kodlama ajanıyla geliştiriyorsanız, [Zcash Agent Skills](/guides/zcash-agent-skills), Zcash Labs' zcash-skills'ini kapsar: ajanın kod yazmadan önce okuduğu mevcut yığına (Zakura, Ironwood, hafif istemciler (light clients), zcash.js) ilişkin notlar. Doğrulanmış tarihlerini ağ yükseltmesi (network upgrade) sayfalarıyla karşılaştırın.
+
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors), MIT referans kodlayıcısıyla (codec) ayrıştırıcıların yanlış işlediği geçersiz girdiler de dahil olmak üzere ZIP 320 TEX adres test vektörüne sahiptir.
 
 ## Topluluk ve etkinlikler
 
@@ -106,4 +102,4 @@ Eski makaleler bunlara bağlantı verdiği ve kullanımdan kaldırılmış düğ
 
 Eklenecek bir kaynağınız varsa veya burada güncelliğini yitirmiş bir şey görürseniz bir issue ya da pull request açın. Ekiplerin her şeyi güncel tutacak kapasitesi her zaman olmayabilir; karşılaştığınız sorunları bildirmek, kılavuzların yönlendirilmesine yardımcı olur.
 
-**Son güncelleme:** Ağustos 2026
+**Son güncelleme:** Aralık 2026

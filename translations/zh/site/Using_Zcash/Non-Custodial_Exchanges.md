@@ -94,6 +94,7 @@ NEAR Intents 还会根据多个 AML 数据库 [筛查集成报价流程](https:/
 - **从你使用的应用开始。** 它是你的主要联系点。1Click API 条款称，Intents Technology 与基于其构建的应用用户没有直接关系。
 - **NEAR Intents：** near.com/terms 和 near.com/privacy 上的条款与隐私政策，以及 [1Click API 条款](https://docs.near-intents.org/security-compliance/terms-of-service) 和 [风险与合规](https://docs.near-intents.org/security-compliance/risk-and-compliance)。
 - **追踪与支持：** 在 [NEAR Intents 浏览器](https://explorer.near-intents.org) 上查询兑换，或在 [NEAR Intents Telegram](https://t.me/near_intents) 中咨询。
+- **THORChain 兑换和 Omni 桥存款：** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) 接受 Zcash 交易 ID 或地址，并显示其处理情况。它免费、无需密钥且只读。
 - **退款：** 失败的兑换可能会退回至你提供的退款地址，但 near.com 的条款称退款不受保证。1Click 条款还称，不会考虑低于 USD 300 的用户错误恢复请求。
 
 现在，让我们探索一些可用的、支持 Zcash 交易的非托管交易所。使用这些平台将为你提供一种便捷的方式来获取更多 Zcash 币。
@@ -116,12 +117,12 @@ NEAR Intents 还会根据多个 AML 数据库 [筛查集成报价流程](https:/
 ## 相关页面
 
 - [DEX](/using-zcash/dex)：支持 ZEC 的非托管交易所。
-- [中心化兑换](/using-zcash/centralized-swaps)：无需交易所账户即可运作的即时兑换服务。
+- [中心化兑换](/using-zcash/centralized-swaps)：无需交易所账户即可使用的即时兑换服务。
 - [托管交易所](/using-zcash/custodial-exchanges)：在账户中持有你资金的交易所。
-- [屏蔽池](/using-zcash/shielded-pools)：你的 ZEC 在兑换后变得私密的地方。
-- [统一地址](/using-zcash/unified-addresses)：大多数钱包提供给你用于接收 `u1` 的 ZEC 地址。
+- [屏蔽池](/using-zcash/shielded-pools)：兑换后你的 ZEC 变为私密的地方。
+- [统一地址](/using-zcash/unified-addresses)：大多数钱包提供给你用于接收 ZEC 的 `u1` 地址。
 - [Solana ZEC 至屏蔽地址](/using-zcash/solana-zec-to-shielded)：将 ZEC 从 Solana 转入屏蔽地址。
-- [私密使用 ZEC](/guides/using-zec-privately)：你的 ZEC 到账后该怎么做。
-- [谁能看到你的 Zcash 支付](/start-here/who-can-see-your-zcash-payment)：支付两侧各有哪些信息仍然可见。
+- [私密使用 ZEC](/guides/using-zec-privately)：到账后如何处理你的 ZEC。
+- [谁能看到你的 Zcash Payment](/start-here/who-can-see-your-zcash-payment)：付款两侧有哪些信息仍然可见。
 
 **最后更新：**2026 年 10 月

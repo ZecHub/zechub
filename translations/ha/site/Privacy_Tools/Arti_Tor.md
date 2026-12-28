@@ -1,16 +1,16 @@
-# Arti: abokin ciniki [client] na Tor a cikin Rust
+# Arti: abokin ciniki na Tor a Rust
 
-Arti shi ne sake rubutawar Tor Project ta abokin cinikin Tor a cikin Rust. An tsara shi ya kasance mai tsarin sassauƙa, mai sauƙin saka cikin wasu manhajoji, kuma a shirye don amfani a samarwa, tare da ƙa’idojin ɓoye sirri iri ɗaya da na aiwatarwar C, da kuma tsaron ƙwaƙwalwa daga harshen.
+Arti sake rubuta abokin ciniki na Tor a Rust ne daga aikin Tor. An tsara shi ya kasance mai sassa-sassa, mai sauƙin saka wa cikin wasu shirye-shirye, kuma a shirye don amfani a samarwa, tare da ƙa’idojin ɓoye ainihi iri ɗaya da na aiwatarwar C, da kuma kariyar ƙwaƙwalwa daga harshen.
 
-> **Matsayi.** Sabon sigar da aka fitar ita ce Arti 2.6.0 (1 Satumba 2026), bisa sanarwar [Tor Project](https://blog.torproject.org/arti_2_6_0_released/). Sarrafa cunkoso da rufaffen bayanai na Counter Galois Onion yanzu suna kunne koyaushe. Har yanzu ana kan haɓaka gudanar da Arti a matsayin **relay**. Saboda haka, a halin yanzu abokin ciniki ne kawai. **Babu fayilolin binary da aka riga aka gina a hukumance**: ku gina shi daga lambar tushe kamar yadda aka nuna a ƙasa.
+> **Matsayi.** Sabon sigar da aka fitar ita ce Arti 2.6.0 (1 Satumba 2026), bisa ga sanarwar aikin [Tor](https://blog.torproject.org/arti_2_6_0_released/). Sarrafa cunkoso da ɓoye bayanai na Counter Galois Onion yanzu suna kunne koyaushe. Gudanar da Arti a matsayin **relay** yana kan ci gaba har yanzu, saboda haka a halin yanzu abokin ciniki ne kawai. **Babu fayilolin binary da aka riga aka gina a hukumance**: za ku gina shi daga lambar tushe, kamar yadda aka nuna a ƙasa.
 
-## Shigarwa da gudanar da Arti a matsayin wakilin SOCKS [SOCKS proxy]
+## Shigarwa da gudanar da Arti a matsayin wakilin SOCKS
 
 <PointList>
 
 <PointItem n="1" title="Shigar da Rust">
 
-Ku shigar da ingantattun kayan aikin gina lambar Rust daga shafin yanar gizon [Rust](https://www.rust-lang.org/) (a kan Windows, ku yi amfani da [rustup](https://rustup.rs/) da Visual Studio Build Tools), sannan ku tabbatar suna aiki:
+Shigar da kayan aikin gina Rust masu aiki daga shafin yanar gizon [Rust](https://www.rust-lang.org/) (a kan Windows, ku yi amfani da [rustup](https://rustup.rs/) da kayan aikin gina Visual Studio), sannan ku duba su:
 
 ```sh
 rustc --version
@@ -18,7 +18,7 @@ rustc --version
 
 </PointItem>
 
-<PointItem n="2" title="Kwafi ma’ajiyar Arti">
+<PointItem n="2" title="Kwafe ma’ajiyar Arti">
 
 ```sh
 git clone https://gitlab.torproject.org/tpo/core/arti.git
@@ -33,7 +33,7 @@ cd arti
 cargo build -p arti --release
 ```
 
-Za a ƙirƙiri fayil ɗin binary a `target/release/arti`.
+Ana ƙirƙirar fayil ɗin binary a `target/release/arti`.
 
 </PointItem>
 
@@ -43,13 +43,13 @@ Za a ƙirƙiri fayil ɗin binary a `target/release/arti`.
 ./target/release/arti proxy -p 9150
 ```
 
-Wannan zai fara Arti a matsayin wakilin SOCKS5 a tashar 9150, wato tashar da Tor Browser ke amfani da ita.
+Wannan yana fara Arti a matsayin wakilin SOCKS5 a tashar 9150, tashar da Tor Browser ke amfani da ita.
 
 </PointItem>
 
 <PointItem n="5" title="Saita manhajojinku su yi amfani da shi">
 
-A saitunan wakili na burauzarku ko wata manhaja, ku saita wakilin SOCKS5 zuwa `localhost:9150`. Daga nan, zirga-zirgar bayanan manhajar za ta bi ta hanyar sadarwar Tor.
+A saitunan wakili na burauzarku ko wata manhaja, saita wakilin SOCKS5 zuwa `localhost:9150`. Daga nan zirga-zirgar bayanan manhajar za ta bi ta hanyar sadarwar Tor.
 
 </PointItem>
 
@@ -61,14 +61,14 @@ A saitunan wakili na burauzarku ko wata manhaja, ku saita wakilin SOCKS5 zuwa `l
 [Application] --(SOCKS5)--> [Arti SOCKS proxy] --(Tor protocol)--> [Tor network]
 ```
 
-Manhajar tana sadarwa da Arti ta hanyar SOCKS5, shi kuma Arti yana sadarwa da hanyar sadarwar Tor. Saboda haka, ana ɓoye asalin zirga-zirgar bayananku yayin fita.
+Manhajar tana magana da Arti ta hanyar SOCKS5, kuma Arti yana magana da hanyar sadarwar Tor, saboda haka ana ɓoye ainihin zirga-zirgar bayananku yayin fita.
 
 ## Ba da gudummawa
 
-Lambar tana cikin ma’ajiyar [Arti GitLab](https://gitlab.torproject.org/tpo/core/arti). Har yanzu ana ci gaba da sauya tushen lambar, saboda haka ku yi tsammanin za a sake tsara wasu sassa yayin da ake ƙara fasaloli.
+Lambar tana cikin ma’ajiyar [Arti GitLab](https://gitlab.torproject.org/tpo/core/arti). Har yanzu ana ci gaba da sauye-sauye a kundin lambar, saboda haka ku yi tsammanin za a sake tsara wasu sassa yayin da ake ƙara fasaloli.
 
-1. Ku ƙirƙiri cokali na ma’ajiyar a kan GitLab (za ku buƙaci asusu).
-2. Ku ƙara cokalin da kuka ƙirƙira a matsayin madogara mai nisa, ku maye gurbin `_name_` da sunan mai amfani na GitLab:
+1. Ku ƙirƙiri cokali na ma’ajiyar a GitLab (kuna buƙatar asusu).
+2. Ƙara cokalinku a matsayin remote, ku maye gurbin `_name_` da sunan mai amfani na GitLab:
 
    ```sh
    git remote add _name_ git@gitlab.torproject.org:_name_/arti.git
@@ -76,6 +76,6 @@ Lambar tana cikin ma’ajiyar [Arti GitLab](https://gitlab.torproject.org/tpo/co
    git push _name_ main
    ```
 
-3. Ku buɗe buƙatar haɗa canje-canje daga cokalin da kuka ƙirƙira a `https://gitlab.torproject.org/_name_/arti/-/merge_requests`.
+3. Ku buɗe buƙatar haɗa canje-canje daga cokalinku a `https://gitlab.torproject.org/_name_/arti/-/merge_requests`.
 
-A lokacin nazari, ku ƙara sabbin commits maimakon sake tushen tarihi da haɗa su wuri guda; ku yi amfani da commits na `fixup!` ko `squash!` idan an buƙata domin a iya haɗa su wuri guda ta atomatik daga baya.
+Yayin nazari, ku ƙara sababbin commits maimakon sake tushe da haɗa commits; ku yi amfani da commits na `fixup!` ko `squash!` idan ana buƙata domin a iya haɗa su ta atomatik daga baya.

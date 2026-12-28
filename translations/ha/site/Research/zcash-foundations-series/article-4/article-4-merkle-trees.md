@@ -6,10 +6,10 @@
 ### Taƙaita miliyoyin commitments zuwa sawun yatsa guda mai ƙanƙanta
 
 > **Jeri:** *Zcash daga Tushen Farko* . **Makala ta 4 . Bishiyoyin Merkle**
-> **Masu karatu:** sababbin masu koyo. Za mu gina kan [Makala ta 3 (hashing da commitments)](article-3-hashing-commitments.md). Idan kun san ma’anar sawun yatsa da commitment, kun shirya.
-> **Abin da za ku koya:** fahimta mai sauƙi kuma daidai game da bishiyoyin Merkle, yadda za a tabbatar da kasancewar wani abu ba tare da bayyana wane abu kuke nufi ba, da kuma yadda wannan ya zama bishiyar commitment ta Zcash ta Kimar kudi ta sirri.
+> **Masu karatu:** sababbin masu koyo. Za mu gina kan [Makala ta 3 (hashing da commitments)](../article-3/article-3-hashing-commitments). Idan kun san ma’anar sawun yatsa da commitment, kun shirya.
+> **Abin da za ku koya:** fahimta mai sauƙi kuma daidai game da bishiyoyin Merkle, yadda za ku tabbatar da kasancewar wani abu ba tare da bayyana wane abu kuke nufi ba, da kuma yadda wannan ya zama bishiyar commitment ta Zcash ta Kimar kudi ta sirri.
 
-[Makala ta 0](article-0-shielded-transaction.md) ta bayyana wani “allon jama’a” da ke riƙe da kowace Kimar kudi ta sirri da aka taɓa ƙirƙira, kuma ba ya daina girma. Zuwa yanzu za ku iya hasashen abin da aka manna a kansa: **commitments** (Makala ta 3), wato ambulan da aka rufe. Amma ainihin allo zai riƙe *daruruwan miliyoyi* daga cikinsu. Ta yaya cibiyar sadarwa ke adana su, tabbatar da ingancinsu, kuma ta ba ku damar tabbatar da cewa ambulan naku yana kan allon ba tare da nuna shi ba? Amsar ita ce ɗaya daga cikin tsare-tsare mafi ƙayatarwa a ilimin kwamfuta: **bishiyar Merkle.**
+[Makala ta 0](../article-0/article-0-shielded-transaction) ta bayyana wani “allon jama’a” da ke riƙe da kowace Kimar kudi ta sirri da aka taɓa ƙirƙira, kuma ba ya daina girma. Zuwa yanzu za ku iya hasashen abin da aka manna a kansa: **commitments** (Makala ta 3), wato ambulan da aka rufe. Amma ainihin allo zai riƙe *daruruwan miliyoyi* daga cikinsu. Ta yaya cibiyar sadarwa ke adana su, tabbatar da ingancinsu, kuma ta ba ku damar tabbatar da cewa ambulan naku yana kan allon ba tare da nuna shi ba? Amsar ita ce ɗaya daga cikin tsare-tsare mafi ƙayatarwa a ilimin kwamfuta: **bishiyar Merkle.**
 
 ---
 

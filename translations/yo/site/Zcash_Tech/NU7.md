@@ -1,187 +1,188 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/NU7.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Àtúnṣe Ojú-ewé"/>
 </a>
 
 # NU7
 
-NU7 ti bẹ̀rẹ̀ iṣẹ́ lórí Zcash Mainnet ní Búlọ́ọ̀kù (block) 3,543,405 ní November 6, 2026 (02:34 UTC; ìrọ̀lẹ́ November 5 ní àwọn agbègbè àkókò US), ó sì ti ń ṣiṣẹ́ láti ìgbà náà.
+NU7 ṣiṣẹ́ lórí Zcash Mainnet ní Búlọ́ọ̀kù 3,543,405 ní ọjọ́ November 6, 2026 (02:34 UTC; ní alẹ́ ọjọ́ November 5 ní àwọn agbègbè àkókò US), ó sì ti ń ṣiṣẹ́ láti ìgbà náà.
 
-> **Ìrántí ìtàn.** Ojú-ìwé yìí ṣàpèjúwe NU7 bí ó ti rí nígbà tí ó bẹ̀rẹ̀ iṣẹ́ ní November 6, 2026. Àwọn Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì (network upgrade) tí ó wáyé lẹ́yìn lè ti yí àwọn òfin wọ̀nyí padà. Fún ipò ìsinsìnyí, wo [Àwọn Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](/start-here/network-upgrades).
+> **Àkọsílẹ̀ ìtàn.** Ojú-ewé yìí ṣàlàyé NU7 bí ó ti rí nígbà tí ó ṣiṣẹ́ ní ọjọ́ November 6, 2026. Àwọn Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì tó wá lẹ́yìn náà lè ti yí àwọn òfin wọ̀nyí padà. Fún ipò tó wà lọ́wọ́lọ́wọ́, wo [Àwọn Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](/start-here/network-upgrades).
 
-NU7 jẹ́ Zcash [Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](../start-here/network-upgrades) kan, tí [ZIP 259](https://zips.z.cash/zip-0259) gbé kalẹ̀. Ó dín àkókò láàárín àwọn Búlọ́ọ̀kù kù láti 75 sí 25 ìṣẹ́jú-àáyá, ó fi ààlà sí iye àwọn ìgbésẹ̀ Tí a dáàbò bò (shielded) tí ó lè wọ inú Búlọ́ọ̀kù kan, ó bẹ̀rẹ̀ sí í yọ 60% àwọn Owó Nẹ́tíwọ́ọ̀kì (fee) Ìṣípò Owó (transaction) kúrò nínú ìsàn-ṣiṣẹ́ kí a lè tún wọn pín fún àwọn miner ọjọ́ iwájú, ó sì sọ àwọn Ìṣípò Owó ẹ̀yà 4 di aláìṣeéṣe, èyí tí ó mú Púùlù (pool) Sprout àtijọ́ jáwọ́. Kò gbé fọ́mátì Ìṣípò Owó tuntun wá. ID ẹ̀ka Ìfohùnṣọ̀kan (consensus) rẹ̀ ni `0x77190ad9`.
+NU7 jẹ́ Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì Zcash [network upgrade](../start-here/network-upgrades), tí [ZIP 259](https://zips.z.cash/zip-0259) ṣe ìmújáde rẹ̀. Ó dín àkókò tó wà láàárín àwọn Búlọ́ọ̀kù kù láti 75 sí 25 ìṣẹ́jú-àáyá, ó fi ààlà sí iye àwọn ìṣe Tí a dáàbò bò tó lè wọ inú Búlọ́ọ̀kù kan, ó bẹ̀rẹ̀ sí í yọ 60% àwọn Owó Nẹ́tíwọ́ọ̀kì Ìṣípò Owó kúrò nínú ìṣàn owó kí a lè tún pín wọn fún àwọn miner lọ́jọ́ iwájú, ó sì sọ àwọn Ìṣípò Owó ẹ̀dà 4 di aláìwúlò, èyí tó ti fẹ̀yìntì Púùlù Sprout àtijọ́. Kò ṣe ìfilọ́lẹ̀ irú Ìṣípò Owó tuntun kan. ID ẹ̀ka Ìfohùnṣọ̀kan rẹ̀ ni `0x77190ad9`.
 
 ## Ní ṣókí
 
 | | |
 |---|---|
-| **Ìgbà tí ó bẹ̀rẹ̀ iṣẹ́** | Mainnet Búlọ́ọ̀kù 3,543,405, November 6, 2026, 02:34 UTC. Testnet: Búlọ́ọ̀kù 4,465,026, October 4, 2026 |
-| **Ẹni tí ó gbé kalẹ̀** | [ZIP 259](https://zips.z.cash/zip-0259) |
+| **Ṣiṣẹ́** | Búlọ́ọ̀kù Mainnet 3,543,405, November 6, 2026, 02:34 UTC. Testnet: Búlọ́ọ̀kù 4,465,026, October 4, 2026 |
+| **Ẹni tó ṣe ìmújáde rẹ̀** | [ZIP 259](https://zips.z.cash/zip-0259) |
 | **ID ẹ̀ka Ìfohùnṣọ̀kan** | 77190ad9 |
-| **Àwọn ìyípadà pàtàkì** | Àwọn Búlọ́ọ̀kù 25-ìṣẹ́jú-àáyá ([ZIP 218](https://zips.z.cash/zip-0218)), àwọn ààlà ìgbésẹ̀ Tí a dáàbò bò, Ẹ̀rọ Ìdúróṣinṣin Nẹ́tíwọ́ọ̀kì (Network Sustainability Mechanism, NSM) ([ZIP 235](https://zips.z.cash/zip-0235), [ZIP 237](https://zips.z.cash/zip-0237)), àìgbà àwọn Ìṣípò Owó ẹ̀yà 4 ([ZIP 2003](https://zips.z.cash/zip-2003)) |
-| **Ìrànwọ́ Búlọ́ọ̀kù** | 0.52083333 ZEC fún Búlọ́ọ̀kù kan, ó ti sọ̀ kalẹ̀ láti 1.5625. Nǹkan bí 1,800 ZEC ni a ṣì ń pín lójú ọjọ́ kan |
-| **Àwọn Owó Nẹ́tíwọ́ọ̀kì** | 60% àwọn Owó Nẹ́tíwọ́ọ̀kì Búlọ́ọ̀kù kọ̀ọ̀kan jáde kúrò nínú ìsàn-ṣiṣẹ́, a sì ń tún wọn pín fún àwọn miner láti Búlọ́ọ̀kù 8,939,664 (a retí ní nǹkan bí February 2031) |
-| **Sprout** | A kò lè ná an, nítorí pé àwọn Ìṣípò Owó ẹ̀yà 4 nìkan ni ó lè ná a |
-| **Sọ́fùwéà** | Zebra 7.0.0 tàbí tó tẹ̀le. Kò sí ìtúsílẹ̀ zcashd tí ó ní àtìlẹ́yìn NU7 |
+| **Àwọn ìyípadà pàtàkì** | Àwọn Búlọ́ọ̀kù tó gba ìṣẹ́jú-àáyá 25 ([ZIP 218](https://zips.z.cash/zip-0218)), ààlà fún àwọn ìṣe Tí a dáàbò bò, Network Sustainability Mechanism ([ZIP 235](https://zips.z.cash/zip-0235), [ZIP 237](https://zips.z.cash/zip-0237)), ìdènà àwọn Ìṣípò Owó ẹ̀dà 4 ([ZIP 2003](https://zips.z.cash/zip-2003)) |
+| **Èrè Búlọ́ọ̀kù** | 0.52083333 ZEC fún Búlọ́ọ̀kù kọ̀ọ̀kan, láti 1.5625. Nǹkan bí 1,800 ZEC ni a ṣì ń pín jáde lójúmọ́ |
+| **Owó Nẹ́tíwọ́ọ̀kì** | 60% Owó Nẹ́tíwọ́ọ̀kì Búlọ́ọ̀kù kọ̀ọ̀kan jáde kúrò nínú ìṣàn owó, a ó sì tún pín wọn fún àwọn miner láti Búlọ́ọ̀kù 8,939,664 (tí a sọ tẹ́lẹ̀ pé yóò ṣẹlẹ̀ ní àyíká February 2031) |
+| **Sprout** | Kò ṣeé ná, nítorí pé àwọn Ìṣípò Owó ẹ̀dà 4 nìkan ló lè ná a |
+| **Ẹ̀rọ amúlò** | Zebra 7.0.0 tàbí tuntun ju. Kò sí ìtújáde zcashd tó ní àtìlẹ́yìn NU7 |
 
 ## Ìdí tí ó fi ṣe pàtàkì
 
-Ṣáájú NU7, o máa ń dúró fún 75 ìṣẹ́jú-àáyá ní àpapọ̀ fún ìjẹ́rìí àkọ́kọ́, èyí tí ó lọ́ra fún pẹpẹ ṣọ́ọ̀bù, ìdí-owó Ilé paṣípààrọ̀ (exchange) tàbí swap cross-chain. NU7 mú un sọ̀ kalẹ̀ sí nǹkan bí 25 ìṣẹ́jú-àáyá láì-tẹ̀ ZEC púpọ̀ sí i: a gé èrè Búlọ́ọ̀kù kọ̀ọ̀kan sí ìdámẹ́ta, nítorí náà ìṣe-owó ojoojúmọ́ wà bakan náà. Ó tún jẹ́ Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì àkọ́kọ́ tí ó fi ẹ̀rọ kan kún un tí ó ń lépa láti sanwó fún ààbò nẹ́tíwọ́ọ̀kì lẹ́yìn tí àwọn èrè Búlọ́ọ̀kù bá dín kù.
+Kí NU7 tó dé, o máa ń dúró ní ìpíndọ́gba ìṣẹ́jú-àáyá 75 fún ìmúdájú àkọ́kọ́, èyí tó lọ́ra fún títà ní ibi ìsanwó ilé ìtajà, ìfowópamọ́ sí Ilé paṣípààrọ̀ tàbí swap cross-chain. NU7 dín àkókò náà kù sí nǹkan bí ìṣẹ́jú-àáyá 25 láì tẹ ZEC sí i jáde: a dín èrè fún Búlọ́ọ̀kù kọ̀ọ̀kan kù sí ìdámẹ́ta, nítorí náà iye tó ń jáde lójúmọ́ dúró bákan náà. Ó tún jẹ́ Ìmúdójúìwọ̀n àkọ́kọ́ tó fi ọ̀nà kan kún un láti sanwó fún ààbò nẹ́tíwọ́ọ̀kì lẹ́yìn tí àwọn èrè Búlọ́ọ̀kù bá dín kù.
 
-Ṣe o ṣẹ̀ṣẹ̀ dé Zcash? Bẹ̀rẹ̀ pẹ̀lú [Kí ni ZEC àti Zcash](../start-here/what-is-zec-and-zcash) àti [Àwọn Púùlù Tí a dáàbò bò](../using-zcash/shielded-pools), lẹ́yìn náà pa dà wá síbí.
+Ṣé o ṣẹ̀ṣẹ̀ bẹ̀rẹ̀ sí í kẹ́kọ̀ọ́ nípa Zcash? Bẹ̀rẹ̀ pẹ̀lú [Kí ni ZEC àti Zcash](../start-here/what-is-zec-and-zcash) àti [Àwọn Púùlù Tí a dáàbò bò](../using-zcash/shielded-pools), lẹ́yìn náà padà wá síbí.
 
 ## Àfiwé àwòrán
 
-Ronú nípa chain náà gẹ́gẹ́ bí ilà ọkọ̀ ojú irin. Ṣáájú NU7, ọkọ̀ ojú irin kan máa ń gbéra ní gbogbo 75 ìṣẹ́jú-àáyá, ó sì lè gbé àwọn èrò tí ó bá wọ inú 2 MB. NU7 ń gbé ọkọ̀ ojú irin kan jáde ní gbogbo 25 ìṣẹ́jú-àáyá, ó ń san fún awakọ̀ kọ̀ọ̀kan ìdámẹ́ta owó ọ̀nà àtijọ́ kí àpapọ̀ ojoojúmọ́ wà bakan náà, ó sì fi ààlà sí iye àwọn èrò tí wúwo jù (àwọn ìgbésẹ̀ Tí a dáàbò bò) tí ó lè wọ ọkọ̀ ojú irin kan, kí ọkọ̀ kan ṣoṣo má baà pẹ́ jù ní ìṣàyẹ̀wò.
+Rò pé chain dà bí ojú ọ̀nà ọkọ̀ ojú irin. Kí NU7 tó dé, ọkọ̀ ojú irin kan máa ń lọ ní gbogbo ìṣẹ́jú-àáyá 75, ó sì lè gbé àwọn arìnrìn-àjò tó bá wọ inú 2 MB. NU7 ń rán ọkọ̀ ojú irin kan lọ ní gbogbo ìṣẹ́jú-àáyá 25, ó ń san awakọ̀ kọ̀ọ̀kan ní ìdámẹ́ta owó àtijọ́ kí àpapọ̀ ojúmọ́ lè dúró bákan náà, ó sì fi ààlà sí iye àwọn arìnrìn-àjò tó wúwo jù (àwọn ìṣe Tí a dáàbò bò) tó lè wọ ọkọ̀ ojú irin kan, kí ọkọ̀ kan má bàa gba àkókò pípẹ́ jù láti ṣàyẹ̀wò.
 
 ![NU7 in four panels: blocks are three times faster and new ZEC per day stays the same; 60% of fees go into a public reserve for rewards from 2031; the legacy Sprout pool from 2016 can no longer be spent; 98.9% of voting ZEC chose to keep halvings](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Zcash_Tech/assets/nu7-four-changes.png)
 
 ## Ohun tí NU7 yí padà
 
-### Ààlà àkókò àfojúsùn Búlọ́ọ̀kù 25 ìṣẹ́jú-àáyá (ZIP 218)
+### Àfojúsùn àárín Búlọ́ọ̀kù tó gba ìṣẹ́jú-àáyá 25 (ZIP 218)
 
-- Ìṣàtúnṣe Ìsòro (difficulty adjustment) báyìí ń fojúsùn Búlọ́ọ̀kù kan ní gbogbo **25 ìṣẹ́jú-àáyá** dípò 75, nítorí náà Búlọ́ọ̀kù ń dé ní ìlọ́po mẹ́ta.
-- A pín Ìrànwọ́ Búlọ́ọ̀kù ní ìdámẹ́ta: **0.52083333 ZEC** fún Búlọ́ọ̀kù kan ní àkókò halving ìsinsìnyí (ó jẹ́ 1.5625 ZEC). Ìṣe-owó ojoojúmọ́ wà ní nǹkan bí 1,800 ZEC (3,456 Búlọ́ọ̀kù lójú ọjọ́ kan dípò 1,152).
-- Àwọn halving ṣì ń ṣẹlẹ̀ ní gbogbo ọdún mẹ́rin. Nítorí pé àwọn Búlọ́ọ̀kù yára jù, halving tó ń bọ̀ yí padà sí Búlọ́ọ̀kù **6,132,390**, tí a retí ní nǹkan bí ìparí November 2028 ní ààlà 25 ìṣẹ́jú-àáyá (ZIP 259).
-- Fèrèsé ìdìwọ̀n-àpapọ̀ ìsòro gbòòrò láti 17 sí **102 Búlọ́ọ̀kù**, nítorí náà ìṣàtúnṣe náà ṣì ń wo àkókò tí ó jọra.
-- Àkókò ìparí Ìṣípò Owó àìpẹ́ gbòòrò láti 40 sí **120 Búlọ́ọ̀kù**, èyí tí ó mú kí ó wà ní nǹkan bí 50 ìṣẹ́jú.
+- Àtúnṣe ìṣòro ìwakùsà ti ṣètò àfojúsùn sí Búlọ́ọ̀kù kan ní gbogbo ìṣẹ́jú-àáyá **25** dípò 75, nítorí náà Búlọ́ọ̀kù máa ń dé ní ìgbà mẹ́ta sí i.
+- A pín èrè Búlọ́ọ̀kù sí mẹ́ta: **0.52083333 ZEC** fún Búlọ́ọ̀kù kọ̀ọ̀kan ní àkókò halving lọ́wọ́lọ́wọ́ (ó jẹ́ 1.5625 ZEC tẹ́lẹ̀). Iye tó ń jáde lójúmọ́ ṣì jẹ́ nǹkan bí 1,800 ZEC (Búlọ́ọ̀kù 3,456 lójúmọ́ dípò 1,152).
+- Halving ṣì máa ń ṣẹlẹ̀ ní gbogbo ọdún mẹ́rin. Nítorí pé àwọn Búlọ́ọ̀kù yára sí i, halving tó kàn yí sí Búlọ́ọ̀kù **6,132,390**, tí a sọ tẹ́lẹ̀ pé yóò ṣẹlẹ̀ ní ìparí November 2028 ní àárín Búlọ́ọ̀kù ìṣẹ́jú-àáyá 25 (ZIP 259).
+- Fèrèsé ìṣírò ìṣòro ìwakùsà tó ń lo ìpíndọ́gba gùn láti Búlọ́ọ̀kù 17 sí **102**, kí àtúnṣe náà ṣì lè wo àkókò tó jọra.
+- Àkókò ìparí àiyípadà ti Ìṣípò Owó pọ̀ sí i láti Búlọ́ọ̀kù 40 sí **120**, èyí tó mú kí ó ṣì tó nǹkan bí ìṣẹ́jú 50.
 
-### Àwọn ààlà ìgbésẹ̀ Tí a dáàbò bò (ZIP 218)
+### Ààlà fún àwọn ìṣe Tí a dáàbò bò (ZIP 218)
 
-Búlọ́ọ̀kù kọ̀ọ̀kan ní ìpínwó pínpín àti àwọn ààlà fún Púùlù kọ̀ọ̀kan báyìí:
+Búlọ́ọ̀kù kọ̀ọ̀kan ní báyìí ìnáwó tí gbogbo Púùlù pín, àti ààlà fún Púùlù kọ̀ọ̀kan:
 
-| Ààlà | Fún Búlọ́ọ̀kù kan |
+| Ààlà | Fún Búlọ́ọ̀kù kọ̀ọ̀kan |
 |---|---|
-| Gbogbo ìgbésẹ̀ Tí a dáàbò bò káàkiri àwọn Púùlù | 330 |
-| Àwọn ìgbésẹ̀ Orchard | 330 |
-| Àwọn ìgbésẹ̀ Ironwood | 330 |
-| Àwọn ìwọlé + àwọn ìjáde Sapling | 300 |
-| Sprout JoinSplits | kò gba ọ̀kan kankan |
+| Gbogbo ìṣe Tí a dáàbò bò káàkiri àwọn Púùlù | 330 |
+| Àwọn ìṣe Orchard | 330 |
+| Àwọn ìṣe Ironwood | 330 |
+| Àwọn ìṣáwọlé + àwọn ìjáde Sapling | 300 |
+| Sprout JoinSplits | Kò sí èyí tí a gbà láàyè |
 
-Ṣáájú NU7, Búlọ́ọ̀kù 2 MB kíkún lè gba nǹkan bí 617 Orchard tàbí àwọn ìgbésẹ̀ Ironwood tàbí nǹkan bí 2,107 àwọn ìjáde Sapling, láìsí àwọn ààlà fún Púùlù kọ̀ọ̀kan. ZIP 218 fi àwọn ààlà tuntun sílẹ̀ kí ipò tí ó burú jù fún àwọn nódù (node) àti fún ṣíṣe-ìsopọ̀ àwọn Àpò Owó (wallet) lè kéré ju ti tẹ́lẹ̀ lọ, kódà pẹ̀lú Búlọ́ọ̀kù tí ó pọ̀ ní ìlọ́po mẹ́ta (fún àpẹẹrẹ, ìwọ̀n ìsopọ̀ Tí a dáàbò bò tí light client ń gbà lójú ọjọ́ kan sọ̀ kalẹ̀ láti nǹkan bí 271 sí 169 MB), nígbà tí ìṣàn iṣẹ́ ìlànà Orchard ń pọ̀ sí i ní ìlọ́po méjì (nǹkan bí 2.9 sí 6.6 Ìṣípò Owó ní ìṣẹ́jú-àáyá kan fún àwọn Ìṣípò Owó onígbésẹ̀ 2).
+Kí NU7 tó dé, Búlọ́ọ̀kù 2 MB tó kún lè ní nǹkan bí 617 Orchard tàbí àwọn ìṣe Ironwood tàbí nǹkan bí àwọn ìjáde Sapling 2,107, láìsí ààlà fún Púùlù kọ̀ọ̀kan. ZIP 218 ṣètò àwọn ààlà tuntun kí, bó tilẹ̀ jẹ́ pé Búlọ́ọ̀kù ti di ìgbà mẹ́ta sí i, ipò tó burú jù lọ fún àwọn nódù àti fún ìmúṣiṣẹ́pọ̀ Àpò Owó lè dín kù sí i ju tẹ́lẹ̀ lọ (fún àpẹẹrẹ, ìwọ̀n ìsopọ̀ light client tí a dáàbò bò tó pọ̀ jù ṣubú láti nǹkan bí 271 sí 169 MB lójúmọ́), nígbà tí àtẹ̀jáde Orchard-protocol sì ju ìlọ́po méjì lọ (nǹkan bí Ìṣípò Owó 2.9 sí 6.6 fún ìṣẹ́jú-àáyá kọ̀ọ̀kan fún àwọn Ìṣípò Owó tó ní ìṣe 2).
 
-### Ẹ̀rọ Ìdúróṣinṣin Nẹ́tíwọ́ọ̀kì (ZIP 235 + ZIP 237)
+### Network Sustainability Mechanism (ZIP 235 + ZIP 237)
 
-- **Yíyọ Owó Nẹ́tíwọ́ọ̀kì kúrò (ZIP 235):** 60% àwọn Owó Nẹ́tíwọ́ọ̀kì Ìṣípò Owó nínú Búlọ́ọ̀kù kọ̀ọ̀kan ni a yọ kúrò nínú ìsàn-ṣiṣẹ́; 40% tó kù lọ sí ọwọ́ miner gẹ́gẹ́ bí ti tẹ́lẹ̀. Kì í ṣe ìjóná; a ń tọpinpin ZEC tí a yọ kúrò kí a lè tún un pín nígbà tó ń bọ̀.
-- **Àtúnpínpin (ZIP 237):** a ń tọ́jú ZEC tí a yọ kúrò nínú ipò Ìfohùnṣọ̀kan gbangba tí a ń pè ní NSM Value Balance. A kàn án ní NU7 pẹ̀lú iye tí àwọn miner fi sílẹ̀ láìgba ní àtijọ́. Láti Búlọ́ọ̀kù **8,939,664** (a retí ní nǹkan bí February 2031), Búlọ́ọ̀kù kọ̀ọ̀kan ń pín ìpín kan tí ó dúró ṣinṣin lára ìdìwọ̀n yẹn lé lórí ìtòlẹ́sẹẹsẹ halving tí ó wọ́pọ̀.
-- Ààlà iye owó tí a lè pín kò ga sí i. Nígbà tí ìdìwọ̀n náà bá jẹ́ òdo, ìṣe-owó rí bákan náà bí ìtòlẹ́sẹẹsẹ halving àtijọ́.
-- NU7 kò gbé [ZIP 233](https://zips.z.cash/zip-0233) (yíyọ kúrò látọ̀wọ́ àwọn olùṣàmúlò) **kalẹ̀** tàbí [ZIP 234](https://zips.z.cash/zip-0234) (rọ́pò àwọn halving pẹ̀lú ìlà tí ó rọ̀). Àwọn ìdìbò Coinholder yan ọ̀nà tí ó ń dáàbò bo halving nínú ZIP 237.
-- Àwọn nọ́mbà náà (ìdìwọ̀n ìpilẹ̀ 368.58 ZEC, ìpín àtúnpínpin fún Búlọ́ọ̀kù kọ̀ọ̀kan, ìdí tí ó fi bẹ̀rẹ̀ ní Búlọ́ọ̀kù 8,939,664) wà ní ojú-ìwé [Ẹ̀rọ Ìdúróṣinṣin Nẹ́tíwọ́ọ̀kì](./Network_Sustainability_Mechanism.md).
+- **Yíyọ Owó Nẹ́tíwọ́ọ̀kì kúrò (ZIP 235):** A mú 60% àwọn Owó Nẹ́tíwọ́ọ̀kì Ìṣípò Owó nínú Búlọ́ọ̀kù kọ̀ọ̀kan kúrò nínú ìṣàn owó; 40% tó kù lọ sí ọ̀dọ̀ miner bíi ti tẹ́lẹ̀. Yàtọ̀ sí píparẹ́, a tọpinpin àwọn ZEC tí a mú kúrò kí a lè tún pín wọn jáde lọ́jọ́ iwájú.
+- **Títún pín wọn jáde (ZIP 237):** A tọ́jú àwọn ZEC tí a mú kúrò sínú ipò ìfohùnṣọ̀kan gbangba tí a ń pè ní NSM Value Balance. A fi iye tí àwọn miner kò gba ní ìgbà àtijọ́ sí i ní NU7. Láti Búlọ́ọ̀kù **8,939,664** (tí a sọ tẹ́lẹ̀ pé yóò ṣẹlẹ̀ ní àyíká February 2031), Búlọ́ọ̀kù kọ̀ọ̀kan máa ń pín apá kan tó dúró déédéé nínú ìwọ̀ntúnwọ̀nsì yẹn jáde ní àfikún sí ìtòlẹ́sẹẹsẹ halving déédéé.
+- Ààlà ìpèsè kò pọ̀ sí i. Nígbà tí ìwọ̀ntúnwọ̀nsì náà bá di òfo, iye tó ń jáde bá ìtòlẹ́sẹẹsẹ halving àtijọ́ mu gan-an.
+- NU7 kò **ṣe ìmújáde** [ZIP 233](https://zips.z.cash/zip-0233) (yíyọ owó kúrò lọ́fẹ̀ẹ́ láti ọ̀dọ̀ àwọn olùlò) tàbí [ZIP 234](https://zips.z.cash/zip-0234) (rírọ́pò halving pẹ̀lú ìyípo rọra). Àwọn ìdìbò àwọn tó ní owó yan àpẹrẹ tó pa halving mọ́ ní ZIP 237.
+- Àwọn nọ́ńbà náà (368.58 ZEC tí a fi bẹ̀rẹ̀, ìpín tí a tún pín fún Búlọ́ọ̀kù kọ̀ọ̀kan, ìdí tí ó fi bẹ̀rẹ̀ ní Búlọ́ọ̀kù 8,939,664) wà lórí ojú-ewé [Network Sustainability Mechanism](./Network_Sustainability_Mechanism.md).
 
-### Àìgbà àwọn Ìṣípò Owó ẹ̀yà 4 (ZIP 2003)
+### Ìdènà àwọn Ìṣípò Owó ẹ̀dà 4 (ZIP 2003)
 
-- Láti NU7, gbogbo Ìṣípò Owó ẹ̀yà 4 kò ní í ṣe é ṣe: kì í ṣe àwọn gbígbé Sprout nìkan, ṣùgbọ́n pẹ̀lú àwọn Ìṣípò Owó Gbangba (transparent) nìkan àti àwọn Sapling tí a kọ́ ní fọ́mátì v4. Àwọn Ìṣípò Owó ẹ̀yà 5 (NU5) àti ẹ̀yà 6 ([Ironwood](../zcash-tech/ironwood)) kò yí padà.
-- Àwọn gbígbé Sprout wà ní fọ́mátì v4 nìkan, nítorí náà a kò lè ná Púùlù [Sprout](../zcash-tech/sprout) mọ́. Wo [Gbígbà Owó Padà](../using-zcash/recovering-funds).
+- Láti NU7 lọ, gbogbo Ìṣípò Owó ẹ̀dà 4 kò wúlò: kì í ṣe àwọn ìgbésẹ̀ owó Sprout nìkan, ṣùgbọ́n àwọn Ìṣípò Owó tó jẹ́ Gbangba nìkan àti àwọn Ìṣípò Owó Sapling tí a ṣe ní ọ̀nà ẹ̀dà v4 pẹ̀lú. Àwọn Ìṣípò Owó ẹ̀dà 5 (NU5) àti ẹ̀dà 6 ([Ironwood](../zcash-tech/ironwood)) kò yí padà.
+- Àwọn ìgbésẹ̀ owó Sprout wà ní ẹ̀dà v4 nìkan, nítorí náà kò ṣeé ná Púùlù [Sprout](../zcash-tech/sprout) mọ́. Wo [Ìgbàpadà Owó](../using-zcash/recovering-funds).
 
-### Àwọn ohun kékeré
+### Àwọn ohun kéékèèké
 
-- Àtúnṣe àwọn òfin owó ìdàgbàsókè kí àwọn ìṣàn ìnáwó lè ṣiṣẹ́ pẹ̀lú àwọn Búlọ́ọ̀kù 25-ìṣẹ́jú-àáyá ([ZIP 207](https://zips.z.cash/zip-0207) Àtúnṣe 2, [ZIP 214](https://zips.z.cash/zip-0214) Àtúnṣe 3), àti àtúnṣe sí àkójọ àwọn Àdírẹ́sì Kírípítò (address) àwọn ìṣàn ìnáwó ([ZIP 2008](https://zips.z.cash/zip-2008)).
-- Àwọn nódù NU7 kéde ẹ̀yà ìlànà nẹ́tíwọ́ọ̀kì **170190** lórí Mainnet, wọ́n sì gé àwọn ẹlẹgbẹ́ àtijọ́ kúrò nínú ìsopọ̀ lẹ́yìn ìbẹ̀rẹ̀ iṣẹ́.
+- Àtúnyẹ̀wò òfin owó ìdàgbàsókè kí àwọn ọ̀nà ìnáwó lè ṣiṣẹ́ pẹ̀lú àwọn Búlọ́ọ̀kù ìṣẹ́jú-àáyá 25 ([ZIP 207](https://zips.z.cash/zip-0207) Àtúnyẹ̀wò 2, [ZIP 214](https://zips.z.cash/zip-0214) Àtúnyẹ̀wò 3), àti àtúnṣe sí àkójọ Àdírẹ́sì fún ọ̀nà ìnáwó ([ZIP 2008](https://zips.z.cash/zip-2008)).
+- Àwọn nódù NU7 ń kéde ẹ̀dà **170190** ti ìlànà nẹ́tíwọ́ọ̀kì lórí Mainnet, wọ́n sì ń gé àwọn alábàáṣiṣẹ́ tó ti pẹ́ kúrò lẹ́yìn ìmúṣiṣẹ́.
 
 ## Ohun tí NU7 kò ṣe
 
-- **Kò sí fọ́mátì Ìṣípò Owó tuntun.** NU7 mọ̀ọ́nà yẹra fún ìṣíkiri Àpò Owó àti parser mìíràn ní kété lẹ́yìn tí Ironwood gbé àwọn Ìṣípò Owó v6 kalẹ̀.
-- **Kò sí ìyípadà sí ààlà iye owó tàbí ìṣẹ̀lẹ̀ halving ọdún mẹ́rin.**
-- **Kò sí ìyípadà sí ìdàgbàsókè coinbase.** Àwọn owó tí a ti mining ṣì nílò Búlọ́ọ̀kù 100 kí a tó lè ná wọn (báyìí ó fẹ́rẹ̀ẹ́ tó ìṣẹ́jú 42 dípò nǹkan bí wákàtí 2).
-- **Kò sí Púùlù tí a dáàbò bò tuntun.** Ironwood (NU6.3) ṣì ni Púùlù tuntun jù; Orchard wà ní ipò “ná-nìkan”, gẹ́gẹ́ bí ó ti rí láti Ironwood.
+- **Kò sí irú Ìṣípò Owó tuntun.** NU7 mọ̀ọ́mọ̀ yẹra fún ìyípadà sí Àpò Owó àti àwọn olùtúpalẹ̀ lẹ́ẹ̀kan sí i lẹ́yìn tí Ironwood ṣe ìfilọ́lẹ̀ àwọn Ìṣípò Owó v6.
+- **Kò sí àyípadà sí ààlà ìpèsè tàbí ìlànà halving ọdún mẹ́rin.**
+- **Kò sí àyípadà sí àkókò ìdúró coinbase.** Owó tí a ṣe ní mining ṣì nílò Búlọ́ọ̀kù 100 kí a tó lè ná wọn (ní báyìí ó tó ìṣẹ́jú 42 dípò nǹkan bí wákàtí 2).
+- **Kò sí Púùlù Tí a dáàbò bò tuntun.** Ironwood (NU6.3) ṣì jẹ́ Púùlù tuntun jù; Orchard ṣì gba ìnáwó nìkan, bí ó ti rí láti Ironwood.
 
 ## Ohun tí ẹgbẹ́ kọ̀ọ̀kan ní láti ṣe
 
-- **Àwọn tí ń ṣiṣẹ́ nódù:** ẹ gbọ́dọ̀ ṣiṣẹ́ [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) tàbí tó tẹ̀le. Zebra 7 ń gbé databésì rẹ̀ láti fọ́mátì v28 sí v29 ní ìbẹ̀rẹ̀ àkọ́kọ́, Zebra 6.x kò sì lè kà v29, nítorí náà ṣe àkópamọ́ `state/v28` kí ẹ tó ṣe ìgbéga. `zcashd` kò ní ìtúsílẹ̀ NU7 (ìtúsílẹ̀ tí ó ṣẹ̀ṣẹ̀ wá jù ni 6.20.0, láti June 2026); ìwé Zebra ní [zcashd ìtọ́sọ́nà ìṣíkiri API](https://zebra.zfnd.org/user/zcashd-api-migration-guide.html) tí ó so RPC `zcashd` kọ̀ọ̀kan mọ́ Zebra, [Zallet](../zcash-tech/zallet) tàbí ohun tí ó rọ́pò rẹ̀. Wo [Àwọn Nódù Kíkún (full node)](../zcash-tech/full-nodes) àti ìtọ́sọ́nà [Hardened Zebra](../guides/hardened-zebrad).
-- **Àwọn Àpò Owó:** ẹ jáwọ́ nínú kíkọ́ àwọn Ìṣípò Owó v4, ẹ lo àkókò ìparí àìpẹ́ Búlọ́ọ̀kù 120, ẹ pa ìjìnlẹ̀ ìdúró Búlọ́ọ̀kù 3 mọ́ (báyìí ó fẹ́rẹ̀ẹ́ tó ìṣẹ́jú 1.25) kí ẹ sì bọ̀wọ̀ fún àwọn ààlà ìgbésẹ̀ fún Búlọ́ọ̀kù kọ̀ọ̀kan. Ìṣípò Owó kan tí ó bá ti ara rẹ̀ ṣẹ́ ààlà kan kò lè ṣe é mining láé.
-- **Àwọn olùṣàmúlò hardware wallet:** ẹ̀rọ tí ń fọwọ́ sí nílò àtìlẹ́yìn NU7 pẹ̀lú, kì í ṣe fọ́nù tàbí áàpù desktop nìkan. Keystone kò lè fọwọ́ sí àwọn Ìṣípò Owó Zcash lẹ́yìn ìbẹ̀rẹ̀ iṣẹ́ títí di firmware [3.2.2](https://github.com/KeystoneHQ/keystone3-firmware/releases/tag/3.2.2) (11 November 2026); wo ìtọ́sọ́nà [Keystone](../guides/keystone-zashi).
-- **Àwọn Ilé paṣípààrọ̀ àti àwọn iṣẹ́ Ìsanwó (payment):** ìjẹ́rìí kan ń gba 25 ìṣẹ́jú-àáyá báyìí, nítorí náà iye ìjẹ́rìí kan náà ń bo ìdámẹ́ta àkókò náà. Ẹ tún iye ìjẹ́rìí ìdí-owó yẹ̀wò lórí àkókò àti ààbò tí ẹ fẹ́ gan-an, dípò kí ẹ fi iye àtijọ́ mọ́ nítorí àṣà.
-- **Àwọn miner àti àwọn Púùlù:** sọ́fùwéà mining àti àwọn àwòṣe gbọ́dọ̀ lo ìrànwọ́ tuntun náà, ìpín Owó Nẹ́tíwọ́ọ̀kì àti àwọn ààlà ìgbésẹ̀; a kọ̀ àwọn Búlọ́ọ̀kù tí a kọ́ lórí àwọn òfin àtijọ́.
+- **Àwọn olùṣiṣẹ́ nódù:** ṣiṣẹ́ [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) tàbí tuntun ju. Zebra 7 máa ń gbe ibi ìpamọ́ dátà rẹ̀ láti ọ̀nà ẹ̀dà v28 sí v29 ní ìbẹ̀rẹ̀ àkọ́kọ́, Zebra 6.x kò sì lè ka v29, nítorí náà ṣe àdàkọ ààbò ti `state/v28` kí o tó ṣe ìmúdójúìwọ̀n. `zcashd` kò ní ìtújáde NU7 (ìtújáde tuntun jù lọ rẹ̀ jẹ́ 6.20.0, láti June 2026); ìtọ́sọ́nà ìṣípadà API [zcashd inú ìwé Zebra](https://zebra.zfnd.org/user/zcashd-api-migration-guide.html) fi hàn ibi tí RPC `zcashd` kọ̀ọ̀kan lọ sí Zebra, [Zallet](../zcash-tech/zallet) tàbí ohun tó rọ́pò rẹ̀. Wo [Àwọn Nódù Kíkún](../zcash-tech/full-nodes) àti ìtọ́sọ́nà [Zebra Tí a mú lágbára](../guides/hardened-zebrad).
+- **Àwọn Àpò Owó:** dáwọ́ ṣíṣe àwọn Ìṣípò Owó v4 dúró, lo àkókò ìparí àiyípadà àkànṣe Búlọ́ọ̀kù 120, pa jíjìnnà ìdúró anchor Búlọ́ọ̀kù 3 mọ́ (ní báyìí ó tó ìṣẹ́jú 1.25) kí o sì tẹ̀lé àwọn ààlà ìṣe fún Búlọ́ọ̀kù kọ̀ọ̀kan. Ìṣípò Owó tí ó fúnra rẹ̀ bá ààlà kan jẹ́ kò lè ṣe mining láéláé.
+- **Àwọn olùlò hardware wallet:** Ẹ̀rọ ìfọwọ́sí náà nílò àtìlẹ́yìn NU7 pẹ̀lú, kì í ṣe app fóònù tàbí kọ̀ǹpútà nìkan. Keystone kò lè fọwọ́ sí àwọn Ìṣípò Owó Zcash lẹ́yìn ìmúṣiṣẹ́ títí firmware [3.2.2](https://github.com/KeystoneHQ/keystone3-firmware/releases/tag/3.2.2) fi jáde (11 November 2026); wo ìtọ́sọ́nà [Keystone](../guides/keystone-zashi).
+- **Àwọn Ilé paṣípààrọ̀ àti iṣẹ́ ìsanwó:** ìmúdájú kan gba ìṣẹ́jú-àáyá 25 báyìí, nítorí náà iye ìmúdájú kan náà bo ìdámẹ́ta àkókò tẹ́lẹ̀. Ṣàyẹ̀wò iye ìmúdájú ìfowópamọ́ sílẹ̀ ní ìbámu pẹ̀lú àkókò àti ààbò tó fẹ́ gan-an, dípò kí o pa iye àtijọ́ mọ́ láti inú àṣà.
+- **Àwọn miner àti àwọn Púùlù:** ètò mining àti àwọn àdàkọ gbọ́dọ̀ lo èrè tuntun, ìpín Owó Nẹ́tíwọ́ọ̀kì àti ààlà ìṣe; a kọ àwọn Búlọ́ọ̀kù tí a ṣe nípa lílo àwọn òfin àtijọ́.
 
-## Àwọn àṣìṣe tí ó wọ́pọ̀
+## Àṣìṣe tí ó wọ́pọ̀
 
-- **“Nódù àtijọ́ mi ṣì ń ṣiṣẹ́, nítorí náà ó dára.”** Fún NU7 nìkan ni ZIP 259 fi òfin tí ó wọ́pọ̀ tí ó sọ pé sọ́fùwéà ṣáájú ìgbéga máa ń pa ara rẹ̀ dé ṣáájú ìbẹ̀rẹ̀ iṣẹ́ sílẹ̀. Nódù Zebra 6.x tàbí nódù `zcashd` lè wà lórí ìsopọ̀ lórí àwọn òfin àtijọ́, kí ó sì yọ́ kúrò lórí chain gidi ní ìdákẹ́jẹ́. Ṣàyẹ̀wò pé nódù rẹ yé ibi gíga tí ó ju 3,543,405 àti pé ó bá ìwádìí Búlọ́ọ̀kù (block explorer) mu.
-- **“Àwọn Búlọ́ọ̀kù tí ó yára túmọ̀ sí pé a ń tẹ̀ ZEC púpọ̀ sí i.”** Rárá. Ìrànwọ́ fún Búlọ́ọ̀kù kọ̀ọ̀kan sọ̀ kalẹ̀ sí ìdámẹ́ta, nítorí náà ìṣe-owó ojoojúmọ́ kò yí padà.
-- **“60% àwọn Owó Nẹ́tíwọ́ọ̀kì ni a ń jóná títí láé.”** Rárá. NSM ń yọ wọ́n kúrò, ó sì tún wọn pín fún àwọn miner nígbà tó ń bọ̀; ààlà iye owó kò yí padà.
-- **“Àwọn olùṣàmúlò Sprout nìkan ni ìyípadà v4 kan.”** Àpò Owó tàbí skírììpù èyíkéyìí tí ó ṣì ń ṣe àwọn Ìṣípò Owó v4, pẹ̀lú àwọn ti Gbangba nìkan àti àwọn Sapling, jáwọ́ ṣíṣẹ́. Àwọn Ìṣípò Owó v4 tí ó ń dúró di aláìṣeéṣe ní ìbẹ̀rẹ̀ iṣẹ́, ìfọwọ́sí lẹ́ẹ̀kan si kò sì lè sọ wọ́n di èyí tí ó ṣe é ṣe.
-- **“Àwọn ètò tí a kà ní Búlọ́ọ̀kù ṣì wà bakan náà.”** Ohunkóhun tí a ń fi Búlọ́ọ̀kù díwọ̀n (àwọn ìjẹ́rìí, àkókò ìparí, àwọn àkókò títìpa, àwọn àkókò ìdúró) ń kọjá ní ìlọ́po mẹ́ta ní àkókò gidi báyìí.
+- **“Nódù àtijọ́ mi ṣì ń ṣiṣẹ́, nítorí náà kò sí ìṣòro.”** Fún NU7 nìkan, ZIP 259 yọ òfin ààtò tó máa ń ti software tó ṣáájú ìmúdójúìwọ̀n pa kí ìmúṣiṣẹ́ tó dé. Zebra 6.x tàbí nódù `zcashd` lè wà lórí ayélujára lábẹ́ àwọn òfin àtijọ́, kí ó sì jáde kúrò lórí chain gidi láìsí ariwo. Ṣàyẹ̀wò pé nódù rẹ̀ ń fi gíga tó ju 3,543,405 lọ hàn, ó sì bá olùṣàwárí Búlọ́ọ̀kù mu.
+- **“Àwọn Búlọ́ọ̀kù tó yára sí i túmọ̀ sí pé a tẹ ZEC púpọ̀ sí i jáde.”** Rárá. A dín èrè fún Búlọ́ọ̀kù kọ̀ọ̀kan kù sí ìdámẹ́ta, nítorí náà iye tó ń jáde lójúmọ́ kò yí padà.
+- **“A sun 60% àwọn Owó Nẹ́tíwọ́ọ̀kì run títí láé.”** Rárá. A mú wọn kúrò, NSM sì máa tún pín wọn fún àwọn miner lẹ́yìn náà; ààlà ìpèsè kò yí padà.
+- **“Àwọn olùlò Sprout nìkan ni ìyípadà v4 kàn.”** Àpò Owó tàbí script èyíkéyìí tó ṣì ń ṣe àwọn Ìṣípò Owó v4, títí kan àwọn tó jẹ́ Gbangba nìkan àti àwọn Sapling, dá iṣẹ́ dúró. Àwọn Ìṣípò Owó v4 tó ń dúró dè di aláìwúlò nígbà ìmúṣiṣẹ́, ìfọwọ́sí tuntun nìkan kò lè mú wọn wúlò.
+- **“Àwọn ètò tó dá lórí iye Búlọ́ọ̀kù ṣì bákan náà.”** Ohun gbogbo tí a ń wọ̀n nípa Búlọ́ọ̀kù (ìmúdájú, àkókò ìparí, àkókò ìdènà, àkókò ìdúró) ń yára ní ìgbà mẹ́ta ní àkókò gidi báyìí.
 
-## Ìtumọ̀ àwọn ọ̀rọ̀
+## Àlàyé ọ̀rọ̀
 
-| Ọ̀rọ̀ | Ìtumọ̀ tí ó rọrùn |
+| Ọ̀rọ̀ | Ìtumọ̀ rẹ̀ ní èdè rọrùn |
 |---|---|
-| Ààlà àkókò àfojúsùn Búlọ́ọ̀kù | Àpapọ̀ àkókò láàárín àwọn Búlọ́ọ̀kù tí ìṣàtúnṣe ìsòro ń fojúsùn: 25 ìṣẹ́jú-àáyá láti NU7 |
-| Ìrànwọ́ Búlọ́ọ̀kù | ZEC tuntun tí a ń dá nínú Búlọ́ọ̀kù kọ̀ọ̀kan, tí a ń pín láàárín miner àti àwọn ìṣàn owó ìdàgbàsókè |
-| Ìgbésẹ̀ Tí a dáàbò bò | Ẹ̀ka iṣẹ́ tí a dáàbò bò kan nínú Ìṣípò Owó kan (ìgbésẹ̀ Orchard tàbí Ironwood, tàbí ìwọlé tàbí ìjáde Sapling) |
-| Ẹ̀rọ Ìdúróṣinṣin Nẹ́tíwọ́ọ̀kì (NSM) | Àwọn òfin tí ó ń yọ apá kan àwọn Owó Nẹ́tíwọ́ọ̀kì kúrò nínú ìsàn-ṣiṣẹ́, tí ó sì ń tún wọn pín fún àwọn miner ọjọ́ iwájú |
-| NSM Value Balance | Àpapọ̀ gbangba ZEC tí a yọ kúrò nínú ìsàn-ṣiṣẹ́ tí ó ń dúró láti tún wọn pín |
-| Ìṣípò Owó ẹ̀yà 4 | Fọ́mátì Ìṣípò Owó láti Sapling, tí NU7 sọ di aláìṣeéṣe; v5 àti v6 ṣì wà ní àṣẹ |
-| ID ẹ̀ka Ìfohùnṣọ̀kan | Nọ́mbà tí ó ń dà àwọn òfin Ìfohùnṣọ̀kan mọ̀; àwọn Àmì-ìfọwọ́sí Kíríptógíràfì (signature) ń fi ara wọn sílẹ̀ fún un, nítorí náà Ìṣípò Owó tí a fi òfin àtijọ́ fọwọ́ sí kò ní í ṣe é ṣe lábẹ́ àwọn òfin tuntun |
+| Àfojúsùn àárín Búlọ́ọ̀kù | Àkókò àárín Búlọ́ọ̀kù tí àtúnṣe ìṣòro ìwakùsà ń lépa ní ìpíndọ́gba: ìṣẹ́jú-àáyá 25 láti NU7 |
+| Èrè Búlọ́ọ̀kù | ZEC tuntun tí a dá sílẹ̀ nínú Búlọ́ọ̀kù kọ̀ọ̀kan, tí a pín láàárín miner àti àwọn ọ̀nà ìnáwó owó ìdàgbàsókè |
+| Ìṣe Tí a dáàbò bò | Ẹyọ iṣẹ́ Tí a dáàbò bò kan nínú Ìṣípò Owó (ìṣe Orchard tàbí Ironwood, tàbí ìṣáwọlé tàbí ìjáde Sapling) |
+| Network Sustainability Mechanism (NSM) | Àwọn òfin tó ń mú apá kan Owó Nẹ́tíwọ́ọ̀kì kúrò nínú ìṣàn owó, tí wọ́n sì tún ń pín wọn fún àwọn miner lọ́jọ́ iwájú |
+| NSM Value Balance | Àpapọ̀ owó ZEC tí a mú kúrò nínú ìṣàn owó, tí ó sì ń dúró de àtúnpín |
+| Ìṣípò Owó ẹ̀dà 4 | Ọ̀nà ìṣípò owó láti Sapling tí NU7 sọ di aláìwúlò; v5 àti v6 ṣì wúlò |
+| ID ẹ̀ka Ìfohùnṣọ̀kan | Nọ́ńbà tó ń dá àkójọpọ̀ àwọn òfin Ìfohùnṣọ̀kan mọ̀; àwọn Àmì-ìfọwọ́sí Kíríptógíràfì máa ń so mọ́ ọn, nítorí náà Ìṣípò Owó tí a fọwọ́ sí fún àwọn òfin àtijọ́ kò wúlò lábẹ́ àwọn tuntun |
 
-## Àwọn ìbéèrè tí ó wọ́pọ̀
+## Àwọn ìbéèrè tó wọ́pọ̀
 
-<FaqItem q="Ìgbà wo ni NU7 bẹ̀rẹ̀ iṣẹ́?">
+<FaqItem q="Ìgbà wo ni NU7 ṣiṣẹ́?">
 
-Ní Mainnet Búlọ́ọ̀kù 3,543,405 ní November 6, 2026 ní 02:34 UTC. Testnet bẹ̀rẹ̀ iṣẹ́ ṣáájú, ní Búlọ́ọ̀kù 4,465,026 ní October 4, 2026.
+Lórí Búlọ́ọ̀kù Mainnet 3,543,405 ní ọjọ́ November 6, 2026 ní 02:34 UTC. Testnet ṣiṣẹ́ ṣáájú, lórí Búlọ́ọ̀kù 4,465,026 ní ọjọ́ October 4, 2026.
 
 </FaqItem>
 
 <FaqItem q="Ṣé èrè Búlọ́ọ̀kù yí padà?">
 
-Fún Búlọ́ọ̀kù kan, bẹ́ẹ̀ ni: 0.52083333 ZEC dípò 1.5625 ZEC. Lójú ọjọ́ kan, rárá: nǹkan bí 1,800 ZEC ní ọ̀nà méjèèjì.
+Fún Búlọ́ọ̀kù kọ̀ọ̀kan, bẹ́ẹ̀ ni: 0.52083333 ZEC dípò 1.5625 ZEC. Fún ọjọ́ kan, bẹ́ẹ̀ kọ́: nǹkan bí 1,800 ZEC lọ́nà méjèèjì.
 
 </FaqItem>
 
-<FaqItem q="Ṣé Sprout ZEC mi ti pòórá?">
+<FaqItem q="Ṣé Sprout ZEC mi ti lọ?">
 
-A kò lè gbé e mọ́, nítorí pé ìná Sprout nílò àwọn Ìṣípò Owó v4, àwọn náà sì di aláìṣeéṣe báyìí. Wo [Gbígbà Owó Padà](../using-zcash/recovering-funds) fún ohun tí ìyẹn túmọ̀ sí ní ìṣe.
+Kò ṣeé gbé e mọ́, nítorí pé àwọn ìnáwó Sprout nílò Ìṣípò Owó v4, àwọn wọ̀nyẹn kò sì wúlò mọ́. Wo [Ìgbàpadà Owó](../using-zcash/recovering-funds) láti mọ ohun tí èyí túmọ̀ sí ní ìṣe.
 
 </FaqItem>
 
 <FaqItem q="Ṣé mo nílò Àpò Owó tuntun?">
 
-O nílò ẹ̀yà Àpò Owó kan tí ó ń ṣe àtìlẹ́yìn NU7. Ojú-ìwé [Àwọn Àpò Owó](../using-zcash/wallets) ti ZecHub fi hàn àwọn Àpò Owó tí ó bá NU7 mu.
+O nílò ẹ̀dà Àpò Owó tó ní àtìlẹ́yìn NU7. Ojú-ewé [Àwọn Àpò Owó](../using-zcash/wallets) ti ZecHub fi hàn àwọn Àpò Owó tó bá NU7 mu.
 
 </FaqItem>
 
-<FaqItem q="Ìgbà wo ni àtúnpínpin Owó Nẹ́tíwọ́ọ̀kì bẹ̀rẹ̀?">
+<FaqItem q="Ìgbà wo ni àtúnpín Owó Nẹ́tíwọ́ọ̀kì bẹ̀rẹ̀?">
 
-Ní Búlọ́ọ̀kù 8,939,664 lórí Mainnet, a retí ní nǹkan bí February 2031 bí àwọn Búlọ́ọ̀kù bá ń pa àpapọ̀ 25 ìṣẹ́jú-àáyá mọ́.
+Ní Búlọ́ọ̀kù 8,939,664 lórí Mainnet, tí a sọ tẹ́lẹ̀ pé yóò ṣẹlẹ̀ ní àyíká February 2031 bí àwọn Búlọ́ọ̀kù bá ṣì ń gba ìṣẹ́jú-àáyá 25 ní ìpíndọ́gba.
 
 </FaqItem>
 
-<FaqItem q="Kí ni ìdí tí NU7 fi yẹra fún fọ́mátì Ìṣípò Owó tuntun?">
+<FaqItem q="Kí nìdí tí NU7 fi fo irú Ìṣípò Owó tuntun kan?">
 
-Láti dá àwọn Àpò Owó àti àwọn parser sí, kí wọ́n má ṣe ìṣíkiri kejì ní kété lẹ́yìn fọ́mátì v6 ti Ironwood, àti nítorí pé a ń ṣe ìṣirò ìpín Owó Nẹ́tíwọ́ọ̀kì fún Búlọ́ọ̀kù kọ̀ọ̀kan, nítorí náà kò sí ààyè tuntun fún Ìṣípò Owó tí a nílò.
+Kí Àpò Owó àti àwọn olùtúpalẹ̀ má bàa ní láti ṣe ìṣípadà kejì lẹ́yìn ọ̀nà v6 ti Ironwood, àti nítorí pé a ń ṣírò ìpín Owó Nẹ́tíwọ́ọ̀kì fún Búlọ́ọ̀kù kọ̀ọ̀kan, kò sì sí pápá Ìṣípò Owó tuntun tó ṣe pàtàkì.
 
 </FaqItem>
 
 ## Ṣàyẹ̀wò òye rẹ
 
-1. Kí ni ìdí tí ìṣe-owó ZEC ojoojúmọ́ fi wà bakan náà lẹ́yìn NU7?
-2. Kí ni ó ṣẹlẹ̀ sí 60% àwọn Owó Nẹ́tíwọ́ọ̀kì tí a yọ kúrò nínú ìsàn-ṣiṣẹ́?
-3. Kí ni ìdí tí a kò fi lè ná owó Sprout lẹ́yìn NU7?
-4. Kí ni ìdí tí nódù tí a kò ṣe ìgbéga rẹ̀ rárá fi léwu gidigidi nínú Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì yìí?
+1. Kí nìdí tí iye ZEC tó ń jáde lójúmọ́ fi dúró bákan náà lẹ́yìn NU7?
+2. Kí ló ń ṣẹlẹ̀ sí 60% Owó Nẹ́tíwọ́ọ̀kì tí a mú kúrò nínú ìṣàn owó?
+3. Kí nìdí tí a kò fi lè ná owó Sprout lẹ́yìn NU7?
+4. Kí nìdí tí nódù tí a kò ṣe ìmúdójúìwọ̀n rí fi léwu púpọ̀ pàápàá nínú Ìmúdójúìwọ̀n yìí?
 
-**Àwọn ìdáhùn:** (1) a gé ìrànwọ́ fún Búlọ́ọ̀kù kọ̀ọ̀kan sí ìdámẹ́ta nígbà tí àwọn Búlọ́ọ̀kù di ìlọ́po mẹ́ta; (2) wọ́n wọ inú NSM Value Balance, a sì ń tún wọn pín fún àwọn miner láti Búlọ́ọ̀kù 8,939,664; (3) àwọn ìná Sprout wà ní fọ́mátì v4 nìkan, èyí tí NU7 sọ di aláìṣeéṣe; (4) ZIP 259 fi ìparí-ara-rẹ̀ṣẹ̀tì sílẹ̀, nítorí náà nódù àtijọ́ lè máa ṣiṣẹ́ lórí chain tí kò tọ́.
+**Àwọn ìdáhùn:** (1) a dín èrè fún Búlọ́ọ̀kù kọ̀ọ̀kan kù sí ìdámẹ́ta nígbà tí àwọn Búlọ́ọ̀kù sì di ìgbà mẹ́ta sí i; (2) wọ́n lọ sínú NSM Value Balance, a ó sì tún pín wọn fún àwọn miner láti Búlọ́ọ̀kù 8,939,664; (3) àwọn ìnáwó Sprout wà ní ọ̀nà v4 nìkan, èyí tí NU7 sọ di aláìwúlò; (4) ZIP 259 yọ pípa nódù náà pa láìfọwọ́sí kúrò, nítorí náà nódù àtijọ́ lè máa ṣiṣẹ́ lórí chain tí kò tọ́.
 
 ## Àwọn ohun èlò
 
-- [ZIP 259: Ìgbékalẹ̀ NU7 Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](https://zips.z.cash/zip-0259)
-- [ZIP 218: Ààlà Àkókò Àfojúsùn Búlọ́ọ̀kù 25 ìṣẹ́jú-àáyá](https://zips.z.cash/zip-0218)
-- [ZIP 235: Yọ 60% àwọn Owó Nẹ́tíwọ́ọ̀kì Ìṣípò Owó Kúrò Nínú Ìsàn-ṣiṣẹ́](https://zips.z.cash/zip-0235)
-- [ZIP 237: Ẹ̀rọ Ìdúróṣinṣin Nẹ́tíwọ́ọ̀kì: Ìṣe-owó Tí Ó Ń Dáàbò Bo Halving](https://zips.z.cash/zip-0237)
-- [ZIP 2003: Àìgbà àwọn Ìṣípò Owó ẹ̀yà 4](https://zips.z.cash/zip-2003)
-- [Zebra Àwọn ìwé ìtúsílẹ̀ 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)
-- [Zcash Pẹpẹ Àwùjọ: NU7 Ìlà Àkókò](https://forum.zcashcommunity.com/t/nu7-timeline/57655)
+- [ZIP 259: Ìmújáde Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì NU7](https://zips.z.cash/zip-0259)
+- [ZIP 218: Àfojúsùn àárín Búlọ́ọ̀kù tó gba ìṣẹ́jú-àáyá 25](https://zips.z.cash/zip-0218)
+- [ZIP 235: Yọ 60% Owó Nẹ́tíwọ́ọ̀kì Ìṣípò Owó kúrò nínú ìṣàn owó](https://zips.z.cash/zip-0235)
+- [ZIP 237: Network Sustainability Mechanism: Ìpín Owó tó ń jáde tí ń pa Halving mọ́](https://zips.z.cash/zip-0237)
+- [ZIP 2003: Dènà àwọn Ìṣípò Owó ẹ̀dà 4](https://zips.z.cash/zip-2003)
+- [Zebra Àkọsílẹ̀ ìtújáde 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)
+- [Zcash Àpéjọ Àwùjọ: Ìtòlẹ́sẹẹsẹNU7](https://forum.zcashcommunity.com/t/nu7-timeline/57655)
+- [NU7 pátákó ìmúrasílẹ̀](https://cryppit.github.io/nu7-readiness/): àwọn Àpò Owó, àwọn ilé-ìkàwé, àwọn afárá blockchain àti àwọn swap wo ló lè fi owó ránṣẹ́ lẹ́yìn NU7, gẹ́gẹ́ bí ẹ̀rí gbangba (Cryppit; ọ̀fẹ́, kò nílò kọ́kọ́rọ́, kíkà nìkan)
 
-## Àwọn ojú-ìwé tí ó ní í ṣe pẹ̀lú rẹ̀
+## Àwọn Ojú-ewé Tó Jọra
 
-| Ojú-ìwé | Ìdí tí ó fi ní í ṣe pẹ̀lú rẹ̀ |
+| Ojú-ewé | Ìdí tí ó fi jọra |
 |---|---|
-| [Ironwood](./Ironwood.md) | Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì tí ó ṣáájú nínú ẹ̀wẹ́, èyí tí ó gbé àwọn Ìṣípò Owó v6 kalẹ̀ |
-| [Ohun tí Àwọn Búlọ́ọ̀kù 25-Ìṣẹ́jú-Àáyá ń Yí Padà Gan-an](../research/what-25-second-blocks-actually-change) | ìwòye tí ó jinlẹ̀ sí àkókò Búlọ́ọ̀kù tí ó yára jù |
-| [Ẹ̀rọ Ìdúróṣinṣin Nẹ́tíwọ́ọ̀kì](./Network_Sustainability_Mechanism.md) | bí yíyọ Owó Nẹ́tíwọ́ọ̀kì àti àtúnpínpin tí NU7 mú ṣiṣẹ́ ṣe ń ṣiṣẹ́, pẹ̀lú àwọn nọ́mbà |
-| [Sprout](./Sprout.md) | Púùlù tí NU7 mú jáwọ́ |
-| [Gbígbà Owó Padà](../using-zcash/recovering-funds) | ohun tí ìdádúró Sprout túmọ̀ sí fún owó àtijọ́ |
-| [Àwọn Ìṣípò Owó](../using-zcash/transactions) | àkókò ìparí àti àwọn ìjẹ́rìí lẹ́yìn NU7 |
+| [Ironwood](./Ironwood.md) | ìmúdójúìwọ̀n tó ṣáájú nínú ọ̀wọ́ yìí, tó ṣe ìfilọ́lẹ̀ àwọn Ìṣípò Owó v6 |
+| [Ohun Tí Àwọn Búlọ́ọ̀kù Ìṣẹ́jú-àáyá 25 Yí Padà Gan-an](../research/what-25-second-blocks-actually-change) | àyẹ̀wò jíjinlẹ̀ sí àkókò Búlọ́ọ̀kù tó yára |
+| [Network Sustainability Mechanism](./Network_Sustainability_Mechanism.md) | bí ìmú Owó Nẹ́tíwọ́ọ̀kì kúrò àti àtúnpín NU7 tí ó ṣiṣẹ́ ṣe ń ṣiṣẹ́, pẹ̀lú àwọn nọ́ńbà |
+| [Sprout](./Sprout.md) | Púùlù tí NU7 fẹ̀yìntì |
+| [Ìgbàpadà Owó](../using-zcash/recovering-funds) | ohun tí ìdìpọ̀ Sprout túmọ̀ sí fún owó àtijọ́ |
+| [Àwọn Ìṣípò Owó](../using-zcash/transactions) | àkókò ìparí àti àwọn ìmúdájú lẹ́yìn NU7 |
 
 ---
 
 ---
 
-Series: [Àkójọ Àwọn Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](../start-here/network-upgrades) · Ti ṣáájú: [Ironwood](../zcash-tech/ironwood)
+Ọ̀wọ́: Ìtọ́kasí [Àwọn Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](../start-here/network-upgrades) · Ti ṣáájú: [Ironwood](../zcash-tech/ironwood)

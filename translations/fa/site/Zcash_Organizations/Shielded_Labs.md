@@ -11,18 +11,18 @@
 | **محل استقرار** | سوئیس؛ تأسیس‌شده به‌عنوان انجمنی سوئیسی |
 | **تأمین مالی** | کمک‌های مالی دارندگان و حامیان Zcash |
 | **صندوق توسعه** | مستقل از صندوق توسعه و پاداش‌های بلوک فعالیت می‌کند |
-| **ارتباط با دیگران** | بخشی از Electric Coin Company، Zcash Foundation یا Zcash Community Grants نیست |
+| **ارتباط با دیگران** | بخشی از Electric Coin Company‏، Zcash Foundation یا Zcash Community Grants نیست |
 | **تمرکز** | پژوهش و مهندسی پروتکل، نه محصولات مصرفی |
 
 ## پروژه‌ها
 
 | پروژه | شرح |
 |---|---|
-| [سازوکار پایداری شبکه](https://shieldedlabs.net/nsm/) | تغییرات پیشنهادی برای پشتیبانی از پایداری بلندمدت سقف عرضهٔ 21 میلیون ZEC در Zcash، از جمله سوزاندن اختیاری، منحنی انتشار هموارتر و سوزاندن کارمزد؛ شرح‌داده‌شده در ZIPهای 233، 234 و 235 |
+| [سازوکار پایداری شبکه](https://shieldedlabs.net/nsm/) | تغییرات پیشنهادی برای پشتیبانی از پایداری بلندمدت سقف عرضهٔ 21 میلیون ZEC در Zcash‏، از جمله سوزاندن اختیاری، منحنی انتشار هموارتر و سوزاندن کارمزد؛ شرح‌داده‌شده در ZIPهای 233‏، 234 و 235 |
 | [Crosslink](https://shieldedlabs.net/crosslink-faq/) | ارتقای اجماع ترکیبی پیشنهادی که نهایی‌شدن با اثبات سهام را به تولید بلوک با اثبات کار Zcash اضافه می‌کند. [پروتکل Crosslink](/zcash-tech/crosslink-protocol) را ببینید |
 | [کارمزدهای پویا](https://shieldedlabs.net/fees/) | کار روی کارمزدهای تراکنش مبتنی بر بازار و بر اساس تراکنش‌های قابل‌مقایسه |
 | [زیرو](https://shieldedlabs.net/zero/) | مجموعه‌ای از نرم‌افزارهای زیرساختی متن‌باز Zcash برای صرافی‌ها، استخرهای استخراج، ارائه‌دهندگان کیف‌پول و سازمان‌های دیگر |
-| [Ironwood](https://shieldedlabs.net/ironwood/) | ارتقای شبکه و استخر محافظت‌شدهٔ جدیدی که پس از آسیب‌پذیری Orchard، درستیِ قابل‌راستی‌آزمایی عرضهٔ در گردش را بازگرداند |
+| [Ironwood](https://shieldedlabs.net/ironwood/) | ارتقای شبکه و استخر محافظت‌شدهٔ جدیدی که پس از آسیب‌پذیری Orchard‏، درستیِ قابل‌راستی‌آزمایی عرضهٔ در گردش را بازگرداند |
 | [Epoch](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/) | پژوهش و مهندسی در راستای رمزنگاری پساکوانتومی با اطمینان‌پذیری بالا برای Zcash |
 
 Shielded Labs همچنین با فراهم‌کردن زیرساختی پایدار و پشتیبانی در سطح سازمانی از اپراتورهای نود پشتیبانی می‌کند.
@@ -41,13 +41,13 @@ Epoch در 1 اکتبر 2026 معرفی شد. هدف آن ارائهٔ رمزن�
 
 ## Ironwood
 
-در سال 2026، آسیب‌پذیری بحرانیِ جعل در استخر محافظت‌شدهٔ Orchard را پژوهشگر امنیتی Shielded Labs، Taylor Hornby، کشف کرد. این آسیب‌پذیری با ارتقای اضطراری شبکه به رهبری ZODL برطرف شد.
+در سال 2026‏، آسیب‌پذیری بحرانیِ جعل در استخر محافظت‌شدهٔ Orchard را پژوهشگر امنیتی Shielded Labs‏، Taylor Hornby‏، کشف کرد. این آسیب‌پذیری با ارتقای اضطراری شبکه به رهبری ZODL برطرف شد.
 
-[Ironwood](/zcash-tech/ironwood) سپس اطمینان مستقل به عرضهٔ در گردش را بازگرداند. این پروژه استخر محافظت‌شدهٔ جدیدی ایجاد می‌کند که از مدار اصلاح‌شدهٔ Orchard استفاده می‌کند و استخر Orchard اصلی را می‌بندد؛ در نتیجه، وجوه فقط می‌توانند از طریق دروازهٔ موجود Zcash از آن خارج شوند. پروژهٔ Tachyon، Valar Group و ZODL به تعریف معماری، تدوین قواعد اجماع و انجام راستی‌آزمایی صوری کمک کردند. Zcash Foundation، Ironwood را در Zebra پیاده‌سازی کرد. Shielded Labs در یافتن و رفع آسیب‌پذیری، طراحی و بازبینی راه‌حل و آماده‌سازی اکوسیستم برای فعال‌سازی مشارکت داشت.
+[Ironwood](/zcash-tech/ironwood) سپس اطمینان مستقل به عرضهٔ در گردش را بازگرداند. این پروژه استخر محافظت‌شدهٔ جدیدی ایجاد می‌کند که از مدار اصلاح‌شدهٔ Orchard استفاده می‌کند و استخر Orchard اصلی را می‌بندد؛ در نتیجه، وجوه فقط می‌توانند از طریق دروازهٔ موجود Zcash از آن خارج شوند. پروژهٔ Tachyon‏، Valar Group و ZODL به تعریف معماری، تدوین قواعد اجماع و انجام راستی‌آزمایی صوری کمک کردند. Zcash Foundation‏، Ironwood را در Zebra پیاده‌سازی کرد. Shielded Labs در یافتن و رفع آسیب‌پذیری، طراحی و بازبینی راه‌حل و آماده‌سازی اکوسیستم برای فعال‌سازی مشارکت داشت.
 
 ## اطلاعات حکمرانی
 
-Shielded Labs صفحه‌ای دربارهٔ [حکمرانی](https://shieldedlabs.net/governance/) منتشر می‌کند که نظرسنجی‌های پروتکل، مشارکت در ZCAP، تأمین مالی با هدایت دارندگان ارز و کیف‌پول‌هایی را که از رأی‌گیری پشتیبانی می‌کنند، پیگیری می‌کند.
+Shielded Labs صفحه‌ای دربارهٔ [حکمرانی](https://shieldedlabs.net/governance/) منتشر می‌کند که نظرسنجی‌های پروتکل، مشارکت در ZCAP‏، تأمین مالی با هدایت دارندگان ارز و کیف‌های پولی را که از رأی‌گیری پشتیبانی می‌کنند، پیگیری می‌کند.
 
 Zcash برای تغییرات پروتکل از حکمرانی خودکار on-chain استفاده نمی‌کند. نظرسنجی‌ها و نظرهای کامیونیتی، نشانه‌های مشورتی‌ای هستند که در فرایند اجماع تقریبی به کار می‌روند؛ صفحهٔ Shielded Labs هم برای آسان‌ترکردن پیگیری و راستی‌آزمایی این نشانه‌ها در نظر گرفته شده است. [رأی‌گیری دارندگان ارز محافظت‌شده](/zcash-tech/shielded-coinholder-voting) و [مروری بر تأمین مالی و حکمرانی](/zcash-community/zcash-governance) را ببینید.
 
@@ -55,8 +55,8 @@ Zcash برای تغییرات پروتکل از حکمرانی خودکار on-c
 
 Shielded Labs از طریق کمک‌های مالی تأمین می‌شود. دو کمک مالی به‌صورت عمومی گزارش شده‌اند:
 
-- در 20 ژانویهٔ 2026، Tyler و Cameron Winklevoss مبلغ 3,221 ZEC، معادل حدود 1.2 میلیون دلار آمریکا در آن زمان، برای پشتیبانی از سازوکار پایداری شبکه، Crosslink و کارمزدهای پویا اهدا کردند. این دومین کمک مالی آن‌ها بود؛ نخستین کمکشان در سال 2023 به شکل‌گیری تیم Crosslink کمک کرد ([The Block](https://www.theblock.co/news/ecosystems/2026-01-21-winklevoss-twins-donate-1-2m-in-zec-to-back-independent-zcash-development-386492)).
-- در 6 فوریهٔ 2026، Vitalik Buterin دومین کمک مالی خود را به Crosslink اهدا کرد تا به انتقال آن از مرحلهٔ نمونهٔ اولیه به یک شبکهٔ آزمایشی پایدار و دارای مشوق و سپس آماده‌سازی آن برای تولید کمک کند.
+- در 20 ژانویهٔ 2026‏، Tyler و Cameron Winklevoss مبلغ 3,221 ZEC‏، معادل حدود 1.2 میلیون دلار آمریکا در آن زمان، برای پشتیبانی از سازوکار پایداری شبکه، Crosslink و کارمزدهای پویا اهدا کردند. این دومین کمک مالی آن‌ها بود؛ نخستین کمکشان در سال 2023 به شکل‌گیری تیم Crosslink کمک کرد ([The Block](https://www.theblock.co/news/ecosystems/2026-01-21-winklevoss-twins-donate-1-2m-in-zec-to-back-independent-zcash-development-386492)).
+- در 6 فوریهٔ 2026‏، Vitalik Buterin دومین کمک مالی خود را به Crosslink اهدا کرد تا به انتقال آن از مرحلهٔ نمونهٔ اولیه به یک شبکهٔ آزمایشی پایدار و دارای مشوق و سپس آماده‌سازی آن برای تولید کمک کند.
 
 ## نحوهٔ همکاری با دیگران
 
@@ -72,6 +72,6 @@ Shielded Labs اولویت‌های خودش را تعیین می‌کند، ا�
 
 ## منابع
 
-- [Shielded Labs: پروژه‌ها](https://shieldedlabs.net/projects/)، [Epoch](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/) و [Ironwood](https://shieldedlabs.net/ironwood/)
-- [Shielded Labs: یک سازمان مستقل و غیرآمریکایی](https://forum.zcashcommunity.com/t/shielded-labs-an-independent-non-us-organization/43855)، Zcash انجمن کامیونیتی
-- [دوقلوهای Winklevoss مبلغ 1.2 میلیون دلار در ZEC برای پشتیبانی از توسعهٔ مستقل Zcash اهدا کردند](https://www.theblock.co/news/ecosystems/2026-01-21-winklevoss-twins-donate-1-2m-in-zec-to-back-independent-zcash-development-386492)، The Block
+- [Shielded Labs: پروژه‌ها](https://shieldedlabs.net/projects/)‏، [Epoch](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/) و [Ironwood](https://shieldedlabs.net/ironwood/)
+- [Shielded Labs: یک سازمان مستقل و غیرآمریکایی](https://forum.zcashcommunity.com/t/shielded-labs-an-independent-non-us-organization/43855)‏، Zcash انجمن کامیونیتی
+- [دوقلوهای Winklevoss مبلغ 1.2 میلیون دلار در ZEC برای پشتیبانی از توسعهٔ مستقل Zcash اهدا کردند](https://www.theblock.co/news/ecosystems/2026-01-21-winklevoss-twins-donate-1-2m-in-zec-to-back-independent-zcash-development-386492)‏، The Block

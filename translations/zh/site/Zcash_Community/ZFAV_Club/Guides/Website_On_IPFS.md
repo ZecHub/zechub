@@ -16,7 +16,7 @@ IPFS 中的文件使用*内容寻址 [content-addressing]*进行地址标识，�
 
 IPFS 以区块的形式存储内容，每个区块由 CID 标识。添加文件只会将其存储在你自己的节点上，并不会自动复制到其他节点。请保持一个可访问的副本在线，或安排远程固定（remote pinning），以便其他读者能够检索该文件。参见 [IPFS 持久性](https://docs.ipfs.tech/concepts/persistence/)。
 
-阅读 [IPFS 简介](https://blog.infura.io/post/an-introduction-to-ipfs)
+阅读 [IPFS 简介](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs)
 
 
 
@@ -24,7 +24,7 @@ IPFS 以区块的形式存储内容，每个区块由 CID 标识。添加文件�
 
 在本示例中，我们将创建一个简单的网站。
 
-[示例网站](https://squirrel.surf)
+[示例网站](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **第 1 步：**如果你不熟悉网页设计，请先为你的网站编写主要内容，包括标题、正文、指向其他页面/网站的链接和页脚。
@@ -88,7 +88,7 @@ ipfs pin ls YOUR_FOLDER_CID
 
 ## IPNS
 
-星际命名系统 [Interplanetary Naming System]（IPNS）允许你更新与你的网站关联的 IPFS CID，同时仍提供一个静态链接。它以密钥形式提供。
+InterPlanetary 命名系统（IPNS）允许你更新与你的网站关联的 IPFS CID，同时仍提供一个静态链接。它以密钥形式提供。
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 
@@ -126,4 +126,4 @@ DNS 传播完成后，请尝试 `https://ipfs.io/ipns/example.com/`。若要直�
 
 [IPNS 文档](https://docs.ipfs.tech/concepts/ipns/)
 
-[DNS 链接文档](https://dnslink.io/#introduction)
+[DNS link Docs](https://dnslink.io/#introduction)

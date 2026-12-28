@@ -10,7 +10,7 @@
 
 * 自 2026 年 9 月 23 日起，Ledger Wallet Desktop 支持屏蔽 [shielded] ZEC。一个 Zcash 账户在透明余额之外，还在 Ironwood pool 中拥有私密余额。
 * 目前仅支持桌面端。移动端支持已宣布为“即将推出”。
-* 您需要 Nano S Plus、Nano X、Stax 或 Flex（不包括原始 Nano S）、Ledger Wallet Desktop 4.21+ 以及最新的 Zcash 应用。
+* 您需要 Nano S Plus、Nano X、Stax 或 Flex（不包括原始 Nano S）、最新的 Ledger Wallet Desktop（至少为 4.25.0）以及 Zcash 应用 3.12.0+。自 NU7（2026 年 11 月 6 日）起，旧版本无法签署 Zcash 交易；而低于 3.12.0 的应用版本不接受 NU8 分支 ID（NU8 将于 2026 年 12 月 17 日在区块 3,685,000 激活）。
 * 点击一次 **启用屏蔽**：您的 Ledger 会导出 viewing key，以便桌面应用找到您的私密资金。花费密钥绝不会离开设备。
 * 尽可能接收至私密地址（u1...）。将 ZEC 从透明余额转入私密余额可行，但会将两者关联起来。
 * 每次发送都会在 Ledger 屏幕上进行审核和签名。请逐个字符检查其中的地址。
@@ -32,10 +32,10 @@ Ledger 将您的花费密钥 [spending keys] 保存在硬件设备 [hardware dev
 ## 准备工作
 
 - 运行 Zcash 应用的 Ledger 设备：Nano S Plus、Nano X、Stax 或 Flex。当前的 Zcash 应用不支持原始 Nano S。
-- Ledger Wallet Desktop 4.21 或更高版本，仅从 [ledger.com](https://www.ledger.com) 下载。本指南使用的是 4.24.0 版本。
-- Ledger 上最新的 Zcash 应用（编写本指南时为 3.9.4）。
-- 少量 ZEC 用于测试。以下每个步骤均在主网上使用 0.001 ZEC 完成。每笔交易收取少量网络费用（我们测试中为 0.00015 ZEC）。
-- 您的 24 个助记词保存在纸上。切勿将其输入计算机或分享给他人。
+- 最新版 Ledger Wallet Desktop，版本至少为 4.25.0，且仅从 [ledger.com](https://www.ledger.com) 下载。屏蔽 ZEC 功能于 4.21 版本推出，但 4.25.0 是首个按照 NU7 的共识分支 ID（[ledger-live#23671](https://github.com/LedgerHQ/ledger-live/pull/23671)）签名的版本。NU7 于 2026 年 11 月 6 日在区块 3,543,405 激活。4.33.0 是首个其 Zcash 签名器（[device-signer-kit-zcash 0.12.0](https://github.com/LedgerHQ/device-sdk-ts/blob/main/packages/signer/signer-zcash/CHANGELOG.md)）支持 NU8 分支 ID 的版本。Ledger 尚未公布 NU8 的桌面版最低版本要求，因此请更新到最新版本。本指南中的截图使用 4.24.0 版本拍摄。
+- Zcash 应用 3.12.0 或更高版本，安装在您的 Ledger 上。3.10.0 是首个支持 NU7 的共识分支 ID 的版本，3.12.0 则是首个支持 NU8 的版本（[app changelog](https://github.com/LedgerHQ/app-zcash/blob/main/CHANGELOG.md)）。本指南使用 3.9.4 版本编写。
+- 少量 ZEC 用于测试。以下每个步骤均在主网上使用 0.001 ZEC 完成。每笔交易都会产生少量网络手续费（我们测试中为 0.00015 ZEC）。
+- 您的 24 词恢复短语应保存在纸上。切勿将其输入计算机或分享给他人。
 
 ## 分步指南（Ledger Wallet Desktop）
 
@@ -93,10 +93,10 @@ Ledger 将您的花费密钥 [spending keys] 保存在硬件设备 [hardware dev
 
 ## 注意事项
 
-- Ledger 上的隐蔽 ZEC 目前仅限桌面端（检查日期为 2026 年 10 月 15 日）。
+- Ledger 上的屏蔽 ZEC 目前仅限桌面端（检查日期为 2026 年 10 月 15 日）。
 - Ledger Wallet 的私密余额使用 Ironwood 池。
-- Ledger 表示您可以与税务顾问共享交易历史的只读访问权限。任何拥有您 Viewing Key 的人都可以看到您的隐蔽历史，因此请仅在有意时分享。
-- 本指南中的设备屏幕使用 Ledger 的 Speculos 模拟器（Nano S Plus）捕获，运行 Zcash 应用 3.9.4，连接到 Zcash 主网上的 Ledger Wallet Desktop 4.24.0。物理 Ledger 运行相同的应用并显示相同的屏幕。
+- Ledger 表示您可以与税务顾问共享交易历史记录的只读访问权限。任何拥有您 viewing key 的人都可以查看您的屏蔽历史记录，因此请仅在有意分享时提供。
+- 本指南中的设备屏幕使用 Ledger 的 Speculos 模拟器（Nano S Plus）捕获，运行 Zcash 应用 3.9.4，连接到 Ledger Wallet Desktop 4.24.0，并运行在 Zcash 主网上。实体 Ledger 运行相同的应用并显示相同的屏幕。这两个版本都早于 NU7，因此请安装 Preparation 下列出的版本。
 
 ## 更多帮助
 

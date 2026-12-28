@@ -6,7 +6,7 @@
 # Bu Wiki'yi Kullanma
 
 
-Bu wiki'de çok sayıda bilgi bulunuyor. Bu sayfa, nereden başlayacağınızı, wiki'nin her bölümünde neler bulabileceğinizi ve aradığınız sayfayı hızlıca nasıl bulacağınızı gösteriyor.
+Bu wiki'de çok fazla bilgi var. Bu sayfa nereden başlayacağınızı, wiki'nin her bölümünde neler bulunduğunu ve aradığınız sayfayı nasıl hızlıca bulacağınızı gösterir.
 
 ## Nereden başlamalı?
 
@@ -18,9 +18,9 @@ Bu wiki'de çok sayıda bilgi bulunuyor. Bu sayfa, nereden başlayacağınızı,
 
 **Zcash konusunda yeniyim**
 
-Herhangi bir fonu yönetmeden önce temel bilgiler edinin.
+Herhangi bir fonu kullanmadan önce temel bilgilere göz atın.
 
-- [Zcash Yeni Kullanıcı Rehberi](/start-here/new-user-guide): ilk adımları anlatan bir rehber
+- [Zcash Yeni Kullanıcı Rehberi](/start-here/new-user-guide): başlangıçtan itibaren adım adım rehber
 - [Zcash Kaynaklar](/start-here/zcash-resources): öğrenmeye devam edebileceğiniz yerler
 - [Zcash Temel Bilgiler](/start-here/what-is-zec-and-zcash): ZEC ve Zcash nedir?
 
@@ -28,14 +28,14 @@ Herhangi bir fonu yönetmeden önce temel bilgiler edinin.
 
 <div className="flex h-full flex-col rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-3 [&_ul]:list-none [&_ul]:!pl-0 [&_li]:!my-0 [&_li]:border-t [&_li]:border-slate-200 [&_li]:py-2 dark:[&_li]:border-slate-700">
 
-<p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">Uygulamaya geçin</p>
+<p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">Uygulama</p>
 
 **Zcash kullanmaya hazırım**
 
-Giriş sayfalarını okuduktan sonra ZEC varlıklarınızı nasıl saklayacağınızı, gönderip alacağınızı öğrenin.
+Tanıtım sayfalarını okuduktan sonra ZEC nasıl saklayacağınızı, göndereceğinizi ve alacağınızı öğrenin.
 
-- [ZEC'i Gizli Bir Şekilde Kullanma](/guides/using-zec-privately): korumalı (shielded) kullanıma yönelik adım adım rehber
-- [Eğitimler](https://youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O&si=4vleWUbCGbNJu1-M): ZEC kullanımını anlatan videolu rehberler
+- [ZEC'i Gizlilikle Kullanma](/guides/using-zec-privately): korumalı kullanım için adım adım rehber
+- [Eğitimler](https://youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O&si=4vleWUbCGbNJu1-M): ZEC kullanımını anlatan videolar
 
 </div>
 
@@ -58,25 +58,37 @@ Güncel kalmanın en iyi yolu bülteni ve topluluk hesaplarını takip etmektir.
 
 **ZecHub'e katkıda bulunmak istiyorum**
 
-ZecHub'in ne olduğunu öğrenin, ardından geliştirilmesine nasıl yardımcı olabileceğinizi görün.
+ZecHub'in ne olduğunu öğrenin, ardından gelişmesine nasıl yardımcı olabileceğinizi görün.
 
 - [ZecHub nedir?](/start-here/what-is-zechub): misyon ve projeler
-- [ZecHub'i Geliştirmeye Yardım Edin](/contribute/help-build-zechub): yardımcı olma yolları ve ödüllerin işleyişi
+- [ZecHub'i Geliştirmeye Yardım Edin](/contribute/help-build-zechub): yardım etme yolları ve ödüllerin işleyişi
 
 </div>
 
 </div>
+
+## Kaldığınız yerden devam edin
+
+[Yolum](/my-path)'u açın, bir konu seçin ve **Bu yolu başlat**'ı seçin. Her adımı tamamladıkça **Tamamlandı olarak işaretle**'yi seçin. Bir makaleyi yer imlerine eklemek için **Sayfayı kaydet**'i seçin. Makaleyi Yolum'daki **Kaydedilen sayfalar** bölümünde yeniden bulabilirsiniz.
+
+Bir yolu ilk kez başlattığınızda veya bir sayfayı kaydettiğinizde Yolum, nelerin saklanacağını sorar.
+
+- **Bu tarayıcıya kaydet** ilerlemenizi ve kaydedilmiş sayfalarınızı bu tarayıcı profilinde tutar. Aynı profili kullanan diğer kişiler de bunları görebilir.
+- **Kaydetmeden devam et** bu profildeki önceki Yolum verilerini siler. Sayfayı yenilediğinizde veya kapattığınızda yeni ilerlemeniz kaybolur.
+- **İptal** mevcut verileri olduğu gibi bırakır.
+
+Baştan başlamak ve kaydedilmiş sayfalarınızı tutmak için **Bu yolu sıfırla**'yı seçin. Bu tarayıcıdaki tüm yollar genelinde kaydedilmiş sayfaları ve ilerlemeyi silmek için **Tüm Yolum verilerini temizle**'yi seçip onaylayın.
 
 ## Wiki nasıl düzenlenmiş?
 
 <div className="hidden md:block">
 
-| Sekme | Neler bulabilirsiniz? |
+| Sekme | Bulabilecekleriniz |
 | --- | --- |
-| **Zcash'i Öğrenin** | Kavramlar ve arka plan bilgileri: Zcash nedir, gizlilik nasıl işler, para politikası, ağ yükseltmeleri ve bunların arkasındaki araştırmalar |
-| **Zcash'i Kullanın** | Pratik kullanım: cüzdanlar, ZEC satın alma, borsalar, harcama, korumalı havuzlar, memo'lar ve madencilik |
+| **Öğren Zcash** | Kavramlar ve arka plan: Zcash nedir, gizlilik nasıl işler, para politikası, ağ yükseltmeleri ve bunların ardındaki araştırmalar |
+| **Kullan Zcash** | Pratik kullanım: cüzdanlar, ZEC satın alma, borsalar, harcama, korumalı havuzlar, memolar ve madencilik |
 | **Ekosistem** | Zcash çevresindeki kişiler ve projeler: kuruluşlar, topluluk bağlantıları, görüşmeler, medya ve etkinlikler |
-| **Rehberler** | Adım adım anlatımlar: bir düğüm çalıştırma, cüzdan kurulumu, ödemeler, DeFi ve geliştirici araçları |
+| **Rehberler** | Adım adım anlatımlar: düğüm çalıştırma, cüzdan kurulumu, ödemeler, DeFi ve geliştirici araçları |
 | **Ağ** | Canlı veriler ve araçlar: ekosistem gösterge paneli, Zincir durumu gezgini, protokol parametreleri ve görselleştiriciler |
 | **DAO** | ZecHub'in fonlama kararlarını nasıl aldığı ve nasıl katılabileceğiniz |
 
@@ -86,17 +98,17 @@ ZecHub'in ne olduğunu öğrenin, ardından geliştirilmesine nasıl yardımcı 
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-2">
 
-**Zcash'i Öğrenin**
+**Öğren Zcash**
 
-Kavramlar ve arka plan bilgileri: Zcash nedir, gizlilik nasıl işler, para politikası, ağ yükseltmeleri ve bunların arkasındaki araştırmalar.
+Kavramlar ve arka plan: Zcash nedir, gizlilik nasıl işler, para politikası, ağ yükseltmeleri ve bunların ardındaki araştırmalar.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-2">
 
-**Zcash'i Kullanın**
+**Kullan Zcash**
 
-Pratik kullanım: cüzdanlar, ZEC satın alma, borsalar, harcama, korumalı havuzlar, memo'lar ve madencilik.
+Pratik kullanım: cüzdanlar, ZEC satın alma, borsalar, harcama, korumalı havuzlar, memolar ve madencilik.
 
 </div>
 
@@ -112,7 +124,7 @@ Zcash çevresindeki kişiler ve projeler: kuruluşlar, topluluk bağlantıları,
 
 **Rehberler**
 
-Adım adım anlatımlar: bir düğüm çalıştırma, cüzdan kurulumu, ödemeler, DeFi ve geliştirici araçları.
+Adım adım anlatımlar: düğüm çalıştırma, cüzdan kurulumu, ödemeler, DeFi ve geliştirici araçları.
 
 </div>
 
@@ -128,15 +140,15 @@ Canlı veriler ve araçlar: ekosistem gösterge paneli, Zincir durumu gezgini, p
 
 **DAO**
 
-ZecHub'in fonlama kararlarını nasıl aldığı ve nasıl katılabileceğiniz.
+ZecHub fonlama kararlarını nasıl alır ve nasıl katılabilirsiniz?
 
 </div>
 
 </div>
 
-## Aradığınızı bulma
+## İhtiyacınız olanı bulma
 
-- **Arama:** üst çubuktaki arama düğmesi, istediğiniz sayfaya doğrudan gitmenize yardımcı olur.
-- **Tüm makalelere göz atın:** her menü sekmesinin sonunda bu düğme bulunur. Düğme, o bölümdeki tüm makaleleri listeleyen bir yan menüyle bölümü açar.
-- **Site haritası:** [Site Haritası](/sitemap), wiki'deki tüm sayfaları listeler ve listeyi daraltmak için filtre sunar.
-- **Dil:** üst çubuktaki dil seçici, çevirisi bulunan dillerde wiki'yi seçtiğiniz dile geçirir.
+- **Arama:** üst çubuktaki arama düğmesi sizi doğrudan bir sayfaya götürür.
+- **Tüm makalelere göz at:** her menü sekmesinin sonunda bu düğme bulunur. Düğme, bölümdeki tüm makaleleri listeleyen bir yan menü açar.
+- **Site haritası:** [Site Haritası](/sitemap) wiki'deki tüm sayfaları listeler ve listeyi daraltmak için bir filtre sunar.
+- **Dil:** üst çubuktaki dil seçici, çevirisi bulunan diller arasından wiki'yi sizin dilinize geçirir.

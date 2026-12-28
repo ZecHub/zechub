@@ -14,7 +14,7 @@ Zcashのエコシステムセキュリティ責任者という役割は、ECCお
 
 ## ZCG セキュリティおよび脆弱性開示イニシアチブ
 
-[ZCG セキュリティおよび脆弱性開示イニシアチブ](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545)は、Zcashエコシステム全体におけるセキュリティ脆弱性の協調的な開示のための枠組みを提供します。
+[ZCG セキュリティおよび脆弱性開示イニシアチブ](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545)は、脆弱性報奨金プログラムとともに2026年5月26日に終了しました。終了前に提出された報告には、引き続き当初の条件が適用されます。誠意ある脆弱性報告を適切な非公開チャネルを通じて行う責任ある開示プロセスは、引き続き利用できます。詳細は[ZCGの終了告知](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855)をご覧ください。
 
 ## 最近のセキュリティ更新（2026）
 

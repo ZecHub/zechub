@@ -10,8 +10,8 @@
 
 * Tun daga 23 Satumba 2026, Ledger Wallet Desktop yana tallafa wa ZEC masu kariya ta sirri. Asusun Zcash guda yana da ma'auni bayyane ga jama'a da ma'auni mai zaman kansa a cikin pool na Ironwood.
 * A halin yanzu na kwamfuta kawai. An sanar cewa tallafin wayar hannu …yana zuwa nan ba da jimawa ba….
-* Kuna buƙatar na'urar Nano S Plus, Nano X, Stax ko Flex (ba asalin Nano S ba), Ledger Wallet Desktop 4.21 ko sama da haka, da manhajar Zcash ta baya-bayan nan.
-* Danna **Kunna kariya ta sirri** sau ɗaya: Ledger ɗinku yana fitar da viewing key domin manhajar kwamfuta ta iya gano kuɗaɗenku masu zaman kansu. Maballan kashe kuɗi ba sa barin na'urar.
+* Kuna buƙatar na'urar Nano S Plus, Nano X, Stax ko Flex (ba asalin Nano S ba), sabon sigar Ledger Wallet Desktop (aƙalla 4.25.0) da manhajar Zcash mai sigar 3.12.0 ko sama da haka. Tsofaffin sigogi ba sa iya sanya wa hannu kan mu'amalolin kudi na Zcash tun daga NU7 (6 Nuwamba 2026), kuma sigogin manhaja da suka girmi 3.12.0 ba sa karɓar ID reshen NU8 (NU8 zai fara aiki a tubalin bayanai na 3,685,000, 17 Disamba 2026).
+* Danna **Kunna kariya ta sirri** sau ɗaya: Ledger ɗinku yana fitar da viewing key domin manhajar kwamfuta ta iya gano kuɗaɗenku masu zaman kansu. Maballan kashe kudi ba sa barin na'urar.
 * Ku karɓi kuɗi zuwa adireshin mai zaman kansa (u1...) idan za ku iya. Matsar da ZEC daga ma'aunin bayyane ga jama'a zuwa na mai zaman kansa yana yiwuwa, amma hakan yana danganta su.
 * Ana duba kowane aika kuɗi kuma a sanya wa hannu a allon Ledger. Ku duba adireshoshi a wurin, harafi bayan harafi.
 
@@ -32,9 +32,9 @@ A ranar 23 Satumba 2026, Ledger ya ƙara tallafin asali na ZEC masu kariya ta si
 ## Shiri
 
 - Na'urar Ledger da ke gudanar da manhajar Zcash: Nano S Plus, Nano X, Stax ko Flex. Ba a gina manhajar Zcash ta yanzu domin asalin Nano S ba.
-- Ledger Wallet Desktop 4.21 ko sabuwa, wanda aka sauke daga [ledger.com](https://www.ledger.com) kawai. Wannan jagorar ta yi amfani da sigar 4.24.0.
-- Manhajar Zcash ta baya-bayan nan a kan Ledger ɗinku (3.9.4 a lokacin rubuta wannan jagora).
-- Ƙaramin adadin ZEC don gwaji. An yi duk matakan da ke ƙasa a mainnet da 0.001 ZEC. Kowace mu'amalar kudi tana cin ɗan kuɗin sarrafa mu'amalar cibiyar sadarwa (0.00015 ZEC a gwajinmu).
+- Sabuwar Ledger Wallet Desktop, sigar 4.25.0 ko sama da haka, wadda aka sauke daga [ledger.com](https://www.ledger.com) kawai. An ƙara ZEC mai kariya ta sirri a sigar 4.21, amma sigar 4.25.0 ce ta farko da ke sa hannu bisa ID na reshen yarjejeniyar NU7 ([ledger-live#23671](https://github.com/LedgerHQ/ledger-live/pull/23671)). An kunna NU7 a tubalin bayanai na 3,543,405 a ranar 6 ga Nuwamba 2026. Sigar 4.33.0 ce ta farko da mai sa hannun Zcash ([device-signer-kit-zcash 0.12.0](https://github.com/LedgerHQ/device-sdk-ts/blob/main/packages/signer/signer-zcash/CHANGELOG.md)) ke tallafa wa ID na reshen NU8. Ledger bai wallafa mafi ƙarancin sigar Desktop da ake buƙata don NU8 ba, saboda haka ku sabunta zuwa sabuwar siga. An ɗauki hotunan allo na wannan jagora da sigar 4.24.0.
+- Manhajar Zcash sigar 3.12.0 ko sama da haka a kan Ledger ɗinku. Sigar 3.10.0 ce ta farko da ta karɓi ID na reshen yarjejeniyar NU7, kuma sigar 3.12.0 ce ta farko da ta karɓi na NU8 ([app changelog](https://github.com/LedgerHQ/app-zcash/blob/main/CHANGELOG.md)). An rubuta wannan jagora da sigar 3.9.4.
+- Ƙaramin adadin ZEC don gwaji. An yi duk matakan da ke ƙasa a mainnet da 0.001 ZEC. Kowace mu'amalar kudi tana cin ɗan kudin sarrafa mu'amalar cibiyar sadarwa (0.00015 ZEC a gwajinmu).
 - Jimlar kalmomin dawo da asusunku 24 tana nan a takarda. Kada ku taɓa rubuta ta a kwamfuta ko raba ta.
 
 ## Jagora Mataki-mataki (Ledger Wallet Desktop)
@@ -95,8 +95,8 @@ A ranar 23 Satumba 2026, Ledger ya ƙara tallafin asali na ZEC masu kariya ta si
 
 - ZEC masu kariya ta sirri a kan Ledger na kwamfuta kawai ne a halin yanzu (an duba 15 Oktoba 2026).
 - Ma'auni mai zaman kansa na Ledger Wallet yana amfani da pool na Ironwood.
-- Ledger ya ce za ku iya ba mai ba da shawarar haraji damar duba tarihin mu'amalarku na karatu kawai. Duk mai mallakar viewing key ɗinku zai iya ganin tarihin kuɗaɗenku masu kariya ta sirri, don haka ku raba shi ne kawai da gangan.
-- An ɗauki hotunan allon na'ura na wannan jagora da emulator ɗin Speculos na Ledger (Nano S Plus) yana gudanar da manhajar Zcash 3.9.4, wanda aka haɗa da Ledger Wallet Desktop 4.24.0 a kan mainnet na Zcash. Na'urar Ledger ta zahiri tana gudanar da manhaja iri ɗaya kuma tana nuna allo iri ɗaya.
+- Ledger ya ce za ku iya ba mai ba da shawarar haraji damar duba tarihin mu'amalar kudinku kawai. Duk mai mallakar viewing key ɗinku zai iya ganin tarihin kuɗaɗenku masu kariya ta sirri, don haka ku raba shi ne kawai da gangan.
+- An ɗauki hotunan allon na'ura na wannan jagora da emulator ɗin Speculos na Ledger (Nano S Plus) yana gudanar da manhajar Zcash 3.9.4, wanda aka haɗa da Ledger Wallet Desktop 4.24.0 a kan mainnet na Zcash. Na'urar Ledger ta zahiri tana gudanar da manhaja iri ɗaya kuma tana nuna allo iri ɗaya. Duk nau'ikan biyu sun riga NU7, saboda haka ku girka nau'ikan da aka lissafa a ƙarƙashin Shiri.
 
 ## Ƙarin Taimako
 

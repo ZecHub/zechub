@@ -52,7 +52,7 @@ ZODL wallet ce ta wayar hannu da mutum ke kula da ita da kansa, wadda aka tsara 
 
 **Muhimman Fasali:**
 
-- **Kariya ta Sirri Ta Asali:** Dukkan mu'amalar kudi suna amfani da rukunin kariya ta sirri na Zcash, suna ɓoye mai aikawa, mai karɓa, da adadin mu'amalar kudi ta amfani da fasahar zero-knowledge cryptography
+- **Kariya ta Sirri Ta Asali:** Dukkan mu'amalar kudi suna amfani da rukunin ZEC masu kariya ta sirri na Zcash, suna ɓoye mai aikawa, mai karɓa, da adadin mu'amalar kudi ta amfani da fasahar zero-knowledge cryptography
 - **Kariya Ta Taɓawa Ɗaya:** Maida ZEC na bayyane ga jama'a zuwa kuɗaɗe masu zaman kansu da taɓawa guda ɗaya
 - **CrossPay:** Aika ZEC masu kariya ta sirri, yayin da masu karɓa ke karɓar kadarorin da suka fi so (BTC, tsayayyun kuɗaɗe, da sauransu)
 - **Musayar Kuɗi Masu Sirri:** Musayar kuɗi da aka gina a ciki, wadda NEAR Intents ke samarwa, ba tare da amfani da dandalan musayar kuɗi na tsakiya ba
@@ -62,6 +62,7 @@ ZODL wallet ce ta wayar hannu da mutum ke kula da ita da kansa, wadda aka tsara 
 - **Saƙonni Masu Rufaffen Bayanai:** Sirri na matakin Zcash ga sakonnin sirri masu kariya ta sirri, tare da mu'amalar kuɗi ko ba tare da ita ba
 - **Adireshoshin Haɗe:** Gudanar da adireshoshin cikin sauƙi a tsakanin rukunin bayyane, Sapling, da Orchard masu kariya ta sirri
 - **Taimakon Tor:** Ƙarin sirri a matakin hanyar sadarwa yayin watsa mu'amalar kuɗi
+- **Haɗi Mai Sirri (OHTTP):** Tun daga Android 3.20.0, buƙatun wallet ga sabar suna bi ta relay na [Oblivious HTTP](/zcash-tech/oblivious-http) ta tsohuwa, don haka sabar ZODL ba sa ganin adireshin IP ɗinku
 
 **Alƙawuran Sirri:**
 - Ba a bin diddigin ayyukan wallet, tarihin mu'amalar kuɗi, ko halayen masu amfani

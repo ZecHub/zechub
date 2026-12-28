@@ -65,7 +65,7 @@ O Zcash tem uma presença global ativa no X. Principais contas para seguir:
 - [Zcash Arábia](https://x.com/ZcashArabia) - Comunidade de língua árabe
 - [Zcash Nigéria](https://x.com/ZcashNigeria) - Comunidade nigeriana
 - [ruZcash](https://x.com/ruZCASH) - Comunidade Zcash de língua russa
-- [Zcash Coreia](https://x.com/zcash_korea) - Comunidade coreana
+- [Zcash Coreia](https://x.com/zcashkorea) - Comunidade coreana
 - [Zcash África Oriental](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - África do Sul e África Oriental
 - [genzcash](https://x.com/genzcash) - Comunidade Zcash voltada aos jovens
 
