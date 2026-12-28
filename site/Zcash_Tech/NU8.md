@@ -161,7 +161,6 @@ The poll is non-binding. ZODL backed the aims of all three measures and did not 
 - [Bonsai, Explained Simply](/zcash-tech/bonsai)
 - [Ironwood](/zcash-tech/ironwood)
 - [Sapling](/zcash-tech/sapling)
-- [Moving ZEC Out of Sapling](/using-zcash/moving-out-of-sapling)
 - [Is Zcash Post-Quantum?](/zcash-tech/is-zcash-post-quantum)
 - [Post-Quantum Security](/zcash-tech/post-quantum-security)
 - [Shielded Coinholder Voting](/zcash-tech/shielded-coinholder-voting)
