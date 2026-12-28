@@ -6,13 +6,24 @@ on:
     paths:
       - "site/**/*.md"
       - "site/**/*.mdx"
+      - "translations/**/*.md"
+
+permissions:
+  contents: read
 
 jobs:
   revalidate:
     runs-on: ubuntu-latest
     steps:
       - name: Trigger Vercel revalidation
+        env:
+          REVALIDATE_SECRET: ${{ secrets.REVALIDATE_SECRET }}
         run: |
-          curl -G "https://zechub.wiki/api/revalidate" \
-            --data-urlencode "secret=${{ secrets.REVALIDATE_SECRET }}" \
+          if [ -z "$REVALIDATE_SECRET" ]; then
+            echo "REVALIDATE_SECRET is not configured" >&2
+            exit 1
+          fi
+          curl --fail --silent --show-error --request POST \
+            "https://zechub.wiki/api/revalidate" \
+            -H "Authorization: Bearer $REVALIDATE_SECRET" \
             -H "Content-Type: application/json"

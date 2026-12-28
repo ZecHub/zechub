@@ -195,4 +195,4 @@ The framework is locale-generic. Adding a locale spans both repositories:
 
 ## Translated pages
 
-The full, always-current list of translated pages, with per-category coverage, is generated at `translations/TRANSLATION_STATUS.md` — run `node scripts/gen-translation-status.mjs` to refresh it after adding pages.
+The full, always-current list of translated pages, with per-category coverage, is generated at `translations/TRANSLATION_STATUS.md` — run `node scripts/gen-translation-status.mjs` to refresh it after adding pages. `menu-titles-fresh` runs it with `--check` so a stale file fails CI.

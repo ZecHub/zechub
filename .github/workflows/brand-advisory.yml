@@ -23,29 +23,41 @@ jobs:
   comment:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          # Full history and the base branch below let the PR run be compared
+          # against the base's protection lists instead of silently against itself.
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
+      - name: Fetch the base branch
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.ref }}
+        run: |
+          set -e
+          git fetch --no-tags --quiet origin "refs/heads/$BASE_REF:refs/remotes/origin/$BASE_REF"
       - name: List unprotected brand-shaped names on the pages this PR changes
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           PR: ${{ github.event.pull_request.number }}
+          BASE_REF: ${{ github.event.pull_request.base.ref }}
         run: |
           set -e
-          # Pages changed by this PR, relative to site/ (the detector's path form).
+          # Pages changed by this PR, in the form brand-candidates --pages expects.
           gh api "repos/$REPO/pulls/$PR/files?per_page=100" --paginate \
-            --jq '.[] | select(.filename | endswith(".md")) | .filename' \
-            | grep '^site/' | sed 's#^site/##; s#\.md$##' > pages.txt || true
+            --jq '.[] | select(.status != "removed") | select(.filename | endswith(".md")) | .filename' \
+            | grep '^site/' > pages.txt || true
           if [ ! -s pages.txt ]; then echo "none" > out.txt; exit 0; fi
-          ARGS=""; while IFS= read -r f; do ARGS="$ARGS --pages $f"; done < pages.txt
-          # shellcheck disable=SC2086
-          node scripts/brand-candidates.mjs $ARGS > raw.txt 2>&1 || true
+          ARGS=()
+          while IFS= read -r f; do ARGS+=(--pages "$f"); done < pages.txt
+          node scripts/brand-candidates.mjs "${ARGS[@]}" > raw.txt 2>&1
           # Only names that are NEW with this PR: drop the ones main already reports.
-          git checkout -q "origin/${{ github.event.pull_request.base.ref }}" -- \
-            translation/protected-terms.json translation/brand-candidates-ignore.txt 2>/dev/null || true
-          node scripts/brand-candidates.mjs $ARGS > base.txt 2>&1 || true
+          git checkout "origin/$BASE_REF" -- \
+            translation/protected-terms.json translation/brand-candidates-ignore.txt
+          node scripts/brand-candidates.mjs "${ARGS[@]}" > base.txt 2>&1
           grep -v "^brand candidates" raw.txt | sort -u > new.txt || true
           grep -v "^brand candidates" base.txt | sort -u > old.txt || true
           comm -23 new.txt old.txt > only-pr.txt || true

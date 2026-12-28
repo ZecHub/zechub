@@ -501,9 +501,15 @@ export function loadProtection(root = ".") {
 
 function main() {
   const arg = (k) => { const i = process.argv.indexOf(k); return i > -1 ? process.argv[i + 1] : null; };
+  // --pages may be repeated and/or comma-separated, so a caller with a few
+  // changed paths does not have to build one quoted comma list.
+  const pages = [];
+  process.argv.forEach((a, i) => {
+    if (a === "--pages" && process.argv[i + 1]) pages.push(...process.argv[i + 1].split(",").filter(Boolean));
+  });
   const protection = loadProtection(".");
   let files;
-  if (arg("--pages")) files = new Map(arg("--pages").split(",").map((p) => [p, readFileSync(p, "utf8").split("\n").map((text, i) => ({ n: i + 1, text }))]));
+  if (pages.length) files = new Map(pages.map((p) => [p, readFileSync(p, "utf8").split("\n").map((text, i) => ({ n: i + 1, text }))]));
   else files = addedLines(arg("--base") ?? "origin/main");
   const stats = corpusCase(englishCorpus());
   const results = [];

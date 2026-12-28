@@ -16,14 +16,13 @@ jobs:
   protected-terms:
     runs-on: ubuntu-latest
     steps:
-      # TODO: pin actions to full commit SHAs (supply-chain hardening).
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           # Full history so the gate can read source and translations at the
           # base and tell an introduced violation from inherited staleness.
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 20
       - name: Determine base ref
@@ -86,6 +85,9 @@ jobs:
         env:
           BASE_REF_OUT: ${{ steps.base.outputs.ref }}
         run: node scripts/check-protected-terms.mjs --base "$BASE_REF_OUT"
+
+      - name: Protected-terms gate self-test
+        run: node --test scripts/check-protected-terms.test.mjs
 
       # Brand spelling on the ENGLISH pages a PR changes. A spelling absent from
       # preserveVerbatim is not protected, so the engines translate it — this is
@@ -219,13 +221,22 @@ jobs:
       - name: Link-health false-positive self-test
         run: node --test link-health/false-positives.test.mjs
 
+      - name: Link-health fenced-code self-test
+        run: node --test link-health/fenced-code.test.mjs
+
+      - name: Link-health login-redirect self-test
+        run: node --test link-health/login-redirect.test.mjs
+
+      - name: Link-health missing-root self-test
+        run: node --test link-health/missing-root.test.mjs
+
   hash-lib-tests:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 20
       - name: Unit-test the translation libraries
@@ -244,24 +255,26 @@ jobs:
     # land in the same commit as the translations they describe.
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 20
       - name: Menu-titles manifests are up to date
         run: node translation/gen-menu-titles.mjs --check
+      - name: Translation status is up to date
+        run: node scripts/gen-translation-status.mjs --check
 
   manifest-invariants:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           # Full history so change-tracking can read the manifest at the base.
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 20
       - name: Determine base ref
@@ -276,8 +289,13 @@ jobs:
           if [ "$EVENT_NAME" = "pull_request" ]; then
             git fetch --no-tags --quiet origin "$BASE_REF"
             echo "ref=origin/$BASE_REF" >> "$GITHUB_OUTPUT"
-          else
+          elif git rev-parse --verify --quiet "$EVENT_BEFORE^{commit}" >/dev/null; then
             echo "ref=$EVENT_BEFORE" >> "$GITHUB_OUTPUT"
+          else
+            # A branch-creation push sends the all-zero SHA, and a force-push can
+            # leave the previous tip unreachable. Compare against the preceding
+            # commit rather than failing the job for a history reason.
+            echo "ref=HEAD^" >> "$GITHUB_OUTPUT"
           fi
       - name: Check manifest invariants
         env:
@@ -292,13 +310,13 @@ jobs:
     # after a merge, so this is the only place a pull request can be stopped.
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           # Full history so the check can tell what this change touched from
           # damage it merely inherited.
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 20
       - name: Determine base ref
@@ -320,6 +338,8 @@ jobs:
           else
             echo "ref=" >> "$GITHUB_OUTPUT"
           fi
+      - name: Front-matter parity self-test
+        run: node --test scripts/check-frontmatter.test.mjs
       - name: Check front-matter parity
         # On a pull request, blocking only on what this change introduced;
         # anything already broken is printed as a notice. On a push, no --base,
