@@ -8,6 +8,7 @@
 - A unified address (UA) holds one or more receivers. More receivers make a longer address and a denser QR code.
 - The five unified addresses on this page look unrelated, but they use different combinations of the same three receivers.
 - You cannot tell which receivers a `u1` address holds by looking at it. Software has to decode it.
+- There is no separate Ironwood address. Wallets now send payments for an Orchard receiver to the Ironwood pool, and existing unified addresses still work.
 - The addresses here are examples. Do not send ZEC to them.
 
 ## Core Explanation
@@ -44,7 +45,7 @@ A unified address, defined in [ZIP 316](https://zips.z.cash/zip-0316), can hold 
 
 A QR code needs more modules (the small squares) to store a longer address. At the same printed size, each square gets smaller.
 
-There is no separate address format for Orchard. An Orchard receiver always sits inside a unified address.
+Orchard and Ironwood have no address formats of their own. An Orchard receiver always sits inside a unified address, and payments to it now arrive in the Ironwood pool.
 
 ### The same receivers in different combinations
 
@@ -98,14 +99,22 @@ Two of the unified addresses have the same length because Sapling and Orchard re
 
 The standalone addresses match too. Decode the 213-character address and you find the same transparent and Sapling receivers that the `t1` and `zs1` addresses encode.
 
-### Which receiver gets the payment
+### Where the payment arrives since Ironwood
 
-The sender's wallet uses the best receiver it supports: Orchard first, then Sapling, then transparent.
+The sender's wallet uses the best receiver it supports: Orchard first, then Sapling, then transparent. Two upgrades in 2026 changed which pool the funds reach:
 
-Two upgrades in 2026 changed where the funds go:
+| Receiver | Where a new payment arrives |
+|---|---|
+| Orchard | The Ironwood pool, since NU6.3 on July 28, 2026 ([ZIP 326](https://zips.z.cash/zip-0326)) |
+| Sapling | The Sapling pool, but only from funds already in it, since NU8 on December 17, 2026 ([ZIP 219](https://zips.z.cash/zip-0219)) |
+| Transparent | The transparent pool, where the payment is public |
 
-- **NU6.3, July 28.** Payments to an Orchard receiver now arrive in the Ironwood pool ([ZIP 326](https://zips.z.cash/zip-0326)). Existing unified addresses still work.
-- **NU8, December 17.** New value can no longer enter the Sapling pool ([ZIP 219](https://zips.z.cash/zip-0219)). A Sapling receiver can be paid only with funds that are already in that pool, so wallets are advised to leave it out of new unified addresses.
+[Ironwood](/zcash-tech/ironwood) is the current main shielded pool. It did not change address formats ([ZIP 229](https://zips.z.cash/zip-0229)), so the examples on this page, which were made before the upgrade, are still valid.
+
+- **If your unified address has an Orchard receiver,** you can keep using it. Keep your wallet up to date so it can find payments that arrive in Ironwood.
+- **If it has only transparent and Sapling receivers,** it cannot take a shielded payment from Ironwood funds. Get a new address with an Orchard receiver from an up-to-date wallet. ZIP 219 also advises wallets to leave Sapling receivers out of new unified addresses.
+
+The older Orchard pool is spend-only. If your wallet still shows funds there, use its migration option to move them to Ironwood. The amount you move is public.
 
 ### Why similar addresses look so different
 
@@ -125,11 +134,12 @@ The box is the unified address, and the keys are its receivers.
 
 - **Judging privacy by the `u1` prefix.** The address may include a transparent receiver, and a payment to that receiver is public.
 - **Expecting different strings to mean different wallets.** Unified addresses that look unrelated can hold the same receivers.
-- **Looking for an Orchard or Ironwood address type.** Both pools use the Orchard receiver inside a unified address.
+- **Looking for an Ironwood address.** Ironwood uses the Orchard receiver inside a unified address. A `u1` address looks the same as it did before the upgrade.
 
 ## Resources
 
 - [ZIP 316: Unified Addresses and Unified Viewing Keys](https://zips.z.cash/zip-0316)
+- [ZIP 229: Version 6 Transaction Format](https://zips.z.cash/zip-0229), on Ironwood and address formats
 - [ZIP 326: NU6.3 Consequences for Wallets](https://zips.z.cash/zip-0326) (Draft)
 - [ZIP 219: Disabling Addition of New Value to the Sapling Chain Value Pool](https://zips.z.cash/zip-0219) (Draft status, active on Mainnet since NU8)
 - [Orchard design notes: Keys and addresses](https://zcash.github.io/orchard/design/keys.html)
@@ -140,5 +150,6 @@ The box is the unified address, and the keys are its receivers.
 - [Unified Addresses](/using-zcash/unified-addresses): how to use a unified address day to day.
 - [Unified Addresses (technical)](/zcash-tech/unified-addresses): how the format is encoded and checked.
 - [Zcash Addresses](/zero-to-zero-knowledge/zcash-addresses): a beginner's introduction to address types.
+- [Ironwood](/zcash-tech/ironwood): the current main shielded pool and why it was created.
 - [Shielded Pools](/using-zcash/shielded-pools): what each pool is for and its current status.
 - [Orchard](/zcash-tech/orchard): the protocol behind the Orchard receiver.
