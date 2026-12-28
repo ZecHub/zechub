@@ -1,167 +1,166 @@
-# Endereços Unificados
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Unified_Addresses.md)
 
-> Um endereço que oferece várias formas de pagar você. Sua carteira e a carteira do remetente escolhem automaticamente a melhor opção.
+# Validação de Unified Address (ZIP 316)
 
-## TL;DR
+## Resumo
 
-- Um Endereço Unificado (UA) reúne vários receptores, como protegidos e transparentes, em uma única string.
-- A carteira do remetente escolhe o receptor mais privado que ela aceita. A ordem é Orchard, depois Sapling e, por fim, o transparente.
-- Um UA deve conter pelo menos um receptor protegido (ZIP 316, revisão 0).
-- Os UAs da mainnet começam com `u1`. Uma revisão preliminar de ZIP mudaria isso; portanto, consulte ZIP se depender dos prefixos.
+- Um endereço unificado (UA) é uma única string que contém um ou mais receptores: transparente, Sapling ou Orchard.
+- A decodificação tem quatro etapas: Bech32m, F4Jumble inverso, uma verificação de preenchimento e a análise dos receptores.
+- Uma string que pode ser decodificada ainda pode ser inválida. ZIP 316 lista regras que todo software consumidor precisa aplicar.
+- Endereços que começam com `u1` seguem Revision 0 de ZIP 316, que está Ativo. Revision 2 adiciona os prefixos `zu` e `tu` e ainda é um Draft em dezembro de 2026.
+- Não existe um tipo de receptor Ironwood. Desde NU6.3, as carteiras enviam pagamentos destinados a um receptor Orchard para o pool Ironwood.
 
-## Por que existe
+## Explicação principal
 
-Antes dos UAs, as pessoas precisavam escolher entre endereços transparentes, Sapling e Orchard, e os remetentes precisavam saber qual pool o destinatário usava. Um UA elimina essa escolha: você compartilha um único endereço, e novos tipos de receptor podem ser adicionados posteriormente sem que seja necessário fornecer um novo formato de endereço.
+Este é um guia de aprendizado. Ele não inclui um decodificador nem uma biblioteca de pagamentos. Para qualquer aplicação que lide com fundos reais, siga [ZIP 316](https://zips.z.cash/zip-0316) e use as implementações mantidas indicadas abaixo.
 
-## Status de ZIP 316
+### Por que decodificar Bech32m não basta
 
-| Revisão | Status | Prefixo de endereço da mainnet |
+Uma UA é escrita em Bech32m, mas os bytes contidos nela estão embaralhados. Antes da codificação, ZIP 316 aplica uma transformação reversível chamada **F4Jumble** a todo o payload. Qualquer alteração no payload afeta tudo.
+
+Isso protege contra dois ataques. Em um deles, um invasor cria um endereço cujos primeiros e últimos caracteres correspondem aos seus. No outro, um invasor altera seu endereço para que ele ainda possa ser decodificado, mas perca o receptor blindado. F4Jumble torna os dois ataques muito mais custosos.
+
+A proteção só funciona se o seu software executar todas as etapas de decodificação e verificações.
+
+### Etapa 1: decodifique Bech32m e verifique a rede
+
+- Leia a parte legível por humanos (HRP), o texto antes do último `1`. Para Revision 0, ela é `u` na Mainnet e `utest` na Testnet. Os endereços da Mainnet começam com `u1`.
+- Verifique a soma de verificação Bech32m. Rejeite strings cuja soma de verificação só seja válida como Bech32.
+- Rejeite strings que misturem letras maiúsculas e minúsculas.
+- Desative o limite de 90 caracteres do padrão Bech32 original, pois as UAs geralmente são mais longas.
+- Converta os valores de 5 bits em bytes de 8 bits. Quaisquer bits restantes devem ser zero, com no máximo quatro bits restantes.
+
+### Etapa 2: inverta F4Jumble
+
+F4Jumble é uma construção Feistel de 4 rodadas baseada na função hash BLAKE2b.
+
+- **Comprimento da entrada:** ZIP 316 aceita de 38 a 4.194.368 bytes. Revision 0 originalmente definiu o mínimo como 48 bytes; qualquer um dos mínimos é permitido para um endereço Revision 0.
+- **Divisão:** a parte esquerda tem `min(64, floor(length / 2))` bytes; a parte direita é o restante.
+- **Funções hash:** G e H usam os prefixos de personalização `UA_F4Jumble_G` e `UA_F4Jumble_H`, seguidos pelo número da rodada e, para G, por um contador de blocos.
+- **Ordem:** a codificação executa G(0), H(0), G(1), H(1). A decodificação executa H(1), G(1), H(0), G(0).
+
+### Etapa 3: verifique e remova o preenchimento
+
+Antes de embaralhar, o codificador adiciona 16 bytes ao final: o HRP em ASCII minúsculo, preenchido com bytes zero.
+
+- Compare os últimos 16 bytes com o preenchimento esperado para o HRP da etapa 1.
+- Se forem diferentes, rejeite o endereço; se forem iguais, remova-os.
+
+### Etapa 4: analise os itens
+
+Os bytes restantes formam uma lista de itens `(typecode, length, content)`. O typecode e o comprimento são inteiros compactSize que ocupam um byte quando os valores são pequenos. Ambos devem ser no máximo `0x2000000`. Rejeite valores maiores.
+
+| Typecode | Receptor | Comprimento do conteúdo |
 |---|---|---|
-| Revisão 0 | Ativa | `u1` (HRP `u`) |
-| Revisão 1 | Retirada | Não está em uso |
-| Revisão 2 | Rascunho | `zu` para endereços somente protegidos, `tu` para endereços com um receptor transparente |
+| `0x00` | Transparente (P2PKH) | 20 bytes |
+| `0x01` | Transparente (P2SH) | 20 bytes |
+| `0x02` | Sapling | 43 bytes |
+| `0x03` | Orchard | 43 bytes |
 
-A revisão 2 não foi adotada. No rascunho, um endereço `zu` não pode conter receptores transparentes, o que permite identificar pela aparência se um endereço poderia vazar informações na cadeia. Ela também altera os prefixos das chaves de visualização para `uvf` e `uvi`. Até que seja adotada, tudo abaixo descreve a revisão 0.
+Verifique se o comprimento de cada receptor conhecido corresponde ao da tabela. Rejeite itens truncados e bytes extras no final.
 
-## E quanto a Ironwood?
+### Qual receptor usar para o pagamento
 
-ZIP 316 não define um receptor Ironwood separado. De acordo com [Guia da ZODL para Ironwood](https://support.zodl.com/article/56-what-is-the-ironwood-shielded-pool), seus fundos protegidos existentes permanecem em Orchard até que você os mova, sem alteração nos seus endereços. Consulte [Pau-ferro](/zcash-tech/ironwood).
+O remetente precisa usar o tipo de receptor de maior preferência que seja compatível: Orchard, depois Sapling e, por último, o transparente. ZIP 316 não permite que usuários alterem essa ordem, exceto em experimentos nos quais tenham optado por participar.
 
-## Para desenvolvedores: como um UA é estruturado
-*Este é um guia de aprendizado, não um decodificador pronto nem uma biblioteca de pagamentos para copiar e colar. Ele explica a estrutura de um Endereço Unificado para que você entenda o que as bibliotecas mantidas fazem internamente. Para qualquer coisa que lide com fundos reais, siga [Especificação do ZIP-316](https://zips.z.cash/zip-0316) e as implementações oficiais vinculadas abaixo.*
+Duas atualizações da rede afetam o que acontece em seguida:
 
-### Visão geral
+- **NU6.3 (28 de julho de 2026).** Um pagamento para um receptor Orchard externo precisa ir para o pool Ironwood ([ZIP 326](https://zips.z.cash/zip-0326)). O formato do endereço não mudou.
+- **NU8 (17 de dezembro de 2026).** Nenhum valor novo pode entrar no pool Sapling, então as carteiras só podem financiar uma saída Sapling com notes Sapling. As carteiras também devem parar de incluir receptores Sapling em novas UAs ([ZIP 219](https://zips.z.cash/zip-0219)).
 
-Um Endereço Unificado (UA) é uma única string de endereço que contém um ou mais receptores: **Transparente**, **Sapling** ou **Orchard**. A carteira que paga seleciona a melhor opção que aceita.
+### Regras para rejeitar endereços `u1`
 
-Pense em um UA como um envelope lacrado que contém vários cartões identificados. Cada cartão representa uma forma diferente de chegar até você. Para verificar um endereço, um aplicativo deve:
+Rejeite o endereço inteiro se qualquer uma destas condições for verdadeira:
 
-1. **Abrir o envelope:** Decodificar a string de texto.
-2. **Desembaralhar o conteúdo:** Desfazer o embaralhamento protetivo (**F4Jumble**).
-3. **Ler cada cartão:** Extrair os receptores individuais.
-4. **Aplicar as regras do protocolo:** Ignorar ou rejeitar entradas de acordo com seu intervalo de typecode.
+- **Nenhum receptor blindado.** Um endereço Revision 0 precisa ter pelo menos um receptor Sapling ou Orchard. Um item não reconhecido não conta.
+- **Typecodes duplicados.** Cada typecode pode aparecer apenas uma vez.
+- **Ordem incorreta.** Os itens precisam estar em ordem crescente de typecode.
+- **Dois receptores transparentes.** Um endereço pode conter P2PKH ou P2SH, mas não ambos.
+- **Conteúdo inválido.** Cada receptor reconhecido precisa ser válido de acordo com as próprias regras de codificação.
+- **Estrutura inválida.** Isso inclui preenchimento incorreto, comprimento errado, itens truncados e bytes extras no final.
+- **Um typecode de compreensão obrigatória.** Itens de `0xE0` a `0xFC` não são permitidos em um endereço Revision 0, mesmo que o seu software saiba o que significam.
 
----
+Ignore outros itens que você não reconhecer. Essa regra permite que carteiras mais antigas leiam endereços que contenham tipos de receptor mais novos.
 
-### Por que "decodificar apenas Bech32m" não basta
+### Itens de metadados
 
-Um UA usa a codificação de texto Bech32m, mas decodificar apenas Bech32m não revela os receptores utilizáveis.
+Typecodes de `0xC0` a `0xFC` são reservados para metadados, ou seja, informações que não são receptores. O remetente nunca deve escolher um item de metadados como destino do pagamento.
 
-ZIP-316 embaralha deliberadamente o payload usando **F4Jumble** antes da codificação. ZIP define dois objetivos para F4Jumble: resistência quase equivalente à resistência a segunda pré-imagem e não maleabilidade. Na prática, isso torna impraticável alterar parte de um endereço mantendo o prefixo e o sufixo com aparência válida.
+| Typecode | Significado | O que fazer em um endereço |
+|---|---|---|
+| `0xC0` | Altura de aniversário, somente para viewing keys | Ignorar |
+| `0xC1`, `0xC2` | Dados de derivação de chave, somente para full viewing keys | Ignorar |
+| `0xC3` a `0xDF` | Não atribuídos | Ignorar |
+| `0xE0` | Altura de expiração do endereço | Somente Revision 2: aplicar ou rejeitar o endereço |
+| `0xE1` | Horário de expiração do endereço | Somente Revision 2: aplicar ou rejeitar o endereço |
+| `0xE2` | Mapeamento de índice pós-quântico, somente para viewing keys | Não permitido em endereços |
+| `0xE3` a `0xFC` | Não atribuídos | Rejeitar o endereço |
 
-> **Regra fundamental:** A proteção contra maleabilidade só funciona se seu aplicativo executar todo o processo de decodificação e validação. A decodificação parcial elimina a segurança, mas mantém todos os riscos.
+### O que muda em Revision 2
 
----
+Revision 2 de ZIP 316 é um Draft, então os detalhes podem mudar. Revision 1 foi retirado.
 
-### O processo de decodificação, passo a passo
+| | Revision 0 | Revision 2 `zu` | Revision 2 `tu` |
+|---|---|---|---|
+| Prefixo da Mainnet | `u1` | `zu1` | `tu1` |
+| Receptores transparentes | Opcionais | Não permitidos | Permitidos |
+| Receptor blindado obrigatório | Sim | Na prática, sim | Não |
+| Metadados de expiração | Não permitidos | Permitidos | Permitidos |
 
-### Etapa 1: Decodificar Bech32m e verificar a rede
-- **Parte legível por humanos (HRP):** `u` identifica a mainnet; `utest` identifica a testnet. *(Os UAs da mainnet começam com `u1`, em que `1` é o separador Bech32. Esta é a revisão 0 de ZIP; a revisão preliminar 2 usa prefixos diferentes.)*
-- **Limite de comprimento:** O Bech32m padrão impõe um limite de 90 caracteres. Os UAs normalmente excedem esse limite, portanto as verificações de comprimento padrão devem ser desativadas no decodificador.
-- Converta as palavras Bech32m de 5 bits de volta para bytes padrão de 8 bits.
+Os novos prefixos permitem que uma pessoa veja pelas primeiras letras se um endereço pode receber fundos transparentes.
 
-### Etapa 2: Inverter F4Jumble
-F4Jumble é uma rede Feistel de 4 rodadas baseada em BLAKE2b:
-- **Comprimento da metade esquerda:** `min(64, floor(length / 2))` bytes. O limite de 64 bytes corresponde ao tamanho máximo de saída de BLAKE2b. A metade direita contém o restante do payload.
-- **Funções hash:** Alterna entre G e H usando rótulos de personalização fixos (`UA_F4Jumble_G` e `UA_F4Jumble_H`).
-- **Ordem das rodadas:** A codificação para frente executa G(0) → H(0) → G(1) → H(1). A reversão (desembaralhamento) executa H(1) → G(1) → H(0) → G(0).
-- **Verificação de intervalo:** Rejeite entradas fora dos limites de tamanho do payload de ZIP-316.
+NU8 também introduziu saídas transparentes protegidas por assinaturas pós-quânticas (PQ). [ZIP 273](https://zips.z.cash/zip-0273), também um Draft, atribui a elas o typecode de receptor provisório `0x04`, com 33 bytes de conteúdo. Os produtores só podem incluí-lo em um endereço `tu`, sozinho ou junto com um receptor Orchard. Para endereços de limite (multisignature) ZIP 48, o receptor PQ precisa ser o único receptor.
 
-### Etapa 3: Remover o preenchimento e verificar o HRP
-Antes do embaralhamento, o codificador acrescenta 16 bytes contendo o HRP, preenchido com zeros.
-- Remova os 16 bytes finais após o desembaralhamento.
-- Confirme que o HRP incorporado corresponde à rede esperada (`u` ou `utest`). Isso impede que endereços da testnet sejam aceitos acidentalmente na mainnet.
+### Recomendações para desenvolvedores
 
-### Etapa 4: Extrair receptores
-O payload restante consiste em entradas `(typecode, length, content)`, nas quais o typecode e o comprimento são armazenados como inteiros compact-size (um único byte para valores pequenos). Typecodes de receptores conhecidos:
+- **Use bibliotecas mantidas para fundos reais.** Para um aplicativo web, considere compilar o crate Rust `zcash_address` para WebAssembly em vez de escrever um decodificador em JavaScript.
+- **Compare os receptores decodificados.** Duas strings de UA diferentes podem compartilhar um receptor, então comparar apenas as strings pode não identificar uma correspondência.
+- **Exiba uma parte suficiente do endereço.** Se você abreviar uma UA na tela, ZIP 316 exige pelo menos os primeiros 20 caracteres.
+- **Teste com os vetores oficiais.** Trate um parser escrito por você como um projeto de estudo até que ele passe nesses testes.
 
-| Typecode | Tipo de receptor       | Comprimento do conteúdo |
-| :------- | :------------------ | :------------- |
-| `0x00`   | Transparente (P2PKH) | 20 bytes       |
-| `0x01`   | Transparente (P2SH)  | 20 bytes       |
-| `0x02`   | Sapling             | 43 bytes       |
-| `0x03`   | Orchard             | 43 bytes       |
-
-Além desses, ZIP-316 reserva dois outros intervalos para compatibilidade futura:
-
-- **`0xC0`–`0xDF` (metadados que não precisam ser compreendidos):** os consumidores devem ignorar os itens de metadados que não reconhecem nesse intervalo.
-- **`0xE0` e `0xE1` (metadados de expiração atribuídos que precisam ser compreendidos):** o registro atual de ZIP-316 atribui esses itens à altura e ao horário de expiração do endereço. Os consumidores devem compreender esses itens ou rejeitar o endereço.
-- **`0xE2`–`0xFC` (metadados não atribuídos que precisam ser compreendidos):** os consumidores devem rejeitar o endereço se encontrarem um item não reconhecido nesse intervalo.
-
-Para tipos de receptor conhecidos, verifique se o comprimento codificado corresponde ao comprimento de conteúdo especificado para o tipo. Para itens de metadados, use o comprimento compact-size codificado para determinar o comprimento do conteúdo. Rejeite entradas truncadas ou quaisquer bytes finais.
-**Ordem preferencial dos receptores.** Depois que um endereço for decodificado com sucesso, uma carteira ou ferramenta de pagamento deve escolher o melhor receptor nesta ordem: Orchard, depois Sapling e, por fim, o transparente.
-
----
-
-### Regras obrigatórias de rejeição do ZIP-316
-
-**Uma decodificação bem-sucedida não torna um endereço válido.** As carteiras oficiais do Zcash rejeitam estritamente endereços que violem as regras a seguir. As ferramentas web também devem rejeitá-los para evitar falhas de pagamento:
-
-- **Receptores shielded ausentes:** O endereço **deve** conter pelo menos um receptor Sapling ou Orchard. Uma UA com apenas receptores transparentes é inválida segundo o ZIP-316.
-- **Códigos de tipo duplicados:** Cada tipo de receptor pode aparecer no máximo uma vez.
-- **Códigos de tipo fora de ordem:** Os receptores devem aparecer em ordem estritamente crescente de código de tipo.
-- **Receptores transparentes conflitantes:** Uma UA pode conter P2PKH ou P2SH, mas **nunca ambos**.
-- **Entradas ou preenchimento malformados:** Prefixos de rede incompatíveis, payloads truncados ou divergências de comprimento devem resultar em rejeição imediata.
-- **Códigos de tipo não reconhecidos:** Os consumidores devem ignorar itens não reconhecidos, exceto os itens no intervalo de metadados MUST-understand (`0xE0`–`0xFC`), que devem rejeitar quando não forem reconhecidos. No registro atual, `0xE0` e `0xE1` são tipos de expiração atribuídos, enquanto `0xE2`–`0xFC` não estão atribuídos. Independentemente disso, rejeite qualquer endereço que não cumpra as regras obrigatórias de validade acima, incluindo o requisito de um receptor Sapling ou Orchard.
-
----
-
-### Boas práticas para desenvolvedores
-
-- **Compare os receptores decodificados, não as strings brutas.** Decodifique os endereços antes de verificar a igualdade.
-- **Use bibliotecas mantidas para qualquer aplicação que lide com fundos.** Compile crates oficiais do Rust (como `zcash_address`) para WebAssembly em vez de implementar decodificadores JavaScript personalizados.
-- **Tenha cautela com parsers escritos manualmente.** Se escrever um para aprender, trate-o como um projeto de estudo e teste-o com os vetores oficiais abaixo antes de confiar nele para qualquer finalidade.
-
----
-
-### Especificações oficiais e implementações de referência
-
-- **[ZIP-316: Endereços Unificados e Chaves de Visualização](https://zips.z.cash/zip-0316)**
-- **[pacote zcash_address (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/zcash_address)**
-- **[crate f4jumble (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/f4jumble)**
-- **Vetores de teste oficiais:**
-  - [Vetores de teste do F4Jumble](https://github.com/zcash/librustzcash/blob/main/components/f4jumble/src/test_vectors.rs)
-  - [Vetores de teste de endereços unificados](https://github.com/zcash/librustzcash/blob/main/components/zcash_address/src/kind/unified/address/test_vectors.rs)
-
----
-## Perguntas comuns
-
-<FaqItem q="Do I need a new address after Ironwood?">
-
-Não. ZODL afirma que os endereços existentes não mudam.
-
-</FaqItem>
-
-<FaqItem q="Can a UA contain only a transparent receiver?">
-
-Não na revisão 0. Deve conter pelo menos um receptor Sapling ou Orchard, e uma UA com apenas receptores transparentes é inválida.
-
-</FaqItem>
-
-<FaqItem q="Will my u1 address stop working if revision 2 is adopted?">
-
-O ZIP não especifica. A revisão 2 é um rascunho, então nada mudou ainda. Siga o ZIP e as notas de versão da sua carteira.
-
-</FaqItem>
-
-<FaqItem q="Can I decode a UA with a plain Bech32m decoder?">
-
-Não. O payload é embaralhado com F4Jumble antes da codificação, então você precisa do pipeline completo do ZIP 316. Use uma biblioteca mantida para qualquer operação que lide com fundos.
-
-</FaqItem>
-
----
-
-## Glossário
+### Glossário
 
 | Termo | Significado |
-| :----------------------- | :-------------------------------------------------------------------- |
-| **Endereço unificado (UA)** | Uma única string de endereço que agrupa vários pools de receptores. |
-| **Receptor** | Tipo específico de destino de pagamento (transparente, Sapling ou Orchard). |
-| **Bech32m** | Esquema de codificação de texto usado para strings de UA. |
-| **HRP** | Parte legível por humanos ou prefixo da rede (`u` ou `utest`). |
-| **F4Jumble** | Algoritmo reversível de ofuscação que garante a integridade do endereço. |
-| **Código de tipo** | Número em cada entrada que define o tipo de receptor no payload. |
-| **Maleabilidade** | Modificação não autorizada dos bytes do endereço sem detecção. |
+|---|---|
+| Unified address (UA) | Uma única string de endereço que contém um ou mais receptores |
+| Receiver | Os dados necessários para pagar alguém usando um protocolo específico |
+| Item | Uma entrada em uma UA: um receptor ou um trecho de metadados |
+| Typecode | O número que identifica o tipo de um item |
+| Consumer | Software que lê um endereço, como uma carteira que envia pagamentos |
+| Producer | Software que cria um endereço |
+| HRP | Parte legível por humanos, o prefixo que identifica o tipo de endereço e a rede |
+| Bech32m | A codificação de texto usada para strings de UA |
+| F4Jumble | A etapa reversível de embaralhamento que protege uma UA contra adulteração |
+| Malleability | A possibilidade de alterar um endereço e transformá-lo em outro endereço válido sem as chaves do proprietário |
 
-Veja também: [Chaves de visualização](/zcash-tech/viewing-keys) · [Ironwood](/zcash-tech/ironwood) · [O que um explorador de blocos pode ver no Zcash](/zcash-tech/what-a-block-explorer-can-see)
+## Visual / analogia
+
+Imagine uma UA como um envelope lacrado com vários cartões identificados dentro. Cada cartão é uma maneira diferente de pagar a mesma pessoa.
+
+Para usá-la, abra o envelope (Bech32m), coloque o conteúdo embaralhado na ordem correta (F4Jumble), verifique o lacre (o preenchimento) e leia os cartões (os receptores). Se o lacre estiver rompido ou um cartão aparecer duas vezes, rejeite o envelope inteiro.
+
+## Erros comuns
+
+- **Parar depois de Bech32m.** Uma soma de verificação válida não diz nada sobre os receptores contidos no endereço.
+- **Tratar a ordem dos typecodes como ordem de pagamento.** Os itens são armazenados do menor para o maior typecode. A preferência de pagamento é uma lista separada que começa com Orchard.
+- **Procurar um receptor Ironwood.** O receptor Orchard (`0x03`) abrange os dois pools porque um receptor pertence ao protocolo.
+- **Aplicar as regras de Revision 2 a um endereço `u1`.** Os metadados de expiração só são válidos com os prefixos `zu` e `tu`.
+
+## Recursos
+
+- [ZIP 316: Endereços unificados e chaves de visualização unificadas](https://zips.z.cash/zip-0316)
+- O crate [`zcash_address`](https://github.com/zcash/librustzcash/tree/main/components/zcash_address) e seus [vetores de teste de endereço unificado](https://github.com/zcash/librustzcash/blob/main/components/zcash_address/src/kind/unified/address/test_vectors.rs)
+- O crate [`f4jumble`](https://github.com/zcash/librustzcash/tree/main/components/f4jumble) e seus [vetores de teste](https://github.com/zcash/librustzcash/blob/main/components/f4jumble/src/test_vectors.rs)
+- [ZIP 326: Consequências de NU6.3 para carteiras](https://zips.z.cash/zip-0326) (Draft)
+- [ZIP 219: Desativação da adição de novos valores ao pool de valor da chain Sapling](https://zips.z.cash/zip-0219) (Draft; ativo na Mainnet desde NU8)
+- [ZIP 273: Protocolo transparente pós-quântico](https://zips.z.cash/zip-0273) (Draft; ativo na Mainnet desde NU8)
+
+## Páginas relacionadas
+
+- [Endereços unificados](/using-zcash/unified-addresses): o guia para usuários, sem os detalhes de codificação.
+- [Zcash Endereços](/zero-to-zero-knowledge/zcash-addresses): uma introdução aos tipos de endereço para iniciantes.
+- [Visualizando endereços Zcash](/guides/visualizing-zcash-addresses): exemplos de UAs com diferentes receptores.
+- [Chaves de visualização](/zcash-tech/viewing-keys): as chaves que compartilham a codificação ZIP 316.
+- [Orchard](/zcash-tech/orchard): o protocolo por trás do receptor `0x03`.
+- [Ironwood](/zcash-tech/ironwood): o pool que agora recebe esses pagamentos.
+- [NU8](/zcash-tech/nu8): a atualização que impediu a entrada de novos valores em Sapling.

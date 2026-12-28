@@ -1,169 +1,166 @@
-# Adireshoshin Haɗaka [Unified Addresses]
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Unified_Addresses.md)
 
-> Adireshin karbar kudi guda ɗaya da ke ɗauke da hanyoyi da dama na biyan kuɗi gare ku. wallet ɗinku da na mai aikawa suna zaɓar mafi dacewa ta atomatik.
+# Tabbatar da Adireshin karbar kudi na bai ɗaya (Unified Address) (ZIP 316)
 
-## Taƙaitaccen bayani
+## A taƙaice
 
-- Adireshin Haɗaka (UA) yana haɗa masu karɓa da dama, kamar na Mai kariya ta sirri [shielded] da na bayyane ga jama'a [transparent], cikin jerin rubutu guda ɗaya.
-- wallet ɗin mai aikawa yana zaɓar mafi sirrin mai karɓa da yake goyon baya. Tsarin fifiko shi ne Orchard, sannan Sapling, sannan na bayyane ga jama'a.
-- Dole ne UA ya ƙunshi aƙalla mai karɓa guda ɗaya na Mai kariya ta sirri (ZIP 316, bita ta 0).
-- UAs na Mainnet suna farawa da `u1`. Wata daftarin bita ta ZIP za ta canza wannan, don haka ku duba ZIP idan kuna dogaro da prefixes.
+- Adireshin karbar kudi na bai ɗaya (UA) shi ne jeren rubutu guda ɗaya da ke ɗauke da mai karɓa guda ko fiye: bayyane ga jama'a, Sapling, ko Orchard.
+- Buɗe lambar yana da matakai huɗu: Bech32m, juyar da F4Jumble, binciken padding, da fassara masu karɓar kuɗi.
+- Jeren rubutu da aka iya buɗe lambar sa har yanzu yana iya zama mara inganci. ZIP 316 ya jera ƙa'idojin da duk manhajar da ke karɓar adireshi dole ta aiwatar.
+- Adireshoshin da suka fara da `u1` suna bin Revision 0 na ZIP 316, wanda yake Aiki. Revision 2 ya ƙara prefixes na `zu` da `tu`, kuma har yanzu daftarin aiki ne a watan Disamba na 2026.
+- Babu nau'in mai karɓa na Ironwood. Tun daga NU6.3, wallet suna aika biyan kuɗi zuwa pool na Ironwood don mai karɓar Orchard.
 
-## Dalilin samuwarsa
+## Bayani na Asali
 
-Kafin UAs, mutane sai sun zaɓi tsakanin adireshoshin bayyane ga jama'a, Sapling da Orchard, kuma masu aikawa sai sun san pool ɗin da wanda za a aika wa yake amfani da shi. UA yana kawar da wannan zaɓin: kuna raba adireshi guda ɗaya, kuma ana iya ƙara sabbin nau'ikan masu karɓa daga baya ba tare da bayar da sabon tsarin adireshi ba.
+Wannan jagora ne na koyo. Ba ya ƙunshe da manhajar buɗe lambar ko ɗakin karatu na biyan kuɗi. Don duk wani abu da ke mu'amala da kuɗi na gaske, ku bi [ZIP 316](https://zips.z.cash/zip-0316) kuma ku yi amfani da aiwatarwar da ake kulawa da su da aka danganta a ƙasa.
 
-## Matsayin ZIP 316
+### Me ya sa buɗe lambar Bech32m bai isa ba
 
-| Bita | Matsayi | Prefix ɗin adireshin Mainnet |
-|---|---|---|
-| Bita ta 0 | Aiki | `u1` (HRP `u`) |
-| Bita ta 1 | An janye | Ba a amfani da shi |
-| Bita ta 2 | Daftari | `zu` don waɗanda Mai kariya ta sirri kawai, `tu` don adireshoshin da ke da mai karɓa na bayyane ga jama'a |
+Ana rubuta UA da Bech32m, amma an gauraya bytes ɗin da ke ciki. Kafin a yi encoding, ZIP 316 yana aiwatar da sauyi mai juyawa da ake kira **F4Jumble** ga dukkan payload ɗin. Duk wani canji ga payload ɗin yana shafar duka.
 
-Ba a amince da Bita ta 2 ba. A cikin daftarin, adireshin `zu` ba zai iya ƙunsar masu karɓa na bayyane ga jama'a ba, wanda ke ba mutane damar gane ta kallo ko adireshi zai iya fallasa bayanai a kan blockchain. Haka kuma, yana canza prefixes na viewing key zuwa `uvf` da `uvi`. Har sai an amince da ita, duk abin da ke ƙasa yana bayanin bita ta 0.
+Wannan yana karewa daga hare-hare biyu. A ɗaya, maharin kan ƙirƙiri adireshi mai haruffa iri ɗaya da naku a farkonsa da ƙarshensa. A ɗayan, maharin kan sauya adireshinku ta yadda har yanzu za a iya buɗe lambar sa amma ya rasa mai karɓarsa mai kariya ta sirri. F4Jumble yana sa waɗannan duka su yi tsada sosai.
 
-## Game da Ironwood fa?
+Kariyar tana aiki ne kawai idan manhajarku ta aiwatar da dukkan matakai da binciken buɗe lambar.
 
-ZIP 316 ba ya bayyana wani mai karɓa na Ironwood dabam. Bisa ga jagorar [ZODL kan Ironwood](https://support.zodl.com/article/56-what-is-the-ironwood-shielded-pool), kuɗaɗenku na Mai kariya ta sirri da suke yanzu za su kasance a cikin Orchard har sai kun motsa su, ba tare da wani canji ga adireshoshinku ba. Duba [Ironwood](/zcash-tech/ironwood).
+### Mataki na 1: Buɗe lambar Bech32m kuma bincika network
 
-## Ga masu habbaka manhaja: yadda aka tsara UA
-*Wannan jagorar koyo ce, ba manhajar decoder da aka shirya amfani da ita ko ɗakin karatu na biyan kuɗi da za a kwafa a liƙa ba. Tana bayyana tsarin Adireshin Haɗaka domin ku fahimci abin da ɗakunan karatu da ake kula da su suke yi a bayan fage. Ga duk wani abu da ke sarrafa kuɗaɗen gaske, ku bi ƙa'idar [ZIP-316](https://zips.z.cash/zip-0316) da aiwatarwar hukuma da aka haɗa a ƙasa.*
-
-### Babban hoto
-
-Adireshin Haɗaka (UA) jerin rubutun adireshi guda ɗaya ne da ke ɗauke da mai karɓa ɗaya ko fiye: **Bayyane ga jama'a**, **Sapling** ko **Orchard**. wallet ɗin mai biya yana zaɓar mafi dacewa daga cikin waɗanda yake goyon baya.
-
-Ku ɗauki UA a matsayin ambulaf ɗin da aka rufe wanda ke ɗauke da katuna masu lakabi da dama. Kowane kati yana wakiltar wata hanya dabam ta samun ku. Domin bincika adireshi, manhaja dole ne ta:
-
-1. **Buɗe ambulaf ɗin:** Ta decode jerin rubutun.
-2. **Warware gaurayawar abin da ke ciki:** Ta juya rikice-rikicen kariya (**F4Jumble**).
-3. **Karanta kowane kati:** Ta fitar da kowane mai karɓa dabam.
-4. **Aiwatar da ƙa'idojin protocol:** Ta yi watsi da shigarwar ko ta ƙi su bisa ga zangon typecode ɗinsu.
-
----
-
-### Dalilin da ya sa “decode Bech32m kawai” bai isa ba
-
-UA yana amfani da tsarin rubutun Bech32m, amma decode Bech32m shi kaɗai ba ya bayyana masu karɓar da za a iya amfani da su.
-
-ZIP-316 yana rikitar da bayanan da gangan ta amfani da **F4Jumble** kafin encoding. ZIP ya bayyana manufofi biyu na F4Jumble: juriya ta kusa da ta second-preimage da kuma rashin yiwuwar sauya bayanai ba tare da an gano ba. A aikace, wannan yana sa ya zama da wahala a sauya wani ɓangare na adireshi alhali prefix da suffix suna kama da ingantattu.
-
-> **Muhimmin ƙa'ida:** Kariyar sauya bayanai ba tare da an gano ba tana aiki ne kawai idan manhajarku ta gudanar da cikakken tsarin decoding da tantancewa. Yin decoding na wani ɓangare yana cire kariya alhali yana barin duk haɗarin.
-
----
-
-### Tsarin decoding, mataki-mataki
-
-### Mataki na 1: Decode Bech32m kuma duba network
-- **Sashen da mutum zai iya karantawa (HRP):** `u` yana nuna mainnet; `utest` yana nuna testnet. *(UAs na Mainnet suna farawa da `u1`, inda `1` yake zama mai raba Bech32. Wannan ita ce bita ta 0 ta ZIP; daftarin bita ta 2 yana amfani da prefixes dabam.)*
-- **Iyakar tsawo:** Bech32m na yau da kullum yana tilasta iyakar haruffa 90. UAs yawanci sun fi wannan iyaka tsawo, don haka dole ne a kashe binciken tsawon da decoder na yau da kullum yake yi.
-- Ku mayar da kalmomin Bech32m masu bit 5 zuwa bytes na yau da kullum masu bit 8.
+- Karanta ɓangaren da mutum zai iya karantawa (HRP), wato rubutun kafin `1` na ƙarshe. Ga Revision 0, shi ne `u` a Mainnet da `utest` a Testnet. Adireshoshin Mainnet suna farawa da `u1`.
+- Tabbatar da checksum na Bech32m. Ƙi karɓar jeren rubutu waɗanda checksum ɗinsu yake ingantacce a matsayin Bech32 kawai.
+- Ƙi karɓar jeren rubutu masu haɗa manyan da ƙananan haruffa.
+- Kashe iyakar haruffa 90 ta tsohuwar ƙa'idar Bech32, domin yawanci UA sun fi tsayi.
+- Mayar da ƙimomin 5-bit zuwa bytes na 8-bit. Duk ragowar bits dole su zama sifili, kuma kada su wuce huɗu.
 
 ### Mataki na 2: Juya F4Jumble
-F4Jumble cibiyar sadarwa ce ta Feistel mai zagaye 4 da aka gina bisa BLAKE2b:
-- **Tsawon rabin hagu:** `min(64, floor(length / 2))` bytes. Iyakar bytes 64 ta yi daidai da matsakaicin girman fitarwa na BLAKE2b. Rabin dama yana ɗauke da sauran bayanan.
-- **Ayyukan hash:** Yana musanya G da H ta amfani da alamomin keɓancewa da aka kayyade (`UA_F4Jumble_G` da `UA_F4Jumble_H`).
-- **Tsarin zagaye:** Encoding na gaba yana gudanar da G(0) → H(0) → G(1) → H(1). Juyawa (warware rikice-rikicen) yana gudanar da H(1) → G(1) → H(0) → G(0).
-- **Duba iyaka:** Ku ƙi bayanan da ba su cikin iyakokin girman bayanan ZIP-316.
 
-### Mataki na 3: Cire padding kuma tantance HRP
-Kafin rikita bayanan, encoder yana ƙara bytes 16 masu ɗauke da HRP, tare da cike sauran wuraren da sifili.
-- Ku cire bytes 16 na ƙarshe bayan warware rikice-rikicen.
-- Ku tabbatar HRP ɗin da ke ciki ya yi daidai da network ɗin da ake tsammani (`u` ko `utest`). Wannan yana hana karɓar adireshoshin testnet a mainnet bisa kuskure.
+F4Jumble wani tsarin Feistel ne mai zagaye 4, wanda aka gina bisa aikin hash na BLAKE2b.
 
-### Mataki na 4: Fitar da masu karɓa
-Sauran bayanan sun ƙunshi shigarwar `(typecode, length, content)`, inda ake adana typecode da tsawo a matsayin integers masu girman compact-size (byte guda ɗaya ga ƙananan ƙimomi). Sanannun typecodes na masu karɓa:
+- **Tsawon shigarwa:** ZIP 316 yana karɓar bytes 38 zuwa 4,194,368. Da farko, Revision 0 ya sanya mafi ƙarancin tsawon a bytes 48; kowace daga cikin waɗannan iyakoki tana halatta ga adireshin Revision 0.
+- **Raba:** ɓangaren hagu yana da bytes `min(64, floor(length / 2))`; sauran su ne ɓangaren dama.
+- **Ayyukan hash:** G da H suna amfani da prefixes na keɓancewa `UA_F4Jumble_G` da `UA_F4Jumble_H`, sai lambar zagaye, sannan ga G, lambar toshe.
+- **Jeri:** Encoding yana gudanar da G(0), H(0), G(1), H(1). Buɗe lambar yana gudanar da H(1), G(1), H(0), G(0).
 
-| Typecode | Nau'in mai karɓa       | Tsawon abin da ke ciki |
-| :------- | :------------------ | :------------- |
-| `0x00`   | Bayyane ga jama'a (P2PKH) | bytes 20       |
-| `0x01`   | Bayyane ga jama'a (P2SH)  | bytes 20       |
-| `0x02`   | Sapling             | bytes 43       |
-| `0x03`   | Orchard             | bytes 43       |
+### Mataki na 3: Bincika kuma cire padding
 
-Bayan waɗannan, ZIP-316 ya keɓe wasu zanguna biyu domin dacewa da abubuwan da za a ƙara nan gaba:
+Kafin a gauraya bayanan, encoder yana ƙara bytes 16 a ƙarshensu: HRP a ƙananan haruffan ASCII, tare da cike gurabe da bytes na sifili.
 
-- **`0xC0`–`0xDF` (metadata da ba dole ba ne a fahimta):** masu amfani dole ne su yi watsi da abubuwan metadata da ba su gane ba a wannan zangon.
-- **`0xE0` da `0xE1` (metadata na ƙarewar wa'adi da aka ware wanda dole ne a fahimta):** rajistar ZIP-316 ta yanzu ta ware waɗannan ga tsayin tubalin bayanai da lokacin ƙarewar adireshi. Dole ne masu amfani su fahimci waɗannan abubuwa ko su ƙi adireshin.
-- **`0xE2`–`0xFC` (metadata da ba a ware ba wanda dole ne a fahimta):** masu amfani dole ne su ƙi adireshin idan sun ci karo da wani abu da ba su gane ba a wannan zangon.
+- Kwatanta bytes 16 na ƙarshe da padding ɗin da kuke tsammani ga HRP daga mataki na 1.
+- Idan sun bambanta, ƙi adireshin; idan sun yi daidai, cire su.
 
-Ga nau'ikan masu karɓa da aka sani, ku tabbatar tsawon da aka encode ya yi daidai da tsawon abin da ke ciki da aka kayyade wa nau'in. Ga abubuwan metadata, ku yi amfani da tsawon compact-size ɗin da aka encode domin tantance tsawon abin da ke ciki. Ku ƙi shigarwar da aka yanke ko duk wani byte da ya rage a ƙarshe.
+### Mataki na 4: Fassara abubuwan
 
-**Tsarin fifikon masu karɓa.** Da zarar an samu nasarar nazarin adireshi, wallet ko kayan aikin biyan kuɗi ya kamata su zaɓi mafi dacewa bisa wannan tsari: Orchard, sannan Sapling, sannan na bayyane ga jama'a.
+Sauran bytes ɗin jerin abubuwa ne na `(typecode, length, content)`. Typecode da tsawo lambobin compactSize ne da ke amfani da byte ɗaya ga ƙimomi ƙanana. Dole duka su kasance ba su wuce `0x2000000` ba. Ƙi ƙimomi mafi girma.
 
----
+| Typecode | Mai karɓa | Tsawon abun ciki |
+|---|---|---|
+| `0x00` | Bayyane ga jama'a (P2PKH) | bytes 20 |
+| `0x01` | Bayyane ga jama'a (P2SH) | bytes 20 |
+| `0x02` | Sapling | bytes 43 |
+| `0x03` | Orchard | bytes 43 |
 
-### Ƙa'idojin wajibi na ƙin ZIP-316
+Bincika cewa tsawon kowane sanannen mai karɓa ya yi daidai da na teburin. Ƙi abubuwan da ba su cika ba da ƙarin bytes a ƙarshen.
 
-**Nasarar decoding ba ta sa adireshi ya zama ingantacce ba.** wallet na hukuma na Zcash suna ƙin adireshoshin da suka saɓa wa waɗannan ƙa'idoji sosai. Kayan aikin yanar gizo ma dole ne su ƙi su domin hana gazawar biyan kuɗi:
+### Wane mai karɓa za a biya
 
-- **Rashin masu karɓa na Mai kariya ta sirri:** Adireshin **dole ne** ya ƙunshi aƙalla mai karɓa ɗaya na Sapling ko Orchard. UA mai masu karɓa na bayyane ga jama'a kawai ba ingantacce ba ne bisa ZIP-316.
-- **Maimaita typecodes:** Kowane nau'in mai karɓa zai iya bayyana sau ɗaya kawai.
-- **Typecodes marasa tsari:** Dole ne masu karɓa su bayyana a tsari mai ƙaruwa sosai bisa typecode.
-- **Masu karɓa na bayyane ga jama'a masu cin karo da juna:** UA na iya ɗauke da P2PKH ko P2SH, amma **ba duka biyun ba**.
-- **Shigarwa ko padding marasa inganci:** Prefixes na network da ba su dace ba, bayanan da aka yanke, ko tsawon da bai yi daidai ba dole ne su jawo ƙin nan take.
-- **Typecodes da ba a gane ba:** Masu amfani dole ne su yi watsi da abubuwan da ba a gane ba, sai dai abubuwan da ke cikin zangon metadata da dole ne a fahimta (`0xE0`–`0xFC`), waɗanda dole ne su ƙi idan ba a gane su ba. A rajistar yanzu, an ware `0xE0` da `0xE1` ga nau'ikan ƙarewar wa'adi, yayin da ba a ware `0xE2`–`0xFC` ba. Ban da haka, ku ƙi duk wani adireshi da bai cika ƙa'idojin inganci na wajibi da ke sama ba, ciki har da sharadin samun mai karɓa na Sapling ko Orchard.
+Dole mai aikawa ya yi amfani da nau'in mai karɓa mafi fifiko da yake tallafawa: Orchard, sai Sapling, sannan bayyane ga jama'a. ZIP 316 ba ya barin masu amfani su canza wannan jeri, sai dai a gwaje-gwajen da suka amince su shiga.
 
----
+Sabunta dokokin Zcash guda biyu suna shafar abin da zai biyo baya:
 
-### Kyawawan dabaru ga masu habbaka manhaja
+- **NU6.3 (28 ga Yuli, 2026).** Dole a aika biyan kuɗi zuwa ga mai karɓar Orchard na waje zuwa pool na Ironwood ([ZIP 326](https://zips.z.cash/zip-0326)). Tsarin adireshin bai canza ba.
+- **NU8 (17 ga Disamba, 2026).** Ba za a iya shigar da sabon ƙima cikin pool na Sapling ba, saboda haka wallet na iya samar da fitowar Sapling ne kawai daga Kimar kudi ta sirri ta Sapling. Haka kuma, wallet ya kamata su daina saka masu karɓar Sapling cikin sabbin UA ([ZIP 219](https://zips.z.cash/zip-0219)).
 
-- **Ku kwatanta masu karɓa da aka tantance, ba jerin rubutun asali ba.** Ku fara decode adireshoshi kafin ku duba daidaito.
-- **Ku yi amfani da ɗakunan karatu da ake kula da su ga duk abin da ke sarrafa kuɗi.** Ku compile crates na hukuma na Rust (kamar `zcash_address`) zuwa WebAssembly maimakon tura decoders na JavaScript na musamman.
-- **Ku yi taka-tsantsan da parsers da kuka rubuta da hannu.** Idan kun rubuta ɗaya domin koyo, ku ɗauke shi a matsayin aikin nazari kuma ku gwada shi da official vectors da ke ƙasa kafin ku amince masa da komai.
+### Ƙa'idojin ƙin karɓar adireshoshin `u1`
 
----
+Ku ƙi dukkan adireshin idan ɗaya daga cikin waɗannan gaskiya ne:
 
-### Ƙa'idojin hukuma da aiwatarwar tunani
+- **Babu mai karɓa mai kariya ta sirri.** Adireshin Revision 0 yana buƙatar aƙalla mai karɓa ɗaya na Sapling ko Orchard. Abun da ba a gane ba ba ya ƙidayuwa.
+- **Typecode mai maimaituwa.** Kowane typecode zai iya bayyana sau ɗaya kawai.
+- **Jeri mara kyau.** Dole abubuwan su kasance cikin jerin typecode masu ƙaruwa.
+- **Masu karɓa biyu bayyane ga jama'a.** Adireshi na iya ƙunsar P2PKH ko P2SH amma ba duka biyun ba.
+- **Abun ciki mara inganci.** Dole kowane mai karɓa da aka gane ya bi ƙa'idojin encoding nasa.
+- **Tsari mara kyau.** Wannan ya haɗa da padding mara daidai, tsawon da bai dace ba, abubuwan da ba su cika ba, da bytes da suka rage a ƙarshe.
+- **Typecode da dole a fahimta.** Ba a yarda da abubuwan daga `0xE0` zuwa `0xFC` a cikin adireshin Revision 0 ba, ko da manhajarku ta san ma'anarsu.
 
-- **[ZIP-316: Adireshoshin Haɗaka da Viewing Keys](https://zips.z.cash/zip-0316)**
-- **[zcash_address crate (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/zcash_address)**
-- **[f4jumble crate (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/f4jumble)**
-- **Official test vectors:**
-  - [F4Jumble test vectors](https://github.com/zcash/librustzcash/blob/main/components/f4jumble/src/test_vectors.rs)
-  - [Unified Address test vectors](https://github.com/zcash/librustzcash/blob/main/components/zcash_address/src/kind/unified/address/test_vectors.rs)
+Ku yi watsi da sauran abubuwan da ba ku gane ba. Wannan ƙa'ida tana ba tsofaffin wallet damar karanta adireshoshin da ke ɗauke da sabbin nau'ikan masu karɓa.
 
----
+### Abubuwan metadata
 
-## Tambayoyin da ake yawan yi
+An tanadi typecode daga `0xC0` zuwa `0xFC` don metadata, wato bayanan da ba mai karɓa ba ne. Dole mai aikawa kada ya zaɓi abun metadata a matsayin wurin aika kuɗi.
 
-<FaqItem q="Shin ina bukatar sabon adireshi bayan Ironwood?">
+| Typecode | Ma'ana | Abin da za a yi a cikin adireshi |
+|---|---|---|
+| `0xC0` | Tsayin ranar haihuwa, don viewing key kawai | Yi watsi da shi |
+| `0xC1`, `0xC2` | Bayanan samar da maɓalli, don cikakkun viewing key kawai | Yi watsi da su |
+| `0xC3` zuwa `0xDF` | Ba a sanya su ba | Yi watsi da su |
+| `0xE0` | Tsayin ƙarewar adireshi | Revision 2 kawai: aiwatar da shi, ko ƙi adireshin |
+| `0xE1` | Lokacin ƙarewar adireshi | Revision 2 kawai: aiwatar da shi, ko ƙi adireshin |
+| `0xE2` | Taswirar fihirisa ta post-quantum, don viewing key kawai | Ba a yarda da shi a cikin adireshi |
+| `0xE3` zuwa `0xFC` | Ba a sanya su ba | Ƙi adireshin |
 
-A'a. ZODL ya bayyana cewa adireshoshin da ake da su ba sa canzawa.
+### Abin da Revision 2 ke sauyawa
 
-</FaqItem>
+Revision 2 na ZIP 316 daftarin aiki ne, saboda haka cikakkun bayanai na iya canzawa. An janye Revision 1.
 
-<FaqItem q="Shin UA zai iya ƙunsar mai karɓa na bayyane ga jama'a kawai?">
+| | Revision 0 | Revision 2 `zu` | Revision 2 `tu` |
+|---|---|---|---|
+| Prefix na Mainnet | `u1` | `zu1` | `tu1` |
+| Masu karɓa bayyane ga jama'a | Na zaɓi | Ba a yarda da su ba | An yarda da su |
+| Ana buƙatar mai karɓa mai kariya ta sirri | I | A aikace, i | A'a |
+| Metadata na ƙarewa | Ba a yarda da shi ba | An yarda da shi | An yarda da shi |
 
-Ba bisa bita ta 0 ba. Dole ne ya ƙunshi aƙalla mai karɓa ɗaya na Sapling ko Orchard, kuma UA mai masu karɓa na bayyane ga jama'a kawai ba ingantacce ba ne.
+Sabbin prefixes suna ba mutum damar ganin daga haruffan farko ko adireshi zai iya karɓar kuɗin da ake gani ga jama'a.
 
-</FaqItem>
+NU8 ya kuma gabatar da fitowar kuɗi bayyane ga jama'a da aka kare ta sa hannun post-quantum (PQ). [ZIP 273](https://zips.z.cash/zip-0273), wanda shi ma daftarin aiki ne, ya ba su typecode na mai karɓa na wucin gadi `0x04` mai bytes 33 na abun ciki. Masu ƙirƙirar adireshi za su iya saka shi ne kawai a cikin adireshin `tu`, shi kaɗai ko tare da mai karɓar Orchard. Ga adireshoshin ƙofa (sa hannu da yawa) na ZIP 48, dole mai karɓar PQ ya zama shi kaɗai.
 
-<FaqItem q="Shin adireshina na u1 zai daina aiki idan aka amince da bita ta 2?">
+### Shawarwari ga masu haɓaka manhaja
 
-ZIP bai faɗi hakan ba. Bita ta 2 daftari ce, don haka babu abin da ya canza tukuna. Ku bi ZIP da bayanan sakin wallet ɗinku.
+- **Ku yi amfani da ɗakunan karatu da ake kulawa da su wajen mu'amala da kuɗi na gaske.** Ga manhajar yanar gizo, ku yi la'akari da tattara crate na Rust `zcash_address` zuwa WebAssembly maimakon rubuta manhajar buɗe lambar da JavaScript.
+- **Kwatanta masu karɓa da aka buɗe lambar.** Zaren UA biyu daban-daban na iya ƙunsar mai karɓa ɗaya, don haka kwatanta zaren rubutun kawai na iya kasa gano daidaito.
+- **Ku nuna isasshen ɓangaren adireshin.** Idan kuka taƙaita UA a allo, ZIP 316 yana buƙatar a nuna aƙalla haruffa 20 na farko.
+- **Ku gwada da vectors na hukuma.** Ku ɗauki parser ɗin da kuka rubuta da kanku a matsayin aikin karatu har sai ya ci waɗannan gwaje-gwajen.
 
-</FaqItem>
-
-<FaqItem q="Zan iya decode UA da decoder na Bech32m na yau da kullum?">
-
-A'a. Ana rikita bayanan da F4Jumble kafin encoding, don haka kuna bukatar cikakken tsarin ZIP 316. Ku yi amfani da ɗakin karatu da ake kula da shi ga duk abin da ke sarrafa kuɗi.
-
-</FaqItem>
-
----
-
-## Ƙamus
+### Ƙamus
 
 | Kalma | Ma'ana |
-| :----------------------- | :-------------------------------------------------------------------- |
-| **Adireshin Haɗaka (UA)** | Jerin rubutun adireshi guda ɗaya da ke haɗa pools na masu karɓa da dama. |
-| **Mai karɓa** | Takamaiman nau'in wurin da ake aika biyan kuɗi (bayyane ga jama'a, Sapling, ko Orchard). |
-| **Bech32m** | Tsarin encode rubutu da ake amfani da shi ga jerin rubutun UA. |
-| **HRP** | Sashen da mutum zai iya karantawa ko prefix na network (`u` ko `utest`). |
-| **F4Jumble** | Algorithm na ɓoye bayani da za a iya juyawa wanda ke tabbatar da ingancin adireshi. |
-| **Typecode** | Lamba a kowace shigarwa da ke bayyana nau'in mai karɓa a cikin bayanan. |
-| **Sauyawa ba tare da an gano ba** | Sauya bytes na adireshi ba tare da izini kuma ba tare da an gano ba. |
+|---|---|
+| Unified address (UA) | Zaren adireshi guda ɗaya mai ɗauke da mai karɓa guda ko fiye |
+| Receiver | Bayanan da ake buƙata don biyan wani ta amfani da takamaiman protocol |
+| Item | Shigarwa guda ɗaya a cikin UA: mai karɓa ko wani ɓangare na metadata |
+| Typecode | Lambar da ke gano nau'in abu |
+| Consumer | Manhajar da ke karanta adireshi, kamar wallet mai aika kuɗi |
+| Producer | Manhajar da ke ƙirƙirar adireshi |
+| HRP | Ɓangaren da mutum zai iya karantawa, prefix ɗin da ke nuna nau'in adireshi da network |
+| Bech32m | Tsarin encoding na rubutu da ake amfani da shi ga zaren UA |
+| F4Jumble | Matakin gaurayawa mai juyawa da ke kare UA daga ɓatawa |
+| Malleability | Iya sauya adireshi zuwa wani ingantaccen adireshi daban ba tare da maɓallan mai shi ba |
 
-Duba kuma: [Viewing Keys](/zcash-tech/viewing-keys) · [Ironwood](/zcash-tech/ironwood) · [Abin da mai binciken tubalin bayanai zai iya gani a kan Zcash](/zcash-tech/what-a-block-explorer-can-see)
+## Kwatanci / Misali
+
+Ku yi tunanin UA a matsayin ambulaf da aka rufe, mai ɗauke da katuna masu lakabi da dama. Kowace kati wata hanya ce ta daban ta biyan mutum ɗaya.
+
+Don amfani da shi, ku buɗe ambulaf ɗin (Bech32m), ku mayar da abubuwan da aka gauraya cikin tsari (F4Jumble), ku bincika hatimin (padding), sannan ku karanta katunan (masu karɓa). Idan hatimin ya lalace ko kati ya bayyana sau biyu, ku ƙi dukkan ambulaf ɗin.
+
+## Kurakuran da Aka Saba Yi
+
+- **Tsayawa bayan Bech32m.** Ingantaccen checksum ba ya nuna komai game da masu karɓa da ke ciki.
+- **Daukar jerin typecode a matsayin jerin biyan kuɗi.** Ana adana abubuwa daga typecode mafi ƙanƙanta zuwa mafi girma. Fifikon biyan kuɗi jerin daban ne da ke farawa da Orchard.
+- **Neman mai karɓar Ironwood.** Mai karɓar Orchard (`0x03`) ya shafi pool biyun, domin mai karɓa na protocol ne.
+- **Aiwatar da ƙa'idojin Revision 2 ga adireshin `u1`.** Metadata na ƙarewa yana da inganci ne kawai tare da prefixes na `zu` da `tu`.
+
+## Albarkatu
+
+- [ZIP 316: Adireshoshin bai ɗaya da Maɓallan Duba na Bai ɗaya](https://zips.z.cash/zip-0316)
+- Crate na [`zcash_address`](https://github.com/zcash/librustzcash/tree/main/components/zcash_address) da [vectors ɗin gwajin unified address](https://github.com/zcash/librustzcash/blob/main/components/zcash_address/src/kind/unified/address/test_vectors.rs) nasa
+- Crate na [`f4jumble`](https://github.com/zcash/librustzcash/tree/main/components/f4jumble) da [vectors ɗin gwaji](https://github.com/zcash/librustzcash/blob/main/components/f4jumble/src/test_vectors.rs) nasa
+- [ZIP 326: Sakamakon NU6.3 ga Wallet](https://zips.z.cash/zip-0326) (Daftarin aiki)
+- [ZIP 219: Kashe Ƙara Sabon Ƙima zuwa Pool ɗin Ƙimar Chain na Sapling](https://zips.z.cash/zip-0219) (Matsayin daftarin aiki; yana aiki a Mainnet tun NU8)
+- [ZIP 273: Protocol na Bayyane ga Jama'a na Post-Quantum](https://zips.z.cash/zip-0273) (Matsayin daftarin aiki; yana aiki a Mainnet tun NU8)
+
+## Shafuka Masu Alaƙa
+
+- [Adireshoshin bai ɗaya](/using-zcash/unified-addresses): jagorar mai amfani, ba tare da cikakkun bayanan encoding ba.
+- [Zcash Adireshoshi](/zero-to-zero-knowledge/zcash-addresses): gabatarwar farko ga nau'ikan adireshi.
+- [Kallon Adireshoshin Zcash](/guides/visualizing-zcash-addresses): misalan UA masu ɗauke da masu karɓa daban-daban.
+- [Maɓallan Duba](/zcash-tech/viewing-keys): maɓallan da ke amfani da encoding na ZIP 316.
+- [Orchard](/zcash-tech/orchard): protocol ɗin da ke bayan mai karɓar `0x03`.
+- [Ironwood](/zcash-tech/ironwood): pool ɗin da yanzu yake karɓar waɗannan kuɗaɗen.
+- [NU8](/zcash-tech/nu8): sabuntawar da ta hana Sapling shigar da sabon ƙima.

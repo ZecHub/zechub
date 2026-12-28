@@ -1,169 +1,166 @@
-# Alamat Terpadu
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Unified_Addresses.md)
 
-> Satu alamat yang menyediakan beberapa cara untuk membayar Anda. Dompet Anda dan dompet pengirim memilih cara terbaik secara otomatis.
+# Validasi Unified Address (ZIP 316)
 
-## TL;DR
+## Ringkasan
 
-- Alamat Terpadu (UA) menggabungkan beberapa receiver, seperti receiver terlindungi dan transparan, menjadi satu string.
-- Dompet pengirim memilih receiver paling privat yang didukungnya. Urutannya adalah Orchard, lalu Sapling, kemudian transparan.
-- UA harus memuat setidaknya satu receiver terlindungi (ZIP 316, revisi 0).
-- UA mainnet diawali dengan `u1`. Revisi draf ZIP akan mengubahnya, jadi periksa ZIP jika Anda mengandalkan prefiks.
+- Unified address (UA) adalah satu string yang memuat satu atau beberapa receiver: transparan, Sapling, atau Orchard.
+- Proses dekode terdiri dari empat langkah: Bech32m, F4Jumble terbalik, pemeriksaan padding, dan penguraian receiver.
+- String yang berhasil didekode tetap bisa tidak valid. ZIP 316 mencantumkan aturan yang wajib diterapkan oleh setiap konsumen.
+- Alamat yang diawali dengan `u1` mengikuti Revision 0 dari ZIP 316, yang berstatus Aktif. Revision 2 menambahkan prefiks `zu` dan `tu`, dan masih berstatus Draf per Desember 2026.
+- Tidak ada jenis receiver Ironwood. Sejak NU6.3, dompet mengirim pembayaran untuk receiver Orchard ke pool Ironwood.
 
-## Mengapa UA dibuat
+## Penjelasan Inti
 
-Sebelum UA, orang harus memilih antara alamat transparan, Sapling, dan Orchard, dan pengirim perlu mengetahui pool yang digunakan penerima. UA menghilangkan pilihan itu: Anda cukup membagikan satu alamat, dan jenis receiver baru dapat ditambahkan nanti tanpa perlu memberikan format alamat baru.
+Ini adalah panduan pembelajaran. Panduan ini tidak menyertakan decoder atau pustaka pembayaran. Untuk segala hal yang menangani dana sungguhan, ikuti [ZIP 316](https://zips.z.cash/zip-0316) dan gunakan implementasi terpelihara yang ditautkan di bawah.
 
-## Status ZIP 316
+### Mengapa mendekode Bech32m saja tidak cukup
 
-| Revisi | Status | Prefiks alamat mainnet |
-|---|---|---|
-| Revisi 0 | Aktif | `u1` (HRP `u`) |
-| Revisi 1 | Ditarik | Tidak digunakan |
-| Revisi 2 | Draf | `zu` untuk alamat yang hanya memiliki receiver terlindungi, `tu` untuk alamat dengan receiver transparan |
+UA ditulis dalam Bech32m, tetapi byte di dalamnya diacak. Sebelum pengodean, ZIP 316 menerapkan transformasi bolak-balik bernama **F4Jumble** pada seluruh payload. Setiap perubahan pada payload memengaruhi seluruh isinya.
 
-Revisi 2 belum diadopsi. Dalam draf tersebut, alamat `zu` tidak boleh memuat receiver transparan, sehingga orang dapat mengetahui dari tampilannya apakah suatu alamat berpotensi membocorkan informasi di on-chain. Draf tersebut juga mengubah prefiks viewing key menjadi `uvf` dan `uvi`. Hingga revisi ini diadopsi, semua penjelasan di bawah ini mengacu pada revisi 0.
+Cara ini melindungi dari dua serangan. Pada serangan pertama, penyerang membuat alamat yang karakter awal dan akhirnya sama dengan alamat Anda. Pada serangan kedua, penyerang mengubah alamat Anda sehingga tetap bisa didekode, tetapi kehilangan receiver terlindunginya. F4Jumble membuat kedua serangan ini jauh lebih sulit dilakukan.
 
-## Bagaimana dengan Ironwood?
-
-ZIP 316 tidak menetapkan receiver Ironwood yang terpisah. Menurut panduan [ZODL tentang Ironwood](https://support.zodl.com/article/56-what-is-the-ironwood-shielded-pool), dana terlindungi Anda yang sudah ada tetap berada di Orchard sampai Anda memindahkannya, tanpa perubahan pada alamat Anda. Lihat [Ironwood](/zcash-tech/ironwood).
-
-## Untuk developer: struktur UA
-*Ini adalah panduan pembelajaran, bukan decoder siap pakai atau library pembayaran yang dapat langsung disalin-tempel. Panduan ini menjelaskan struktur Alamat Terpadu agar Anda memahami cara kerja library yang dipelihara. Untuk apa pun yang menangani dana sungguhan, ikuti spesifikasi [ZIP-316](https://zips.z.cash/zip-0316) dan implementasi resmi yang ditautkan di bawah.*
-
-### Gambaran umum
-
-Alamat Terpadu (UA) adalah satu string alamat yang memuat satu atau beberapa receiver: **Transparan**, **Sapling**, atau **Orchard**. Dompet pembayar memilih receiver terbaik yang didukungnya.
-
-Bayangkan UA sebagai amplop tersegel yang berisi beberapa kartu berlabel. Setiap kartu mewakili cara berbeda untuk mengirim pembayaran kepada Anda. Untuk memeriksa alamat, aplikasi harus:
-
-1. **Membuka amplop:** Dekode string teks.
-2. **Mengembalikan urutan isinya:** Membatalkan pengacakan yang melindungi payload (**F4Jumble**).
-3. **Membaca setiap kartu:** Mengekstrak receiver satu per satu.
-4. **Menerapkan aturan protokol:** Mengabaikan atau menolak entri berdasarkan rentang typecode-nya.
-
----
-
-### Mengapa "cukup dekode Bech32m" tidak memadai
-
-UA menggunakan encoding teks Bech32m, tetapi mendekode Bech32m saja tidak akan mengungkap receiver yang dapat digunakan.
-
-ZIP-316 sengaja mengacak payload menggunakan **F4Jumble** sebelum melakukan encoding. ZIP menyebutkan dua tujuan F4Jumble: ketahanan terhadap pencarian second-preimage dan nonmalleability. Dalam praktiknya, hal ini membuat perubahan pada sebagian alamat tanpa membuat prefiks dan sufiksnya tampak tidak valid menjadi tidak praktis.
-
-> **Aturan utama:** Perlindungan malleability hanya berfungsi jika aplikasi Anda menjalankan seluruh proses decoding dan validasi. Decoding parsial menghilangkan perlindungan, tetapi tetap menyisakan semua risikonya.
-
----
-
-### Proses decoding, langkah demi langkah
+Perlindungan ini hanya berfungsi jika perangkat lunak Anda menjalankan setiap langkah dan pemeriksaan dekode.
 
 ### Langkah 1: Dekode Bech32m dan periksa jaringan
-- **Bagian yang dapat dibaca manusia (HRP):** `u` menunjukkan mainnet; `utest` menunjukkan testnet. *(UA mainnet diawali dengan `u1`, dengan `1` sebagai pemisah Bech32. Ini adalah revisi 0 dari ZIP; revisi draf 2 menggunakan prefiks yang berbeda.)*
-- **Batas panjang:** Bech32m standar menerapkan batas 90 karakter. UA biasanya melebihi batas ini, jadi pemeriksaan panjang standar harus dinonaktifkan di decoder.
-- Ubah kembali kata Bech32m 5-bit menjadi byte standar 8-bit.
+
+- Baca bagian yang dapat dibaca manusia (HRP), yaitu teks sebelum `1` terakhir. Untuk Revision 0, HRP-nya adalah `u` di Mainnet dan `utest` di Testnet. Alamat Mainnet diawali dengan `u1`.
+- Verifikasi checksum Bech32m. Tolak string yang checksum-nya hanya valid sebagai Bech32.
+- Tolak string yang mencampur huruf besar dan huruf kecil.
+- Nonaktifkan batas 90 karakter dari standar Bech32 asli karena UA biasanya lebih panjang.
+- Ubah nilai 5-bit menjadi byte 8-bit. Sisa bit harus bernilai nol, dengan jumlah maksimal empat.
 
 ### Langkah 2: Balikkan F4Jumble
-F4Jumble adalah jaringan Feistel 4 putaran yang dibangun di atas BLAKE2b:
-- **Panjang bagian kiri:** `min(64, floor(length / 2))` byte. Batas 64 byte sesuai dengan ukuran output maksimum BLAKE2b. Bagian kanan memuat sisa payload.
-- **Fungsi hash:** Bergantian menggunakan G dan H dengan label personalisasi tetap (`UA_F4Jumble_G` dan `UA_F4Jumble_H`).
-- **Urutan putaran:** Encoding maju menjalankan G(0) → H(0) → G(1) → H(1). Pembalikan (pengacakan balik) menjalankan H(1) → G(1) → H(0) → G(0).
-- **Pemeriksaan rentang:** Tolak input yang berada di luar batas ukuran payload ZIP-316.
 
-### Langkah 3: Hapus padding dan verifikasi HRP
-Sebelum pengacakan, encoder menambahkan 16 byte yang memuat HRP, dengan padding nol.
-- Hapus 16 byte terakhir setelah pengacakan dibalik.
-- Pastikan HRP yang disematkan cocok dengan jaringan yang diharapkan (`u` atau `utest`). Ini mencegah alamat testnet diterima secara tidak sengaja di mainnet.
+F4Jumble adalah konstruksi Feistel 4 putaran yang dibangun menggunakan fungsi hash BLAKE2b.
 
-### Langkah 4: Ekstrak receiver
-Payload yang tersisa terdiri atas entri `(typecode, length, content)`, dengan typecode dan panjang yang disimpan sebagai integer compact-size (satu byte untuk nilai kecil). Typecode receiver yang dikenal:
+- **Panjang input:** ZIP 316 menerima 38 hingga 4.194.368 byte. Revision 0 awalnya menetapkan panjang minimum 48 byte; kedua panjang minimum diperbolehkan untuk alamat Revision 0.
+- **Pemisahan:** bagian kiri berukuran `min(64, floor(length / 2))` byte; bagian kanan adalah sisanya.
+- **Fungsi hash:** G dan H menggunakan prefiks personalisasi `UA_F4Jumble_G` dan `UA_F4Jumble_H`, diikuti nomor putaran dan, untuk G, penghitung blok.
+- **Urutan:** pengodean menjalankan G(0), H(0), G(1), H(1). Dekode menjalankan H(1), G(1), H(0), G(0).
 
-| Typecode | Jenis receiver       | Panjang konten |
-| :------- | :------------------ | :------------- |
-| `0x00`   | Transparan (P2PKH) | 20 byte       |
-| `0x01`   | Transparan (P2SH)  | 20 byte       |
-| `0x02`   | Sapling             | 43 byte       |
-| `0x03`   | Orchard             | 43 byte       |
+### Langkah 3: Periksa dan hapus padding
 
-Selain itu, ZIP-316 mencadangkan dua rentang tambahan untuk kompatibilitas ke depan:
+Sebelum mengacak, encoder menambahkan 16 byte di akhir: HRP dalam ASCII huruf kecil, yang dilengkapi dengan byte nol.
 
-- **`0xC0`–`0xDF` (metadata yang tidak wajib dipahami):** konsumen harus mengabaikan item metadata dalam rentang ini jika tidak mengenalinya.
-- **`0xE0` dan `0xE1` (metadata kedaluwarsa yang ditetapkan dan wajib dipahami):** registry ZIP-316 saat ini menetapkan nilai-nilai ini untuk tinggi dan waktu kedaluwarsa alamat. Konsumen harus memahami item ini atau menolak alamat.
-- **`0xE2`–`0xFC` (metadata wajib dipahami yang belum ditetapkan):** konsumen harus menolak alamat jika menemukan item dalam rentang ini yang tidak dikenali.
+- Bandingkan 16 byte terakhir dengan padding yang diharapkan untuk HRP dari langkah 1.
+- Jika berbeda, tolak alamat; jika cocok, hapus padding tersebut.
 
-Untuk jenis receiver yang dikenal, pastikan panjang yang dienkode sesuai dengan panjang konten yang ditentukan untuk jenis tersebut. Untuk item metadata, gunakan panjang compact-size yang dienkode untuk menentukan panjang kontennya. Tolak entri yang terpotong atau byte tambahan apa pun di bagian akhir.
+### Langkah 4: Urai item
 
-**Urutan receiver yang disarankan.** Setelah alamat berhasil diurai, dompet atau alat pembayaran sebaiknya memilih receiver terbaik dengan urutan berikut: Orchard, lalu Sapling, kemudian transparan.
+Byte yang tersisa adalah daftar item `(typecode, length, content)`. Typecode dan panjangnya adalah bilangan bulat compactSize yang menggunakan satu byte untuk nilai kecil. Keduanya harus tidak lebih dari `0x2000000`. Tolak nilai yang lebih besar.
 
----
+| Typecode | Receiver | Panjang konten |
+|---|---|---|
+| `0x00` | Transparan (P2PKH) | 20 byte |
+| `0x01` | Transparan (P2SH) | 20 byte |
+| `0x02` | Sapling | 43 byte |
+| `0x03` | Orchard | 43 byte |
 
-### Aturan penolakan ZIP-316 wajib
+Pastikan panjang setiap receiver yang dikenal sesuai dengan tabel. Tolak item yang terpotong dan byte tambahan di bagian akhir.
 
-**Keberhasilan decoding tidak berarti alamat tersebut valid.** Dompet Zcash resmi menolak alamat yang melanggar aturan berikut. Alat web juga harus menolaknya untuk mencegah kegagalan pembayaran:
+### Receiver mana yang harus digunakan untuk pembayaran
 
-- **Tidak memiliki receiver terlindungi:** Alamat **harus** memuat setidaknya satu receiver Sapling atau Orchard. UA yang hanya memiliki receiver transparan tidak valid menurut ZIP-316.
-- **Typecode duplikat:** Setiap jenis receiver hanya boleh muncul satu kali.
-- **Typecode tidak terurut:** Receiver harus muncul dalam urutan typecode yang naik secara ketat.
-- **Receiver transparan yang bertentangan:** UA boleh memuat P2PKH atau P2SH, tetapi **tidak boleh keduanya**.
-- **Entri atau padding yang tidak valid:** Prefiks jaringan yang tidak cocok, payload terpotong, atau panjang yang tidak sesuai harus langsung menyebabkan penolakan.
-- **Typecode yang tidak dikenali:** Konsumen harus mengabaikan item yang tidak dikenali, kecuali item dalam rentang metadata yang wajib dipahami (`0xE0`–`0xFC`), yang harus ditolak jika tidak dikenali. Dalam registry saat ini, `0xE0` dan `0xE1` ditetapkan sebagai jenis kedaluwarsa, sedangkan `0xE2`–`0xFC` belum ditetapkan. Terlepas dari itu, tolak alamat apa pun yang tidak memenuhi aturan validitas wajib di atas, termasuk persyaratan untuk memiliki receiver Sapling atau Orchard.
+Pengirim wajib menggunakan jenis receiver dengan preferensi tertinggi yang didukungnya: Orchard, lalu Sapling, lalu transparan. ZIP 316 tidak mengizinkan pengguna mengubah urutan ini, kecuali dalam eksperimen yang mereka ikuti secara sukarela.
 
----
+Dua peningkatan jaringan memengaruhi langkah selanjutnya:
 
-### Praktik terbaik untuk developer
+- **NU6.3 (28 Juli 2026).** Pembayaran ke receiver Orchard eksternal wajib dikirim ke pool Ironwood ([ZIP 326](https://zips.z.cash/zip-0326)). Format alamat tidak berubah.
+- **NU8 (17 Desember 2026).** Tidak ada nilai baru yang dapat masuk ke pool Sapling, jadi dompet hanya dapat mendanai output Sapling dari note Sapling. Dompet juga sebaiknya berhenti menempatkan receiver Sapling di UA baru ([ZIP 219](https://zips.z.cash/zip-0219)).
 
-- **Bandingkan receiver yang telah diurai, bukan string mentah.** Dekode alamat terlebih dahulu sebelum memeriksa kesamaan.
-- **Gunakan library yang dipelihara untuk apa pun yang menangani dana.** Kompilasi crate Rust resmi (seperti `zcash_address`) menjadi WebAssembly alih-alih menerapkan decoder JavaScript buatan sendiri.
-- **Berhati-hatilah dengan parser yang ditulis sendiri.** Jika Anda menulisnya untuk belajar, perlakukan sebagai proyek pembelajaran dan uji dengan vektor resmi di bawah ini sebelum menggunakannya untuk menangani apa pun.
+### Aturan penolakan untuk alamat `u1`
 
----
+Tolak seluruh alamat jika salah satu hal berikut benar:
 
-### Spesifikasi resmi dan implementasi referensi
+- **Tidak ada receiver terlindungi.** Alamat Revision 0 memerlukan setidaknya satu receiver Sapling atau Orchard. Item yang tidak dikenali tidak dihitung.
+- **Typecode duplikat.** Setiap typecode hanya boleh muncul satu kali.
+- **Urutan salah.** Item harus diurutkan berdasarkan typecode dari yang terkecil ke terbesar.
+- **Dua receiver transparan.** Alamat dapat memuat P2PKH atau P2SH, tetapi tidak keduanya.
+- **Konten tidak valid.** Setiap receiver yang dikenali harus valid menurut aturan pengodeannya sendiri.
+- **Struktur tidak valid.** Ini mencakup padding yang salah, panjang yang salah, item terpotong, dan byte di bagian akhir.
+- **Typecode yang wajib dipahami.** Item dengan typecode dari `0xE0` hingga `0xFC` tidak diizinkan dalam alamat Revision 0, meskipun perangkat lunak Anda mengetahui maknanya.
 
-- **[ZIP-316: Alamat Terpadu dan Viewing Key](https://zips.z.cash/zip-0316)**
-- **[crate zcash_address (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/zcash_address)**
-- **[crate f4jumble (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/f4jumble)**
-- **Vektor uji resmi:**
-  - [Vektor uji F4Jumble](https://github.com/zcash/librustzcash/blob/main/components/f4jumble/src/test_vectors.rs)
-  - [Vektor uji Alamat Terpadu](https://github.com/zcash/librustzcash/blob/main/components/zcash_address/src/kind/unified/address/test_vectors.rs)
+Abaikan item lain yang tidak Anda kenali. Aturan ini memungkinkan dompet versi lama membaca alamat yang memuat jenis receiver yang lebih baru.
 
----
+### Item metadata
 
-## Pertanyaan umum
+Typecode dari `0xC0` hingga `0xFC` dicadangkan untuk metadata, yaitu informasi yang bukan receiver. Pengirim tidak boleh memilih item metadata sebagai tujuan pembayaran.
 
-<FaqItem q="Do I need a new address after Ironwood?">
+| Typecode | Arti | Tindakan pada alamat |
+|---|---|---|
+| `0xC0` | Tinggi blok awal, hanya untuk viewing key | Abaikan |
+| `0xC1`, `0xC2` | Data derivasi kunci, hanya untuk viewing key penuh | Abaikan |
+| `0xC3` hingga `0xDF` | Belum ditetapkan | Abaikan |
+| `0xE0` | Tinggi blok kedaluwarsa alamat | Hanya Revision 2: terapkan atau tolak alamat |
+| `0xE1` | Waktu kedaluwarsa alamat | Hanya Revision 2: terapkan atau tolak alamat |
+| `0xE2` | Pemetaan indeks pascakuantum, hanya untuk viewing key | Tidak diizinkan dalam alamat |
+| `0xE3` hingga `0xFC` | Belum ditetapkan | Tolak alamat |
 
-Tidak. ZODL menyatakan bahwa alamat yang sudah ada tidak berubah.
+### Perubahan pada Revision 2
 
-</FaqItem>
+Revision 2 dari ZIP 316 berstatus Draf, jadi detailnya dapat berubah. Revision 1 telah ditarik.
 
-<FaqItem q="Can a UA contain only a transparent receiver?">
+| | Revision 0 | Revision 2 `zu` | Revision 2 `tu` |
+|---|---|---|---|
+| Prefiks Mainnet | `u1` | `zu1` | `tu1` |
+| Receiver transparan | Opsional | Tidak diizinkan | Diizinkan |
+| Receiver terlindungi wajib ada | Ya | Dalam praktiknya, ya | Tidak |
+| Metadata kedaluwarsa | Tidak diizinkan | Diizinkan | Diizinkan |
 
-Tidak untuk revisi 0. UA harus memuat setidaknya satu receiver Sapling atau Orchard, dan UA yang hanya memiliki receiver transparan tidak valid.
+Prefiks baru memungkinkan seseorang mengetahui dari huruf-huruf pertama apakah suatu alamat dapat menerima dana transparan.
 
-</FaqItem>
+NU8 juga memperkenalkan output transparan yang dilindungi oleh tanda tangan pascakuantum (PQ). [ZIP 273](https://zips.z.cash/zip-0273), yang juga berstatus Draf, menetapkan typecode receiver sementara `0x04` dengan konten sepanjang 33 byte. Produsen hanya boleh menempatkannya dalam alamat `tu`, baik sendirian maupun bersama receiver Orchard. Untuk alamat ambang batas (multisig) ZIP 48, receiver PQ harus menjadi satu-satunya receiver.
 
-<FaqItem q="Will my u1 address stop working if revision 2 is adopted?">
+### Saran untuk developer
 
-ZIP tidak menyebutkannya. Revisi 2 masih berupa draf, jadi belum ada yang berubah. Ikuti ZIP dan catatan rilis dompet Anda.
+- **Gunakan pustaka terpelihara untuk dana sungguhan.** Untuk aplikasi web, pertimbangkan untuk mengompilasi crate Rust `zcash_address` ke WebAssembly alih-alih menulis decoder dalam JavaScript.
+- **Bandingkan receiver hasil dekode.** Dua string UA yang berbeda dapat memiliki receiver yang sama, jadi membandingkan string saja dapat membuat kecocokan terlewat.
+- **Tampilkan bagian alamat yang cukup panjang.** Jika Anda mempersingkat UA di layar, ZIP 316 mewajibkan setidaknya 20 karakter pertama ditampilkan.
+- **Uji dengan vektor resmi.** Perlakukan parser yang Anda tulis sendiri sebagai proyek pembelajaran sampai parser tersebut lulus pengujian vektor resmi.
 
-</FaqItem>
+### Glosarium
 
-<FaqItem q="Can I decode a UA with a plain Bech32m decoder?">
+| Istilah | Arti |
+|---|---|
+| Unified address (UA) | Satu string alamat yang memuat satu atau beberapa receiver |
+| Receiver | Data yang diperlukan untuk membayar seseorang dengan protokol tertentu |
+| Item | Satu entri dalam UA: receiver atau bagian metadata |
+| Typecode | Angka yang mengidentifikasi jenis item |
+| Consumer | Perangkat lunak yang membaca alamat, seperti dompet pengirim |
+| Producer | Perangkat lunak yang membuat alamat |
+| HRP | Bagian yang dapat dibaca manusia, prefiks yang menunjukkan jenis alamat dan jaringan |
+| Bech32m | Pengodean teks yang digunakan untuk string UA |
+| F4Jumble | Langkah pengacakan bolak-balik yang melindungi UA dari perubahan |
+| Malleability | Kemampuan untuk mengubah alamat menjadi alamat valid lain tanpa kunci pemiliknya |
 
-Tidak. Payload diacak dengan F4Jumble sebelum encoding, jadi Anda memerlukan seluruh proses ZIP 316. Gunakan library yang dipelihara untuk apa pun yang menangani dana.
+## Visual / Analogi
 
-</FaqItem>
+Bayangkan UA sebagai amplop tersegel yang berisi beberapa kartu berlabel. Setiap kartu adalah cara berbeda untuk membayar orang yang sama.
 
----
+Untuk menggunakannya, buka amplop (Bech32m), susun kembali isinya yang diacak (F4Jumble), periksa segelnya (padding), lalu baca kartunya (receiver). Jika segelnya rusak atau ada kartu yang muncul dua kali, tolak seluruh amplop.
 
-## Glosarium
+## Kesalahan Umum
 
-| Istilah | Makna |
-| :----------------------- | :-------------------------------------------------------------------- |
-| **Alamat Terpadu (UA)** | Satu string alamat yang menggabungkan beberapa pool receiver. |
-| **Receiver** | Jenis tujuan pembayaran tertentu (transparan, Sapling, atau Orchard). |
-| **Bech32m** | Skema encoding teks yang digunakan untuk string UA. |
-| **HRP** | Bagian yang dapat dibaca manusia atau prefiks jaringan (`u` atau `utest`). |
-| **F4Jumble** | Algoritme obfuscation reversibel yang memastikan integritas alamat. |
-| **Typecode** | Angka dalam setiap entri yang menentukan jenis receiver dalam payload. |
-| **Malleability** | Modifikasi byte alamat tanpa izin yang tidak terdeteksi. |
+- **Berhenti setelah Bech32m.** Checksum yang valid tidak menjelaskan apa pun tentang receiver di dalamnya.
+- **Menganggap urutan typecode sebagai urutan pembayaran.** Item disimpan dari typecode terkecil ke terbesar. Preferensi pembayaran adalah daftar terpisah yang dimulai dengan Orchard.
+- **Mencari receiver Ironwood.** Receiver Orchard (`0x03`) mencakup kedua pool karena receiver merupakan bagian dari protokol.
+- **Menerapkan aturan Revision 2 pada alamat `u1`.** Metadata kedaluwarsa hanya valid dengan prefiks `zu` dan `tu`.
 
-Lihat juga: [Viewing Key](/zcash-tech/viewing-keys) · [Ironwood](/zcash-tech/ironwood) · [Hal yang dapat dilihat penjelajah blok di Zcash](/zcash-tech/what-a-block-explorer-can-see)
+## Sumber
+
+- [ZIP 316: Unified Addresses dan Unified Viewing Keys](https://zips.z.cash/zip-0316)
+- Crate [`zcash_address`](https://github.com/zcash/librustzcash/tree/main/components/zcash_address) dan [vektor pengujian unified address](https://github.com/zcash/librustzcash/blob/main/components/zcash_address/src/kind/unified/address/test_vectors.rs)
+- Crate [`f4jumble`](https://github.com/zcash/librustzcash/tree/main/components/f4jumble) dan [vektor pengujiannya](https://github.com/zcash/librustzcash/blob/main/components/f4jumble/src/test_vectors.rs)
+- [ZIP 326: Konsekuensi NU6.3 bagi Dompet](https://zips.z.cash/zip-0326) (Draf)
+- [ZIP 219: Menonaktifkan Penambahan Nilai Baru ke Pool Nilai Chain Sapling](https://zips.z.cash/zip-0219) (Berstatus Draf, aktif di Mainnet sejak NU8)
+- [ZIP 273: Protokol Transparan Pascakuantum](https://zips.z.cash/zip-0273) (Berstatus Draf, aktif di Mainnet sejak NU8)
+
+## Halaman Terkait
+
+- [Unified Addresses](/using-zcash/unified-addresses): panduan pengguna tanpa detail pengodean.
+- [Zcash Alamat](/zero-to-zero-knowledge/zcash-addresses): pengenalan jenis alamat untuk pemula.
+- [Visualisasi Zcash Alamat](/guides/visualizing-zcash-addresses): contoh UA dengan receiver yang berbeda.
+- [Viewing Keys](/zcash-tech/viewing-keys): kunci yang menggunakan pengodean ZIP 316.
+- [Orchard](/zcash-tech/orchard): protokol di balik receiver `0x03`.
+- [Ironwood](/zcash-tech/ironwood): pool yang kini menerima pembayaran tersebut.
+- [NU8](/zcash-tech/nu8): peningkatan yang menutup Sapling untuk nilai baru.

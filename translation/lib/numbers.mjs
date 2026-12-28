@@ -274,9 +274,17 @@ function foldMyriads(l) {
 // Keep an adjacent unary minus, including typographic minus characters and
 // currency forms such as -$25 / $-25. A hyphen after a word or digit belongs
 // to an identifier, date or range; a spaced Markdown bullet is not a sign.
+// CJK exception: Japanese never inserts a space before a numeral, so a minus
+// glued to a kana/CJK character (エラー-13) IS a unary sign — a hyphen glued
+// after an ASCII word stays excluded (identifier/range readings).
 function negativeAt(line, index) {
   const before = line.slice(0, index);
   if (/[\d%]\s+-$/.test(before)) return false; // "25 -50" is a range
+  if (/[-−﹣－]\p{Sc}?$/u.test(before)) {
+    const stem = before.replace(/[-−﹣－]\p{Sc}?$/u, "");
+    const ch = [...stem].filter(c => !/\s/.test(c)).pop();
+    if (ch && /[\u1100-\u11ff\u3040-\u30ff\u3130-\u318f\u31f0-\u31ff\u3400-\u4dbf\u4e00-\u9fff\ua960-\ua97f\uac00-\ud7af\ud7b0-\ud7ff\uf900-\ufaff]/.test(ch)) return true;
+  }
   return /(?:^|[^\p{L}\p{N}_%])[-−﹣－]\p{Sc}?$/u.test(before);
 }
 

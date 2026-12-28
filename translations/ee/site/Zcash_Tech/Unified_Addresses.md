@@ -1,170 +1,166 @@
-# Gaɖoƒe ƒe dzesi si ƒo nuwo ƒu
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Unified_Addresses.md)
 
-> Gaɖoƒe ƒe dzesi ɖeka si me fexexe ƒe mɔ geɖe le, ale be wòate ŋu axɔ ga le wò gbɔ. Wò gakotoku kple ɖoɖla ƒe gakotoku tia mɔ nyuie wu la le woawo ŋutɔ.
+# Gaɖoƒe ƒe dzesi Ɖeka (ZIP 316) Meɖeɖe
 
-## TL;DR
+## Le Nu Veviwo Me
 
-- Gaɖoƒe ƒe dzesi ɖeka si ƒo nuwo ƒu (Unified Address, UA) ƒo fexexe xɔƒe geɖe, abe ɣaɣla kple nuwo ƒe ʋuʋuɖi ene, ƒu ɖe ŋɔŋlɔɖi ɖeka me.
-- ɖoɖla ƒe gakotoku tia fexexe xɔƒe si le ɣaɣla wu si wò ŋutɔ le eƒe dɔwɔnu me. Ɖoɖo la nye Orchard, eye emegbe Sapling, eye nuwo ƒe ʋuʋuɖi le megbe.
-- UA la ele be eƒe fexexe xɔƒe aɖeke nye ɣaɣla (ZIP 316, ŋutinya 0).
-- Mainnet UAwo dze egɔme kple `u1`. Ŋutinya ɖeɖe si le ŋgɔ na ZIP ate ŋu atrɔ esia, eya ta kpɔ ZIP ne wò lɔ̃ ɖe ŋgɔŋgɔwo dzi.
+- Gaɖoƒe ƒe dzesi ɖeka (UA) nye nɔnɔme ɖeka si me xɔɖoɖowo ɖeka alo bubuwo le: nuwo ƒe ʋuʋuɖi, Sapling, alo Orchard.
+- Eɖeɖe le afɔ 4 me: Bech32m, F4Jumble ƒe trɔtrɔ, kplɔ̃ɖoɖo ƒe dzɔdzɔme kpɔkpɔ, eye le megbe la eɖe xɔɖoɖowo.
+- Nɔnɔme si wòte ŋu ɖe le eŋu la ate ŋu agble. ZIP 316 ɖo se si ame siwo katã zã nɔnɔme siawo la ele be woɖo dzi.
+- Gaɖoƒewo siwo dzea egɔme kple `u1` la zɔ ɖe Revision 0 si le ZIP 316 me, eye wòle dɔ me. Revision 2 tsɔ `zu` kple `tu` ŋɔŋlɔdzesiwo kpe ɖe eŋu, eye wòle ŋutinyaŋlɔɖe me le December 2026.
+- Xɔɖoɖo ƒe nɔnɔme Ironwood mele asii o. Tso NU6.3 va se ɖe fifia, gakotokuwo dea fexexe na Orchard xɔɖoɖo la ɖe Ironwood gaƒuƒoƒo me.
 
-## Nu ka ta wòva
+## Nuŋlɔɖi Si Me Kɔnyawo Le
 
-UAs hafi, amewo siwo dze be yewoatia nuwo ƒe ʋuʋuɖi, Sapling kple Orchard ƒe gaɖoƒe ƒe dzesiwo dome, eye ɖoɖlawo hiã be yewoanya gaƒuƒoƒo ka me dzidzɔxɔlawo zɔ. UA ɖea tiatia sia ɖa: wòɖea gaɖoƒe ƒe dzesi ɖeka ko, eye wòate ŋu atsɔ fexexe xɔƒe yeyewo kpe ɖe eŋu le megbe, ne wòele be nàtsɔ gaɖoƒe ƒe dzesi ƒomevi yeye aɖe na ame o.
+Esia nye nusɔsrɔ̃ ƒe kplɔɖeŋu. Meɖɔ decoder alo fexexe ƒe asɔe me o. Ne nu si wòwɔna la le ga si le dɔ me ŋu, zɔ ɖe [ZIP 316](https://zips.z.cash/zip-0316) nu, eye zã dɔwɔnu siwo le dɔ me, siwo ƒe kadodo le anyi la.
 
-## ZIP 316 ƒe nɔnɔme
+### Nu ka ta Bech32m meɖeɖe koe medze o
 
-| Ŋutinya | Nɔnɔme | Mainnet gaɖoƒe ƒe dzesi ƒe ŋgɔŋgɔ |
+Woŋlɔ UA ɖe Bech32m me, gake byte siwo le eme la ƒoƒo ɖe wo ɖoɖo gbegbe. Hafi woaɖe nɔnɔme sia le eme, ZIP 316 zã nɔnɔme ƒe trɔtrɔ si wogbɔna, si woyɔna be **F4Jumble**, tsɔe ɖe payload la katã ŋu. Trɔtrɔ sia trɔa payload la katã.
+
+Esia ɖe mɔ na futɔ ƒe wɔɖeɖe eve. Le wɔɖeɖe gbãtɔ me la, futɔ dzea gaɖoƒe ƒe dzesi si dze wò tɔa ŋu le ŋɔŋlɔdzesi gbãtɔ kple enu mamlɛa me. Le evelia me la, futɔ trɔa wò gaɖoƒe ƒe dzesi be wòate ŋu aɖe le eme, gake wòɣaɣla xɔɖoɖo la bu. F4Jumble wòwɔa be wɔɖeɖe eve siawo ƒe asi sesẽ akpa.
+
+Ɖeɖefia siawɔa dɔ le wò software la ŋu si wòwɔa meɖeɖe ƒe afɔ kple kpɔkpɔwo katã.
+
+### Afɔ 1: Ɖe Bech32m me eye kpɔ mɔ̃ la
+
+- Xlẽ HRP (ŋɔŋlɔdzesi si ame ate ŋu ase), si nye ŋɔŋlɔ si le `1` mamlɛa hafi. Na Revision 0, eyae nye `u` le Mainnet, eye `utest` le Testnet. Mainnet gaɖoƒewo dzea egɔme kple `u1`.
+- Kpɔ Bech32m checksum la. Ɖe nɔnɔme si checksum la nyo ɖe Bech32 ko me la ɖa.
+- Ɖe nɔnɔme si ŋɔŋlɔdzesi siwo nye ŋɔŋlɔ kɔkɔe kple ŋɔŋlɔ suewo ƒo ɖe wo ɖoɖo me la ɖa.
+- Ɖe ŋɔŋlɔdzesi 90 ƒe se si le Bech32 ƒe se gbãtɔ me la ɖa, elabena UAwo ƒe didime lolo zi geɖe.
+- Trɔ 5-bit ƒe xexlẽmewo ɖe 8-bit bytewo me. Bits siwo susɔ la ele be woanye zero, eye womegale 4 wu o.
+
+### Afɔ 2: Trɔ F4Jumble ƒe dɔwɔwɔ
+
+F4Jumble nye Feistel ƒe ɖoɖo si ŋu dɔwɔwɔ ƒe akpa 4 le, eye wòŋlɔ ɖe BLAKE2b hash ƒe dɔwɔwɔ ŋu.
+
+- **Nusiwo de eme ƒe didime:** ZIP 316 la ɖoa byte 38 va se ɖe 4,194,368. Revision 0 ƒe ɖoɖo gbãtɔ la ɖo teƒe ƒe didime ɖe byte 48; teƒe eve siawo dometɔ ɖeka koe ado dɔ na Revision 0 gaɖoƒe ƒe dzesi.
+- **Maɖeɖe:** Akpa si le ŋgɔ la nye byte `min(64, floor(length / 2))`; akpa si susɔ la nye nusiwo katã si le megbe.
+- **Hash dɔwɔnuwo:** G kple H zã ŋgɔdoƒe ƒe dzesiwo `UA_F4Jumble_G` kple `UA_F4Jumble_H`, eye woɖo round ƒe xexlẽme kplii, eye G hã kpe block ƒe akontabubu.
+- **Woƒe ɖoɖo:** Nɔnɔmeŋlɔɖe zã G(0), H(0), G(1), H(1). Meɖeɖe zã H(1), G(1), H(0), G(0).
+
+### Afɔ 3: Kpɔ kplɔ̃ɖoɖo la eye ɖe eŋu
+
+Hafi woaƒo nɔnɔme la, nɔnɔmeŋlɔɖela la tsɔ byte 16 kpe eƒe nu mamlɛa: HRP la le ŋɔŋlɔ sue ASCII me, eye wòna zero bytewo nɔ anyi.
+
+- Sɔ byte 16 mamlɛawo kple kplɔ̃ɖoɖo si wòbu na HRP la, tso afɔ 1 me.
+- Ne womelɔ ɖe wo ŋu o la, ɖe gaɖoƒe ƒe dzesi la ɖa; ne wòlɔ ɖe wo ŋu la, ɖe wo ɖa.
+
+### Afɔ 4: Ɖe nusiwo me
+
+Byte siwo susɔ la nye `(typecode, length, content)` nuƒoƒowo ƒe kpa. Typecode kple didime ƒe xexlẽme nye compactSize ƒe xexlẽme si zãa byte ɖeka na xexlẽme suewo. Wo eve siawo katã ele be woanye `0x2000000` si kɔ wu o. Ɖe nusiwo wu la ɖa.
+
+| Typecode | Xɔɖoɖo | Emenu ƒe didime |
 |---|---|---|
-| Ŋutinya 0 | Le dɔ me | `u1` (HRP `u`) |
-| Ŋutinya 1 | Wɔ ɖe megbe | Mele zã me o |
-| Ŋutinya 2 | Le ŋgɔ | `zu` na ɣaɣla ko, `tu` na gaɖoƒe ƒe dzesi siwo me nuwo ƒe ʋuʋuɖi le |
+| `0x00` | Nuwo ƒe ʋuʋuɖi (P2PKH) | byte 20 |
+| `0x01` | Nuwo ƒe ʋuʋuɖi (P2SH) | byte 20 |
+| `0x02` | Sapling | byte 43 |
+| `0x03` | Orchard | byte 43 |
 
-Ŋutinya 2 mete ŋu zɔ anyi o. Ŋgɔɖoɖo la me, `zu` gaɖoƒe ƒe dzesi me mate ŋu anya nuwo ƒe ʋuʋuɖi xɔƒe o, esia na amewo ate ŋu anya le eƒe nɔnɔme nu ne gaɖoƒe ƒe dzesi la ate ŋu aɖe nyatakaka ɖe ɖoɖonu dzi. Etrɔa nukpɔsafui ƒe ŋgɔŋgɔwo hã va zu `uvf` kple `uvi`. Esime womeɖe edzi o la, nu siwo katã le ete la gblɔ ŋutinya 0 ko ŋuti.
+Kpɔ be xɔɖoɖo siwo wònya la ƒe didime sɔ kple table la. Ɖe nu siwo me wu le eme kple byte siwo le nu mamlɛa ɖa.
 
-## Nu ka ta Ironwood?
+### Xɔɖoɖo si wòatu fexexe ɖe eŋu
 
-ZIP 316 meɖo fexexe xɔƒe Ironwood si le eŋu vovo o. Le [ZODL ƒe kpeɖeŋu si ku ɖe Ironwood](https://support.zodl.com/article/56-what-is-the-ironwood-shielded-pool) ŋu nu, wò ga siwo le ɣaɣla me la anɔ Orchard esime nètsɔ woaɖo teƒe, eye wò gaɖoƒe ƒe dzesiwo mɔ̃a o. Kpɔ [Ironwood](/zcash-tech/ironwood).
+Fexexela la ele be wòazã xɔɖoɖo ƒe nɔnɔme si wòdia ɖe asi wu, si wòate ŋu azã: Orchard, eye emegbe Sapling, eye nuwo ƒe ʋuʋuɖi le nu mamlɛa. ZIP 316 meɖe mɔ na zãla be wòatrɔ ɖoɖo sia o, negbe le nyadzɔdzɔ siwo me wòda asi ɖe ŋu ko.
 
-## Mɔ̃ ƒe ɖoɖoŋlɔlawo: ale si wòwɔ UA
+Mɔ̃ ƒe sewo trɔtrɔ eve le nu si dzɔa le megbe ŋu:
 
-*Esia nye nuŋlɔɖi si kpe ɖe nu sɔsrɔ̃ ŋu, menye decoder si wɔ ɖoɖo na wo kple fexexe ƒe library si wòate ŋu atsɔ akɔpi ne esi o. Eɖe ale si wòwɔ Unified Address gɔme, ale be nàse nu si mɔ̃ siwo dzɔna le wo me wɔna le eme. Ne wòele nu si wɔa dɔ kple ga nyateƒe ŋu la, ɖekukuɖe ɖe [ZIP-316 ƒe ɖoɖoŋlɔ](https://zips.z.cash/zip-0316) kple dɔwɔwɔ siwo le eme la dzi.*
+- **NU6.3 (July 28, 2026).** Fexexe si yina ɖe etɔ si me Orchard xɔɖoɖo le la ele be wòayi ɖe Ironwood gaƒuƒoƒo me ([ZIP 326](https://zips.z.cash/zip-0326)). Gaɖoƒe ƒe nɔnɔme medzɔ o.
+- **NU8 (December 17, 2026).** Vɔ̃ʋɔ̃ yeye mate ŋu age ɖe Sapling gaƒuƒoƒo me o, eya ta gakotokuwo ate ŋu axɔ ga na Sapling ɖoɖo si me wòɖoa vɔ̃ʋɔ̃ la tso Sapling didienuwo ko me. Gakotokuwo hã ele be woadzudzɔ Sapling xɔɖoɖowo tsɔtsɔ kpe ɖe UA yeye me ([ZIP 219](https://zips.z.cash/zip-0219)).
 
-### Nuŋɔŋlɔ si gbɔna
+### Gaɖoɖo siwo wòle be nàɖe `u1` gaɖoƒe ƒe dzesiwo ɖa
 
-Unified Address (UA) nye gaɖoƒe ƒe dzesi ŋɔŋlɔɖi ɖeka si ƒo fexexe xɔƒe ɖeka alo geɖe ƒu: **Nuwo ƒe ʋuʋuɖi**, **Sapling** alo **Orchard**. Gakotoku si wɔ fexexe la tia eƒe xɔƒe nyuie wu si wò ŋutɔ le eƒe dɔwɔnu me.
+Ɖe gaɖoƒe ƒe dzesi la katã ɖa ne nusiwo dometɔ ɖeka le eme:
 
-Bu UA la ŋu abe letaƒe si womeɖe ʋu o, si me kpevi siwo ŋkɔwo ŋlɔ ɖe wo ŋu geɖe le. Kpevi ɖesiaɖe fia mɔ vovovo si amewo ate ŋu azɔ wò gbɔ. Ne mɔ̃ɖeɖe ɖe gaɖoƒe ƒe dzesi ŋu la, dɔwɔnu aɖe ele be:
+- **Xɔɖoɖo si me ɣaɣla le o.** Revision 0 gaɖoƒe ƒe dzesi la hiã Sapling alo Orchard xɔɖoɖo geɖe. Nu si womeɖo ŋusẽ le eŋu o la mele akɔnta me o.
+- **Typecode siwo sɔ ɖe wo ŋu.** Typecode ɖesiaɖe ate ŋu ade eme zi ɖeka ko.
+- **Ɖoɖo si menyo o.** Nuwo ele be woadze typecode ƒe xexlẽme ƒe ɖoɖo nu.
+- **Nuwo ƒe ʋuʋuɖi eve.** Gaɖoƒe ƒe dzesi ate ŋu axɔ P2PKH alo P2SH, gake menye wo evea zi ɖeka o.
+- **Emenu si menyo o.** Xɔɖoɖo si wònya la ɖesiaɖe ele be wòanye dɔwɔwɔ kple eƒe nɔnɔme ƒe sewo nu.
+- **Eɖoɖo menyo o.** Esia hã kɔ kplɔ̃ɖoɖo si menyo o, didime si menyo o, nu siwo me wu le eme kple byte siwo le nu mamlɛa ŋu.
+- **Typecode si ele be woase.** Nu siwo tso `0xE0` va se ɖe `0xFC` me mele mɔ me o le Revision 0 gaɖoƒe ƒe dzesi me, ne wò software la nya wo gɔme hã.
 
-1. **Ʋu letaƒe la:** Ɖe ŋɔŋlɔɖi la gɔme.
-2. **Ɖo nuwo ɖe woƒe teƒe:** Ɖe F4Jumble ƒe vɔ̃ɖi ƒe ɖoɖo la ɖe megbe.
-3. **Xlẽ kpevi ɖesiaɖe:** Ɖe fexexe xɔƒe ɖesiaɖe ɖe go.
-4. **Wɔ ɖoɖonu ƒe sewo:** Ɖe ŋgɔŋgɔ siwo alo ɖe mɔ̃ɖeɖe ɖa alo gbe ɖe wo ŋu le woƒe typecode ƒe dzesiwo nu.
+Ɖe nu bubu siwo wònya o la ɖa. Se sia na gakotoku xoxo la ate ŋu axlẽ gaɖoƒe ƒe dzesi si me xɔɖoɖo yeye le.
 
----
+### Nusiwo kpe ɖe nuŋlɔɖiwo ŋu
 
-### Nu ka ta "decode Bech32m ko" mesɔ o
+Typecode siwo tso `0xC0` va se ɖe `0xFC` me woɖo ɖe nuŋlɔɖiwo ŋu, si nye nya si menye xɔɖoɖo o. Fexexela la mele be wòatia nuŋlɔɖi ɖe fexexe ƒe teƒe o.
 
-UA zãa Bech32m ƒe ŋɔŋlɔɖi ƒe ɖoɖo, gake Bech32m gɔmeɖeɖe ɖeka ko mefia fexexe xɔƒe si ate ŋu azã o.
+| Typecode | Gɔmeɖeɖe | Nu si wòwɔ le gaɖoƒe ƒe dzesi me |
+|---|---|---|
+| `0xC0` | Birthday height, nukpɔsafuiwo ko tɔ | Ɖe ɖa |
+| `0xC1`, `0xC2` | Klasifikawo ƒe ɖoɖoŋu nyawo, Full Viewing Keywo ko tɔ | Ɖe ɖa |
+| `0xC3` va se ɖe `0xDF` | Womeɖo ɖe asi o | Ɖe ɖa |
+| `0xE0` | Gaɖoƒe ƒe dzesi ƒe expiring ƒe height | Revision 2 ko: zã eŋu, alo ɖe gaɖoƒe ƒe dzesi la ɖa |
+| `0xE1` | Gaɖoƒe ƒe dzesi ƒe expiring ƒe ɣeyiɣi | Revision 2 ko: zã eŋu, alo ɖe gaɖoƒe ƒe dzesi la ɖa |
+| `0xE2` | Post-quantum ƒe akɔntaɖoɖo ƒe nɔnɔme, nukpɔsafuiwo ko tɔ | Womeɖe mɔe na le gaɖoƒewo me o |
+| `0xE3` va se ɖe `0xFC` | Womeɖo ɖe asi o | Ɖe gaɖoƒe ƒe dzesi la ɖa |
 
-ZIP-316 ɖea ŋɔŋlɔɖi la ƒe nuŋɔŋlɔ ŋu kpɔɖeŋu le F4Jumble nu, eye wòwɔe ŋgɔ na ŋɔŋlɔɖi ƒe ɖoɖo. ZIP ɖo F4Jumble ƒe taɖodzinu eve: second-preimage resistance kple nonmalleability siwo le teƒe eve. Le dɔ me la, esia na wòva sesẽ be woatrɔ gaɖoƒe ƒe dzesi ƒe akpa aɖe, eye wòakpɔe be ŋgɔŋgɔ kple megbe ƒe akpa la nɔ teƒe dzɔdzɔe.
+### Nusiwo Revision 2 trɔna
 
-> **Se vevitɔ:** Malleability ƒe kpɔɖeŋu la zɔa dɔ ko ne wò dɔwɔnu wɔa gɔmeɖeɖe kple mɔ̃ɖeɖe ƒe ɖoɖo blibo. Gɔmeɖeɖe ƒe akpa aɖe ko ɖea dedienɔnɔ ɖa, eye wòŋlɔa vɔ̃ɖi la katã ɖe edzi.
+Revision 2 si le ZIP 316 me nye Draft, eya ta nyawo ate ŋu atrɔ. Wotso Revision 1 ɖa.
 
----
+| | Revision 0 | Revision 2 `zu` | Revision 2 `tu` |
+|---|---|---|---|
+| Mainnet ƒe ŋgɔdoƒe | `u1` | `zu1` | `tu1` |
+| Nuwo ƒe ʋuʋuɖi xɔɖoɖowo | Wote ŋu wɔe | Womeɖe mɔe na o | Wote ŋu wɔe |
+| Xɔɖoɖo si ɣaɣla la wòhiã | Ee | Le dɔwɔwɔ me la, ee | Ao |
+| Expiry nuŋlɔɖi | Womeɖe mɔe na o | Wote ŋu wɔe | Wote ŋu wɔe |
 
-### Gɔmeɖeɖe ƒe mɔ, step kple step
+Ŋgɔdoƒe yeyeawo na ame ate ŋu anya tso ŋɔŋlɔdzesi gbãtɔwo me nenye be gaɖoƒe ƒe dzesi la ate ŋu axɔ ga si le nuwo ƒe ʋuʋuɖi me.
 
-### Step 1: Ɖe Bech32m gɔme, eye kpɔ network la
-- **Ameŋɔŋlɔ ŋutɔ si xlẽna (HRP):** `u` fia mainnet; `utest` fia testnet. *(Mainnet UAs dzea egɔme kple `u1`, afi si `1` nye Bech32 ƒe separator. Esia nye ZIP ƒe ŋutinya 0; ŋutinya 2 ƒe ŋgɔɖoɖo la zãa ŋgɔŋgɔ vovovowo.)*
-- **Ŋɔŋlɔɖi ƒe didime:** Bech32m si le mɔ̃nu me ɖoa 90-character ƒe se. UAwo zɔa 90-character ƒe se la ta, eya ta ele be woaɖe ŋɔŋlɔɖi ƒe didime ƒe se la ɖa le decoder la me.
-- Trɔ Bech32m ƒe 5-bit nyawo va zu standard 8-bit bytes.
+NU8 hã tsɔ nuwo ƒe ʋuʋuɖi ƒe outputs si post-quantum (PQ) asidede agbalẽ te ɖe eme. [ZIP 273](https://zips.z.cash/zip-0273), si hã nye Draft, tsɔ provisional receiver typecode `0x04` na wo, eye wòna woƒe emenu byte 33. Wɔnela ate ŋu ade wo ko ɖe `tu` gaɖoƒe ƒe dzesi me, le wo ɖeka ko alo wo kple Orchard xɔɖoɖo me. Na ZIP 48 threshold (multisignature) gaɖoƒe ƒe dzesiwo, ele be PQ xɔɖoɖo la nanye xɔɖoɖo ɖeka si le eme.
 
-### Step 2: Trɔ F4Jumble ƒe mɔ
-F4Jumble nye 4-round Feistel network si wòwɔ ɖe BLAKE2b dzi:
-- **Akpa ƒe didime:** `min(64, floor(length / 2))` bytes. 64 bytes ƒe didime didi la sɔ kple BLAKE2b ƒe output si le didi wu. Akpa mamlɛa xɔ payload la ƒe akpa si susɔ.
-- **Hash ƒe dɔwɔnuwo:** Wòtsɔ G kple H ɖea wo ɖe wo ŋu, eye wòzãa personalization ƒe ŋkɔ siwo ŋlɔ ɖoɖo ɖe wo ŋu (`UA_F4Jumble_G` kple `UA_F4Jumble_H`).
-- **Round ƒe ɖoɖo:** Ŋgɔɖoɖo si wòwɔna le encode me zɔa G(0) → H(0) → G(1) → H(1). Ne wòtrɔe (ɖea vɔ̃ɖi ƒe ɖoɖo ɖa) la, zɔa H(1) → G(1) → H(0) → G(0).
-- **Gɔmeɖoɖo ƒe se:** Gbe input siwo le ZIP-316 payload ƒe didime ƒe sewo gbɔ o.
+### Aɖaŋu na mɔ̃ ƒe ɖoɖoŋlɔlawo
 
-### Step 3: Ɖe padding ɖa, eye kpɔ HRP la
-Hafi wòɖe nuwo ƒe ɖoɖo la la, encoder la kpe 16 bytes siwo me HRP la le, eye wòtsɔ zero ɖo wo ŋu.
-- Ne wòɖe vɔ̃ɖi ƒe ɖoɖo la ɖa vɔ la, ɖe byte 16 mamlɛawo ɖa.
-- Kpɔe be HRP si wòɖo ɖe eme la sɔ kple network si wòle didi na (`u` alo `utest`). Esia ɖea mɔ na womexɔ testnet gaɖoƒe ƒe dzesiwo le mainnet dzi dzaɖa o.
+- **Zã asɔe siwo le dɔ me na ga si le dɔ me.** Na web app, bu be yeazã Rust crate `zcash_address` atrɔe ɖe WebAssembly me, wu be yeŋlɔ decoder le JavaScript me.
+- **Sɔ xɔɖoɖo siwo wòɖe le eme la.** UA ƒe nɔnɔme ŋɔŋlɔ siwo mesɔ o ate ŋu axɔ xɔɖoɖo ɖeka, eya ta nɔnɔme ŋɔŋlɔwo ɖeka koe sɔsɔ ate ŋu ade match la le eme.
+- **Ɖe gaɖoƒe ƒe dzesi la kɔ ɖe asi.** Ne èkpɔ UA ƒe nɔnɔme si wòwɔ sue ɖe screen dzi la, ZIP 316 ɖo be woaɖe ŋɔŋlɔdzesi 20 gbãtɔwo hã fia.
+- **Kpɔe kple official vectors la.** Zã parser si wòŋlɔ hã abe nusɔsrɔ̃ ƒe dɔwɔwɔ ene va se ɖe esime wòate ŋu agblẽ wo nu.
 
-### Step 4: Ɖe fexexe xɔƒewo ɖe go
-Payload si susɔ la ƒo `(typecode, length, content)` ƒu, afi si woŋlɔ typecode kple didime abe compact-size integers ene (byte ɖeka na nu suewo). Fexexe xɔƒe typecode siwo woŋlɔ:
+### Nyagɔmeɖeɖe
 
-| Typecode | Fexexe xɔƒe ƒomevi       | Nuŋɔŋlɔ ƒe didime |
-| :------- | :------------------ | :------------- |
-| `0x00`   | Nuwo ƒe ʋuʋuɖi (P2PKH) | 20 bytes       |
-| `0x01`   | Nuwo ƒe ʋuʋuɖi (P2SH)  | 20 bytes       |
-| `0x02`   | Sapling             | 43 bytes       |
-| `0x03`   | Orchard             | 43 bytes       |
+| Nya | Gɔmeɖeɖe |
+|---|---|
+| Unified address (UA) | Gaɖoƒe ƒe dzesi ƒe nɔnɔme ɖeka si me xɔɖoɖowo ɖeka alo bubuwo le |
+| Receiver | Nyatakaka si hiã be woatu fexexe ɖe ame aɖe ɖe protocol ƒe nɔnɔme ɖeka nu |
+| Item | Nu si le UA me ɖeka: xɔɖoɖo alo nuŋlɔɖi ƒe akpa |
+| Typecode | Xexlẽme si ɖo nuƒoƒo ƒe nɔnɔme ɖe dzesi |
+| Consumer | Software si xlẽa gaɖoƒe ƒe dzesi, abe gakotoku si doa fexexe ene |
+| Producer | Software si wɔa gaɖoƒe ƒe dzesi |
+| HRP | Ŋɔŋlɔdzesi si ame ate ŋu ase, si nye ŋgɔdoƒe si ŋɔŋlɔa gaɖoƒe ƒe dzesi ƒe nɔnɔme kple mɔ̃ |
+| Bech32m | Ŋɔŋlɔ ƒe nɔnɔme si zãna na UA ƒe nɔnɔme ŋɔŋlɔwo |
+| F4Jumble | Nɔnɔme ƒe gbagbãɖoɖo si wòɖea UA ɖe asi le trɔtrɔ ŋu |
+| Malleability | Mɔ si me woate ŋu atrɔ gaɖoƒe ƒe dzesi wòanye bubu si nyo, negbe eƒe aƒetɔ ƒe kpewo ko o |
 
-Esiwo keke esiawo megbe la, ZIP-316 ɖea teƒe eve siwo susɔ la ɖo na forward compatibility:
+## Nɔnɔme / Eŋuɖoɖo
 
-- **`0xC0`–`0xDF` (metadata si mewòhiã be woase gɔme o):** ele be nu siwo xɔa nu la naɖe metadata siwo womeɖo dɔwɔnu na o le teƒe sia ɖa.
-- **`0xE0` kple `0xE1` (MUST-understand expiry metadata si wode ŋkɔ):** ZIP-316 ƒe registry si le dɔ me la de esiawo na gaɖoƒe ƒe dzesi ƒe expiry height kple expiry time. Ele be nu siwo xɔa nu la ase nu siwo nɔ teƒe siawo dzi gɔme, alo wogbe gaɖoƒe ƒe dzesi la.
-- **`0xE2`–`0xFC` (MUST-understand metadata si womeɖo ŋkɔ na o):** ele be nu siwo xɔa nu la naɖe gaɖoƒe ƒe dzesi la ɖa ne yewoɖo nu aɖe si womeɖo ŋkɔ na o le teƒe sia.
+Bu UA abe envelope si me cardwo siwo ŋɔŋlɔdzesi le wo ŋu le ene. Card ɖesiaɖe nye mɔ bubu si wòate ŋu axɔ fexexe le eƒe aƒetɔ ɖeka si.
 
-Fexexe xɔƒe ƒomevi siwo wònya la, kpɔe be ŋɔŋlɔɖi ƒe didime sɔ kple nuŋɔŋlɔ ƒe didime si woɖo na ƒomevi sia. Metadata nyawo, zã encoded compact-size ƒe didime la atsɔ anya nuŋɔŋlɔ ƒe didime. Gbe nuŋɔŋlɔ siwo ƒe akpa aɖe le wo ŋu alo bytes siwo susɔ le megbe.
+Ne èdi be yeazãe la, ʋu envelope la (Bech32m), ɖo nusiwo ƒoƒo ɖe wo ɖoɖo me (F4Jumble), kpɔ se la (kplɔ̃ɖoɖo), eye xlẽ cardwo (xɔɖoɖowo). Ne se la gbã alo card aɖe dze zi eve la, ɖe envelope la katã ɖa.
 
-**Fexexe xɔƒe ƒe ɖoɖo si wòle be wòatia.** Ne gaɖoƒe ƒe dzesi la gɔmeɖeɖe dze edzi nyuie vɔ la, gakotoku alo fexexe dɔwɔnu ele be wòatia fexexe xɔƒe nyuie wu le ɖoɖo sia me: Orchard, eye emegbe Sapling, eye nuwo ƒe ʋuʋuɖi le megbe.
+## Nu Siwo Wɔna Gɔ̃ Hã
 
----
+- **Tɔ asi le Bech32m me.** Checksum si nyo la mefia nane tso xɔɖoɖowo siwo le eme ŋu o.
+- **Bu be typecode ƒe ɖoɖo nye fexexe ƒe ɖoɖo.** Wodea nuwo ɖe eme tso typecode si sue wu va se ɖe esi kɔ wu ŋu. Fexexe ƒe didi si wòwɔna nye ƒoƒo bubu si dzea egɔme kple Orchard.
+- **Di Ironwood xɔɖoɖo.** Orchard xɔɖoɖo (`0x03`) kɔ pool evea katã, elabena xɔɖoɖo nye protocol ƒe nu.
+- **Zã Revision 2 ƒe sewo na `u1` gaɖoƒe ƒe dzesi.** Expiry nuŋlɔɖi nyo ko ne `zu` kple `tu` ŋgɔdoƒewo le eme.
 
-### Se siwo wòle be woaɖo me na ZIP-316
+## Nusiwo Kpe ɖe Eŋu
 
-**Gɔmeɖeɖe si dzɔ nyuie mewɔa gaɖoƒe ƒe dzesi la be wòanye nyateƒe o.** Zcash ƒe gakotokuwo gbea gaɖoƒe ƒe dzesi siwo dze agɔ le se siwo gbɔna la ŋu nyuie. Web dɔwɔnuwo hã ele be woagbe wo ale be fexexe ƒe nɔnɔme vɔ̃ɖiwo nava o:
+- [ZIP 316: Gaɖoƒe ƒe dzesi ɖekawo kple Nukpɔsafui ɖekawo](https://zips.z.cash/zip-0316)
+- [`zcash_address` crate](https://github.com/zcash/librustzcash/tree/main/components/zcash_address) kple eƒe [unified address test vectors](https://github.com/zcash/librustzcash/blob/main/components/zcash_address/src/kind/unified/address/test_vectors.rs)
+- [`f4jumble` crate](https://github.com/zcash/librustzcash/tree/main/components/f4jumble) kple eƒe [test vectors](https://github.com/zcash/librustzcash/blob/main/components/f4jumble/src/test_vectors.rs)
+- [ZIP 326: NU6.3 Ƒe Nusiwo Doa Dzɔ Na Gakotokuwo](https://zips.z.cash/zip-0326) (Draft)
+- [ZIP 219: Vɔ̃ʋɔ̃ Yeye Tsɔtsɔ ɖe Sapling ɖoɖonu Ƒe Vɔ̃ʋɔ̃ Gaƒuƒoƒo Me Ɖeɖe Le Eŋu](https://zips.z.cash/zip-0219) (Draft nɔnɔme, le Mainnet dɔ me tso NU8)
+- [ZIP 273: Post-Quantum Nuwo Ƒe ʋuʋuɖi Ƒe Protocol](https://zips.z.cash/zip-0273) (Draft nɔnɔme, le Mainnet dɔ me tso NU8)
 
-- **Ɣaɣla fexexe xɔƒe mele o:** Gaɖoƒe ƒe dzesi la **ele be** Sapling alo Orchard ƒe fexexe xɔƒe aɖe anɔ eme. UA si me nuwo ƒe ʋuʋuɖi fexexe xɔƒe ko le la mesɔ kple ZIP-316 se o.
-- **Typecode siwo wòatsɔ sɔ:** Fexexe xɔƒe ƒomevi ɖesiaɖe ate ŋu adze edzi zi ɖeka ko.
-- **Typecode siwo womeɖo ɖe woƒe ɖoɖo o:** Ele be fexexe xɔƒewo nadze edzi le typecode ƒe ɖoɖo si me nuwo xɔa zi geɖe la me.
-- **Nuwo ƒe ʋuʋuɖi fexexe xɔƒe siwo wovɔ̃:** UA ate ŋu axɔ P2PKH alo P2SH, gake **megbe** wòaxɔ wo evea ɖeka.
-- **Ŋɔŋlɔɖi alo padding si wowɔ vɔ̃:** Ne network ƒe ŋgɔŋgɔwo mesɔ o, payload ƒe akpa aɖe le eme o, alo didimewo mesɔ o la, ele be woagbe gaɖoƒe ƒe dzesi la enumake.
-- **Typecode siwo womeŋlɔ ŋkɔ na o:** Ele be nu siwo xɔa nu la naɖe nu siwo womeŋlɔ ŋkɔ na o ɖa, negbe metadata siwo le MUST-understand ƒe teƒe (`0xE0`–`0xFC`) hafi, siwo ele be wogbe ne womeŋlɔ ŋkɔ na wo o. Registry si le dɔ me la, `0xE0` kple `0xE1` nye expiry ƒe ƒomevi siwo wode ŋkɔ, eye `0xE2`–`0xFC` la, womeɖo wo ŋkɔ o. Ke wòagbe gaɖoƒe ƒe dzesi ɖesiaɖe si meɖo se siwo wòle be woawɔ la nu o, si me fexexe xɔƒe Sapling alo Orchard hiã hã le.
+## Nyatakakawo Siwo Sɔ Kpee
 
----
-
-### Dɔwɔnu nyuitɔ na mɔ̃ ƒe ɖoɖoŋlɔlawo
-
-- **Kpɔ fexexe xɔƒe siwo wòɖe gɔme, menye ŋɔŋlɔɖi siwo wòkɔpi o.** Ɖe gaɖoƒe ƒe dzesiwo gɔme gbã hafi nàkpɔe be wo sɔ.
-- **Zã mɔ̃ siwo wòɖo dɔ na le nu siawo katã me, ne wowɔa dɔ kple ga.** Wɔ official Rust crates la, abe `zcash_address` ene, atsɔ aɖe wo ɖe WebAssembly me, eye megawɔ custom JavaScript decoders o.
-- **Wòakpɔ ŋudzedze le parsers si wòŋlɔ ŋutɔ ŋu.** Ne èŋlɔ ɖeka be yèasrɔ̃ nu la, bui abe nuŋɔŋlɔƒe si kpe ɖe nu sɔsrɔ̃ ŋu ene, eye kpɔe kple official vectors siwo le ete hafi nàka ɖe edzi be nàtsɔ awɔ nu aɖe.
-
----
-
-### Official ɖoɖoŋlɔwo kple kɔpi siwo woɖo na
-
-- **[ZIP-316: Unified Addresses kple Viewing Keys](https://zips.z.cash/zip-0316)**
-- **[zcash_address crate (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/zcash_address)**
-- **[f4jumble crate (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/f4jumble)**
-- **Official test vectors:**
-  - [F4Jumble test vectors](https://github.com/zcash/librustzcash/blob/main/components/f4jumble/src/test_vectors.rs)
-  - [Unified Address test vectors](https://github.com/zcash/librustzcash/blob/main/components/zcash_address/src/kind/unified/address/test_vectors.rs)
-
----
-
-## Biabia siwo wobia zi geɖe
-
-<FaqItem q="Le be maɖe gaɖoƒe ƒe dzesi yeye ɖe Ironwood megbe?">
-
-Ao. ZODL gblɔ be gaɖoƒe ƒe dzesi siwo xɔna fifia metrɔa o.
-
-</FaqItem>
-
-<FaqItem q="UA ate ŋu axɔ nuwo ƒe ʋuʋuɖi fexexe xɔƒe ko?">
-
-Menye le ŋutinya 0 me o. Ele be eƒe fexexe xɔƒe aɖe nye Sapling alo Orchard, eye UA si me nuwo ƒe ʋuʋuɖi fexexe xɔƒe ko le la mesɔ o.
-
-</FaqItem>
-
-<FaqItem q="Ne woɖe ŋutinya 2 dzi la, nye u1 gaɖoƒe ƒe dzesi adzudzɔa dɔ wɔwɔ?">
-
-ZIP meɖo nya sia ŋu o. Ŋutinya 2 nye ŋgɔɖoɖo, eya ta nu aɖeke metrɔ va se ɖe fifia o. Kplɔ ZIP kple wò gakotoku ƒe release notes.
-
-</FaqItem>
-
-<FaqItem q="Mate ŋu aɖe UA gɔme kple Bech32m decoder si blibo o?">
-
-Ao. Woɖea payload la ƒe ɖoɖo ɖa kple F4Jumble hafi woaɖo ŋɔŋlɔɖi la, eya ta wòhiã ZIP 316 ƒe gɔmeɖeɖe ƒe mɔ blibo. Zã mɔ̃ si wòɖo dɔ na le nu siawo katã me, ne wowɔa dɔ kple ga.
-
-</FaqItem>
-
----
-
-## Gɔmeɖeɖe ŋɔŋlɔɖi
-
-| Nyagɔme | Gɔmeɖeɖe |
-| :----------------------- | :-------------------------------------------------------------------- |
-| **Unified Address (UA)** | Gaɖoƒe ƒe dzesi ŋɔŋlɔɖi ɖeka si ƒo fexexe xɔƒe geɖe ƒu. |
-| **Fexexe xɔƒe** | Fexexe ƒe nufiame si wòtia (nuwo ƒe ʋuʋuɖi, Sapling, alo Orchard). |
-| **Bech32m** | Ŋɔŋlɔɖi ƒe ɖoɖo si wòzã na UA ŋɔŋlɔɖiwo. |
-| **HRP** | Ameŋɔŋlɔ si xlẽna alo network ƒe ŋgɔŋgɔ (`u` alo `utest`). |
-| **F4Jumble** | Nuŋɔŋlɔ ƒe ɖoɖo si wòate ŋu atrɔ, si ɖoa gaɖoƒe ƒe dzesi la ƒe dzɔdzɔenyenye. |
-| **Typecode** | Nɔmba si le ŋɔŋlɔɖi ɖesiaɖe me, si fia fexexe xɔƒe ƒomevi si le payload la me. |
-| **Malleability** | Gaɖoƒe ƒe dzesi ƒe bytes siwo woatrɔe le mɔ maɖeɖe nu, eye womekpɔe o. |
-
-Kpɔ hã: [Viewing Keys](/zcash-tech/viewing-keys) · [Ironwood](/zcash-tech/ironwood) · [Nu ka gaɖoƒe ƒe dzesi ƒe ŋkɔtsɔla ate ŋu akpɔ le Zcash](/zcash-tech/what-a-block-explorer-can-see)
+- [Gaɖoƒe ƒe dzesiwo ƒoƒo ɖeka](/using-zcash/unified-addresses): user ƒe kplɔɖeŋu, encoding ƒe detɔmeŋu me.
+- [Zcash Gaɖoƒe ƒe dzesi](/zero-to-zero-knowledge/zcash-addresses): ŋgɔgbe siwo le tsɔtsɔe na gaɖoƒe ƒe dzesi ƒomeviwo.
+- [Gaɖoƒe ƒe dzesiwo ƒe nɔnɔmeZcash Gaɖoƒe ƒe dzesi](/guides/visualizing-zcash-addresses): UA ƒe kpɔɖeŋuwo siwo xɔla vovovowo le eme.
+- [Nukpɔsafui](/zcash-tech/viewing-keys): fufui siwo wɔ 316 encoding ZIP ɖeka.
+- [Orchard](/zcash-tech/orchard): protocol si le `0x03` xɔla ƒe megbe.
+- [Ironwood](/zcash-tech/ironwood): gaƒuƒoƒo si xɔ fexexe siawo fifia.
+- [NU8](/zcash-tech/nu8): mɔ̃ ƒe sewo trɔtrɔ si tu Sapling na ga yeye.
