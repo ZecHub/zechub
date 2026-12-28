@@ -230,6 +230,7 @@
   "guides/Raspberry_pi5_Zebra_Lightwalletd_Zingo.md": "RPi5 Zebra lightwalletd με Zingo",
   "guides/Raspberry_pi_4_Zebra_Node.md": "Raspberry Οδηγός για το Pi 4 για την εκτέλεση του Zebra",
   "guides/ShapeShift_Zcash.md": "ShapeShift και Zcash: Αποκεντρωμένες συναλλαγές με προτεραιότητα στην ιδιωτικότητα",
+  "guides/Shielded_Payment_Processing_Developer_Guide.md": "Αξιόπιστη επεξεργασία θωρακισμένων πληρωμών Zcash payment: οδηγός υλοποίησης για προγραμματιστές",
   "guides/Thus_Spoke_Zakura_Akash.md": "Έτσι μίλησε το Zakura στο Akash (Regtest)",
   "guides/Thus_Spoke_Zakura_Local.md": "Έτσι λειτουργεί το Spoke Zakura (THS) — Τοπική ανάπτυξη σε Regtest",
   "guides/Using_ZEC_Privately.md": "Χρήση του ZEC με ιδιωτικότητα",
