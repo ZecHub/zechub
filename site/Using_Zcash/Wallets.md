@@ -148,7 +148,7 @@
 ---
 
 ## [Zallet](https://github.com/zcash/zallet)
-![logo](/content-images/wallets/zallet.webp "Zallet")
+![logo](/Logo/zcash-logo.png "Zallet")
 - Source Code: https://github.com/zcash/zallet
 - Devices: Desktop
 - Operating System: Linux | macOS
@@ -183,7 +183,7 @@
 - Wallet Support: Seed Phrase | Unified Address | 12-Word Seed Phrase
 - Pools: Transparent | Ironwood
 - Features: Shielded Memo | Testnet Support
-- NU8: Not Verified
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -248,7 +248,7 @@
 - Wallet Support: Seed Phrase
 - Pools: Transparent
 - Features: Multi Coin
-- NU8: Not Verified
+- NU8: Compatible
 - Source: Closed Source
 
 ---
@@ -374,7 +374,7 @@
 - Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Ironwood
 - Features: Multi Coin | NEAR Intents
-- NU8: Not Verified
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -387,7 +387,7 @@
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood | RAILGUN (0zkUSDC)
 - Features: Fiat Off-ramp | Messenger | NEAR Intents | P2P Payments | P2P Trading | Shielded Memo | TEX Address | Tor Support | Voting
-- NU8: Not Verified
+- NU8: Compatible
 - Stage: Beta
 - Source: Open Source
 
@@ -456,7 +456,7 @@
 - Wallet Support: Seed Phrase | Spending Key | Private Key | 24-Word Seed Phrase
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Command Line Interface | Shielded Memo | Testnet Support | Wallet Recovery
-- NU8: Not Verified
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -481,7 +481,7 @@
 - Wallet Support: Seed Phrase
 - Pools: Transparent
 - Features: Multi Coin | Swaps
-- NU8: Not Verified
+- NU8: Compatible
 - Source: Closed Source
 
 ---
@@ -564,7 +564,7 @@
 - Wallet Support: Self-Custodial | Full Node | Watch-only Wallet | Offline Signing
 - Pools: Transparent | Sapling | Orchard
 - Features: Local Node Support | Secure Enclave | Tor Support | Security Key Support
-- NU8: Not Verified
+- NU8: Compatible
 - Stage: Beta
 - Source: Open Source
 
@@ -604,7 +604,7 @@
  - Wallet Support: Seed Phrase | 24-Word Seed Phrase | Self-Custodial | Secure Key Storage
  - Pools: Transparent | Shielded (Pool Specification Not Disclosed)
  - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | .zcash Names | Payment Notifications | Biometric Authentication
-- NU8: Not Verified
+- NU8: Compatible
  - Stage: Beta
  - Source: Closed Source
 
