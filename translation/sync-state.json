@@ -29220,6 +29220,14 @@
       "mode": "full",
       "tool": "claude-opus-5-5",
       "edited": false
+    },
+    "guides/Shielded_Payment_Processing_Developer_Guide.md": {
+      "src": "sha256:bb1592e898cf4d29008983d10c42d31ca2ee86d0a80cb2c1581f39964a48e643",
+      "src_commit": "920b3f975d64cdb2be4a3ff17f169a91de9ca0f9",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
     }
   },
   "ja": {
@@ -31488,6 +31496,14 @@
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Shielded_Payment_Processing_Developer_Guide.md": {
+      "src": "sha256:bb1592e898cf4d29008983d10c42d31ca2ee86d0a80cb2c1581f39964a48e643",
+      "src_commit": "920b3f975d64cdb2be4a3ff17f169a91de9ca0f9",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
       "edited": false
     }
   },
