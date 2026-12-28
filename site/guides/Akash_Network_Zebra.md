@@ -14,7 +14,18 @@ A full Zebra node that will:
 
 -> Use 4 vCPUs, 16GB RAM, 350GB storage (mainnet) or 2 vCPUs, 8GB RAM, 50GB (testnet)
 
-The awesome-akash template now pins **Zebra 7.0.0** (never `:latest`). It enables Prometheus (`9999`) and health (`8080`) internally, JSON-RPC internally for a colocated **lightwalletd** on gRPC **9067**, and feature flags `ENABLE_METRICS` / `ENABLE_HEALTH` / `ENABLE_RPC` / `ENABLE_LIGHTWALLETD`.
+> **Change two image lines before you deploy (checked 28 December 2026).** The awesome-akash template still pins Zebra 7.0.0 and lightwalletd v0.6.1. Neither follows Mainnet past [NU8](/zcash-tech/nu8) (block 3,685,000, 17 December 2026): every Zebra 7.x release stops before that block ([Zebra 8.0.0 release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0)), and lightwalletd v0.6.3 and earlier stop syncing there ([lightwalletd v0.7.0 release notes](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0)). Deployed unchanged, the node costs money every month and never reaches the chain tip.
+>
+> In the SDL editor, replace the two `image:` lines with:
+>
+> ```yaml
+> image: zfnd/zebra:8.0.1@sha256:1b8419d93d1457eb21696d58d615ac1113ecab26c10208ce1768530408b609ad
+> image: electriccoinco/lightwalletd:v0.7.0
+> ```
+>
+> Zebra 8.0.1 itself stops after block 3,777,123, around 12 January 2027 ([release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1)). Check the [Zebra releases](https://github.com/ZcashFoundation/zebra/releases) for a newer one, and update the lease before that date. If your node already runs 7.x, back up its state first: the move to the version 8 database is one-way.
+
+The template pins a fixed Zebra release (never `:latest`). It enables Prometheus (`9999`) and health (`8080`) internally, JSON-RPC internally for a colocated **lightwalletd** on gRPC **9067**, and feature flags `ENABLE_METRICS` / `ENABLE_HEALTH` / `ENABLE_RPC` / `ENABLE_LIGHTWALLETD`.
 
 For a faster pruned Mainnet node, see [How to run Zakura on Akash](/guides/akash-network-zakura). For a disposable Regtest dashboard, see [Thus Spoke Zakura on Akash](/guides/thus-spoke-zakura-akash).
 
