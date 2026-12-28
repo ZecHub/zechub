@@ -45084,6 +45084,14 @@
       "mode": "seed",
       "tool": "gpt-5.4+ukregen",
       "edited": false
+    },
+    "guides/Shielded_Payment_Processing_Developer_Guide.md": {
+      "src": "sha256:bb1592e898cf4d29008983d10c42d31ca2ee86d0a80cb2c1581f39964a48e643",
+      "src_commit": "d9c6b4df1c5f7e2798463d13a72b1fb9180650a8",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
     }
   },
   "yo": {
