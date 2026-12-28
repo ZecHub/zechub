@@ -1,84 +1,58 @@
-# ZecHub nduzi maka onye na-ewu ihe na hackathon
+# ZecHub Nduzi maka ndị na-ewu ihe n'asọmpi imepụta ihe [hackathon]
 
-## Nchịkọta
+Nke a bụ ntụziaka dị mkpirikpi maka iwu ihe ndị mmadụ ga-eji. E dere ya maka ndị na-ewu ihe nke mbụ na-abanye na ZecHub ma ọ bụ Zcash hackathon, ndị mmepe [developers] si na gburugburu ọrụ ndị ọzọ bụ ndị ka malitere ịmụ banyere Zcash, na onye ọ bụla chọrọ ime ka ọrụ hackathon ghọọ ihe ga-adịgide.
 
-- Mara ihe kpatara ị na-ewu ihe tupu ịde koodu, uru ọ bara karịrị mgbagwoju anya
-- Mee ka ọ dị mfe, obere echiche e mere nke ọma karịrị nnukwu echiche a hapụrụ akwụsịghị
-- Mụta usoro akụrụngwa Zcash n'isi, ọ bụ akụkụ kachasị sie ike nke ịrị elu ahụ
-- Ọ bụrụ na ngwa gị na-ebufe ego, ọ ga-arụ ọrụ na mainnet, wuo ya na testnet, wee gosi proof ya na mainnet
-- Akwụkwọ ntụaka na ngosi doro anya nwere ike ịdị mkpa karịa ngwaahịa ahụ n'onwe ya
-- Imeri bụ ahịrị mmalite, ọ na-ewulite aha ọma gị ma na-emeghe ohere n'obodo
+## Tupu unu amalite iwu
 
-<br/>
+### Malite n’ịghọta ihe kpatara ya
 
-## Ònye ka nke a bụ maka ya
+Tupu unu emeghe ebe unu si ede koodu, ghọta nsogbu unu na-edozi na ihe mere onye ọ bụla ga-eji nwee mmasị na ya. Ụzọ dị mfe isi nwalee ya bụ ịjụ onwe unu: ọ bụrụ na ihe unu na-ewu adịghị, ò nwere onye ga-ahụ na ọ naghịzi adị? Wuo ihe unu onwe unu ga-eji. Nzuzo [privacy] bụ ihe mere Zcash ji dị, ya mere ghọta ihe mere nzuzo ji dị ndị unu na-ewu ihe a maka ha mkpa, ma hapụ ya ka o duzie ọrụ ahụ dum.
 
-- Ndị na-ewu ihe mbụ ha na-abanye na hackathon ZecHub ma ọ bụ Zcash
-- Ndị mmepụta sitere na gburugburu ebe obibi ndị ọzọ bụ ndị ọhụrụ na Zcash
-- Onye ọ bụla chọrọ ime ka ọrụ hackathon bụrụ ihe na-adịgide adịgide
+### Buru ụzọ mụọ stack ahụ
 
-<br/>
+Ihe na-eju ndị na-ewu ihe si na chain [chain] ndị ọzọ anya ọtụtụ mgbe bụ oge a na-ewe iji mụta akụrụngwa Zcash, ọ bụghị ide koodu. Nye onwe unu oge ịghọta otú akụkụ dị iche iche si arụkọ ọrụ tupu unu hazie ngwa unu. Malite na stack bụ isi, nke a na-akpọkarị Z na nke atọ: zebrad, sava dị fechaa, na e-akpa ego [wallet]. Mgbe ahụ, mara nke ọma ngwá ọrụ [tools] onye mmepụta [developer]:
 
-## Malite n'ihe kpatara ya
+1. Gụọ ibe ndị mmepe dị na wiki na [zechub.wiki/developers](https://zechub.wiki/developers); nke a bụ ebe mbụ a na-atụ aro ka unu gaa
+2. Nyochaa zingolib na zingo-cli; oku ha na-ekpuchi ọtụtụ ihe ọrụ chọrọ n’ofe ngalaba dị iche iche
+3. Lelee librustzcash na e-akpa ego ntụaka ZODL maka ihe ndị bụ isi e ji arụ ihe n’ogo dị ala
+4. Maka ọrụ FROST, jiri Zcash Foundation's frostd na frost-core sitere na crates.io, ma jiri AI nyere aka n’ịkọwa nkọwa, ọ bụ ezie na iji FROST eme ihe n’ụzọ nchekwa ka chọrọ ezigbo mgbalị na oge
 
-Tupu imepee nchịkọta okwu gị, mara nsogbu ị na-edozi na ihe kpatara onye ọ bụla ga-eji lekọta ya. Nnwale ọma dị mfe: ọ bụrụ na ihe ị na-ewu adịghị, ò nwere onye ga-atụ uche ya? Wuo ihe ị ga-eji n'onwe gị. Nzuzo [privacy] bụ ihe mere Zcash ji dị, ya mere ghọta ihe kpatara Nzuzo ji dị ndị ị na-ewu maka ha mkpa, wee hapụ ya ka ọ kpụzie ọrụ ahụ dum.
+### Ghọta ihe mainnet pụtara
 
-<br/>
+Ụfọdụ ngalaba chọrọ ka ngwa unu na-emekọrịta ihe na mainnet Zcash. N’ọrụ kwa ụbọchị, nke a pụtara na ọrụ unu, ma ọ bụ onye na-eji ya, gụnyere onye nnọchi anya AI, na-ezipụ ma ọ bụ na-anata ego n’ezie na mainnet, ma ọ bụ na-arụpụta ma na-emeziwanye ngwá ọrụ na-eme ka nke a kwe omume. Ọ bụrụ na ngwa unu na-eme Azụmahia [transaction], unu ga-egosipụta ha na mainnet n’ihe unu nyefere.
 
-## Mụta usoro ahụ mbụ
+Wuo na testnet mgbe unu na-emepe ya. Ihe a na-eme na mainnet na-efu ZEC n’ezie, ọnụ ahịa ya ga-arịwanye elu ka oge na-aga, ya mere testnet bụ ebe a na-atụ aro ka unu nwalee ma na-emeziwanye ya. Gbanwee gaa na mainnet maka proof ikpeazụ. Buru otu nkọwa a n’uche mgbe unu na-ahazi usoro unu: mgbe ego rutere na Adreesị akpa ego nke e chebere echebe [shielded], e-akpa ego unu ga-enyocha ma chọta ya tupu e nwee ike imefu ya, nyocha ahụ na-ewekwa obere oge. Tinye obere oge nchere a n’ime ngwa unu kama iche na ego batara dị njikere iji ozugbo.
 
-Ihe na-eju ndị na-ewu ihe sitere na chain ndị ọzọ anya ugboro ugboro bụ usoro mmụta maka akụrụngwa Zcash, ọ bụghị ide koodu. Nye onwe gị oge ịghọta ka akụkụ ndị ahụ si ejikọta tupu ịmepụta ngwa gị. Malite na usoro isi, nke a na-akpọkarị Z to the third: zebrad, sava dị ọkụ, na e-akpa ego [wallet]. Mgbe ahụ, mata ngwá ọrụ ndị onye mmepụta [developer] na-eji:
+## Mgbe unu na-arụ ọrụ ahụ
 
-1. Gụọ ibe onye mmepụta na wiki na [zechub.wiki/developers](https://zechub.wiki/developers), ọ bụ ebe mbụ akwadoro ka ị gaa
-2. Nyochaa zingolib na zingo-cli, nke oku ya na-ekpuchi ọtụtụ ihe ọrụ chọrọ n'ofe track dị iche iche
-3. Lee librustzcash na e-akpa ego ntụaka ZODL maka ihe nrụpụta dị n'ogo dị ala
-4. Maka ọrụ FROST, jiri frostd nke Zcash Foundation na frost-core sitere na crates.io, ma dabere na AI maka enyemaka na nkọwa, n'agbanyeghị na iji FROST n'enweghị nsogbu ka chọrọ mgbalị na oge n'ezie
+### Mee ka ọ dị mfe
 
-<br/>
+Echiche dị mfe e mezuru nke ọma emeriela ọtụtụ echiche gbagwojuru anya. Ndị ikpe ahụla ka echiche bụ isi merie ọrụ nwere nnukwu ebumnuche teknụzụ n’otu mmemme ahụ, n’ihi na o doziri ezigbo nsogbu ma dị mfe nghọta. Were obere ọrụ karịa ka unu chere na unu ga-emecha. Ileghara nkọwa anya, ịtụba oke ọrụ n’ime ya, na ịghara ime nchọcha bụ mmejọ ndị na-eme ka ndị na-ewu ihe tufuo ihe nrite. Mee ka ọrụ unu dị mfe nghọta ma dịkwa mfe ịrụ, malite n’echiche bụ isi ruo n’iwu mbụ.
 
-## Ghọta ihe mainnet pụtara
+### Họrọ ngalaba ndị mmadụ na-asọ mpi na ya dị ole na ole
 
-Ọtụtụ track chọrọ ka ngwa gị nwee mmekọrịta na mainnet Zcash. N'omume, nke a pụtara na ọrụ gị, ma ọ bụ onye na-eji ya, gụnyere onye nnọchi AI, na-eziga ma ọ bụ na-anata ezigbo ego na mainnet, ma ọ bụ na ọ na-ewu ma na-emezi ngwá ọrụ na-eme ka nke a kwe omume. Ọ bụrụ na ngwa gị na-eme Azụmahia [transaction], ị ga-egosi ha na mainnet n'ihe ị nyefere.
+Ọ bụrụ na unu chọrọ asọmpi na-enwechaghị mmadụ, ngalaba ndị siri ike na-enwekarị ntinye ole na ole n’ihi na ọ bụ mmadụ ole na-anwa ha. Ngalaba Accounting bụ ezigbo nhọrọ maka ndị mbido chọrọ izere ọrụ Azụmahia on-chain. FROST dị ike, ma a naghị eji ya nke ọma; ọ na-enyekwa ọrụ ezigbo ntọala. Obodo ahụ anaghị ekpebi ihe unu ga-ewu, ya mere iwu ihe n’elu ngwá ọrụ dị ike nke gburugburu ọrụ ahụ nwerela, kama ịmalite n’efu, bụ ezigbo atụmatụ.
 
-Wuo na testnet mgbe ị na-emepụta ya. Ọrụ mainnet na-efu ezigbo ZEC ma ọ ga-adịkwu ọnụ ka oge na-aga, ya mere testnet bụ ebe akwadoro iji megharịa ọrụ. Gbanwee gaa mainnet maka proof ikpeazụ. Buru otu nkọwa n'uche mgbe ị na-emepụta usoro gị: mgbe ego rutere na Adreesị akpa ego nke e chebere echebe [shielded], e-akpa ego gị ga-enyocha ma chọta ha tupu e nwee ike imefu ha, nyocha ahụ na-ewekwa obere oge. Tinye obere nchere ahụ n'ime ngwa gị kama iche na ego na-abata dị njikere iji ozugbo.
+### Merie n’ime sekọnd 30 mbụ
 
-<br/>
-
-## Mee ka ọ dị mfe
-
-Echiche dị mfe, e mepụtara nke ọma, emeriela nke mgbagwoju anya ọtụtụ ugboro. Ndị ikpe ahụwo echiche bụ isi na-emeri ọrụ nwere ebumnuche teknụzụ ka elu n'otu mmemme, n'ihi na ọ doziri ezigbo nsogbu ma dị mfe nghọta. Nabata ọrụ dị nta karịa nke ị chere na ị nwere ike ịrụcha. Ileghara nkọwa anya, ịtọ oke ọrụ buru ibu, na ịwụpụ nyocha bụ mmejọ na-anapụ ndị na-ewu ihe ihe nrite. Mee ka ọrụ gị dị mfe nghọta ma dị mfe ịrụ, site na echiche bụ isi ruo n'iwu mbụ.
-
-<br/>
-
-## Merie n'ime sekọnd 30 mbụ
-
-Ndị nyocha na-etolite echiche siri ike ngwa ngwa, ya mere ngosi, isiokwu, na ihe a na-ahụ anya nwere nnukwu arọ, tinyere otú azịza gị si bụrụ ihe ọhụrụ. Akwụkwọ ntụaka na ngosi doro anya abụghị ihe a ga-echeta n'ikpeazụ. Ikesa echiche gị na-adị mgbe ụfọdụ mkpa karịa echiche ahụ n'onwe ya, n'ihi na ọ bụrụ na ọ nweghị onye ghọtara ihe ị wuru, ọ gaghị enwe ike ịga nke ọma. Ikpe na-achọkarị ịhazigharị omimi teknụzụ, ahụmịhe onye ọrụ, ịdị iche, na uru bara uru, akwụkwọ ntụaka siri ike na-ebulikwa ha niile.
-
-<br/>
-
-## Lee track ndị siri ike ma dị obere
-
-Ọ bụrụ na ịchọrọ asọmpi na-adịghị eju ebe, track ndị siri ike na-enwekarị ntinye ole na ole naanị n'ihi na mmadụ ole na ole na-anwa ha. Accounting track bụ nhọrọ ọma maka ndị mbido chọrọ izere ọrụ Azụmahia on-chain. FROST dị ike ma a naghị eji ya nke ọma, ọ na-emekwa ntọala siri ike maka ọrụ. Obodo anaghị ekpebi ihe ị ga-ewu, ya mere iwulite n'elu ngwá ọrụ nwere ikike nke gburugburu ebe obibi nwere ugbu a, kama ịmalite site na efu, bụ ihe amamihe dị na ya.
-
-<br/>
+Ndị nyocha na-enwe echiche siri ike ngwa ngwa, ya mere otu e si gosi ọrụ, isiokwu ya, na ihe onyonyo ya dị ezigbo mkpa, yana otu ngwọta unu si bụrụ ihe ọhụrụ. Akwụkwọ nkọwa na ngosi doro anya abụghị ihe e kwesịrị icheta naanị n’ikpeazụ. Mgbe ụfọdụ, ịkọwa echiche unu dị mkpa karịa echiche ahụ n’onwe ya, n’ihi na ọ bụrụ na onye ọ bụla aghọtaghị ihe unu rụrụ, ọ gaghị enwe ike ịga nke ọma. Ikpe na-atụkarị ihe omimi teknụzụ, ahụmịhe onye ọrụ, ichepụta ihe ọhụrụ, na uru bara uru n’otu nha; akwụkwọ nkọwa siri ike na-eme ka ha niile ka mma.
 
 ## Mgbe hackathon gasịrị
 
-Imeri abụghị njedebe nke ụzọ. Imeri na-ewulite pọtụfoliyo na aha ọma gị, na-emeghe ohere n'obodo, ma nwee ike iduga n'inweta ego site na atụmatụ.
+Imeri abụghị njedebe nke ụzọ ahụ. Imeri na-ewulite pọtụfoliyo na aha ọma unu, na-emepe ụzọ n’obodo ahụ, ma nwee ike ime ka unu nweta ego site n’atụmatụ.
 
-1. Kwalite ọrụ siri ike dịka atụmatụ nye DAO ZecHub ma ọ bụ Zcash Community Grants, tinyere ụzọ ọrụ, ihe mgbaru ọsọ, na ihe kpatara mmefu ego
-2. Nọgide na-arụsi ọrụ ike n'obodo site na forum, Discord, na X
-3. Soro nzukọ Arborist R and D, bipụta echiche, ma rịọ nzaghachi
-4. Nọgide na-ewu ihe ọbụna ma ọ bụrụ na ị merighị, ma lezie anya maka hackathon ọzọ
+1. Gaa n’ihu na-arụ ọrụ siri ike dị ka atụmatụ nye ZecHub DAO ma ọ bụ Zcash Community Grants, tinyere atụmatụ ọrụ, ihe mgbaru ọsọ dị iche iche, na nkọwa ihe kpatara mmefu ego
+2. Nọgidenụ na-arụsi ọrụ ike n’obodo ahụ na forum, Discord, na X
+3. Sonye na nzukọ Arborist R na D, bipụta echiche unu, ma rịọ ka e nye unu nzaghachi
+4. Nọgidenụ na-ewu ihe ọbụna ma unu emerighị, ma lezienụ anya maka hackathon na-esote
 
-<br/>
+## Ibe ndị metụtara ya
 
-## Ibe metụtara ya
+- [Akụrụngwa Ndị Mmepe](/developers) - ebe mbụ ndị na-ewu ihe Zcash kwesịrị ịga
+- [Zebra Full Node](/zcash-tech/zebra-full-node) - node dị n’ala stack ahụ
+- [FROST](/zcash-tech/frost) - signature ndị e kewara n’ọkwa maka ọrụ dị elu
 
-- [Akụrụngwa Onye Mmepụta](https://zechub.wiki/developers) - ebe mbụ ndị na-ewu Zcash ga-aga
-- [Zebra Full Node](https://zechub.wiki/zcash-tech/zebra-full-node) - node dị na ntọala nke usoro ahụ
-- [FROST](https://zechub.wiki/zcash-tech/frost) - signature ọnụ ụzọ maka ọrụ ndị dị elu
 
-<br/>
+<small>Ihe ọmụma ndị nyere aka n’ịkpụzi nduzi a sitere n’aka ndị nyere aka n’ọrụ bụ isi ZecHub squirrel, Dismad, na Tron.</small>
 
-<small>Ejiri nghọta sitere n'aka ndị nyere aka n'isi ZecHub, squirrel, Dismad, na Tron, kpụzie nduzi a.</small>
+<small>Ihe ọmụma ndị nyere aka n’ịkpụzi nduzi a sitere n’aka ndị nyere aka n’ọrụ bụ isi ZecHub squirrel, Dismad, na Tron.</small>

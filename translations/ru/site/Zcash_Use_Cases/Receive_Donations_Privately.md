@@ -1,20 +1,20 @@
-# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Получайте пожертвования в приватном порядке с помощью Zcash
+# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="Значок финансов"/> Получайте пожертвования в приватном порядке с помощью Zcash
 
 <span className="inline-flex items-center gap-[6px]">
   <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Начинающий - 5 мин
+  Для начинающих - 5 мин
 </span>
 
-## TL;DR
+## Кратко
 
-- Используйте **закрытый (z) адрес**
+- Используйте **защищённый (z) адрес**
 - Никогда не делитесь прозрачным (t) адресом публично
-- Поощряйте доноров отправлять средства из закрытых кошельков
+- Поощряйте доноров отправлять средства из защищённых кошельков
 - Избегайте связывания вашей личности с транзакциями
 
 <br/>
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Для кого это предназначено?
+## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок пользователя"/> Для кого это предназначено?
 - Создатели, принимающие пожертвования
 - Участники open-source проектов
 - Сообщества, собирающие средства
@@ -22,7 +22,7 @@
 
 <br/>
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Проблема
+## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок предупреждения"/> Проблема
 
 Большинство криптовалют раскрывают всё:
 - Баланс вашего кошелька
@@ -32,38 +32,38 @@
 Это создает серьезные риски:
 - Потеря финансовой приватности
 - Целевая атака или наблюдение
-- Открытие доноров публично
+- Публичное раскрытие личности жертвователей
 
 <br/>
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Почему Zcash?
+## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок набора инструментов"/> Почему Zcash?
 
-Закрытые транзакции в Zcash скрывают:
+Защищённые транзакции в Zcash скрывают:
 - Адрес отправителя
 - Адрес получателя
 - Сумму транзакции
 
-Это позволяет принимать средства **без раскрытия вашей финансовой истории**.
+Это позволяет принимать средства **без раскрытия графа ваших финансовых связей**.
 
 <br/>
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Что вам нужно
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок набора инструментов"/> Что вам нужно
 
-- Кошелек Zcash, поддерживающий закрытые адреса:
+- Кошелек Zcash, поддерживающий защищённые адреса:
   - Zodl
   - Zingo!
   - Другие поддерживаемые кошельки
 
 <br/>
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Пошаговое руководство
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок шага"/> Пошаговое руководство
 
-### Шаг 1: Создайте закрытый адрес
+### Шаг 1: Создайте защищённый адрес
 Откройте свой кошелек и сгенерируйте **z-адрес**.
 Обычно он начинается с: `zs...`
 
 
-### Шаг 2: Делитесь только своим закрытым адресом
+### Шаг 2: Делитесь только своим защищённым адресом
 
 - Опубликуйте ваш z-адрес на:
   - Сайте
@@ -75,8 +75,8 @@
 ### Шаг 3: Поощряйте доноров (необязательно, но рекомендуется)
 
 Поощряйте доноров:
-- Использовать кошельки, поддерживающие закрытые транзакции
-- Отправлять средства из закрытых пулов (а не прозрачных)
+- Использовать кошельки, поддерживающие защищённые транзакции
+- Отправлять средства из защищённых пулов (а не прозрачных)
 
 ### Шаг 4: Сохраняйте базовую гигиену приватности
 
@@ -85,16 +85,16 @@
 
 <br/>
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Ошибки, которых стоит избегать
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок отмены"/> Ошибки, которых стоит избегать
 
 - Делиться прозрачным (t) адресом  
 - Публиковать ваш кошелек вместе с личной информацией  
-- Принимать средства от прозрачных источников без защиты  
+- Принимать средства с прозрачных адресов, не переводя их в защищённый пул
 - Использовать один и тот же адрес в разных контекстах  
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Результат
+## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="Значок завершения"/> Результат
 
 Вы можете:
 - Получать пожертвования в приватном порядке
@@ -103,14 +103,14 @@
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Связанные статьи
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок ссылки"/> Связанные статьи
 
 - [Что может увидеть обозреватель блоков](/zcash-tech/what-a-block-explorer-can-see)
 - [Кошельки](/wallets)
 
 <br/>
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Прогресс
+## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок прогресса"/> Прогресс
 
 **Шаг 1 из 6**
 

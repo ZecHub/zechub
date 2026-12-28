@@ -1,65 +1,67 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Development_Fund.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Editar página"/>
-</a>
+# Zcash Fondo de Desarrollo
 
-# Fondo de Desarrollo [Development Fund] de Zcash
+## Resumen
 
-## Resumen [TL;DR]
+- Zcash financia su propio desarrollo con las recompensas de bloque, así que quienes lo desarrollan no dependen de inversores externos
+- Desde NU8 (17 de diciembre de 2026), el 8% de cada recompensa de bloque se acumula en la Caja de Fondos para el Desarrollo Futuro y la Defensa Legal, y el 12% va a un fondo controlado por los titulares de monedas. Los mineros se quedan con el resto
+- La financiación ha cambiado con cada actualización: una recompensa para los fundadores al inicio, un Fondo de Desarrollo desde 2020, una caja desde 2024, control de los titulares de monedas desde noviembre de 2025 y el flujo de ZCG que termina en NU8
+- Los titulares de monedas votan sobre el uso del fondo del 12%. La caja del 8% aún no tiene reglas de desembolso
+- ¿Buscas financiación? Solicítala a Zcash Community Grants para nuevos proyectos (con los fondos restantes de su tesorería) o a las subvenciones retroactivas dirigidas por los titulares de monedas para trabajos que ya hayas realizado
 
-- Zcash financia su propio desarrollo con las recompensas de bloque [block rewards], por lo que quienes lo construyen no dependen de inversores externos
-- Hoy, el 8% de cada recompensa de bloque va a Zcash Community Grants y el 12% a un fondo que controlan los poseedores de monedas [coin holders]. Los mineros [miners] se quedan con el resto
-- La financiación ha cambiado con cada halving: una recompensa de los fundadores en el lanzamiento, un Fondo de Desarrollo desde 2020, un fondo bloqueado [lockbox] desde 2024 y control de los poseedores de monedas desde noviembre de 2025
-- Los poseedores de monedas votan cómo se usa el fondo del 12%. Zcash Community Grants decide sus propias subvenciones [grants]
-- ¿Buscas financiación? Solicítala a Zcash Community Grants para trabajo nuevo, o a las subvenciones retroactivas de los poseedores de monedas para trabajo que ya has hecho
+## Para quién es
 
-## A quién va dirigido
-
-- Nuevos usuarios de Zcash que quieren saber quién paga por Zcash
+- Usuarios nuevos de Zcash que quieren saber quién financia Zcash
 - Desarrolladores, escritores y traductores que buscan financiación
-- Poseedores de monedas que quieren entender qué votan
+- Titulares de monedas que quieren entender sobre qué votan
 
 ## Por qué es importante
 
-Zcash no pertenece a ninguna empresa. Aun así, alguien tiene que pagar las billeteras [wallets], el software de nodos [node], la investigación y la educación. En lugar de recaudar dinero de inversores, Zcash reserva una parte de cada nueva recompensa de bloque para el desarrollo. Esto mantiene a quienes construyen Zcash centrados en sus usuarios y en su misión de privacidad [privacy].
+Zcash no tiene una empresa que sea su propietaria. Alguien tiene que pagar las billeteras, el software de nodos, la investigación y la educación. En lugar de recaudar dinero de inversores, Zcash reserva una parte de cada nueva recompensa de bloque para el desarrollo. Así, quienes desarrollan Zcash pueden centrarse en sus usuarios y en su misión de privacidad.
 
 ## Cómo ha cambiado
 
-| Período | Qué ocurrió | Reparto de cada recompensa de bloque |
+| Periodo | Qué ocurrió | Distribución de cada recompensa de bloque |
 |---|---|---|
-| De 2016 a 2020 | **Recompensa de los fundadores [Founders' reward].** Se pagaba a los fundadores de Zcash, a los primeros inversores, a los empleados y a la Zcash Foundation, hasta el primer halving | 20% a la recompensa de los fundadores |
-| De nov. 2020 a nov. 2024 | **Fondo de Desarrollo**, creado por [Canopy](/zcash-tech/canopy) ([ZIP 1014](https://zips.z.cash/zip-1014)) | 7% Electric Coin Company, 5% Zcash Foundation, 8% Major Grants (más tarde Zcash Community Grants) |
-| De nov. 2024 a nov. 2025 | **Fondo bloqueado**, creado por [NU6](/zcash-tech/nu6) ([ZIP 1015](https://zips.z.cash/zip-1015)) | 8% Zcash Community Grants, 12% al Deferred Dev Fund Lockbox, retenido hasta que la comunidad decidiera cómo usarlo |
-| De nov. 2025 a hoy | **Control de los poseedores de monedas**, establecido por [NU6.1](/zcash-tech/nu6-1) ([ZIP 1016](https://zips.z.cash/zip-1016)) | 8% Zcash Community Grants, 12% al Coinholder-Controlled Fund, dotado inicialmente con el fondo bloqueado |
+| 2016 a 2020 | **Recompensa para los fundadores.** Pagó a los fundadores, los primeros inversores y empleados de Zcash, y a Zcash Foundation, hasta el primer halving | 20% para la recompensa de los fundadores |
+| Nov. de 2020 a nov. de 2024 | **Fondo de Desarrollo**, creado por [Canopy](/zcash-tech/canopy) ([ZIP 1014](https://zips.z.cash/zip-1014)) | 7% Electric Coin Company, 5% Zcash Foundation, 8% para subvenciones importantes (más tarde Zcash Community Grants) |
+| Nov. de 2024 a nov. de 2025 | **Caja**, creada por [NU6](/zcash-tech/nu6) ([ZIP 1015](https://zips.z.cash/zip-1015)) | 8% Zcash Community Grants, 12% a la Caja del Fondo de Desarrollo Diferido, retenido hasta que la comunidad decidiera cómo usarlo |
+| Nov. de 2025 a dic. de 2026 | **Control de los titulares de monedas**, establecido por [NU6.1](/zcash-tech/nu6-1) ([ZIP 1016](https://zips.z.cash/zip-1016)) | 8% Zcash Community Grants, 12% al Fondo Controlado por los Titulares de Monedas, que recibió los fondos iniciales de la caja |
+| Dic. de 2026 hasta el tercer halving | **NU8**, activada en el bloque 3.685.000 el 17 de diciembre de 2026 ([ZIP 1018](https://zips.z.cash/zip-1018)) | 8% a la Caja de Fondos para el Desarrollo Futuro y la Defensa Legal, 12% al Fondo Controlado por los Titulares de Monedas |
 
-En todos los períodos, los mineros se han quedado con el 80% restante.
+En todos los periodos, los mineros se han quedado con el otro 80%.
 
 ## Cómo funciona hoy
 
-Desde que NU6.1 entró en vigor el 24 de noviembre de 2025, de cada recompensa de bloque salen dos flujos de financiación:
+Desde que NU8 se activó el 17 de diciembre de 2026 (bloque 3.685.000), cada recompensa de bloque se divide en dos flujos de financiación:
 
-- **8% a [Zcash Community Grants](/zcash-organizations/zcash-community-grants)** (ZCG). Un comité independiente financia trabajo nuevo para el ecosistema de Zcash: billeteras, herramientas [tools], investigación, educación y eventos.
-- **12% al Coinholder-Controlled Fund.** Comenzó con las monedas ahorradas en el fondo bloqueado. Los poseedores de monedas votan si se pagan subvenciones con él o si se deja intacto. Las Organizaciones Custodias de Claves [Key-Holder Organizations] guardan los fondos y están legalmente obligadas a usarlos solo según decidan los poseedores de monedas ([ZIP 1016](https://zips.z.cash/zip-1016)).
+- **8% para la Caja de Fondos para el Desarrollo Futuro y la Defensa Legal** ([ZIP 1018](https://zips.z.cash/zip-1018)). Esta es una nueva caja, independiente de la antigua Caja del Fondo de Desarrollo Diferido. El mismo 8% que antes iba a Zcash Community Grants ahora se acumula aquí hasta el tercer halving (bloque 6.132.390). Ninguna regla de consenso permite retirar fondos de esta caja; una futura ZIP deberá definir un mecanismo de desembolso. ZIP 1018 también exige que el Comité ZCG retire de circulación 50.000 ZEC para destinarlos al Mecanismo de Sostenibilidad de la Red dentro de los 30 días posteriores a la activación.
+- **12% para el Fondo Controlado por los Titulares de Monedas.** Sin cambios desde NU6.1. Comenzó con las monedas guardadas en la caja anterior. Los titulares de monedas votan si se conceden subvenciones con estos fondos o si se dejan intactos. Las Organizaciones Titulares de Claves custodian los fondos y están obligadas legalmente a utilizarlos únicamente según lo que decidan los titulares de monedas ([ZIP 1016](https://zips.z.cash/zip-1016)).
 
-Este modelo se mantiene hasta el tercer halving de Zcash. ZIP 1016 permite que esa fecha cambie, porque NU7 modifica los tiempos de los bloques. Después, la comunidad decide si lo mantiene, lo modifica o lo termina.
+Zcash Community Grants sigue funcionando con los fondos restantes de su tesorería, pero ya no recibe una parte de las nuevas recompensas de bloque.
+
+Este modelo seguirá vigente hasta el tercer halving de Zcash. Entonces, la comunidad decidirá si lo mantiene, lo cambia o lo termina.
 
 ## Quién decide
 
-- **Zcash Community Grants** revisa las solicitudes y vota cada subvención.
-- **Los poseedores de monedas** votan con sus ZEC las propuestas para el fondo del 12%. No bloquean sus monedas para votar.
-- **Los cambios en la propia financiación** requieren un nuevo ZIP y una actualización de red [network upgrade], tras un debate comunitario en el [Foro de la Comunidad de Zcash](https://forum.zcashcommunity.com).
+- **Zcash Community Grants** evalúa las solicitudes y vota cada subvención (financiada con su tesorería actual, no con nuevas recompensas de bloque).
+- **Los titulares de monedas** votan con sus ZEC las propuestas para el fondo del 12%. No bloquean sus monedas para votar.
+- **La Caja de Fondos para el Desarrollo Futuro y la Defensa Legal** aún no tiene reglas de desembolso. Una futura ZIP las definirá.
+- **Los cambios en la financiación** requieren una nueva ZIP y una actualización de red, después de debatirlos en [Zcash el Foro Comunitario](https://forum.zcashcommunity.com).
 
-Para una visión más amplia, consulta [Gobernanza [Governance] de Zcash](/zcash-community/zcash-governance) y [Cómo se organiza Zcash](/start-here/how-zcash-is-organized).
+Para conocer el panorama general, consulta [Zcash Gobernanza](/zcash-community/zcash-governance) y [Cómo está organizada Zcash](/start-here/how-zcash-is-organized).
 
 ## Cómo obtener financiación
 
-- **Trabajo nuevo que quieres hacer:** solicítalo a [Zcash Community Grants](/zcash-organizations/zcash-community-grants).
-- **Trabajo que ya has terminado:** solicítalo a las [Subvenciones Retroactivas Dirigidas por los Poseedores de Monedas Coinholder-Directed Retroactive Grants](/zcash-organizations/coinholder-directed-retroactive-grants), que se convocan cada trimestre.
-- **Pequeñas contribuciones a esta wiki:** ZecHub da propinas a los colaboradores en ZEC. Consulta [Ayuda a construir ZecHub](/contribute/help-build-zechub).
+- **Un nuevo proyecto que quieras realizar:** solicítala a [Zcash Community Grants](/zcash-organizations/zcash-community-grants) (con los fondos que le quedan).
+- **Un trabajo que ya hayas terminado:** solicítala a las [Subvenciones Retroactivas Dirigidas por los Titulares de Monedas](/zcash-organizations/coinholder-directed-retroactive-grants), que se convocan cada trimestre.
+- **Pequeñas contribuciones a esta wiki:** ZecHub da propinas a quienes contribuyen en ZEC. Consulta [Ayuda a desarrollar ZecHub](/contribute/help-build-zechub).
 
 ## Más información
 
-- [Canopy](/zcash-tech/canopy): cómo empezó el Fondo de Desarrollo
-- [NU6](/zcash-tech/nu6): el Deferred Dev Fund Lockbox
-- [NU6.1](/zcash-tech/nu6-1): el modelo actual y el control de los poseedores de monedas
-- [Política Monetaria [Monetary Policy] de Zcash](/start-here/zcash-monetary-policy): recompensas de bloque y halvings
-- [ZIP 1016](https://zips.z.cash/zip-1016): las reglas del modelo de financiación actual
+- [Canopy](/zcash-tech/canopy): cómo comenzó el Fondo de Desarrollo
+- [NU6](/zcash-tech/nu6): la Caja del Fondo de Desarrollo Diferido
+- [NU6.1](/zcash-tech/nu6-1): control de los titulares de monedas sobre el fondo del 12%
+- [NU8](/zcash-tech/nu8): la Caja de Fondos para el Desarrollo Futuro y la Defensa Legal
+- [Zcash Política Monetaria](/start-here/zcash-monetary-policy): recompensas de bloque y halvings
+- [ZIP 1016](https://zips.z.cash/zip-1016): las reglas del Fondo Controlado por los Titulares de Monedas
+- [ZIP 1018](https://zips.z.cash/zip-1018): la Caja de Fondos para el Desarrollo Futuro y la Defensa Legal

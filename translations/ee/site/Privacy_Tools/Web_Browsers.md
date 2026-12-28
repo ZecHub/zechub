@@ -3,29 +3,39 @@
 </a>
 
 
-# Web ƒe Browsers
 
-1. **Brave:** Eyae nye browser siwo ƒe ŋkɔ dze ŋgɔ na, eye wòle dedie ŋutɔ le ahịa me egbe. Etsɔa asi dea advertaisment kple tracker siwo wɔnɔa ame ƒe ɣaɣla [privacy] ŋu o. Etsɔa asi dea data si tso ame bubu gbɔ ƒe dzadzra o. 
+# Internet Ƒe Nunyaŋkɔŋlɔwo
 
-2. **Mullvad:** Eya nye web ƒe browser si wotu be wòanɔ ɣaɣla ŋu, si Mullvad VPN kple Tor Project wɔ ɖe asi. Wotu e be wòaɖe tracking kple fingerprinting dzi le anyi nu.
+Wò browser kpɔ nu sia nu si wòwɔ le internet dzi, eye eyae nye teƒe bɔbɔe wu si sitewo ate ŋu atsɔ akpɔ wò. Axadzinɔŋɔŋ sia toa browser etɔ̃ siwo tsɔ ɣaɣla [privacy] ŋu wɔ dɔ me, tsɔ nu siwo wòle be nàkpɔ ne èle browser aɖe tia la ɖoƒe, eye egblɔ ale si Zcash sɔ ɖe eŋu.
 
-3. **Tor:** Browser sia dea asi pluginwo abe Flash, RealPlayer, QuickTime, kple bubuwo ene ŋu; woate ŋu akplɔ wo be woaɖe wò IP gaɖoƒe ƒe dzesi [address] afia. Míele aɖeɖe me be wòagblɔ add-on alo plugin bubuwo kple Tor Browser o.
+## Tiaɖoɖo etɔ̃wo ƒe susu
 
+| Browser | Esi wòle nyuie na | Nu si ewɔna |
+| --- | --- | --- |
+| [Brave](https://brave.com/) | Zãzã le gbe sia gbe me | Etsia adawo kple tracker siwo ɖea ɣaɣla ƒe ŋu, eye etsia third-party ƒe data dzraɖoɖi hã. Eƒe crypto gakotoku si woe ɖo ɖe eme la wɔ dɔ kple Zcash. |
+| [Mullvad Browser](https://mullvad.net/en/browser) | Tracking kple fingerprinting tsia | Mullvad VPN kple Tor Project wɔe. Etsɔ Tor Browser ƒe fingerprinting-tsiaɖoɖo zã, gake mewɔa dɔ kple Tor ɖoɖonu o, eya ta ele be woakpe ɖe VPN ŋu. |
+| [Tor Browser](https://www.torproject.org/download/) | Nɔnɔme si me woanya wò o | Eɖo wò internet ƒe nuɖoɖowo ɖo ɖe Tor ɖoɖonu dzi, si ɣla wò IP gaɖoƒe ƒe dzesi ɖe site siwo nèle yame la ŋu. |
 
-## Nu Kawoe Nye Dedie ƒe Nudzodzro Nenatia Web Ƒe Browser?
+Le Tor Browser me la, mègaɖo add-on alo plug-in bubuwo ɖe eŋu o. Woate ŋu atrɔ ale si browser-uwò fia site aɖe, si ana be woakpɔ wò ŋu bɔbɔe, eye wo dometɔ aɖewo ate ŋu aɖe wò IP gaɖoƒe ƒe dzesi nyateƒetɔ ɖe eme. Nu bubuwo tso Tor ŋu la, kpɔ [Tor kple I2P](/privacy-tools/tor-and-i2p). Le telefonu dzi la, browser la va kple operating system la; kpɔ [GrapheneOS](/privacy-tools/grapheneos).
 
-Ne wòle web ƒe browser tiam la, nu ɖewo li si wòle be nàɖo ŋku edzi: Wokpɔa dedie ƒe gbɔdzɔdzɔwo kple exploitwo zi geɖe. Browser aɖewo ƒe mɔ̃woe woate ŋu akpɔ, ke browser aɖewo li siwo na users ate ŋu anɔ internet dzi kple ɣaɣla - [Tor browser](https://download.torproject.org/) le kpɔɖeŋu me. 
+## Nu si wòle be nàkpɔ le browser me
 
-**Fingerprinting**: Ne wòdi be yèatsɔ nuwo anɔ ɣaɣla me, abe software siwo wòɖo ɖe wò machine dzi, hardware ƒe ɖoɖo, kple bubuwo ene la, kpɔ web ƒe browser si tšea fingerprinting ƒe tsitretsi ƒe nɔnɔme.
+- **Fingerprinting tsiɖeŋu.** Sitewo ate ŋu anya wò le wò software, hardware kple ɖoɖowo me. Tia browser si ana be zãlaawo nanɔ abe woɖe wo ɖe ɖeka ene, alo si ɖea nu si sitewo ate ŋu akpɔ la dzi.
+- **HTTPS le teƒe sia teƒe.** HTTPS ɖea internet ƒe kadodo la ƒu, eya ta ame siwo le network la dzi mate ŋu axlẽ nu si le eme alo akpɔ nyatakakawo kple cookies si nèle zãm o. Tia browser si ate ŋu aɖo HTTPS dzi eye ana wò nya ne site aɖe mewɔa dɔ kple eŋu o.
+- **Tracker kple cookie tsiaɖoɖo.** Page geɖewo wɔa third-party tracker siwo me woƒoa eye woakpɔ o, siwo xlẽa eye woŋlɔa cookies hena wò kpɔkpɔ le sitewo dome. Tia browser si etsia wo.
+- **Sitewo dome tracking ɣaɣlaɖoɖo.** Ne èzi link aɖe la, browser ƒe dɔwɔnuwo ate ŋu agblɔ site evelia la nu le teƒe si nètso va. Tia browser si ɖea mɔ na sitewo be woatsɔ tracking data mawo aƒo nu o.
+- **Extensions dzodzro.** Extensions ate ŋu ʋu mɔ na seɖoƒe ƒe gɔmesese. Ɖo wo ɖe eme tso teƒe si wòɖoa dzi ɖe edzi ko, eye nàɖe wo ƒe xexlẽdzesi sue.
+- **Dzɔdzɔme yeye.** Wokpɔa browser ƒe vɔ̃ɖiwo ɖe eme ɖesiaɖe, eya ta nàkpɔ be browser-uwò nye yeye.
 
-**HTTPS Test**: Dedie ƒe nudzodzro bubu si wòle be nàkpɔ ne wòle web ƒe browser tiam lae nye HTTPS Test protocol, si kpena ɣaɣlaŋlɔŋlɔ [encryption] na website ƒe kadodo, eye wòɣla cookies, URLs, kple metadata siwo hiã ŋutɔ ƒe ƒomevi bubuwo. Kple HTTPS, wokplɔ kadodoa ɖe ɣaɣlaŋlɔŋlɔ me, eye ame etɔ aɖeke si le networka dzi mate ŋu axle nu siwo wole tsɔm tso server la gbɔ yi wò browser me o. 
+## Brave kple Zcash
 
-**Tracking Cookie Ƒe Mɔxɔxɔ**: Kpe ɖe eŋu la, web ƒe axa geɖe siwo le world wide web me la, tracker siwo tso ame etɔ gbɔ le wo me kple ɣaɣla; tracker siawo xlea cookies, eye wogblɔa cookies ɖe wò browser me. Cookie siawo ate ŋu anye nu vɔ̃, elabena woate ŋu azã wo akpɔ wò browsing le website vovovowo dzi; be nàxɔ tracking sia mɔ la, tia web ƒe browser si dea asi cookie si wòme nya o ŋu.
+Brave Wallet nye gakotoku si wode ɖe Brave browser me, eye ewɔa dɔ kple ɣaɣla Zcash. Le Brave ƒe [announcement](https://brave.com/blog/shielded-zcash/) nu la, ɣaɣla gaɖoɖowo va ɖo desktop dzi le April 2025 me kple version 1.77, eye wogblɔ be Android kple iOS ava emegbe. Brave Wallet hã wɔa dɔ kple ɖoɖonu geɖe dome ɖɔli ɖɔli siwo me Zcash hã le, to NEAR Intents dzi.
 
-**Navigation Test**: Ne wòle azɔm tso web ƒe axa ɖeka dzi yi bubu dzi la, àkpɔ link geɖe (aɖewo nye internal links, eye bubuwo gblɔa mɔ yi website bubu dzi). Ne wòzi link siawo la, browser API aɖewo na website gbãtɔ la ate ŋu adzro nya kple website evelia. Be wòaɖɔ nya sia ɖo la, tia web ƒe browser si na websitewo mate ŋu ama tracking data wo nɔewo o ne wòzi link dzi. Ne wòle browser si nèbu be anɔ wò hiahiã nu tiam la, kpɔ be ɣaɣla ƒe nɔnɔme sesĩe kple nɔnɔme veviwo abe ad blocker si le eme kple bubuwo le eŋu. Kpe ɖe eŋu la, web ƒe browser siawo dometɔ geɖe tšea extensionwo kple add-onwo, eye zi aɖewo extension siawo ate ŋu ahe dedie ƒe afɔku vɛ; ɖo extension siawo ɖe wò browser me tso ecosystem si le dedie me alo mɔƒe si wòka ɖe edzi ko.
+Zãla aɖewo gblɔ nu siwo womeate ŋu awɔ o le Zcash Community Forum dzi le August 2025 me, eye woate ŋu atrɔ tso ɣemaɣi: ne woɖo gakotoku aɖe ɖo tso eƒe gadzraɖoɖi nya me la, eɖo nu siwo le nuwo ƒe ʋuʋuɖi me ko; ɣaɣla akɔntabubu ɖeka ko wòle; eye womate ŋu aɖo ga tso ɣaɣla gaɖoƒe ƒe dzesi dzi ayi nuwo ƒe ʋuʋuɖi me o ([forum post](https://forum.zcashcommunity.com/t/current-limitations-of-zcash-support-in-brave-wallet/51908)). Xlẽ [Brave Wallet guide](/guides/brave-wallet-guide) eye kpɔ nɔnɔme si li fifia hafi nàdzra ga le afi ma.
 
-## Brave Browser Zcash Gakotoku [wallet] Ƒe Kadodo
+## Axadzinɔŋɔŋ ƒe akpa bubuwo
 
-Brave browser le mɔ dzram na web3 ecosystem. Aleke? Unstoppable domains wu million 2 ate ŋu azã fifia be woafia website siwo ha nuɖo agni [decentralized]. Kple Brave Browser ƒe dedie ƒe nɔnɔme sesĩewo, amewo ate ŋu adzro internet me ne womekpɔ woƒe mɔ̃ o. Brave kple Zcash le wɔm ɖekae be woahe ɣaɣla ƒe dɔwɔnu [tools] yeye vɛ na Web3 ecosystem. Be viɖe geɖe nanɔ la, Brave aɖo eɖokui kple Zcash protocol kaba to Brave ƒe crypto gakotoku si le eme, be wòaɖe crypto gaɖoɖo [transaction]wo ƒe nɔnɔme tɔxɛ. Kadodo sia ana users ate ŋu adzra, adɔ, eye woaxɔ ZEC kple bubu crypto currencies hɔ̃ kple bɔbɔe. Kadodo si le Brave web ƒe browser kple Zcash dome la ava trɔ nuwo vavã, elabena users anɔ ŋusẽ gã wu le woƒe Web3 ƒe dɔwɔwɔ ŋu. 
-
-Nya si dze ame ŋu bubu tso Brave browser kple Zcash ƒe kadodo me nye message ƒe nɔnɔme si le ɣaɣla me eye wò ha nuɖo agni; Brave, ECC, kple Filecoin Foundation ƒe team le mɔ dzram na nɔnɔme si ɖo ɣaɣla ŋu le Brave browser me - kadodo sia ƒe ta nye be wòana private messages kple media ƒe ɖoɖo to Zcash protocol. Afisia, Interplanetary File System (IPFS) awɔ dɔ vevi ŋutɔ be wòahe mɔ na encrypted content ƒe dzadzra dedie.
+- [Tor kple I2P](/privacy-tools/tor-and-i2p)
+- [VPN & dVPN](/privacy-tools/vpn-and-dvpn)
+- [GrapheneOS](/privacy-tools/grapheneos)
+- [Secure Messengers](/privacy-tools/secure-messengers)

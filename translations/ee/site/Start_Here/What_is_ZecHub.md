@@ -1,66 +1,37 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/What_is_ZecHub.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Aŋlɔ Axɔsia"/>
-</a>
+# Nukae nye ZecHub?
 
+ZecHub nye nusrɔ̃ kple nunya ƒe nudzraɖoƒe si woeɖe ʋu ge ɖe ame sia ame, eye wòle be woasrɔ̃ nu tso Zcash ŋu. Srɔ̃ ale si ga si le internet dzi si le ŋutɔŋutɔ ƒe kɔkɔe me zãa dɔ, to mɔfiamewo, video kple ɣleti sia ɣleti nyadzɔdzɔgbalẽ [newsletter] si xɔseviwo ŋlɔ eye wokpɔe ɖa me.
 
-# Nu ka nye ZecHub?
----
+[[zechub-cta]]
 
-ZecHub nye ha nuɖo agni nusrɔ̃ƒe na Zcash. [ZecHub](https://zechub.wiki) ƒe taɖodzinu nye be wòana nusrɔ̃ƒe aɖe, afi si habɔbɔa ƒe amewo ate ŋu awɔ dɔ ɖekae le em be woawɔ nyawo, akpɔe ɖa, eye woado ŋgɔ na nyawo si doa alɔ Zcash ƒe habɔbɔa. Míewɔ esia to mɔ aɖewo dzi.
+[[zechub-stats]]
 
-1. [Nufiafiawo](https://www.youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O)
-2. [Wiki-dokumentewo](https://zechub.wiki/)
-3. [Podcast si ƒoa nyamedzidzia kple habɔbɔa ƒe amewo](https://www.youtube.com/playlist?list=PL6_epn0lASLHlNCMtUErX8UfaJK6N9K5O).
-4. [Nyadzɔdzɔgbalẽ [newsletter] si doa le kwasiɖa sia kple kwasiɖa sia me Zcash.](https://zechub.substack.com/)
+## Afikae nàte ŋu dze egɔme
 
-Nufiafiawo, blog ŋkekeviwo, kple nyadzɔdzɔgbalẽ la nye open source, eye woɖoe ɖe GitHub dzi, si fia be habɔbɔa ƒe amesi ke hã ate ŋu akpe ɖe eŋu. Esia ana be nyawo nanɔ nyateƒe, eye be kana la ŋutɔ magblẽ o le nuɖoɖo ɖeka ƒe megbe o.
+[[zechub-paths]]
 
-Ne èye yeye le Zcash me la, zã [mɔfia sia](/start-here/new-user-guide).****
+Mɔ bubu siwo wòate ŋu azã: [Podcastwo](/zcash-community/zcash-podcasts) · [Tia gakotoku](/wallets) [wallet] · [ƒle ZEC](/using-zcash/buying-zec) · [ZecHub DAO](/dao) · [Nuwɔwɔ ƒe fetu](https://bounties.zechub.wiki/)
 
-## Ale si nàtrɔ nu le ZecHub me
+## Kpɔ wo gbã
 
----
+[[zechub-videos]]
 
-1. Yi ɖe [ZecHub ƒe GitHub repo](https://github.com/ZecHub/zechub) dzi
-   
-2. Wɔ GitHub ƒe account yeye alo ge ɖe wò tɔ ŋutɔ me
-   
-3. Dze mɔfia sia yome be nàsrɔ ale si woawɔ pull request:
+## Ale si ZecHub wɔa dɔe
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/8eYDTyV39a4"
-    title="Ale si nàkpɔ mɔ akpe ɖe ZecHub ŋu!"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+- **Woeɖe ʋu ɖi tso egɔme.** Mɔfiame ɖesiaɖe le GitHub repository si le ame sia ame ƒe asi me, ale be ame sia ame ate ŋu axlẽe, atrɔe alo agbugbɔe ɖe gbe bubu me.
+- **Wokpɔa tɔtrɔwo le ame sia ame ŋkume.** Tɔtrɔwo vaa abe nyabiase siwo ɖea asi le be woatsɔ tɔtrɔwo akpe ɖe agbalẽ la ŋu ene; xɔsevi bubuwo xlẽa wo hafi wotsɔa wo kpe ɖe agbalẽ la ŋu.
+- **Mekpɔa ŋusẽ tso ame bubu si o.** Ame ɖeka, dɔwɔƒe alo server aɖeke mate ŋu dzi ɖu nu si woŋlɔ o, eye womeɖea asi na nyatakakawo siwo ŋu woxɔ fe o.
 
+## Ale si nàwɔ dɔ kpe ɖe edzi
 
-## Mɔfiamewo na Ame siwo Kpena Ŋu
+1. Ʋu [ZecHub GitHubrepository](https://github.com/ZecHub/zechub) eye nàge ɖe eme, alo nàwɔ akaunt si wòaxɔ fe o.
+2. Wɔ wò tɔtrɔwo eye nàɖo wo abe tɔtrɔ ƒe nyagblɔɖi [pull request] ene. Video mamlɛtɔ si le etsɔme la ɖea mɔ fia wò le nu sia wɔwɔ me.
+3. Wokpɔa tɔtrɔ la le mɔfiame siwo le anyi la nu, eye wotsɔa kpe ɖe agbalẽ la ŋu.
 
----
+**Mɔfiamewo:** Ɖo ŋkuɖoɖo siwo nèna ɖe nyatakaka siwo tso mɔ xɔxɔtɔwo me ŋu, abe [z.cash](https://z.cash) ene; meɖe asi na nudzadzraɖoƒe kple nu siwo mesɔ o la be woage ɖe eme o; eye zã agbalẽ ƒe nɔnɔmetata si le repository la me.
 
-Be ZecHub ƒe nɔnɔme nanɔ ɖeka la, template aɖe le afi si wòate ŋu azã ne ètsɔ axa yeye akpe ɖe repo la ŋu.
+## Kpe ɖe ZecHub ŋu
 
-```markdown
-1. All pages should have additional resources (ie. links to z.cash) to support content
-2. No marketing or sponsored content
-3. No inappropriate content.
-```
+ZecHub xɔa ga tso xɔseviwo gbɔ. Ne wòkpɔ kpekpeɖeŋu le eme la, àte ŋu [na ga be wòakpɔtɔ nɔ edzi wɔwɔ](/donation).
 
-Nudzɔdzɔwo: [le afisia](https://mainnet.zcashexplorer.app/ua/u17sawf3pdh7z6tsy83vhjd2z7sztpy9y87wyyqz4vqshn3yhch28q3ud3lr0etadl3flz4c9zdrtn9lwlf23vzmjnll97efxzg9h0rjzn9qvhvqr8p3394ysnfhg560xxxc66yxzh8r548myxn3l2qrc9pfrt8nrzhxvlpuuykv7czjsm)
-
-<a href="https://mainnet.zcashexplorer.app/ua/u17sawf3pdh7z6tsy83vhjd2z7sztpy9y87wyyqz4vqshn3yhch28q3ud3lr0etadl3flz4c9zdrtn9lwlf23vzmjnll97efxzg9h0rjzn9qvhvqr8p3394ysnfhg560xxxc66yxzh8r548myxn3l2qrc9pfrt8nrzhxvlpuuykv7czjsm">
-    <img src="/content-images/image-2023-11-18-141228046-644b4c542d.webp" alt="" width="200" height="200"/>
-</a>
-
-
-
-**NYA KPƆTƆ: ZecHub nye dɔwɔwɔ si le eɖokui dzi, eye open-source, si Zcash ƒe habɔbɔa ƒe amewo dze egɔme. Nu siwo katã le GitHub ƒe repository sia me mele be woabu be nye gaxɔxɔ alo gaɖoɖo ƒe aɖaŋu o - woɖoe ɖe afi ma be woatsɔ awɔ nyadziɖi ko.**
-
----
-
-*Ne èdi be yɔ nu aɖe kpe ɖe wiki axa sia ŋu alo nàfia tɔtrɔwo, taflatse yi ɖe [ZecHub github repo](https://github.com/ZecHub/zechub) dzi eye nàdo pull request.*
+*ZecHub nye dɔwɔwɔ si le eɖokui si, woeɖe ʋu ɖi tso egɔme, eye xɔsevi siwo tso Zcash ƒe habɔbɔ me dze egɔme. Nu siwo katã le axa sia dzi menye ga alo asitsatsa ƒe mɔfiame o.*

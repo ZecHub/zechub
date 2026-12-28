@@ -2,94 +2,134 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Editar página"/>
 </a>
 
-# Sincronização de carteiras Zcash
+# Zcash Sincronização da carteira
 
-## TL;DR
+> A sincronização é como uma carteira encontra os próprios fundos blindados. Ela é lenta porque Zcash não pode deixar um servidor fazer a busca, então cada carteira precisa fazer parte do trabalho por conta própria.
 
-* Como as transações blindadas do Zcash ocultam seus detalhes, um servidor não consegue simplesmente consultar o saldo de uma carteira, como faz com moedas transparentes como Bitcoin ou Ethereum.
-* As carteiras leves baixam pequenos "blocos compactos" de um servidor especializado (lightwalletd) e descriptografam elas mesmas os dados relevantes com suas chaves privadas.
-* Descriptografar e processar esses blocos leva tempo, por isso as carteiras usam métodos de sincronização mais rápidos para que você possa usar seus fundos mais cedo.
-* Abordagens notáveis: Warp Sync (YWallet), Spend-before-sync (Zcash Mobile Wallet SDK V2), Blaze Sync (Zecwallet) e o DAGSync, ainda em proposta.
-* Esses métodos geralmente trocam memória ou poder de processamento extra por uma sincronização mais rápida.
+## Resumo
 
-## Explicação principal
+- Um servidor não consegue consultar um saldo blindado como faz no Bitcoin, porque as transações blindadas ocultam seus detalhes.
+- Carteiras leves baixam blocos compactos pequenos de um servidor como lightwalletd e descriptografam os dados relevantes localmente com as próprias chaves.
+- Descriptografar e processar esses blocos leva tempo, então as carteiras usam estratégias mais rápidas para permitir que você gaste mais cedo.
+- A maioria dessas estratégias troca memória ou poder de processamento adicionais por velocidade.
 
-### Como funciona a sincronização no Zcash
+## Por que a sincronização é difícil
 
-O Zcash usa provas de conhecimento zero para blindar os detalhes das transações contra partes não autorizadas. Essa privacidade torna a sincronização mais difícil para as carteiras leves, porque elas não armazenam a blockchain completa localmente e dependem de um servidor para obter as informações necessárias. Com Bitcoin ou Ethereum, os servidores podem indexar a blockchain e retornar rapidamente os dados da conta. Mas, com o Zcash, o servidor não consegue ver os detalhes das transações. Então, como uma carteira leve pode sincronizar seu saldo e histórico sem baixar e descriptografar ela mesma a blockchain inteira?
+Zcash usa provas de conhecimento zero para ocultar detalhes das transações de pessoas de fora. Imagine a chain como uma enorme sala de correspondência cheia de caixas trancadas. Com uma moeda transparente, o funcionário consegue ler as etiquetas e dizer quais caixas são suas. Com Zcash, as etiquetas ficam ocultas, então sua carteira precisa pegar as chaves e tentar abrir as caixas por conta própria, em silêncio.
 
-O Zcash resolve esse problema combinando várias abordagens. Ele tem um servidor especializado, o lightwalletd, que filtra os dados de um nó integral e mantém apenas o necessário para identificar as transações. Esses dados são chamados de blocos compactos e são muito menores que os blocos originais. As carteiras leves primeiro baixam esses blocos compactos do servidor lightwalletd e depois os descriptografam com suas chaves privadas.
+Uma carteira leve não armazena a blockchain inteira. Ela depende de um servidor, mas o servidor não consegue ver os detalhes das transações e, por isso, não pode responder "qual é o meu saldo?". Zcash resolve isso dividindo o trabalho:
 
-Mesmo descriptografar e processar esses blocos compactos pode levar um tempo considerável, especialmente quando há muitas transações por bloco. Por isso, as carteiras usam métodos diferentes para acelerar a sincronização e permitir que você use seus fundos o quanto antes.
+1. **Blocos compactos.** Um servidor como lightwalletd obtém dados de um nó integral e mantém apenas o que uma carteira precisa para identificar suas transações. Esses blocos compactos são muito menores que os blocos completos.
+2. **Descriptografia local.** A carteira baixa os blocos compactos e tenta descriptografar cada saída blindada com as próprias chaves. As que são descriptografadas são os pagamentos dela. Isso é descriptografia por tentativa.
+3. **Registro local.** Para gastar uma note, a carteira também mantém um testemunho, uma prova de que a note está na árvore de compromissos. Manter os testemunhos atualizados faz parte do trabalho de sincronização.
 
-## Visual / analogia
+<div className="my-5 mx-auto" style={{ maxWidth: 640 }}><img src="/content-images/wallet-sync-merkle-tree.svg" alt="Uma árvore Merkle: oito transações são hasheadas individualmente, depois em pares, até chegar a um único hash raiz" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
-Pense na blockchain como uma enorme sala de correspondência cheia de caixas trancadas. Com uma moeda transparente, o funcionário da sala consegue ler as etiquetas e dizer na hora quais caixas são suas. Com o Zcash, as etiquetas ficam ocultas — então sua carteira precisa pegar suas chaves e verificar discretamente as caixas ela mesma para encontrar as que consegue abrir. Os métodos de sincronização abaixo são estratégias diferentes para verificar essas caixas mais rapidamente.
+Até os blocos compactos levam tempo para serem processados, especialmente quando os blocos contêm muitas transações. Cada método abaixo é uma forma diferente de reduzir essa espera. Consulte [Nós lightwallet](/zcash-tech/lightwallet-nodes) para saber mais sobre o lado do servidor.
 
-## Aprofundamento
+## Visão geral das abordagens
 
-### Warp Sync
+| Abordagem | Ideia central | Onde aparece | Status |
+|---|---|---|---|
+| Varredura não linear e gasto antes da sincronização | Varre primeiro os intervalos com maior probabilidade de conter notes gastáveis | Zcash Android SDK (recurso instável), Zingo's [Pepper Sync](/zcash-tech/pepper-sync) | Pepper Sync foi publicado; o recurso do SDK ainda estava em desenvolvimento no README |
+| Slipstream | Busca paralela de blocos, árvore esparsa de compromissos e persistência postergada | Publicado pela Znewco, a empresa por trás do Zodl (AGPL-3.0) | Publicado; os benchmarks são autorrelatados |
+| Warp Sync | Descriptografia por tentativa reimplementada, atualizações de testemunhos mais baratas e filtro de spam no servidor | Ywallet e Zkool ("Warp Sync 2") | Ywallet não tem mais manutenção; as alegações de Zkool são da própria equipe |
+| Blaze Sync | Varre a partir do bloco mais recente e executa as etapas de sincronização em paralelo | Zecwallet | Histórico: seu mantenedor se afastou em 2022 |
+| DAGSync | Segue a chain de gastos de notes conhecidas até as notes não gastas atuais | Proposta de Jack Grigg (str4d), julho de 2022 | Proposta; não há confirmação de que tenha sido implementada |
+| Recuperação com ocultação | Busca apenas seus próprios dados, ocultando o que você pediu | [PIR](/zcash-tech/private-information-retrieval), [Tachyon](/zcash-tech/project-tachyon), OMR | Pesquisa |
 
-O Warp sync é um recurso do YWallet que pula as etapas intermediárias de descriptografar e processar cada bloco compacto, indo direto ao resultado final.
+## Gasto antes da sincronização e varredura não linear
 
-Para isso, ele usa matemática e criptografia para calcular o resultado final sem passar por cada etapa.
+O gasto antes da sincronização permite que você gaste fundos logo depois de abrir a carteira, sem esperar por uma sincronização completa. Ele funciona varrendo blocos em uma ordem não linear. Em vez de processar a chain do bloco mais antigo ao mais recente, a carteira varre vários intervalos, geralmente procurando transações recentes enquanto os blocos mais antigos ainda estão sendo baixados. Se encontrar uma note recente não gasta, ela fica disponível para gasto imediatamente. O custo é um pouco mais de memória e poder de processamento.
 
-O Warp sync consegue processar milhares de blocos por segundo, muito mais rápido que o método de sincronização habitual. Isso significa que os usuários do YWallet podem ter um desempenho rápido e fluido, mesmo com centenas de milhares de transações e notes recebidas em suas contas.
+O README do Zcash Android SDK lista um algoritmo "Spend-before-Sync" entre os recursos instáveis, informa que o processador de blocos compactos lida com blocos do servidor lightwalletd em ordem não linear e diz que o recurso ainda está em desenvolvimento. O mesmo README traz um aviso de fim do suporte, indicando a versão 4.0.0 como a versão final do SDK. Por isso, confira qual SDK sua carteira usa.
 
-Além dessa técnica de pular etapas, o YWallet consegue processar vários blocos simultaneamente, distribuindo a carga pelo hardware disponível para tornar o processo ainda mais rápido.
+Zingo's [Pepper Sync](/zcash-tech/pepper-sync) é uma implementação publicada da ideia. O crate atribui uma prioridade aos intervalos de blocos e varre primeiro os de maior prioridade; também pode ser pausado e retomado.
 
-Leia mais sobre o [Warp Sync](https://ywallet.app/warp/)
+## Slipstream
 
-> O Warp sync é descrito aqui como uma técnica de sincronização. O próprio Ywallet não recebe mais manutenção e não será atualizado para o Ironwood, portanto não é uma carteira para instalar hoje.
+Slipstream é um mecanismo de sincronização de código aberto para carteiras leves de Zcash, escrito em Rust e mantido pela Znewco, Inc. (Zcash Open Development Lab), na organização zodl-inc do GitHub. Ele deixa a criptografia e a lógica da carteira a cargo de crates librustzcash sem modificações e cuida da orquestração: busca paralela de blocos, árvore esparsa de compromissos, persistência postergada, acompanhamento do bloco mais recente e política de transporte Tor. Segundo o README, ele produz o mesmo banco de dados da carteira que o caminho de referência.
 
-### Spend-before-sync
+O README inclui benchmarks de uma carteira em quatro dispositivos. Em um MacBook Pro com chip M4, informa uma sincronização de cerca de 20 segundos, contra 22 minutos e 30 segundos com o SDK de referência. Em um iPad de 2016, informa 4 minutos e 43 segundos, contra 1 hora e 4 minutos. Essas são medições do próprio projeto, não testes independentes, e dependem da carteira e do dispositivo. O projeto está licenciado sob AGPL-3.0-only, com licenças comerciais disponíveis.
 
-O Spend-before-sync é um novo recurso do Zcash Mobile Wallet SDK V2 que permite aos usuários gastar fundos instantaneamente ao abrir a carteira, sem esperar a sincronização completa. Esse recurso acelera a descoberta do saldo disponível para gasto da carteira e melhora a experiência do usuário.
+Separadamente, uma newsletter ZecHub de 25 de junho de 2026 informou que Zodl 3.6.0 sincroniza novas carteiras a partir do bloco mais recente da chain e ignora varreduras desnecessárias.
 
-O Spend-before-sync funciona usando um algoritmo de sincronização de blocos compactos que processa os blocos do servidor lightwalletd em ordem não linear. Isso significa que, em vez de esperar que um bloco seja totalmente processado antes de seguir adiante, as carteiras podem usar um pouco mais de memória e poder de processamento para escanear diferentes seções da blockchain. Normalmente, ele escaneia intervalos diferentes, procurando transações mais recentes enquanto os blocos mais antigos são baixados e processados. Se uma note recente e não gasta for encontrada, ela ficará disponível imediatamente.
+## Warp Sync
 
-<a href="">
-    <img src="/content-images/363d08df-b7b7-461b-a386-251d9ad702ca-a857cd8385.webp" alt="" width="140" height="150"/>
-</a>
+Warp é um mecanismo de sincronização criado por Hanh, desenvolvedor do Ywallet, anunciado em acesso antecipado no Zcash Community Forum em 6 de setembro de 2024 para substituir o mecanismo do Ywallet. Segundo as publicações, ele reimplementou a descriptografia por tentativa, deixou de enviar e hashear compromissos de notes de spam apenas para atualizar testemunhos e usa um filtro de spam no servidor que descarta transações com mais de 32 saídas. Ele também divide intervalos pesados de blocos em seções menores.
 
-### Blaze Sync
+No teste do próprio autor, uma carteira foi sincronizada desde a ativação do Sapling em cerca de 5 minutos em um Mac Air M1 com um servidor local, contra 1 hora e 26 minutos sem o filtro de spam. Um usuário do fórum relatou cerca de 8 minutos em um Intel i7 com um servidor remoto. Nesse teste, o filtro também descartou por engano 7 transações, o que mostra a compensação envolvida na filtragem. Esses números são do desenvolvedor e de um usuário, não de um benchmark independente. Consulte o [tópico do fórum](https://forum.zcashcommunity.com/t/warp-the-next-engine-for-ywallet/48722) e [Warp Sync](https://ywallet.app/warp/).
 
-Desenvolvido pela equipe da Zecwallet, o Blaze sync é um algoritmo de sincronização para carteiras leves que escaneia a blockchain de trás para frente, começando pelo bloco mais alto e mais recente e retrocedendo.
+> Ywallet não tem mais manutenção e não receberá atualizações para Ironwood, então não é uma carteira para instalar hoje. Seu sucessor é Zkool, que se descreve como sucessor do Ywallet e diz sincronizar com "Warp Sync 2". Essa alegação de velocidade é da própria equipe de desenvolvedores.
 
-Isso permite que a carteira encontre as notes gastas antes das recebidas, ao mesmo tempo em que disponibiliza as notes ainda não gastas sem esperar o término do processo de sincronização completo.
+## Blaze Sync
 
-Além disso, ele usa a sincronização fora de ordem, desacoplando os componentes da sincronização uns dos outros — baixar blocos, realizar descriptografias de teste e atualizar witnesses — e processando-os em paralelo. Isso consome mais memória e recursos de CPU, mas aumenta a velocidade de sincronização em 5 vezes.
+Desenvolvido pela equipe do Zecwallet, o Blaze Sync varria a blockchain de trás para a frente, começando pelo bloco mais recente. Isso permite que a carteira encontre notes gastas antes das recebidas e disponibilize notes não gastas sem esperar a sincronização completa. Ele também separava as etapas de sincronização (baixar blocos, fazer a descriptografia por tentativa e atualizar testemunhos) e as executava em paralelo, consumindo mais memória e CPU em troca de velocidade. Esse método é histórico: em maio de 2022, o mantenedor do Zecwallet anunciou que se afastaria e disse que a carteira seria descontinuada nos seis meses seguintes caso uma nova equipe não assumisse ([tópico do fórum](https://forum.zcashcommunity.com/t/future-of-zecwallet/41681)). Uma derivação comunitária surgiu na organização zingolabs em junho de 2022.
 
-### DAGSync
+## DAGSync
 
-O DAGSync é um algoritmo de sincronização proposto que visa melhorar a experiência do usuário das carteiras blindadas do Zcash, acelerando a sincronização.
+DAGSync é um algoritmo de sincronização de carteira proposto por Jack Grigg (str4d) em 20 de julho de 2022. As transações de uma carteira formam um grafo acíclico direcionado (DAG): os fundos fluem de transações de origem, passam pelos gastos e chegam às notes não gastas. Em vez de varrer a chain linearmente, o DAGSync segue essa chain de gastos a partir de notes conhecidas até chegar às notes não gastas atuais da carteira, usando descriptografia direcionada. O objetivo é fornecer mais cedo um limite inferior do saldo disponível para gasto e acertar o saldo completo depois. Quando foi publicado, o texto dizia que a equipe principal do ECC estava trabalhando na implementação nos crates Zcash Rust. O texto não informa se o algoritmo foi implementado, e esta página não conseguiu confirmar isso. Consulte a [publicação original](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/).
 
-Ele usa um [Grafo Acíclico Dirigido (DAG)](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/) para representar as dependências entre notes, witnesses e nulificadores em uma carteira Zcash.
+<div className="my-5 mx-auto" style={{ maxWidth: 380 }}><img src="/content-images/wallet-sync-dag.svg" alt="Um grafo acíclico direcionado com cinco nós, de a a e, em que as setas apontam apenas para a frente e nunca retornam a um nó" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
-Um DAG é uma estrutura de dados composta por nós e arestas, em que cada aresta tem uma direção que indica uma relação entre dois nós. Um DAG não tem ciclos, ou seja, não há como partir de um nó e seguir as arestas de volta ao mesmo nó.
+## Blocos de 25 segundos deixam a sincronização mais lenta?
 
-<a href="">
-    <img src="/content-images/eee7e08d-5c98-4c88-a48e-12f7a92a195f-316493530f.webp" alt="" width="110" height="230"/>
-</a>
+NU7 reduziu o tempo-alvo dos blocos de 75 para 25 segundos, então as carteiras veem três vezes mais blocos. Um benchmark comunitário publicado para a proposta de blocos de 25 segundos mediu o tempo de varredura no SDK Swift do Zodl (v0.18.1-beta) em um simulador de iPhone 17, usando um lightwalletd simulado com transações reais da mainnet. Com o mesmo número de ações Orchard, triplicar a quantidade de blocos acrescentou cerca de 18 milissegundos (cerca de 2%) ao tempo de varredura, e o autor concluiu que o custo da varredura acompanha o número de ações, não o número de blocos. O autor foi coautor da proposta, testou em um simulador e não em um dispositivo real, e não mediu o tempo de download. Portanto, considere esse resultado limitado ([HackMD](https://hackmd.io/@FK8-oLpkSJ6U-VQEemQY7A/HkqDYuy2bg)).
 
-## Implicações práticas
+## Além de uma varredura mais rápida
 
-Curiosamente, todos esses mecanismos buscam responder às questões levantadas pela Zcash Security em seu post sobre [mensagens privadas escaláveis](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/) e sua relação com sistemas de pagamentos privados. Alguns chegam a dar o passo extra de baixar todos os dados de memorandos dos servidores, exceto os dados exclusivos de um endereço, aumentando a privacidade ao custo de um pouco mais de recursos.
+Uma varredura mais rápida ainda significa que a carteira acessa muitos dados. Duas linhas de trabalho tentam evitar isso.
 
-Além disso, a Zcash Foundation vem estudando outras alternativas para melhorar o desempenho das carteiras leves. É o caso da [Oblivious Message Retrieval (OMR)](https://zfnd.org/oblivious-message-retrieval/), uma construção que a fundação vem estudando "para determinar se ela oferece uma possível solução para os recentes problemas de desempenho que afetaram os usuários de carteiras Zcash."
+- **Recuperação com ocultação.** O Zcash Foundation estudou o [Oblivious Message Retrieval (OMR)](https://zfnd.org/oblivious-message-retrieval/) para avaliar se ele poderia resolver os problemas recentes de desempenho que afetam usuários de carteiras. A [recuperação de informações privadas](/zcash-tech/private-information-retrieval) permite que uma carteira busque um item sem que o servidor descubra qual deles.
+- **Mover os detalhes do pagamento para fora da chain.** O [Projeto Tachyon](/zcash-tech/project-tachyon) é uma proposta para deixar de usar a blockchain para entregar segredos de pagamento, de modo que as carteiras não precisem mais fazer descriptografia por tentativa. Ainda não está ativo.
+
+A publicação da Zcash Security sobre [mensagens privadas escaláveis](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/) apresenta o mesmo problema. Algumas carteiras também baixam todos os dados de memorandos, exceto os que pertencem a um endereço, o que melhora a privacidade ao custo de recursos adicionais.
 
 ## Erros comuns
 
-**Presumir que o servidor lightwalletd sabe o seu saldo.** O servidor apenas entrega blocos compactos; sua carteira os descriptografa e interpreta localmente com suas próprias chaves.
+- **Presumir que o servidor conhece seu saldo.** Ele apenas entrega blocos compactos. Sua carteira os descriptografa e interpreta localmente com as próprias chaves.
+- **Interromper a sincronização cedo demais.** Alguns métodos disponibilizam fundos recentes para gasto antes que a sincronização termine, mas o histórico mais antigo e as notes ainda podem estar sendo processados.
+- **Comparar a sincronização de Zcash com a de uma chain transparente.** Um processo mais lento pode ser o custo de preservar a privacidade. A carteira faz um trabalho que um servidor de moedas públicas faria ao ler sua conta abertamente.
 
-**Interromper a sincronização cedo demais.** Alguns métodos disponibilizam fundos recentes para gasto antes de a sincronização completa terminar, mas o histórico e as notes mais antigas ainda podem estar em processamento.
+## Perguntas frequentes
 
-**Comparar a sincronização do Zcash diretamente com a sincronização de chains transparentes.** Um caminho mais lento pode ser o custo de preservar a privacidade, não uma falha — a carteira está fazendo um trabalho que um servidor de moeda pública faria lendo sua conta abertamente.
+<FaqItem q="Por que minha carteira demora tanto para sincronizar?">
 
+A carteira precisa tentar descriptografar as saídas blindadas por conta própria, e o esforço depende do tamanho da chain, não de quantos pagamentos você recebeu. Uma carteira que ficou fechada por um tempo tem mais dados para atualizar.
+
+</FaqItem>
+
+<FaqItem q="O servidor descobre meu saldo durante a sincronização?">
+
+Não. O servidor envia blocos compactos e não vê quais saídas são descriptografadas para você. O que um servidor de carteira leve ainda pode observar está explicado na página [Nós lightwallet](/zcash-tech/lightwallet-nodes).
+
+</FaqItem>
+
+<FaqItem q="Posso gastar antes de a sincronização terminar?">
+
+Em carteiras que fazem varredura não linear, sim, para as notes que a carteira já encontrou. O histórico mais antigo ainda pode estar sendo carregado.
+
+</FaqItem>
+
+<FaqItem q="A sincronização vai ficar mais rápida?">
+
+Várias equipes estão trabalhando nisso e algumas publicam benchmarks, mas esses números são dos próprios projetos. Abordagens que evitam totalmente a varredura, como a recuperação com ocultação e Tachyon, são pesquisas ou propostas e ainda não estão ativas.
+
+</FaqItem>
 
 ## Páginas relacionadas
 
-- [Nós de carteiras leves](/zcash-tech/lightwallet-nodes) — a infraestrutura lightwalletd da qual as carteiras leves dependem.
-- [Chaves de visualização](/zcash-tech/viewing-keys) — as chaves que as carteiras usam para detectar e descriptografar suas próprias notes.
-- [Pepper Sync](/zcash-tech/pepper-sync) — outra abordagem para a sincronização de carteiras Zcash.
-- [FROST](/zcash-tech/frost) — autoridade de assinatura distribuída para o ZEC blindado.
+- [Nós lightwallet](/zcash-tech/lightwallet-nodes) - a infraestrutura de lightwalletd da qual as carteiras leves dependem
+- [Chaves de visualização](/zcash-tech/viewing-keys) - as chaves que as carteiras usam para detectar e descriptografar as próprias notes
+- [Pepper Sync](/zcash-tech/pepper-sync) - o mecanismo de sincronização de Zingo, com varredura não linear
+- [Recuperação de informações privadas](/zcash-tech/private-information-retrieval) - buscar dados sem revelar o que você pediu
+- [Projeto Tachyon](/zcash-tech/project-tachyon) - uma proposta para eliminar a descriptografia por tentativa
+- [Altura de referência da carteira](/using-zcash/wallet-birthday-height) - o bloco a partir do qual a carteira começa a varrer quando você a restaura
+- [FROST](/zcash-tech/frost) - autoridade distribuída de assinatura para ZEC blindadas
+
+## Recursos
+
+- [Slipstream sobre GitHub](https://github.com/zodl-inc/slipstream)
+- [DAGSync: carteiras Zcash com consciência de grafos](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/)
+- [Recuperação de mensagens com ocultação](https://zfnd.org/oblivious-message-retrieval/)
+- [Dinheiro privado escalável precisa de mensagens privadas escaláveis](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/)

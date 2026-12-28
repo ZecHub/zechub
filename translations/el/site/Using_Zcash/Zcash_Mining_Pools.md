@@ -85,13 +85,13 @@
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Λογότυπο Antpool" width="200" height="100"/>
 </a>
 
-- Ιστότοπος: [Antpool](https://v3.antpool.com/home)
+- Ιστότοπος: [AntPool](https://v3.antpool.com/home)
 - Ιδιωτικές πληρωμές: Όχι
 - Τύπος pool: Πληρωμή ανά share
 - Τέλη pool: 3%
@@ -161,6 +161,16 @@
 - Τύπος pool: Πληρωμή ανά τελευταία N shares (PPLNS)
 - Τέλη pool: 1%
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="Λογότυπο MineZec" width="200" height="100"/>
+</a>
+
+- Ιστότοπος: [MineZec](https://minezec.org/)
+- Ιδιωτικές πληρωμές: Παραθέτει pool που υποστηρίζουν θωρακισμένες πληρωμές, ενοποιημένες διευθύνσεις (u1) και θωρακισμένες ανταμοιβές coinbase
+- Τύπος pool: Κατάλογος εξόρυξης pool / ανεξάρτητος εκπαιδευτικός πόρος
+- Τέλη pool: 0% - 3%
 
 ---
 

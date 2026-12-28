@@ -1,7 +1,5 @@
 # Zcash 배경화면 갤러리
 
-[인포그래픽](/glossary-and-faqs/gallery/infographics)
+데스크톱용 Zcash 배경화면을 무료로 제공합니다. 각 이미지는 1920 × 1080 크기입니다. 하나를 선택해 미리 보고 원본 크기 파일을 다운로드하세요.
 
 <Gallery />
-
----

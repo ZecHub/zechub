@@ -1,126 +1,62 @@
-# Zero to Zero Knowledge: Trusted Execution Environments (TEEs)
+# Zero to Zero Knowledge: Lingkungan Eksekusi Tepercaya (TEE)
 
-**Seri:** Zero to Zero Knowledge
+**Seri:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Zero to Zero Knowledge kembali hadir dengan topik baru!  
-Minggu ini kita mengeksplorasi **Trusted Execution Environments (TEEs)** - bagaimana teknologi ini digunakan dalam koin privasi dan aplikasi blockchain lainnya.
+Lingkungan Eksekusi Tepercaya (TEE) adalah area terlindungi pada prosesor tempat kode dapat dijalankan pada data yang tidak dapat dibaca oleh bagian mesin lainnya, termasuk pemilik dan sistem operasinya. Beberapa blockchain menggunakan TEE untuk mendapatkan privasi. Zcash tidak menggunakannya: sistem ini mengandalkan zero-knowledge proof. Halaman ini menjelaskan cara kerja TEE, penggunaannya dalam blockchain, dan kompromi yang perlu dipertimbangkan.
 
-![Trusted Execution Environments intro](/content-images/Fquj-h2WcAIgSnL-b80c8614cd.webp)
+## Mengapa blockchain dan TEE dipasangkan
 
----
+Kedua teknologi ini memiliki keunggulan yang berlawanan:
 
-## TEEs dan Blockchain: Properti Komplementer
+| | Blockchain | TEE |
+|---|---|---|
+| Ketersediaan dan persistensi state | Ya | Tidak: enclave tidak menyimpan state sendiri |
+| Verifikasi publik atas seluruh state | Ya | Tidak |
+| Komputasi privat yang intensif | Terbatas | Ya |
 
-Blockchain dan TEE memiliki kekuatan yang sangat saling melengkapi:
+Desain yang menggabungkan keduanya dapat menjalankan komputasi privat di dalam enclave, sementara blockchain menyimpan state dan catatan publik.
 
-- **Blockchain** menjamin ketersediaan, persistensi state, dan memungkinkan verifikasi publik terhadap seluruh state - namun memiliki daya komputasi yang terbatas.
-- **TEE** dapat melakukan tugas komputasi intensif secara privat - namun tidak memiliki persistensi state bawaan.
+## Cara kerja TEE
 
-Bersama-sama, keduanya dapat menciptakan sistem penjaga privasi yang kuat.
+- **Enclave.** Kode dan data di dalam enclave dienkripsi saat berada di memori dan hanya didekripsi di dalam prosesor.
+- **Attestation jarak jauh.** Enclave dapat membuktikan kepada pihak jarak jauh bahwa enclave tersebut merupakan perangkat keras aman yang asli, aplikasi yang diharapkan sedang berjalan, dan enclave belum dirusak. Attestation mengandalkan private key yang disimpan oleh perangkat keras dan tidak dapat dibaca dari luar.
+- **Penyegelan data.** Karena enclave tidak memiliki penyimpanan persisten, enclave mengenkripsi data dengan key yang diturunkan dari CPU sebelum menyimpannya di luar. Hanya sistem yang sama yang dapat membuka segelnya.
 
----
+## Contoh dalam blockchain
 
-## Secret Network: Privasi Berbasis TEE
+**Secret Network** adalah blockchain SDK Cosmos yang validatornya menjalankan enclave SGX Intel. Transaksi diproses di dalam enclave dan data hanya didekripsi di sana, sehingga kontrak dapat memproses input, output, dan state yang terenkripsi. Seed enkripsi konsensus disimpan di dalam TEE setiap validator, dan kontrak menggunakan key enkripsi unik.
 
-**Secret Network** memanfaatkan teknologi TEE (khususnya Intel SGX) untuk melakukan komputasi pada input, output, dan state yang terenkripsi.
+**Oasis Network** menawarkan smart contract rahasia melalui ParaTime Sapphire. Data terenkripsi masuk ke TEE bersama kontrak, didekripsi dan diproses di sana, lalu dienkripsi kembali sebelum keluar.
 
-Setiap node validator menjalankan chip Intel SGX. Lapisan konsensus dan komputasi digabungkan:
+## TEE dan key validator
 
-- Transaksi diproses di dalam enclave yang aman.  
-- Data hanya didekripsi **di dalam TEE**.
+Validator proof-of-stake harus menjaga kerahasiaan key penandatanganannya, tetap online, dan menghindari penandatanganan pesan yang saling bertentangan, yang dapat berujung pada slashing. TEE dapat menyimpan dan menggunakan key tersebut tanpa menampilkannya dalam bentuk plaintext, dan inilah salah satu alasan TEE digunakan dalam desain proof-of-stake.
 
-Ini berbeda dari Zcash, yang menggunakan **zero-knowledge proofs** untuk privasi. Di Zcash, transaksi terlindungi disiarkan dan divalidasi secara publik tanpa ada data tambahan yang diungkapkan ke jaringan. Zcash Shielded Assets mengikuti prinsip yang sama.
+## Batasan dan risiko
 
-![Secret Network TEE diagram](/content-images/FqulPjNX0AEfjRp-c7085732a2.webp)
+Privasi yang bergantung pada TEE juga bergantung pada kepercayaan terhadap vendor chip dan perangkat kerasnya. Kepercayaan tersebut telah diuji:
 
-Untuk penjelasan mendalam tentang bagaimana TEE diimplementasikan pada Secret Network, bacalah artikel luar biasa oleh @l_woetzel ini:  
-https://carter-woetzel.medium.com/secret-network-tees-lets-talk-fud-vulnerability-33ca94b6df38
+- **Serangan side-channel dan fisik.** Peneliti berulang kali berhasil mengekstrak rahasia dari TEE. Pada Oktober 2025, serangan *TEE.Fail* menunjukkan bahwa dengan perangkat khusus yang ditempatkan di antara prosesor dan memori DDR5, penyerang yang memiliki akses fisik dapat mengekstrak key dari SGX dan TDX Intel, serta AMD SEV-SNP. Key attestation yang diekstrak dapat memungkinkan penyerang menyamar sebagai perangkat keras aman yang asli. Lihat [laporan The Hacker News](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html).
+- **Posisi vendor.** Intel dan AMD menyatakan bahwa serangan fisik berada di luar cakupan perlindungan produk ini. Peneliti melaporkan tidak menemukan bukti bahwa serangan tersebut telah digunakan di dunia nyata.
+- **Maknanya.** TEE paling kuat dalam menghadapi penyerang jarak jauh. Operator node yang memiliki akses fisik ke mesin merupakan model ancaman yang berbeda.
 
----
+## Perbandingan dengan Zcash
 
-## Bagaimana Secret Network Mengamankan Key dan State
+| | Privasi berbasis TEE | Zcash pool terlindungi |
+|---|---|---|
+| Sumber privasi | Isolasi perangkat keras | Zero-knowledge proof |
+| Hal yang harus Anda percayai | Vendor chip, attestation, dan keamanan fisik node | Kriptografi dan implementasi protokol |
+| Data yang terlihat oleh validator | Didekripsi di dalam enclave | Tidak tersedia: validator hanya memeriksa proof |
+| Jika perangkat keras diretas | Data dapat terekspos | Tidak berlaku |
 
-- **consensus encryption seed** dari jaringan disimpan di dalam TEE setiap validator.
-- Kontrak menggunakan kunci enkripsi unik yang tidak dapat dipalsukan.
-- Kontrak rahasia berjalan pada modul komputasi SDK Cosmos tetapi mendukung input/output dan state yang terenkripsi.
+Di Zcash, transaksi terlindungi disiarkan dan diperiksa secara publik, dan proof tidak mengungkapkan apa pun selain validitasnya. Zcash Aset Terlindungi mengikuti model yang sama.
 
----
+## Zcash dan proof-of-stake
 
-## Remote Attestation
+Zcash penelitian tentang proof-of-stake telah menghasilkan [Crosslink](/zcash-tech/crosslink-protocol), sebuah protokol hibrida yang diusulkan untuk menambahkan lapisan finalitas proof-of-stake ke blockchain proof-of-work milik Zcash. Lihat halaman tersebut untuk mengetahui desain dan statusnya.
 
-**Remote Attestation** adalah proses untuk membuktikan bahwa sebuah enclave sedang berjalan di dalam lingkungan perangkat keras aman yang asli.
+## Bacaan lebih lanjut
 
-Ini memungkinkan pihak jarak jauh untuk memverifikasi:
-- Aplikasi yang benar sedang berjalan  
-- Aplikasi tidak telah dimodifikasi  
-- Aplikasi sedang dieksekusi secara aman di dalam enclave Intel SGX
-
-![Remote Attestation explanation](/content-images/FqumRjoWwAAeT-M-6eff73af4d.webp)
-
-Enclave juga berisi kunci penandatanganan dan atestasi privat yang tidak dapat diakses dari luar.
-
-![Enclave key protection](/content-images/Fqumv83XoAQq-MO-47c3ab77e0.webp)
-
----
-
-## Penyegelan Data
-
-Karena enclave bersifat stateless, data terkadang harus disimpan di luar dalam memori yang tidak tepercaya.
-
-**Data Sealing** mengenkripsi data di dalam enclave menggunakan kunci yang diturunkan dari CPU. Blok terenkripsi tersebut hanya dapat dibuka kembali pada **sistem yang sama**.
-
-![Data Sealing diagram](/content-images/FqunBwyWYAA-TR3-933c2b0e6f.webp)
-
----
-
-## Oasis Network
-
-**Oasis Network** juga menggunakan TEE melalui ParaTime rahasianya (misalnya Sapphire dan Cipher).
-
-Data terenkripsi masuk ke dalam TEE bersama dengan smart contract. Data tersebut didekripsi, diproses, dan dienkripsi kembali sebelum meninggalkan enclave.
-
-![Oasis Network TEE flow](/content-images/FqunJRDXwAMt4Ob-0e7969c7a8.webp)
-
----
-
-## TEEs dalam Jaringan Proof-of-Stake
-
-Banyak blockchain Proof-of-Stake (termasuk Secret dan Oasis) menggunakan **Tendermint** sebagai kerangka kerja konsensus mereka.
-
-Untuk validator PoS:
-- Key harus dikelola secara aman dan tidak boleh pernah terekspos dalam bentuk plaintext.
-- Validator harus tetap online (berlaku penalti downtime).
-- Menandatangani pesan yang bertentangan dapat menyebabkan slashing.
-
-**TEEs** sangat ideal untuk menghasilkan dan menggunakan kunci validator secara aman.
-
-![Tendermint & PoS security](/content-images/Fqun0HEX0AAooxW-7f6163ae1e.webp)
-
----
-
-## Penelitian Zcash dan Proof-of-Stake
-
-Zcash sedang aktif meneliti migrasi ke Proof-of-Stake.
-
-- Baca penelitiannya: https://electriccoin.co/blog/zcash-proof-of-stake-research/  
-- Tonton segmen dari Zcash Foundation Community Call ini yang menjelaskan berbagai desain PoS dan implikasi privasinya:
-  
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/22a-ROcb3AQ"
-    title="Desain PoS"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div >
-
----
-
-**Thread Asli oleh ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1633579659282587651
-
----
-
-*Halaman ini disusun dari utas asli Zero to Zero Knowledge untuk wiki ZecHub.*
+- [Crosslink Protokol](/zcash-tech/crosslink-protocol)
+- [The Hacker News: Serangan side-channel TEE.Fail](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): seluruh seri

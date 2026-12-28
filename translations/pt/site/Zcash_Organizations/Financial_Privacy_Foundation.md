@@ -1,40 +1,69 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Financial_Privacy_Foundation.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+# Fundação de Privacidade Financeira
 
-# Financial Privacy Foundation (FPF)
-![FPF](/content-images/FPFgrants-226bdea4bb.webp)
+A **Fundação de Privacidade Financeira (FPF)** é uma organização independente sem fins lucrativos sediada nas Ilhas Cayman. Ela realiza o trabalho jurídico, financeiro e administrativo para Zcash equipes que não têm uma empresa própria e recebe e paga os fundos por conta de [Subsídios da Comunidade Zcash](/zcash-organizations/zcash-community-grants).
 
-## Sobre a FPF
-A Financial Privacy Foundation (FPF) é uma organização sem fins lucrativos constituída nas Ilhas Cayman. O principal objetivo da FPF é educar e capacitar indivíduos e comunidades para que assumam o controle da sua privacidade e segurança financeira. A FPF também está comprometida em promover um sistema financeiro justo e equitativo que respeite a privacidade pessoal. A principal atividade da FPF relacionada à privacidade financeira é fornecer a indivíduos e comunidades informações, recursos e apoio para proteger e otimizar a sua privacidade financeira. O Financial Privacy Fund (FPF) está criando um programa de subsídios chamado FPF X FPF.
+<OrgLinks items='[{"label": "Website", "href": "https://www.financialprivacyfoundation.org"}, {"label": "Grants", "href": "https://www.financialprivacyfoundation.org/grants"}]' />
 
-##  Informações sobre o FPF X FPF
+## O que a FPF faz
 
- O FPF X FPF é o primeiro programa experimental de subsídios da FPF, o Financial Privacy Fund (FPF x FPF). O programa financiará projetos de engenharia dentro do ecossistema Zcash que estejam perto da conclusão, ou projetos que contribuam imediatamente para o ecossistema e possam ser concluídos dentro dos limites de prazo e financiamento estabelecidos. O FPF X FPF está sendo lançado com fundos bem limitados para aprimorar o processo de concessão de subsídios e espera lançar rodadas futuras. 
+| Função | O que a FPF faz | Base |
+|---|---|---|
+| Zcash Community Grants | Recebe e administra os 8% do subsídio de bloco reservados para ZCG e paga subsídios e parcelas por marcos | [ZIP 1015](https://zips.z.cash/zip-1015) e [ZIP 1016](https://zips.z.cash/zip-1016) |
+| Subsídios retroativos direcionados por detentores de moedas | Conduz o processo de inscrição: envios, relatórios, um resumo antes de cada votação e verificações de KYC | [Programa de subsídios retroativos](/zcash-organizations/coinholder-directed-retroactive-grants) |
+| Apoio administrativo para equipes Zcash | Pro presta serviços jurídicos, financeiros e administrativos para que equipes não incorporadas possam se concentrar no desenvolvimento | [Relatório da FPF do 1.º trimestre de 2026](https://forum.zcashcommunity.com/t/fpf-q1-report-supplements/55722) |
 
+## Zcash Community Grants
 
-## [Programa de recompensas FPF x ZecHub - Post do blog](https://www.financialprivacyfoundation.org/post/partnership-announcement-zechub)
+ZIP 1015 define as obrigações da FPF para o fluxo de financiamento ZCG, e ZIP 1016 dá continuidade ao fluxo de 8% segundo as mesmas regras, assim que o fluxo original expirar. É uma sociedade limitada por garantia, constituída nas Ilhas Cayman. De acordo com ZIP, a FPF:
 
-## Detalhes do programa FPF X FPF 
+- recebe e administra os fundos ZCG e só pode gastá-los em subsídios e despesas razoavelmente relacionadas à gestão de ZCG, não em suas próprias operações;
+- registra os fundos como fundos restritos e mantém contas separadas para eles;
+- administra a remuneração dos membros do Comitê ZCG;
+- publica o painel ZCG, as atas das reuniões, relatórios trimestrais e anuais e um relatório financeiro anual;
+- deve explorar a possibilidade de transformar ZCG em uma organização independente, se isso for economicamente viável.
 
-Detalhes do programa FPF X FPF: o programa da FPF tem vários detalhes, que são:
+O Comitê ZCG toma as decisões de financiamento. Elas são finais e não precisam da aprovação do conselho da FPF, mas a FPF pode vetar uma decisão que viole a legislação das Ilhas Cayman ou suas obrigações de prestação de contas. O fluxo ZCG continua até o terceiro halving de Zcash. Consulte [Subsídios da Comunidade Zcash](/zcash-organizations/zcash-community-grants) para saber como se inscrever.
 
-- Valor do fundo: até US$ 50.000
-- Solicitação máxima: US$ 25.000
-- Requisitos de KYC: nenhum
-- Tipo de projeto: serão considerados apenas projetos de engenharia que possam beneficiar diretamente o ecossistema Zcash e que possam ser totalmente concluídos.
-- Pagamento: após a conclusão bem-sucedida do projeto
-- Data de lançamento: 18 de março de 2024
+## Subsídios retroativos
 
-## Processo de solicitação de subsídio 
+A FPF também administra o [Programa de Subsídios Retroativos Dirigidos pelos Detentores de Moedas](/zcash-organizations/coinholder-directed-retroactive-grants). Ela cuida dos envios e dos relatórios, publica um resumo de cada rodada antes da votação dos detentores de ZEC e realiza verificações de KYC antes de pagamentos acima de USD 50,000. Os detentores de ZEC decidem quais subsídios serão financiados.
 
-O processo de solicitação de subsídio do FPF X FPF inclui várias etapas. Primeiro, os candidatos devem se inscrever para o subsídio pelo formulário seguro fornecido. Em seguida, a FPF analisará a elegibilidade da solicitação, e os candidatos serão notificados sobre a sua situação em até 5 dias corridos após o prazo final de inscrição. Depois, um comitê de avaliação ad hoc analisará e decidirá sobre a concessão do subsídio em até 20 dias corridos após o prazo final de envio. Os detalhes dos subsídios concedidos serão publicados no site da FPF, para garantir transparência e prestação de contas.
+## Relatórios
 
-## Mais informações sobre o FPF X FPF 
+A FPF publica relatórios trimestrais no Fórum da Comunidade Zcash. O relatório do 1º trimestre de 2026 incluiu:
 
-Mais informações sobre o FPF X FPF podem ser encontradas no site do Financial Privacy Fun (FPF) [aqui](https://www.financialprivacyfoundation.org/grants) e, se você ainda tiver curiosidade sobre o programa FPF X FPF, pode consultar o documento de perguntas frequentes aqui: [Perguntas frequentes](https://www.financialprivacyfoundation.org/_files/ugd/9ba471_16b6c85b5eb645c9847536d2fdb72434.pdf). 
+- 14 subsídios e contratos com prestadores independentes aprovados no trimestre, com cerca de USD 650,000 em novos subsídios aprovados;
+- 68 inscrições recebidas e 62 parcelas por marcos pagas;
+- um estudo de viabilidade sobre transformar ZCG em uma organização independente, conforme solicitado à FPF por ZIP 1015. O estudo concluiu que uma Fundação ZCG separada seria viável, mas esperava que os custos administrativos aumentassem de 50 a 70 por cento, e a FPF recomendou manter o modelo atual e reavaliá-lo perto do halving de 2028.
 
-Se você tiver interesse em se tornar um avaliador voluntário nesta rodada do programa FPF X FPF, acesse este [link](https://www.financialprivacyfoundation.org/_files/ugd/9ba471_679a364148984518be3b728cf1df04d8.pdf). Para outras dúvidas sobre o programa de subsídios FPF X FPF, você pode perguntar diretamente enviando um e-mail para a [FPF](mailto:info@financialprivacyfoundation.org).
+Leia o [Relatório do 1º trimestre de 2026 e suplementos](https://forum.zcashcommunity.com/t/fpf-q1-report-supplements/55722) completo no fórum.
 
-## Recursos 
-[Financial Privacy Fund](https://www.financialprivacyfoundation.org/_files/ugd/9ba471_679a364148984518be3b728cf1df04d8.pdf)
+## Programa de subsídios FPF x FPF (2024)
+
+A FPF lançou um programa experimental de subsídios em 18 March 2024, chamado FPF x FPF, com fundos muito limitados para que pudesse aperfeiçoar seu processo de concessão de subsídios. Financiou projetos de engenharia que beneficiam o ecossistema Zcash e podiam ser concluídos integralmente dentro dos limites do programa.
+
+| Detalhe | FPF x FPF (rodada de 2024) |
+|---|---|
+| Financiamento total | Até USD 50,000 |
+| Solicitação máxima | USD 25,000 |
+| KYC | Nenhum |
+| Pagamento | Após a conclusão bem-sucedida do projeto |
+
+Os candidatos eram informados sobre sua elegibilidade em até 5 dias corridos após o prazo final, e um comitê de avaliação ad hoc decidia sobre os subsídios em até 20 dias corridos. Esta descrição se refere à rodada de 2024. Consulte [página de subsídios da FPF](https://www.financialprivacyfoundation.org/grants) para saber a situação de qualquer programa e [Anúncio de recompensa da FPF e do ZecHub](https://www.financialprivacyfoundation.org/post/partnership-announcement-zechub) para informações sobre a parceria com ZecHub.
+
+## Contato
+
+Dúvidas sobre os programas da FPF podem ser enviadas para info@financialprivacyfoundation.org.
+
+## Páginas relacionadas
+
+- [Subsídios da Comunidade Zcash](/zcash-organizations/zcash-community-grants): o programa de subsídios administrado pela FPF
+- [Subsídios Retroativos Direcionados pelos Detentores de Moedas](/zcash-organizations/coinholder-directed-retroactive-grants): subsídios para trabalho concluído, decididos pelos detentores de ZEC
+- [Fundo de Desenvolvimento](/start-here/development-fund): como as recompensas de bloco financiaram o desenvolvimento de Zcash
+- [Visão geral do financiamento e da governança da Zcash](/zcash-community/zcash-governance): quem financia e governa Zcash atualmente
+
+## Fontes
+
+- [ZIP 1015: Alocação do Subsídio de Bloco para Financiamento Não Direto do Desenvolvimento](https://zips.z.cash/zip-1015) e [ZIP 1016](https://zips.z.cash/zip-1016)
+- [Relatório do 1º trimestre da FPF + suplementos](https://forum.zcashcommunity.com/t/fpf-q1-report-supplements/55722), Fórum da Comunidade Zcash
+- [Chamada de Propostas: Programa de Subsídios Retroativos Direcionados por Detentores de Moedas Q3](https://forum.zcashcommunity.com/t/call-for-proposals-coinholder-directed-retroactive-grants-program-q3/56885)

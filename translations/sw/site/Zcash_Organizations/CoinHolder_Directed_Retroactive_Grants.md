@@ -1,103 +1,77 @@
-# Ruzuku za Kurudi Nyuma Zinazoelekezwa na Wamiliki wa Sarafu [Coinholder-Directed Retroactive Grants]
+# Ruzuku za Baada ya Kazi Zinazoelekezwa na Wamiliki wa Sarafu (Coinholder-Directed Retroactive Grants)
 
-**Mpango wa Ruzuku za Kurudi Nyuma Zinazoelekezwa na Wamiliki wa Sarafu** hufadhili kazi iliyokamilika ambayo imetoa thamani inayoweza kuthibitishwa kwa mfumo ikolojia wa Zcash.
+**Programu ya Ruzuku za Baada ya Kazi Zinazoelekezwa na Wamiliki wa Sarafu** hulipia kazi ambazo tayari zimekamilika. Watu wanaomiliki ZEC hupiga kura kuhusu kila ombi, na fedha hutoka kwenye Mfuko Unaodhibitiwa na Wamiliki wa Sarafu (Coinholder-Controlled Fund), mojawapo ya mikondo miwili ya ufadhili iliyoanzishwa na [ZIP 1016](https://zips.z.cash/zip-1016).
 
-Huchota kutoka **Mfuko Unaodhibitiwa na Wamiliki wa Sarafu** (12% ya zawadi za block [block rewards] + mbegu ya Kisanduku cha Mfuko wa Maendeleo Ulioahirishwa), ulioanzishwa na ZIP 1016 na kuanzishwa katika NU6.1 (Novemba 2025). 
+## Jinsi programu inavyofadhiliwa
 
-Mpango huu huendeshwa kila robo mwaka hadi kupunguzwa kwa nusu [halving] kwa 3 (~2028). Fedha hushikiliwa kwa multisig na Mashirika ya Washikiliaji wa Funguo (kwa mfano, Shielded Labs, FPF).
+ZIP 1016 ilianza kutumika pamoja na [NU6.1](/zcash-tech/nu6-1) mnamo Novemba 2025. Inagawanya ufadhili wa maendeleo katika ruzuku ya block kati ya mikondo miwili, na yote miwili itaendelea hadi kupunguzwa kwa nusu kwa mara ya tatu kwa Zcash mnamo 2028.
 
----
+| Mkondo | Sehemu ya ruzuku ya block | Nani huamua | Madhumuni |
+|---|---|---|---|
+| [Zcash Community Grants](/zcash-organizations/zcash-community-grants) | 8% | Kamati ya ZCG | Kazi inayopendekezwa, hulipiwa kulingana na hatua muhimu |
+| Mfuko Unaodhibitiwa na Wamiliki wa Sarafu | 12% | Wamiliki wa ZEC, kwa kura | Kazi ambayo tayari imekamilika |
 
-Ruzuku ni **za kurudi nyuma pekee** - zikituza michango ya zamani (kwa mfano, maendeleo, miunganisho, ujenzi wa jumuiya). Kazi inayopangwa kufanywa inapaswa kuomba kwa Zcash Community Grants (ZCG, 8% ya zawadi).
+Mfuko Unaodhibitiwa na Wamiliki wa Sarafu ulianzishwa kwa sarafu zilizokuwa zimekusanyika katika Kisanduku cha Kufungia cha Mfuko wa Maendeleo Ulioahirishwa (tazama [Mfuko wa Maendeleo](/start-here/development-fund)). Fedha zake zinahifadhiwa kwenye pochi ya sahihi nyingi na **Mashirika Yanayomiliki Funguo**, ambayo yamefungwa kisheria kutekeleza maamuzi yaliyoidhinishwa na wamiliki wa sarafu. ZIP 1016 hayataji mashirika hayo, kwa hiyo matangazo ya programu kwa kila awamu ndiyo mahali pa kuangalia ni nani anayehudumu kwa sasa. [Shirika la Faragha ya Kifedha](/zcash-organizations/financial-privacy-foundation) huendesha mchakato wa kutuma maombi: hushughulikia maombi na ripoti, huchapisha muhtasari kabla ya kila kura na kufanya ukaguzi wa KYC.
 
----
+## Kazi zinazostahili
 
-## Maombi Yanayostahiki
+- **Kazi iliyokamilika pekee.** Programu haifadhili kazi zinazopendekezwa au zinazoendelea. Kazi lazima iwe imekamilika na iweze kuthibitishwa hadharani wakati ombi linawasilishwa.
+- **Mtu yeyote anaweza kutuma ombi.** Unaweza kutuma ombi kwa ajili ya kazi yako mwenyewe au kuteua mtu mwingine, kampuni au mradi.
+- **Hakuna kikomo maalum.** Programu haiweki kiwango cha juu cha ombi.
+- **Hakuna vigezo vya kupimia alama.** Kila mwenye sarafu huamua kama kazi hiyo ilistahili kulipiwa. Viungo vya msimbo, ripoti, takwimu za matumizi au ushahidi mwingine wa umma hurahisisha uamuzi huo.
+- **Unatafuta ufadhili wa kazi ya baadaye?** Tuma ombi kwa [Zcash Community Grants](/zcash-organizations/zcash-community-grants) badala yake. Pendekezo ambalo wamiliki wa sarafu wamelikataa pia linaweza kupitia mfumo wa ZCG unaotegemea hatua muhimu.
 
-**Lengo**:
+## Jinsi ya kutuma ombi
 
-Kazi iliyokamilika, inayoweza kuthibitishwa hadharani, inayonufaisha Zcash (faragha [privacy], utumiaji, zana, usalama).
+1. **Jaza kiolezo cha pendekezo kwenye GitHub.** Hiki ni kiolezo cha suala la ombi la ruzuku katika hazina ya ruzuku kwa wamiliki wa sarafu ya Shirika la Faragha ya Kifedha.
+2. **Chapisha pendekezo kwenye Zcash Jukwaa la Jumuiya.** Nakili na uliweke kwenye mazungumzo mapya katika kategoria ya Ruzuku za Jumuiya, sehemu ya Ruzuku za Baada ya Kazi, ili jumuiya iweze kutoa maoni.
+3. **Wasilisha kabla ya tarehe ya mwisho ya awamu.** Kila awamu hutangaza mwito wake wa mapendekezo na tarehe ya mwisho kwenye jukwaa.
+4. **Jibu maswali katika kipindi cha ukaguzi.**
 
-**Vigezo** (wamiliki wa sarafu hutathmini):
+Mambo mawili ya kuzingatia:
 
-  - Athari iliyoonyeshwa na thamani iliyotolewa.
-  - Ulinganifu na maadili ya Zcash (faragha, ugatuzi [decentralization]).
-  - Ushahidi wa uwazi [transparent evidence] (msimbo, ripoti, vipimo).
+- Maombi huonyeshwa kwa USD lakini hulipwa kwa ZEC za faragha, kwa hiyo kiasi unachopokea kinaweza kubadilika kulingana na kiwango cha ubadilishaji.
+- Ruzuku zinazozidi USD 50,000 zinahitaji ukaguzi wa KYC na Shirika la Faragha ya Kifedha kabla ya malipo.
 
+## Ratiba ya awamu
 
-**Hakuna vikwazo**: 
+| Hatua | Kinachotokea |
+|---|---|
+| Mwito wa mapendekezo | Jukwaa hutangaza awamu pamoja na tarehe ya mwisho ya kuwasilisha maombi. |
+| Ukaguzi | Maombi huwa wazi kwa ukaguzi wa jumuiya kwa angalau siku 30, na muhtasari huchapishwa kabla ya kura kuanza. |
+| Kura | Wamiliki wa ZEC hupiga kura kuhusu kila pendekezo. Katika awamu za hivi karibuni, kura imekuwa wazi kwa takriban wiki 2. |
+| Malipo | Mashirika Yanayomiliki Funguo husaini malipo ya ruzuku zilizoidhinishwa, isipokuwa kama kura ya turufu itatumika. |
 
-Mtu yeyote (watu binafsi, timu, mashirika) anaweza kuomba au kuteuliwa.
+## Jinsi upigaji kura unavyofanya kazi
 
-**Mapendekezo yanayoshindana**: 
+- Kila pendekezo huwa na kura yake ya Ndiyo/Hapana.
+- Kura huhesabiwa tu ikiwa angalau **ZEC 420,000**, takriban 2% ya jumla ya sarafu zitakazokuwepo hatimaye, zitashiriki.
+- Wingi wa kawaida (simple majority) huidhinisha pendekezo.
+- Kura ni huru moja kutoka nyingine, kwa hiyo sarafu zilezile zinaweza kutumiwa katika kila kura.
+- Ikiwa mapendekezo yanashindania ufadhili uleule, kila moja hupigiwa kura kivyake, na pendekezo lililoidhinishwa ambalo ZEC nyingi zaidi zimewekwa kwa ajili yake ndilo hushinda.
+- Wamiliki wa sarafu hawalazimiki kufadhili chochote. Wanaweza kuacha fedha bila kuzitumia.
 
-Hupigiwa kura kando; pendekezo lenye uungwaji mkono wa juu zaidi wa ZEC hushinda.
+Kwa maelezo kuhusu jinsi kura za faragha za wamiliki wa ZEC, zinazopimwa kulingana na kiasi cha sarafu walichoweka, zinavyofanya kazi, tazama [Upigaji Kura wa Wamiliki wa Sarafu za Faragha](/zcash-tech/shielded-coinholder-voting).
 
-**Veto inawezekana**: 
+## Kura ya turufu ya Wamiliki wa Funguo
 
-Na Washikiliaji wa Funguo kwa masuala ya kisheria au madhara kwa watumiaji/jumuiya (mara chache, kwa maelezo).
+Mashirika Yanayomiliki Funguo yanaweza kuzuia ruzuku ambayo wamiliki wa sarafu wameidhinisha katika hali 2:
 
-## Jinsi ya Kuwasilisha Ombi
+- Shirika lolote kati yao likitangaza kwamba kuifadhili kutavunja wajibu wake wa kisheria au wa kuripoti, au
+- Mashirika 2 au zaidi kati yao yakitangaza pingamizi la msingi.
 
-**Andaa Pendekezo**:
+Hayawezi kubatilisha uamuzi wa kukataa: pendekezo ambalo wamiliki wa sarafu wamepiga kura ya kulikataa hubaki limekataliwa.
 
-- Eleza kazi iliyokamilika, athari, ushahidi (viungo, bidhaa zilizowasilishwa).
-- Bainisha kiasi kinachoombwa (sawa na ZEC/USD) na uhalalishaji.
-- Jumuisha anwani ya malipo na mawasiliano.
+## Kurasa zinazohusiana
 
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): ufadhili wa kazi inayopendekezwa
+- [Shirika la Faragha ya Kifedha](/zcash-organizations/financial-privacy-foundation): huendesha mchakato wa kutuma maombi
+- [Zcash Labs](/zcash-organizations/zcash-labs): hutafuta kurejeshewa gharama kupitia programu hii kwa kazi inazofadhili yenyewe
+- [Mfuko wa Maendeleo](/start-here/development-fund): chanzo cha mikondo ya ufadhili
 
-**Wasilisha**:
+## Vyanzo
 
-
-- Chapisha kwenye Jukwaa la Jumuiya la Zcash (forum.zcashcommunity.com) katika sehemu ya Ruzuku.
-- Kichwa: “[Ruzuku ya Kurudi Nyuma] - [Jina la Mradi]”.
-- Tumia muundo wazi wa markdown.
-
-
-**Tarehe ya Mwisho**:
-
-
-- Kila robo mwaka; hutangazwa kwenye jukwaa/X (kwa mfano, Q4 2025: Oktoba 12, 2025, 11:59 PM UTC).
-- Mawasilisho ya kuchelewa: Wasilisha tena katika awamu inayofuata au omba kwa ZCG.
-
-
-**Shiriki**:
-
-Jibu maswali ya jumuiya wakati wa mapitio ya siku 30.
-
-#### Dokezo: Husimamiwa na FPF (uzingatiaji wa sheria, mawasiliano); mapendekezo hukusanywa kwenye GitHub ili yaonekane.
-
-## Mchakato wa Kupiga Kura na Ratiba
-
-**Ratiba ya Kila Robo Mwaka** (kwa mfano, Q4 2025, Q1 2026):
-
-**Tarehe ya Mwisho ya Kuwasilisha**: 
-
-Katikati ya robo mwaka (hutangazwa).
-
-**Mapitio ya Siku 30**: 
-
-Huanza baada ya tarehe ya mwisho; majadiliano/maoni katika nyuzi za jukwaa (mara nyingi nyuzi ya muhtasari huundwa).
-
-**Kipindi cha Kupiga Kura**: 
-
-Hufuata mapitio (kwa mfano, ~wiki 1-2 mnamo Novemba kwa Q4).
-
-**Matokeo na Utoaji wa Fedha**: 
-
-Muda mfupi baadaye; ruzuku zilizoidhinishwa hulipwa kulingana na masharti (KYC kwa >$50k).
-
-**Kupiga Kura**:
-
-  - Wamiliki wa sarafu hupiga kura kwa kutumia mali za ZEC (hakuna kipindi cha kufunga; bwawa la Orchard linastahiki).
-  - Utaratibu: Upigaji kura uliogatuliwa [Decentralized] (kwa mfano, kupitia mamlaka za kupiga kura).
-  - **Idhini**: Kiwango cha chini cha 420,000 ZEC cha washiriki + wengi wa kawaida wa kura za ndiyo.
-  - Kura huru; sarafu zinaweza kutumika tena katika mapendekezo mbalimbali.
-  - Matokeo ya umma, ya uwazi [transparent].
-
-
-#### Dokezo: **Awamu ya Sasa (kuanzia Januari 5, 2026)**: Q4 2025 imekamilika (kura ya Novemba); mawasilisho ya Q1 2026 yanatarajiwa hivi karibuni - fuatilia jukwaa kwa matangazo.
-
-## Sasisho za Hivi Karibuni: 
-
-Angalia Sehemu ya Ruzuku ya Jukwaa la Jumuiya la [Zcash](https://forum.zcashcommunity.com/c/grants/32). Mchakato unaweza kubadilika kulingana na maoni ya jumuiya.
+- [ZIP 1016: Mfano wa Ufadhili wa Jumuiya na Wamiliki wa Sarafu](https://zips.z.cash/zip-1016)
+- [NU6.1: Programu ya Ruzuku za Baada ya Kazi Zinazoelekezwa na Wamiliki wa Sarafu](https://forum.zcashcommunity.com/t/nu6-1-coinholder-directed-retroactive-grants-program/51713), chapisho kuhusu muundo wa programu kwenye Zcash Jukwaa la Jumuiya
+- [Mwito wa Mapendekezo: Programu ya Ruzuku za Baada ya Kazi Zinazoelekezwa na Wamiliki wa Sarafu, Q3](https://forum.zcashcommunity.com/t/call-for-proposals-coinholder-directed-retroactive-grants-program-q3/56885), mfano wa tangazo la awamu
+- [Zcash Jukwaa la Jumuiya](https://forum.zcashcommunity.com/), ambako kila awamu hutangazwa

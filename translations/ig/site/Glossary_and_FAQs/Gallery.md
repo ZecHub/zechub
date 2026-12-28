@@ -1,7 +1,5 @@
-# Zcash Ụlọ Ngosi Akwụkwọ Mgbidi
+# Zcash Ụlọ Ngosi Onyonyo Ndabere (Wallpaper Gallery)
 
-[Ihe eserese na-akọwa ozi](/glossary-and-faqs/gallery/infographics)
+Ihe onyonyo ndabere (wallpapers) Zcash n'efu maka desktọpụ gị; nke ọ bụla bụ onyonyo 1920 × 1080. Họrọ otu ka ị hụchalụ ya ma budata faịlụ ya zuru oke.
 
 <Gallery />
-
----

@@ -2,62 +2,67 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash 基础
+# Zcash基础知识
 
-## TL;DR
+## 什么是ZEC？
 
-- **ZEC** 是一种以隐私 (privacy) 为先、构建于 Zcash blockchain 之上的数字货币
-- 与 Bitcoin 不同，ZEC 使用零知识 (zero-knowledge) 证明 (proof) 支持完全**屏蔽（私密）交易**
-- 您掌控自己的财务隐私：选择披露什么信息，以及向谁披露
-- Zcash 是开源、无需许可且去中心化的
+<iframe width="640" height="360" src="https://www.youtube.com/embed/J1Nr1VL5dGU" frameBorder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
 
----
+ZEC是Zcash blockchain 的数字货币。和 Bitcoin 一样，它可以在没有银行或其他中间方的情况下持有和发送。与 Bitcoin 不同，支付 [payment] 不一定要公开：网络可以验证支付，而无需知道谁向谁支付，或支付了多少。
 
-## 什么是 ZEC？
+#### 为什么隐私货币很重要？
 
+在 Bitcoin 这样的公有 blockchain 上，每笔支付都对所有人可见，而且地址 [address] 往往可以与现实中的人关联起来。任何知道你地址的人都能查看你的余额和交易记录。分析 blockchain 的公司会大规模地做这类分析。
 
-<iframe width="640" height="360" src="https://www.youtube.com/embed/J1Nr1VL5dGU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
----
-
-ZEC 是一种基于 Zcash blockchain 的数字货币。它是网络上最接近现金的形式。虽然它与 Bitcoin 具有许多相似特性，但它通过让用户进行完全私密的货币交易，解决了 Bitcoin 最大的缺陷。
-
-#### 为什么私密货币很重要？
-
-ZEC 让人们有机会无需许可地传输数据。拥有点对点、无需许可的货币系统，使人们能够独立于中心化实体储存价值或与他人交易。ZEC 让人们可以选择何时向他人披露其财务信息。
+现金不是这样运作的。Zcash让你可以选择何时披露财务信息，以及向谁披露。
 
 #### 资源
 
-[Zcash 与隐私的案例](https://www.zcashzeal.org/blog/the-case-for-zcash-amp-privacy)
+- [支持Zcash与隐私的理由](https://www.zcashzeal.org/blog/the-case-for-zcash-amp-privacy)
+- [屏蔽生态系统](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
+- [Zcash隐私建议](https://z.cash/support/security/privacy-security-recommendations/)
 
-[一个屏蔽生态系统](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
+## 什么是Zcash？
 
-[Zcash 隐私建议](https://z.cash/support/security/privacy-security-recommendations/)
-
-## 什么是 Zcash？
-
-Zcash 是 "Zerocash" 协议的一种实现。它是一个开源、基于 blockchain 的账本，具有复杂的零知识证明系统。它基于 Bitcoin 的代码，通过其证明系统保护 [交易元数据](https://nym.com/blog/what-is-metadata) 的机密性，专门提供更高标准的隐私。其核心是，Zcash 是私有数据所有权，并在交易发生时无需许可地进行转移。 
-
-#### 为什么这很重要？
-
-Zcash 解决了 Bitcoin 最大的缺陷：数据的私有所有权和转移。在 blockchain 应用和加密货币日益得到广泛接受的世界中，假名交易已不再是保护用户隐私的可行选择。监控应用正越来越广泛地用于分析 blockchain 交易。
-
-<a href="">
-    <img src="/content-images/Zcash-logo-1-26747e0dd3.webp" alt="" width="60" height="60"/>
-</a>
+Zcash是一种开源 blockchain，实现了Zerocash协议，使用零知识 [zero-knowledge] 证明 [proof]（zk-SNARKs）来保护[交易 [transaction]元数据](https://nym.com/blog/what-is-metadata)。它最初的节点 [node] 软件源自 Bitcoin 的代码库，网络至今仍使用工作量证明机制，且总量上限为 2100 万枚。隐私 [privacy] 是两者的主要区别。
 
 #### 资源
 
-[基础知识](https://z.cash/the-basics/)
+- [基础知识](https://z.cash/the-basics/)
+- [运作方式](https://z.cash/technology/)
 
-[其工作原理](https://z.cash/technology/)
+## 屏蔽与透明
+
+Zcash有两种地址，二者的区别决定了支付会透露多少信息。
+
+| | 透明 | 屏蔽 |
+|--|--|--|
+| 发送方 | 公开 | 隐藏 |
+| 接收方 | 公开 | 隐藏 |
+| 金额 | 公开 | 隐藏 |
+| 备忘录 | 无 | 最多 512 字节的加密 note |
+| 运作方式 | Bitcoin | 现金 |
+
+资金分别存放在不同的 pool 中：透明池和屏蔽池（Sprout、Sapling、Orchard和Ironwood）。在透明池与屏蔽池之间转移资金是公开的，转移金额也会公开。只有完全在屏蔽池内进行的转账才是完全私密的。[屏蔽池](/using-zcash/shielded-pools)页面会逐一介绍这些池，而[统一地址](/zcash-tech/unified-addresses)则说明一个地址如何涵盖多个池。
+
+## 按你的意愿披露
+
+Zcash上的隐私并不等同于保密。如果会计师、审计师或交易对手需要查看你的活动，你可以分享[viewing key](/zcash-tech/viewing-keys)。它只能只读访问一个账户，不能用于支出。分享之后就无法收回，因此请分享能够回答问题的最小范围密钥。
+
+## Zcash不能做到什么
+
+- 它不会默认让你匿名。使用透明地址，或以容易识别的金额、在容易识别的时间转入和转出屏蔽池，都可能留下踪迹。
+- 它不会隐藏交易的发生，只会隐藏交易中的内容。
+- 它无法保护已遭入侵的设备。请将助记词 [seed phrase] 离线保存并妥善保密。
 
 ---
 
 ## 相关页面
 
-- [新用户指南](/start-here/new-user-guide) — 面向新 ZEC 持有者的分步入门指南
-- [钱包](/using-zcash/wallets) — 选择一个屏蔽钱包来持有您的 ZEC
-- [购买 ZEC](/using-zcash/buying-zec) — 在何处以及如何获取 ZEC
-- [屏蔽池](/using-zcash/shielded-pools) — Zcash pool 如何保持交易私密
-- [zk-SNARKs](/zcash-tech/zk-snarks) — Zcash 隐私背后的密码学
+- [新用户指南](/start-here/new-user-guide) - 为新的ZEC持有者提供逐步入门指南
+- [钱包](/using-zcash/wallets) [wallet] - 选择屏蔽钱包来持有你的ZEC
+- [购买ZEC](/using-zcash/buying-zec) - 了解在哪里以及如何获取ZEC
+- [屏蔽池](/using-zcash/shielded-pools) - 了解Zcash池如何保护交易隐私
+- [统一地址](/zcash-tech/unified-addresses) - 一个地址对应多个池
+- [Viewing Key](/zcash-tech/viewing-keys) - 无需放弃支出控制权即可进行选择性披露 [selective disclosure]
+- [zk-SNARKs](/zcash-tech/zk-snarks) - Zcash隐私背后的密码学。

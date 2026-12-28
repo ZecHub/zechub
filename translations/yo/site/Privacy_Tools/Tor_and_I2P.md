@@ -3,101 +3,123 @@
 </a>
 
 
-# Idi ti Asiri fi Ṣe Pataki
 
-## TL;DR
+# Tor àti I2P
 
-- **Tor** darí ìrìnnà rẹ nípasẹ̀ àwọn relays mẹ́ta ó sì ń ṣiṣẹ́ fún àwọn iṣẹ́ wẹ́ẹ̀bù àti àwọn iṣẹ́ alubosa déédéé — lónìí ó jẹ́ àyípadà tó wúlò fún pípa àwọn ìsopọ̀ àpò ìpamọ́ mọ́ra àti wíwá kiri
-- **I2P** jẹ́ nẹ́tíwọ́ọ̀kì ìbòjú-ẹgbẹ́-sí-ẹgbẹ́ tí a fi ìkọ̀kọ̀ pamọ́ pátápátá tí a ṣe fún àwọn iṣẹ́ inú rẹ̀; **kò sí nọ́ńbà Zcash lọ́wọ́lọ́wọ́ tí ó ń sọ̀rọ̀ I2P ní ìbílẹ̀**
-- **Lórí fóònù alágbéka:** gbé àpò owó Zcash kan gba Tor kọjá ní ìgbà díẹ̀ pẹ̀lú Orbot ("Tor Ṣiṣẹ́")
-- **Ṣíṣiṣẹ́ nódù Zcash lórí Tor kò ṣeé ṣe ní báyìí:** `zcashd` dé òpin ìrànlọ́wọ́ ní ọjọ́ 18 oṣù keje ọdún 2026, àti pé ẹ̀yà ara ẹ̀rọ Zebra's Tor ṣì wà ní ìdúró ní òkè odò
-- Tor fi *ibi tí o wà* pamọ́, kì í ṣe *ohun tí o ṣe lórí ẹ̀wọ̀n* — àwọn ìṣòwò tí ó ṣe kedere yóò wà ní gbangba
+Tor àti I2P jẹ́ nẹ́tíwọ́ọ̀kì méjì tó ń fi ibi tí ìrìnàjò dátà rẹ ti wá pamọ́. Ojú-ìwé yìí ṣàlàyé bí wọ́n ṣe yàtọ̀, bí o ṣe lè darí Àpò Owó (wallet) Zcash rẹ lajúpọ̀ Tor, àti ohun tí kò ṣeé ṣe lónìí fún àwọn nódù Zcash.
 
-Ni akoko oni-nọmba, aabo aabo rẹ [ìpamọ́](https://www.privacyguides.org/en/) ti di ohun tó ṣe pàtàkì sí i. Bó tilẹ̀ jẹ́ pé àwọn kan lè wo ìpamọ́ gẹ́gẹ́ bí ohun tó ti sọnù, kò rí bẹ́ẹ̀. Ìpamọ́ rẹ wà nínú ewu, ó sì yẹ kó jẹ́ ohun tó ń fa àníyàn. Ìpamọ́ ní ìníyelórí pàtàkì ní ti agbára, àti rírí i dájú pé a lo agbára lọ́nà tó bójú mu ṣe pàtàkì.
+> **Ìdáhùn kúkúrú.** Tor ni àṣàyàn tó wúlò jù fún ṣíṣe Àpò Owó rẹ tàbí ìsopọ̀ ìwádìí lórí ayélujára di aláìlórúkọ. Kò sí nódù Zcash kankan lọ́wọ́lọ́wọ́ tó ń lo I2P. Kò ṣeé ṣe láti ṣiṣẹ́ nódù lórí Tor lọ́wọ́lọ́wọ́: zcashd dé òpin àkókò ìtìlẹ́yìn rẹ̀ ní ọjọ́ 18 Oṣù Keje ọdún 2026, àti pé ẹ̀yà Tor ti Zebra ṣì jẹ́ ohun tí a ti mú ṣiṣẹ́ kúrò ní ẹ̀ka àkọ́kọ́ rẹ̀. Tor ń fi *ibi tí o wà* pamọ́, kì í ṣe *ohun tí o ń ṣe lórí on-chain*, nítorí náà àwọn ìṣípò owó Gbangba ṣì jẹ́ ohun tí gbogbo ènìyàn lè rí.
 
-## Awọn Imọ-ẹrọ Tor & I2P
+## Àfiwé Tor àti I2P
+
+| | Tor | I2P |
+| --- | --- | --- |
+| Ohun tó jẹ́ | Nẹ́tíwọ́ọ̀kì tó ń darí ìrìnàjò dátà rẹ gba àwọn relé mẹ́ta kọjá | Nẹ́tíwọ́ọ̀kì àfikún ẹlẹgbẹ-si-ẹlẹgbẹ tí a ti ṣe ìṣàmìpamọ́ rẹ ní kíkún |
+| Ṣé ó lè dé ayélujára déédéé | Béẹ̀ ni, àti àwọn iṣẹ́ onion | Rárá, a ṣe é fún àwọn iṣẹ́ inú I2P (ìméèlì, ìfọ̀rọ̀wérọ̀, torrents) |
+| Ìtìlẹ́yìn Zcash | Àwọn Àpò Owó lè so mọ́ ọn; wo ìsọ̀rọ̀ tó wà ní ìsàlẹ̀ | Kò sí nódù Zcash lọ́wọ́lọ́wọ́ tó ń ṣe àtìlẹ́yìn fún un |
+| Ohun tó dára jù láti lò ó fún | Ṣíṣe àwọn ìsopọ̀ Àpò Owó àti ìwádìí lórí ayélujára di aláìlórúkọ | Dídé àwọn ojúlé àti iṣẹ́ láìṣí Àdírẹ́sì rẹ payá |
+
+Fún àfiwé ní kúlẹ̀kúlẹ̀, wo [àfiwé iṣẹ́ I2P pẹ̀lú Tor](https://geti2p.net/en/comparison/tor), àti ojú-ìwé [Privacy Guides nípa Tor](https://www.privacyguides.org/en/tor/).
 
 ## Tor
 
-[Tor](https://www.privacyguides.org/en/tor/?h=tor) jẹ́ irinṣẹ́ aṣojú tí ó ń lo nẹ́tíwọ́ọ̀kì Tor láti fi àwọn ìsopọ̀ sílẹ̀ fún àwọn ohun èlò. Tor ṣe àṣeyọrí èyí nípa ṣíṣe àtúnṣe ìrìnnà wọn nípasẹ̀ Tor, èyí sì ń mú kí ó sunwọ̀n síi [ìpamọ́ àti àìdánimọ̀](https://www.torproject.org/) fun awọn ohun elo wọnyi.
+[Tor](https://www.torproject.org/) jẹ́ nẹ́tíwọ́ọ̀kì aṣojú. Àwọn ohun èlò ìṣiṣẹ́ ń sopọ̀ mọ́ ọn, ó sì ń darí ìrìnàjò dátà wọn gba nẹ́tíwọ́ọ̀kì Tor kọjá, èyí tó ń fi àdírẹ́sì IP olùlò pamọ́ fún àwọn ojúlé àti olupin tí wọ́n bá ń bá sọ̀rọ̀.
 
-## Nẹ́tíwọ́ọ̀kì I2P
+### Darí Àpò Owó alágbèéká gba Tor kọjá pẹ̀lú Orbot
 
-Nẹ́tíwọ́ọ̀kì I2P, tí a tún mọ̀ sí [Iṣẹ́ Àgbékalẹ̀ Íńtánẹ́ẹ̀tì tí a kò le rí](https://geti2p.net/en/about/intro), jẹ́ nẹ́tíwọ́ọ̀kì ìbòjú-ẹgbẹ́ tí a fi ìkọ̀kọ̀ pa mọ́ pátápátá. Ó ń rí i dájú pé àwọn ohun tí a kọ sí, orísun, àti ibi tí a ń lọ fi àwọn ìránṣẹ́ pamọ́ fún àwọn olùwòran. Ní ọ̀rọ̀ mìíràn, kò sí ẹni tí ó lè rí orísun tàbí ibi tí ìrìnnà tàbí àwọn ohun tí a kọ síta gidi ti àwọn ìránṣẹ́ tí a ń fi ránṣẹ́. Ìkọ̀kọ̀ tí a lò nínú I2P ń rí i dájú pé àwọn olùlò rẹ̀ ní ìpamọ́ àti àìjẹ́-ẹni-nímọ̀.
+Orbot jẹ́ nẹ́tíwọ́ọ̀kì aládàáni foju (VPN) ọ̀fẹ́ tí a ṣe fún fóònù alágbèéká, tó ń darí ìrìnàjò dátà láti gbogbo àwọn ohun èlò inú ẹ̀rọ rẹ gba nẹ́tíwọ́ọ̀kì Tor kọjá.
 
-### Fifi sori ẹrọ I2P
+Tẹ̀lé àwọn ìtọ́ni wọ̀nyí láti darí Àpò Owó Zcash gba Tor kọjá. Ṣàkíyèsí pé YWallet, èyí tí àwọn ẹ̀dà àtijọ́ ti ìtọ́sọ́nà yìí lò, kò ní ìtọ́jú mọ́, kò sì ní tẹ̀lé nẹ́tíwọ́ọ̀kì náà lẹ́yìn Ironwood, nítorí náà yan Àpò Owó tí a ṣì ń tọ́jú láti ojú-ìwé [Wallets](/using-zcash/wallets).
 
-Àwọn ìmúṣẹ méjì ló wà [Java I2P](https://geti2p.net/en/download) nṣiṣẹ lori Windows, macOS, Linux ati Android. [i2pd](https://i2pd.website/), tí a kọ ní C++, ó fẹ́ẹ́rẹ́fẹ́ẹ́, ó sì jẹ́ àṣàyàn tí a sábà máa ń lò lórí ẹ̀rọ olupin tàbí ẹ̀rọ tí agbára rẹ̀ kò pọ̀.
+<PointList>
 
-Ni kete ti o ba n ṣiṣẹ, I2P ṣafihan console agbegbe kan lori `127.0.0.1:7657` àti àwọn aṣojú lórí `127.0.0.1:4444` (HTTP) àti `127.0.0.1:4447` (SỌ́KẸ́Ẹ̀). Retí pé yóò gba ìṣẹ́jú díẹ̀ ní ìbẹ̀rẹ̀ àkọ́kọ́: I2P gbọ́dọ̀ kọ́ àwọn ọ̀nà ìṣàn omi nípasẹ̀ nẹ́tíwọ́ọ̀kì kí ohunkóhun tó lè ṣiṣẹ́, yóò sì yára sí i bí ó ṣe ń wà lórí ayélujára níwọ̀n ìgbà tí ó bá ti wà níbẹ̀.
+<PointItem n="1" title="Install Orbot">
 
-### Lilo I2P pẹlu Zcash
+Gba Orbot sílẹ̀, kí o sì fi í sórí ẹrọ rẹ.
 
-Ẹ mọ̀ pé **kò sí nọ́ńbà Zcash lọ́wọ́lọ́wọ́ tó ń sọ̀rọ̀ nípa I2P ní ìbílẹ̀.** Àwòrán Zebra kò ní ìtìlẹ́yìn I2P, bẹ́ẹ̀ náà ni zcashd. Tí ẹ bá rí ìwé ìtọ́ni kan tó ń sọ pé òun ń ṣiṣẹ́ nọ́ńbà Zcash lórí I2P, ó ń ṣàlàyé ohun tí sọ́fítíwọ́ọ̀dù náà kò ṣe.
+</PointItem>
 
-Ohun tí I2P wúlò gan-an fún níbí ni gbogbo nǹkan tó wà ní àyíká àpò owó náà: dídé ojú òpó wẹ́ẹ̀bù kan, àpérò tàbí iṣẹ́ láìfi àdírẹ́sì rẹ hàn. Láti fi àìmọ̀ orúkọ àpò owó náà hàn, Tor ni àṣàyàn tó wúlò lónìí, àwọn apá tó wà ní ìsàlẹ̀ sì bojútó o.
+<PointItem n="2" title="Open Tor Enabled Apps">
 
-## Tor àti I2P ní àwọn ànímọ́ tó wọ́pọ̀ ṣùgbọ́n wọ́n tún ní àwọn ìyàtọ̀ pàtàkì. 
+Lẹ́yìn fífi sori ẹrọ, ìfiránṣẹ́ ìkíni yóò hàn. Tẹ̀síwájú sí ojú-ìwé ìbẹ̀rẹ̀ *Orbot* kí o sì tẹ *‘Tor Enabled Apps’*.
 
-Tor àti I2P jẹ́ àwọn nẹ́tíwọ́ọ̀kì peer-to-peer tí kò ní ìṣọ̀kan àti aláìlórúkọ, ṣùgbọ́n I2P ń pèsè ààbò gíga ju Tor. Síbẹ̀síbẹ̀, a ṣe I2P ní pàtàkì fún wíwọlé sí àwọn iṣẹ́ bíi email, chat, àti torrenting láàárín nẹ́tíwọ́ọ̀kì rẹ̀, a kò sì le lò ó láti wọ inú nẹ́tíwọ́ọ̀kì déédéé. Ní ọwọ́ kejì ẹ̀wẹ̀, Tor ń jẹ́ kí àwọn olùlò wọlé sí nẹ́tíwọ́ọ̀kì jíjinlẹ̀, gẹ́gẹ́ bí I2P, ṣùgbọ́n ó tún ń ṣiṣẹ́ gẹ́gẹ́ bí ẹ̀rọ aṣàwárí déédéé fún wíwọlé sí àwọn wẹ́ẹ̀bù lórí ojú-òpó wẹ́ẹ̀bù.
+</PointItem>
 
-*Àkíyèsí: Fún ìwífún síi nípa àwọn ìjọ́ra àti ìyàtọ̀ ti Tor & I2P, ṣẹ̀wò [Nibi](https://geti2p.net/en/comparison/tor)*
+<PointItem n="3" title="Select your wallet">
 
-## Lilo Orbot lati lo apamọwọ alagbeka kan nipasẹ Tor
+Ojú-ìwé kan yóò hàn lójú ìbòjú tí yóò ṣe àfihàn àwọn ohun èlò tó bá Tor mu. Wa Àpò Owó Zcash rẹ nínú àkójọ náà, kí o sì rí i dájú pé o ti yan án.
 
-Orbot jẹ́ nẹ́tíwọ́ọ̀kì àdáni tí kò ní owó (VPN) tí a ṣe fún àwọn fóònù alágbéka tí ó ń darí ìrìnnà láti gbogbo àwọn ohun èlò lórí ẹ̀rọ rẹ nípasẹ̀ nẹ́tíwọ́ọ̀kì Tor.
+</PointItem>
 
-Tẹ̀lé àwọn ìtọ́ni wọ̀nyí láti darí àpò Zcash kan gba Tor. Ṣàkíyèsí pé YWallet, èyí tí àwọn ẹ̀yà ìtọ́sọ́nà yìí ti lò tẹ́lẹ̀, kò sí mọ́, kò sì ní tẹ̀lé nẹ́tíwọ́ọ̀kì lẹ́yìn Ironwood, nítorí náà yan àpò tí a ti tọ́jú láti inú [Àwọn Àpò Ìpamọ́](/using-zcash/wallets) ojú ìwé.
+<PointItem n="4" title="Approve the VPN request">
 
-1.  Ṣe igbasilẹ ki o fi *Orbot* sori ẹrọ lati inu itaja app naa.
+Ìbéèrè ìsopọ̀ láti ṣètò VPN yóò hàn, èyí tí yóò jẹ́ kí *Orbot* ṣe àkíyèsí ìrìnàjò dátà nẹ́tíwọ́ọ̀kì náà. *Orbot* yóò bẹ̀rẹ̀ lẹ́yìn tí o bá fọwọ́ sí àṣẹ yìí.
 
-2.  Lẹ́yìn tí a bá ti fi sori ẹrọ, ìránṣẹ́ ìkíni kan yóò farahàn. Tẹ̀síwájú sí ojú ìwé àkọ́kọ́ *Orbot* kí o sì tẹ *'Tor '.* 
+</PointItem>
 
-3. Èyí yóò mú kí ojú ìwé kan hàn lórí ìbòjú tí ó fi àwọn ohun èlò Tor-compatible hàn. Wá àpò Zcash rẹ nínú àkójọ náà kí o sì rí i dájú pé a yàn án.
+<PointItem n="5" title="Check the connection">
 
-4. Ìbéèrè ìsopọ̀ láti ṣètò VPN yóò farahàn, èyí tí yóò jẹ́ kí *Orbot* máa ṣe àkíyèsí ìṣíṣẹ́ nẹ́tíwọ́ọ̀kì náà. *Orbot* yóò bẹ̀rẹ̀ nígbà tí a bá ti fọwọ́ sí àṣẹ yìí. 
+Ṣàyẹ̀wò ọ̀pá iṣẹ́ tàbí ojú-ìwé ìbẹ̀rẹ̀ Orbot láti rí i dájú pé Tor ń ṣiṣẹ́. Ìfìdí rẹ̀ múlẹ̀ nígbà tí o bá rí “Connected to the Tor network”.
 
-5. Ṣàyẹ̀wò ojú-ìwé ojú-ìwé tàbí ojú-ìwé Orbot láti rí i dájú pé Tor ń ṣiṣẹ́, èyí ni a ó fìdí rẹ̀ múlẹ̀ nígbà tí o bá rí 'Connected to the Tor network'.
+</PointItem>
 
-*Àkíyèsí: Tí nẹ́tíwọ́ọ̀kì alágbèéká rẹ bá dí Tor lọ́wọ́, o lè lo Bridge Server gẹ́gẹ́ bí ọ̀nà míì láti sopọ̀.*
+</PointList>
 
+*Àkíyèsí: Tí nẹ́tíwọ́ọ̀kì alágbèéká rẹ bá dí Tor, o lè lo Olupin Afárá gẹ́gẹ́ bí ọ̀nà míì láti sopọ̀.*
 
-## Fifi Tor sori kọmputa tabi tabili kọmputa
+### Fi Tor sórí kọ̀ǹpútà
 
-* O le gba Tor browser lati oju opo wẹẹbu osise, o le wọle si ọna asopọ naa [Nibi](https://download.torproject.org/).
+* A lè gba ẹ̀rọ aṣàwárí Tor sílẹ̀ láti ojúlé ìjọba rẹ̀; o lè wọlé sí ọ̀nà asopọ̀ náà [níbí](https://download.torproject.org/).
 
- Ọ̀nà tó rọrùn jùlọ láti fi Tor sori ẹrọ ni nípasẹ̀ Tor Browser Bundle. Tí o bá fẹ́ fi sori ẹrọ láìsí orí, o lè yan láti fi Tor daemon sori ẹrọ lọtọ̀. 
+ Ọ̀nà tó rọrùn jù láti fi Tor sori ẹrọ ni lílo Tor Browser Bundle. Tí o bá fẹ́ ìfisórí ẹ̀rọ láìsí àwòrán ìbánisọ̀rọ̀, o lè yan láti fi daemon Tor sori ẹrọ lọ́tọ̀.
 
-*Àkíyèsí: Nípa àìṣeéṣe, àkójọpọ̀ Tor Browser fi olùgbọ́ SOCKS hàn lórí tcp/9150 àti Tor daemon fi olùgbọ́ SOCKS hàn lórí tcp/9050.*
+*Àkíyèsí: Ní ìbẹ̀rẹ̀, Tor Browser bundle máa ń ṣí olùgbọ́ SOCKS lórí tcp/9150, daemon Tor sì máa ń ṣí olùgbọ́ SOCKS lórí tcp/9050.*
 
-* Wo fifi sori ẹrọ [awọn ilana](https://support.torproject.org/little-t-tor/getting-started/installing/) pàtó sí ẹ̀rọ ìṣiṣẹ́ rẹ gẹ́gẹ́ bí Tor Project ti pèsè.
+* Wo [ìtọ́ni fífi sori ẹrọ](https://support.torproject.org/little-t-tor/getting-started/installing/) tó bá ètò iṣẹ́ ẹ̀rọ rẹ mu, gẹ́gẹ́ bí Tor Project ṣe pèsè rẹ̀.
 
-## Ṣiṣẹ́ nódù kan lórí Tor
+## I2P
 
-Èyí ni apá tó ti yípadà jùlọ, ìdáhùn òtítọ́ ni pé ó ṣòro ju bí ó ti rí lọ lọ́wọ́lọ́wọ́.
+[Invisible Internet Project](https://geti2p.net/en/about/intro) ń fi àkóónú, orísun àti ibi tí àwọn ìfiránṣẹ́ ń lọ pamọ́ fún àwọn olùwòran.
 
-**zcashd ti lọ.** Ó dé òpin ìrànlọ́wọ́ ó sì dáwọ́ dúró ní ọjọ́ 18 oṣù keje ọdún 2026 ní block 3,417,100. Kò ní tún bẹ̀rẹ̀, ojú ìwé ìgbàsílẹ̀ rẹ̀ yóò dá 404 padà, a kò sì ní fi ibi ìpamọ́ apt sí i mọ́. Ìlànà èyíkéyìí tó bá sọ fún ọ láti ṣiṣẹ́ ni kí o lo `zcashd -proxy=127.0.0.1:9050` kò tún kan ohunkóhun mọ́.
+### Fi I2P sori ẹrọ
 
-**Zebra ko le ṣe e sibẹsibẹ.** Zebra ni node ti a n ṣetọju, ati apoti nẹtiwọọki rẹ ni koodu asopọ ti a ya sọtọ fun Tor, ṣugbọn ẹya naa ni a ṣe akiyesi ninu `zebra-network/Cargo.toml`:
+Ọ̀nà ìmúṣẹ méjì ló wà. Ẹ̀dà àtilẹ̀wá [Java I2P](https://geti2p.net/en/download) ń ṣiṣẹ́ lórí Windows, macOS, Linux àti Android. [i2pd](https://i2pd.website/), tí a kọ ní C++, fẹ́ẹ́rẹ́ sí i, ó sì sábà máa ń jẹ́ àṣàyàn fún olupin tàbí ẹ̀rọ tí agbára rẹ̀ kéré.
+
+Nígbà tí ó bá ń ṣiṣẹ́, I2P máa ń ṣí console agbègbè kan lórí `127.0.0.1:7657` àti àwọn aṣojú lórí `127.0.0.1:4444` (HTTP) àti `127.0.0.1:4447` (SOCKS). Máa retí pé yóò gba ìṣẹ́jú mélòó kan ní ìgbà àkọ́kọ́ tí o bá bẹ̀rẹ̀ rẹ̀: I2P gbọ́dọ̀ kọ́ àwọn ojú-ọ̀nà inú nẹ́tíwọ́ọ̀kì kí ohunkóhun tó lè ṣiṣẹ́, yóò sì máa yára sí i bí ó ṣe ń wà lórí ayélujára fún ìgbà pípẹ́ sí i.
+
+### I2P àti Zcash
+
+Mọ̀ pé **kò sí nódù Zcash lọ́wọ́lọ́wọ́ tó lè lo I2P láìsí àfikún.** Zebra kò ní ìtìlẹ́yìn fún I2P, bẹ́ẹ̀ ni zcashd kò ní í ṣe. Tí o bá rí ìtọ́sọ́nà kan tó sọ pé a lè ṣiṣẹ́ nódù Zcash lórí I2P, ó ń ṣàpèjúwe ohun tí ẹ̀rọ ìṣiṣẹ́ náà kò lè ṣe.
+
+Ohun tí I2P wúlò fún níbí gan-an ni gbogbo ohun tó yí Àpò Owó ká: dídé ojúlé, àpéjọ tàbí iṣẹ́ kan láìṣí Àdírẹ́sì rẹ payá. Fún ṣíṣe ìsopọ̀ Àpò Owó fúnra rẹ̀ di aláìlórúkọ, Tor ni àṣàyàn tó wúlò jù lónìí, àwọn abala tó tẹ̀lé yìí sì ṣàlàyé rẹ̀.
+
+## Ṣiṣe nódù lórí Tor
+
+Èyí ni apá tó ti yí padà jù lọ, àti pé ìdáhùn òtítọ́ ni pé ó nira sí i báyìí ju bí ó ti rí tẹ́lẹ̀ lọ.
+
+**zcashd kò sí mọ́.** Ó dé òpin àkókò ìtìlẹ́yìn rẹ̀, ó sì dá iṣẹ́ dúró ní ọjọ́ 18 Oṣù Keje ọdún 2026 ní Búlọ́ọ̀kù 3,417,100. Kò ní tún bẹ̀rẹ̀, ojú-ìwé ìgbàsílẹ̀ rẹ̀ ń dá ìdáhùn 404 padà, a kò sì tún ń pèsè ibi ìkópamọ́ apt náà. Kò sí ìtọ́ni kankan tó ń sọ fún ọ láti ṣiṣẹ́ `zcashd -proxy=127.0.0.1:9050` tó ṣì kan ohunkóhun mọ́.
+
+**Zebra kò tíì lè ṣe é.** Zebra ni nódù tí a ṣì ń tọ́jú, àpò nẹ́tíwọ́ọ̀kì rẹ̀ sì ní kóòdù ìsopọ̀ tí a yà sọ́tọ̀ fún Tor, ṣùgbọ́n a ti fi ẹ̀yà yìí sínú àkíyèsí kóòdù ní `zebra-network/Cargo.toml`:
 
 ```
 # tor = ["arti-client", "tor-rtcompat"]
 ```
 
-Ìwé àkọsílẹ̀ àpótí náà sọ ohun kan náà ní kedere: *"Tor mọ́ títí di ìgbà tí `arti-client` ìgbẹ́kẹ̀lé `x25519-dalek v1.2.0` ti ṣe àtúnṣe."* `connect_isolated_tor` A ṣe àkíyèsí iṣẹ́ náà pẹ̀lú rẹ̀. Nítorí náà, kò sí ọ̀nà tí a lè gbà láti lo nódù Zcash lórí Tor lónìí.
+Àkọsílẹ̀ àpò kóòdù náà sọ ohun kan náà ní tààràtà: *“Àwọn ìsopọ̀ Tor ti wa ni pípá lọ́wọ́lọ́wọ́ títí tí a ó fi ṣe àtúnṣe àfikún `x25519-dalek v1.2.0` ti `arti-client`.”* A tún ti fi iṣẹ́ `connect_isolated_tor` sínú àkíyèsí kóòdù pẹ̀lú rẹ̀. Nítorí náà, kò sí ọ̀nà tí a fọwọ́ sí láti ṣiṣẹ́ nódù Zcash lórí Tor lónìí.
 
-Tí o bá nílò àìdánimọ̀ ìpele node nísinsìnyí, ọ̀nà tó ṣeé ṣe ni láti fi gbogbo ẹ̀rọ náà sí ìpele Tor tàbí VPN ní ìpele ìṣiṣẹ́ dípò ṣíṣe àtúnṣe node náà fúnra rẹ̀. Èyí ń dáàbò bo ibi tí nẹ́tíwọ́ọ̀kì rẹ wà láìgbára lé àwọn ẹ̀yà node tí a kò kọ́.
+Tí o bá nílò àìlórúkọ ní ìpele nódù báyìí, ọ̀nà tó ṣeé ṣiṣẹ́ ni láti fi gbogbo ẹ̀rọ náà sí ẹ̀yìn Tor tàbí VPN ní ìpele ètò iṣẹ́ ẹ̀rọ, dípò ṣíṣètò nódù fúnra rẹ̀. Èyí ń dáàbò bo ibi tí nẹ́tíwọ́ọ̀kì rẹ wà láìgbọ́dọ̀ gbẹ́kẹ̀ lé àwọn ẹ̀yà nódù tí a kò tíì ṣe.
 
-### Ohun tí o tún lè ṣe lónìí
+## Ohun tí o ṣì lè ṣe lónìí
 
-- **Yí àpò owó rẹ padà sí Tor** pẹ̀lú Orbot lórí fóònù alágbéka, gẹ́gẹ́ bí a ti ṣàlàyé rẹ̀ lókè yìí. Èyí ni àṣàyàn tó wúlò fún ọ̀pọ̀lọpọ̀ ènìyàn, ó sì ń fi IP rẹ pamọ́ kúrò lọ́wọ́ lightwalletd àpò owó rẹ bá sọ̀rọ̀
-- **Lo Tor Browser** fun awọn oluwadi bulọọki, awọn apejọ ati ohunkohun miiran nibiti o ko ba fẹ ki a sopọ ọ nipasẹ adirẹsi
-- **Rántí ohun tí Tor kò fi pamọ́.** Ó ń sọ ibi tí nẹ́tíwọ́ọ̀kì rẹ wà di aláìmọ́, kìí ṣe iṣẹ́ rẹ lórí ẹ̀rọ. Fífiránṣẹ́ láti àdírẹ́sì tí ó hàn gbangba ṣì jẹ́ ti gbogbo ènìyàn, àti pé ìsopọ̀ iye láàárín àwọn adágún tí a dáàbò bò ṣì ń tẹ iye náà jáde. Wo [Àwọn Adágún Tí A Dáàbò Bo](/using-zcash/shielded-pools) fún ohun tí ó máa hàn gbangba
+- **Darí Àpò Owó rẹ gba Tor kọjá** pẹ̀lú Orbot lórí fóònù alágbèéká, gẹ́gẹ́ bí a ti ṣàlàyé lókè. Èyí ni àṣàyàn tó wúlò fún ọ̀pọ̀ ènìyàn, ó sì ń fi àdírẹ́sì IP rẹ pamọ́ fún olupin lightwalletd tí Àpò Owó rẹ ń bá sọ̀rọ̀
+- **Lo Tor Browser** fún àwọn olùwádìí Búlọ́ọ̀kù, àwọn àpéjọ àti ohunkóhun mìíràn tí o kò bá fẹ́ kí wọ́n so mọ́ Àdírẹ́sì rẹ
+- **Rántí ohun tí Tor kò fi pamọ́.** Ó ń sọ ibi tí nẹ́tíwọ́ọ̀kì rẹ wà di aláìlórúkọ, kì í ṣe ìṣe rẹ lórí on-chain. Rírán owó láti Àdírẹ́sì Gbangba ṣì jẹ́ ohun tí gbogbo ènìyàn lè rí, iye owó tó bá kọjá láàárín àwọn Púùlù Tí a dáàbò bò (shielded pools) ṣì máa ń tẹ̀ jáde. Wo [Shielded Pools](/using-zcash/shielded-pools) láti mọ ohun tó ṣì hàn gbangba
 
-## Àwọn ojú ìwé tó jọra
+## Àwọn ojú-ìwé tó jọmọ́
 
-- [VPN ati DVPN](VPN_and_DVPN.md) — Awọn yiyan VPN ati bii wọn ṣe afiwe
-- [Àwọn ẹ̀rọ aṣàwákiri wẹ́ẹ̀bù](Web_Browsers.md) - lile aṣàwákiri fun ikọkọ ojoojumọ
-- [Àwọn Ońṣẹ́ Ààbò](Secure_Messengers.md) - awọn irinṣẹ ibaraẹnisọrọ ikọkọ
-- [Ohun tí Olùṣàwárí Àkọsílẹ̀ lè rí](../Zcash_Tech/What_a_Block_Explorer_Can_See.md) — ohun tí ìpamọ́ ìpele nọ́mbà rẹ ń ṣe àti ohun tí kò dáàbò bò
-- [Àwọn Adágún Tí A Dáàbò Bo](/using-zcash/shielded-pools) — ohun tí ó dúró sí ojú ẹ̀wọ̀n pẹ̀lú àìdánimọ̀ ti agbègbè-nẹ́ẹ̀tìwọ́ọ̀kì
+- [VPN àti DVPN](/privacy-tools/vpn-and-dvpn): àwọn àṣàyàn míì sí VPN àti bí wọ́n ṣe yàtọ̀
+- [Àwọn Ẹ̀rọ Aṣàwárí Ayélujára](/privacy-tools/web-browsers): bí a ṣe lè mú ààbò aṣàwárí ayélujára lágbára fún Àṣírí ojoojúmọ́
+- [Arti](/privacy-tools/arti-tor): oníbàárà Rust ti Tor Project
+- [Àwọn Ohun Èlò Ìfọ̀rọ̀wérọ̀ Àṣírí](/privacy-tools/secure-messengers): àwọn ohun èlò ìbánisọ̀rọ̀ àṣírí
+- [Ohun Tí Olùwádìí Búlọ́ọ̀kù Lè Rí](/zcash-tech/what-a-block-explorer-can-see): ohun tí ààbò ìpele nẹ́tíwọ́ọ̀kì lè dáàbò bo àti ohun tí kò lè dáàbò bo
+- [Shielded Pools](/using-zcash/shielded-pools): ohun tó ṣì hàn gbangba lórí on-chain bó tilẹ̀ jẹ́ pé àìlórúkọ wà ní ìpele nẹ́tíwọ́ọ̀kì

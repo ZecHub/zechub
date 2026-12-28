@@ -1,99 +1,64 @@
-# Zero to Zero Knowledge: Vitendakazi vya Hash [Hash Functions]
+# Zero to Zero Knowledge: Kazi za Hash
 
-**Utangulizi wa Mfululizo**  
-Karibu kwenye mfululizo mpya: **Zero to Zero Knowledge**!  
+**Msururu:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Katika mfululizo huu tutajifunza misingi ya aina mbalimbali za teknolojia zinazotumika katika itifaki zetu za kuhifadhi faragha.
+Msururu huu unaeleza vipengele vya msingi vya itifaki zinazolinda faragha. Sehemu ya 1 inahusu kazi ya hash, kifaa cha msingi cha kriptografia ambacho blockchain hutumia kuunganisha block, kuweka commitment kwenye data na kupata funguo. Kurasa zinazofuata katika msururu huu zinategemea sifa zilizoelezwa hapa.
 
----
+## Kazi ya hash hufanya nini
 
-## Sehemu ya 1: Vitendakazi vya Hash
+Kazi ya hash huchukua ingizo la urefu wowote na kutoa matokeo yenye urefu maalum.
 
-Leo tunaanza na **Vitendakazi vya Hash** - sehemu muhimu ya kriptografia inayotumika katika blockchain. Baadaye katika mfululizo huu tutashughulikia mada zinazotegemea sifa zake.
+| Neno | Maana |
+|---|---|
+| Ujumbe | Ingizo linalopaswa kufanyiwa hash |
+| Kazi ya hash | Algoriti inayochakata ingizo |
+| Thamani ya hash (muhtasari) | Matokeo yenye urefu maalum |
 
-### Kitendakazi cha Hash ni nini?
+Badilisha herufi moja ya ingizo, na matokeo hubadilika kabisa. Unaweza kujaribu hili kwa kutumia [kifaa cha hash cha mtandaoni](https://cryptii.com/pipes/hash-function): ingiza maandishi yoyote na ulinganishe matokeo ya algoriti tofauti.
 
-Vitendakazi vya Hash huchukua ingizo la urefu wowote na kutoa matokeo ya urefu usiobadilika.
+## Sifa za kazi ya hash ya kriptografia
 
-- **Ujumbe wa kufanyiwa hash** = Ingizo  
-- **Algoriti inayotumika** = Kitendakazi cha Hash  
-- **Matokeo yanayotolewa** = Thamani ya Hash  
+| Sifa | Maana |
+|---|---|
+| Inayotoa matokeo yanayobainika | Ingizo lilelile hutoa matokeo yaleyale kila mara |
+| Inayostahimili kupata ingizo la awali (ya njia moja) | Ukipewa thamani ya hash, haiwezekani kwa vitendo kupata ingizo linaloizalisha |
+| Inayostahimili kupata ingizo la pili la awali | Ukipewa ingizo moja, haiwezekani kwa vitendo kupata ingizo tofauti lenye hash ileile |
+| Inayostahimili migongano | Haiwezekani kwa vitendo kupata ingizo mbili tofauti zenye hash ileile |
 
+Kazi halisi za hash hupimwa kwa sifa hizi. Kazi inapopoteza mojawapo ya sifa hizi kwa vitendo, haipaswi kutumiwa kwa usalama.
 
-![Hash Function diagram](/content-images/Fn_NkFHXgAEtgse-474c24c373.webp)
+## Kazi za hash zinazotumika sana
 
-### Jaribu mwenyewe!
+| Kazi | Maelezo |
+|---|---|
+| SHA-256 (familia ya SHA-2) | Hutumiwa na Bitcoin; imetumika sana |
+| SHA-3 (Keccak) | Kiwango kipya zaidi cha NIST, kilichoundwa tofauti na SHA-2 |
+| BLAKE2b | Ya kasi na salama. Zcash huitumia, kwa mfano katika utoaji wa funguo wa [ZIP 32](https://zips.z.cash/zip-0032) na vitambulishi vya miamala vya [ZIP 244](https://zips.z.cash/zip-0244). Tazama [blake2.net](https://www.blake2.net) |
+| MD5 | **Imevunjwa.** Migongano ya kiutendaji ipo, kwa hiyo haipaswi kutumiwa kwa usalama. Imebaki tu kama checksum ya haraka isiyotumika kwa usalama |
 
-Hebu tupate uelewa wa vitendo kwa kutumia kifaa hiki!  
-Weka maandishi yoyote ya kiholela ili kutoa matokeo ya urefu usiobadilika. Angalia jinsi matokeo yanavyotofautiana kulingana na algoriti tofauti ya hash.
+## Mahali kazi za hash zinapotumika
 
-**Jaribu:** https://cryptii.com/pipes/hash-function
+### Ukaguzi wa uadilifu
 
----
+Checksum hukuwezesha kuthibitisha kuwa faili haijabadilishwa wala kuharibika. Unapopakua programu ya pochi, kulinganisha hash iliyochapishwa na hash ya faili yako huonyesha kama zinalingana.
 
-### Sifa za Vitendakazi vya Hash vya Kikriptografia
+### Miti ya Merkle
 
-Vitendakazi vya Hash vya Kikriptografia lazima viwe na **sifa hizi 3**:
+Mti wa Merkle (hash) huweka lebo kwa kila jani kwa kutumia hash ya block ya data, na kwa kila tawi kwa kutumia hash ya matawi yake madogo. Mzizi ni commitment fupi inayowakilisha data yote: jani lolote linaweza kuthibitishwa kuwa sehemu yake kwa kutumia njia fupi ya hash. Miti ya Merkle huwezesha rika kwenye mtandao kukagua kuwa data wanayopokea haijabadilishwa.
 
-1. **Ya upande mmoja [One-way]** - Haipaswi kuwezekana kiutendaji kurejesha nyuma kitendakazi cha hash  
-2. **Kinachostahimili mgongano [Collision Resistant]** - Ingizo mbili tofauti hazipaswi kufanyiwa hash na kutoa matokeo yale yale  
-3. **Thabiti [Deterministic]** - Kwa ingizo lolote, kitendakazi cha hash lazima kila wakati kitoe matokeo yale yale
+### Mti wa commitment za madokezo ya Zcash
 
----
+Mabwawa ya faragha huhifadhi commitment za madokezo yao katika mti wa Merkle. Mtumiaji anayetumia dokezo huthibitisha, kwa thibitisho la maarifa sifuri, kuwa dokezo lake ni jani la mti huo bila kufichua ni lipi. Mti huu hujengwa kwa kutumia hash zilizoundwa ili zikaguliwe kwa gharama ndogo ndani ya mathibitisho: hash za Pedersen katika Sapling na Sinsemilla katika Orchard. Faragha hutokana na commitment na thibitisho; mti ndio msingi ambao thibitisho hukaguliwa dhidi yake.
 
-### Vitendakazi vya Hash vya Kawaida
+### Hash za block
 
-Kuna aina kadhaa za Vitendakazi vya Hash. Baadhi ya mifano ni:
+Katika minyororo ya mtindo wa Bitcoin, kichwa cha kila block kina hash ya block iliyotangulia, mzizi wa Merkle wa miamala ya block, muhuri wa muda, lengo la ugumu na nonce. Kichwa hicho hufanyiwa hash kwa kutumia SHA-256 mara mbili. Kubadilisha block yoyote ya awali kungebadilisha kila hash inayofuata, jambo linalofanya mnyororo usiweze kubadilishwa kwa vitendo.
 
-- Algoriti Salama ya Hash (**SHA-3**)  
-- Algoriti ya Muhtasari wa Ujumbe 5 (**MD5**)  
-- **BLAKE2b** - Hutumika katika uundaji wa funguo wa Zcash
+### Thibitisho la kazi: Equihash
 
-**Utangulizi wa BLAKE2**: https://www.blake2.net
+Uchimbaji wa Zcash hutumia Equihash, algoriti ya thibitisho la kazi inayohitaji kumbukumbu nyingi na iliyojengwa juu ya tatizo la jumla la siku ya kuzaliwa. Tazama [Equihash](/zcash-tech/equihash) ili kuelewa fumbo hilo linavyofanya kazi na jinsi Zcash inavyolitumia. Tazama [Equihash: Thibitisho la Kazi Lisilo Linganifu Linalotegemea Tatizo la Jumla la Siku ya Kuzaliwa](https://eprint.iacr.org/2015/946).
 
----
+## Usomaji zaidi
 
-### Matumizi ya Vitendakazi vya Hash Katika Ulimwengu Halisi
-
-#### 1. Kufanyia Hash Uadilifu (Ukaguzi wa Uadilifu wa Data)
-Ukaguzi wa uadilifu wa data ni mfano wa “Kufanyia Hash Uadilifu”. Hutumika kutengeneza jumla hakiki kwenye faili za data na kumpa mtumiaji uhakikisho wa usahihi.
-
-![Integrity Hashing example](/content-images/Fn_Or0MWIAI6sgx-9aab89b808.webp)
-
-#### 2. Miti ya Merkle (Miti ya Hash)
-**Mti wa hash** au **mti wa Merkle** huundwa na matawi na node za majani ambazo zimewekewa lebo ya hash ya kikriptografia ya block ya data.
-
-![Merkle Tree diagram](/content-images/Fn_O7ndWIAY5PA-8e30e442ed.webp)
-
-Miti ya Merkle ni mfano wa **mpango wa commitment wa kikriptografia [cryptographic commitment scheme]**. Mzizi wa mti huonekana kama commitment, na node za majani huthibitishwa kuwa sehemu ya commitment ya awali.
-
-Huthibitisha data iliyohifadhiwa au kuhamishwa kwenye mitandao ya P2P, na kuhakikisha data iliyopokelewa kutoka kwa wenzao haijabadilishwa.
-
-#### 3. Mti wa Commitment wa Dokezo katika Zcash
-Katika mabwawa ya faragha ya **Sapling** na **Orchard** ya Zcash, **Mti wa Commitment wa Dokezo [Note Commitment Tree]** hutumika kuthibitisha kuwa miamala ni halali kulingana na makubaliano huku ukificha kikamilifu mtumaji, mpokeaji na kiasi kilichotumika.
-
-#### 4. Hash ya Sahihi (block za mtindo wa Bitcoin)
-**SHA256** ni mfano wa “hash ya sahihi [Signature hash]” inayotumika kutekeleza kutobadilika kwa kila block katika mnyororo wa Bitcoin. Wachimbaji hutumia hash ya block iliyotangulia + hash ya miamala yote katika block ya sasa (hashMerkleRoot) + Muhuri wa muda + thamani ya nasibu / ugumu wa mtandao kwa block mpya.
-
-![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
-
-#### 5. Equihash (Uchimbaji wa Zcash)
-**Equihash** ni algoriti ya hash inayotumika katika uchimbaji [mining] wa Zcash. Pia hutumiwa na mitandao kama Komodo na Horizen.
-
-**Equihash: Uthibitisho wa Kazi Usio Linganifu Unaotegemea Tatizo la Jumla la Siku ya Kuzaliwa** (Biryukov na Khovratovich): https://eprint.iacr.org/2015/946
-
----
-
-### Usomaji Zaidi
-
-Ili kujenga uelewa mkubwa wa aina mbalimbali za vitendakazi vya hash na matumizi yake yanayohusiana, hiki ni chanzo bora:  
-https://en.wikipedia.org/wiki/Hash_function
-
----
-
-**Mnyororo wa ZecHub (@ZecHub)**  
-Mnyororo asilia wa X: https://x.com/ZecHub/status/1621240109663227906  
-
----
-
-*Ukurasa huu ulikusanywa kutoka kwenye mnyororo asilia wa Zero to Zero Knowledge kwa ajili ya wiki ya ZecHub.*
+- [Kazi ya hash (Wikipedia)](https://en.wikipedia.org/wiki/Hash_function)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): msururu mzima

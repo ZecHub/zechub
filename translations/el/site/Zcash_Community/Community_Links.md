@@ -65,7 +65,7 @@
 - [Zcash Arabia](https://x.com/ZcashArabia) - Αραβόφωνη κοινότητα
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - Νιγηριανή κοινότητα
 - [ruZcash](https://x.com/ruZCASH) - Ρωσόφωνη κοινότητα του Zcash
-- [Zcash Korea](https://x.com/zcash_korea) - Κορεατική κοινότητα
+- [Zcash Korea](https://x.com/zcashkorea) - Κορεατική κοινότητα
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - Νότια Αφρική και Ανατολική Αφρική
 - [genzcash](https://x.com/genzcash) - Κοινότητα του Zcash με έμφαση στους νέους
 
@@ -76,5 +76,5 @@
 - [Ιστότοπος κοινότητας Zcash](https://www.zcashcommunity.com/)
 - [ZecHub Wiki](https://zechub.wiki)
 - [Κέντρο επιχορηγήσεων Zcash](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [Παγκόσμιοι πρεσβευτές Zcash](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - Επισκόπηση του προγράμματος σε αυτό το wiki (το zcashambassadors.com είναι εκτός λειτουργίας)
+- [Παγκόσμιοι πρεσβευτές Zcash](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - Επισκόπηση του προγράμματος σε αυτό το wiki
 - [ZEC Bounties](https://bounties.zechub.wiki/)

@@ -1,66 +1,37 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/What_is_ZecHub.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Editar página"/>
-</a>
-
-
 # ¿Qué es ZecHub?
----
 
-ZecHub es un centro educativo descentralizado para Zcash. El objetivo de [ZecHub](https://zechub.wiki) es proporcionar una plataforma educativa donde los miembros de la comunidad puedan colaborar en la creación, validación y promoción de contenido que respalde el ecosistema de Zcash. Lo hacemos mediante algunos mecanismos.
+ZecHub es el centro educativo de código abierto de Zcash. Aprende cómo funciona el dinero digital privado a través de guías, videos y un boletín semanal, todo escrito y revisado por la comunidad.
 
-1. [Tutoriales](https://www.youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O)
-2. [Documentación wiki](https://zechub.wiki/)
-3. [Un pódcast que entrevista a miembros de la comunidad](https://www.youtube.com/playlist?list=PL6_epn0lASLHlNCMtUErX8UfaJK6N9K5O).
-4. [Un boletín semanal de Zcash.](https://zechub.substack.com/)
+[[zechub-cta]]
 
-Los tutoriales, los blogs breves y el boletín son de código abierto y están alojados en GitHub, lo que significa que cualquier persona de la comunidad puede contribuir. Esto garantiza que el contenido sea preciso y que el propio canal no tenga un único punto de fallo.
+[[zechub-stats]]
 
-Si eres nuevo en Zcash, utiliza [esta guía](/start-here/new-user-guide).****
+## Por dónde empezar
 
-## Cómo realizar cambios en ZecHub
+[[zechub-paths]]
 
----
+Más formas de participar: [Pódcast](/zcash-community/zcash-podcasts) · [Elige una billetera](/wallets) · [Comprar ZEC](/using-zcash/buying-zec) · [DAO de ZecHub](/dao) · [Recompensas](https://bounties.zechub.wiki/)
 
-1. Ve al repositorio de [ZecHub en GitHub](https://github.com/ZecHub/zechub)
-   
-2. Crea una nueva cuenta de GitHub o inicia sesión con la tuya
-   
-3. Sigue esta guía para aprender a realizar una solicitud de extracción [pull request]:
+## Mira esto primero
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/8eYDTyV39a4"
-    title="¡Cómo contribuir a ZecHub!"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+[[zechub-videos]]
 
+## Cómo funciona ZecHub
 
-## Directrices para colaboradores
+- **Abierto por diseño.** Cada guía está en un repositorio público de GitHub, para que cualquiera pueda leerla, corregirla o traducirla.
+- **Revisado en público.** Los cambios llegan como solicitudes de incorporación de cambios que otros miembros leen antes de que se integren.
+- **Independiente.** Ninguna persona, empresa o servidor controla el contenido, y no se acepta contenido patrocinado.
 
----
+## Cómo contribuir
 
-Para mantener una apariencia uniforme en ZecHub, hay una plantilla que puedes utilizar al añadir páginas al repositorio.
+1. Abre [Repositorio de GitHub de ZecHub](https://github.com/ZecHub/zechub) e inicia sesión, o crea una cuenta gratuita.
+2. Haz tu cambio y envíalo como una solicitud de incorporación de cambios. El último video de arriba te explica cómo hacerlo.
+3. Los revisores lo verifican según las pautas siguientes y lo integran.
 
-```markdown
-1. All pages should have additional resources (ie. links to z.cash) to support content
-2. No marketing or sponsored content
-3. No inappropriate content.
-```
+**Pautas:** respalda las afirmaciones con fuentes primarias, como [z.cash](https://z.cash); evita el contenido de marketing y el inapropiado, y sigue la plantilla de página del repositorio.
 
-Donaciones: [aquí](https://mainnet.zcashexplorer.app/ua/u17sawf3pdh7z6tsy83vhjd2z7sztpy9y87wyyqz4vqshn3yhch28q3ud3lr0etadl3flz4c9zdrtn9lwlf23vzmjnll97efxzg9h0rjzn9qvhvqr8p3394ysnfhg560xxxc66yxzh8r548myxn3l2qrc9pfrt8nrzhxvlpuuykv7czjsm)
+## Apoya a ZecHub
 
-<a href="https://mainnet.zcashexplorer.app/ua/u17sawf3pdh7z6tsy83vhjd2z7sztpy9y87wyyqz4vqshn3yhch28q3ud3lr0etadl3flz4c9zdrtn9lwlf23vzmjnll97efxzg9h0rjzn9qvhvqr8p3394ysnfhg560xxxc66yxzh8r548myxn3l2qrc9pfrt8nrzhxvlpuuykv7czjsm">
-    <img src="/content-images/image-2023-11-18-141228046-644b4c542d.webp" alt="" width="200" height="200"/>
-</a>
+ZecHub se financia con el apoyo de la comunidad. Si te ha resultado útil, puedes [donar para que siga funcionando](/donation).
 
-
-
-**DESCARGO DE RESPONSABILIDAD: ZecHub es una iniciativa completamente independiente y de código abierto fundada por miembros de la comunidad de Zcash. Nada de lo contenido en este repositorio de GitHub debe considerarse asesoramiento financiero o de inversión; es únicamente para fines informativos.**
-
----
-
-*Si deseas añadir o sugerir cambios a esta página wiki, dirígete al repositorio de github de [ZecHub](https://github.com/ZecHub/zechub) y envía una solicitud de extracción.*
+*ZecHub es una iniciativa independiente y de código abierto iniciada por miembros de la comunidad de Zcash. Nada de lo que aparece en este sitio constituye asesoramiento financiero o de inversión.*

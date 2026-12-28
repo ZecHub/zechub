@@ -1,86 +1,62 @@
-# Korumalı ZEC ile kayıt tutma
+# Korumalı (shielded) ZEC ile kayıt tutma
 
-## Özet
+<span>Başlangıç - 6 dk</span>
 
-- Korumalı fonlar gizlidir, ancak yine de düzenli ve eksiksiz mali kayıtlar tutabilirsiniz
-- Memolar, faturadaki numara veya ödemenin ne için yapıldığı gibi defterinizdeki kalemler işlevi görür
-- Bir görüntüleme anahtarı (viewing key), sizin veya seçtiğiniz bir kişinin (örneğin muhasebecinizin) işlem geçmişinizi herkese açık hâle getirmeden incelemesini sağlar
-- Raporlama veya vergi için gereken, herhangi bir dönemin gelir ve harcama toplamlarını hesaplayabilirsiniz
-- Ne göreceğine siz karar verdiğiniz için bunların hiçbiri gizliliğinizi zayıflatmaz
+Korumalı ZEC herkese karşı gizlidir, size karşı değil. Cüzdanınız tüm işlem (transaction) geçmişinizi gösterebilir ve bir görüntüleme anahtarı (viewing key), bu geçmişi kendi koşullarınıza göre bir muhasebeciyle paylaşmanıza olanak tanır. Tek bir işlemi bile herkese açık hâle getirmeden kayıtlarınızı düzenli tutabilir ve gelirinizi bildirebilirsiniz.
 
-<br/>
+Bu kılavuz, ödemelerini ZEC ile alan serbest çalışanlar ve küçük işletmeler ile muhasebeci veya vergi işlemleri için kayıt hazırlaması gereken herkes içindir.
 
-## Kimler için?
+## İhtiyacınız Olanlar
 
-- ZEC ile ödeme alan serbest çalışanlar ve küçük işletmeler
-- Gizliliğini korurken defter tutması gereken herkes
-- Muhasebeci veya vergi için kayıt hazırlayan kişiler
+- Tüm işlem geçmişinizi ve memo’larınızı gösteren bir cüzdan. [cüzdan dizinine](/wallets) göz atın.
+- Kayıt defterinizi tutmak için bir elektronik tablo veya muhasebe aracı.
+- Etiketleyebileceğiniz ödemelere açık bir [memo](/using-zcash/memos) ekleme alışkanlığı.
 
-<br/>
+## Kayıtlarınızı nasıl tutabilirsiniz
 
-## Zorluk
+### 1. Adım: Bir memo biçimi üzerinde anlaşın
 
-Gizlilik ve kayıt tutma, birbirinin zıddı gibi görünebilir. İşlemleriniz korumalıysa tutarlar ve adresler herkesten gizlenir. Peki düzgün defterleri nasıl tutar veya gelirinizi muhasebecinize nasıl gösterirsiniz?
+Korumalı bir işlem, şifrelenmiş bir memo içerebilir. Bunu kayıt defterinizde bir kalem olarak kullanın: Fatura numarası, proje kodu veya mart kirası gibi kısa bir not. Ödemeleri daha sonra faturalarla kolayca eşleştirebilmek için müşterilerinizle, örneğin yalnızca fatura numarasını içeren bir biçim üzerinde anlaşın. Cüzdana veya bir görüntüleme anahtarına erişimi olan herkes bunları okuyabileceğinden, memolara hassas bilgiler eklemeyin.
 
-Zcash ile bu, sahte bir ikilemdir. Korumalı işlemler, etkinliğinizi varsayılan olarak herkesten gizler; ancak Zcash, kendi kayıtlarınızı ihtiyaç duyan kişilerle, sizin belirlediğiniz koşullarda paylaşmanız için araçlar da sunar. Hem dünyaya karşı gizliliğinizi korur hem de aynı anda muhasebecinize kayıtlarınızı açabilirsiniz.
+### 2. Adım: Müşterileri ve kullanım amaçlarını ayırın
 
-<br/>
+Her müşteri veya kullanım amacı için farklı bir adres kullanın. Böylece ödeme akışları geçmişinizde birbirinden ayrı kalır ve yıl sonunda bunları ayıklamak zorunda kalmazsınız.
 
-## Memolar defterinizdir
+### 3. Adım: Geçmişinizi düzenli olarak gözden geçirin
 
-Korumalı (z'den z'ye) her işlem, şifrelenmiş bir [memo](/using-zcash/memos) içerebilir. Kayıt tutarken memoya ödemenin ne için yapıldığını yazarsınız: fatura numarası, müşteri adı, proje kodu veya “Mart kirası” gibi kısa bir not.
+Cüzdanınız, korumalı işlemlerinizin şifresini çözen anahtarları tutar; bu sayede her ödemenin tarihini, tutarını, yönünü ve memo’sunu görebilirsiniz. Hataları bağlamı hâlâ hatırlarken fark edebilmek için geçmişinizi yalnızca yıl sonunda değil, her ay gözden geçirin.
 
-Memo işlemle birlikte taşındığı ve yalnızca ilgili taraflarca okunabildiği için defterinizde özel bir kalem hâline gelir. Siz veya müşteriniz her ödemeye açık bir memo eklediğinizde işlem geçmişiniz, bağlamdan yoksun tutarların listesi olmaktan çıkar ve kullanılabilir bir deftere dönüşür.
+### 4. Adım: Her ödemeyi kayıtlarınıza ekleyin
 
-Basit bir alışkanlık edinin: Müşterilerinizle, memo alanına her zaman fatura numarasını yazma konusunda anlaşın. Böylece daha sonra ödemeleri faturalarla eşleştirmek kolaylaşır.
+Her ödeme için şunları kaydedin:
 
-<br/>
+- Tarih ve saat
+- ZEC cinsinden tutar
+- O tarihte kendi para biriminizdeki değeri ve kullandığınız fiyat kaynağı
+- Memo veya fatura referansı
+- İşlem kimliği
 
-## Kendi geçmişinizi inceleme
+### 5. Adım: Dönem bazında toplam alın
 
-Defter tutmak için kendi etkinliğinizi görebilmeniz gerekir. Cüzdanınız korumalı işlemlerinizin şifresini çözen anahtarları saklar; bu nedenle size eksiksiz bir görünüm sunabilir: tarihleri, tutarları, alınan ve gönderilen işlemleri ve ekli memoları.
+İhtiyaç duyduğunuz herhangi bir dönem için (ay, çeyrek veya yıl) aldığınız ve gönderdiğiniz tutarları toplayın. Tutarlı memolar, ödemeleri yalnızca tarihe ve tutara göre değil, kullanım amacına göre de gruplandırmanızı sağlar.
 
-Herkesin göremediği bu bilgileri siz görebilirsiniz, çünkü veriler size aittir. Geçmişinizi yıl sonunda değil, düzenli olarak incelemek kayıtlarınızı doğru tutar ve hataları daha kolay fark etmenizi sağlar.
+### 6. Adım: Görüntüleme anahtarı kullanarak muhasebecinizle paylaşın
 
-<br/>
+Başka birinin etkinliğinizi görmesi gerektiğinde, bir [görüntüleme anahtarı](/zcash-tech/viewing-keys) paylaşın. Tam görüntüleme anahtarı salt okunurdur: Hesaba ait gelen ve giden işlemleri, tutarları ve memoları gösterir ancak paranızı hareket ettiremez. Buna seçici açıklama denir. Muhasebeciniz ihtiyaç duyduğu bilgileri görür, paranız kontrolünüzde kalır ve kamuoyu hiçbir şey göremez. Harcama anahtarınızı veya kurtarma ifadenizi asla paylaşmayın.
 
-## Kayıtları muhasebeciyle paylaşma
+## Vergiler hakkında bir not
 
-Muhasebeci veya denetçi gibi başka birinin korumalı etkinliğinizi görmesi gerektiğinde harcama anahtarlarınızı vermeniz veya herhangi bir şeyi herkese açık hâle getirmeniz gerekmez. Bir [görüntüleme anahtarı](/zcash-tech/viewing-keys) paylaşırsınız.
+Vergi kuralları ülkeye göre değişir ve zaman içinde güncellenir; bu nedenle burada verilenler vergi tavsiyesi değil, genel bilgilerdir. Pek çok yerde kripto para almak veya elden çıkarmak vergi sonuçları doğurabilir ve aldığınız şeyi, ne zaman aldığınızı ve o sıradaki değerini kaydetmeniz beklenebilir. Korumalı Zcash, bu yükümlülükleri yerine getirmenize engel olmaz: Eksiksiz ve gizli kayıtlar tutabilir, yetkili kurumunuzun istediği dönem için toplam alabilir ve bunları bir görüntüleme anahtarıyla açıklayabilirsiniz. Sizin için hangi kuralların geçerli olduğundan emin değilseniz, ülkenizdeki yetkin bir uzmana danışın.
 
-Tam görüntüleme anahtarı yalnızca okuma içindir. Anahtarın sahibi, bir adresin gelen ve giden işlemlerini; tutarlar ve memolar dâhil olmak üzere görebilir, ancak fonlarınızı hiçbir zaman hareket ettiremez. Bu nedenle muhasebecinize vermek için güvenli bir seçenektir. Muhasebeciniz tam olarak ihtiyaç duyduğu görünürlüğe sahip olur, paranız sizin kontrolünüzde kalır ve dünyanın geri kalanı hiçbir şey göremez.
+## Kaçınılması Gereken Yaygın Hatalar
 
-Buna seçici açıklama (selective disclosure) denir. Korumalı Zcash'ın dürüst kayıt tutmayı engellemek yerine desteklemesinin pratik nedenlerinden biridir.
+- **Memo eklememek.** Yıl sonunda elinizde bağlamı olmayan tutarlar kalır.
+- **Her şey için aynı adresi kullanmak.** Bu, müşterileri ve kullanım amaçlarını ayırmayı zorlaştırır.
+- **Vergi dönemini beklemek.** Bütün bir yılı tek seferde gözden geçirmek yavaştır ve hata yapma olasılığını artırır.
+- **Harcama anahtarı paylaşmak.** Muhasebecinin ihtiyacı olan tek şey salt okunur bir görüntüleme anahtarıdır.
 
-<br/>
+## İlgili Konular
 
-## Belirli bir dönemin toplamlarını hesaplama
-
-Çoğu raporlama için belirli bir zaman aralığının toplamlarına ihtiyaç duyarsınız: Bu çeyrekte ne kadar aldığınız, ne kadar gönderdiğiniz ve net durumunuz. Eksiksiz geçmişinizi inceleyebildiğiniz için bunları seçtiğiniz herhangi bir dönem (ay, çeyrek veya yıl) için toplayabilirsiniz.
-
-Memoları tutarlı kullanmak bu işi kolaylaştırır; çünkü ödemeleri yalnızca tarih ve tutara göre değil, ne için yapıldıklarına göre de gruplandırabilirsiniz.
-
-<br/>
-
-## Vergi hakkında bir not
-
-Vergi kuralları ülkeden ülkeye değişir ve zaman içinde güncellenir. Bu nedenle bu bilgiler geneldir ve vergi tavsiyesi niteliği taşımaz. Pek çok yerde kripto para almak veya elden çıkarmak vergisel sonuçlar doğurabilir; ne aldığınız, ne zaman aldığınız ve o zamanki değeri konusunda kayıt tutmanız beklenebilir.
-
-İyi haber şu ki, korumalı Zcash bu yükümlülükleri yerine getirmenize engel olmaz. Eksiksiz ve özel kayıtlar tutabilir, vergi makamınızın istediği dönem için toplamları hesaplayabilir ve etkinliğinizi herkese açık hâle getirmeden görüntüleme anahtarı kullanarak bunları muhasebecinizle veya vergi makamıyla paylaşabilirsiniz. Yükümlülüklerinizden emin değilseniz ülkenizde yetkin bir uzmana danışın.
-
-<br/>
-
-## Kaçınılması gereken yaygın hatalar
-
-- Memoları atlamak; bu, yıl sonunda elinizde bağlamdan yoksun tutarlar kalmasına yol açar
-- Her şey için aynı adresi yeniden kullanmak; bu, müşterileri veya amaçları birbirinden ayırmayı zorlaştırır
-- Kayıtları süreç boyunca tutmak yerine, bir yıllık geçmişi incelemek için vergi dönemini beklemek
-- Muhasebecinin ihtiyacı yalnızca okuma amaçlı bir görüntüleme anahtarıyken harcama anahtarını paylaşmak
-
-<br/>
-
-## İlgili sayfalar
-
-- [Memolar](/using-zcash/memos) - şifrelenmiş memoların nasıl çalıştığı
-- [Görüntüleme Anahtarları](/zcash-tech/viewing-keys) - salt okunur erişimin nasıl dışa aktarılıp paylaşılacağı
-- [Serbest Çalışanlar için Gizlilik Kurulumu](/zcash-use-cases/freelance-privacy-setup) - kayıt tutmadan önce geliri gizlilik içinde alma
+- [Memolar](/using-zcash/memos): Şifrelenmiş memoların nasıl çalıştığı
+- [Görüntüleme Anahtarları](/zcash-tech/viewing-keys): Salt okunur erişimin nasıl dışa aktarılıp paylaşılacağı
+- [Serbest Çalışanlar için Gizlilik Ayarları](/zcash-use-cases/freelance-privacy-setup): Geliri gizli olarak alma ve kayıt tutmadan önce atılacak adım

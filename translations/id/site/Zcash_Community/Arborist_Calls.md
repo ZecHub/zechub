@@ -1,58 +1,44 @@
 <a href="https://github.com/Zechub/zechub/edit/main/site/Zcash_Community/Arborist_Calls.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Halaman"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Arborist Calls
 
-Zcash Arborist Calls adalah pertemuan pengembangan protokol rutin yang berfokus pada perencanaan peningkatan jaringan, pekerjaan implementasi consensus node, dependensi dompet dan infrastruktur, serta riset protokol.
+Arborist Calls adalah rapat pengembangan protokol rutin yang diselenggarakan oleh Zcash Foundation. Rapat ini berfokus pada perencanaan peningkatan jaringan, pekerjaan implementasi node konsensus, dependensi dompet dan infrastruktur, serta riset protokol. Siapa pun dapat mengikuti diskusi, dan setiap rapat direkam.
 
-Halaman resmi Arborist Calls dikelola oleh Zcash Foundation:
+<LinkButton href="/arborist-calls" label="Search the call archive" emphasis="strong" />
 
-**[https://zfnd.org/arborist-calls/](https://zfnd.org/arborist-calls/)****
+<OrgLinks items='[{"label":"Foundation page","href":"https://zfnd.org/arborist-calls/"},{"label":"Meeting notes","href":"https://github.com/ZcashCommunityGrants/arboretum-notes"},{"label":"YouTube playlist","href":"https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"},{"label":"Zcash R&D Discord","href":"https://discord.gg/xpzPR53xtU"},{"label":"Community forum","href":"https://forum.zcashcommunity.com/"}]' />
 
-<p>
-  <a
-    href="/arborist-calls"
-    className="inline-flex items-center rounded-lg bg-yellow-400 px-4 py-2 font-semibold text-black hover:bg-yellow-300"
-  >
-    Cari arsip panggilan
-  </a>
-</p>
+## Cakupan rapat
 
-## Cara Bergabung
+- Perencanaan peningkatan jaringan dan logistik penerapan
+- Masalah implementasi node konsensus
+- Dependensi dompet, SDK, dan infrastruktur lightwallet
+- Riset protokol dan proposal terbuka
 
-Panggilan ini bergantian di antara dua slot waktu rutin sehingga kontributor di berbagai wilayah dapat berpartisipasi. Gunakan halaman resmi Zcash Foundation untuk file kalender dan tautan Zoom saat ini:
+## Rekaman
 
-- Slot waktu **15:00 UTC**
+<VideoCarousel list="PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G" label="Recordings from the Zcash Foundation channel" compact="true" />
 
-Halaman Foundation adalah sumber kebenaran untuk tautan pendaftaran, berkas kalender, dan akses pertemuan karena tautan pertemuan dapat berubah.
+## Cara bergabung
 
-## Catatan, Agenda, dan Rekaman
+Rapat ini bergantian di antara dua slot waktu rutin agar kontributor di berbagai wilayah dapat berpartisipasi. Salah satunya berlangsung pada **15:00 UTC**. Halaman Arborist Calls milik [Zcash Foundation](https://zfnd.org/arborist-calls/) menjadi sumber informasi resmi untuk berkas kalender, pendaftaran, dan tautan rapat, karena tautan tersebut dapat berubah.
 
-- Agenda lengkap dan notulensi: [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes)
-- Arsip yang dapat dicari di wiki ini: [Arborist Calls arsip](/arborist-calls)
-- Rekaman terbaru: [Zcash playlist Arborist Call](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G)
-- Diskusi Zcash R&D: [Zcash R&D Discord](https://discord.gg/xpzPR53xtU)
-- Diskusi format panjang: [Zcash Forum Komunitas](https://forum.zcashcommunity.com/)
+## Catatan dan agenda
 
-## Siapa yang Harus Hadir
+- [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes): agenda lengkap dan risalah rapat
+- Arsip [Arborist Calls](/arborist-calls): daftar yang dapat ditelusuri berisi setiap rapat di wiki ini beserta catatannya
+- [Zcash daftar putar Arborist Call](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G): rekaman di YouTube
 
-Arborist Calls berguna untuk:
+## Siapa yang sebaiknya hadir
 
-- Insinyur protokol dan peneliti
-- Developer infrastruktur node, dompet, SDK, dan light wallet
-- Penerima hibah yang karyanya bersinggungan dengan konsensus, peningkatan jaringan, atau dependensi protokol
-- Anggota komunitas yang ingin mengikuti pengambilan keputusan teknis secara publik
+- Engineer protokol dan peneliti
+- Developer infrastruktur node, dompet, SDK, dan lightwallet
+- Penerima hibah yang pekerjaannya berkaitan dengan konsensus, peningkatan jaringan, atau dependensi protokol
+- Anggota komunitas yang ingin mengikuti pengambilan keputusan teknis secara terbuka
 
-## Daftar Putar
+## Ikuti diskusi
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=lFFtNRmUsdmSQ1qM&list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"
-    title="Playlist Panggilan Zcash Arborist"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div >
+- [Zcash R&D Discord](https://discord.gg/xpzPR53xtU)
+- [Zcash Community Forum](https://forum.zcashcommunity.com/) untuk diskusi mendalam

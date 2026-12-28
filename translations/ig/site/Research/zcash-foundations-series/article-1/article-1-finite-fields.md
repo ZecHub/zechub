@@ -9,7 +9,7 @@
 > **Ndị e bu n’uche:** ndị mbido. Anyị na-atụ anya naanị mgbakọ ụlọ akwụkwọ nkịtị (ịgbakwunye, ịmụba, ikewa). Enweghị mkpa ịma cryptography ma ọ bụ mgbakọ dị elu tupu oge a.
 > **Ihe ị ga-enwe mgbe ị gụchara:** nghọta doro anya na nke ziri ezi banyere finite fields, ihe mere ndị cryptographer ji eji ha, na ebe ha pụtara n’ime Zcash.
 
-N’ime [Isiokwu 0](article-0-shielded-transaction.md) anyị zutere agwa ise: note, commitment, osisi note commitment, nullifier, na zero-knowledge proof. Anyị hapụrụ ajụjụ a na-azabeghị: *eziokwu, olee ebe igodo niile na usoro nzuzo ndị ahụ si abịa?* Ha si n’ọnụọgụ abịa. Ma ọ bụghị ọnụọgụ nkịtị ndị ị tolitere na ha. Ha sitere n’usoro ọnụọgụ pụrụ iche, nke na-adabere n’onwe ya a na-akpọ **ubi ọnụọgụ nwere oke [finite field]**, ọ fọkwara nke nta ka ọ bụrụ akụkụ cryptography niile dị n’ime Zcash ka e wuru n’elu ya.
+N’ime [Isiokwu 0](../article-0/article-0-shielded-transaction) anyị zutere agwa ise: note, commitment, osisi note commitment, nullifier, na zero-knowledge proof. Anyị hapụrụ ajụjụ a na-azabeghị: *eziokwu, olee ebe igodo niile na usoro nzuzo ndị ahụ si abịa?* Ha si n’ọnụọgụ abịa. Ma ọ bụghị ọnụọgụ nkịtị ndị ị tolitere na ha. Ha sitere n’usoro ọnụọgụ pụrụ iche, nke na-adabere n’onwe ya a na-akpọ **ubi ọnụọgụ nwere oke [finite field]**, ọ fọkwara nke nta ka ọ bụrụ akụkụ cryptography niile dị n’ime Zcash ka e wuru n’elu ya.
 
 Isiokwu a ga-eji nwayọọ nwayọọ kọwaa echiche ahụ. Dị ka e kwere nkwa, nghọta mbụ. Enweghị usoro mgbakọ ruo mgbe ha bara uru n’onwe ha.
 

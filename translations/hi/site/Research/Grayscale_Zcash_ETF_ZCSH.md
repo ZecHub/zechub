@@ -10,7 +10,7 @@ ZCSH के बारे में सबसे ज़्यादा इसी 
 *Zcash ETF* के नाम से ट्रेडिंग शुरू की। यह अमेरिका का पहला स्पॉट Zcash एक्सचेंज-ट्रेडेड प्रोडक्ट (exchange-traded product) है, और
 आज यह ZEC के सबसे बड़े एकल धारकों में से एक है।
 
-![Grayscale Zcash ETF कैसे काम करता है: निवेशक ब्रोकरेज के माध्यम से ZCSH शेयर खरीदते हैं और उन्हें केवल मूल्य का एक्सपोज़र मिलता है, जबकि ट्रस्ट ZEC को Coinbase Custody में ट्रांसपेरेंट वॉलेट में रखता है; Authorized Participants नकद के बदले 10,000 शेयर के बास्केट में शेयर बनाते और रिडीम करते हैं, और Sponsor's Fee ट्रस्ट के ZEC से चुकाई जाती है, इसलिए प्रति शेयर ZEC की मात्रा समय के साथ घटती जाती है](https://raw.githubusercontent.com/ZecHub/zechub/main/assets/ZCSH_ETP_Structure.png)
+![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](/content-images/ZCSH_ETP_Structure.png)
 
 ## एक ही फंड, तीन चरण
 

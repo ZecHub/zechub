@@ -1,4 +1,4 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Outgoing_Viewing_Keys.md" target="_blank">
+<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Outgoing_View_Keys.md" target="_blank">
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
@@ -11,8 +11,8 @@ Onye nnata na-eji viewing key nke ya na-abata wezobe note na-abata mgbe niile. N
 ## Na nkenke
 
 - OVK na-achịkwa naanị onye nwere ike weghachite plaintext na-apụ apụ nke Kwụọ ụhwọ nke e chebere echebe.
-- E-akpa ego na-ahọrọ n’etiti iwu atọ: **Onye zitere** (weghachite nkịtị site na UFVK nke akaụntụ), **Nke omenala** (weghachite site na key ị nyere), ma ọ bụ **Tụfuo** (ọ dịghị onye nwere ike weghachite plaintext na-apụ apụ site na chain).
-- Ọbụna ma ejiri Tụfuo ma ọ bụ OVK omenala, onye ji UFVK ka na-ahụ note ndị e mefuru wee nwee ike gbakọọ ego net hapụrụ akaụntụ ahụ.
+- e-akpa ego na-ahọrọ n’etiti iwu atọ: **Onye zitere** (weghachite nkịtị site na UFVK nke akaụntụ), **Nke omenala** (weghachite site na key ị nyere), ma ọ bụ **Discard** (ọ dịghị onye nwere ike weghachite plaintext na-apụ apụ site na chain).
+- Ọbụna ma ejiri Discard ma ọ bụ OVK omenala, onye ji UFVK ka na-ahụ note ndị e mefuru wee nwee ike gbakọọ ego net hapụrụ akaụntụ ahụ.
 - Nanị ụzọ a pụrụ ịdabere na ya iji mee ka ego ghara ịpụta ìhè nye UFVK akọwapụtara bụ ịhụ na note ndị ahụ abụghị nke akaụntụ ahụ (akaụntụ dị iche ma ọ bụ e-akpa ego dị iche).
 - Iwu atọ ahụ adịlarị na `zcash_client_backend`; ihe fọrọ nke nta ka ọ bụrụ e-akpa ego niile taa na-eji naanị iwu Onye zitere nke ndabara.
 
@@ -26,7 +26,7 @@ E-akpa ego ndị e wuru n’elu `zcash_client_backend` na-ahọrọ `OvkPolicy` 
 |--------|----------------------|----------------------------------------------|
 | **Onye zitere** (ndabara) | Eji OVK nkịtị nke akaụntụ zoo ya | Unified Full Viewing Key nke akaụntụ na-eziga |
 | **Nke omenala** | Eji key ị nyere zoo ya | Onye ọ bụla ji key e nyere |
-| **Tụfuo** | A naghị eji OVK (`ovk = ⊥`) | Ọ dịghị onye (ọbụnadị onye zitere ya) |
+| **Discard** | A naghị eji OVK (`ovk = ⊥`) | Ọ dịghị onye (ọbụnadị onye zitere ya) |
 
 Onye nrụpụta dị mfe na-emepụta iwu `Custom` site n’otu uru byte 32 ka OVK mpụga na nke ime bụrụ otu key ahụ.
 
@@ -40,18 +40,18 @@ Lee akwụkwọ [OvkPolicy](https://zcash.github.io/librustzcash/rustdoc/latest/
 
 **Nke omenala** na-enye gị ohere inye onye nke atọ (onye nyocha, onye nhazi Kwụọ ụhwọ, usoro risiti, ma ọ bụ ngwaọrụ dị iche) ikike iwezobe Kwụọ ụhwọ ndị a kapịrị ọnụ na-apụ apụ n’enyeghị ha viewing key zuru ezu. Ị nwekwara ike iji key ephemeral nke ị ga-atụfu mgbe Azụmahia gasịrị, ma ọ bụ jiri key dị iche iche maka ndị mmekọ dị iche iche ka otu key ghara ịhụ Kwụọ ụhwọ niile na-apụ apụ.
 
-**Tụfuo** pụtara na e-akpa ego na-eziga enweghị ike weghachite plaintext na-apụ apụ site na chain. Nke a bara uru mgbe ịchọrọ ibelata ihe a pụrụ iweghachite ma ọ bụrụ na UFVK emechaa daba n’aka ndị ọzọ, ma ọ bụ mgbe ị kpachaara anya achọghị ndekọ on-chain nke OVK akaụntụ nwere ike imeghe.
+**Discard** pụtara na e-akpa ego na-eziga enweghị ike weghachite plaintext na-apụ apụ site na chain. Nke a bara uru mgbe ịchọrọ ibelata ihe a pụrụ iweghachite ma ọ bụrụ na UFVK emechaa daba n’aka ndị ọzọ, ma ọ bụ mgbe ị kpachaara anya achọghị ndekọ on-chain nke OVK akaụntụ nwere ike imeghe.
 
 ## Ihe onye ji UFVK ka na-ahụ
 
-Ọbụna mgbe ejiri Tụfuo ma ọ bụ OVK omenala, onye ji UFVK nke akaụntụ ka nwere ike:
+Ọbụna mgbe eji Discard ma ọ bụ OVK omenala, onye ji UFVK nke akaụntụ ahụ ka nwere ike:
 
 - Chọpụta note nke akaụntụ ahụ e mefuru (site na nullifier).
 - Mara uru note ntinye ndị ahụ.
 - Weghachite note mgbanwe ọ bụla (eji viewing key na-abata nke ime zoo ha, ọ bụghị OVK).
 - Ya mere, gbakọọ ego net hapụrụ akaụntụ ahụ.
 
-Ihe anaghị apụta ìhè bụ Adreesị akpa ego ndị nnata nke ọ bụla, nkewa ego ahụ, na memo. Akwụkwọ `WalletWrite` na-adọ aka ná ntị na data gbasara Azụmahia e kere n’okpuru Tụfuo (ma ọ bụ OVK omenala na-enweghị usoro) enweghị ike iweghachite site na data chain ma ọ bụrụ na ndekọ mpaghara efuo.
+Ihe anaghị apụta ìhè bụ Adreesị akpa ego ndị nnata nke ọ bụla, nkewa ego ahụ, na memo. Akwụkwọ `WalletWrite` na-adọ aka ná ntị na data gbasara Azụmahia e kere n’okpuru Discard (ma ọ bụ OVK omenala na-enweghị usoro) enweghị ike iweghachite site na data chain ma ọ bụrụ na ndekọ mpaghara efuo.
 
 ## Idebe ego pụọ n’aka UFVK akọwapụtara
 
@@ -71,9 +71,9 @@ Ihe fọrọ nke nta ka ọ bụrụ e-akpa ego mmepụta niile na-eji naanị i
 
 Nhọrọ ndị nwere ike ịdị n’ọdịnihu gụnyere:
 
-- Akara maka Azụmahia ọ bụla nke na-enye onye ọrụ ohere ịhọrọ Nke omenala ma ọ bụ Tụfuo maka otu Kwụọ ụhwọ.
-- Ọnọdụ Tụfuo na-adịgide adịgide (iweghachi seed ga-egosi naanị ego net na-apụ).
-- OVK omenala maka Mpughe ahọpụtara nke Kwụọ ụhwọ ọ bụla (nke dị fechaa karịa Mpughe Kwụọ ụhwọ zuru ezu [ZIP 311](https://zips.z.cash/zip-0311)).
+- Akara maka Azụmahia ọ bụla nke na-enye onye ọrụ ohere ịhọrọ Nke omenala ma ọ bụ Discard maka otu Kwụọ ụhwọ.
+- Ọnọdụ Discard na-adịgide adịgide (iweghachi seed ga-egosi naanị ego net na-apụ).
+- OVK omenala maka Mpughe ahọpụtara nke Kwụọ ụhwọ ọ bụla (nke dị fechaa karịa Mpughe Kwụọ ụhgwọ zuru ezu [ZIP 311](https://zips.z.cash/zip-0311)).
 - Ịga n’ihu iji nkewa akaụntụ ma ọ bụ e-akpa ego maka ikewapụ siri ike karị.
 
 ## Akụrụngwa

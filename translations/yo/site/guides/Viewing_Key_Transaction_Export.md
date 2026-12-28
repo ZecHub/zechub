@@ -8,7 +8,7 @@
 
 O ko nilo rẹ irugbin gbolohun lati gba awọn kikun aworan. A unified pipe wiwo bọtini (UFVK, bẹrẹ ni aarin ti o baamu) le ṣe iranlọwọ fun ọ lati ri gbogbo ohun elo lori ayelujara ati ki o wo bi wọn yoo ṣiṣẹ daradara pẹlu ara wọn. `uview1`) le ri gbogbo ti nwá ati jade idunadura ni kan iroyin, ki o si meji irinṣẹ le yi pada wipe sinu a faili ti o tọju: awọn Zkool GraphQL olupin ati zingo-cli. guide yii gba awọn ọna lati [ìjíròrò yìí](https://forum.zcashcommunity.com/t/exporting-transaction-history-to-json-csv-from-ufvk-seed/54662) ó sì máa ń mú wọn bá àwọn àtúnṣe tó ṣẹ̀ṣẹ̀ dé mu.
 
-A ṣe idanwo ni Oṣu Kẹsan ọdun 2026 pẹlu Zkool 6.30.0 ati zingo-cli lati zingolib 6.0.0.
+A ṣe idanwo ni Oṣu Kẹsan 2026 pẹlu Zkool 6.30.0 ati zingo-cli láti zingolib 6.0.0. Àwọn méjèèjì ti ṣáájú NU7, nítorí náà ní Oṣu kọkànlá 2026 a gbé àwọn ìgbésẹ̀ náà lọ sí Zkool 6.37.0 àti zingolib 8.0.0. [Zkool 6.35.0](https://github.com/hhanh00/zkool2/pull/1388) ni ìtújáde Zkool àkọ́kọ́ tí a kọ́ pẹ̀lú gíga ìmúṣiṣẹ́ Mainnet ti NU7, àti zingolib 8.0.0 ni ìtújáde tó fi àtìlẹ́yìn Mainnet fún NU7 kún un.
 
 ## Kó o tó bẹ̀rẹ̀.
 
@@ -21,12 +21,12 @@ Ohun méjì lo nílò:
 
 Kò sí bí ẹ ṣe lè ná owó lórí kókó ìsọfúnni, àmọ́ ó máa ń fi gbogbo ìtàn ìgbésí ayé rẹ han ẹnikẹ́ni tó bá ní í.
 
-- Má ṣe fi sínú ìkànnì tàbí àyèwò àwọn ẹ̀yà. Gbé wọlé sí inú ètò tí ìwọ fúnra rẹ ń lò.
-- Olùgbéejáde tí o bá ń ṣe àdàkọ láti rí adirẹsi IP rẹ àti àwọn ìnáwó tóo fi sílẹ̀ ní kíkún. Àwọn irinṣẹ́ méjèèjì yìí ni ó máa n gba gbogbo ìṣàdálẹ̀ rẹ nípa ID lati ka ìwé ìrántí ati owó, àti [ZIP 307](https://zips.z.cash/zip-0307) notes that this tells the server which transactions are yours. Syncing from your own Zebra node with Zaino or lightwalletd avoids that. The [Ìtọ́ni nípa Zingolib àti Zaino](/guides/zingolib-and-zaino-tutorial) ó ń rìn gba inú àgọ́ kan.
-- zingo-cli 6 n fi owo ranṣẹ lori Nym mixnet, ṣugbọn isopọpọ rẹ tun sopọ si olupin taara, nitorinaa aaye ti o wa loke kan fun u pẹlu.
-- Fi kókó ìwòye fún àwọn irinṣẹ́ yìí, má ṣe fi àgbìn sí wọn lọ́rùn. Olùgbàlà Zkool GraphQL kò ní àkọsílẹ̀ kankan nípa bí wọ́n ti ń forúkọ sílẹ̀ àti API rẹ yóò dá a padà láti inú àgbín tí ó bá jẹ́ èyí tó ṣẹ̀dá látorí ẹyọ kan, kí o sì lè rán owó jáde.
-- Pa olupin naa lori ẹrọ tirẹ. Iṣẹ Docker ti o wa ni isalẹ nikan gbọ lori awọn ohun elo rẹ: `127.0.0.1`.
-- Àwọn irinṣẹ́ méjèèjì ńpamọ̀ kókó àti ìtàn rẹ láì ṣe àdàkọ. Pa àwọn ìsọfúnni tí o n ṣiṣẹ nígbàtí ó bá parí, kí o sì fi èsì náà pamọ ní ibìkan tó wà lábẹ́ àdàkàdekè.
+- Má ṣe lẹ̀ẹ́ mọ́ ìkànnì wẹ́ẹ̀bù tàbí ẹ̀rọ ìwádìí Búlọ́ọ̀kù. Gbé wọlé sínú sọ́fútíwè tí ìwọ fúnra rẹ ń ṣiṣẹ́.
+- Olùpèsè sáfà tí o ń bá ṣíṣiṣẹ́pọ̀ rí Àdírẹ́sì IP rẹ àti àwọn Ìṣípò Owó tí o gba sílẹ̀ ní kíkún. Àwọn irinṣẹ́ méjèèjì tó wà ní ìsàlẹ̀ máa ń gba ọ̀kọ̀ọ̀kan àwọn Ìṣípò Owó rẹ nípasẹ̀ ID láti ka Ọ̀rọ̀ Ìfiránṣẹ́ àti Owó Nẹ́tíwọ́ọ̀kì, àti [ZIP 307](https://zips.z.cash/zip-0307) sọ pé èyí máa ń jẹ́ kí sáfà mọ àwọn Ìṣípò Owó tó jẹ́ tìrẹ. Ṣíṣiṣẹ́pọ̀ láti inú nódù Zebra tìrẹ pẹ̀lú Zaino tàbí lightwalletd máa ń yẹra fún èyí. [Zingolib àti Zaino Ìtọ́ni](/guides/zingolib-and-zaino-tutorial) náà ṣàlàyé bí a ṣe lè ṣètò rẹ̀.
+- zingo-cli máa ń fi Ìsanwó ránṣẹ́ lórí Nym mixnet, ṣùgbọ́n ṣíṣiṣẹ́pọ̀ rẹ̀ ṣì ń sopọ̀ mọ́ sáfà tààrà, nítorí náà ohun tó wà lókè kan náà ní í ṣe pẹ̀lú rẹ̀.
+- Fún àwọn irinṣẹ́ wọ̀nyí ní viewing key, má ṣe fún wọn ní Ọ̀rọ̀ Ìmúpadàbọ̀ láé. Àṣẹ Docker tó wà ní ìsàlẹ̀ máa ń bẹ̀rẹ̀ sáfà Zkool GraphQL pẹ̀lú `--allow-unauthenticated`, nítorí náà kò ní ìwọlé oníforúkọsílẹ̀, API rẹ̀ yóò sì dá Ọ̀rọ̀ Ìmúpadàbọ̀ àkáǹtì èyíkéyìí tí a dá láti inú ọ̀kan padà, ó sì lè fi owó ránṣẹ́.
+- Pa sáfà náà mọ́ lórí kọ̀ǹpútà tìrẹ. Àṣẹ Docker tó wà ní ìsàlẹ̀ máa ń tẹ́tí sí `127.0.0.1` kọ̀ǹpútà rẹ. Nínú àpótí, sáfà náà gbọ́dọ̀ tẹ́tí sí gbogbo àwọn ojú-ọ̀nà (`--bind-address 0.0.0.0`), bí bẹ́ẹ̀ kọ́ Docker kò lè dé ọ̀dọ̀ rẹ̀; ìṣètò `-p 127.0.0.1:8000:8000` ló ń jẹ́ kí ó wà ní agbègbè tìrẹ.
+- Àwọn irinṣẹ́ méjèèjì ń tọ́jú kọ́kọ́rọ́ àti ìtàn rẹ láì ṣe Ìṣàmìpamọ́. Zkool lè ṣe Ìṣàmìpamọ́ ibi ìpamọ́ dátà rẹ̀ (`--db-password-file`), ṣùgbọ́n àṣẹ tó wà ní ìsàlẹ̀ mú un rọrùn pẹ̀lú `--allow-unencrypted-database`. Pa dátà iṣẹ́ rẹ rẹ́ nígbà tí o bá ti parí, kí o sì tọ́jú ìtújáde náà sí ibìkan tí a ti ṣe Ìṣàmìpamọ́.
 
 ## Aṣayan 1: Zkool GraphQL
 
@@ -38,11 +38,16 @@ Kò sí bí ẹ ṣe lè ná owó lórí kókó ìsọfúnni, àmọ́ ó máa ń
 docker run -d --name zkool-export \
   -p 127.0.0.1:8000:8000 \
   -v zkool-export:/data \
-  hhanh00/zkool-graphql:6.30.0 \
-  --db-path /data/zkool.db
+  hhanh00/zkool-graphql:6.37.0 \
+  --db-path /data/zkool.db \
+  --bind-address 0.0.0.0 \
+  --allow-unauthenticated \
+  --allow-unencrypted-database
 ```
 
-Ó ń bára rẹ̀ ṣiṣẹ́ láti inú `https://zec.rocks` àyàfi tó o bá fi kún un pé: `--lwd-url` pẹlu rẹ ara olupin. lori akọkọ bẹrẹ o gba lati ayelujara awọn Sapling parameters (nipa 50 MB). ti o ba ti kuna, `docker start zkool-export` tún gbìyànjú lẹ́ẹ̀kan sí i.
+Láti ìgbà 6.32.0, olupin náà kò ní bẹ̀rẹ̀ títí o fi sọ àwọn yíyàn méjì di kedere: bí àwọn oníbàárà ṣe ń wọlé (bọ́tìnì JWT, tàbí `--allow-unauthenticated`) àti bóyá a ti fi ọ̀rọ̀ aṣínà pa dátàbàsì náà mọ́ (ọ̀rọ̀ aṣínà, tàbí `--allow-unencrypted-database`). Bákan náà, ó ń gbọ́ `127.0.0.1` nìkan nípa àìyípadà báyìí; nínú àpótí oníbàárà, èyí túmọ̀ sí pé kò sí ohun tó wà lóde tó lè dé ọ̀dọ̀ rẹ̀, èyí ló fà á tí `--bind-address 0.0.0.0`. Bí àpótí oníbàárà náà bá dá dúró lẹ́sẹ̀kẹsẹ̀, `docker logs zkool-export` yóò fi hàn ọ yíyàn tí kò sí.
+
+Ó máa ń mú ìbámu láti `https://zec.rocks` àyàfi tí o bá fi `--lwd-url` kún un pẹ̀lú sẹ́fà tirẹ. Àwòrán náà ní àwọn pàrámítà Sapling tí a ti fi sínú rẹ̀, nítorí náà kò sí ohun mìíràn tí o nílò láti gbàsílẹ̀.
 
 Ṣíṣí sílẹ̀. `http://127.0.0.1:8000/graphiql` O le lẹẹmọ kọọkan ti awọn igbesẹ to wa nibẹ ki o si ṣiṣe rẹ.
 
@@ -141,17 +146,21 @@ Ohun elo Zkool tun ni Awọn Iṣowo Ọja, Memos ati awọn akọsilẹ ninu ak
 
 ## Àṣàyàn 2: zingo-cli
 
-zingo-cli ni àpò owó ìlà àṣẹ Zingo. Kò sí àwọn ohun èlò tí a ti ṣe àkọsílẹ̀, nítorí náà o kọ́ ọ pẹlú Rust:
+zingo-cli jẹ́ Àpò Owó laini-àṣẹ ti Zingo. Kò sí àwọn ìgbàsílẹ̀ tí a ti kọ́ tẹ́lẹ̀, nítorí náà o máa kọ́ ọ pẹ̀lú Rust. Lo zingolib 8.0.0 tàbí tuntun jù: ó jẹ́ ìtújáde àkọ́kọ́ tí ó mọ gíga ìmúṣiṣẹ́ Mainnet ti NU7 (3,543,405), gẹ́gẹ́ bí àwọn àkọsílẹ̀ ìtújáde [release notes](https://github.com/zingolabs/zingolib/releases/tag/zingolib_v8.0.0) rẹ̀ ṣe sọ. Àwọn ìkọ́lé láti àwọn àmì àtẹ̀jáde àtijọ́ bíi 6.0.0 kò mọ̀ ọ́n.
+
+Ìkọ́lé náà ń lo [cargo-make](https://github.com/sagiegurari/cargo-make) (`cargo install cargo-make`). Lórí Ubuntu, o tún nílò `sudo apt install build-essential gcc libsqlite3-dev`.
 
 ```bash
-git clone --branch zingolib_v6.0.0 https://github.com/zingolabs/zingolib.git
+git clone --branch zingolib_v8.0.0 https://github.com/zingolabs/zingolib.git
 cd zingolib
-cargo build --release -p zingo-cli
-cargo build --release --manifest-path zingo-netutils/Cargo.toml --features nym --bin nym-proxy
-cp zingo-netutils/target/release/nym-proxy target/release/
+makers run-cli --build-only
 ```
 
-O nílò `nym-proxy` kódà láti ṣe àdàkọ. zingo-cli 6 kò ní so sí àwọn sàrẹ̀fù kankan láìsí rẹ̀.
+Èyí ń kọ́ `./target/release/zingo-cli`, ó sì ń fi `nym-proxy` sí ẹ̀gbẹ́ rẹ̀. O nílò `nym-proxy` kódà láti mú ìmúdójúìwọ̀n ṣiṣẹ́: zingo-cli kò ní lọ sí ayélujára láìsí i. Níwọ̀n bí 8.0.0 `zingo-netutils` ti jẹ́ apá kan ibi iṣẹ́ pàtàkì, ìlànà àtijọ́ tó máa ń ṣe àdàkọ `nym-proxy` láti inú `zingo-netutils/target/release/` kò ṣiṣẹ́ mọ́.
+
+Tí o bá gbé `zingo-cli` lọ sí ibòmíràn, gbé `nym-proxy` lọ pẹ̀lú rẹ̀, tàbí sọ fún zingo-cli ibi tó wà pẹ̀lú `--nym-proxy /path/to/nym-proxy` tàbí oníyípadà àyíká `ZINGO_NYM_PROXY`. Láìsí àwọn wọ̀nyẹn, yóò wá a lẹ́gbẹ̀ẹ́ fáìlì ìṣiṣẹ́ tirẹ̀, lẹ́yìn náà lórí `PATH` rẹ. Tí kò bá lè bẹ̀rẹ̀ aṣojú, kò ní lọ sí orí ayélujára rárá.
+
+Ìsanwó nìkan (àti àyẹ̀wò iye owó ZEC) ló ń gba ọ̀nà Nym. Ìmúṣiṣẹpọ̀ sopọ̀ mọ́ olupin tààrà.
 
 Ìṣiṣẹ́ àkọkọ̀ dá àpò-ìpamọ́ tí a lè rí nìkan, ó ṣe ìfọwọ́sowọ́pọ̀ rẹ̀ àti títẹ ìtàn:
 
@@ -162,10 +171,10 @@ O nílò `nym-proxy` kódà láti ṣe àdàkọ. zingo-cli 6 kò ní so sí àw
   --waitsync transactions > transactions.txt
 ```
 
-- `--data-dir` ó ní láti jẹ́ òpópónà tí kò lábùlà.
-- `--viewkey` àti pé, `--birthday` Nìkan lo wọn nígbà tí wọ́n bá dá àpò-owó náà sílẹ̀ lẹ́yìn èyí.
-- zingo-cli á bẹ̀rẹ̀ ní ìkọjá láìsí àfojúsùn. `--server` yan olupin ati tun ka bi igbanilaaye rẹ lati lọ si ori ayelujara.
-- Ọ̀nà tí kókó náà gbà dé inú ìtàn ìparun rẹ nìyẹn, nítorí náà ṣe é ní àtúnṣe lẹ́yìn ìgbà yẹn.
+- `--data-dir` gbọdọ jẹ ọ̀nà pípé.
+- `--viewkey` àti `--birthday` kan nígbà tí a bá ṣẹ̀dá Àpò Owó nìkan. Má ṣe fi wọ́n kún un lẹ́yìn náà.
+- zingo-cli tuntun kì í lọ sí orí ayélujára láìsí àṣẹ rẹ. `--server` ló yan olupin, ó sì tún jẹ́ àṣẹ náà. Àwọn ọ̀nà yòókù ni `--online` (fún ìgbà yìí nìkan) àti `--remember-online`, èyí tó tún ń fi àṣàyàn náà pamọ́ lẹ́gbẹ̀ẹ́ Àpò Owó kí àwọn ìgbà tó tẹ̀ lé lè lọ sí orí ayélujára láìsí àsíá kankan (`--forget-online` ló ń mú un padà).
+- Kọ́kọ́rọ́ náà yóò wà nínú ìtàn àṣẹ shell rẹ, nítorí náà pa á rẹ́ lẹ́yìn náà.
 
 Àwọn ìsọfúnni tó tẹ̀ lé e:
 
@@ -184,10 +193,10 @@ $Z --offline messages > memos.json
 
 Awọn nkan diẹ lati mọ nipa iṣelọpọ:
 
-- `transactions` àti pé, `value_transfers` tẹ ọrọ ti o dabi JSON ṣugbọn kii ṣe.
-- Àwọn iye náà jẹ́ ní zatoshis (nǹkan bí 100,000,000 sí 1 ZEC) wọ́n sì máa ń dára nígbà gbogbo. `kind` ó sọ ọ́ ní ibi tó o máa lọ. `value` ohun tó lọ sí ọwọ́ àwọn ẹlòmíràn ni, láìgba owó náà.
-- Owó náà máa ń hàn bí "kò sí" nígbà tí ìnájà bá ná owó tó jẹ́ pé kì í ṣe tìrẹ. Àwọn àlàyé nìkan ni a fi han.
-- Ti isopọmọ ba kuna, aṣiṣe naa lọ si ebute, kii ṣe faili naa, ati zingo-cli tun jade ni deede. Ṣayẹwo ebute ṣaaju ki o to gbẹkẹle `transactions.txt`.
+- `transactions` àti `value_transfers` ń tẹ ọrọ lasan jáde tó jọ JSON díẹ̀, ṣùgbọ́n kì í ṣe JSON.
+- Àwọn iye owó wà ní zatoshis (100,000,000 sí 1 ZEC), wọ́n sì máa ń jẹ́ rere nígbà gbogbo. `kind` ló sọ ìtọ́sọ́nà náà fún ọ. Nígbà fífi owó ránṣẹ́, `value` ni iye tó lọ sọ́dọ̀ àwọn ẹlòmíràn, láìka Owó Nẹ́tíwọ́ọ̀kì sí.
+- Owó Nẹ́tíwọ́ọ̀kì máa ń hàn bí “kò sí” nígbà tí Ìṣípò Owó bá ná owó Gbangba tí kì í ṣe tìrẹ. Ọ̀rọ̀ Ìfiránṣẹ́ tó jẹ́ ọ̀rọ̀ nìkan ni a máa ń fi hàn.
+- Bí ìmúṣiṣẹpọ̀ bá kùnà, àṣìṣe náà máa lọ sí ẹ̀rọ ìparí, kì í lọ sí fáìlì. Láti ìgbà tí zingolib 8.0.0 (zingo-cli 0.5.0), àṣẹ tó kùnà tún máa jáde pẹ̀lú kóòdù tí kì í ṣe òdo; ṣùgbọ́n ṣàyẹ̀wò ẹ̀rọ ìparí kí o tó gbẹ́kẹ̀ lé `transactions.txt`.
 
 àwọn tí kò ní ọ̀wọ́ nínú. [olùrànlọ́wọ́ onígbàgbọ́](https://github.com/dismad/zingoHelper) ní àyè kan. `exportToJSON.sh` Àkọlé tí ó yí padà `transactions` to JSON. A kọ o ṣaaju ki zingo-cli 6, ti ṣeto fun testnet, awọn ami diẹ ninu jade Sapling ati ṣiṣan titẹsi bi placeholders, ati nilo GNU irinṣẹ, nitorina ko yoo ṣiṣe lori iṣura macOS. Ṣe itọju abajade rẹ gẹgẹbi ibẹrẹ kan ki o ṣayẹwo lapapọ naa.
 
@@ -210,9 +219,9 @@ Awọn nkan diẹ lati mọ nipa iṣelọpọ:
 
 ## Àwọn tó ní í ṣe pẹ̀lú rẹ̀
 
-- [Àwọn Kókó Ìwòran](/zcash-tech/viewing-keys)
-- [Gbígba Owó Túnra Wá](/using-zcash/recovering-funds)
-- [Ìtọ́ni nípa Zingolib àti Zaino](/guides/zingolib-and-zaino-tutorial)
-- [Forum: Ṣíṣàn ìtàn ìsòwò sí JSON/CSV láti UFVK/irúgbìn](https://forum.zcashcommunity.com/t/exporting-transaction-history-to-json-csv-from-ufvk-seed/54662)
-- [Àjọ: Zkool & GraphQL](https://forum.zcashcommunity.com/t/zkool-graphql/54100)
-- [ì ¤ì í ë¦¬ë¥1⁄4 ê° ì 'í ¬](https://github.com/zingolabs/zingolib/blob/zingolib_v6.0.0/zingo-cli/README.md)
+- [Viewing Keys](/zcash-tech/viewing-keys)
+- [Ìmúpadàbọ̀ Owó](/using-zcash/recovering-funds)
+- [Zingolib àti Zaino Ìtọ́sọ́nà](/guides/zingolib-and-zaino-tutorial)
+- [Àpéjọ: Gbigbé ìtàn Ìṣípò Owó jáde sí JSON/CSV láti UFVK/Ọ̀rọ̀ Ìmúpadàbọ̀](https://forum.zcashcommunity.com/t/exporting-transaction-history-to-json-csv-from-ufvk-seed/54662)
+- [Àpéjọ: Zkool àti GraphQL](https://forum.zcashcommunity.com/t/zkool-graphql/54100)
+- [zingo-cli README](https://github.com/zingolabs/zingolib/blob/zingolib_v8.0.0/zingo-cli/README.md)

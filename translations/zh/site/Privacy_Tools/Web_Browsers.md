@@ -3,29 +3,39 @@
 </a>
 
 
-# 网络浏览器 [Web Browsers]
 
-1. **Brave：**当今市场上最知名且最安全的浏览器之一。它会拦截侵犯隐私 [privacy] 的广告和追踪器。它会阻止第三方数据存储。
+# 网页浏览器
 
-2. **Mullvad：**一款注重隐私的网络浏览器，由 Mullvad VPN 与 Tor Project 合作开发。其设计旨在尽量减少追踪和指纹识别。
+你的浏览器能看到你在网上做的一切，也是网站追踪你的最简单途径。本页比较 3 款注重隐私（privacy）的浏览器，列出选择浏览器时需要检查的事项，并介绍 Zcash 的定位。
 
-3. **Tor：**该浏览器会拦截 Flash、RealPlayer、QuickTime 等插件：这些插件可能被操纵以泄露你的 IP 地址。我们不建议在 Tor Browser 中安装额外的附加组件或插件。
+## 3 款浏览器对比
 
+| 浏览器 | 最适合 | 功能 |
+| --- | --- | --- |
+| [Brave](https://brave.com/) | 日常使用 | 拦截侵犯隐私的广告、追踪器和第三方数据存储。内置加密货币钱包，支持 Zcash。 |
+| [Mullvad 浏览器](https://mullvad.net/en/browser) | 减少追踪和浏览器指纹识别 | 由 Mullvad VPN 与 Tor Project 联合开发。它采用 Tor Browser 的反指纹识别设计，但不使用 Tor 网络，因此设计上需要搭配 VPN 使用。 |
+| [Tor 浏览器](https://www.torproject.org/download/) | 匿名性 | 通过 Tor 网络发送你的流量，从而向你访问的网站隐藏你的 IP 地址。 |
 
-## 选择网络浏览器时有哪些安全注意事项？
+使用 Tor Browser 时，不要安装额外的扩展或插件。它们可能会改变网站看到的浏览器特征，让你更容易被单独识别，有些还可能泄露你的真实 IP 地址。有关 Tor 的更多信息，请参阅 [Tor 和 I2P](/privacy-tools/tor-and-i2p)。在手机上，浏览器随操作系统提供；请参阅 [GrapheneOS](/privacy-tools/grapheneos)。
 
-选择网络浏览器时，有几件事需要牢记：安全漏洞和攻击手段通常会被定期发现。某些浏览器在某种程度上可被追踪，但也有允许用户匿名浏览的浏览器——例如 [Tor 浏览器](https://download.torproject.org/)。
+## 选择浏览器时需要关注什么
 
-**指纹识别 [Fingerprinting]：**如果你希望对机器上安装的软件、硬件配置等信息保持私密，请考虑选择支持抗指纹识别功能的网络浏览器。
+- **抵抗浏览器指纹识别。** 网站可以根据你的软件、硬件和设置识别你。优先选择能让用户看起来相似，或限制网站可读取信息的浏览器。
+- **全程使用 HTTPS。** HTTPS 会加密连接，因此网络上的其他人无法读取内容，也无法看到你使用了哪些页面或 Cookie。选择能够强制使用 HTTPS，并在网站不支持 HTTPS 时向你发出警告的浏览器。
+- **拦截追踪器和 Cookie。** 许多网页包含隐藏的第三方追踪器，它们会读取和写入 Cookie，以便跨网站追踪你。选择能够拦截这些追踪器的浏览器。
+- **防止跨网站追踪。** 点击链接时，浏览器功能可能会将你的来源网站告知第二个网站。选择能够阻止网站以这种方式共享追踪数据的浏览器。
+- **谨慎使用扩展。** 扩展可能带来安全漏洞。只从可信来源安装扩展，并尽量减少扩展数量。
+- **及时更新。** 浏览器漏洞时常被发现，因此请保持浏览器为最新版本。
 
-**HTTPS 测试 [HTTPS Test]：**选择网络浏览器时，另一项需要注意的安全考量是 HTTPS 测试协议。它有助于加密网站连接，并隐藏 Cookie、URL 及其他类型的敏感元数据。使用 HTTPS 后，连接会被加密，网络中的第三方无法读取服务器与你的浏览器之间传输的内容。
+## Brave 和 Zcash
 
-**追踪 Cookie 防护 [Tracking Cookie Protection]：**此外，万维网上的大部分网页都隐藏有第三方追踪器；这些追踪器会读取并写入浏览器中的 Cookie。这些 Cookie 可能构成恶意威胁，因为它们可用于追踪你在不同网站上的浏览活动；为防止这种追踪，请选择会拦截未知浏览 Cookie 的网络浏览器。
+Brave Wallet 是内置于 Brave 浏览器的钱包，支持屏蔽（shielded）Zcash。根据 Brave 的 [公告](https://brave.com/blog/shielded-zcash/)，屏蔽交易（transaction）于 2025 年 4 月在桌面端随 1.77 版本推出，Android 和 iOS 版本则宣布将于之后推出。Brave Wallet 还支持跨链（cross-chain）兑换（swap），其中包括通过 NEAR Intents 兑换 Zcash。
 
-**导航测试 [Navigation Test]：**当你从一个网页导航到另一个网页时，会遇到许多链接（有些是内部链接，另一些则链接到其他网站）。当你点击这些链接时，某些浏览器 API 允许第一个网站与第二个网站通信。为解决此问题，请选择在你点击链接时阻止网站共享追踪数据的网络浏览器。当你选择认为可能适合自己需求的浏览器时，请确保它提供强大的隐私功能及内置广告拦截器等必要功能。此外，许多此类网络浏览器支持扩展程序和附加组件，而这些扩展程序有时可能带来安全风险；请务必始终从安全的生态系统或可信来源安装这些扩展程序。
- 
-## Brave Browser Zcash 钱包 [wallet] 集成
+2025 年 8 月，用户在 Zcash Community Forum 上报告了一些限制；这些情况之后可能已有变化：使用助记词恢复钱包后，只能找回透明资金；只能使用一个屏蔽账户；也无法从屏蔽地址向透明地址发送资金（[论坛帖子](https://forum.zcashcommunity.com/t/current-limitations-of-zcash-support-in-brave-wallet/51908)）。请阅读 [Brave Wallet 指南](/guides/brave-wallet-guide)，并在存入资金前确认当前情况。
 
-Brave 浏览器正在为 Web3 生态系统铺平道路。如何做到？现在可以利用超过 200 万个不可阻挡域名来展示去中心化 [decentralized] 网站。借助 Brave Browser 强大的安全功能，人们可以在不被追踪的情况下探索互联网。Brave 和 Zcash 正携手为 Web3 生态系统带来新的隐私工具 [tools]。为获得更大益处，Brave 将通过 Brave 的内置加密货币钱包，迅速与 Zcash 协议集成，从而革新加密货币交易 [transaction]——此集成将使用户能够非常轻松地安全存储、发送和接收 ZEC，以及其他加密货币。Brave 网络浏览器与 Zcash 之间的合作将真正改变局面，因为用户将能更好地掌控自己的 Web3 活动。
+## 相关页面
 
-关于 Brave 浏览器与 Zcash 集成的另一个有趣事实是其私密且去中心化的消息功能；Brave、ECC 和 Filecoin Foundation 团队正在为 Brave 浏览器开辟基于隐私的功能——此次合作旨在通过 Zcash 协议提供私密消息和媒体传输。在此，星际文件系统（IPFS）将在为加密 [encryption] 内容提供安全存储能力方面发挥关键作用。
+- [Tor 和 I2P](/privacy-tools/tor-and-i2p)
+- [VPN 和 dVPN](/privacy-tools/vpn-and-dvpn)
+- [GrapheneOS](/privacy-tools/grapheneos)
+- [安全通讯工具](/privacy-tools/secure-messengers)

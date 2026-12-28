@@ -17,7 +17,7 @@ Ironwood ist der abgeschirmte Pool, der mit dem Netzwerk-Upgrade im Juli 2026 ei
 - Website: [AltQuick](https://altquick.com/market/zcash-bitcoin/)
 - Handelspaare: ZEC/BTC
 - Unterstützt: Transparent
-- Einzahlungszeit: Etwa 30 Minuten (24 Bestätigungen)
+- Einzahlungszeit: Etwa 10 Minuten (24 Bestätigungen)
 - Ironwood: Nicht zutreffend, nur transparente Adressen
 ___
 
@@ -43,7 +43,7 @@ ___
 - Website: [Binance](https://binance.com)
 - Handelspaare: ALLE/ZEC
 - Unterstützt: Transparent (TEX-Adresseneinzahlung)
-- Einzahlungszeit: 20 Minuten
+- Einzahlungszeit: 10 Minuten
 - Ironwood: Nicht zutreffend, nur transparente Adressen
 ___
 
@@ -69,7 +69,7 @@ ___
 - Website: [Bitfinex](https://bitfinex.com)
 - Handelspaare: ALLE/ZEC
 - Unterstützt: Transparent
-- Einzahlungszeit: 25 Minuten 
+- Einzahlungszeit: 9 Minuten
 - Ironwood: Nicht zutreffend, nur transparente Adressen
 ___
 
@@ -82,7 +82,7 @@ ___
 - Website: [Coinbase](https://coinbase.com)
 - Handelspaare: ALLE/ZEC
 - Unterstützt: Transparent
-- Einzahlungszeit: 150 Minuten
+- Einzahlungszeit: 26 Minuten
 - Ironwood: Nicht zutreffend, nur transparente Adressen
 ___
 
@@ -94,10 +94,9 @@ ___
 
 - Website: [Gemini](https://gemini.com)
 - Handelspaare: ALLE/ZEC
-- Unterstützt: Transparente | abgeschirmte und einheitliche Auszahlungen, Orchard seit November 2025
-- Einzahlungszeit: 50 Minuten 
-- Ironwood: Abgeschirmte Auszahlungen unterstützt, Pool nicht angegeben
-___
+- Unterstützt: Transparent | abgeschirmte Einzahlungen an eine von Gemini ausgestellte einheitliche Adresse (seit November 2026) | abgeschirmte und einheitliche Auszahlungen
+- Einzahlungszeit: 10 Minuten
+- Ironwood: Für abgeschirmte Ein- und Auszahlungen unterstützt
 
 ### [HTX](https://www.htx.com)
 
@@ -109,7 +108,7 @@ ___
 - Handelspaare: ALLE/ZEC
 - Unterstützt: Transparent
 - Status: ZEC Ein- und Auszahlungen derzeit ausgesetzt (laut öffentlicher API von HTX, November 2026); Spot-Handel weiterhin gelistet
-- Einzahlungszeit: 35 Minuten 
+- Einzahlungszeit: 12 Minuten
 - Ironwood: Nicht zutreffend, nur transparente Adressen
 ___
 
@@ -122,7 +121,7 @@ ___
 - Website: [Kraken](https://kraken.com)
 - Handelspaare: ALLE/ZEC
 - Unterstützt: Transparent
-- Einzahlungszeit: 60 Minuten
+- Einzahlungszeit: 21 Minuten
 - Ironwood: Nicht zutreffend, nur transparente Adressen
 ___
 
@@ -135,7 +134,7 @@ ___
 - Website: [KuCoin](https://kucoin.com)
 - Handelspaare: ALLE/ZEC
 - Unterstützt: Transparent
-- Einzahlungszeit: 20 Minuten 
+- Einzahlungszeit: 7 Minuten
 - Ironwood: Nicht zutreffend, nur transparente Adressen
 ___
 
@@ -148,7 +147,7 @@ ___
 - Website: [OKX](https://www.okx.com)
 - Handelspaare: ALLE/ZEC
 - Unterstützt: Transparent
-- Einzahlungszeit: 25 Minuten 
+- Einzahlungszeit: 9 Minuten
 - Ironwood: Nicht zutreffend, nur transparente Adressen
 ___
 

@@ -4,133 +4,145 @@
 
 # Heartwood
 
-> Heartwood se activó en la red principal de Zcash en el bloque [block] 903.000 (16 de julio de 2020 UTC).
+Heartwood se activó en la red principal de Zcash en el bloque 903,000 (16 de julio de 2020 UTC).
 
-Lo que aprenderás: cómo Heartwood permitió a los mineros recibir las recompensas de sus bloques directamente en direcciones blindadas [shielded], y cómo hizo que la prueba de trabajo [proof-of-work] de Zcash pudiera ser verificada por clientes ligeros [lightweight clients].
+> **Registro histórico.** Esta página describe Heartwood tal como era cuando se activó el 16 de julio de 2020. Las actualizaciones posteriores de la red pueden haber cambiado estas reglas. Para consultar el estado actual, véase [Actualizaciones de la red](/start-here/network-upgrades).
 
-Heartwood es una Zcash [actualización de red network upgrade](../start-here/network-upgrades), una bifurcación dura de las reglas de consenso [consensus] cuyo despliegue se define en [ZIP 250](https://zips.z.cash/zip-0250). Agrupó dos cambios de funcionalidades: [ZIP 213](https://zips.z.cash/zip-0213) (Coinbase blindado) y [ZIP 221](https://zips.z.cash/zip-0221) (FlyClient). Heartwood fue la cuarta actualización de red importante de Zcash, y contó con el apoyo conjunto de [Electric Coin Company](../zcash-organizations/electric-coin-company) y [Zcash Foundation](../zcash-organizations/zcash-foundation). Como toda actualización de Zcash, estableció un nuevo ID de rama de consenso, una etiqueta que proporciona protección bidireccional contra repetición, de modo que una transacción [transaction] creada bajo las nuevas reglas no pueda repetirse en la cadena [chain] anterior, ni a la inversa.
+Heartwood es una Zcash [actualización de la red](../start-here/network-upgrades), una bifurcación dura de las reglas de consenso cuyo despliegue se define en [ZIP 250](https://zips.z.cash/zip-0250). Incluyó dos cambios de funcionalidad: [ZIP 213](https://zips.z.cash/zip-0213) (Coinbase blindado) y [ZIP 221](https://zips.z.cash/zip-0221) (FlyClient). Heartwood fue la cuarta actualización importante de la red de Zcash y contó con el apoyo conjunto de [Electric Coin Company](../zcash-organizations/electric-coin-company) y [Fundación Zcash](../zcash-organizations/zcash-foundation). Como todas las actualizaciones de Zcash, estableció un nuevo ID de rama de consenso, una etiqueta que proporciona protección contra repetición bidireccional para impedir que una transacción creada según las nuevas reglas se vuelva a reproducir en la cadena antigua, y viceversa.
 
-Heartwood se activa a una altura de bloque establecida (903.000), no a una hora fija, por lo que el minuto exacto que veas en un panel [dashboard] puede variar ligeramente de un lugar a otro. El bloque y el momento son los mismos.
+Heartwood se activó al alcanzarse una altura de bloque determinada (903,000), no a una hora fija del reloj.
 
-Por qué es importante. Los mineros [Miners] obtienen ZEC recién emitidos cada vez que minan un bloque [block]. Antes de Heartwood, esos ingresos tenían que llegar a una dirección transparente [transparent address], que es pública. Cualquiera podía observar cuánto obtenía un minero [miner] y adónde iban las monedas después. Heartwood permitió que esa recompensa fuera directamente a una dirección blindada [shielded address], de modo que el pago de un minero puede mantenerse privado [private]. También hizo posible que las billeteras ligeras [lightweight wallets] y otras redes [chains] verificaran la prueba de trabajo [proof-of-work] de Zcash sin descargar toda la cadena [chain].
+## De un vistazo
 
-## Coinbase blindado [Shielded coinbase]
+| | |
+|---|---|
+| **Activación** | Bloque 903,000 de la red principal, 16 de julio de 2020 (UTC) |
+| **Desplegada mediante** | [ZIP 250](https://zips.z.cash/zip-0250) |
+| **ID de rama de consenso** | f5b9230b |
+| **Coinbase blindada** | [ZIP 213](https://zips.z.cash/zip-0213): los mineros pueden recibir pagos en salidas de Sapling. La dirección y el valor son públicos. |
+| **FlyClient** | [ZIP 221](https://zips.z.cash/zip-0221): los encabezados de bloque incluyen un compromiso con una Mountain Range de Merkle para generar pruebas más pequeñas para clientes ligeros |
+| **Respaldada por** | Electric Coin Company y Zcash Foundation |
+| **Coinbase transparente** | Sigue permitida, por lo que el pago blindado es opcional |
 
-La transacción coinbase es la transacción especial que paga una recompensa de bloque. Antes de Heartwood, sus salidas debían ser transparentes, por lo que los ZEC recién acuñados de un minero siempre comenzaban en una dirección pública. Heartwood cambió las reglas de consenso para que, en palabras de ZIP 213, las transacciones coinbase puedan contener salidas Sapling. En términos sencillos, los mineros ahora pueden recibir recompensas directamente en direcciones Sapling blindadas. Las salidas coinbase transparentes siguen siendo compatibles, así que esta es una opción nueva, no un cambio obligatorio.
+## Por qué es importante
 
-![Before Heartwood a miner's block reward had to go to a transparent public address. After Heartwood coinbase transactions may contain Sapling outputs, so the reward can go straight to a shielded address](/content-images/heartwood-shielded-coinbase-3bf38ae60d.webp)
+Los mineros ganan ZEC recién acuñados cada vez que minan un bloque. Antes de Heartwood, esos ingresos debían llegar a una dirección transparente, que es pública. Cualquiera podía observar cuánto ganaba un minero y adónde iban luego las monedas. Heartwood permitió que esa recompensa se enviara a una dirección blindada de Sapling. La recompensa en sí no está oculta: ZIP 213 exige que su dirección y su valor sean públicos. Lo que cambia el blindaje es que, cuando se gasta más adelante, no se revela cuándo se mueve. Heartwood también modificó los encabezados de bloque para admitir FlyClient, que permite a los clientes ligeros verificar la prueba de trabajo con pruebas mucho más pequeñas.
 
-## Por qué primero Sapling
+## Coinbase blindada
 
-El coinbase blindado se dirige específicamente a las salidas Sapling, y hay una razón para ello. ZIP 213 explica que la actualización Sapling introdujo cambios arquitectónicos y mejoras de rendimiento que hicieron viable blindar fondos directamente en la transacción coinbase. El pool blindado original de Sprout requería demasiados recursos para blindar directamente en la coinbase. El sistema de generación de pruebas y el formato de notas más eficientes de Sapling lo hicieron práctico. Sapling había ampliado la regla anterior que prohibía las salidas coinbase blindadas para que también cubriera las salidas Sapling, y Heartwood flexibiliza esa regla para permitirlas. Es un buen ejemplo de cómo las actualizaciones de Zcash se construyen unas sobre otras: la infraestructura de una actualización se convierte en la base de la siguiente.
+La transacción coinbase es la transacción especial que paga la recompensa de un bloque. Antes de Heartwood, sus salidas debían ser transparentes, por lo que los ZEC recién acuñados de un minero siempre empezaban en una dirección pública. Heartwood modificó las reglas de consenso para que, en palabras de ZIP 213, las transacciones coinbase puedan contener salidas de Sapling. En términos sencillos, ahora los mineros pueden recibir recompensas directamente en direcciones blindadas de Sapling. Las salidas coinbase transparentes siguen estando permitidas, así que esta es una opción nueva, no un cambio obligatorio. Sin embargo, las nuevas salidas no están ocultas: ZIP 213 exige que se puedan recuperar con una clave de visualización saliente fija, de modo que sus direcciones de destino y sus valores son públicos, y los mineros pueden incluir texto identificativo en el campo de memo. Solo el gasto posterior de la recompensa queda desvinculado. Después de NU5, las direcciones de Orchard también pudieron usarse para coinbase.
+
+![Antes de Heartwood, la recompensa por bloque de un minero debía enviarse a una dirección pública transparente. Después de Heartwood, las transacciones coinbase pueden contener salidas Sapling, por lo que la recompensa puede ir directamente a una dirección protegida.](/content-images/heartwood-shielded-coinbase-3bf38ae60d.webp)
+## Por qué Sapling primero
+
+La coinbase blindada tiene como objetivo específico las salidas Sapling, y hay una razón para ello. ZIP 213 explica que la actualización Sapling incorporó cambios arquitectónicos y mejoras de rendimiento que hicieron viable blindar fondos directamente en la transacción coinbase. El blindaje de la coinbase se había bloqueado en parte para mantener simples las implementaciones y porque las transacciones blindadas consumían muchos recursos. Las mejoras de rendimiento de Sapling lo hicieron viable. Sapling había ampliado la regla anterior que prohibía las salidas coinbase blindadas para que también cubriera las salidas Sapling, y Heartwood flexibiliza esa regla para permitirlas. Es un buen ejemplo de cómo las actualizaciones de Zcash se apoyan unas en otras: la infraestructura de una actualización se convierte en la base de la siguiente.
 
 ## FlyClient
 
-Heartwood también cambió a qué se compromete un encabezado de bloque. El campo del encabezado denominado anteriormente hashFinalSaplingRoot fue reutilizado y renombrado hashLightClientRoot. Ahora se compromete con la raíz de un Merkle Mountain Range (MMR), una estructura acumulativa construida sobre los datos del encabezado y los metadatos de bloques anteriores, como marcas de tiempo, objetivos de dificultad, raíces Sapling, trabajo acumulado y recuentos de transacciones. Ese compromiso permite a un cliente ligero, o a una cadena externa, verificar la prueba de trabajo de Zcash mediante una prueba pequeña cuyo tamaño crece solo logarítmicamente con la longitud de la cadena. El beneficio son mejores billeteras de clientes ligeros y una integración de terceros y cross-chain más sencilla, porque un cliente ya no tiene que descargar cada bloque para confiar en el trabajo detrás de la cadena.
+Heartwood también cambió aquello a lo que se compromete una cabecera de bloque. El campo de la cabecera que antes se llamaba hashFinalSaplingRoot se reutilizó y pasó a llamarse hashLightClientRoot. Ahora se compromete a la raíz de una Mountain Range (MMR) de Merkle, una estructura acumulativa construida sobre los datos y metadatos de las cabeceras de los bloques desde que se activó la actualización de red anterior, como marcas de tiempo, objetivos de dificultad, raíces Sapling, trabajo acumulado y recuentos de transacciones. ZIP 221 señala que esto reduce la cantidad de cabeceras que necesita un cliente ligero: pasa de ser lineal a ser logarítmica con respecto a la longitud de la cadena, y la verificación es correcta con alta probabilidad. También indica que las pruebas más pequeñas podrían permitir pruebas SPV de Zcash en otras cadenas. Más adelante, NU5 volvió a cambiar el nombre del campo a hashBlockCommitments (ZIP 244).
 
-![FlyClient flow: each block's header data is committed into a Merkle Mountain Range root (hashLightClientRoot), which lets a light client verify proof-of-work with a small logarithmic-size proof](/content-images/heartwood-flyclient-0c6b5bda0d.webp)
+![Flujo de FlyClient: los datos de encabezado de cada bloque quedan comprometidos en una raíz de Merkle Mountain Range (hashLightClientRoot), lo que permite a un cliente ligero verificar la prueba de trabajo con una prueba pequeña de tamaño logarítmico.](/content-images/heartwood-flyclient-0c6b5bda0d.webp)
 
 ## Dónde encaja Heartwood
 
-Heartwood es un paso en una serie de actualizaciones de Zcash, cada una añadiendo una pieza de la que depende la siguiente. Overwinter y Sapling llegaron en 2018, Blossom en 2019 y Heartwood en 2020, en el bloque 903.000. Canopy siguió más adelante en 2020, en el bloque 1.046.400. Sapling es el vínculo clave de esta cadena para Heartwood: su eficiente mecanismo de transacciones blindadas fue la condición técnica previa que hizo posible el coinbase blindado.
+Heartwood es un paso dentro de una serie de actualizaciones de Zcash, cada una de las cuales añade una pieza de la que depende la siguiente. Overwinter y Sapling llegaron en 2018, Blossom en 2019 y Heartwood en 2020, en el bloque 903,000. Canopy llegó más tarde, en 2020, en el bloque 1,046,400. Sapling es el eslabón clave de esta cadena para Heartwood: sus mejoras de rendimiento son lo que ZIP 213 cita como factor que hizo viable la coinbase blindada.
 
-![Timeline of Zcash upgrades: Overwinter and Sapling in 2018, Blossom in 2019, and Heartwood in 2020](/content-images/heartwood-timeline-99bc79b6e9.webp)
-
-## TL;DR
-
-- Heartwood se activó en el bloque 903.000 de la mainnet (16 de julio de 2020 UTC), desplegada mediante ZIP 250 con un nuevo consensus branch id para la protección bidireccional contra repetición (replay protection).
-- ZIP 213 (Coinbase blindado): las transacciones coinbase pueden contener salidas Sapling, de modo que los mineros pueden recibir las recompensas de bloque directamente en una dirección blindada.
-- ZIP 221 (FlyClient): el campo hashLightClientRoot del encabezado ahora se compromete con un Merkle Mountain Range, lo que permite a los clientes ligeros verificar la prueba de trabajo (proof-of-work) con pruebas que crecen solo de forma logarítmica.
-- Las salidas coinbase transparentes siguen siendo totalmente compatibles. El coinbase blindado es una opción nueva, no una obligación.
-- La activación ocurre a una altura de bloque, no a una hora del reloj, por lo que el minuto exacto varía entre paneles y zonas horarias.
+![Cronología de las actualizaciones de Zcash: Overwinter y Sapling en 2018, Blossom en 2019 y Heartwood en 2020](/content-images/heartwood-timeline-99bc79b6e9.webp)
 
 ## Explicación principal
 
-Antes de Heartwood, los ZEC recién acuñados de un minero tenían que empezar su existencia en una dirección transparente, por lo que cualquiera podía observar los ingresos de un minero y rastrear adónde iban. ZIP 213 flexibilizó la regla de consenso [consensus] para que la transacción coinbase pueda pagar a salidas Sapling, manteniendo privado el pago de un minero desde el primer momento de su existencia. Se centra específicamente en Sapling porque la generación eficiente de pruebas de Sapling hizo viable el blindaje dentro de la coinbase; las pesadas pruebas de Sprout no eran factibles allí.
+Antes de Heartwood, los ZEC recién acuñados de un minero tenían que empezar su vida en una dirección transparente, de modo que cualquiera podía observar los ingresos del minero y rastrear adónde iban. ZIP 213 flexibilizó la regla de consenso para que la transacción coinbase pudiera pagar salidas Sapling, manteniendo privados los pagos a los mineros desde el primer momento de su existencia. Se dirige específicamente a Sapling porque las pruebas eficientes de Sapling hicieron práctico el blindaje dentro de la coinbase; las pruebas pesadas de Sprout no eran viables allí.
 
-ZIP 221 reutilizó el campo de encabezado hashFinalSaplingRoot como hashLightClientRoot. Ahora se compromete con un Merkle Mountain Range construido sobre los datos de encabezado de bloques anteriores: marcas de tiempo, objetivos de dificultad, raíces Sapling, trabajo acumulado y número de transacciones. Así, un cliente ligero (light client) u otra red puede verificar la prueba de trabajo (proof-of-work) de Zcash con una prueba pequeña en lugar de descargar cada bloque.
-
+ZIP 221 reutilizó el campo de la cabecera hashFinalSaplingRoot como hashLightClientRoot. Ahora se compromete a una Mountain Range de Merkle construida sobre los datos de las cabeceras de los bloques anteriores: marcas de tiempo, objetivos de dificultad, raíces Sapling, trabajo acumulado y recuentos de transacciones. Así, un cliente ligero u otra cadena puede verificar la prueba de trabajo de Zcash con una prueba pequeña, en lugar de descargar todos los bloques.
 ## Analogía visual
 
-Antes, la paga de cada minero se publicaba en un tablón de anuncios público: cualquiera podía leer el importe y el rastro. Ahora, la paga puede llegar en un sobre sellado. Además, cada nuevo bloque lleva un pequeño sello de lacre que resume todos los bloques anteriores. Así, un desconocido puede confirmar toda la cadena de trabajo con un vistazo en lugar de leer cada página.
+Antes: el día de pago de cada minero se publicaba en un tablón de anuncios público: cualquiera podía leer el monto y el recorrido. Después: el día de pago puede llegar en un sobre sellado. Y cada bloque nuevo ahora lleva un sello de cera compacto que resume todos los bloques anteriores, para que un desconocido pueda confirmar de un vistazo toda la cadena de trabajo, en vez de leer cada página.
 
-## Análisis en profundidad
+## Análisis a fondo
 
-El cambio de regla tenía historia: Sapling había ampliado la prohibición original sobre el coinbase blindado para cubrir también las salidas de Sapling, y Heartwood levantó esa restricción para permitirlas, un claro ejemplo de cómo la infraestructura de una actualización se convierte en la base de la siguiente. El compromiso (commitment) MMR da sus frutos en las billeteras ligeras y en la integración cross-chain, donde verificar el trabajo de Zcash antes requería descargar la cadena completa. El identificador de rama de consenso (consensus branch id) añadido en la activación ofrece protección bidireccional contra la repetición: una transacción creada bajo las nuevas reglas no puede repetirse en la red antigua, y viceversa.
+El cambio de reglas tenía antecedentes: Sapling había ampliado la prohibición original de usar coinbase protegida para cubrir también las salidas de Sapling, y Heartwood levantó esa restricción para permitirlas: un claro ejemplo de cómo la infraestructura de una actualización se convierte en la base de la siguiente. El compromiso MMR resulta útil en las billeteras ligeras y la integración entre cadenas, donde verificar el trabajo de Zcash antes requería descargar la cadena completa. El identificador de rama de consenso añadido en la activación ofrece protección bidireccional contra la repetición: una transacción creada según las nuevas reglas no puede repetirse en la cadena antigua, ni viceversa.
 
 ## Errores comunes
 
-- **Creer que el coinbase blindado (shielded coinbase) se volvió obligatorio.** Las salidas de coinbase transparentes siguen siendo válidas; los mineros eligen.
-- **Suponer que Sprout puede recibir coinbase blindado.** Solo se permiten salidas Sapling; la generación de pruebas de Sprout consumía demasiados recursos.
-- **Creer que FlyClient elimina la necesidad de nodos completos.** Sirve a los clientes ligeros y a los verificadores cross-chain; los nodos completos siguen siendo el ancla de la red.
-- **Buscar una hora fija de activación.** La activación se definió en el bloque 903.000, por lo que el minuto exacto según el reloj varía.
-- **Confundir hashLightClientRoot con el antiguo hashFinalSaplingRoot.** Se reutilizó el mismo campo y se le cambió el nombre.
+- **Pensar que la coinbase protegida se volvió obligatoria.** Las salidas transparentes de coinbase siguen siendo válidas; los mineros eligen.
+- **Suponer que Sprout puede recibir coinbase protegida.** Solo se permiten las salidas de Sapling; la generación de pruebas de Sprout consumía demasiados recursos.
+- **Creer que FlyClient elimina la necesidad de nodos completos.** Está al servicio de los clientes ligeros y los verificadores entre cadenas; los nodos completos siguen siendo el ancla de la red.
+- **Buscar una hora fija de activación.** La activación se definió en el bloque 903,000, por lo que el minuto exacto varía según la hora del reloj.
+- **Confundir hashLightClientRoot con el antiguo hashFinalSaplingRoot.** Se reutilizó y se renombró el mismo campo.
+
 
 ## Glosario
 
 | Término | Significado en lenguaje sencillo |
 |---|---|
-| Network upgrade (NU) | Un cambio coordinado en las reglas de consenso de Zcash, activado a una altura de bloque establecida |
-| Coinbase transaction | La transacción especial de cada bloque que paga la recompensa de bloque |
-| Shielded Sapling address | Un tipo de dirección Zcash privada introducido por la actualización Sapling |
-| Shielded coinbase | El cambio de Heartwood que permite pagar recompensas de bloque en direcciones Sapling blindadas |
+| Actualización de red (NU) | Un cambio coordinado en las reglas de consenso de Zcash, que se activa a una altura de bloque determinada |
+| Transacción Coinbase | La transacción especial de cada bloque que paga la recompensa del bloque |
+| Dirección protegida de Sapling | Un tipo de dirección privada de Zcash introducido por la actualización Sapling |
+| Coinbase protegida | El cambio de Heartwood que permite pagar las recompensas de bloque en direcciones protegidas de Sapling |
 | FlyClient | Un método que permite a los clientes ligeros verificar la prueba de trabajo con pruebas pequeñas |
-| Merkle Mountain Range (MMR) | Un resumen acumulativo de bloques anteriores con el que se compromete el encabezado de bloque |
-| Consensus branch id | Una etiqueta que identifica las reglas de qué actualización sigue una transacción, usada para la protección contra repetición |
-
+| Árbol de montaña de Merkle (MMR) | Un resumen acumulativo de los bloques anteriores al que se compromete la cabecera del bloque |
+| Identificador de rama de consenso | Una etiqueta que identifica las reglas de qué actualización sigue una transacción, utilizada para proteger contra la repetición |
 ## Preguntas frecuentes
 
-¿Heartwood cambia mi ZEC o mi privacidad [privacy]? No. Heartwood no modificó tus fondos existentes. Añadió la opción para que los mineros reciban recompensas en direcciones blindadas y mejoró el soporte para clientes ligeros. Tus propios saldos y transacciones blindadas no se ven afectados.
+<FaqItem q="Does Heartwood change my ZEC or my privacy?">
 
-¿Qué es el coinbase blindado? La coinbase es la transacción que paga una recompensa de bloque. Heartwood permite que esa recompensa vaya a una dirección Sapling blindada en lugar de una transparente, para que los ingresos del minero puedan mantenerse privados.
+No. Heartwood no afectó a tus fondos existentes. Añadió la opción de que los mineros reciban recompensas en direcciones protegidas y mejoró la compatibilidad con los clientes ligeros. Tus saldos y transacciones protegidas no se ven afectados.
 
-¿Los mineros ahora tienen que recibir recompensas blindadas? No. El coinbase blindado es opcional. Las salidas coinbase transparentes siguen siendo compatibles, por lo que los mineros pueden elegir cualquiera de las dos opciones.
+</FaqItem>
 
-¿Por qué el coinbase blindado usa Sapling y no el pool Sprout más antiguo? Porque el diseño más eficiente de Sapling hizo práctico blindar directamente en la coinbase. El pool Sprout anterior requería demasiados recursos para hacerlo.
+<FaqItem q="What is shielded coinbase?">
 
-¿Qué cambió para los clientes ligeros? El encabezado de bloque ahora se compromete con un Merkle Mountain Range sobre bloques anteriores mediante el campo hashLightClientRoot. Eso permite a los clientes ligeros y a otras cadenas verificar la prueba de trabajo de Zcash con pruebas pequeñas de tamaño logarítmico en lugar de con toda la cadena.
+La coinbase es la transacción que paga una recompensa por bloque. Heartwood permite que esa recompensa vaya a una dirección protegida Sapling en lugar de a una transparente. La dirección y el valor de la salida son públicos.
 
-## Pon a prueba tu comprensión
+</FaqItem>
 
-Antes de Heartwood, ¿por qué la recompensa de bloque pagada a un minero aparecía públicamente y qué cambió Heartwood?
+<FaqItem q="Do miners have to receive rewards shielded now?">
 
-<details>
-<summary>Respuesta</summary>
+No. La coinbase protegida es opcional. Las salidas transparentes de coinbase siguen siendo compatibles, así que los mineros pueden elegir cualquiera de las dos.
 
-Las salidas Coinbase debían ser transparentes, por lo que la recompensa recién acuñada de un minero siempre llegaba a una dirección transparente pública que cualquiera podía inspeccionar. Heartwood cambió las reglas de consenso (ZIP 213) para que las transacciones coinbase puedan contener salidas Sapling, permitiendo a los mineros recibir sus recompensas directamente en direcciones blindadas.
-</details>
+</FaqItem>
 
-### Recursos
+<FaqItem q="Why does shielded coinbase use Sapling and not the older Sprout pool?">
 
-[ZIP 250: Despliegue de la actualización de red Heartwood](https://zips.z.cash/zip-0250)
+Porque las mejoras de rendimiento de Sapling lo hicieron viable. La prohibición anterior de la coinbase protegida también se había extendido a las salidas Sapling, para mantener sencilla la actualización anterior, y Heartwood la levantó.
 
-[ZIP 213: Coinbase blindado](https://zips.z.cash/zip-0213)
+</FaqItem>
 
-[ZIP 221: FlyClient - Cambios en la capa de consenso](https://zips.z.cash/zip-0221)
+<FaqItem q="What changed for light clients?">
 
-[Actualización de red Heartwood](https://z.cash/upgrade/heartwood/)
+El encabezado del bloque ahora incluye un compromiso con una estructura Mountain Range sobre los bloques anteriores mediante el campo hashLightClientRoot. Esto permite que los clientes ligeros y otras cadenas verifiquen la prueba de trabajo de Zcash con pruebas de tamaño logarítmico en lugar de tener que verificar todos los encabezados.
 
-### Véase también
+</FaqItem>
 
-[Zcash Actualizaciones de red](../start-here/network-upgrades)
+## Comprueba lo que has aprendido
 
-[Pools blindados](../using-zcash/shielded-pools)
+**Antes de Heartwood, ¿por qué la recompensa por bloque pagada a un minero aparecía públicamente y qué cambió Heartwood?**
 
-[Billeteras](../using-zcash/wallets)
+Las salidas de Coinbase tenían que ser transparentes, así que la recompensa recién acuñada de un minero siempre llegaba a una dirección pública transparente que cualquiera podía inspeccionar. Heartwood cambió las reglas de consenso (ZIP 213) para que las transacciones coinbase puedan contener salidas Sapling, lo que permite a los mineros recibir sus recompensas directamente en direcciones protegidas.
 
-[zk-SNARKs](../zcash-tech/zk-snarks)
+## Recursos
 
-[Electric Coin Company](../zcash-organizations/electric-coin-company)
+- [ZIP 250: Implementación de la actualización de la red Heartwood](https://zips.z.cash/zip-0250)
+- [ZIP 213: Coinbase blindada](https://zips.z.cash/zip-0213)
+- [ZIP 221: FlyClient - Cambios en la capa de consenso](https://zips.z.cash/zip-0221)
+- [Actualización de la red Heartwood](https://z.cash/upgrade/heartwood/)
 
-[Zcash Foundation](../zcash-organizations/zcash-foundation)
+## Véase también
 
----
+- [Actualizaciones de la red de Zcash](../start-here/network-upgrades)
+- [Pools protegidos](../using-zcash/shielded-pools)
+- [Carteras](../using-zcash/wallets)
+- [zk-SNARKs](../zcash-tech/zk-snarks)
+- [Electric Coin Company](../zcash-organizations/electric-coin-company)
+- [Fundación Zcash](../zcash-organizations/zcash-foundation)
 
 ## Páginas relacionadas
 
-- [Sapling](./Sapling.md) — el mecanismo eficiente que hizo viable el coinbase blindado
+- [Sapling](./Sapling.md) — la maquinaria eficiente que hizo viable la coinbase protegida
 - [Canopy](./Canopy.md) — la siguiente actualización de la serie
-- [Nodos completos](./Full_Nodes.md) — lo que la verificación completa sigue aportando
-- [Lo que puede ver un explorador de bloques](./What_a_Block_Explorer_Can_See.md) — lo que revela el coinbase transparente frente al blindado
+- [Nodos completos](./Full_Nodes.md) — lo que sigue ofreciendo la verificación completa
+- [Lo que puede ver un explorador de bloques](./What_a_Block_Explorer_Can_See.md) — lo que revela una coinbase transparente frente a una protegida
 
-Serie: [Índice de actualizaciones de red](../start-here/network-upgrades) · Anterior: [Blossom](../zcash-tech/blossom) · Siguiente: [Canopy](../zcash-tech/canopy)
+---
+
+Serie: [Índice de actualizaciones de la red](../start-here/network-upgrades) · Anterior: [Blossom](../zcash-tech/blossom) · Siguiente: [Canopy](../zcash-tech/canopy)

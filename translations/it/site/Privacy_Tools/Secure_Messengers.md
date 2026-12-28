@@ -2,55 +2,57 @@
 
 # Messaggistica sicura
 
-## Crittografia end-to-end
+Un'app di messaggistica sicura fa sì che il contenuto di una conversazione sia leggibile solo dalle persone che vi partecipano. Questa pagina spiega cosa ti offre la crittografia end-to-end (E2EE), quali sono i suoi limiti e quattro modi per inviare messaggi in privato, incluso l'invio di messaggi crittografati con Zcash stesso.
 
-Per quanto riguarda i sistemi di messaggistica sicura, la crittografia end-to-end esiste come metodo di sicurezza che mantiene protetta una conversazione. Mentre i messaggi viaggiano da un dispositivo all'altro, nessuno, inclusa l'applicazione di comunicazione da cui stai inviando il messaggio, e le terze parti non saranno in grado di leggere i messaggi. Inoltre, molti fornitori di servizi di messaggistica innovativi e di spicco come Facebook, Whatsapp e Zoom sfruttano già la tecnologia della crittografia end-to-end. 
+## Cosa fa la crittografia end-to-end
 
-## Perché la E2EE è necessaria?
+Con la E2EE, i messaggi vengono crittografati sul dispositivo del mittente e decrittografati solo su quello del destinatario. Il fornitore dell'app e chiunque osservi la rete possono trasportare il messaggio, ma non leggerlo.
 
-Per benefici maggiori, la tecnologia della crittografia end-to-end gioca un ruolo cruciale nelle situazioni in cui la sicurezza dei dati è necessaria, comprese, ma non solo, i settori della finanza, della comunicazione e della sanità. Permette alle organizzazioni di conformarsi senza problemi alla privacy dei dati, alle normative sulla sicurezza così come alle leggi.
+- **Privacy.** Solo il destinatario previsto può leggere il contenuto, nemmeno l'azienda che gestisce il servizio.
+- **Sicurezza.** I dati intercettati restano illeggibili durante il trasferimento e sui server del fornitore, a meno che qualcuno non abbia le chiavi.
+- **Controllo.** Decidi tu chi detiene i tuoi messaggi, file e chiavi.
 
-**Privacy dei dati**: con la crittografia end-to-end, si dice che solo il destinatario previsto di un messaggio o di un dato possa accedervi e decifrarlo. Significa che anche il fornitore del servizio di messaggistica, come Facebook e WhatsApp, non può leggere il contenuto. Questo profondo livello di privacy dei dati è importante per gli utenti e le organizzazioni che non vogliono che informazioni sensibili siano divulgate; potrebbero essere transazioni finanziarie, comunicazioni aziendali o chat private sensibili, al riparo da accessi non autorizzati.
+> **Conosci i limiti.** La E2EE protegge il contenuto, non tutto ciò che lo circonda. A seconda dell'app, il fornitore potrebbe comunque vedere chi parla con chi, quando e da dove. Inoltre, non protegge un telefono già compromesso né i messaggi salvati in un backup non protetto. Scegli un'app in base a ciò che nasconde, non solo perché viene definita "crittografata".
 
-**Sicurezza dei dati**: questo solido livello tecnologico consente di proteggere i dati da potenziali violazioni anche mentre sono ancora in transito o a riposo.
-Mentre i dati viaggiano sui server o su internet, sono esposti a molti fattori che li rendono vulnerabili all'intercettazione da parte di accessi non autorizzati, come gli hacker. Con la tecnologia della crittografia end-to-end, i dati trasmessi possono essere intercettati ma rimangono illeggibili finché il mittente o il destinatario non possiede la chiave di cifratura. Questo potenzialmente ridurrebbe il livello e le violazioni dei dati, garantendo al contempo che le comunicazioni individuali e organizzative siano mantenute al sicuro.
+## Confronto tra le opzioni
 
-**Fiducia e controllo dell'utente**: con la crittografia end-to-end, gli individui e le organizzazioni sono messi in condizione di comunicare liberamente perché sanno che i loro messaggi, file e altre informazioni sensibili sono mantenuti al sicuro da accessi non autorizzati. Allo stesso modo, la tecnologia aiuta a proteggere individui e organizzazioni dall'intrusione e dalla sorveglianza governativa.
+| Opzione | Account necessario | Ideale per | Da sapere |
+| --- | --- | --- | --- |
+| Memo crittografati di Zcash | Un portafoglio Zcash | Brevi note private inviate con un pagamento schermato | 512 byte per transazione, commissione ridotta, la consegna richiede almeno un blocco |
+| Signal | Numero di telefono per registrarsi | Chat e chiamate private di tutti i giorni | Gratuito; i nomi utente ti permettono di evitare di condividere il tuo numero con i contatti |
+| Bison Relay | Nessuno | Messaggistica senza account, con metadati ridotti al minimo | Ogni messaggio viene pagato singolarmente tramite la rete Lightning di Decred |
+| Session | Nessuno (né telefono né email) | Chat con metadati ridotti al minimo e onion routing | Problemi di finanziamento nel 2026; leggi la nota qui sotto |
 
-### Alcuni sistemi di messaggistica sicura popolari
+## Memo crittografati di Zcash
 
-**Memo cifrati di Zcash**
+I portafogli desktop e mobile Zcash possono inviare un messaggio crittografato insieme a una transazione schermata. Il memo può essere lungo fino a 512 byte e la commissione è inferiore a un centesimo di dollaro. A causa del modo in cui vengono rilevate le transazioni schermate e della frequenza con cui vengono prodotti i blocchi, un messaggio può impiegare un minuto o più per arrivare.
 
-I portafogli di Zcash che supportano i memo schermati permettono agli utenti di allegare messaggi crittografati ai pagamenti schermati. Ogni output schermato ha il proprio campo memo da 512 byte: non si tratta di un unico limite di 512 byte per l'intera transazione. Consulta [Memo](/using-zcash/memos) per il formato del testo e il supporto dei portafogli. Le commissioni di transazione si pagano in ZEC, e la [ZIP 317](https://zips.z.cash/zip-0317) definisce una commissione convenzionale che dipende dalla complessità della transazione. Anche il costo in dollari USA cambia con il tasso di cambio di ZEC, quindi una commissione inferiore a 1 centesimo di dollaro USA non è garantita. Prima di inviare, controlla la commissione indicata dal portafoglio. La consegna dei messaggi dipende dalla propagazione della transazione, dalla politica di conferma e dalla sincronizzazione del portafoglio del destinatario: non è una chat istantanea.
+![Zcash Encrypted Memos](/content-images/Zcash-1177103374-7bca37eb4d.webp)
 
-Provalo: https://z.cash/wallets 
+Ottieni un portafoglio su [z.cash/wallets](https://z.cash/wallets).
 
-![Memo crittografati di Zcash](/content-images/Zcash-1177103374-7bca37eb4d.webp)
+## Signal
 
-**App Signal**
+Signal è un'app di messaggistica gratuita e facile da usare, con crittografia end-to-end. Non richiede alcuna esperienza precedente ed è una buona scelta predefinita per la maggior parte delle persone che vogliono chat e chiamate private.
 
 ![Signal App](/content-images/signal-app-logo-scaled-454032876-81b24a0421.webp)
 
-Il messenger privato Signal è un'app di messaggistica sicura con la privacy dei dati al suo apice. L'app del messenger privato Signal è gratuita e facile da usare, gli utenti non hanno bisogno di alcuna esperienza pregressa. L'app Signal ha una tecnologia di crittografia end-to-end che garantisce che la tua comunicazione sia completamente privata. Chiunque desideri inviare messaggi privati in modo sicuro dovrebbe considerare l'uso dell'app del messenger privato Signal, perché ridurrà esponenzialmente sia le tue vulnerabilità di cybersicurezza sia la tua impronta di dati.
+[Scarica Signal](https://signal.org/download/)
 
-Provala: [https://signal.org/download/](https://signal.org/download/)
+## Bison Relay
 
-**BisonRelay**
+Bison Relay è stato lanciato nel 2022 e non richiede account. Ogni messaggio inviato e ricevuto viene pagato singolarmente tramite la rete Lightning di Decred. L'obiettivo è eliminare gli account, ridurre al minimo i metadati e rendere più difficile la censura.
 
 ![Bison Relay](/content-images/ogimg-v1-1000556235-9390372d1e.webp)
 
-L'app Bison Relay ha fatto il suo debutto nel 2022. Bison Relay non dipende dal fatto che gli utenti abbiano account - assolutamente incredibile![Schermata di verifica in 2 passaggi]Qui, ogni messaggio inviato e ricevuto viene pagato individualmente tramite la Decred Lightning Network. L'unico scopo di questa app è eliminare completamente la necessità di account minimizzando al contempo i metadati. D'altra parte, Bison Relay mette fine al modo in cui la censura viene tipicamente attuata. 
+[Scarica Bison Relay](https://bisonrelay.org/download)
 
-Provala: [https://bisonrelay.org/download](https://bisonrelay.org/download)
+## Session
 
-**App Session**
+Session è un'app di messaggistica con crittografia end-to-end, progettata per ridurre al minimo i metadati sensibili. Crei un account senza numero di telefono né indirizzo email e i messaggi viaggiano attraverso una rete con onion routing, così nessun server centrale vede il tuo indirizzo IP insieme ai tuoi messaggi.
 
 ![Session App](/content-images/logo-black-9e799f2b06.webp)
 
-Se non sai già cosa sia l'app Session, non preoccuparti![Schermata di verifica in 2 passaggi]Ecco un assaggio: Session è uno dei messenger crittografati end-to-end in competizione. L'app è stata costruita per minimizzare i metadati sensibili. L'app Session è stata progettata per gli individui che vogliono privacy assoluta e libertà da ogni forma di sorveglianza. Su Session, gli utenti possono creare un account senza numeri di telefono o indirizzi email, il che significa che è completamente anonima. Gli utenti possono inviare messaggi in modo sicuro tramite la loro rete senza alcuna traccia, quindi non c'è nulla che possa trapelare.
+> **Stato.** Nell'aprile 2026 la Session Technology Foundation ha dichiarato che il personale retribuito aveva smesso di lavorare e che le donazioni avrebbero coperto solo i servizi essenziali fino all'8 luglio 2026, lasciando ai volontari il compito di mantenere l'app ([It's FOSS](https://itsfoss.com/news/session-call-for-donations/)). Nell'ottobre 2026 ha pubblicato le specifiche del Protocol v2, che aggiungono la segretezza in avanti e la crittografia post-quantistica, ma la versione 2 non era ancora stata distribuita completamente ([CyberInsider](https://cyberinsider.com/session-implements-quantum-resistant-encryption-in-protocol-v2/)). Verifica lo stato attuale del progetto prima di farci affidamento.
 
-Provala: [https://getsession.org](https://getsession.org)
-
-## Riepilogo
-
-La crittografia end-to-end è importante perché favorisce una solida protezione della privacy, rafforza la sicurezza dei dati nel profondo e permette agli utenti di mantenere il pieno controllo sulle proprie informazioni mentre viaggiano attraverso reti e dispositivi, affrontando così preoccupazioni critiche dell'era digitale.
+[Scarica Session](https://getsession.org)

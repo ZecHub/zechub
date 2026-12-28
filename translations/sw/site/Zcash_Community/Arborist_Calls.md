@@ -4,55 +4,41 @@
 
 # Arborist Calls
 
-Zcash Arborist Calls ni mikutano ya mara kwa mara ya maendeleo ya itifaki inayolenga upangaji wa uboreshaji wa mtandao [network upgrade], kazi ya utekelezaji wa node za makubaliano [consensus], utegemezi wa pochi [wallet] na miundombinu, pamoja na utafiti wa itifaki.
+Arborist Calls ni mikutano ya mara kwa mara ya uendelezaji wa itifaki inayoandaliwa na Zcash Foundation. Inalenga kupanga maboresho ya mtandao, kazi ya kutekeleza node za makubaliano, mahitaji tegemezi ya pochi na miundombinu, pamoja na utafiti wa itifaki. Mtu yeyote anaweza kufuatilia majadiliano, na kila mkutano hurekodiwa.
 
-Ukurasa rasmi wa Arborist Calls unasimamiwa na Zcash Foundation:
+<LinkButton href="/arborist-calls" label="Tafuta kwenye kumbukumbu ya mikutano" emphasis="strong" />
 
-**[https://zfnd.org/arborist-calls/](https://zfnd.org/arborist-calls/)****
+<OrgLinks items='[{"label":"Ukurasa wa Foundation","href":"https://zfnd.org/arborist-calls/"},{"label":"Meeting madokezo","href":"https://github.com/ZcashCommunityGrants/arboretum-notes"},{"label":"YouTube orodha ya kucheza","href":"https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"},{"label":"Zcash Utafiti na Maendeleo Discord","href":"https://discord.gg/xpzPR53xtU"},{"label":"Community jukwaa","href":"https://forum.zcashcommunity.com/"}]' />
 
-<p>
-  <a
-    href="/arborist-calls"
-    className="inline-flex items-center rounded-lg bg-yellow-400 px-4 py-2 font-semibold text-black hover:bg-yellow-300"
-  >
-    Tafuta kumbukumbu za mikutano
-  </a>
-</p>
+## Mikutano inahusu nini
 
-## Jinsi ya Kujiunga
+- Mipango ya maboresho ya mtandao na uratibu wa utekelezaji
+- Masuala ya utekelezaji wa node za makubaliano
+- Mahitaji tegemezi ya pochi, SDK na miundombinu ya lightwallet
+- Utafiti wa itifaki na mapendekezo yaliyo wazi
 
-Mikutano hubadilishana kati ya vipindi viwili vya muda vinavyojirudia ili wachangiaji katika maeneo tofauti waweze kushiriki. Tumia ukurasa rasmi wa Zcash Foundation kwa faili za sasa za kalenda na viungo vya Zoom:
+## Rekodi
 
-- Kipindi cha **15:00 UTC**
+<VideoCarousel list="PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G" label="Rekodi kutoka kwenye chaneli ya Zcash Foundation" compact="true" />
 
-Ukurasa wa Foundation ndio chanzo rasmi cha viungo vya usajili, faili za kalenda, na ufikiaji wa mikutano kwa sababu viungo vya mikutano vinaweza kubadilika.
+## Jinsi ya kujiunga
 
-## Madokezo [Notes], Ajenda, na Rekodi
+Mikutano hii hubadilishana kati ya nyakati 2 za kawaida ili wachangiaji katika maeneo mbalimbali waweze kushiriki. Moja ya nyakati hizo ni **15:00 UTC**. Ukurasa wa [Zcash Foundation wa Arborist Calls](https://zfnd.org/arborist-calls/) ndio chanzo rasmi cha faili za kalenda, usajili na viungo vya mikutano, kwa sababu viungo hivyo vinaweza kubadilika.
 
-- Ajenda kamili na kumbukumbu za mikutano: [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes)
-- Kumbukumbu zinazoweza kutafutwa kwenye wiki hii: [Arborist Calls kumbukumbu](/arborist-calls)
-- Rekodi za hivi karibuni: [Zcash orodha ya Arborist Call](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G)
-- Majadiliano ya Utafiti na Maendeleo ya Zcash: [Discord ya Utafiti na Maendeleo ya Zcash](https://discord.gg/xpzPR53xtU)
-- Majadiliano ya kina: [Jukwaa la Jumuiya la Zcash](https://forum.zcashcommunity.com/)
+## Madokezo na ajenda
 
-## Nani Anapaswa Kuhudhuria
+- [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes): ajenda kamili na kumbukumbu za mikutano
+- Kumbukumbu ya [Arborist Calls](/arborist-calls): orodha inayoweza kutafutwa ya kila mkutano kwenye wiki hii, pamoja na madokezo yake
+- [Zcash orodha ya kucheza ya Mkutano wa Arborist](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G): rekodi kwenye YouTube
 
-Arborist Calls yanafaa kwa:
+## Nani anapaswa kuhudhuria
 
-- Wahandisi na watafiti wa itifaki
-- Wasanidi programu [developers] wa node, pochi, SDK, na miundombinu ya lightwallet
-- Wapokeaji wa ruzuku [grant] ambao kazi yao inahusu makubaliano, maboresho ya mtandao, au utegemezi wa itifaki
-- Wanajamii wanaotaka kufuatilia maamuzi ya kiufundi hadharani
+- Wahandisi wa itifaki na watafiti
+- Wasanidi wa miundombinu ya node, pochi, SDK na lightwallet
+- Wapokeaji wa ruzuku ambao kazi yao inahusu makubaliano, maboresho ya mtandao au mahitaji tegemezi ya itifaki
+- Wanajamii wanaotaka kufuatilia ufanyaji wa maamuzi ya kiufundi hadharani
 
-## Orodha ya Video
+## Jiunge na majadiliano
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=lFFtNRmUsdmSQ1qM&list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"
-    title="Zcash Arborist Call Playlist"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+- [Zcash Utafiti na Maendeleo Discord](https://discord.gg/xpzPR53xtU)
+- [Zcash Jukwaa la Jumuiya](https://forum.zcashcommunity.com/) kwa majadiliano marefu

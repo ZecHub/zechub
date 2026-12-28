@@ -14,15 +14,17 @@ El programa de recompensas [bounty] de ZecHub es la vía remunerada para este tr
 
 - [ZecHub Guía del desarrollador Developer Guide](https://zechub.wiki/developers)
 
-- [Zcash Documentación](https://zcash.readthedocs.io/en/latest/)
+- [Zcash Readthedocs](https://zcash.readthedocs.io/en/latest/)
 
 - [El libro de Zebra](https://zebra.zfnd.org)
+
+- [Zakura](https://github.com/zakura-core/zakura)
 
 - [Documentación de Akash Network](https://akash.network/docs/)
 
 - [Configurar Zebrad en Akash Network](https://zechub.wiki/guides/akash-network-zebra#content)
 
-- [Zcash Solicitudes de pago explicadas (video)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
+- [Zcash Payment Solicitudes explicadas (video)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
 
 - [ZIP-321 Especificación](https://zips.z.cash/zip-0321)
 

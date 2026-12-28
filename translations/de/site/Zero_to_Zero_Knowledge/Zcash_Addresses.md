@@ -1,119 +1,69 @@
-# Zero to Zero Knowledge: Transparente vs. Shielded-Transaktionen & Unified Addresses
+# Zero to Zero Knowledge: Transparente und abgeschirmte Transaktionen und Unified Addresses
 
-**Serie:** Zero to Zero Knowledge
+**Reihe:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Wenn du Zcash zum ersten Mal kennenlernst, wirst du feststellen, dass es zwei Arten von Transaktionen gibt: **Transparent** und **Shielded**.  
+Zcash kennt zwei Arten von Transaktionen: transparente und abgeschirmte. Außerdem gibt es eine Möglichkeit, ihre Adressen zu kombinieren: die Unified Address. Diese Seite erläutert die Unterschiede, den Aufbau einer Unified Address und worauf du bei einer Wallet achten solltest.
 
-Heute lernen wir sie kennen und behandeln eines der neuen Features im #Zcash-Ökosystem: **Unified Addresses**.
+## Transparente und abgeschirmte Transaktionen
 
----
+| | Transparent | Abgeschirmt |
+|---|---|---|
+| Adressen | t-Adressen (Base58Check) | Adressen für einen abgeschirmten Pool (Sapling, Orchard und spätere Pools) |
+| Was öffentlich ist | Absender, Empfänger und Betrag, wie bei Bitcoin | Nichts außer dem Nachweis, dass die Transaktion gültig ist |
+| Funktionsweise des Datenschutzes | Keine | Zero-Knowledge-Beweise |
 
-## Transparente vs. Shielded-Transaktionen
+„Abgeschirmte Transaktion“ bezeichnet jede Transaktion, deren Adressen zu einem abgeschirmten Pool gehören. Bei einer Wertübertragung zwischen Pools kann der Betrag für Außenstehende sichtbar werden. Deshalb werden die Pool-Guthaben erfasst (siehe [Die Drehscheibe](/zcash-tech/the-turnstile)).
 
-- **Transparente Transaktionen** verwenden **t-addresses** (Base58-kodiert). Alles ist öffentlich sichtbar – genau wie bei Bitcoin.  
-- **Shielded-Transaktionen** verwenden Adressen, die für die **Sapling**- oder **Orchard**-Pools kodiert sind. Diese verbergen Absender, Empfänger und Betrag mithilfe von Zero-Knowledge-Beweisen.
+## Adresstypen
 
-**Shielded-Transaktion** bezieht sich auf jede Transaktion mit Adressen, die für Sapling/Orchard-Pools kodiert sind.
+| Typ | Kodierung | Hinweise |
+|---|---|---|
+| Transparent | Base58Check | Öffentlich, wie bei Bitcoin |
+| Sapling | Bech32 | Abgeschirmt |
+| Unified Address (UA) | Bech32m | Bündelt mehrere Empfänger in einer Adresse |
 
-![Einführung in Transparente vs. Shielded](/content-images/FpmW00HWIAIZpQD-a244cfd85d.webp)
+Jeder Typ ist länger als der vorherige, daher werden auch die QR-Codes größer.
 
-**Unified Addresses (UAs)** wurden entwickelt, um shielded oder transparente Transaktionen in einer einzigen Adresse zu **vereinheitlichen**.
+## Funktionsweise einer Unified Address
 
----
+Eine UA ist eine einzelne Adresse, die für jeden vom Besitzer unterstützten Pool einen Empfänger enthält. Die Wallet des Absenders wählt den besten verwendbaren Empfänger aus. Der Absender muss daher keinen Pool auswählen.
 
-## Adresstypen in Zcash
+Unter der Haube (ZIP 316):
 
-Es gibt 3 Adresstypen, die verwendet werden:
+- Jeder Empfänger wird als **Typcode**, **Länge** und **Adressdaten** kodiert.
+- Die Typcodes sind: `0x00` transparent (P2PKH), `0x01` transparent (P2SH), `0x02` Sapling, `0x03` Orchard.
+- Die Empfänger werden zusammengefügt und anschließend mit Bech32m kodiert.
+- Eine UA muss mindestens einen abgeschirmten Empfänger enthalten, damit Datenschutz immer verfügbar ist. Sprout-Adressen können nicht Teil einer UA sein.
 
-1. **(T) Transparent** – Base58  
-2. **(Z) Sapling** – Bech32  
-3. **(UA) Unified Address** – Bech32m  
+Vollständige Spezifikation: [ZIP 316: Unified Addresses](https://zips.z.cash/zip-0316). Siehe auch [Einheitliche Adressen](/zcash-tech/unified-addresses).
 
-Die Anzahl der Zeichen (und damit die Größe des QR-Codes) nimmt mit jedem Typ zu.
+## Warum Unified Addresses wichtig sind
 
-![Vergleich der Adresstypen](/content-images/FpmXe5bXsAEFeLY-704048927f.webp)
+- **Einfacher für Börsen und Händler.** Eine Adresse kann sicher abgeschirmte Einzahlungen annehmen, ohne separate Abläufe für jeden Pool.
+- **Zukunftssicher.** Neue Pools lassen sich als neue Empfänger hinzufügen, ohne bestehende Wallets zu beeinträchtigen oder bereits verwendete Adressen ungültig zu machen.
+- **Standardmäßig abgeschirmt.** Da jede UA einen abgeschirmten Empfänger enthält, werden bei ihrer Verwendung Werte in Richtung der abgeschirmten Pools übertragen.
 
-![Vergleich der QR-Code-Größe](/content-images/FpmXmDwXoAIWxov-dfc8346ffc.webp)
+## Orchard und Actions
 
----
+Der Orchard-Pool führte **Actions** ein. Eine Action fasst zusammen, was Sapling als separaten Spend und Output behandelte, und bündelt beides in einer Wertbindung. Das hat zwei Vorteile:
 
-## So funktionieren Unified Addresses
+- Alle Actions einer Transaktion verwenden einen **gemeinsamen Anchor**, wodurch weniger Metadaten durchsickern.
+- Die zusammengeführte Struktur ermöglicht die Optimierung des Beweissystems Halo 2.
 
-Adressen und Schlüssel werden als Byte-Sequenz kodiert (**Raw Encoding**).  
-Eine **Receiver Encoding** enthält alle notwendigen Informationen, um einen Vermögenswert mit einem bestimmten Protokoll zu übertragen.
+Daira-Emma Hopwood erläutert Anchor-Positionen in [Erklärung der Sicherheit von Zcash](https://www.youtube.com/watch?v=f6UToqiIdeY) (Zcon3).
 
-Die Raw Encoding einer Unified Address ist eine Kombination aus Kodierungen (typecode, length, addr) von Receivern:
+Seit dem Upgrade NU6.3 ist der Orchard-Pool für neue Zuflüsse geschlossen, und Wallets können Guthaben in den Ironwood-Pool verschieben. Den Status der einzelnen Pools findest du unter [Abgeschirmte Pools](/using-zcash/shielded-pools).
 
-- UA: `0x03`  
-- Sapling: `0x02`  
-- Transparent: `0x01`  
+## Wertbilanz und Datenschutz
 
-**Wichtig**: In jeder UA muss es **mindestens eine shielded Zahlungsadresse** geben. (Sprout-Adressen werden nach dem Canopy-Upgrade nicht mehr unterstützt.)
+In manchen Fällen, etwa bei einer Transaktion zwischen Pools, kann der Betrag für Außenstehende sichtbar sein. Jeder Pool hat eine Wertbilanz auf Basis homomorpher Bindungen. Sie weist den Gesamtwert im Pool nach und verhindert Fälschungen. Siehe [ZIP 209: Unzulässige Werte außerhalb des Bereichs in Pool-Guthaben der Chain verhindern](https://zips.z.cash/zip-0209).
 
-![UA-Kodierungsstruktur](/content-images/FpmYW1ZXgAAvALT-70903e29c6.webp)
+## Eine Wallet auswählen
 
-Vollständige Spezifikation: **[ZIP-316: Unified Addresses](https://zips.z.cash/zip-0316)**
+Bevorzuge eine gepflegte Wallet, die dir vor dem Senden zeigt, welche Informationen eine Transaktion offenlegt. Der Wallet-Vergleich auf der Seite [Wallets](/wallets) führt auf, welche Wallets gepflegt werden und welche die neuesten Pools unterstützen. Wallets, die nicht mehr gepflegt werden, können Netzwerk-Upgrades nicht nachvollziehen und sollten nicht für neue Guthaben verwendet werden.
 
----
+## Weiterlesen
 
-## Vorteile von Unified Addresses
-
-- **Einfacher für Börsen** - Sie können nun shielded Ein- und Auszahlungen sicherer unterstützen.  
-- **Zukunftssicher** - Neue shielded Pools können hinzugefügt werden, ohne Wallets zu beeinträchtigen.  
-- **Shielded-by-Default** - Jede UA enthält mindestens eine shielded Adresse, daher ist Privatsphäre immer verfügbar.
-
-Das ist ein grundlegender Wandel, der bereits dazu beiträgt, dass mehr ZEC in den shielded Pool fließt.
-
----
-
-## Orchard-Transaktionen & Actions
-
-Orchard führte ein neues Konzept namens **Actions** ein:
-
-- Sie verringern das Durchsickern von Metadaten, indem sie einen **einzigen Anchor** für alle Actions in einer Transaktion verwenden.  
-- Sie führen die Felder von (V4) Spend + Output in einem einzigen Value Commitment zusammen.  
-- Dies ermöglicht Performance-Optimierungen des Halo2-Proof-Systems.
-
-Daira erklärt Anchor-Positionen (zcon3):
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/f6UToqiIdeY"
-    title="Zcon3"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
----
-
-## Value Balance & Privatsphäre
-
-In einigen Fällen (z. B. bei Cross-Pool-Transaktionen) können Beträge für einen externen Beobachter sichtbar sein. `valueBalanceSapling` und `valueBalanceOrchard` verwenden jedoch **homomorphe Commitments**, um die gesamte ZEC in shielded Pools nachzuweisen und Fälschung zu verhindern.
-
-Mehr dazu: [ZIP 209: Salden des Chain Value Pool außerhalb des zulässigen Bereichs verbieten](https://zips.z.cash/zip-0209)
-
----
-
-## Zukünftige Verbesserungen
-
-Das ECC-Team arbeitet an neuen RPC-Methoden in `zcashd` (als Ersatz für `z_sendmany`), mit denen Nutzer eine vorgeschlagene Transaktion anhand ihrer Privatsphäre-Eigenschaften vorab ansehen und annehmen/ablehnen können.
-
----
-
-## Empfehlung
-
-Dieser Thread verwies ursprünglich auf **YWallet** wegen des Transaktionsplans, den es vor dem Absenden anzeigte. YWallet wird nicht mehr gepflegt und nicht für Ironwood aktualisiert, sodass es der Kette nicht mehr folgen kann. Wähle stattdessen auf der Seite [Wallets](https://zechub.wiki/wallets) eine gepflegte Wallet und bevorzuge eine, die dir mitteilt, was eine Transaktion preisgeben wird, bevor sie gesendet wird.
-
-Großartiger Artikel über die Privatsphäre von Transaktionen: https://medium.com/@hanh.huynh/
-
----
-
-**Original-Thread von ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1628498645627666432
-
----
-
-*Diese Seite wurde aus dem ursprünglichen Zero to Zero Knowledge-Thread für das ZecHub-Wiki zusammengestellt.*
+- [Einheitliche Adressen](/zcash-tech/unified-addresses)
+- [Abgeschirmte Pools](/using-zcash/shielded-pools)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): die vollständige Reihe

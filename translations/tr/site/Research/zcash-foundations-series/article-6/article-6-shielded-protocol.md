@@ -9,7 +9,7 @@
 > **Hedef kitle:** 0'dan 5'e kadar olan Makaleleri okumuş yeni başlayanlar. Her şeyin birbirine bağlandığı yer burası.
 > **Bu yazıdan kazanacağınız şey:** korumalı bir Zcash işleminin eksiksiz ve doğru bir zihinsel modeli; serideki her kavramın doğru yerine oturduğu ve Makale 0'daki her döngünün kapandığı bir çerçeve.
 
-[Makale 0](article-0-shielded-transaction.md)'da bir paradoks ve herkese açık bir tahtadaki mühürlü zarflarla ilgili bir hikâyeyle başlamıştık. Ardından beş makale boyunca parçaları inşa ettik: sonlu alanlar, eliptik eğriler, commitments, Merkle ağaçları ve sıfır bilgi ispatları. Şimdi bunları bir araya getirip gerçek bir özel ödemenin baştan sona nasıl çalıştığını göreceğiz.
+[Makale 0](../article-0/article-0-shielded-transaction)'da bir paradoks ve herkese açık bir tahtadaki mühürlü zarflarla ilgili bir hikâyeyle başlamıştık. Ardından beş makale boyunca parçaları inşa ettik: sonlu alanlar, eliptik eğriler, kriptografik taahhütler, Merkle ağaçları ve sıfır bilgi kanıtları. Şimdi bunları bir araya getirip gerçek bir özel ödemenin baştan sona nasıl çalıştığını göreceğiz.
 
 ---
 

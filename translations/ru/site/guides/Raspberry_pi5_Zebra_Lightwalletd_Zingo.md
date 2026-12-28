@@ -31,7 +31,7 @@ sudo apt install libclang-dev clang pkg-config openssl protobuf-compiler npm
 
 * `time cargo install --git https://github.com/ZcashFoundation/zebra --tag v7.0.0 zebrad`
 
-Используйте Zebra версии 7.0.0 или новее. NU7 активирован в Mainnet на блоке 3,543,405, и более старые версии `zebrad` не могут следовать цепочке выше этого блока ([примечания к выпуску](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)). Для Zebra 7 требуется Rust версии 1.91 или новее (`rustup update`).
+Используйте Zebra версии 7.0.0 или новее. NU7 активирован в основной сети на блоке 3,543,405, и более старые версии `zebrad` не могут следовать цепочке выше этого блока ([примечания к выпуску](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)). Для Zebra 7 требуется Rust версии 1.91 или новее (`rustup update`).
 
 ## Настройка zebrad.toml
 

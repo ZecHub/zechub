@@ -1,109 +1,66 @@
-# Zero to Zero Knowledge: Protocolo CryptoNote
+# Zero to Zero Knowledge: CryptoNote Protocolo
 
-**Serie:** Zero to Zero Knowledge
+**Serie:** [De cero a conocimiento cero](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-¡Uno interesante hoy!  
-El protocolo **CryptoNote** permite una sólida privacidad [privacy] on-chain. Hoy aprenderemos todas sus características clave y cómo ha sido implementado por varios proyectos de privacidad destacados.
-
-![CryptoNote intro](/content-images/FrXr5P8WIAAvx36-88db0c8250.webp)
-
----
+CryptoNote es un protocolo de efectivo digital privado. Oculta quién envió un pago, quién lo recibió y, en versiones posteriores, cuánto se envió. Es el diseño detrás de Monero y de varias otras criptomonedas de privacidad, y adopta un enfoque de privacidad distinto al de Zcash. Esta página trata sus ideas principales y las compara.
 
 ## Antecedentes
 
-El whitepaper original de CryptoNote fue publicado bajo el seudónimo **«Nicolas van Saberhagen»**.  
+El documento técnico de CryptoNote se publicó en 2013 bajo el seudónimo «Nicolas van Saberhagen». Bytecoin fue la primera criptomoneda lanzada con este protocolo. Monero (XMR) es el proyecto más conocido basado en él; Aeon y otros también lo han utilizado.
 
-**Bytecoin** fue la primera criptomoneda en implementar el protocolo. El proyecto más conocido que lo utiliza hoy es **Monero (XMR)**. También se ha utilizado en TurtleCoin, Aeon y varios otros.
+## Qué ofrece CryptoNote
 
----
+| Característica | Qué hace |
+|---|---|
+| Transacciones imposibles de rastrear y vincular | Las firmas de anillo ocultan al remitente; las direcciones ocultas de un solo uso ocultan al destinatario |
+| Prueba de trabajo igualitaria | Un algoritmo de minería intensivo en memoria, pensado para mantener a las CPU y GPU en condiciones competitivas frente a los ASIC |
+| Emisión dinámica | La recompensa por bloque disminuye gradualmente en lugar de reducirse a la mitad en intervalos |
 
-## Características principales de CryptoNote
+## Cómo se oculta al remitente: firmas de anillo
 
-El protocolo CryptoNote ofrece tres características principales:
+Una firma de anillo demuestra que una transacción fue firmada por un miembro de un grupo de claves, sin revelar cuál. Cuando gastas fondos, tu salida real se mezcla con varias salidas señuelo tomadas de la cadena de bloques. Un observador ve todo el anillo, pero no puede determinar qué miembro es el real.
 
-1. **Inrastreabilidad e invinculabilidad [Unlinkability]** de las transacciones [transactions]
-2. **Prueba [Proof] de Trabajo igualitaria** (resistente a ASIC) 
-3. **Emisión dinámica**
+Hay 2 detalles importantes:
 
----
+- **Imágenes de clave.** Cada salida gastada genera una imagen de clave única. La red rechaza una imagen de clave repetida, lo que evita el doble gasto sin identificar a quien gasta.
+- **Tamaño del anillo.** La cantidad de señuelos es un parámetro del protocolo. Un anillo más grande amplía el conjunto de posibles remitentes, pero hace que cada transacción sea mayor. Monero usa un anillo fijo de 16 miembros: la salida real y 15 señuelos.
 
-## 1. Inrastreabilidad - Firmas [Signatures] de anillo
+## Cómo se oculta el importe: Ring CT
 
-La inrastreabilidad se logra principalmente mediante **firmas de anillo**.
+El protocolo original ocultaba al remitente, pero dejaba visibles los importes, por lo que los señuelos debían tener el mismo importe. Las transacciones confidenciales de anillo (Ring CT) resolvieron ese problema:
 
-Al enviar una transacción, tu clave pública real se mezcla con varias claves señuelo (el «anillo»), todas con la misma cantidad de monedas. Esto hace que sea extremadamente difícil determinar quién envió realmente las monedas.
+- Los importes se sustituyen por **compromisos de Pedersen**. Un compromiso oculta el valor, pero se puede sumar y comparar, por lo que la red puede comprobar que las entradas equivalen a las salidas.
+- Una **prueba de rango** demuestra que cada importe comprometido está dentro de un rango válido, de modo que nadie pueda crear valor comprometiendo un número negativo. Monero usa pruebas de rango Bulletproofs+ para esto.
+- Las **direcciones ocultas** dan al destinatario una dirección nueva de un solo uso para cada pago, de modo que las salidas no se puedan vincular a una dirección pública.
 
-El **tamaño del anillo** afecta significativamente al conjunto de anonimato. Los anillos más grandes proporcionan mejor privacidad.
+## Prueba de trabajo igualitaria
 
-![Ring Signatures explanation](/content-images/FrXteGHXgAANE0F-f11593a0d9.webp)
+El algoritmo de minería original de CryptoNote, CryptoNight, es intensivo en memoria: llena una gran memoria temporal con datos seudoaleatorios, realiza muchas operaciones de lectura y escritura en ella y aplica un hash al resultado. El objetivo era reducir la ventaja del hardware ASIC especializado. En la práctica, aparecieron ASIC para CryptoNight, y desde entonces Monero ha migrado a otro algoritmo, RandomX (2019).
 
-**Comparación con Zcash**:  
-El conjunto de anonimato de Zcash es el número total de transacciones realizadas *alguna vez* en un pool blindado [shielded] determinado (mucho mayor que los tamaños típicos de los anillos de CryptoNote).
+## Emisión dinámica
 
----
+Bitcoin reduce a la mitad su recompensa por bloque en intervalos fijos. En cambio, CryptoNote reduce la recompensa gradualmente, lo que produce una curva de emisión continua en lugar de escalones. Más adelante, Monero añadió una **emisión de cola**, una pequeña recompensa constante por bloque que continúa indefinidamente, para que los mineros siempre reciban pagos. Zcash sigue un calendario distinto: un límite de suministro fijo de 21 millones de ZEC, con reducciones a la mitad.
 
-## Ring CT (Transacciones confidenciales)
+## Hacia dónde se dirige Monero: FCMP++
 
-El modelo **Ring CT** mejoró enormemente la privacidad en las monedas basadas en CryptoNote.
+Las firmas de anillo tienen una limitación conocida: el conjunto de ocultación se limita al anillo y depende de cómo se elijan los señuelos. La hoja de ruta de Monero incluye **FCMP++** (pruebas de pertenencia a la cadena completa, *Full-Chain Membership Prouebas*) como trabajo en curso. Sustituiría las firmas de anillo por una prueba de conocimiento cero que demuestra que una salida gastada es una de todas las salidas de la cadena, lo que acercaría el diseño de Monero al modelo de pool blindado que Zcash ya utiliza. Consulta el [Hoja de ruta de Monero](https://www.getmonero.org/resources/roadmap/) para conocer su estado; existen redes de prueba, pero no forma parte del protocolo descrito anteriormente hasta que se active en la red principal.
 
-En lugar de ocultar únicamente al remitente, Ring CT también **ofusca los importes de las transacciones** entre el remitente y el destinatario.
+## Comparación con Zcash
 
-![Ring CT diagram](/content-images/FrXuivgWYAAze7B-260071c1b3.webp)
+| | CryptoNote (Monero) | Pools blindados de Zcash |
+|---|---|---|
+| Privacidad del remitente | Firma de anillo sobre un conjunto de señuelos | Prueba de conocimiento cero; sin señuelos |
+| Tamaño del conjunto de ocultación | Anillo de tamaño fijo (16), elegido para cada transacción | Todas las notas del pool blindado |
+| Importes | Ocultos con compromisos de Pedersen y pruebas de rango | Ocultos dentro de la nota blindada |
+| Base criptográfica | Firmas de anillo, compromisos | zk-SNARKs (Orchard usa Halo 2, sin configuración de confianza) |
+| La privacidad es | Predeterminada para todas las transacciones | Opcional: existen transacciones transparentes y blindadas |
 
-Utiliza:
-- Criptografía de curva elíptica
-- Compromisos [Commitments] de Pedersen
-- Cifrado [Encryption] homomórfico
+La principal diferencia es el conjunto de ocultación. En un diseño basado en anillos, la privacidad depende de cómo se elijan los señuelos y del tamaño del anillo. En un diseño de conocimiento cero, un gasto blindado es indistinguible entre todas las notas del pool. Las desventajas son que zk-SNARKs constituyen una pila criptográfica más nueva y compleja, y que los usuarios de Zcash deben elegir usar direcciones blindadas.
 
-Las **pruebas** se utilizan para demostrar que el importe es mayor que 0 y está dentro de rangos válidos **sin revelar los valores reales**.
+## Lecturas adicionales
 
-Las **direcciones [Addresses] furtivas** también añaden direcciones de un solo uso para el destinatario.
+- [De cero a conocimiento cero](/zero-to-zero-knowledge/zero-to-zero-knowledge): la serie completa
+- [Pools protegidos](/using-zcash/shielded-pools): cómo funcionan los pools de Zcash
+- [Especificaciones técnicas de Monero](https://docs.getmonero.org/technical-specs/): el lado de Monero en esta comparación
 
-![Stealth Addresses + Proofs](/content-images/FrXut5aWAAMhuRb-f3ce8ea3fd.webp)
-
----
-
-## 2. Prueba de Trabajo igualitaria (ePoW)
-
-CryptoNote busca crear un sistema de minado [mining] más justo al ser resistente a los ASIC.
-
-Utiliza el algoritmo **CryptoNight** (una función intensiva en memoria). A diferencia de SHA256 de Bitcoin, CryptoNight está diseñado para reducir la brecha entre los mineros [miners] de CPU, GPU y ASIC.
-
-**Pasos de CryptoNight:**
-1. Inicializar una gran área de memoria (scratchpad) con datos seudoaleatorios
-2. Realizar numerosas operaciones de lectura/escritura en el scratchpad
-3. Aplicar hash a todo el scratchpad para producir el valor final
-
-![CryptoNight mining](/content-images/FrXvNs3XsAA37LG-5779657f5c.webp)
-
-(Nota: Monero desde entonces ha dejado CryptoNight para utilizar otros algoritmos.)
-
----
-
-## 3. Emisión dinámica
-
-En lugar de eventos repentinos de halving (como Bitcoin), CryptoNote utiliza una **recompensa de bloque [block] que disminuye gradualmente**.
-
-Esto crea una curva de emisión mucho más fluida con el tiempo.
-
-![Dynamic emission curve](/content-images/FrXv8wpXoAEjUxW-e2bbaebced.webp)
-
-**Conexión con Zcash**:  
-Los desarrolladores [developers] de Zcash han debatido implementar una curva de emisión más fluida en el futuro, potencialmente mediante un «Fondo de Posteridad Zcash».
-
----
-
-## Conclusión
-
-CryptoNote ha demostrado ser un enfoque sólido y probado en batalla para la privacidad on-chain. Muchas de sus innovaciones han influido en el ecosistema más amplio de las monedas de privacidad.
-
-Algunos investigadores creen que las características de CryptoNote podrían eventualmente combinarse con pools blindados zero-knowledge sin necesidad de confianza.
-
----
-
-**Hilo original de ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1636473585781948416
-
----
-
-*Esta página fue recopilada a partir del hilo original de Zero to Zero Knowledge para la wiki de ZecHub.*
+*Basedo en el hilo de Zero to Zero Knowledge de ZecHub en X: https://x.com/ZecHub/status/1636473585781948416*

@@ -1,66 +1,37 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/What_is_ZecHub.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
-
-
 # ZecHub nedir?
----
 
-ZecHub, Zcash için merkeziyetsiz bir eğitim merkezidir. [ZecHub](https://zechub.wiki) amacı, topluluk üyelerinin Zcash ekosistemini destekleyen içerikler oluşturmak, doğrulamak ve tanıtmak için birlikte çalışabileceği bir eğitim platformu sunmaktır. Bunu birkaç mekanizma aracılığıyla yapıyoruz.
+ZecHub, Zcash için açık kaynaklı eğitim merkezidir. Topluluk tarafından yazılıp incelenen rehberler, videolar ve haftalık bülten aracılığıyla özel dijital paranın nasıl çalıştığını öğrenin.
 
-1. [Eğitimler](https://www.youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O)
-2. [Wiki belgeleri](https://zechub.wiki/)
-3. [Topluluk üyeleriyle röportaj yapılan bir podcast](https://www.youtube.com/playlist?list=PL6_epn0lASLHlNCMtUErX8UfaJK6N9K5O).
-4. [Haftalık bir Zcash bülteni.](https://zechub.substack.com/)
+[[zechub-cta]]
 
-Eğitimler, kısa biçimli bloglar ve bülten açık kaynaklıdır ve GitHub üzerinde barındırılır; bu da topluluktaki herkesin katkıda bulunabileceği anlamına gelir. Bu, içeriğin doğru olmasını ve kanalın kendisinin tek bir hata noktasından etkilenmemesini sağlamak içindir.
+[[zechub-stats]]
 
-Zcash'e yeniyseniz, [bu kılavuzu](/start-here/new-user-guide) kullanın.****
+## Nereden başlamalı?
 
-## ZecHub üzerinde nasıl değişiklik yapılır
+[[zechub-paths]]
 
----
+Başka yollar: [Podcast’ler](/zcash-community/zcash-podcasts) · [Bir cüzdan seçin](/wallets) · [ZEC satın alın](/using-zcash/buying-zec) · [ZecHub DAO](/dao) · [Ödüller](https://bounties.zechub.wiki/)
 
-1. [ZecHub'ın GitHub deposuna](https://github.com/ZecHub/zechub) gidin
-   
-2. Yeni bir GitHub hesabı oluşturun veya kendi hesabınızla giriş yapın
-   
-3. Pull request'in nasıl yapılacağını öğrenmek için bu kılavuzu takip edin:
+## Önce izleyin
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/8eYDTyV39a4"
-    title="How to Contribute to ZecHub!"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+[[zechub-videos]]
 
+## ZecHub nasıl çalışır?
 
-## Katkıda Bulunanlar İçin Yönergeler
+- **Tasarımı gereği açık.** Her rehber herkese açık bir GitHub deposunda bulunur; böylece herkes rehberi okuyabilir, düzeltebilir veya çevirebilir.
+- **Herkese açık şekilde incelenir.** Değişiklikler, birleştirilmeden önce diğer üyelerin incelediği çekme istekleri olarak sunulur.
+- **Bağımsızdır.** İçeriği tek bir kişi, şirket veya sunucu kontrol etmez ve sponsorlu içerikler kabul edilmez.
 
----
+## Nasıl katkıda bulunabilirsiniz?
 
-ZecHub'ın tutarlı bir görünüme sahip olmasını sağlamak amacıyla, depoya sayfa eklerken kullanabileceğiniz bir şablon vardır.
+1. [ZecHub GitHub deposunu](https://github.com/ZecHub/zechub) açıp oturum açın veya ücretsiz bir hesap oluşturun.
+2. Değişikliğinizi yapıp çekme isteği olarak gönderin. Yukarıdaki son video, bu süreçte size yol gösterir.
+3. İnceleyenler değişikliği aşağıdaki yönergelere göre kontrol eder ve birleştirir.
 
-```markdown
-1. All pages should have additional resources (ie. links to z.cash) to support content
-2. No marketing or sponsored content
-3. No inappropriate content.
-```
+**Yönergeler:** İddiaları [z.cash](https://z.cash) gibi birincil kaynaklarla destekleyin, pazarlama ve uygunsuz içeriklere yer vermeyin ve depodaki sayfa şablonunu kullanın.
 
-Bağışlar: [burada](https://mainnet.zcashexplorer.app/ua/u17sawf3pdh7z6tsy83vhjd2z7sztpy9y87wyyqz4vqshn3yhch28q3ud3lr0etadl3flz4c9zdrtn9lwlf23vzmjnll97efxzg9h0rjzn9qvhvqr8p3394ysnfhg560xxxc66yxzh8r548myxn3l2qrc9pfrt8nrzhxvlpuuykv7czjsm)
+## ZecHub’i destekleyin
 
-<a href="https://mainnet.zcashexplorer.app/ua/u17sawf3pdh7z6tsy83vhjd2z7sztpy9y87wyyqz4vqshn3yhch28q3ud3lr0etadl3flz4c9zdrtn9lwlf23vzmjnll97efxzg9h0rjzn9qvhvqr8p3394ysnfhg560xxxc66yxzh8r548myxn3l2qrc9pfrt8nrzhxvlpuuykv7czjsm">
-    <img src="/content-images/image-2023-11-18-141228046-644b4c542d.webp" alt="" width="200" height="200"/>
-</a>
+ZecHub, topluluk tarafından finanse edilir. Size yardımcı olduysa, çalışmaya devam etmesini sağlamak için [bağış yapabilirsiniz](/donation).
 
-
-
-**SORUMLULUK REDDİ: ZecHub, Zcash topluluğu üyeleri tarafından kurulmuş tamamen bağımsız ve açık kaynaklı bir girişimdir. Bu GitHub deposunda yer alan hiçbir şey finansal veya yatırım tavsiyesi olarak değerlendirilmemelidir - yalnızca bilgilendirme amaçlıdır.**
-
----
-
-*Bu wiki sayfasına ekleme yapmak veya düzenleme önermek isterseniz, lütfen [ZecHub github deposuna](https://github.com/ZecHub/zechub) gidin ve bir pull request gönderin.*
+*ZecHub, Zcash topluluğunun üyeleri tarafından başlatılan bağımsız, açık kaynaklı bir girişimdir. Bu sitedeki hiçbir içerik finansal veya yatırım tavsiyesi değildir.*

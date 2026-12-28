@@ -1,40 +1,58 @@
 # Sovright
-![Sovright](/content-images/sovright-16a27c0d24.webp)
 
-**Sovright** adalah organisasi nirlaba US 501(c3) yang berdedikasi untuk mendukung otonomi manusia. Dimulai dengan fokus pada infrastruktur Zcash, penambangan, pengembangan protokol, dan dukungan ekosistem, proyek ini membangun berbagai alat dan layanan yang ditujukan untuk memperkuat infrastruktur mata uang digital privat serta mendukung ketahanan jangka panjang dari jaringan Zcash.
+**Sovright** adalah organisasi nirlaba yang menggambarkan misinya sebagai dukungan terhadap otonomi manusia. Organisasi ini berawal dari infrastruktur Zcash, penambangan, pengembangan protokol, dan dukungan ekosistem, serta membangun alat dan layanan yang ditujukan untuk membuat infrastruktur mata uang digital privat lebih tangguh.
 
-Sovright sebelumnya dikenal sebagai **Bootstrap**. Nama aslinya mencerminkan tujuan awal organisasi tersebut untuk membangun perusahaan infrastruktur Zcash dari nol.
+<OrgLinks items='[{"label": "Website", "href": "https://sovright.com/"}, {"label": "Mining pool", "href": "https://mining.sovright.com/"}, {"label": "Argos", "href": "https://argos.sovright.com/"}, {"label": "GitHub", "href": "https://github.com/sovright"}]' />
 
-Kunjungi situs [](https://sovright.com/)
+## Sekilas
 
-## Nama
+| | |
+|---|---|
+| **Jenis** | Organisasi nirlaba yang disebut sebagai penerus sisi nirlaba dari struktur lama ECC |
+| **Kepemimpinan** | Michelle Lai (ketua eksekutif) dan Kristi Põldsam (pengembangan produk), sebagaimana disebut oleh The Block. Zaki Manian, mantan anggota dewan Bootstrap, juga disebut |
+| **Produk** | Argos, untuk memulihkan dana dari dompet lama, dan Pool Penambangan Sovright |
+| **Fokus** | Infrastruktur Zcash, penambangan, dan dukungan ekosistem, yang kini meluas ke komunikasi aman, jaringan tangguh, dan komputasi privat |
 
-Nama **Sovright** adalah gabungan dari **sovereign** dan **right**. Hal ini mencerminkan fokus organisasi pada kedaulatan individu, privasi, dan hak untuk memilih bagaimana data pribadi, uang, komunikasi, komputasi, dan aktivitas daring dikendalikan.
+## Latar belakang
 
-Pekerjaan Sovrights dimulai dengan Zcash, sebuah cryptocurrency penjaga privasi yang menggunakan kriptografi zero-knowledge untuk mendukung transaksi terlindungi. Seiring berjalannya waktu, fokus organisasi meluas melampaui uang privat hingga mencakup masalah infrastruktur yang lebih luas, termasuk komunikasi yang aman, jaringan yang tangguh, komputasi privat, dan interaksi AI yang aman.
+Sovright muncul setelah perpecahan pada 2026 di Electric Coin Company dan Bootstrap. Sumber-sumber menjelaskan hubungannya dengan Bootstrap dengan dua cara:
 
-## Pool Penambangan
+- The Block melaporkan Sovright sebagai organisasi nirlaba yang dibentuk oleh tiga mantan anggota dewan Bootstrap setelah perselisihan tata kelola yang membuat tim ECC hengkang dan membentuk [ZODL](/zcash-organizations/zodl). The Block menyebut Sovright sebagai penerus organisasi nirlaba ECC.
+- The Energy Mag menyebutnya sebelumnya dikenal sebagai Bootstrap Org. Tidak ada sumber lain yang mengatakan bahwa Bootstrap berganti nama, jadi anggap hubungan Bootstrap sebagai hubungan antara orang-orang dan suksesi.
 
-Sovright mengoperasikan sebuah pool penambangan Zcash di:
+Organisasi ini adalah organisasi nirlaba yang melanjutkan kegiatan dari pihak Bootstrap dalam perselisihan tersebut. Lihat [Electric Coin Company](/zcash-organizations/electric-coin-company) untuk mengetahui peristiwa pada Januari 2026.
 
-[mining.sovright.com](https://mining.sovright.com/)
+Namanya menggabungkan kata **sovereign** dan **right**. Nama ini mencerminkan fokus organisasi pada kedaulatan individu, privasi, dan hak untuk memilih cara mengendalikan data pribadi, uang, komunikasi, komputasi, serta aktivitas daring.
 
-Pool Penambangan Sovright dirancang untuk mendukung kedaulatan penambang dan mengurangi konsentrasi pool penambangan. Konsentrasi pool penambangan adalah kekhawatiran yang berulang dalam jaringan proof-of-work karena sejumlah kecil pool dapat berakhir mengendalikan sebagian besar hashrate jaringan. Hal ini dapat memperlemah desentralisasi dan meningkatkan ketergantungan pada perilaku operator pool utama.
+## Argos: pemulihan dompet
 
-Pool penambangan Sovright ditujukan bagi penambang solo, operator kecil, dan partisipan lainnya yang ingin mendukung ekosistem penambangan Zcash yang lebih terdesentralisasi. Pool ini menekankan pada logika pembayaran yang transparan, auditabilitas, dan biaya operasional yang minimal.
+Sovright mengumumkan **Argos** pada 30 Juni 2026. Ini adalah alat bagi orang-orang yang dananya dalam alamat terlindungi terjebak setelah dompet Zecwallet Lite ditinggalkan pada 2022. Pengguna tetap memerlukan frasa pemulihan lama untuk memulihkan dana. Sovright menyatakan bahwa pihaknya tidak dapat memastikan jumlah alamat yang terdampak dan menggambarkan kerugiannya sebagai signifikan.
 
-Versi testnet saat ini tidak menyediakan pembayaran dan hanya ditujukan untuk pengujian saja.
+Untuk mengetahui proses langkah demi langkah dan saran keselamatan, lihat [Memulihkan dana](/using-zcash/recovering-funds). Jangan pernah memasukkan frasa pemulihan ke situs web.
 
-## (Segera Hadir)
+## Pool penambangan
 
-### Ketahanan Jaringan
+Sovright mengoperasikan pool penambangan Zcash di [mining.sovright.com](https://mining.sovright.com/). Versi testnet diluncurkan pada 15 Juni 2026. Pool ini bertujuan membantu penambang perorangan menyebarkan hashrate Zcash yang terkonsentrasi, dan secara default membayarkan hasil penambangan ke alamat terlindungi, sehingga hadiah tidak terlihat secara publik di blockchain seperti halnya pada pool yang membayar ke alamat transparan. Pool ini tidak menetapkan hashrate minimum dan ditujukan bagi penambang solo serta operator skala kecil. Sovright menyatakan bahwa pool ini mengutamakan logika pembayaran yang transparan, kemampuan audit, dan biaya minimal.
 
-Ketahanan jaringan mengacu pada keandalan dan ketangguhan infrastruktur yang membawa transaksi Zcash. Transaksi privat tidak hanya bergantung pada kriptografi, tetapi juga pada ketersediaan dan keandalan infrastruktur jaringan di bawahnya.
+Pool testnet ini tidak membayarkan ZEC sungguhan dan hanya untuk pengujian. Untuk mengetahui cara memilih pool, lihat [Zcash Pool Penambangan](/using-zcash/zcash-mining-pools) dan [Zcash Panduan Penambangan](/using-zcash/zcash-mining-guide).
 
-Sovright mengidentifikasi ketahanan jaringan sebagai bidang pekerjaan mendasar untuk menjaga keamanan praktis dan kegunaan Zcash.
+Konsentrasi pool penambangan merupakan kekhawatiran yang berulang dalam jaringan proof-of-work: ketika beberapa pool mengendalikan sebagian besar hashrate, desentralisasi melemah dan jaringan bergantung pada perilaku operator tersebut.
 
-### Kedaulatan Finansial
+## Bidang fokus
 
-Kedaulatan finansial mengacu pada kemampuan individu untuk mengontrol dan mengakses dana mereka sendiri tanpa bergantung pada izin dari perantara. Dalam konteks Zcash, hal ini mencakup pembayaran privat, self-custody, dan infrastruktur yang memungkinkan pengguna untuk bertransaksi sesuai dengan ketentuan mereka sendiri.
+- **Ketahanan jaringan.** Keandalan infrastruktur yang membawa transaksi Zcash. Transaksi privat bergantung pada infrastruktur tersebut sekaligus pada kriptografi.
+- **Kedaulatan finansial.** Kemampuan untuk mengendalikan dan mengakses dana Anda sendiri tanpa izin dari perantara, termasuk pembayaran privat, penyimpanan mandiri, dan infrastruktur yang memungkinkan orang bertransaksi sesuai ketentuan mereka sendiri.
+- **Komunikasi aman, komputasi privat, dan interaksi AI yang aman.** Bidang-bidang yang menurut organisasi ini akan menjadi cakupan kerja mereka selain uang privat.
 
-Sovright memperlakukan akses keuangan dan uang yang dikendalikan pengguna sebagai komponen inti dari kedaulatan individu.
+## Halaman terkait
+
+- [Electric Coin Company](/zcash-organizations/electric-coin-company): organisasi yang berada di pusat perpecahan pada 2026
+- [ZODL](/zcash-organizations/zodl): organisasi yang dibentuk oleh tim ECC sebelumnya
+- [Memulihkan dana](/using-zcash/recovering-funds): cara kerja pemulihan Argos
+- [Zcash Pool Penambangan](/using-zcash/zcash-mining-pools): cara memilih pool
+
+## Sumber
+
+- [Organisasi nirlaba Zcash yang baru Sovright memperkenalkan alat pemulihan dompet ZEC](https://www.theblock.co/news/ecosystems/2026-06-30-new-zcash-nonprofit-sovright-unveils-zec-wallet-recovery-tool-406731), The Block, 30 Juni 2026
+- [Sovright meluncurkan testnet pool penambangan Zcash dengan pembayaran terlindungi](https://theenergymag.com/news/2026-06-15/sovright-zcash-pool), The Energy Mag, 15 Juni 2026
+- [Sovright](https://sovright.com/)

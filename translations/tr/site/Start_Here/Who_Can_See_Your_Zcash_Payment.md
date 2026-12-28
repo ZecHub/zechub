@@ -2,90 +2,183 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash Ödemenizi Kimler Görebilir?
+# Zcash Payment’nizi Kimler Görebilir?
 
-## Kısaca
+## Önce anlamanız gereken tek şey
 
-- Zcash size **iki tür adres** sunar: şeffaf (`t`) ve korumalı (`z` veya `u`).
-- Kamunun ne kadarını göreceği, ödemenizin hangi türler arasında hareket ettiğine bağlıdır.
-- Yalnızca **korumalıdan korumalıya** bir ödeme göndereni, alıcıyı ve tutarı gizler.
-- Korumalı bir adres tek bir anahtar değildir. Küçük bir anahtar kümesidir ve **harcama yetkisini vermeden salt okunur erişim** paylaşabilirsiniz.
-- Bir viewing key, siz paylaştıktan sonra **geri alınamaz**.
+Çoğu blokzincirde seçim yapma şansınız yoktur. Gönderdiğiniz her şey herkese açıktır ve sonsuza dek herkese görünür.
 
----
+Zcash ise size bir seçim sunar. Bu seçimi iki kez yaparsınız: **Bir kez hangi adrese göndereceğinizi seçerken, bir kez de geçmişinizi okumak için kime anahtar vereceğinize karar verirken.**
 
-## Önce anlaşılması gereken tek şey
+Aşağıdaki görsel her iki seçimi de kapsıyor.
 
-Çoğu blokzincirde yapılacak bir seçim yoktur. Gönderdiğiniz her şey, bakan herkes için sonsuza kadar herkese açıktır.
-
-Zcash bunun yerine size bir seçim sunar. Bu seçim iki kez yapılır: **bir kez hangi adrese göndereceğinizi seçerken, bir kez de geçmişinizi okuyabilecek bir anahtarı kime vereceğinize karar verirken.**
-
-Aşağıdaki görsel her ikisini de kapsar.
-
-![Dört işlem yolunun her biri için Zcash anahtar türleri ve bir blok gezgininin görebilecekleri](/content-images/who-can-see-your-zcash-payment-04d41ac960.webp)
+![Zcash key types and what a block explorer can see for each of the four transaction paths](/content-images/who-can-see-your-zcash-payment-04d41ac960.webp)
 
 ---
 
-## Birinci seçim: hangi adres
+## Birinci seçim: Hangi adres?
 
-Her Zcash ödemesi iki adres arasında hareket eder ve bunların her biri şeffaf ya da korumalı olabilir. Bu da dört yol oluşturur ve her biri farklı miktarda bilgi sızdırır.
+Her Zcash payment iki adres arasında gerçekleşir ve bu adreslerin her biri şeffaf (transparent) veya korumalı (shielded) olabilir. Böylece dört farklı yol ortaya çıkar ve her biri farklı miktarda bilgi açığa çıkarır.
 
-Desen göründüğünden daha basittir: **şeffaf bir adrese dokunan her şey herkese açık hale gelir.** Baştan sona korumalı havuz içinde kalan bir ödeme, ücret dışında hiçbir şey açığa çıkarmaz.
+<div className="hidden md:block">
 
-Bu en çok bir borsadan çekim yaptığınızda önemlidir. Birçok borsa yalnızca şeffaf adreslere gönderim yapar, bu yüzden çekim işlemi herkese açıktır. Fonlar elinize geçer geçmez, harcamadan önce onları kendiniz korumalı hale getirin.
+| Gönderen adres | Alıcı adres | Gönderen | Alıcı | Tutar |
+| --- | --- | --- | --- | --- |
+| Şeffaf | Şeffaf | Herkese açık | Herkese açık | Herkese açık |
+| Şeffaf | Korumalı | Herkese açık | Gizli | Herkese açık |
+| Korumalı | Şeffaf | Gizli | Herkese açık | Herkese açık |
+| Korumalı | Korumalı | Gizli | Gizli | Gizli |
 
-Bir gezginin tam olarak ne okuduğuna daha derinlemesine bakmak için [Bir blok gezgininin görebilecekleri](/zcash-tech/what-a-block-explorer-can-see) sayfasına bakın.
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Şeffaftan şeffafa**
+
+Gönderen: Herkese açık
+
+Alıcı: Herkese açık
+
+Tutar: Herkese açık
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Şeffaftan korumalıya**
+
+Gönderen: Herkese açık
+
+Alıcı: Gizli
+
+Tutar: Herkese açık
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Korumalıdan şeffafa**
+
+Gönderen: Gizli
+
+Alıcı: Herkese açık
+
+Tutar: Herkese açık
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Korumalıdan korumalıya**
+
+Gönderen: Gizli
+
+Alıcı: Gizli
+
+Tutar: Gizli
+
+</div>
+
+</div>
+
+Ücret (fee) her durumda herkese açıktır.
+
+Düzen göründüğünden daha basittir: **Şeffaf bir adrese temas eden her şey herkese açık hâle gelir.** Baştan sona korumalı havuzda kalan bir ödeme, ücretten başka hiçbir şeyi açığa çıkarmaz.
+
+Bu, özellikle bir borsadan para çekerken önemlidir. Birçok borsa yalnızca şeffaf adreslere gönderim yapar; bu nedenle çekim herkese açık olur. Fonlar elinize geçer geçmez, harcamadan önce kendiniz korumalı hâle getirin.
+
+Bir blok gezgininin tam olarak neleri okuyabildiğine daha yakından bakmak için [Bir blok gezgini neleri görebilir](/zcash-tech/what-a-block-explorer-can-see) sayfasına göz atın.
 
 ---
 
-## İkinci seçim: anahtarı kim alır
+## İkinci seçim: Anahtarı kim alacak?
 
-Asla kaldıramayacağınız gizlilik faydalı değildir. Bazen bir muhasebeciye, bir denetçiye ya da vergi dairesine bir şeyi kanıtlamanız gerekir. Zcash bunu, kontrolden vazgeçmenizi istemeden yapar.
+Asla kaldıramayacağınız bir gizlilik kullanışlı değildir. Bazen bir muhasebeciye, denetçiye veya vergi dairesine bir şeyi kanıtlamanız gerekebilir. Zcash, kontrolü elinizden bırakmanızı istemeden bunu yapmanızı sağlar.
 
-**Spending key.** Her şeyi görür ve fonları hareket ettirir. Para budur. Sizde kalır ve hiçbir nedenle hiç kimseyle paylaşılmaz.
+<div className="hidden md:block">
 
-**Full Viewing Key.** Salt okunurdur. Gelen ve giden işlemleri ve bakiyeleri gösterir, ancak tek bir zatoshi bile harcayamaz. Bir denetçiye ya da muhasebeciye verdiğiniz şey budur.
+| Anahtar | Ne yapabilir? | Kim alır? |
+| --- | --- | --- |
+| **Harcama anahtarı** | Her şeyi görür ve fonları taşır. Bu, paranızdır. | Hiç kimse. Sizin yanınızda kalır ve hiçbir nedenle kimseyle paylaşılmaz. |
+| **Full Viewing Key** | Yalnızca okuma. Gelen ve giden hareketleri ve bakiyeleri gösterir, ancak tek bir zatoshi bile harcayamaz. | Bir denetçi veya muhasebeci. |
+| **Incoming Viewing Key** | Daha da sınırlıdır: Yalnızca gelen ödemeleri gösterir. | Harcama anahtarı internete hiç bağlanmayan bir donanımda kalırken yatırılan paranın hesaba geçtiğini doğrulaması gereken bir borsa veya satıcı. |
 
-**Incoming Viewing Key.** Daha da dardır: yalnızca gelen ödemeleri gösterir. Bir borsa veya satıcı, yatırdığınız tutarın ulaştığını doğrulamak için bunu çalıştırabilir; spending key ise internete hiç bağlanmayan donanım üzerinde kalır.
+</div>
 
-Sıralama önemlidir. Elinizde olan en geniş anahtarı değil, işi gören en dar anahtarı verin.
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Harcama anahtarı**
+
+Her şeyi görür ve fonları taşır. Bu, paranızdır.
+
+*Kim alır:* Hiç kimse. Sizin yanınızda kalır ve hiçbir nedenle kimseyle paylaşılmaz.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Full Viewing Key**
+
+Yalnızca okuma. Gelen ve giden hareketleri ve bakiyeleri gösterir, ancak tek bir zatoshi bile harcayamaz.
+
+*Kim alır:* Bir denetçi veya muhasebeci.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Incoming Viewing Key**
+
+Daha da sınırlıdır: Yalnızca gelen ödemeleri gösterir.
+
+*Kim alır:* Harcama anahtarı internete hiç bağlanmayan bir donanımda kalırken yatırılan paranın hesaba geçtiğini doğrulaması gereken bir borsa veya satıcı.
+
+</div>
+
+</div>
+
+Sıralama önemlidir. Elinizdeki en geniş anahtarı değil, işinizi görecek en sınırlı anahtarı verin.
 
 ---
 
-## Yeni başlayanların kaçırdığı kısım
+## Yeni başlayanların gözden kaçırdığı nokta
 
-**Bir viewing key iptal edilemez.** "Paylaşımı geri al" düğmesi yoktur. Biri ona sahip olduktan sonra, o adres var olduğu sürece onu okuyabilir. Erişimi kesmeniz gerekiyorsa, fonlarınızı yeni bir adrese taşırsınız.
+**Bir görüntüleme anahtarı (viewing key) iptal edilemez.** “Paylaşımı geri al” düğmesi yoktur. Birisi bu anahtarı aldıktan sonra, söz konusu adres var olduğu sürece adresi okuyabilir. Erişimi kesmeniz gerekirse fonlarınızı yeni bir adrese taşımanız gerekir.
 
-**Tamamen korumalı bir ödemede bile ücretler herkese açıktır.** Tutar gizlidir; ücret gizli değildir.
+**Tamamen korumalı bir ödemede bile ücretler herkese açıktır.** Tutar gizlidir; ücret değildir.
 
-**Herkese açık olan kalıcıdır.** Zincirin bugün gösterdiği her şeyi, yirmi yıl sonra da gösterir. Bir ödemeyi gönderdikten *sonra* onu korumalı hale getirmeye karar vermek, yapabileceğiniz bir şey değildir.
+**Herkese açık olan kalıcıdır.** Zincir bugün ne gösteriyorsa yirmi yıl sonra da onu gösterir. Bir ödemeyi gönderdikten *sonra* korumalı hâle getirmeye karar veremezsiniz.
 
 ---
 
-## Bunu pratiğe dökün
+## Uygulamaya geçirin
 
-- Varsayılan olarak koruma sağlayan bir cüzdan kullanın; örneğin [ZODL](https://zodl.com) veya [Zingo!](https://www.zingolabs.org/).
-- Bir borsadan gelen fonları, harcamadan önce ulaşır ulaşmaz korumalı hale getirin.
-- Alıcı destekliyorsa, korumalı adreslere ödeme yapın.
-- Bir viewing key paylaşmadan önce, sorulan soruyu yanıtlayan en küçük anahtarın hangisi olduğunu sorun.
+- Varsayılan olarak korumalı ödeme yapan bir cüzdan kullanın; örneğin [ZODL](https://zodl.com) veya [Zingo!](https://www.zingolabs.org/).
+- Fonlarınızı bir borsadan gelir gelmez, harcamadan önce korumalı hâle getirin.
+- Alıcı destekliyorsa ödemelerinizi korumalı adreslere gönderin.
+- Bir görüntüleme anahtarını paylaşmadan önce, sorulan soruyu yanıtlamak için gereken en sınırlı anahtarın hangisi olduğunu sorun.
 
 ---
 
 ## Kaynaklar
 
-- [Viewing key'lerin açıklaması (Electric Coin Company)](https://electriccoin.co/blog/explaining-viewing-keys/)
-- [Seçici açıklama ve viewing key'ler (Electric Coin Company)](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
-- [ZIP 310: Viewing key'ler](https://zips.z.cash/zip-0310)
+- [Görüntüleme anahtarlarını açıklıyoruz (Electric Coin Company)](https://electriccoin.co/blog/explaining-viewing-keys/)
+- [Seçici açıklama ve görüntüleme anahtarları (Electric Coin Company)](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
+- [ZIP 310: Görüntüleme anahtarları](https://zips.z.cash/zip-0310)
 - [Zcash teknolojisi nasıl çalışır](https://z.cash/technology/)
 
 ## İlgili sayfalar
 
 - [Zcash temelleri](/start-here/what-is-zec-and-zcash)
-- [Zcash yeni kullanıcı rehberi](/start-here/new-user-guide)
-- [Bir blok gezgininin görebilecekleri](/zcash-tech/what-a-block-explorer-can-see)
-- [Viewing key'ler](/zcash-tech/viewing-keys)
+- [Zcash yeni kullanıcı kılavuzu](/start-here/new-user-guide)
+- [Bir blok gezgini neleri görebilir](/zcash-tech/what-a-block-explorer-can-see)
+- [Görüntüleme anahtarları](/zcash-tech/viewing-keys)
 - [İşlemler](/using-zcash/transactions)
 
 ---
 
-*Bu wiki sayfasına ekleme yapmak veya düzenleme önermek isterseniz, lütfen [ZecHub GitHub deposuna](https://github.com/ZecHub/zechub) gidin ve bir pull request gönderin.*
+*Bu wiki sayfasına ekleme yapmak veya düzenleme önermek isterseniz, lütfen [ZecHub GitHub deposuna](https://github.com/ZecHub/zechub) gidip bir pull request gönderin.*

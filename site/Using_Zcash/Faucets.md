@@ -9,8 +9,15 @@
 
 Faucets are services that dispense small amounts of cryptocurrency for free. They are often used by developers to experiment with cryptocurrency and by users to earn small amounts of cryptocurrency without having to buy it. They typically limit the amount of cryptocurrency that an user can receive for a given amount of time.
 
-Mainnet: <a href="https://zecfaucet.com">zecfaucet</a>
+### Mainnet
 
-Testnet: <a href="https://fauzec.com/">fauzec.com</a>
+| Name      | URL                                    |
+|-----------|----------------------------------------|
+| zecfaucet | [zecfaucet.com](https://zecfaucet.com) |
 
-Testnet: <a href="https://zcashfaucet.jinolabs.xyz/">zcashfaucet.jinolabs.xyz</a>
+### Testnet
+
+| Name       | URL                                          |
+|------------|----------------------------------------------|
+| fauzec     | [fauzec.com](https://fauzec.com/)            |
+| faucet-taz | [faucet-taz](https://jacknrose.co.uk/faucet-taz) |

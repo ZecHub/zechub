@@ -38,7 +38,7 @@ ZEC Ledger fills that gap by turning any transparent address into a clean, expor
 - **Summary stats** — current balance, total received, total sent, transaction count.
 - **Running-balance table** — every transaction in chronological order, balance after each one.
 - **CSV export** — for bookkeeping, tax prep, or personal record-keeping.
-- **Dual-source fallback** — pulls from 3xpl's JSON API, with a zcha.in fallback if the primary source is rate-limited or unavailable.
+- **Dual-source fallback** — pulls from 3xpl's JSON API, with a ZecBlock API fallback if the primary source is rate-limited or unavailable.
 
 > **Known limitation:** the app currently loads up to the most recent **1,000 transactions** per address (a single-page API call, no pagination yet). For very high-activity addresses, summary totals reflect only that most recent window, not full lifetime history. Pagination is a planned enhancement (see Roadmap).
 
@@ -49,7 +49,8 @@ ZEC Ledger fills that gap by turning any transparent address into a clean, expor
 ```
 Browser (static HTML/JS)
    → Cloudflare Worker (CORS proxy + response caching)
-       → 3xpl JSON API (primary) / zcha.in API (fallback)
+       → 3xpl JSON API (primary)
+   → ZecBlock API (fallback, called directly; it allows CORS)
 ```
 
 Since this is a static site (GitHub Pages), all data calls originate from the user's browser. A small serverless proxy (Cloudflare Worker) forwards requests server-side to avoid CORS restrictions and browser-based rate limiting from the upstream explorer APIs. The Worker also caches successful responses for 60 seconds to reduce redundant upstream calls during repeated testing/demoing.
@@ -59,7 +60,7 @@ Since this is a static site (GitHub Pages), all data calls originate from the us
 | Component | Technology |
 |---|---|
 | Frontend | Vanilla HTML/CSS/JS (single file) |
-| Data Source | 3xpl JSON API (primary), zcha.in API (fallback) |
+| Data Source | 3xpl JSON API (primary), ZecBlock API (fallback) |
 | Proxy | Cloudflare Workers (CORS passthrough + caching) |
 | Hosting | GitHub Pages |
 
@@ -81,7 +82,7 @@ Since this is a static site (GitHub Pages), all data calls originate from the us
 
 - [Zcash Official Website](https://z.cash)
 - [3xpl JSON API Docs](https://3xpl.com/data/json-api)
-- [zcha.in Explorer](https://zcha.in)
+- [ZecBlock API Docs](https://zecblock.com/docs)
 
 ---
 

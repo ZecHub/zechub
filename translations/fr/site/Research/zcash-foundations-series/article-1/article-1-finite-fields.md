@@ -9,7 +9,7 @@
 > **Public :** débutants. Nous supposons seulement une connaissance de l'arithmétique scolaire ordinaire (addition, multiplication, division). Aucune connaissance préalable en cryptographie ou en mathématiques avancées n'est requise.
 > **Ce que vous en retiendrez :** une compréhension intuitive et correcte des corps finis, des raisons pour lesquelles les cryptographes les utilisent et des endroits où ils apparaissent dans Zcash.
 
-Dans l'[article 0](article-0-shielded-transaction.md), nous avons rencontré cinq personnages : la note, l'engagement, l'arbre des engagements de notes, le nullifier et la preuve à divulgation nulle de connaissance. Nous avons laissé une question en suspens : *d'où viennent réellement toutes les clés et les recettes secrètes ?* Elles viennent des nombres. Mais pas des nombres ordinaires avec lesquels vous avez grandi. Elles viennent d'un système de nombres particulier et autonome appelé **corps fini**, et presque toute la cryptographie de Zcash repose sur lui.
+Dans l'[article 0](../article-0/article-0-shielded-transaction), nous avons rencontré cinq personnages : la note, l'engagement, l'arbre des engagements de notes, le nullifier et la preuve à divulgation nulle de connaissance. Nous avons laissé une question en suspens : *d'où viennent réellement toutes les clés et les recettes secrètes ?* Elles viennent des nombres. Mais pas des nombres ordinaires avec lesquels vous avez grandi. Elles viennent d'un système de nombres particulier et autonome appelé **corps fini**, et presque toute la cryptographie de Zcash repose sur lui.
 
 Cet article construit cette idée pas à pas. Comme promis, l'intuition d'abord. Aucune formule tant qu'elle n'est pas vraiment utile.
 

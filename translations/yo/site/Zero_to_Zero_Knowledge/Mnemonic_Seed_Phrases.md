@@ -1,105 +1,63 @@
-# Zero to Zero Knowledge: Àwọn Ọ̀rọ̀-Òwe tí a fi ń ṣe àtúnyẹ̀wò
+# Zero to Zero Knowledge: Ọ̀rọ̀ Ìmúpadàbọ̀ Mnemonic
 
-**Series:** Zero to Zero Knowledge
+**Ẹ̀ka:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Àwọn ọ̀rọ̀ ìkókó tí a fi ń ṣe àtúnyẹ̀wò ara ẹni jẹ́ ìpìlẹ̀ fún ọ̀kan lára àwọn ohun tó ṣe pàtàkì jùlọ nínú cryptocurrency - **ìtọ́jú ara ẹni**. 
-Loni a kọ́ bí a ṣe ń dá gbólóhùn ìkékúrú àti bí wọ́n ṣe ń lò ó nínú àpò.
+Ọ̀rọ̀ Ìmúpadàbọ̀ mnemonic, tí a tún ń pè ní ọ̀rọ̀ ìmúpadàbọ̀, jẹ́ àkójọ àwọn ọ̀rọ̀ tó ń fi àṣírí tí Àpò Owó ti ń lo láti dá gbogbo kọ́kọ́rọ́ rẹ̀ sílẹ̀ hàn. Ẹnikẹ́ni tó bá ní ọ̀rọ̀ náà ló ń ṣàkóso owó náà, ìdí nìyẹn tí ó fi jẹ́ ìpìlẹ̀ fún ìtọ́jú ara ẹni. Ojú-ewé yìí ṣàlàyé bí a ṣe ń ṣẹ̀dá ọ̀rọ̀ náà, bí ó ṣe ń di kọ́kọ́rọ́ àti àwọn Àdírẹ́sì Kírípítò, àti bí a ṣe lè tọ́jú rẹ̀ láìléwu.
 
----
+## Kí ni ọ̀rọ̀ Ìmúpadàbọ̀ jẹ́
 
-## Kí Ni Àwọn Ọ̀rọ̀ Ìkókó Tí Ń Múni Rántí Ohun Tó Ti Ṣẹlẹ?
+Púpọ̀ Àpò Owó ń tẹ̀lé ìlànà **BIP-39**. Ọ̀rọ̀ náà bẹ̀rẹ̀ láti inú dátà àìròtẹ́lẹ̀, tí a ń pè ní entropy. Bí entropy ṣe pọ̀ tó, bẹ́ẹ̀ ni ọ̀rọ̀ náà ṣe lágbára sí i:
 
-Awọn gbolohun isọdọtun ni a ṣalaye nipasẹ awọn alaye ** BIP-39 **, iru gbogbogbo julọ ti gbogbogbò ti a lo loni.
+| Entropy | Àpapọ̀ ìṣàyẹ̀wò | Ọ̀rọ̀ |
+|---|---|---|
+| 128 bits | 4 bits | 12 |
+| 256 bits | 8 bits | 24 |
 
-Ṣiṣẹda awọn gbolohun ọrọ imularada bẹrẹ nipasẹ ipilẹṣẹ ** randomness **. Entropy diẹ sii tumọ si aabo ti o ga julọ. ** 128 bits ** ti entropy ni a kà pe o to fun ọpọlọpọ awọn olumulo.
+BIP-39 tún ṣàlàyé àwọn gígùn tó wà láàárín wọn. Ọ̀pọ̀ Àpò Owó Zcash máa ń lo ọ̀rọ̀ 24; ṣàyẹ̀wò Àpò Owó rẹ láti mọ gígùn tí ó ṣẹ̀dá.
 
-![Ìtumọ̀ ọ̀rọ̀ ìkókó](/content-images/FooM3qWWACgrwzn-f222c4081f.webp)
+## Bí a ṣe ń ṣẹ̀dá ọ̀rọ̀ ọ̀kànlá
 
-Ti o da lori ipari ti entropy akọkọ, ọrọ imularada yoo jẹ ** 12 si 24 ọrọ ** gun.
+1. **Ṣẹ̀dá entropy.** Àpò Owó ń mú bits 128 jáde láti orísun àìròtẹ́lẹ̀ tó ní ààbò.
+2. **Fi àpapọ̀ ìṣàyẹ̀wò kún un.** Ó ń ṣe hash entropy náà pẹ̀lú SHA-256, ó sì ń fi bits 4 àkọ́kọ́ ti hash náà kún un. Àpapọ̀ ìṣàyẹ̀wò náà ń jẹ́ kí Àpò Owó lè mọ̀ ọ̀pọ̀ àṣìṣe títẹ̀ tí o bá ń mú un padà bọ̀ sípò.
+3. **Pín sí ẹgbẹ́ bits 11.** Bits 132 náà (128 + 4) pín sí ẹgbẹ́ méjìlá, tí ọ̀kọ̀ọ̀kan ní bits 11.
+4. **So mọ́ àwọn ọ̀rọ̀.** Ẹgbẹ́ kọ̀ọ̀kan jẹ́ nọ́ńbà láti 0 sí 2047, èyí tó yan ọ̀rọ̀ kan láti inú àkójọ ọ̀rọ̀ BIP-39 tí ó ní ọ̀rọ̀ 2,048 gan-an. Àwọn àkójọ ọ̀rọ̀ wà ní oríṣiríṣi èdè.
 
----
+Èyí máa ń yọrí sí ọ̀rọ̀ tí ènìyàn lè kà, tí a lè kọ sílẹ̀, tí a sì lè tún tẹ̀ wọlé.
 
-## Ìgbésẹ̀ Ní Ìgbesẹ̀: Bí Wọ́n Ṣe Ń Ṣàkọsílẹ̀ Ọ̀rọ̀ Tó Yẹ Kó O Mọ̀
+## Láti ọ̀rọ̀ sí irúgbìn sí àwọn Àdírẹ́sì Kírípítò
 
-### 1. Ṣíṣẹ̀dá Àlàfo
-A bẹ̀rẹ̀ nípa kíkó 128 bit ti entropy.
+1. **Ọ̀rọ̀ sí irúgbìn.** BIP-39 ń mú ọ̀rọ̀ náà gùn sí irúgbìn bytes 64 (bits 512) pẹ̀lú PBKDF2 (HMAC-SHA512, ìyípo 2,048). A lè fi ọ̀rọ̀ àfikún àṣàyàn pọ̀ mọ́ ọn; ọ̀rọ̀ àfikún mìíràn máa ń ṣẹ̀dá Àpò Owó tó yàtọ̀ pátápátá.
+2. **Irúgbìn sí kọ́kọ́rọ́ àkọ́kọ́.** Fún Zcash, ZIP 32 ń yọ kọ́kọ́rọ́ àkọ́kọ́ àti kóòdù chain jáde láti inú irúgbìn náà nípa lílo BLAKE2b. Kóòdù chain náà ń jẹ́ kí Àpò Owó lè yọ àwọn kọ́kọ́rọ́ ọmọ jáde ní ìtòlẹ́sẹẹsẹ onípele.
+3. **Àwọn kọ́kọ́rọ́ sí àwọn Àdírẹ́sì Kírípítò.** Láti inú spending key kọ̀ọ̀kan, Àpò Owó máa ń yọ viewing key tó bá a mu àti iye Àdírẹ́sì Kírípítò ìsanwó tó bá nílò jáde.
 
-### 2. Ṣàkójọ Iye Àyẹ̀wò
-A ṣe hash entropy nipa lilo **SHA256**. Awọn bits diẹ akọkọ ti hash yi di iye ayẹwo. 
-Èyí ló fún wa ní àmì kan tó ṣàrà ọ̀tọ̀ fún entropy wa.
+Ṣíṣẹ̀dá kọ́kọ́rọ́ jẹ́ ohun tí a lè sọ tẹ́lẹ̀: ọ̀rọ̀ kan náà máa ń mú àwọn kọ́kọ́rọ́ kan náà jáde ní ìtòlẹ́sẹẹsẹ kan náà ní gbogbo ìgbà. Èyí ló mú kí ìmúpadàbọ̀ ṣeé ṣe lórí Àpò Owó èyíkéyìí tó bá bá a mu.
 
-![Etobi + Àkọsílẹ̀ Àkójọ àyẹ̀wò](/content-images/FooNoOEXgAAu-g6-613238fa7e.webp)
+## Àwọn àbùdá pàtó sí Zcash
 
-### 3. A lè pín in sí ìpele-ìpín méjìlá
-Apapọ 132 bit (128 entropy + 4 checksum) ni a ya sọtọ si awọn ege ti 11 bits.
+ZIP 32 ń ṣàlàyé bí a ṣe ń yọ kọ́kọ́rọ́ onípele jáde fún àwọn Púùlù tí a dáàbò bò ti Zcash. Nítorí pé a ń yọ àwọn kọ́kọ́rọ́ jáde nínú igi ìtòlẹ́sẹẹsẹ, a lè fi àṣẹ **wiwo** àti **lílo owó** lé àwọn ẹlòmíràn lọ́wọ́ lọ́tọ̀ fún apá kan nínú igi náà láìfi irúgbìn àkọ́kọ́ hàn. Láti inú spending key, Àpò Owó máa ń yọ àwọn wọ̀nyí jáde:
 
-### 4. Àwòrán ilẹ̀ sí Wordlist
-Gbogbo ìtòlẹ́sẹẹsẹ ìdìpọ̀-ìmọ̀-ọ̀rọ̀ 11 ni a yí padà sí nọ́ńbà ìdámẹ́wàá (0-2047). 
-Awọn akojọ ọrọ BIP-39 ni deede awọn ọrọ ** 2048 ** (Gẹẹsi, Spani, Kannada, ati bẹbẹ lọ).
+- **full viewing key**, tó ń rí àwọn Ìṣípò Owó tó ń wọlé àti tó ń jáde,
+- **incoming viewing key**, tó ń rí àwọn Ìṣípò Owó tó ń wọlé nìkan,
+- àkójọ **Àdírẹ́sì Kírípítò ìsanwó** fún àwọn Púùlù Sapling àti Orchard.
 
-A máa ń lo àwọn nọ́ńbà yìí láti wá ọ̀rọ̀ tó bá a mu nínú ìtòlẹ́sẹẹsẹ ọ̀rọ.
+Àwọn Àpò Owó tún máa ń yọ àwọn Àdírẹ́sì Kírípítò *abẹ́nú* jáde fún iṣẹ́ tiwọn, bíi gbígba owó ìyípadà tàbí dídáàbò bo àwọn owó Gbangba láìfọwọ́sí, lọ́tọ̀ sí àwọn Àdírẹ́sì Kírípítò tí o ń fún àwọn olùránṣẹ́.
 
-![Àpẹẹrẹ àwòrán ọ̀rọ̀](/content-images/FooN9rfXEBoQuU2-d11331fc0a.webp)
+## Ọjọ́ ìbí Àpò Owó
 
-Àbájáde: A ní ọ̀rọ̀ ìmúpadàbọ̀ tí ó ní ọ̀rọ̀ méjìlá tí ó ṣeé kà fún ènìyàn!
+Àpò Owó Zcash gbọ́dọ̀ ṣàyẹ̀wò blockchain láti wá àwọn Ẹyọ-owó rẹ. **Gíga ọjọ́ ìbí** ni Búlọ́ọ̀kù tí a dá Àpò Owó sílẹ̀ ní. Pa á mọ́ pẹ̀lú ọ̀rọ̀ Ìmúpadàbọ̀ náà: mímú un padà bọ̀ sípò pẹ̀lú ọjọ́ ìbí tó tọ́ yà ọ́ sílẹ̀ kúrò ní ṣíṣàyẹ̀wò chain náà láti ìbẹ̀rẹ̀, ṣùgbọ́n bí ọjọ́ ìbí náà bá pẹ́ jù, o lè pàdánù àwọn owó kan.
 
----
+## Bí a ṣe lè tọ́jú ọ̀rọ̀ Ìmúpadàbọ̀ láìléwu
 
-## Lati Ọ̀rọ̀ Ìmúbọ̀sípò -> Irú-ọmọ -> Àdírẹ́sì Ìsanwó
+- **Kọ ọ́ sórí bébà tàbí irin** kí o sì tọ́jú rẹ̀ ní ibi àìsí ìsopọ̀ ayélujára, ní ibi ààbò tó ju ọ̀kan lọ.
+- **Má ṣe pín in pẹ̀lú ẹnikẹ́ni láé**, má ṣe tẹ̀ ẹ́ sínú ojú-òpó wẹ́ẹ̀bù, má sì ṣe fi ránṣẹ́ nínú ìfiránṣẹ́. Kò sí ẹgbẹ́ Àpò Owó tàbí aṣojú ìrànlọ́wọ́ tó nílò rẹ̀.
+- **Má ṣe tọ́jú rẹ̀ láé** nínú fọ́tò, àpù àkọsílẹ̀ tàbí ibi ìpamọ́ àwọsánmà.
+- **Dán àdàkọ ààbò náà wò** nípa mímú un padà bọ̀ sípò sínú Àpò Owó tuntun pẹ̀lú iye kékeré kí o tó gbẹ́kẹ̀ lé e.
+- **Dáàbò bo ọ̀rọ̀ àfikún náà** lọ́tọ̀ bí o bá ń lò ó; pípàdánù rẹ̀ túmọ̀ sí pípàdánù owó náà.
 
-Lilo gbolohun igbasilẹ naa, apamọwọ kan le ṣe agbekalẹ awọn bọtini lati ṣẹda awọn adirẹsi isanwo ati awọn iroyin apamọwọ oriṣiriṣi.
+## Kíkà síwájú
 
-Awọn bọtini ti a ṣẹda jẹ ** deterministic ** - ohun ti o wọle nigbagbogbo n ṣe iṣelọpọ kanna.
-
-### Bí Irúgbìn Ṣe Ń Dàgbà
-A ṣe àdàkọ àpò-ìpamọ́ láti inú gbólóhùn mnemonic náà nípa lílo **Key Derivation Function (KDF) **:
-
-- Nínú **Bitcoin**: PBKDF2 
-- Ni **Zcash**: Blake2b-256/512
-
-Eyi n ṣe agbejade irugbin ** 64-byte (512-bit) **.
-
-![Irú-ọmọ sí àwọn kókó pàtàkì](/content-images/FooOuumXEAgcBm1-dc7c66b84a.webp)
-
-### Àwọn Kọ́kọ́rọ́
-A pín àgbékalẹ̀ náà sí ìpele méjì tí ó jẹ́ 32 byte:
-- **Ohun-ìṣirò Ìnáwó Ọ̀gá**
-- Àkọsílẹ̀ Ẹ̀ka Ọ̀gá
-
-Àwọn wọ̀nyí ni a lò nínú **Hierarchical Deterministic (HD) Wallets** fún ìmújáde kókó ọmọ.
-
----
-
-## Àwọn Ànímọ́ Àkànṣe Zcash (ZIP-32)
-
-Ninu Zcash, a le fi àṣẹ àyẹ̀wò tàbí àṣẹ ìnáwó léni lọ́wọ́ láìsí ìpalára fún irúgbìn ọ̀gá.
-
-**ZIP-32** n ṣalaye ilana ipilẹṣẹ bọtini deterministic ti o ni ibamu fun awọn ẹya aṣiri ti Zcash.
-
-Láti inú àlàfo ìnáwó tí a mú jáde:
-- Full Viewing Key
-- Incoming Viewing Key
-- Àkójọ àwọn àdírẹ́sì ìsanwó
-
-Different derivation mechanisms produce external addresses suitable for giving out to senders across shielded pools (Sapling & Orchard).
-
-![Awọn ọna ṣiṣe ipilẹṣẹ bọtini Zcash](/content-images/FooPKd4XEBUQhJ6-af133c01bf.webp)
-
-Zcash tun ṣe atilẹyin awọn adirẹsi inu ** fun awọn iṣẹ apamọwọ bii Auto-Shielding.
-
----
-
-## Àwọn ohun àmúṣọrọ̀
-
-- [ZIP-32: Awọn apo-ifowopamọ Deterministic Hierarchical ti o ni aabo](https://zips.z.cash/zip-0032)  
-- [Awọn alaye ti Ilana Zcash (NU5)](https://zips.z.cash/protocol/protocol.pdf)  
-- [Ìwòye àpapọ̀ àwọn pọ́ọ̀sì tí a dáàbò bò nípasẹ̀ àfojúsùn](https://zechub.wiki)
-
----
-
-** Oríṣun àwòrán, ZecHub (@ZecHub) ** 
-https://x.com/ZecHub/status/1624125037945946145
-
----
-
-*Ojúewé yìí ni a kó jọ láti inú àkọsílẹ̀ Zero to Zero Knowledge fún wiki ZecHub.*
+- [ZIP 32: Àwọn Àpò Owó Tí a dáàbò bò, Onípele àti Oníṣàkóso Ara-ẹni](https://zips.z.cash/zip-0032)
+- [Zcash Sipesifikesonu Ìlànà](https://zips.z.cash/protocol/protocol.pdf)
+- [BIP-39: Kóòdù mnemonic fún ṣíṣẹ̀dá àwọn kọ́kọ́rọ́ oníṣàkóso ara-ẹni](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
+- [Mímú àwọn owó padà bọ̀ sípò](/using-zcash/recovering-funds)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): gbogbo ẹ̀ka náà

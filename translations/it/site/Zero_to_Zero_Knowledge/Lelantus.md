@@ -1,129 +1,63 @@
-# Zero to Zero Knowledge: il protocollo Lelantus
+# Zero to Zero Knowledge: Lelantus Protocollo
 
-**Serie:** Zero to Zero Knowledge
+**Serie:** [Da zero alla conoscenza zero](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Oggi diamo un'occhiata a **Lelantus**!
+Lelantus è un protocollo per la privacy introdotto nel 2019. Si basa su Zerocoin ed è stato usato da Firo (in precedenza Zcoin) per le transazioni private on-chain. Da allora, Firo ha ritirato Lelantus V1.0 in favore del suo successore, Spark. Questa pagina spiega le idee alla base di Lelantus, perché Firo lo ha sostituito e come entrambi si confrontano con Zcash.
 
-Rilasciato nel 2019, questo protocollo si basa su Zerocoin. È usato nella valuta **Firo** (precedentemente Zcoin) per abilitare transazioni private on-chain. Per certi aspetti assomiglia a Zcash, ma è nettamente diverso nella maggior parte degli aspetti.
+## Stato
 
-![Lelantus intro](/content-images/Fsk18DgXsAEc0Ob-a8cd9a85d1.webp)
+| Protocollo | Stato, secondo Firo |
+|---|---|
+| Lelantus V1.0 | Ritirato. Non è più possibile effettuare nuove coniazioni. La finestra di riscatto per le monete possedute prima del 18 gennaio 2024 si è chiusa al blocco 1,223,500, intorno al 20 dicembre 2025. |
+| Spark | Attivo sulla mainnet dal 18 gennaio 2024. Oggi è il protocollo di Firo per le transazioni private. |
 
----
+Dettagli e date sono riportati negli annunci di Firo: [Spark è attivo](https://firo.org/2024/01/18/spark-is-live.html) e [Chiusura del periodo di riscatto di Lelantus V1.0](https://firo.org/2025/11/28/lelantus-v1-closing.html).
 
-## Fondamenta dei protocolli di Zcash vs Firo
+## Origini
 
-- **Zcash** - Si basa sul protocollo **Zerocash**  
-- **Firo (Zcoin)** - Si basa sul protocollo **Zerocoin**
+Zcash e Firo partono da basi diverse. Zcash si basa sul protocollo **Zerocash** e su zk-SNARKs. Firo si basa su **Zerocoin** e i suoi protocolli per la privacy si sono evoluti in più fasi:
 
-![Confronto tra Zerocash e Zerocoin](/content-images/Fsk2Fk7WcAA81ty-92158edf6b.webp)
+1. **Zerocoin**: il progetto originale; in seguito ne è stata compromessa la solidità.
+2. **Sigma**: ha eliminato il trusted setup, ma permetteva di coniare solo tagli fissi.
+3. **Lelantus**: ha eliminato i tagli fissi.
+4. **Spark**: il successore di Lelantus, con indirizzi propri e un progetto modulare delle prove.
 
----
+## Il problema di Sigma
 
-## Evoluzione dei protocolli di privacy di Firo
+Gli utenti di Sigma potevano coniare monete solo in tagli fissi. Questo suddivideva l’insieme di anonimato in base al taglio, rendendo più piccolo ciascun insieme. Inoltre, apriva la strada all’analisi temporale tra una coniazione e il successivo riscatto, nonché al problema del «resto contaminato», in cui il resto di una spesa può essere collegato all’input.
 
-Analogamente a Zcash, Firo usa indirizzi schermati per ottenere pagamenti anonimi.
+## Come Lelantus ha migliorato la privacy
 
-**Cronologia:**
-- **Zerocoin** - Solidità compromessa
-- **Sigma** - Sistema a denominazioni fisse
-- **Lelantus 1.0** - Mancava di prove di sicurezza corrette
+Lelantus consente agli utenti di coniare monete di valore arbitrario in un unico insieme più grande, il che:
 
-![Protocol evolution](/content-images/Fsk2NdaWAAAKVgH-f84ae27c48.webp)
+- elimina gli insiemi di anonimato distinti per taglio,
+- riduce gli attacchi temporali tra coniazione e riscatto,
+- elimina il problema del resto contaminato, perché i riscatti parziali mantengono nascosti il resto e gli importi.
 
----
+## Idee chiave
 
-## Limitazioni del protocollo Sigma
+- **Impegni sulle monete.** Un impegno su una moneta è un impegno con doppia offuscazione al numero di serie e al valore della moneta. Svolge un ruolo simile a quello di una nota in Zcash. Viene pubblicato sul registro quando la moneta viene creata.
+- **Da Basecoin a zerocoin.** Gli utenti passano da una «basecoin» trasparente a monete private. Come in Zcash, le transazioni trasparenti sono una scelta esplicita.
+- **Prove one-of-many.** Consentono a chi spende di dimostrare che un impegno in un insieme ampio è proprio, e di recuperare i valori necessari per verificare il saldo, senza rivelare quale sia e senza un trusted setup. Una tecnica correlata compare nella ricerca di Monero (vedi [CryptoNote](/zero-to-zero-knowledge/cryptonote)).
+- **Dandelion++.** Firo nasconde l’indirizzo IP del nodo che trasmette una transazione. Nella fase stem, la transazione viene inviata a un peer casuale; nella fase fluff passa al normale protocollo gossip, rendendo difficile risalire alla sua origine.
 
-Il protocollo Σ (Sigma) usato nelle versioni precedenti di Zcoin/Firo aveva una grossa limitazione: gli utenti potevano coniare solo denominazioni fisse.
+## Spark: il successore
 
-Questo creava insiemi di anonimato più piccoli e apriva la porta ad attacchi di timing tra le operazioni di mint e di redeem (oltre al problema del "tainted change", il resto contaminato).
+Spark è progettato per nascondere il mittente, il destinatario e l’importo. Secondo Firo, usa un insieme modulare di prove a conoscenza zero, ciascuna delle quali copre una proprietà specifica, invece di un singolo circuito complesso, e non richiede un trusted setup. Spark ha un proprio formato di indirizzo, distinto dagli indirizzi trasparenti di Firo.
 
-![Sigma denominations](/content-images/Fsk2fxfWcAMUBDo-333a8f9df3.webp)
+Nell’agosto 2026, Firo ha divulgato una vulnerabilità che riguardava le spese Spark con input multipli e ha pubblicato una mitigazione. Leggi [Rapporto di Firo](https://firo.org/2026/08/13/spark-vulnerability-mitigated.html) per i dettagli e gli aggiornamenti successivi sullo stato, poiché al momento della pubblicazione la questione era ancora in fase di risoluzione.
 
----
+## Confronto con Zcash
 
-## Come Lelantus migliora la privacy
+| | Firo (Lelantus, ora Spark) | Pool schermati di Zcash |
+|---|---|---|
+| Fondamento | Discendenza da Zerocoin | Discendenza da Zerocash |
+| Pro del sistema | Prove one-of-many e altre prove a conoscenza zero; nessun trusted setup | zk-SNARKs (Orchard usa Halo 2, senza trusted setup) |
+| Insieme di anonimato | Ampio insieme di monete | Ogni nota nel pool schermato |
+| Transazioni trasparenti | Facoltative, scelte esplicitamente | Facoltative, scelte esplicitamente |
 
-**Lelantus** risolve il problema delle denominazioni fisse consentendo mint da un unico insieme più grande.
+## Approfondimenti
 
-Vantaggi chiave:
-- Elimina gli insiemi di anonimato a denominazioni fisse
-- Riduce gli attacchi di timing tra burn/redeem
-- Rimuove il problema del tainted change
-
-**Limitazione**: la dimensione dell'insieme è attualmente limitata a **65.000 coin**.
-
-![Lelantus advantages](/content-images/Fsk2wK3X0AA6MEe-06f29b3621.webp)
-
----
-
-## Coin commitment
-
-Un **coin commitment** è un commitment a doppia cecità che codifica il numero seriale del coin e il valore del coin.
-
-Funzionano in modo simile alle **Note** in Zcash.
-
-Il coin commitment viene pubblicato e memorizzato sul ledger quando il coin viene creato (tramite transazioni Mint o Spend).
-
-![Diagramma del commitment della moneta](/content-images/Fsk3AWNX0AIHya8-0ed01a73c1.webp)
-
----
-
-## Modello basecoin < - > zerocoin
-
-Lelantus usa il classico modello **basecoin < - > zerocoin**.
-
-**Caratteristica importante**: ora sono possibili riscatti parziali mantenendo nascosti il resto e gli importi.
-
-Come in Zcash, le transazioni trasparenti devono essere selezionate esplicitamente dall'utente.
-
-![Lelantus flow](/content-images/Fsk3HrjXgAMgqmX-4d727febf5.webp)
-
----
-
-## One-of-Many proofs
-
-Lelantus utilizza le **One-of-Many Proofs** per estrarre i valori di input necessari a dimostrare il bilancio senza rivelare l'origine degli input - e senza richiedere un trusted setup.
-
-Queste prove sono usate anche in **Triptych** (menzionato nel nostro thread su CryptoNote).
-
-![One-of-Many Proofs](/content-images/Fsk3Z0nWIAAPD4k-b76f087018.webp)
-
----
-
-## Privacy a livello di rete: Dandelion++
-
-I nodi Firo usano lo stesso Network Magic del Magicbean di Zcash.
-
-Come Monero, Firo ha implementato **Dandelion++** per aggiungere privacy offuscando l'indirizzo IP di chi trasmette la transazione.
-
-**Fasi di Dandelion++:**
-- **Fase stem** - La transazione viene inoltrata a un singolo nodo casuale invece che a tutti i peer
-- **Fase fluff** - Avviata casualmente, poi passa alla normale modalità gossip
-
-Questo rende molto più difficile risalire all'origine di una transazione tramite l'analisi della rete.
-
-![Dandelion++ explanation](/content-images/Fsk4A8VWcAU84MR-538b054cab.webp)
-
----
-
-## Futuro: Lelantus-Spark
-
-**Lelantus-Spark** (previsto per la seconda metà del 2023) introduce due livelli di visibilità opt-in usando una **derivazione in stile ZIP-32** e indirizzi diversificati.
-
-Aggiungerà inoltre il supporto per:
-- Multisig
-- Asset confidenziali definiti dall'utente
-
-Queste funzionalità sono parallele agli Shielded Assets di Zcash.
-
-![Lelantus-Spark announcement](/content-images/Fsk4jXeXsAACQ3h-b53294b16e.webp)
-
----
-
-**Thread originale di ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1641902859800150017
-
----
-
-*Questa pagina è stata compilata a partire dal thread originale Zero to Zero Knowledge per il wiki di ZecHub.*
+- [Da zero alla conoscenza zero](/zero-to-zero-knowledge/zero-to-zero-knowledge): la serie completa
+- [Pool schermati](/using-zcash/shielded-pools): come funzionano i pool di Zcash
+- [Tecnologia Firo](https://firo.org/about/tech/): la descrizione dei propri protocolli fornita da Firo

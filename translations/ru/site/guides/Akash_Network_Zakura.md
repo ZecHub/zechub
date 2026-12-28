@@ -6,7 +6,7 @@ Zakura — совместимый с консенсусом узел Zcash (от
 
 ### Что вы получаете
 
-- P2P в Mainnet: контейнерный порт **8233**, опубликованный в интернете (см. сопоставление портов ниже)
+- P2P в основной сети: контейнерный порт **8233**, опубликованный в интернете (см. сопоставление портов ниже)
 - Постоянное хранилище с обрезанной историей (по умолчанию 64 ГиБ) и первоначальная загрузка из снимка Valar при первом запуске
 - Prometheus **9999** и проверка работоспособности **8080** (внутренние порты, без публичного URI)
 - JSON-RPC **8232** для размещённого рядом **lightwalletd**; LWD слушает порт контейнера **9067**, опубликованный в интернете
@@ -28,7 +28,7 @@ SDL одинаковый. Два веб-интерфейса Akash различ�
 
 **Оплата через сайт (Console)**
 
-[![Deploy on Akash Console](https://raw.githubusercontent.com/akash-network/console/refs/heads/main/apps/deploy-web/public/images/deploy-with-akash-btn.svg)](https://console.akash.network/new-deployment?step=edit-deployment&templateId=akash-network-awesome-akash-zcash-zakura)
+[![Развёртывание в Akash Console](https://raw.githubusercontent.com/akash-network/console/refs/heads/main/apps/deploy-web/public/images/deploy-with-akash-btn.svg)](https://console.akash.network/new-deployment?step=edit-deployment&templateId=akash-network-awesome-akash-zcash-zakura)
 
 **Нативная оплата в Akash через Keplr (Air)**
 

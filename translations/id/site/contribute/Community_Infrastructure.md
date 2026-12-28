@@ -18,11 +18,13 @@ Program bounty ZecHub adalah jalur berbayar untuk pekerjaan ini: [ZEC Bounties](
 
 - [Buku Zebra](https://zebra.zfnd.org)
 
+- [Zakura](https://github.com/zakura-core/zakura)
+
 - Dokumentasi [Akash Network](https://akash.network/docs/)
 
 - [Menyiapkan Zebrad di Akash Network](https://zechub.wiki/guides/akash-network-zebra#content)
 
-- Penjelasan Permintaan Pembayaran [Zcash (video)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
+- [Zcash Payment Penjelasan tentang Requests (video)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
 
 - [ZIP-321 Spesifikasi](https://zips.z.cash/zip-0321)
 

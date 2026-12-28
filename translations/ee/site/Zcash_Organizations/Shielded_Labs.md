@@ -1,73 +1,77 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Shielded_Labs.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Trɔ Axa"/>
-</a>
+# Shielded Labs
 
-# <img src="/content-images/Shielded-labs-shield-white-2-27aef199ae.webp" alt="Shielded Labs logo" width="50"/> Shielded Labs
+**Shielded Labs** nye Swiss nutome me ŋutɔe le, donationwo kple ŋutete ƒe ga me wòwɔna, eye wòtsɔa engineering kple nyatakakawo ƒe ŋusẽ kpena ɖe Zcash ŋu. Eƒe dɔdeasi si wòɖe fia nye be wòawɔ ŋusẽ si mate ŋu aɖe anyi o la si le ɣaɣla [shielded] me, eye wòana ameawo ƒe ablɔɖe kple ŋutɔwo ŋu dziɖuɖu; etsɔa ŋku ɖe mɔ̃a ƒe nɔnɔme tegbee, dedie kple nu ƒe dziyiyi ŋu.
 
-[Shielded Labs](https://shieldedlabs.net/) nye Zcash ƒe kpekpeɖeŋu ƒe ga me wotsɔna ƒe kpeɖeŋu ƒe habɔbɔ si nye ɖe eɖokui ŋu, eye wodo teƒe le Switzerland. Eƒe dɔ vevi nye be wòatu ga ɣaɣla si woate ŋu aɖe gbe, si doa ŋusẽ ame ƒe ablɔɖe kple ɖokui dziɖuɖu, eye wòatsɔ ŋusẽ ana dɔ si ado ŋusẽ Zcash network ƒe nɔnɔmeɖeɖe, dedie kple nu ƒe dziyiyi.
+<OrgLinks items='[{"label": "Website", "href": "https://shieldedlabs.net/"}, {"label": "Projects", "href": "https://shieldedlabs.net/projects/"}, {"label": "Team", "href": "https://shieldedlabs.net/team/"}, {"label": "GitHub", "href": "https://github.com/ShieldedLabs"}]' />
 
-Shielded Labs tsɔa engineering ƒe ŋusẽ si nye ɖe eɖokui ŋu kpea ɖe Zcash ecosystem me. Menye Electric Coin Company, Zcash Foundation, alo Zcash Community Grants ƒe akpa o, eye eɖo eɖokui ɖe eme be enye Zcash ecosystem ƒe habɔbɔ gbãtɔ si mexɔ ga le Development Fund alo gaɖoɖowo ƒe fetuwo me to mɔ aɖeke nu o.
+## Esi wòle be nànya
 
-## Dɔwɔwɔ Kple Teƒe
+| | |
+|---|---|
+| **Nɔƒe** | Switzerland, woɖo ŋgɔe abe Swiss ƒe habɔbɔ ene |
+| **Ga si wòxɔna** | Donation tso Zcash ƒe asi me nɔnɔwo kple kpeɖeŋutɔwo gbɔ |
+| **Dev Fund** | Wòzãa eɖokui le Development Fund kple ga si woxɔna tso gaɖoɖowo ƒuƒoƒe me |
+| **Ɖekawɔwɔ kple bubuwo** | Menye Electric Coin Company, Zcash Foundation alo Zcash Community Grants ƒe akpa o |
+| **Taɖodzinu** | Protocol ƒe nyatakaka kple engineering, menye consumer products o |
 
-Shielded Labs doa ŋusẽ protocol kple infrastructure ƒe dɔ si ate ŋu ana Zcash nakpɔ ŋusẽ geɖe le ɣeyiɣi didi me. Eƒe nu siwo wòɖe fia le amewo ŋkume ɖo ŋku edzi be:
+## Dɔwɔwɔwo
 
-- Ame ƒe ablɔɖe kple finansi ɣaɣla
-- Ga ƒe kpekpeɖeŋu si nye ɖe eɖokui ŋu, le Development Fund me tɔwo ƒe akpata
-- Bubu na ZEC ƒe nɔlawo kple coinholder ƒe susu
-- Zãlawo ƒe ɖokui ŋusẽ kple ɖokui dziɖuɖu
-- Mɔ̃ yeyewo ƒe ŋusẽ na nɔnɔmeɖeɖe, dedie kple nu ƒe dziyiyi
-- Dɔwɔwɔ kple Zcash ƒe dɔwɔla bubuwo
+| Dɔwɔwɔ | Nu ka wònye |
+|---|---|
+| [Mɔ̃a ƒe Nɔnɔme Tegbee Ƒe Mɔnu](https://shieldedlabs.net/nsm/) | Trɔtrɔwo si woɖo ɖa be woakpe ɖe Zcash ƒe ZEC million 21 ƒe supply cap si nɔa anyi tegbee la ŋu, si me voluntary burns, issuance curve si me trɔtrɔ le bɔbɔe kple adzɔ si wotsɔna le wòwɔwɔ me le. Woŋlɔe ɖe ZIP 233, 234 kple 235 me |
+| [Crosslink](https://shieldedlabs.net/crosslink-faq/) | Consensus ƒe mɔ̃ yeye si si ga ƒuƒoƒo [staking] ƒe nuwuwu le, eye wòtsɔ ga ƒuƒoƒo [staking] ƒe nuwuwu kpe ɖe Zcash ƒe nukuku ƒe gaɖoɖowo ƒuƒoƒe [block] ŋu. Kpɔ [Crosslink Protocol](/zcash-tech/crosslink-protocol) |
+| [Adzɔ si Wotrɔna](https://shieldedlabs.net/fees/) | Dɔwɔwɔ si le gaɖoɖo [transaction] ƒe adzɔ [fee] ŋu; wòtsɔa mɔ̃a ƒe asi ƒe nɔnɔme kple gaɖoɖo bubuwo ƒe nɔnɔme wɔa eŋu |
+| [Zero](https://shieldedlabs.net/zero/) | Open-source Zcash infrastructure software ƒe ɖoɖo si wotsɔna na gatrɔƒewo, nukuku ƒe gaƒuƒoƒowo, gakotoku [wallet] ƒe nuwɔlawo kple habɔbɔ bubuwo |
+| [Ironwood](https://shieldedlabs.net/ironwood/) | Mɔ̃ ƒe sewo trɔtrɔ [network upgrade] kple ɣaɣla gaƒuƒoƒo [pool] yeye si wòɖo dzesi be supply si le asi me la nye nyateƒe, le Orchard vulnerability megbe |
+| [Epoch](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/) | Nyatakakawo kple engineering si wotsɔna ɖe post-quantum cryptography si le dedie ŋu kpɔɖeŋu ŋu na Zcash |
 
-Habɔbɔ la kpena to engineering ƒe dɔ tɔxɛ, numekuku si le amewo ŋkume, infrastructure ƒe kpekpeɖeŋu, kple ecosystem ƒe dɔwɔwɔ ƒuƒo. Eya hã na dzidzɔnu siwo le amewo ŋkume na dziɖuɖu ƒe akɔntabubu kple coinholder siwo ɖona ga ƒe kpekpeɖeŋu, eye wòkpena be Zcash community ƒe amewo nanya ɣeyiɣi kple mɔ si woate ŋu akpɔ akpa le dziɖuɖu ƒe dzesiwo me.
+Shielded Labs hã kpena ɖe ɣaɣla dzesi ŋɔŋlɔ [node] operators ŋu, tsɔa infrastructure si wòzãna ɣeyiɣi didi kple enterprise-level kpekpeɖeŋu na wo.
 
-## Dɔwɔwɔwo Si Le Yina Fifia
+## Epoch
 
-Shielded Labs ɖea dɔwɔwɔ teƒe didi aɖewo siwo le yina fifia fia le amewo ŋkume:
+Woɖe Epoch fia le ŋkeke 1 ƒe October, 2026. Eƒe taɖodzinu nye be wòawɔ cryptography si woate ŋu azã le production me, si le dedie ŋu kpɔɖeŋu me, eye wòanɔ dedie togbɔ be futɔwo ƒe ŋusẽwo trɔna hã—si me quantum computers, AI kpeɖeŋu ƒe ŋutegawo kple dukɔ ƒe ŋusẽtɔwo hã le. Ezãa formal verification be wòafia be implementations la sɔ ɖe cryptographic design la ŋu.
 
-- [Network Sustainability Mechanism](https://shieldedlabs.net/nsm/) - Tutu trɔtrɔ siwo woɖoe ɖe ŋgɔ be woakpe ɖe Zcash ƒe dedie ƒe ga ƒe ŋusẽ le ɣeyiɣi didi me, esi wole ZEC ƒe 21 million ƒe supply cap kpɔm ɖe asi. NSM ƒe dɔ la tsɔ ZEC ƒe dzadzra, issuance ƒe ɖeɖeɖo, kple adzɔ ƒe dzadzra ƒe tutu siwo woɖe fi le ZIPs 233, 234, kple 235 me va.
-- [Crosslink](https://shieldedlabs.net/crosslink-faq/) - Gbɔgbɔ trɔtrɔ ƒe consensus ƒe tutu si aɖe Zcash ƒe proof-of-work gaɖoɖowo ƒe wɔwɔ kple proof-of-stake ƒe finality ƒo, ale be ZEC ƒe nɔlawo ate ŋu akpe ɖe network la ƒe dedie ŋu esi nukulawo gale gaɖoɖowo wɔm.
-- [Dynamic Fees](https://shieldedlabs.net/fees/) - Numekuku kple dɔwɔnuwo na Zcash ƒe gaɖoɖo ƒe adzɔ siwo wòle bɔbɔe be wòanɔ ŋgɔ na, wòasɔ na zãlawo, eye wòakpɔ ŋusẽ geɖe esi network la le trɔm.
-- [Zero](https://shieldedlabs.net/zero/) - Open-source Zcash infrastructure software ƒe ƒuƒo si wòkpena, na gatrɔƒewo, nukuku ƒe gaƒuƒoƒowo, gakotoku ƒe namelawo, kple habɔbɔ bubu siwo ɖo ŋusẽ ɖe Zcash infrastructure ŋu.
-- [Ironwood](https://shieldedlabs.net/ironwood/) - Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ kple ɣaɣla gaƒuƒoƒo si wowɔ be woaɖo ŋu na Orchard ƒe gaƒoɖoɖo ƒe kuxi, eye wòatu mɔ si dzi woate ŋu akpɔ ɖe eɖokui ŋu be Zcash ƒe ga si le yiyim la le eteƒe.
-- [Epoch](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/) - Numekuku kple engineering ƒe dɔ si woɖe gbe le October 2026 me be woawɔ post-quantum cryptography si sɔ be woatsɔ awɔ dɔ, si me akpɔ dedie ŋutɔ, na Zcash, eye woatsi ɖaseɖigbalɛ ƒe kpekpeɖeŋu ɖe cryptography ƒe akpa veviwo ŋu. Dɔ la ƒe taɖodzinu nye be wòanɔ sɔ be woatsɔ awɔ dɔ hafi 2027 ƒe nuwuwu, si ate ŋu anye mɔ̃ ƒe sewo trɔtrɔ si ava megbe ƒe gɔmeɖoƒe. Edzea ɖe Project Tachyon kple post-quantum ƒe dɔ bubu siwo le ecosystem la me ŋu.
+Cryptographers etɔ̃e le edzi:
 
-## Epoch Kple Cryptography Ƒe Ƒuƒo
+- **Ulrich Haböck**, Chief Cryptographer. Eganye cryptographer le StarkWare me, eye eganye applied cryptographer le Polygon Labs (Polygon Zero) hã.
+- **Luke Edwards**, Cryptography Engineer. Enɔ Aztec ƒe cryptography engineering team me tso 2022, eye etso ŋgɔ le technical dɔwɔwɔwo me le ɣeyiɣi mamlɛtɔ me.
+- **Suyash Bagad**, Cryptography Engineer. Enɔ Aztec me, afi kae wòwɔ dɔ le Barretenberg cryptography library kple PLONK ƒe ɖaseɖigbalɛ [proof] systems ƒe ƒomevi ŋu.
 
-Le October 2026 me la, Shielded Labs dzɔ Epoch, dɔ si woɖo ɖe eŋu tɔxɛ be wòakpɔ Zcash ɖe etsɔme ƒe quantum computing, AI ƒe kpekpeɖeŋu ƒe aʋawɔwɔwo, kple ameaɖewo siwo le ŋgɔ na ŋu. Dɔ la di be wòatrɔ cryptography ƒe akpawo siwo quantum ate ŋu aɖu dzi wo ŋu, eye wòatsɔ formal verification awɔ dɔ ɖe protocol la ƒe akpa veviwo ŋu.
+Phase 1 nye nyatakakawo kple design: wòakpɔ nyatakaka siwo li xoxo, ade asi candidate constructions ŋu le Zcash ƒe dedie kple dɔwɔwɔ ƒe sewo nu, eye wòaŋlɔ post-quantum design ƒe proposal si le kɔme. Wòawɔ esia le ɖekawɔwɔ me kple [Project Tachyon](/zcash-tech/project-tachyon) kple dɔwɔwɔ bubuwo. Wòatsɔ ɣeyiɣi se ɖe 2027 ƒe nuwuwu me be woawɔ implementation si woate ŋu azã le production me, si ate ŋu azu mɔ si mɔ̃ ƒe sewo trɔtrɔ si ava emegbe la dzi. Shielded Labs gblɔ be ele be wòana dedie ƒe bits 128 alo wu, wòanɔ ɖoɖo me kple assumptions siwo mesɔ gbɔ wu o eye ameawo nya wo nyuie, eye woawɔ formal verification ɖe eŋu.
 
-Epoch ƒe dzikpɔlae nye ame etɔ ƒe cryptography ƒe ƒuƒo:
+## Ironwood
 
-- **Ulrich Haböck** – Cryptography ƒe Dzikpɔla Gã (tsã la enɔ StarkWare; ɣemaɣi do ŋgɔ la enɔ Polygon Zero). Enya zero-knowledge ɖaseɖigbalɛwo kple post-quantum cryptography ŋutɔ; enye logUp lookup argument ƒe ŋlɔla, eye wòŋlɔ Circle STARKs ƒe agbalẽ kple ame bubu.
-- **Luke Edwards** – Cryptography ƒe Engineer (tsã la enye cryptography engineering ƒe ƒuƒo ƒe technical lead le Aztec). Exɔ PhD le Applied Mathematics me tso University of Arizona.
-- **Suyash Bagad** – Cryptography ƒe Engineer (tsã la enɔ Aztec, eye wònɔ dɔ wɔm ɖe Barretenberg library kple PLONK ƒe proof systems ƒe ƒome ŋu). Exɔ BTech kple MTech degreewo tso IIT Bombay; eƒe graduate numekuku ɖo ŋku ɖaseɖigbalɛwo siwo kpɔ reserves ɣaɣla ɖe asi ŋu.
+Le 2026 me la, security researcher Taylor Hornby si le Shielded Labs me kpɔ counterfeiting vulnerability si le vevie ŋutɔ le Orchard ƒe ɣaɣla [shielded] gaƒuƒoƒo [pool] me. Wotsɔ emergency mɔ̃ ƒe sewo trɔtrɔ si ZODL tso ŋgɔe la wɔ eŋu.
 
-Phase 1 ɖo ŋku le numekuku siwo le xoxo, candidate constructions ƒe dodokpɔ tso Zcash ƒe dedie kple performance ƒe hiãhiãwo ƒe tama, kple post-quantum ƒe tutu si le eteƒe ƒe wɔwɔ ŋu. Woɖo taɖodzinu be dɔ si sɔ be woatsɔ awɔ dɔ la nanɔ sɔ hafi 2027 ƒe nuwuwu.
+[Ironwood](/zcash-tech/ironwood) eye wògagbugbɔ de ŋuɖoɖo si le ameŋutɔwo si ɖe ga si le asi me la dzi. Ewɔ ɣaɣla gaƒuƒoƒo yeye, si zã Orchard ƒe kɔntabubu mɔ [circuit] si wòtrɔ la, eye wòtu gaƒuƒoƒo xoxoa Orchard, ale be ga alo asiɖeŋu aɖeke mate ŋu ado le eme o, negbe to Zcash ƒe gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe si wòzu esime la ko. Project Tachyon, Valar Group kple ZODL kpe ɖe mɔɖoɖo si wɔna ɖoɖo la ŋu, ŋlɔ gbegbɔgblɔ ɖi ƒe sewo, eye wɔ nuŋlɔɖi me nyateƒe ƒe ɖaseɖigbalɛ [formal verification]. Zcash Foundation wɔ Ironwood le Zebra me. Shielded Labs de asi le vlɔ̃ɖi la kpɔɖeŋu kple eŋu kɔkɔeɖoɖo, nunɔamesi la wɔwɔ kple eƒe ŋuɖoɖo, eye ecosystem la ɖoɖo ɖe activation ŋu me.
 
-## Ironwood Ƒe Kpekpeɖeŋu
+## Nyatakakawo tso dziɖuɖu ŋu
 
-Le 2026 me la, Shielded Labs wɔ dɔ vevi aɖe le ecosystem ƒe ŋuɖoɖo na Orchard ƒe gaƒoɖoɖo ƒe kuxi me. Shielded Labs ƒe dedie ƒe numekukula Taylor Hornby kpɔ kuxi la, eye woɖe eƒe nya fia Zcash Open Development Lab (ZODL), si wɔ dzidzime kpɔɖeŋu ƒe dɔ kple Zcash ƒe dɔwɔla bubuwo.
+Shielded Labs ɖe [dziɖuɖu ƒe axa](https://shieldedlabs.net/governance/) ɖe go, si kplɔa protocol ƒe nyabiawo, ZCAP ƒe akpaɖeɖe, ga si coinholders ɖo ɖe mɔ̃ nu, kple gakotoku siwo kpena ɖe amewo ƒe abɔtaɖeɖe ŋu la.
 
-Le dzidzime ƒe dɔɖɔɖo megbe la, community la hiã mɔ aɖe hã si dzi woate ŋu atrɔ akɔɖeɖe si nye ɖe eɖokui ŋu na Zcash ƒe ga si le yiyim. Ironwood wɔ esia to ɣaɣla gaƒuƒoƒo yeye aɖe ƒe wɔwɔ kple Orchard ƒe circuit si woɖɔ ɖo, eye wòtsɔ Orchard ƒe gaƒuƒoƒo xoxo la de asi be ga ate ŋu ado go tsoe to gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe la ko dzi. Shielded Labs wɔ dɔ kple Project Tachyon, Valar Group, ZODL, kple Zcash Foundation le Ironwood ƒe aɖaŋuɖoɖo, review, kple ecosystem ƒe dzadzra ŋu.
+Zcash me zãa ɖoɖo dziɖuɖu ɖoɖonu dzi [on-chain] si wɔna eɖokui le protocol ƒe trɔtrɔwo ŋu o. Nyabiawo kple hadome ƒe nyaɖeɖewo nye dzesi siwo kpena ɖe mɔnu si me ameawo ƒe nyatakakawo le ɖekawɔwɔ me la ŋu, eye Shielded Labs ƒe axa la le be wòana woakpɔ dzesi siawo kple woƒe nyateƒe bɔbɔe. Kpɔ [Coinholder ƒe Abɔtaɖeɖe le ɣaɣla me](/zcash-tech/shielded-coinholder-voting) kple [Ga Ƒe Kpekpeɖeŋu Kple Dziɖuɖu Ƒe Nyatakakawo](/zcash-community/zcash-governance).
 
-Dɔ sia fia Shielded Labs ƒe teƒe vevi aɖe le Zcash me: protocol ƒe dɔwɔwɔ kple dedie ƒe ŋusẽ si nye ɖe eɖokui ŋu ƒe kpekpeɖeŋu, le Zcash ƒe development ƒe habɔbɔ gɔmedzedzeawo ƒe akpata.
+## Ga si wòxɔna
 
-## Dziɖuɖu Ƒe Dɔ
+Shielded Labs xɔa ga tso donationwo me. Woɖe nunana eve fia le gbɔgbɔ me:
 
-Shielded Labs hã ɖea dziɖuɖu ƒe nyawo fia na Zcash community ƒe amewo. Eƒe dziɖuɖu ƒe axa la léa protocol ƒe dziɖuɖu ƒe akɔntabubuwo, ZCAP ƒe akpaxɔxɔ, coinholder siwo ɖona ga ƒe kpekpeɖeŋu, kple gakotoku siwo kpena ɖe vote ŋu ɖe asi. Esia kpena be Zcash ƒe nyawo ƒe wɔwɔ nanɔ bɔbɔe be coinholderwo, ZCAP ƒe amewo, kple community la ƒe akpaxɔla bubuwo nakpɔ.
+- Le ŋkeke 20 ƒe January, 2026 me la, Tyler kple Cameron Winklevoss na 3,221 ZEC, eye esia ƒe asi ƒe home nye USD 1.2 million abe esime wòva eme ene, be woakpe ɖe Mɔ̃a ƒe Nɔnɔme Tegbee Ƒe Mɔnu, Crosslink kple Adzɔ si Wotrɔna ŋu. Esia nye woƒe nunana evelia; woƒe nunana gbãtɔ le 2023 me kpe ɖe Crosslink team ɖoɖo ŋu ([The Block](https://www.theblock.co/news/ecosystems/2026-01-21-winklevoss-twins-donate-1-2m-in-zec-to-back-independent-zcash-development-386492)).
+- Le ŋkeke 6 ƒe February, 2026 me la, Vitalik Buterin na nunana evelia na Crosslink, be wòakpe ɖe eŋu be wòatrɔ tso prototype me azu testnet si anɔ tegbee, si wotsɔa dzideƒo nana, eye emegbe wòakpɔ mɔ be wòava nyo na production.
 
-Zcash metsɔa automatic on-chain dziɖuɖu na protocol ƒe trɔtrɔwo o. Akɔntabubuwo kple community ƒe susuwo nye dzesi siwo doa aɖaŋu ɖe rough-consensus ƒe mɔ gã la me. Shielded Labs ƒe dziɖuɖu ƒe dɔ kpena be dzesi siawo nanɔ bɔbɔe be amewo nakpɔ, eye wòasɔ be woakpɔ ɖe wo dzi.
+## Ale si wòwɔa dɔ kple bubuwo
 
-## Dzidzɔnuwo
+Shielded Labs tia eƒe taɖodzinuwo, zãa ZIP ƒe mɔnu, eye wògblɔ be ewɔa dɔ kple ZODL kple Zcash Foundation nyuie.
 
-- [Shielded Labs ƒe website](https://shieldedlabs.net/)
-- [Shielded Labs ƒe dɔwɔwɔwo](https://shieldedlabs.net/projects/)
-- [Network Sustainability Mechanism](https://shieldedlabs.net/nsm/)
-- [Crosslink ƒe FAQ](https://shieldedlabs.net/crosslink-faq/)
-- [Dynamic Fees](https://shieldedlabs.net/fees/)
-- [Zero](https://shieldedlabs.net/zero/)
-- [Ironwood](https://shieldedlabs.net/ironwood/)
-- [Epoch: Cryptography Si Kpɔa Eɖokui ɖe Etsɔme Na Zcash](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/)
-- [Ƒuƒo](https://shieldedlabs.net/team/)
-- [Dziɖuɖu kple akɔntabubu](https://shieldedlabs.net/governance/)
-- [Shielded Labs GitHub](https://github.com/ShieldedLabs)
+## Axawo siwo sɔ kple esi
+
+- [Crosslink Protocol](/zcash-tech/crosslink-protocol): ga ƒuƒoƒo ƒe nuwuwu design si Shielded Labs wɔna
+- [Ironwood](/zcash-tech/ironwood): mɔ̃ ƒe sewo trɔtrɔ si ɖo supply si le asi me la ŋu
+- [Project Tachyon](/zcash-tech/project-tachyon): nu ƒe dziyiyi ƒe dɔ si Epoch wɔa ɖekawɔwɔ kplii
+- [ZODL](/zcash-organizations/zodl) kple [Zcash Foundation](/zcash-organizations/zcash-foundation): habɔbɔ siwo Shielded Labs wɔa dɔ kpli wo
+- [Obscura Labs](/zcash-organizations/obscura-labs): habɔbɔ si le Nigeria, si me wogblɔ le woƒe ŋkɔɖeɖe me be yewoda akpe na Shielded Labs ɖe eƒe kpekpeɖeŋu ta
+
+## Nyatakakawo ƒe ŋgɔdonya
+
+- [Shielded Labs: dɔwɔwɔwo](https://shieldedlabs.net/projects/), [Epoch](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/) kple [Ironwood](https://shieldedlabs.net/ironwood/)
+- [Shielded Labs: Habɔbɔ si me US ƒe akpa mele o](https://forum.zcashcommunity.com/t/shielded-labs-an-independent-non-us-organization/43855), Zcash Hadome Ƒe Forum
+- [Winklevoss ƒe ŋutsu eve na $1.2M le ZEC me be woakpe ɖe Zcash ƒe ŋutete ŋu](https://www.theblock.co/news/ecosystems/2026-01-21-winklevoss-twins-donate-1-2m-in-zec-to-back-independent-zcash-development-386492), The Block

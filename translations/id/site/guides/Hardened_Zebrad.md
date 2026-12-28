@@ -1,34 +1,34 @@
-# Full node Zebra yang diperkuat
+# Hardened Zebra Full Node
 
-- Menggunakan pengguna khusus tanpa hak istimewa + sandbox systemd tingkat kernel (isolasi yang sama seperti Docker).  
-- RPC hanya dapat diakses melalui localhost dengan autentikasi cookie yang aman (bawaan dan direkomendasikan).  
-- Di NixOS, [zcash.nix](/guides/zcash-nixos) menyiapkan layanan `zebrad` dengan sandbox serupa hanya dari beberapa baris konfigurasi.
-
+- Menggunakan pengguna khusus tanpa hak istimewa + sandboxing systemd di tingkat kernel (isolasi yang sama dengan Docker).  
+- RPC hanya dapat diakses dari localhost dengan autentikasi cookie aman (default dan direkomendasikan).  
+- Di NixOS, [zcash.nix](/guides/zcash-nixos) menyiapkan layanan `zebrad` dengan sandbox serupa hanya dengan beberapa baris konfigurasi.  
 
 ---
 
 ## Prasyarat
 
 - distro berbasis Ubuntu apa pun
-- toolchain Rust sudah terpasang (`rustup` + `cargo`)
-- Ruang disk kosong minimal 300 GB (partisi `/var`)
-
+- toolchain Rust terpasang (`rustup` + `cargo`)
+- Ruang disk kosong setidaknya 300 GB (partisi `/var`)
 
 ---
 
-## Penyiapan Sekali Saja (Jalankan sebagai pengguna biasa)
+## Penyiapan Satu Kali (Jalankan sebagai pengguna biasa)
 
 ### 1. Perbarui sistem & pasang dependensi build
 
-```
+```bash
 sudo apt update && sudo apt install -y build-essential pkg-config libclang-dev clang libssl-dev protobuf-compiler
 ```
 
-## Perbarui Rust dan pasang zebrad terbaru (7.0.0 atau lebih baru)
+### Perbarui Rust dan pasang zebrad terbaru
 
-NU7 diaktifkan di Mainnet pada blok 3,543,405. Hanya [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) dan versi setelahnya yang mengikuti chain setelah ketinggian tersebut, jadi `zebrad` versi 6.x atau lebih lama akan tertahan pada aturan lama. Untuk membangunnya, diperlukan Rust 1.91 atau lebih baru, yang dipasang oleh `rustup update`. Jika kamu meningkatkan node yang sudah ada dari Zebra 6.x, cadangkan `/var/lib/zebrad/state/v28` terlebih dahulu: Zebra 7 mengubahnya ke format database v29 yang baru saat pertama kali dijalankan, dan setelah itu versi 6.x tidak dapat membacanya.
+NU8 diaktifkan di Mainnet pada blok 3.685.000 pada 17 Desember 2026. Hanya Zebra 8.0.0 dan versi lebih baru yang mengikuti chain setelah ketinggian tersebut; `zebrad` versi 7.x atau lebih lama akan tertahan pada aturan lama. Build memerlukan Rust 1.91 atau lebih baru, yang dipasang oleh `rustup update`.
 
-```
+Jika kamu meningkatkan node yang sudah ada dari Zebra 7.x, hentikan `zebrad` dan apa pun yang membaca statusnya secara langsung (seperti Zaino atau Zallet), lalu cadangkan `/var/lib/zebrad/state/v29`. Zebra 8 mengubahnya ke format database v30 saat pertama kali dijalankan (tanpa sinkronisasi ulang), dan 7.x tidak dapat membacanya setelah itu. Peningkatan langsung dari 6.x memerlukan sinkronisasi ulang penuh.
+
+```bash
 rustup update
 cargo install --locked --force zebrad
 sudo cp ~/.cargo/bin/zebrad /usr/local/bin/zebrad
@@ -37,16 +37,17 @@ sudo chmod 755 /usr/local/bin/zebrad
 zebrad --version
 ```
 
-## Buat pengguna zebra khusus tanpa hak istimewa
+`cargo install --locked --force zebrad` selalu mengambil rilis terbaru yang dipublikasikan dari crates.io (tanpa mengunci versi). Jalankan kembali perintah yang sama nanti untuk meningkatkan versi.
 
-```
+### Buat pengguna zebra khusus tanpa hak istimewa
+
+```bash
 sudo adduser --system --group --no-create-home --shell /usr/sbin/nologin zebra
 ```
 
+### Buat direktori data yang aman
 
-## Buat direktori data yang aman
-
-```
+```bash
 sudo mkdir -p /var/lib/zebrad
 sudo chown zebra:zebra /var/lib/zebrad
 sudo chmod 700 /var/lib/zebrad
@@ -55,11 +56,11 @@ sudo chown zebra:zebra /var/lib/zebrad-rpc
 sudo chmod 750 /var/lib/zebrad-rpc
 ```
 
-`/var/lib/zebrad-rpc` menyimpan cookie autentikasi RPC. Layanan di bawah ini hanya dapat menulis ke kedua direktori tersebut, dan systemd menolak untuk memulainya jika salah satunya tidak ada.
+`/var/lib/zebrad-rpc` menyimpan cookie autentikasi RPC. Layanan di bawah ini hanya dapat menulis ke dua direktori tersebut, dan systemd menolak untuk memulainya jika salah satunya tidak ada.
 
-## Buat konfigurasi yang aman (/etc/zebrad/zebrad.toml)
+### Buat konfigurasi aman (`/etc/zebrad/zebrad.toml`)
 
-```
+```bash
 sudo mkdir -p /etc/zebrad
 sudo tee /etc/zebrad/zebrad.toml > /dev/null <<EOF
 [network]
@@ -86,9 +87,9 @@ sudo chown zebra:zebra /etc/zebrad/zebrad.toml
 sudo chmod 600 /etc/zebrad/zebrad.toml
 ```
 
-## Buat layanan systemd yang diperkuat
+### Buat layanan systemd yang diperkuat
 
-```
+```bash
 sudo tee /etc/systemd/system/zebrad.service > /dev/null <<EOF
 [Unit]
 Description=Zebra Zcash Full Node (zebrad)
@@ -121,20 +122,23 @@ EOF
 sudo systemctl daemon-reload
 ```
 
-Zebra menulis cookie baru setiap kali dimulai. Cookie hanya dapat dibaca oleh pengguna `zebra` (mode 600) dan dihapus saat layanan berhenti. Baca cookie dengan `sudo`, seperti di bawah ini. Jangan tambahkan baris `ExecStartPost=` yang mengubah mode cookie: baris itu dapat dijalankan sebelum zebrad menulis cookie, dan perintah `ExecStartPost=` yang gagal akan menghentikan layanan.
+Zebra menulis cookie baru setiap kali dimulai, yang hanya dapat dibaca oleh pengguna `zebra` (mode 600), lalu menghapusnya saat berhenti. Baca cookie dengan `sudo` seperti di bawah ini. Jangan tambahkan baris `ExecStartPost=` yang mengubah mode cookie: perintah itu dapat berjalan sebelum zebrad menulis cookie, dan perintah `ExecStartPost=` yang gagal akan menghentikan layanan.
+
+---
 
 ## Penggunaan Harian - Alur Kerja Satu Perintah
 
-| Tindakan                | Perintah                                      | Catatan |
+| Tindakan                  | Perintah                                      | Catatan |
 |-------------------------|----------------------------------------------|-------|
 | **Mulai**               | `sudo systemctl start zebrad`                | Satu perintah |
-| **Hentikan**            | `sudo systemctl stop zebrad`                 | Satu perintah |
-| **Status**              | `sudo systemctl status zebrad`               | Menunjukkan apakah sedang berjalan |
-| **Log langsung**        | `journalctl -u zebrad -f -o short-precise`  | Menggantikan `screen -r` |
-| **Dapatkan cookie RPC** | `sudo cat /var/lib/zebrad-rpc/.cookie`           | Hanya saat sedang berjalan |
+| **Hentikan**                | `sudo systemctl stop zebrad`                 | Satu perintah |
+| **Status**              | `sudo systemctl status zebrad`               | Menampilkan apakah layanan berjalan |
+| **Log langsung**           | `journalctl -u zebrad -f -o short-precise`  | Menggantikan `screen -r` |
+| **Ambil cookie RPC**      | `sudo cat /var/lib/zebrad-rpc/.cookie`       | Hanya saat layanan berjalan |
 
 **Alias praktis** (tambahkan ke `~/.bashrc` atau `~/.zshrc`):
-```
+
+```bash
 alias zebra-start='sudo systemctl start zebrad'
 alias zebra-stop='sudo systemctl stop zebrad'
 alias zebra-status='sudo systemctl status zebrad'

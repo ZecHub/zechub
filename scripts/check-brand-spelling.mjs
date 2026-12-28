@@ -213,6 +213,12 @@ for (const f of files) {
         // somewhere — Free2z, ZCash, Zechub, Ywallet — is unambiguously a
         // misspelt brand.
         if (m[1] === m[1].toLowerCase()) continue;
+        // An @-handle keeps its own casing (X/Twitter handles are
+        // case-sensitive identity, not prose): @ZkAv_Club carries the ZKAV
+        // brand and rewriting it to @ZKAV_Club would point at a different,
+        // unregistered account. Only token-like handles count — a brand in
+        // ordinary prose after a sentence-initial @-mention is still flagged.
+        if (rawLines[i].slice(m.index - 1, m.index) === "@" && /[\w-]/.test(rawLines[i][m.index + m[1].length] ?? "")) continue;
         if (NOT_A_MISSPELLING.has(m[1])) continue;
         // A line written entirely in capitals is a styled heading — "ZCASH
         // ECOSYSTEM DIGEST | JULY 6" — and telling its author to write "Zcash"

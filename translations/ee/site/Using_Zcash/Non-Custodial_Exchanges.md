@@ -94,6 +94,7 @@ Sewo trɔna, eyata xlẽ woƒe version si le fifia hafi nàwɔ ɖɔli ɖɔli gã
 - **Dze egɔme kple app si nèzã.** Eyae nye afi si nàdɔ ɖo vevie. 1Click API ƒe sewo gblɔ be Intents Technology meɖo kple app siwo wotu le eŋu ƒe zãlawo kplee o.
 - **NEAR Intents:** sewo kple ɣaɣla ƒe se le near.com/terms kple near.com/privacy, kple [1Click API ƒe sewo](https://docs.near-intents.org/security-compliance/terms-of-service) kple [afɔku kple compliance](https://docs.near-intents.org/security-compliance/risk-and-compliance).
 - **Kpɔe ɖo kple kpekpeɖeŋu:** di ɖɔli ɖɔli aɖe le [NEAR Intents Explorer](https://explorer.near-intents.org) alo bia le [NEAR Intents Telegram](https://t.me/near_intents) me.
+- **THORChain ɖɔli ɖɔli kple Omni ga ƒe lẽ ƒe depositwo:** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) xɔa Zcash gaɖoɖo ƒe ID alo gaɖoƒe ƒe dzesi, eye wòfia nu si dzɔ nɛ. Woxɔa ga o, hiãa kɔkɔe o, eye wòkpɔa nu ko.
 - **Gaxɔxɔ:** ɖɔli ɖɔli si mede edzi o ate ŋu atrɔ yi gaɖoƒe ƒe dzesi si nèna be nàxɔ ga agblɔe la dzi, gake near.com ƒe sewo gblɔ be gaxɔxɔ mele kpeɖeŋu le o. 1Click ƒe sewo hã gblɔ be wometsɔa gbedasi siwo ƒe asixɔxɔ le user ƒe vodada ta eye woƒe ga ƒe home le USD 300 te la wɔa dɔ o.
 
 Fifia, míakpɔ gatrɔƒe siwo menye asikplɔ-dzralá o siwo le mɔxexe, eye siwo na Zcash ƒe asitsɔasitsɔ la ŋu. Platform siawo ƒe zaza ana mɔ bɔbɔe na wò be nàxɔ Zcash ƒe ga geɖe.
@@ -122,6 +123,6 @@ Abe ale si wòle le ga ƒe nyametsotso sia me ene la, ele be asitsɔlawo nakpɔ 
 - [Gaɖoƒe Ƒe Dzesi Ƒoƒoƒowo](/using-zcash/unified-addresses): `u1` ƒe gaɖoƒe ƒe dzesi si gakotoku geɖe naa wò be nàxɔ ZEC.
 - [Solana ZEC ɖe Ɣaɣla Me](/using-zcash/solana-zec-to-shielded): ZEC ƒe kplɔkplɔ tso Solana me yi ɣaɣla gaɖoƒe ƒe dzesi me.
 - [Zaza ZEC Le Ɣaɣla Me](/guides/using-zec-privately): nu si nàwɔ kple wò ZEC ne eva ɖo.
-- [Ame Ka Ate Ŋu Akpɔ Wò Zcash Ƒe Fexexe](/start-here/who-can-see-your-zcash-payment): nu si nɔa dɔme le fexexe ƒe akpa sia kple akpa ma dzi.
+- [Ame Ka Ate Ŋu Akpɔ Wò Zcash Payment](/start-here/who-can-see-your-zcash-payment): nu si nɔa dɔme le fexexe ƒe akpa sia kple akpa ma dzi.
 
 **Wotrɔe nyitsɔ:** October 2026

@@ -15,6 +15,8 @@
 
 *A dán an wò pẹ̀lú ẹ̀yà Feature Net 14 lórí Windows 11 (ẹ̀yà 10.0.26200.9550), láti ọjọ́ 8 sí ọjọ́ 10 oṣù kẹwàá ọdún 2026. Sọfítíwẹ́ẹ̀tì náà jẹ́ àpẹẹrẹ àti pé ó máa ń yípadà pẹ̀lú gbogbo ìtújáde. Tí ohun tí o rí bá yàtọ̀ sí ojú ìwé yìí, gbẹ́kẹ̀lé ìṣiṣẹ́ tìrẹ kí o sì jọ̀wọ́ ṣí PR kan.*
 
+**Ìmúdójúìwọ̀n, 17 Oṣù Kọkànlá 2026: Ẹ̀yà 14 kò lè darapọ̀ mọ́ Feature Net mọ́.** [Ẹ̀yà 15](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15) (13 Oṣù Kẹwàá) ní Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì ní gíga PoW 55,296. Láti ẹ̀yà [16](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v16), “Ẹ̀yà kọ̀ọ̀kan máa ń dáṣiṣẹ́ dúró ní ọ̀sẹ̀ méjì lẹ́yìn tí a gbé e jáde”, àti Shielded Labs ń gbero ìtújáde ní ọ̀sẹ̀ kọ̀ọ̀kan. [Ẹ̀yà 17](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v17) (5 Oṣù Kọkànlá) ní Ìmúdójúìwọ̀n míràn ní gíga PoW 165,000. Ìtújáde tuntun jù lọ nígbà tí a kọ àkọsílẹ̀ yìí ni [ẹ̀yà 18](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18) (17 Oṣù Kọkànlá 2026): Kò lè bá àwọn nódù ẹ̀yà 17 ṣe ìbánisọ̀rọ̀, ó ní Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì ní Búlọ́ọ̀kù (block) 189,000, ó sì dáṣiṣẹ́ dúró ní Búlọ́ọ̀kù 212,568, ní nǹkan bí 30 Oṣù Kọkànlá. Ṣe ìgbàsílẹ̀ [ìtújáde tuntun jù lọ](https://github.com/ShieldedLabs/crosslink_monolith/releases/latest), kì í ṣe ẹ̀yà 14. A kò tún ṣe àwọn ìgbésẹ̀ tó wà nísàlẹ̀ lórí rẹ̀. Ìyàtọ̀ méjì tí a mọ̀: Àwọn orúkọ fáìlì ti yípadà, àti pé staking RPC ti di `wallet_staking_action` báyìí (wo [Orúkọ RPC kan láti ṣọ́ra fún](#one-rpc-name-to-watch)).
+
 ## Kini Feature Net jẹ́
 
 Crosslink jẹ́ àbá kan, kìí ṣe ara Zcash lónìí. Shielded Labs' [Awọn Ibeere Nigbagbogbo Crosslink](https://shieldedlabs.net/crosslink-faq/) sọ pé “ó ní láti gba ìlànà ìṣàkóso Zcash déédéé” kí ó tó lè dé mainnet [Ìlànà Crosslink](/zcash-tech/crosslink-protocol) ojú ìwé náà ṣàlàyé àwòrán náà.
@@ -54,15 +56,15 @@ ZEC gidi kan n wọlé ní ìparí nìkan. Shielded Labs ti [ya 500 ZEC si apaka
 
 ## Ṣaaju ki o to bẹrẹ
 
-- **Kọ̀ǹpútà tí o lè fi sílẹ̀ ń ṣiṣẹ́.** Ìtújáde náà ní àwọn ìkọ́lé fún Windows, macOS, Ubuntu àti Arch Linux. Ìtọ́sọ́nà yìí wà lórí Windows, lórí kọ̀ǹpútà pẹ̀lú ẹ̀rọ Intel Core i5-8350U.
-- **Ọjọ́ Ìfipamọ́.** Ṣàyẹ̀wò ìgbà tí èyí tó tẹ̀lé bá ṣí kí o tó gbèrò ohunkóhun. [Dásíbọ́ọ̀dù Staker Space](https://crosslink.staker.space/) ó ka sí i.
-- **Kò sí ohun mìíràn.** Kò sí ZEC, kò sí àkọọ́lẹ̀ àti ìforúkọsílẹ̀.
+- **Kọ̀ǹpútà (computer) tí o lè fi sílẹ̀ ní ṣíṣiṣẹ́.** Ẹ̀yà (Version) 14 ní àwọn ìkọ́lé fún Windows, macOS, Ubuntu àti Arch Linux. Àwọn ẹ̀yà 17 àti 18 ní àwọn ìkọ́lé fún Windows, macOS àti Ubuntu. A ṣe ìṣiṣẹ́ ìtọ́sọ́nà yìí lórí Windows, lórí PC kan pẹ̀lú pírósésọ̀ Intel Core i5-8350U.
+- **Ọjọ́ Staking.** Ṣàyẹ̀wò ìgbà tí èyí tí ó kàn yóò ṣí sílẹ̀ kí o tó gbero ohunkóhun. [Pẹpẹ Àfihàn Staker Space](https://crosslink.staker.space/) ń ka àkókò tó kù sí i.
+- **Kò sí ohun míì.** Kò sí ZEC, kò sí àkọọlẹ̀, kò sì sí ìforúkọsílẹ̀.
 
 ## Igbese 1: Ṣe igbasilẹ ohun elo naa ki o ṣayẹwo faili naa
 
-1. Ṣí i [ìtújáde ẹ̀yà 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14) kí o sì yí lọ sí **Àwọn Ohun ìní**.
-2. Ṣe igbasilẹ faili fun eto rẹ. Lori Windows iyẹn ni `zebrad_v14_win32.exe`.
-3. Fi SHA-256 ti faili naa we pẹlu akojọ GitHub awọn ifihan lẹgbẹ ohun ìní yẹn.
+1. Ṣí [ìtújáde tuntun jùlọ](https://github.com/ShieldedLabs/crosslink_monolith/releases/latest) kí o sì wọ̀ sí **Àwọn Fáìlì**. A ṣe ìtọ́nisọ́nà yìí pẹ̀lú ìtújáde [ẹ̀yà 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14), tí kò lè darapọ̀ mọ́ Nẹ́tíwọ́ọ̀kì mọ́.
+2. Gba fáìlì fún ètò rẹ sílẹ̀. Lórí Windows, ó parí sí `_win32.exe`: `zebrad_v14_win32.exe` nínú ìṣiṣẹ́ tó wà nísàlẹ̀, `zebra-crosslink_v18_win32.exe` fún ẹ̀yà 18. Lo orúkọ àti digest fáìlì tìrẹ nínú àwọn àṣẹ tó tẹ̀lé.
+3. Fi SHA-256 fáìlì náà wé digest tí GitHub fi hàn lẹ́gbẹ̀ẹ́ fáìlì náà.
 
 Lórí Windows, ní PowerShell:
 
@@ -397,6 +399,8 @@ Lori Linux, awọn akọsilẹ itusilẹ sọ pe o ṣee ṣe ki o nilo `xclip` 
 ```
 
 Ọ̀nà ìforúkọsílẹ̀ tí ó ń gbà ni [`staking_command`](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-rpc/src/methods.rs#L418-L420), èyí tí ó gba okùn kan tí ó mú ìbéèrè náà gẹ́gẹ́ bí JSON, pẹ̀lú olùparí tí a fún ní `zfinv1` ìdánimọ̀ ([orisun](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-crosslink/src/lib.rs#L750-L760)) Wọn kò gbìyànjú rẹ̀ fún ìtọ́sọ́nà yìí.
+
+**A yípadà lẹ́yìn ẹ̀yà 14.** Láti ẹ̀yà 15 lọ, nódù náà forúkọsílẹ̀ `wallet_staking_action`, kò sì ní `staking_command` mọ́ ([ẹ̀yà 18 orísun](https://github.com/ShieldedLabs/crosslink_monolith/blob/v18/zebra-crosslink/zebra-rpc/src/methods.rs#L620-L622)). Ó gba ohun kan tí ó ní ọ̀kan nínú àwọn ìrísí mẹ́rin gan-an, `CreateNewDelegationBond`, `RetargetDelegationBond`, `BeginDelegationUnbonding` tàbí `WithdrawDelegationBond`, a sì fún finalizer náà gẹ́gẹ́ bí kọ́kọ́rọ́ hex alákọ̀ọ́lẹ́ 64 ([ẹ̀yà 15 àkọsílẹ̀ ìtújáde](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15)). Láti Búlọ́ọ̀kù 189,000, ìgbésẹ̀ staking kọ̀ọ̀kan tún máa ń sọ ẹ̀yà Bọ́ǹdì náà ní báyìí, nítorí náà a kọ ìgbésẹ̀ tí a kọ sí Bọ́ǹdì tí ẹ̀yà rẹ̀ ti lọ́jọ́, àwọn Àpò Owó sì gbọdọ̀ ṣiṣẹ́ lórí ẹ̀yà 18 ([ẹ̀yà 18 àkọsílẹ̀ ìtújáde](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18)). A kò gbìyànjú rẹ̀ fún ìtọ́sọ́nà yìí náà.
 
 ## Yọ kuro ki o si yọ kuro
 

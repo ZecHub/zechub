@@ -1,6 +1,6 @@
 # Bii o ṣe le ṣiṣẹ Zebra lori Akash Network
 
-Itọsọna igbesẹ-nipasẹ-igbesẹ fun sisọ Zebra Zcash full node nipa lilo [Àpótí Akash](https://console.akash.network).
+Itọsọna igbesẹ-nipasẹ-igbesẹ fún fífi Zebra Zcash Nódù Kíkún sí orí Akash.
 
 ### Ohun Tó O Ń Fi Sílò
 
@@ -15,54 +15,92 @@ Ojú-ìpín Zebra tó kún tí yóò:
 -> Lo 4 vCPUs, 16GB RAM, 350GB ibi ipamọ (mainnet) tabi 2 vCPU, 8GB RAM , 50GB (testnet)
 
 
-### Ó ṣe pàtàkì: Ṣíṣe àwòrán àwọn èbúté ní Akash
+Àdàkọ awesome-akash náà tiì **Zebra 7.0.0** (kò sì tiì `:latest` rí). Ó ń mú Prometheus ṣiṣẹ́ (`9999`) àti health (`8080`) ní inú rẹ̀, JSON-RPC ní inú rẹ̀ fún **lightwalletd** tó wà níbi kan náà lórí gRPC 9067, àti àwọn àmì ẹ̀yà ara `ENABLE_METRICS` / `ENABLE_HEALTH` / `ENABLE_RPC` / `ENABLE_LIGHTWALLETD`.
 
-Nigbati o ba ṣafihan ibudo kan lori Akash (fun apẹẹrẹ, ibudo 8233 fun Zebra P2P), ko ** ṣe adehun si ibudo gangan yẹn** lori IP gbangba ti olupese. Dipo, olupese naa fi aaye gba ipo giga laileto (bii 31234 tabi 42567) ati yi pada-proxy rẹ si ebute apoti ọkọ oju omi rẹ 8233.
+Fún nódù Mainnet tí a gé àwọn data àtijọ́ kúrò tí ó sì yára jù, wo [Bí o ṣe lè ṣiṣẹ́ Zakura lórí Akash](/guides/akash-network-zakura). Fún Pẹpẹ Àfihàn Regtest tí a lè sọ nù, wo [Nítorí náà Spoke Zakura lórí Akash](/guides/thus-spoke-zakura-akash).
 
-Eyi jẹ nipa apẹrẹ - awọn olupese ṣiṣe ọpọlọpọ ifisilẹ, ati pe wọn yoo ni ariyanjiyan ti gbogbo eniyan ba gbiyanju lati lo ibudo 8233 taara.
+### Bí Akash ṣe ń tẹ̀ àwọn èbúté jáde
 
-** Ohun tí èyí túmọ̀ sí fún ọ:**
+Àwọn nọ́ńbà inú SDL (`port` / `as`) jẹ́ **àwọn pọ́ọ̀tì àpótí**. Zebra ṣì ń tẹ́tí sí **8233**, lightwalletd ń tẹ́tí sí 9067, ìlera sì ń tẹ́tí sí 8080. Àwọn nọ́ńbà wọ̀nyí jẹ́ ti ìlànà náà àti ti àwọn iṣẹ́ mìíràn nínú ìgbékalẹ̀ kan náà (`zebra:8232`).
 
--> O tunto ibudo 8233 ninu SDL (ibudo P2P ti o jẹ deede Zebra)
+Àwọn wọ̀nyí **kì í ṣe** àwọn ibudo tó wà lórí IP gbogbogbò ti olùpèsè náà.
 
--> Akash fún ọ ní URI bíi *provider.com:31234*
+**Àiyipada (àdàkọ yìí):** Kò sí IP àdáni. Fún àfihàn TCP `global: true` kọ̀ọ̀kan, olùpèsè máa ń darí **pọ́ọ̀tù gíga aléèdì** lórí hóstì tí a jọ ń lò sí pọ́ọ̀tù kọ́nténà rẹ. Lẹ́yìn tí àkókò àṣẹ lílo bá dópin, **Console/Air Leases → URIs** máa ń ṣe àkójọ àwọn ojú-ọ̀nà gidi, fún àpẹẹrẹ:
 
--> Àwọn ìkànnì Zcash mìíràn máa ń so mọ́ ọ ní *provider.com:31234*
+```
+zebra-8233: provider.example:31482
+lightwalletd-9067: provider.example:32011
+```
 
--> Ní inú ìgò rẹ, Zebra ṣì ń gbọ́ ní 8233
+Àwọn ẹlẹgbẹ́ àti Àpò Owó máa ń lo àwọn iye host:port **wọ̀nyẹn**. Da URI fún ìṣípayá tó o fẹ́ lò kọ́ (P2P sí lightwalletd). Tí o bá ṣètò `ZEBRA_NETWORK__EXTERNAL_ADDR`, ṣètò rẹ̀ sí URI P2P tí a yà sọ́tọ̀ (`provider.example:31482`), kì í ṣe `…:8233`.
 
+**HTTP** (`as: 80` pẹ̀lú `http_options`, tí a ń lò lórí Pẹpẹ Àfihàn Thus Spoke): ọ̀pọ̀ àwọn olùpèsè máa ń tẹ orúkọ agbalejo ìwọlé (ingress hostname) jáde (ní ọ̀pọ̀ ìgbà lórí 80/443) dípò ibùdó TCP àrìndìn. Ṣí URI iṣẹ́ náà nínú ẹ̀rọ aṣàwárí.
 
-Ojúlówó ni, lo URI tí Akash fún ọ.
+**Ti inú [Internal]** (`global: false` or `to: service: lightwalletd`): DNS ìṣupọ̀ nìkan (`zebra:8232`). Kò sí URI fún gbogbo ènìyàn.
+
+**Àwọn Àdírẹ́sì IP Ìyàsọ́tọ̀** (`endpoints` / `kind: ip` nínú SDL) jẹ́ **àfikún tó ní owó pàtàkì**. Wọ́n lè so IP gbogbogbò mọ́ ipò kan, nígbà míì sì tún so èbúté `as` lórí IP yẹn. Àwọn àwòṣe wọ̀nyí kò béèrè fún èyí. O lè fi kún un fúnra rẹ lẹ́yìn náà bí o bá fẹ́ `host:8233` tó dúró ṣinṣin; retí ìnáwó àfikún àti àwọn olùpèsè tó kéré sí i láti dije fún iṣẹ́ náà.
+
+### Ojú-òpó wo ni kí o lò (Ìsanwó)
+
+SDL náà jẹ́ bákan náà. Àwọn UI wẹ́ẹ̀bù Akash méjèèjì yàtọ̀ nípa **bí o ṣe ń ṣe Ìsanwó**.
+
+| Ojúlé | Ìsanwó | Àpò Owó |
+| --- | --- | --- |
+| [console.akash.network](https://console.akash.network) | Ìsanwó ìbílẹ̀ lórí ayélujára (káàdì / àwọn ọ̀nà owó fiat tí Console ń fúnni) | Àkọọ́lẹ̀ Console |
+| [air.akash.network](https://air.akash.network) | Ìsanwó Akash chain ìbílẹ̀ (AKT / ACT) | **Keplr** |
+
+Lo **Air** nígbà tí o bá fẹ́ sanwó pẹ̀lú Keplr lórí on-chain. Lo **Console** nígbà tí o bá fẹ́ ìlànà ìsanwó wẹ́ẹ̀bù ìbílẹ̀. Má ṣe retí ìparí ìsanwó abinibi Keplr lórí Console.
 
 ### Àwọn ohun tó yẹ kó wà nípò àkọ́kọ́
 
-1. **Keplr Wallet** ìmúgbòòrò aṣàwákiri ti a fi sori ẹrọ (Chrome/Brave/Firefox)
-2. ** AKT tokens** - Gba 50-100 AKT lati ibi paṣipaarọ kan (Coinbase, Kraken, Osmosis)
-3. **ìṣẹ́jú 5** láti tẹ̀lé ìkànnì Console UI.
+**Tí o bá sanwó lórí Console (ìsanwó lórí ayélujára)**
 
-#### Igbesẹ 1: So Àpò-ìpamọ́ Rẹ pọ̀ mọ́
+1. Àkọọ́lẹ̀ Console kan ní [console.akash.network](https://console.akash.network)
+2. Ọ̀nà Ìsanwó kan tí ojú-ìfihàn Console gbà
+3. Ìṣẹ́jú díẹ̀ nínú ojú-ìfihàn naa
+
+**Bí o bá sanwó lórí Air (Akash / Keplr abinibi)**
+
+1. **Keplr** Àfikún aṣàwákiri (Chrome/Brave/Firefox)
+2. **AKT / ACT** nínú Keplr fún ìfowópamọ́ àti yíyá (láti ọ̀dọ̀ Ilé paṣípààrọ̀ tàbí IBC)
+3. Ṣí [air.akash.network](https://air.akash.network)
+
+#### Igbésẹ 1: Sopọ
+
+**Konsọ́lì (ìsanwó lórí wẹ́ẹ̀bù (web payments))**
 
 -> Go to [https://console.akash.network](https://console.akash.network)
 
--> Tẹ **"Sopọ apamọwọ "** ni apa ọtun oke
+-> Wọlé / parí ìgbésẹ̀ àkọọ́lẹ̀ Console
 
--> Yan **Keplr** (tàbí àpò owó Cosmos tí o yàn)
+Lo checkout tí UI fi hàn (kì í ṣe Keplr on-chain)
 
--> Fọwọsi asopọ nigbati Keplr ba jade soke
+**Afẹ́fẹ́ (Ìsanwó Akash ìbílẹ̀)**
 
+Lọ sí [https://air.akash.network](https://air.akash.network)
 
-Àkáǹtì owó tó o ní nínú AKT á fara hàn lókè lápá ọ̀tún. Tó bá jẹ́ pé kò sí nǹkan kan, kọ́kọ́ lọ rawó sínú àpamọ̀ rẹ.
+-> Tẹ **"So Àpò Owó pọ̀"**
+
+-> Yan **Keplr** kí o sì fọwọ́ sí ìsopọ̀ náà
+
+-> Jẹ́rìí pé ìwọ̀ntúnwọ̀nsì AKT/ACT rẹ tó fún ìdókòwò àti owó yíyá naa
 
 #### Igbese 2: Ṣẹda Ifisilẹ
 
--> Tẹ **"Deploy"** ìkànnì (ìwo bulu ńlá, àárín ojúewé)
+-> Tẹ **“Deploy”**
 
 -> Yan **"Ṣẹ̀dá àwòkọ́ṣe rẹ"** (tàbí kó o lọ tààrà sí gbígbé SDL)
 
 
 ##### Aṣayan A: Gbigba faili SDL (A ṣe iṣeduro)
 
-[![Deploy on Akash](/content-images/deploy-with-akash-btn-74abb88d44.svg)](https://console.akash.network/new-deployment?step=edit-deployment&templateId=akash-network-awesome-akash-zcash-zebra)
+**Ìsanwó lórí Wẹ́ẹ̀bù (Console)**
+
+[![Deploy on Akash Console](/content-images/deploy-with-akash-btn-74abb88d44.svg)](https://console.akash.network/new-deployment?step=edit-deployment&templateId=akash-network-awesome-akash-zcash-zebra)
+
+**Ìsanwó abinibi Akash pẹ̀lú Keplr (Air)**
+
+[Ṣí àwòṣe yìí lórí Air](https://air.akash.network/new-deployment?step=edit-deployment&templateId=akash-network-awesome-akash-zcash-zebra)
 
 ##### Aṣayan B: Lo Àtúnṣe SDL
 
@@ -79,13 +117,13 @@ Ti o ba fẹ lati fi ọwọ lẹẹmọ [SDL náà ni.](https://github.com/akas
 
 #### Ìgbésẹ̀ 3: Ṣíṣàyẹ̀wò àti Fọwọ́ sí Àkáǹtì Owó Náà
 
-Àpótí náà yóò fi hàn ọ́:
+Ìfihàn UI yóò fi èyí hàn ọ:
 
 -> **Ipamọ́ ìmúṣẹ**: ~ 5 AKT (o gba èyí padà nígbà tí o bá parí iṣẹ náà)
 
 -> **Iye owo ti a ṣe iṣiro**: Da lori idiyele SDL rẹ.
 
-Tẹ "Fọwọsi" ki o si buwọlu awọn idunadura ni Keplr.
+Lórí **Air**, tẹ **“Fọwọ́sí”** kí o sì wọlé sí **Keplr**. Lórí **Console**, parí ìsanwó lórí ayélujára tí UI bá fi hàn ọ.
 
 #### Ìgbésẹ̀ Kẹrin: Yan Ẹni Tó Máa Bójú Tó O Ní Nǹkan Rẹ
 
@@ -107,7 +145,7 @@ Lẹ́yìn ~ 30 ìṣẹ̀lẹ̀, ẹ óo rí àwọn owó tí wọ́n fi ń ra 
 -> Àmì àyẹ̀wò (àpáta aláwọ̀ ewé = ó ṣeé gbára lé jùlọ)
 
 
-Tẹ **"Gba Ipese naa "** lori olupese ti o yan ati wọle Keplr.
+Tẹ **“Gba Ìfilọ́”** lórí olùpèsè tí o yàn. Lórí Air, wọlé Keplr. Lórí Console, jẹ́rìí pẹ̀lú ìlànà ìsanwó wẹ́ẹ̀bù.
 
 #### Igbesẹ 5: Duro fun Ifilọlẹ
 
@@ -158,15 +196,14 @@ Tẹ lori ìkànnì **Leases**, lẹ́yìn náà ni ó tẹ lórí ìkànlì **U
 
 O ó rí nǹkan bíi:
 
-```bash
-zebra-8233: provider-hostname.com:31234
+```
+zebra-8233: provider-hostname.com:31482
+lightwalletd-9067: provider-hostname.com:32011
 ```
 
-Eyi ni ìparí P2P ti gbogbo ènìyàn. Àwọn ìparì Zcash mìíràn yóò so mọ́ ọ ní àdírésì yìí.
+Ìlà kọ̀ọ̀kan jẹ́ ìfihàn `global: true` kan. Orúkọ náà ní èbúté SDL `as` nínú (8233, 9067). Nọ́mbà tó tẹ̀lé orúkọ agbàlejò ni **èbúté tí olùpèsè yàn**, tí wọ́n yàn nígbà tí a bá ya agbègbè sílẹ̀. Àwọn nódù Zcash mìíràn ń pe `provider-hostname.com:31482`. Àwọn Àpò Owó kékeré máa ń lo URI lightwalletd (TLS kò ṣiṣẹ́ àyàfi tí o bá dá TLS dúró fúnra rẹ).
 
-**Mọ̀ nípa àwòrán ojúlé:** O ṣe àdàkọ ibudo 8233 nínú SDL, ṣùgbọ́n Akash yàn án sí ibú gbangba mìíràn (31234 ní àpẹẹrẹ yìí). Èyí jẹ́ òòṣà - wo abala "Àwòrán ojúlé lórí Akash" ni òkè bí èyí bá ń dà yín rú. Ìpín rẹ lè dédé láti ibi tí port Akash ti fi hàn níbí, kì í ṣe dandan kí ó jẹ́ 8233.
-
-Ti o ba ti muu ṣiṣẹ RPC (ti a sọ jade ni aiyipada ninu SDL), iwọ yoo tun rii opin ipari RPC nibi pẹlu ibudo maapu tirẹ.
+Apótínà náà ṣì ń tẹ́tí sí 8233 / 9067. Àdírẹ́sì gbogbogbòò jẹ́ URI ní gbogbo ìgbà, àyàfi tí o bá fi IP pàtó kún un lẹ́yìn náà (tí kò sí nínú àdàkọ yìí).
 
 ### Àwọn Àtúnṣe Ìṣètò
 
@@ -267,7 +304,7 @@ RPC ti wa ni idaduro nipasẹ aiyipada fun aabo. Lati jẹ ki o ṣiṣẹ:
 
 **ìkìlọ̀**: bí o bá fi *global: true* sí RPC, ìwọ ń tú u sílẹ̀ fún ayélujára. Zebra máa n lo cookie auth ní àfojúsùn, ṣùgbọ́n síbẹ̀ - má ṣe èyí láìjẹ́ pé ó mọ ohun tí ò ńṣe.
 
-**ìrántí ìfipèsèpòsí èbúté**: Bí o bá fi RPC hàn lágbàáyé, Akash yóò ṣe àfihàn rẹ sí ẹ̀ka-òpó gíga tí ó jẹ́ ti kòṣeémánìí (kì í ṣe 8232/18232). Ṣayẹwo àwọn URI nínú ìpìnlẹ̀ láti rí ojúlówó òpin ìlú. fún *global: false* (a gbà á níyànjú), a lè wọlé sí apá ìparí RPC náà nìkan láàrin nẹtiwọọki ipínlẹ̀ Akash, kì í ṣe látàrí ayélujára gbogbo gbogbogbo.
+Tí o bá ṣí RPC síta pẹ̀lú `global: true`, Àdírẹ́sì Kírípítò gbogbo ènìyàn ṣì jẹ́ **lease URI** (`host:&lt;random-high-port&gt;`), kì í ṣe `host:8232`. Pẹ̀lú `global: false` (àdàkọ yìí), RPC máa ń dúró lórí nẹ́tíwọ́ọ̀kì ìgbékalẹ̀ (`zebra:8232` fún lightwalletd). Àwọn lease IP pàtó jẹ́ àṣàyàn mìíràn tí a sanwó fún, wọn kò sì sí nínú SDL.
 
 #### Ṣiṣẹ́ Àwọn Ìsọfúnni (Prometheus)
 
@@ -319,7 +356,7 @@ Ti o ko ba gba awọn ifiranṣẹ tabi fẹ lati ṣe iṣapeye iye owo:
 
 -> Ṣàtúnṣe SDL náà
 
--> Tẹ **"Àtúnṣe"** ki o si fọwọsi ni Keplr
+-> Tẹ **“Ṣe àtúnṣe”** (Air: wọlé Keplr; Console: jẹ́rìí sí ìlànà Ìsanwó lórí ayélujára)
 
 **Àkíyèsí**: Àtúnṣe yóò tún ìgò rẹ ṣe. Ìkó náà á padà bẹ̀rẹ̀ láti ipò tí ó ti fi pamọ́ (ìpamọ́ tó wà títí), ṣùgbọ́n retí ìṣéjú 1-2 àkókò ìdákẹ́rọ́kọ́lẹ̀.
 
@@ -348,7 +385,7 @@ Nígbà tí o bá ti parí tàbí tóo fẹ́ dáwọ́ lílọ san owó dúró:
 
 -> Tẹ **"Ṣípòsílẹ̀ dídánilẹ́nuwò"**
 
--> Fi ẹ̀rí ìdánilójú àti ìforúkọsílẹ̀ sínú Keplr
+-> Jẹ́rìí (Air: wọlé Keplr; Console: jẹ́rìí nínú ojú-ọ̀nà olumulo Console)
 
 A ó dá owó ìsúná 5 AKT rẹ padà. **Àpamọ́ tí kò lè yípadà** ni kí olùpèsè náà máa tọjú, ṣùgbọ́n má ṣe gbára lé e - fi ojú tó dáa wo ẹ̀ bíi ti àwọn oníṣẹ́ àwọsánmà yòókù.
 
@@ -356,7 +393,7 @@ A ó dá owó ìsúná 5 AKT rẹ padà. **Àpamọ́ tí kò lè yípadà** ni 
 
 #### Àṣìṣe "Àwọn owó tí kò tó"
 
-O nílò àpò AKT sí i. Ẹ fi owó kún ìwé Keplr yín.
+Lori Air, fi AKT/ACT sílẹ̀ sínú Keplr. Lori Console, ṣe Ìfikún Owó Fóònù sí ọ̀nà ìsanwó Console.
 
 #### Kò sí ìnáwó tí ó hàn gbangba.
 
@@ -394,12 +431,11 @@ O ti dín RAM kù. Pa ìmúṣẹ náà àti tún-ìmúṣe pẹ̀lú 12Gi memor
 
 ### Ìdarí Ètò Owó-Owo
 
-Ṣàkíyèsí ìnáwó rẹ nínú Àpótí:
+Ṣe àkíyèsí ìnáwó rẹ nínú Console tàbí Air:
 
 -> **Iṣẹ́ tí mo ṣe** -> Iṣé rẹ -> Ó fi "Owó oṣù" hàn.
 
--> Àdéhùn owó Keplr rẹ yóò dínkù pẹ̀lú àkókò.
-
+-> Afẹ́fẹ́: ìwọ̀ntúnwọ̀nsì AKT/ACT rẹ nínú Keplr ń dínkù bí àkókò ṣe ń lọ. Console: Ìwọ̀ntúnwọ̀nsì ìsanwó Console rẹ ń dínkù.
 
 Nígbà tí owó rẹ bá tán, Akash yóò pa ìmúṣẹ ọ̀rọ̀ náà tìkára ẹ. **Fi àpò-ìpamọ́ sílẹ̀ déédéé** tàbí ṣètò àwọn ìdánilójú.
 
@@ -433,7 +469,9 @@ Bẹrẹ pẹlu Testnet ti o ba jẹ pe iwọ n ṣe idanwo ilana igbekale. Wo "
 
 ### Àwọn Owó Àfikún
 
-Àpótí Akash: [https://console.akash.network](https://console.akash.network)
+**Akash Console** (ìsanwó orí wẹ́ẹ̀bù): [https://console.akash.network](https://console.akash.network)
+
+**Akash Air** (AKT/ACT ìbílẹ̀ + Keplr): [https://air.akash.network](https://air.akash.network)
 
 Akash Docs: Ìtàn tí ó ṣe pàtàkì jùlọ nínú ìtàn náà. [https://akash.network/docs/](https://akash.network/docs/)
 

@@ -1,84 +1,58 @@
-# ZecHub hackathon ƒe nuwɔla ƒe mɔfia
+# ZecHub Dɔwɔwɔ kple ŋutete [hackathon] ƒe dɔwɔla ƒe kplɔ̃ɖoɖo
 
-## Nya veviwo
+Nɔnɔmetata sue si aɖe alɔ̃ wò be nàwɔ nu si ameawo azã. Woŋlɔe na dɔwɔla siwo le dɔwɔwɔ kple ŋutete [hackathon] ZecHub alo Zcash me zɔgblɔm ɖe gbe sia gbe, dɔwɔla tso ecosystem bubuwo siwo menya Zcash fifia o, kple ame sia ame si di be yeatrɔ dɔwɔwɔ kple ŋutete ƒe dɔwɔɖoɖo wòanye nu si anɔ anyi tegbee.
 
-- Nya si ta nèle nu wɔm hafi nàŋlɔ code, dɔwɔwɔ ƒe vevienyenye wu nɔnɔmetata
-- Nàwɔe bɔbɔe, susu sue si wowɔ nyuie wu susu gã si wɔwɔ medze egɔme o
-- Srɔ̃ Zcash infrastructure stack la zuɖe, elɛ kekeƒe ŋuɖeƒe si sesẽ wu
-- Ne wò app wɔa ga ƒe tsɔtsɔ, ele be wòawɔ dɔ le mainnet dzi, tu wo le testnet dzi, eye nàɖe eƒe dɔwɔwɔ fia le mainnet dzi
-- Agbalẽŋlɔɖoɖo kple demo si ƒe gɔme se nyuie ate ŋu anye vevi wu ọjaŋutɔ
-- Dzidzedze nye gɔmedzedze ƒe fli, ewɔa wò ŋkɔ nyuie eye wòɖea mɔwo ʋu na wò le hadome
+## Hafi nàwɔ dɔ
 
-<br/>
+### Dze egɔme kple nu si ta
 
-## Ame kawoe nye esia na
+Hafi nàʋu wò editor la, nya nya si gbɔna be yewɔ dɔ la kple nu si ta ame aɖe akpɔe be vevie. Nyatakaka vevi aɖe nye esi: Ne nu si nèle wɔwɔm la menɔ anyi o la, ame aɖe adze agɔ? Wɔ nu si wò ŋutɔ àzã. Ɣaɣla [privacy]e nye nu si ta Zcash li, eye nenya nu si ta ɣaɣla vevie na ame siwo nèle nu wɔm na la, eye nàɖe alɔ̃ na esia be wòakplɔ dɔa katã.
 
-- Nuwɔla yeye siwo ge ɖe ZecHub alo Zcash hackathon me zi gbãtɔ
-- Mɔ̃ ƒe ɖoɖoŋlɔlawo tso ecosystem bubuwo me siwo le yeye le Zcash ŋu
-- Ame sia ame si di be yeatrɔ hackathon ƒe dɔwɔwɔ zu nu si anɔ anyi
+### Srɔ̃ stack la gbã
 
-<br/>
+Nu si wowɔa ʋuʋu na dɔwɔla siwo tso ɖoɖonu bubuwo gbɔ lae nye Zcash infrastructure ƒe nusrɔ̃ sesẽ la, menye koduŋlɔe o. Na wò ŋutɔ ɣeyiɣi be nàse alesi nu siawo katã ƒoa ƒu hafi nàɖo wò app la ɖi. Dze egɔme kple stack ƒe nu veviwo, siwo yɔna zi geɖe be Z ƒe etɔ̃: zebrad, server si le xɔse me, kple gakotoku [wallet]. Ekema srɔ̃ mɔ̃ ƒe ɖoɖoŋlɔla [developer] ƒe dɔwɔnu [tools]wo:
 
-## Dze egɔme kple nya si ta
+1. Xlẽ mɔ̃ ƒe ɖoɖoŋlɔla ƒe axa le wiki la dzi, le [zechub.wiki/developers](https://zechub.wiki/developers); esiae nye teƒe si wòle be nàyi gbã
+2. Kpɔ zingolib kple zingo-cli, eye woƒe kpekpeɖeŋu ƒe biabiawo ɖoa eŋu na nu siwo dɔwɔɖoɖo la hiã le dɔwɔwɔ ƒe akpa geɖewo me
+3. Kpɔ librustzcash kple ZODL ƒe gakotoku si wòɖo ɖe nyatakaka me, eye wòakpɔ dɔwɔnu sue siwo wòate ŋu azã le anyi keke
+4. Ne wòle FROST dɔwɔɖoɖo wɔm la, zã Zcash Foundation ƒe frostd kple frost-core tso crates.io, eye ɖo ŋu ɖe AI be wòakpe ɖe wò ŋu kple ŋuɖoɖo ƒe nyatakakawo, gake wòate ŋu azã FROST le dedie me la biaa dɔ sesẽ kple ɣeyiɣi
 
-Hafi nàʋu wò editor, ka nyateƒe be ka kuxi nèle ɖum kple nya si ta ame aɖe atsɔ vevie. Dodokpɔ nyui aɖe bɔbɔe: Ne nu si nèle wɔm la menɔ anyi o la, ame aɖe atɔ asi le eŋu oa? Wɔ nu si wò ŋutɔ nàtsɔ awɔ dɔ. Ɣaɣla [privacy] nye nya si ta Zcash le anyi, eyata se nya si ta ɣaɣla le vevie na amewo siwo ta nèle nu wɔm, eye nàɖe eƒe mɔ na dɔwɔwɔ bliboa.
+### Se nu si mainnet fia
 
-<br/>
+Dɔwɔwɔ ƒe akpa geɖewo bia be wò app la nawɔ dɔ kple Zcash mainnet. Le nyateƒe me la, esia fia be wò dɔwɔɖoɖo, alo ame aɖe si zãa e, siwo dome AI agent hã le, dɔa ga vavãwo ɖe mainnet dzi alo xɔa wo ɖe eŋu, alo wòle dɔwɔnu siwo wɔa esia ate ŋu la wɔwɔ kple wo ɖe edzi. Ne wò app la wɔa gaɖoɖowo la, ele be nàɖe wo fia le mainnet dzi le wò ɖoɖoƒe.
 
-## Srɔ̃ stack la tsã
+Wɔ dɔa le testnet dzi esi nèle e wɔm. Mainnet dzi dɔwɔwɔ biaa ZEC vavãwo, eye woƒe asixɔxɔ akɔ ɖe dzi le ɣeyiɣi me, eya ta testnet nye teƒe si wogbe be wòatsɔ wɔ nuwo kpɔ. Trɔ yi mainnet dzi ne wòle ɖaseɖigbalɛ [proof] nuwuwu la wɔm. Ŋlɔ nu vevi ɖeka ɖe susu me esi nèle wò mɔ̃ la ɖom ɖi: Ne ga va ɖo gaɖoƒe ƒe dzesi si ɣaɣla la, ele be wò gakotoku la naɖo ŋku eŋu eye wòadi wo hafi wòate ŋu asã wo, eye dɔ sia xɔa ɣeyiɣi sue. Ɖo ɣeyiɣi tsitsi sia ɖe wò app me, eye mègbɔna be ga siwo gbɔna la sɔ̃a be woazã enumake o.
 
-Nunya si wɔnɔa be wòava ɖe nuwɔlawo tso ɖoɖonu bubuwo me dzi akpɔ zi geɖe la nye srɔ̃srɔ̃ ƒe mɔ na Zcash infrastructure, menye code ŋlɔŋlɔ o. Na ɣeyiɣi wò ŋutɔ be nàse ale si akpaawo doa ƒu hafi nàɖo wò app ƒe ɖoɖo. Dze egɔme kple stack vevi la, si woyɔa zi geɖe be Z to the third: zebrad, light server aɖe, kple gakotoku [wallet] aɖe. Emegbe, nànya mɔ̃ ƒe ɖoɖoŋlɔla ƒe dɔwɔnuwo:
+## Esi nèle dɔa wɔm
 
-1. Xlẽ mɔ̃ ƒe ɖoɖoŋlɔla ƒe axa le wiki la dzi le [zechub.wiki/developers](https://zechub.wiki/developers), esiae nye afi si wodoa aɖaŋu be nàdzoe egɔme
-2. Kpɔ zingolib kple zingo-cli la, si ƒe yɔyɔwo doa nu geɖe si dɔwɔwɔ aɖe hia le trackwo katã me
-3. Kpɔ librustzcash kple ZODL reference gakotoku la na ɖoɖoƒe ƒe akpa siwo le emetɔ
-4. Na FROST ƒe dɔwɔwɔ, zã Zcash Foundation ƒe frostd kple frost-core tso crates.io, eye nàzã AI be wòakpe ɖe wò ŋu le gɔmeseseɖoɖo me, gake FROST ƒe zazã le dedie me hia dɔ kple ɣeyiɣi vavã
+### Wɔe bɔbɔe
 
-<br/>
+Nya bɔbɔe si wowɔe nyuie la, eɖu nya sesẽ aɖe dzi zi geɖe. Dɔkpɔlaewo kpɔe be nya bɔbɔe aɖe ɖu dɔwɔɖoɖo si le mɔ̃ ƒe nyatakaka me geɖe dzi le dɔwɔwɔ kple ŋutete ƒe nyawo me, elabena edzrae ɖe nya vavã aɖe ŋu eye wòesrɔ̃e bɔbɔe. Ɖo dɔ si le sue wu ale si wòbu be yàte ŋu awu. Nu veviwo ŋu ŋku meɖeɖe o, dɔa ƒe akpa zu gã akpa, kple nusiwo ŋu womewɔ agbagba be woasrɔ̃e lae nye nu siwo wɔa be dɔwɔlaewo bu akɔsɔnu. Wɔ wò dɔwɔɖoɖo la bɔbɔe be woasee eye woate ŋu azãe, tso nu vevi si ta wowɔe va se ɖe ɖoɖo gbãtɔ dzi.
 
-## Se nya si mainnet gɔme le
+### Tia dɔwɔwɔ ƒe akpa siwo ame geɖe meva o
 
-Track geɖewo bia be wò app nàdo ƒome kple Zcash mainnet. Le wɔwɔ me la, esia gɔme be wò dɔwɔwɔ, alo ame aɖe si zãm, si me AI agent hã le, ɖoa alo xɔa ga vavã le mainnet dzi, alo ewɔa eye wòle dɔwɔnuwo si wɔ esia dzɔdzɔe ŋu ɖe edzi. Ne wò app wɔa gaɖoɖowo [transactions], ele be nàɖe wo fia le mainnet dzi le wò submission me.
+Ne èdi be nàkpɔ ame geɖe meva le dɔwɔwɔ me o la, dɔwɔwɔ ƒe akpa sesẽwo me xɔxɔnuwo le sue, elabena ame geɖe meɖea asi ɖe wo ŋu o. Accounting ƒe akpa nye mɔ nyui na ame siwo dze egɔme, eye wodi be yewoasi gaɖoɖo siwo wɔa dɔ ɖoɖonu dzi la. FROST wɔa dɔ sesẽ, eye womezãa e ŋu geɖe o; eye wòate ŋu awɔ dɔ ƒe gɔmeɖoanyi nyui na dɔwɔɖoɖo. Dɔwɔwɔ kple ŋutete ƒe ha la meɖea nu si wòawɔ ɖi na wò o, eya ta dɔwɔnu si ŋusẽ le si ecosystem la xɔ xoxo dzi wɔwɔ, eye menye be nàdze egɔme tso ɖeke me o, nye nu si wòle be nàwɔ.
 
-Tu le testnet dzi le wò dɔwɔwɔ ƒe ɣeyiɣi me. Mainnet ƒe dɔwɔwɔ xɔa ZEC vavã eye anɔ asɔ gbɔ ɣesiaɣi, eyata testnet nye afi si wodoa aɖaŋu be nàtrɔtrɔ nuwo le. Trɔ yi mainnet dzi na ɖaseɖigbalɛ [proof] mamlɛtɔ. Ðo nu sia ɖeka ŋu le wò flow ƒe ɖoɖo me: Ne ga va ɖe gaɖoƒe ƒe dzesi ɣaɣla dzi la, ele be wò gakotoku nàkaka eye wòadi wo hafi woate ŋu azã wo, eye kakawɔwɔ sia xɔa ɣeyiɣi sue aɖe. Ðe mɔ na lala kpui sia le wò app me, menye be nàbu be ga siwo va ɖo la ŋutɔe wɔ dɔ be woazã enumake o.
+### Ɖu ɣeyiɣi ƒe 30 ƒe gbãtɔ
 
-<br/>
+Ɖɔɖɔɖolaewo ɖoa ŋku ɖe nuwo ŋu enumake, eya ta nɔnɔmetata, nyawo, kple nuwo ƒe nɔnɔme le ŋusẽ gã siwo wɔa dɔ, kple ale si wò mɔnuwo dze le ɖoɖo me. Agbalẽŋlɔŋlɔ kple nɔnɔmetata si wòɖo ɖe afi sia afi la menye nu si lemegbe o. Wò ŋutinya gblɔgblɔ zãa ŋusẽ aɖe le nu si ŋutɔ wɔ la ŋu, elabena ne ame aɖeke mese nu si nèwɔ la gɔme o la, edzroɖe meate ŋu adze edzi o. Ɖɔɖɔɖo la ɖoa ŋku ɖe mɔ̃ ƒe nɔnɔme, dɔzãla ƒe nɔnɔme, nyateƒe si nye ɖeɖe, kple dɔwɔwɔ me ŋusẽ ŋu; eye nɔnɔmetata nyui kpena ɖe wo katã ŋu.
 
-## Nàwɔe bɔbɔe
+## Ne dɔwɔwɔ kple ŋutete la wu
 
-Susu bɔbɔe si wowɔ nyuie ɖua susu sesẽ aɖe dzi zi geɖe. Cɔnuɖolawo kpɔ be susu gɔmeɖaɖa aɖe dze edzi wu dɔwɔwɔ si ƒe mɔ̃ ƒe akpa sesẽ wu le nudzɔdzɔ ɖeka ma ke me, elabena eɖe kuxi vavã aɖe eye eƒe gɔmesese bɔbɔe. Wɔ dɔ sue wu ale si nèbu be àte ŋu awu enu. Nudzodzrogbalẽ, dɔwɔwɔ ƒe fli gã akeke, kple didi mewɔwɔ o nye vodadawo siwo na nuwɔlawo ƒe dzidzɔwo bu. Wɔ wò dɔwɔwɔ be eƒe gɔmesese kple eƒe dɔwɔwɔ nanye bɔbɔe, tso susu vevi la dzi va se ɖe sedede gbãtɔ.
+Dziɖuɖu menye mɔa ƒe nuwuwu o. Dziɖuɖu ɖoa wò dɔwɔwɔ ƒe nuŋlɔɖi kple ŋkɔ ɖe edzi, ʋua mɔwo na wò le ha me, eye ate ŋu akplɔ ga ƒe kpekpeɖeŋu ava le proposalwo me.
 
-<br/>
+1. Kplɔ dɔwɔɖoɖo si ŋusẽ le me ɖe edzi be wòanye proposal na ZecHub DAO alo Zcash Community Grants, kple mɔ si wòakplɔ ɖo, dɔɖoɖo ƒe dzesiwo, kple gaɖoɖo ƒe gɔmeɖeɖe
+2. Nɔ dɔwɔwɔ me le ha la me, le forum la, Discord, kple X
+3. Kpe ɖe Arborist R and D ƒe susunuwo ŋu, ɖo susuwo ɖe eme, eye bia ŋuɖoɖo
+4. Gbugbɔ dɔwɔwɔ ŋu ne mèɖu dzi o hã, eye kpɔ dɔwɔwɔ kple ŋutete bubu si gbɔna
 
-## Dzi ɣeyiɣi 30 gbãtɔ la
+## Axa siwo sɔ kple esia
 
-Nudzodzrolawo wɔa susu sesẽ enumake, eyata ɖeɖefia, tanya, kple nɔnɔmetatawo xɔa teƒe gã, kple ale si wò ŋuɖoɖo la yɛ yeye. Agbalẽŋlɔɖoɖo kple demo si ƒe gɔme se nyuie menye nu si wòbu le emegbe o. Wò susu ƒe ɖeɖefia le vevie zi aɖe wu susu la ŋutɔ, elabena ne ame aɖeke mese nu si nètu o la, mate ŋu adze edzi o. Cɔnuɖoɖo doa nɔnɔmetata ƒe sesẽ, user experience, yeyeɖeɖe, kple dɔwɔwɔ ƒe vevienyenye ɖe nu ɖeka me, eye agbalẽŋlɔɖoɖo nyui doa wo katã ɖe edzi.
+- [Dɔwɔla ƒe Dɔwɔnuwo](/developers) - teƒe gbãtɔ si Zcash dɔwɔlaewo le be woayi
+- [Zebra ɣaɣla dzesi ŋɔŋlɔ blibo](/zcash-tech/zebra-full-node) - ɣaɣla dzesi ŋɔŋlɔ si le stack la ƒe gɔmedzedze
+- [FROST](/zcash-tech/frost) - asidede agbalẽ te siwo tso dɔwɔɖoɖo me na dɔwɔɖoɖo siwo le edzi
 
-<br/>
 
-## Kpɔ track siwo sesẽ eye wo me ame geɖe mele o
+<small>ZecHub ƒe dɔwɔwɔ gɔmeɖoanyi kpe ɖe kplɔɖoɖo sia wɔwɔ ŋu, eye squirrel, Dismad, kple Tron nye dɔwɔla siwo kpe ɖe eŋu.</small>
 
-Ne wòdi asɔhẽ si me ame geɖe mele o la, track siwo sesẽ la wɔa be entrywo sɔ gbɔ elabena ame sue ko doa wo ŋu. Accounting track la nye mɔ nyui na amedzrowo siwo di be yewoage ɖa le gaɖoɖo ɖoɖonu dzi ƒe dɔwɔwɔ ŋu. FROST le ŋusẽ gã eye wometsɔ zã geɖe o, eye ewɔa gɔmeɖoƒe sesẽ na dɔwɔwɔ aɖe. Hadome la mefia nu si nàtu o, eyata tututu ɖe dɔwɔnu ŋusẽtɔ si ecosystem la le xoxo ŋu, le be nàdzo le zero dzi o, nye afɔɖeɖe nyuitɔ.
-
-<br/>
-
-## Le hackathon la megbe
-
-Dzidzedze menye mɔ la ƒe nuwuwu o. Dzidzedze ɖoa wò portfolio kple wò ŋkɔ nyuie ɖe edzi, eʋua mɔwo ʋu le hadome, eye ate ŋu akplɔ wò yi ga ƒe kpekpeɖeŋu me to proposals dzi.
-
-1. Kplɔ dɔwɔwɔ sesẽ aɖe yi edzi abe proposal na ZecHub DAO alo Zcash Community Grants ene, kple mɔmapu, dzidzimeƒewo, kple ga ƒe xɔxɔ ƒe gɔmesese
-2. Nànɔ dɔ wɔm le hadome le forum la, Discord, kple X dzi
-3. Va Arborist R and D ƒe meetingwo, nàtsɔ susuwo ade, eye nàbia numekpɔkpɔ
-4. Yi edzi nàtu nu togbɔ be mèdze edzi o, eye nàkpɔ hackathon si kplɔe ɖo
-
-<br/>
-
-## Axawo siwo kakɛ
-
-- [Mɔ̃ ƒe ɖoɖoŋlɔla ƒe Nusiwo](https://zechub.wiki/developers) - afi gbãtɔ na Zcash nuwɔlawo
-- [Zebra Ɣaɣla dzesi ŋɔŋlɔ blibo](https://zechub.wiki/zcash-tech/zebra-full-node) - ɣaɣla dzesi ŋɔŋlɔ si le stack la ƒe gɔme
-- [FROST](https://zechub.wiki/zcash-tech/frost) - threshold signatures na dɔwɔwɔ siwo le ŋgɔ
-
-<br/>
-
-<small>Mɔfia sia wolé ɖe eŋu kple numekpɔkpɔ siwo tso ZecHub core contributors squirrel, Dismad, kple Tron gbɔ.</small>
+<small>ZecHub ƒe dɔwɔwɔ gɔmeɖoanyi kpe ɖe kplɔɖoɖo sia wɔwɔ ŋu, eye squirrel, Dismad, kple Tron nye dɔwɔla siwo kpe ɖe eŋu.</small>

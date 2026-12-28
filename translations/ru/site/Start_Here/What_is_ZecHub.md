@@ -31,7 +31,7 @@ ZecHub — это децентрализованный образователь�
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/8eYDTyV39a4"
-    title="How to Contribute to ZecHub!"
+    title="Как внести вклад в ZecHub"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"

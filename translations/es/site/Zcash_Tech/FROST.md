@@ -1,155 +1,104 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/FROST.md" target="_blank">
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
+
 # FROST
 
+FROST permite que un grupo de personas comparta el control de una clave. Cada persona tiene una parte, y un número determinado de ellas (por ejemplo, cualesquiera 3 de 5) debe cooperar para firmar. El resultado es una única firma común, por lo que nadie que observe la red puede saber que participó más de una persona.
 
 ## Resumen
 
-* FROST (Firmas de umbral Schnorr flexibles y optimizadas por rondas [Flexible Round-Optimised Schnorr Threshold Signatures]) es un protocolo de firma de umbral [threshold signature] y generación distribuida de claves: varios firmantes poseen cada uno una parte de una clave privada común, y un número umbral de ellos debe cooperar para producir una firma.
-* Dado que el resultado es una única firma Schnorr, una transacción realizada de esta forma parece una transacción ordinaria en la red.
-* Requiere rondas mínimas de comunicación, puede ejecutarse en paralelo e identificar y excluir a un participante que se comporte incorrectamente.
-* Para Zcash, esto significa que FROST permite a múltiples partes geográficamente separadas controlar la autoridad de gasto de los ZEC blindados [shielded] — útil para custodia, depósito en garantía, servicios sin custodia y Zcash Shielded Assets (ZSA).
-* Fue creado por Chelsea Komlo (University of Waterloo, Zcash Foundation) e Ian Goldberg (University of Waterloo).
+| | |
+|---|---|
+| **Nombre completo** | Firmas de umbral Schnorr flexibles y optimizadas por rondas |
+| **Creado por** | Chelsea Komlo (Universidad de Waterloo, Zcash Foundation) e Ian Goldberg (Universidad de Waterloo) |
+| **Qué es** | Un protocolo de firma de umbral y generación distribuida de claves (DKG) |
+| **Rondas** | Firma en dos rondas, o en una sola ronda con una etapa de preprocesamiento |
+| **Resultado** | Una firma Schnorr, por lo que una transacción parece una transacción común |
+| **Estándar** | [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html), junio de 2024 |
+| **En Zcash** | Control compartido de la autoridad de gasto de ZEC protegidas, para custodia, depósito en garantía, servicios sin custodia y Zcash Activos Protegidos (ZSA) |
 
-## Explicación principal
+## Antecedentes: firmas Schnorr
 
-### ¿Qué es una firma Schnorr?
+Una firma digital Schnorr consta de tres algoritmos: `KeyGen`, `Sign` y `Verify`. Su principal ventaja en este contexto es que, cuando varias claves firman el mismo mensaje, las firmas pueden combinarse en una sola. Esto puede reducir considerablemente el tamaño de los pagos multifirma y otras transacciones entre varias partes.
 
-Una firma digital Schnorr es un conjunto de algoritmos: (KeyGen, Sign, Verify).
+## Qué aporta FROST
 
-Las firmas Schnorr tienen varias ventajas. Una ventaja clave es que, cuando se utilizan múltiples claves para firmar el mismo mensaje, las firmas resultantes se pueden combinar en una única firma. Esto puede reducir significativamente el tamaño de los pagos multifirma y otras transacciones relacionadas con multifirma.
+FROST es una versión de umbral del esquema Schnorr. En un contexto de umbral, un número determinado de firmantes, cada uno con una parte de una clave privada común, debe cooperar para firmar. La cooperación requiere rondas de comunicación en la red, lo que supone un inconveniente cuando las partes se guardan en dispositivos con recursos limitados o las redes no son fiables. FROST reduce ese coste:
 
-### ¿Qué es FROST?
+- **Pocas rondas.** Se ejecuta como un protocolo de 2 rondas, o como una sola ronda de firma después de una etapa de preprocesamiento.
+- **Firma en paralelo.** Un número ilimitado de operaciones de firma puede ejecutarse simultáneamente de forma segura, gracias a una técnica que también protege contra ataques de falsificación.
+- **Gestión de comportamientos indebidos.** El protocolo puede abortar si un participante se comporta indebidamente; dicho participante queda identificado y excluido de operaciones futuras.
+- **Seguridad Probada.** [El documento](https://eprint.iacr.org/2020/852.pdf#page=16) demuestra la seguridad frente a ataques de mensajes elegidos, suponiendo que el problema del logaritmo discreto sea difícil y que el adversario controle a menos participantes que el umbral.
 
-**Firmas de Umbral Schnorr Flexibles Optimizadas por Rondas** -
-*Creado por Chelsea Komlo (Universidad de Waterloo, Zcash Foundation) e Ian Goldberg (Universidad de Waterloo).*
+Video: [¿Qué son las firmas de umbral? Chelsea Komlo en Zcon3](https://youtu.be/cAfTTfblzoU?t=110).
+## Cómo funciona
 
-FROST es un protocolo de firma de umbral y generación distribuida de claves que requiere un número mínimo de rondas de comunicación y puede ejecutarse en paralelo. El protocolo FROST es una versión de umbral del esquema de firma Schnorr.
+1. **Generación de claves.** Los *n* participantes ejecutan un protocolo de generación distribuida de claves (DKG) para crear una clave de verificación común. Cada uno termina con una parte de clave secreta privada y una parte de clave de verificación pública.
+2. **Firma.** A continuación, cualesquiera *t* de los *n* participantes ejecutan el protocolo de firma de umbral y producen juntos una firma válida Schnorr.
 
-A diferencia de las firmas en un entorno de una sola parte, las firmas de umbral requieren cooperación entre un número umbral de firmantes, cada uno con una parte de una clave privada común.
+![Descripción general de FROST: generación de claves seguida de firma umbral](/content-images/1634081807-frost-flexible-round-optimize-3697a713d9.webp)
 
-[¿Qué son las firmas de umbral? Chelsea Komlo - Zcon3](https://youtu.be/cAfTTfblzoU?t=110)
+## Una analogía
 
-Por consiguiente, generar firmas en un entorno de umbral genera sobrecarga debido a las rondas de red entre firmantes, lo que resulta costoso cuando las partes secretas se almacenan en dispositivos con limitaciones de red o cuando la coordinación ocurre a través de redes poco fiables.
+FROST es como una caja de seguridad que solo se abre cuando suficientes titulares de claves autorizados giran sus llaves juntos. No se necesitan todos los titulares de claves, solo una cantidad determinada, como cualesquiera 3 de 5. Una vez abierta, un observador externo no puede saber qué titulares de claves acudieron ni que participó más de uno. De la misma manera, un grupo puede autorizar conjuntamente una transacción Zcash mientras la red ve una única firma de apariencia normal.
 
-La sobrecarga de red durante las operaciones de firma se reduce mediante el uso de una técnica novedosa que protege contra ataques de falsificación y también es aplicable a otros esquemas.
+## Análisis en profundidad
 
-FROST mejora los protocolos de firma de umbral al permitir que un número ilimitado de operaciones de firma se realice de forma segura en paralelo (concurrencia).
+### Generación de claves (DKG)
 
-Puede utilizarse como un protocolo de 2 rondas, en el que los firmantes envían y reciben 2 mensajes en total, o como un protocolo de firma optimizado de una sola ronda con una etapa de preprocesamiento.
+Esta fase crea las partes de clave secreta de larga duración y una clave de verificación conjunta, y la ejecutan *n* participantes.
 
-FROST logra sus mejoras de eficiencia, en parte, al permitir que el protocolo se aborte en presencia de un participante que se comporte incorrectamente, quien luego se identifica y excluye de operaciones futuras.
+- FROST se basa en el DKG de Pedersen (GJKR03), que utiliza la compartición de secretos de Shamir y la compartición verificable de secretos de Feldman como subrutinas.
+- Cada participante también envía una prueba de conocimiento cero de su propio secreto, que a su vez es una firma Schnorr. Esto protege contra ataques de clave maliciosa cuando *t* ≥ *n*/2.
+- Al final, existe una clave de verificación conjunta `vk`. Cada participante Pᵢ posee una parte de clave secreta de larga duración `(i, skᵢ)` y una parte de clave de verificación `vkᵢ = skᵢ·G`. Los demás usan `vkᵢ` para comprobar las partes de firma de Pᵢ, y las partes externas usan `vk` para verificar las firmas del grupo.
 
-Las pruebas de seguridad que demuestran que FROST es seguro contra ataques de mensajes elegidos, suponiendo que el problema del logaritmo discreto es difícil y que el adversario controla menos participantes que el umbral, se proporcionan [aquí](https://eprint.iacr.org/2020/852.pdf#page=16).
+### Firma de umbral
 
-### ¿Cómo funciona FROST?
+Esta fase utiliza la compartición aditiva de secretos y la conversión de partes para generar el nonce de cada firma sin interacción adicional. También utiliza técnicas de vinculación para impedir ataques de falsificación conocidos sin limitar la concurrencia.
 
-El protocolo FROST contiene dos componentes importantes:
+**Preprocesamiento (una vez, reutilizado para muchas firmas).** Cada participante prepara una cantidad fija de pares de puntos de curva elíptica (EC) para su uso posterior.
 
-Primero, n participantes ejecutan un protocolo de generación distribuida de claves (DKG) para generar una clave de verificación común. Al final, cada participante obtiene una parte de clave secreta privada y una parte de clave de verificación pública.
+![Etapa de preprocesamiento de FROST: cada participante prepara pares de puntos de curva elíptica](/content-images/preprocess-5cbb14f892.webp)
 
-Posteriormente, cualesquiera t de n participantes pueden ejecutar un protocolo de firma de umbral para generar colaborativamente una firma Schnorr válida.
+**Ronda de firma 1.** Cada participante Pᵢ genera un par de nonces privados `(dᵢ, eᵢ)` y los puntos EC correspondientes `(Dᵢ, Eᵢ)`, luego difunde los puntos a todos y almacena los pares que recibe.
 
-<a href="">
-    <img src="/content-images/1634081807-frost-flexible-round-optimize-3697a713d9.webp" alt="" width="400" height="300"/>
-</a>
+**Ronda de firma 2.** Esta es la operación en la que *t* de los *n* participantes cooperan para crear la firma. Su técnica central es la compartición aditiva de secretos *t*-de-*t*, que impide la falsificación porque los atacantes no pueden combinar partes de firma de distintas operaciones de firma ni reordenar a los firmantes o los puntos publicados.
 
-## Visual / Analogía
+![Firma FROST: los participantes combinan partes de firma en una única firma Schnorr](/content-images/sign-402794d36a.webp)
 
-Piensa en FROST como una caja de seguridad que solo se abre cuando varios titulares autorizados de llaves giran sus llaves juntos, pero no se requiere que participen todos los titulares; basta con un número determinado de ellos (por ejemplo, cualesquiera 3 de 5). Una vez abierta la caja, un observador externo no puede saber qué titulares de llaves participaron, ni siquiera que intervino más de uno. Del mismo modo, un grupo puede autorizar conjuntamente una transacción Zcash mientras la red solo ve una firma de apariencia ordinaria.
+Una vez calculado el desafío `c`, cada participante calcula una respuesta `zᵢ` a partir de sus nonces de un solo uso y su parte de larga duración (una parte de grado *t*−1 de la clave del grupo), y difunde `zᵢ`.
 
-## Análisis detallado
+Lee el [artículo completo](https://eprint.iacr.org/2020/852.pdf).
+## FROST en el ecosistema más amplio
 
-**Generación distribuida de claves (DKG)**
+- **[Coinbase](https://github.com/coinbase/kryptology/tree/master/pkg/dkg/frost)** creó su propia versión para sus sistemas de firma umbral. Elimina la función del agregador de firmas, de modo que cada participante verifica el trabajo de los demás, y sustituye la etapa de preprocesamiento de una sola vez por una tercera ronda de firma.
+- **[ROAST](https://eprint.iacr.org/2022/550.pdf) (Blockstream)** es una capa envolvente para esquemas umbral como FROST, propuesto para [cadena lateral Liquid](https://blog.blockstream.com/roast-robust-asynchronous-schnorr-threshold-signatures/). Garantiza que un quórum de firmantes honestos siempre pueda obtener una firma válida, incluso ante firmantes disruptivos y una latencia de red muy alta.
+- **IETF.** La variante de dos rondas se publicó como [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) en junio de 2024, tras su revisión en el Grupo de Investigación del Foro de Criptografía de la IRTF. Eso la convierte en un esquema estandarizado que pueden implementar programas, dispositivos de hardware y servicios.
 
-El objetivo de esta fase es generar partes de claves secretas duraderas y una clave de verificación conjunta. Esta fase es ejecutada por n participantes.
+## Qué significa para Zcash
 
-FROST construye su propia fase de generación de claves sobre el DKG de Pedersen (GJKR03), que utiliza tanto el intercambio de secretos de Shamir como los esquemas de intercambio verificable de secretos de Feldman como subrutinas. Además, cada participante debe demostrar el conocimiento de su propio secreto enviando una prueba zero-knowledge [zero-knowledge proof] a los demás participantes, que en sí misma es una firma Schnorr. Este paso adicional protege contra ataques de claves maliciosas cuando t ≥ n/2.
+FROST permite que varias partes, en distintos lugares, controlen conjuntamente la autoridad para gastar los ZEC blindados. Ninguna persona tiene la clave completa, y la transacción parece cualquier otra transacción blindada. Esto mantiene una fuerte resistencia al seguimiento de pagos y limita los datos de la cadena de bloques disponibles para el análisis.
 
-Al final del protocolo DKG, se genera una clave de verificación conjunta vk. Cada participante Pᵢ posee un valor (i, skᵢ ) que es su parte secreta duradera y una parte de clave de verificación vkᵢ = skᵢ *G. La parte de clave de verificación vkᵢ del participante Pᵢ es utilizada por otros participantes para verificar la corrección de las partes de firma de Pᵢ durante la fase de firma, mientras que la clave de verificación vk es utilizada por partes externas para verificar las firmas emitidas por el grupo.
+Admite proveedores de depósito en garantía, tesorerías de DAO y equipos, custodios y otros servicios sin custodia. También es una opción natural para gestionar la autoridad de gasto y emisión en torno a Zcash Shielded Assets (ZSA).
 
-**Firma de umbral**
-
-Esta fase se basa en técnicas conocidas que emplean el intercambio aditivo de secretos y la conversión de partes para generar de forma no interactiva el nonce de cada firma. También aprovecha técnicas de vinculación para evitar ataques de falsificación conocidos sin limitar la concurrencia.
-
-En la etapa de preprocesamiento, cada participante prepara un número fijo de pares de puntos de Curva Elíptica (EC) para su uso posterior. Esta etapa se ejecuta una vez para múltiples fases de firma de umbral.
-
-<a href="">
-    <img src="/content-images/preprocess-5cbb14f892.webp" alt="" width="400" height="300"/>
-</a>
-
-Ronda de firma 1: Cada participante Pᵢ comienza generando un único par de nonce privado (dᵢ, eᵢ) y el par correspondiente de puntos EC (Dᵢ, Eᵢ), y luego transmite este par de puntos a todos los demás participantes. Cada participante almacena estos pares de puntos EC para su uso posterior. Las rondas de firma 2 y 3 son las operaciones reales en las que t de n participantes cooperan para crear una firma Schnorr válida.
-
-Ronda de firma 2: Los participantes trabajan juntos para crear una firma Schnorr válida. La técnica central detrás de esta ronda es el intercambio aditivo de secretos t de t.
-
-Este paso evita ataques de falsificación porque los atacantes no pueden combinar partes de firma entre operaciones de firma distintas ni permutar el conjunto de firmantes o los puntos publicados para cada firmante.
-
-<a href="">
-    <img src="/content-images/sign-402794d36a.webp" alt="" width="400" height="300"/>
-</a>
-
-Una vez calculado el desafío c, cada participante puede calcular la respuesta zᵢ utilizando los nonces de un solo uso y las partes secretas a largo plazo, que son partes secretas de Shamir t de n (grado t-1) de la clave duradera del grupo. Al final de la ronda de firma 2, cada participante transmite zᵢ a los demás participantes.
-
-[Lee el documento completo](https://eprint.iacr.org/2020/852.pdf)
-
-### Uso de FROST en el ecosistema más amplio
-
-**FROST en [Coinbase](https://github.com/coinbase/kryptology/tree/master/pkg/dkg/frost)**
-
-Para mejorar la eficiencia de los sistemas de firma de umbral de Coinbase, desarrollaron una versión de FROST. Esta implementación de Coinbase introduce pequeños cambios respecto al borrador original de FROST.
-
-Optaron por no utilizar el rol de agregador de firmas. En su lugar, cada participante es un agregador de firmas. Este diseño es más seguro: todos los participantes en el protocolo verifican los cálculos de los demás, logrando así un mayor nivel de seguridad y reduciendo el riesgo. También se eliminó la etapa única de preprocesamiento para acelerar la implementación, utilizando en su lugar una tercera ronda de firma.
-
----
-
-**[ROAST](https://eprint.iacr.org/2022/550.pdf) por Blockstream**
-
-Se propone una mejora específica para aplicaciones de FROST para su uso en [Blockstream Liquid Sidechain](https://blog.blockstream.com/roast-robust-asynchronous-schnorr-threshold-signatures/) para Bitcoin.
-
-«ROAST es un envoltorio simple para esquemas de firma de umbral como FROST. Garantiza que un cuórum de firmantes honestos, por ejemplo, los operadores de Liquid, siempre pueda obtener una firma válida incluso en presencia de firmantes disruptivos cuando las conexiones de red tienen una latencia arbitrariamente alta».
-
----
-
-**FROST en IETF**
-
-El Internet Engineering Task Force, fundado en 1986, es la principal organización de desarrollo de estándares para Internet. El IETF desarrolla estándares voluntarios que suelen ser adoptados por usuarios de Internet, operadores de red y proveedores de equipos, ayudando a configurar la trayectoria de Internet.
-
-La versión 11 de FROST (variante de dos rondas) ha sido [enviada a IRTF](https://datatracker.ietf.org/doc/draft-irtf-cfrg-frost/11/). Este es un paso importante hacia la evaluación completa de FROST como un nuevo estándar de esquema de firma de umbral para su uso en Internet, en dispositivos de hardware y para otros servicios en los próximos años.
-
-
-## Implicaciones prácticas
-
-Absolutamente sí. La introducción de FROST en Zcash permitirá que múltiples partes, separadas geográficamente, controlen la autoridad de gasto de ZEC blindados. Las transacciones transmitidas utilizando este esquema de firma serán indistinguibles de otras transacciones en la red, manteniendo una fuerte resistencia al seguimiento de pagos y limitando la cantidad de datos de blockchain disponibles para análisis.
-
-En la práctica, esto permite construir una amplia variedad de nuevas aplicaciones en la red, desde proveedores de depósito en garantía hasta otros servicios sin custodia.
-
-FROST también se convertirá en un componente esencial para la emisión y gestión seguras de Zcash Shielded Assets (ZSA), permitiendo una gestión más segura de la autoridad de gasto dentro de las organizaciones de desarrollo y los custodios ZEC, como los exchanges, al tiempo que proporciona esta capacidad a los usuarios de Zcash.
+Para saber cuándo usarlo, cuáles son las ventajas y desventajas, y qué herramientas lo admiten, lee [FROST y custodia de umbral](/zcash-tech/frost-threshold-custody). Para guías prácticas paso a paso, consulta las guías [Multifirma de Zkool](/guides/zkool-multisig) y [Demostración de FROST de YWallet](/guides/ywallet-frost-demo).
 
 ## Errores comunes
 
-**Confundir FROST con multifirma on-chain tradicional**. La multifirma tradicional puede revelar múltiples firmantes o múltiples firmas on-chain. FROST produce una única firma Schnorr agregada, por lo que una transacción es indistinguible de una transacción con una sola firma.
-
-**Suponer que pueden firmar menos participantes que el umbral**. Solo un número umbral (t de n) de participantes que actúan conjuntamente puede producir una firma válida; cualquier grupo menor no puede hacerlo.
-
-**Suponer que FROST oculta todo off-chain**. FROST protege la firma on-chain, pero la coordinación entre firmantes sigue ocurriendo off-chain y requiere sus propios controles de privacidad y seguridad.
-
-
+- **Confundir FROST con la multifirma tradicional en cadena**. La multifirma tradicional puede revelar en la cadena varios firmantes o varias firmas. FROST produce una única firma Schnorr agregada, por lo que una transacción es indistinguible de una transacción con una sola firma.
+- **Suponer que pueden firmar menos participantes que el umbral**. Solo un número umbral (t-de-n) de participantes que actúen conjuntamente puede producir una firma válida; ningún grupo más pequeño puede hacerlo.
+- **Suponer que FROST lo oculta todo fuera de la cadena**. FROST protege la firma en cadena, pero la coordinación entre firmantes sigue teniendo lugar fuera de la cadena y requiere sus propios controles de privacidad y seguridad.
 ## Páginas relacionadas
 
-- [Halo](/zcash-tech/halo) — el sistema de pruebas recursivo y sin confianza utilizado en el pool Orchard de Zcash.
-- [Claves de visualización](/zcash-tech/viewing-keys) — divulgación selectiva para transacciones blindadas.
-- [Zcash Shielded Assets](/zcash-tech/zcash-shielded-assets) — donde FROST ayuda a gestionar la autoridad de gasto/emisión.
-- [Zcash Sincronización de billeteras](/zcash-tech/zcash-wallet-syncing) — otra pieza fundamental de la infraestructura de privacidad de Zcash.
+- [FROST y custodia de umbral](/zcash-tech/frost-threshold-custody): cuándo usarlo y qué herramientas lo admiten.
+- [Halo](/zcash-tech/halo): el sistema de pruebas recursivas sin confianza utilizado en el pool Orchard de Zcash.
+- [Claves de visualización](/zcash-tech/viewing-keys): divulgación selectiva para transacciones protegidas.
+- [Activos blindados de Zcash](/zcash-tech/zcash-shielded-assets): dónde FROST ayuda a gestionar la autoridad de gasto y emisión.
+- [Sincronización de la billetera de Zcash](/zcash-tech/zcash-wallet-syncing): otro componente fundamental de la infraestructura de privacidad de Zcash.
 
+## Para seguir aprendiendo
 
-## Más información
-
-[Coinbase Artículo - Firmas de umbral](https://www.coinbase.com/blog/threshold-digital-signatures)
-
-[Intercambio de secretos de Shamir - Explicación y ejemplo](https://www.geeksforgeeks.org/shamirs-secret-sharing-algorithm-cryptography/)
-
-[Vídeo corto sobre firmas digitales Schnorr](https://youtu.be/r9hJiDrtukI?t=19)
-
-___
-___
+- [Coinbase: Firmas de umbral](https://www.coinbase.com/blog/threshold-digital-signatures)
+- [Compartición de secretos de Shamir: explicación y ejemplo](https://www.geeksforgeeks.org/shamirs-secret-sharing-algorithm-cryptography/)
+- [Vídeo corto sobre firmas digitales de Schnorr](https://youtu.be/r9hJiDrtukI?t=19)

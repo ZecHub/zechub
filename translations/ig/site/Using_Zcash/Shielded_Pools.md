@@ -1,188 +1,138 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Shielded_Pools.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Ibe"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Peeji"/>
 </a>
 
-# Zcash Pool Uru [Value Pools] 
+# Zcash Ọdọ mmiri uru 
 
-## Na Nkenke
+## Nchịkọta dị nkenke
 
-- Zcash nwere ugbu a **pool uru 5**: Sprout (ochie), Sapling, Orchard (naanị maka imefu), Ironwood, na Oha.
-- **Ironwood** bụ pool nke e chebere echebe bụ isi ugbu a, nke dị ndụ kemgbe network upgrade NU6.3 na 28 Julaị 2026.
-- **Orchard** bụ ugbu a **naanị maka imefu**: uru ọhụrụ enweghị ike ịbanye na ya, ego dị adị na-akwaga na Ironwood.
-- **Sapling** (z-adreesị ndị ji `zs` amalite) ka ọtụtụ ndị na-akwado, ma na-aga n'ihu ichebe nnukwu ọnụọgụ ZEC nke e chebere echebe.
-- Adreesị Oha (t...) anaghị enye Nzuzo Azụmahia ọ bụla, ha na-arụkwa ọrụ dịka Bitcoin.
-- **Sprout** bụ pool nke e chebere echebe ochie, ewepụlarị ya n'ọrụ na-arụsi ọrụ ike.
-- Nkwaga sitere na Orchard ruo Ironwood **na-aga n'ihu**, a na-enyochakwa ya n'ihu ọha site na turnstile.
-- Maka nkwa Nzuzo kacha sie ike, ndị ọrụ kwesịrị ịnọgide na-ahọrọ Azụmahia **nke e chebere echebe gaa na nke e chebere echebe (z → z)** mgbe ọ bụla o kwere omume.
+- Zcash nwere **ọdọ mmiri uru ise**: Oha, Sprout, Sapling, Orchard na Ironwood.
+- **Ironwood** bụ ọdọ mmiri nke e chebere echebe kacha ọhụrụ. Ọ malitere ọrụ na NU6.3 na 28 Julaị 2026 na block 3,428,143, ma uru ọhụrụ nke e chebere echebe na-abanye na ya.
+- **Orchard** bụ nke **imefu naanị**: uru ọhụrụ enweghị ike ịbanye na ya, a pụkwara imefu ego dị na ya ma kwaga ya na Ironwood.
+- **Sapling** (Adreesị akpa ego ndị na-amalite na `zs`) ka a na-anabata ma ọtụtụ ihe na-akwado ya.
+- **Sprout** bụ ọdọ mmiri mbụ nke e chebere echebe malitere na 2016. E-akpa ego ndị ọhụrụ na-elekwasị anya na Sapling na Ironwood.
+- Adreesị Oha (`t...`) na-arụ ọrụ ka nke Bitcoin: ihe niile bụ nke ọha.
+- Ịkwaga uru n'etiti ọdọ mmiri bụ nke ọha, turnstile na-agụkwa ya. Ịkwụ Ụgwọ ndị nwere Nzuzo kachasị na-anọ n'ime ọdọ mmiri e chebere echebe.
 
+## Gịnị bụ ọdọ mmiri uru?
 
-<br/>
+Zcash na-edobe ego n'ime usoro ndekọ dị iche iche a na-akpọ **ọdọ mmiri uru**. Ọdọ mmiri nke ọ bụla nwere iwu cryptographic nke ya na njirimara Nzuzo nke ya. Usoro iwu na-enyocha uru ole dị n'ọdọ mmiri nke ọ bụla ma nyochaa mmegharị ọ bụla n'etiti ha, ka njehie dị n'otu ọdọ mmiri ghara imepụta mkpụrụ ego n'ọzọ.
 
-## Ịghọta Pool Uru Zcash
+| Ọdọ mmiri | Nzuzo | Ihe ndị ọzọ |
+| --- | --- | --- |
+| Oha | Ọ dịghị | Ọ bụ nke ọha, ka nke Bitcoin. Adreesị akpa ego na-amalite na `t`. |
+| Sprout | Nke e chebere echebe | Ọdọ mmiri mbụ, malitere 28 Ọktoba 2016. |
+| Sapling | Nke e chebere echebe | E webatara ya na 28 Ọktoba 2018. Adreesị akpa ego na-amalite na `zs`. |
+| Orchard | Nke e chebere echebe | Malitere ọrụ na 31 Mee 2022 na NU5. Ọ bụ nke imefu naanị kemgbe Ironwood. |
+| Ironwood | Nke e chebere echebe | Malitere ọrụ na 28 Julaị 2026 na NU6.3. Ọ bụ ebe uru ọhụrụ nke e chebere echebe na-abanye. |
 
-Zcash na-ekewa ego n'ime usoro ndekọ ego dị iche iche a maara dị ka pool uru. Pool nke ọ bụla nwere iwu cryptographic na àgwà Nzuzo nke ya, ebe protocol na-enyocha uru ngụkọta na-agafe n'etiti ha.
-
-Taa, network ahụ nwere pool uru isi ise:
-
-- Oha — Nke ọha na eze ma na-ahụ ya kpamkpam on-chain.
-- Sapling — Pool nke e chebere echebe nke oge a mbụ ọtụtụ ndị nakweere, nke ka na-arụ ọrụ.
-- Orchard — Pool nke e chebere echebe bụ isi gara aga, nke bụ ugbu a naanị maka imefu.
-- Ironwood — Pool nke e chebere echebe bụ isi ugbu a, nke NU6.3 webatara.
-- Sprout — Pool nke e chebere echebe mbụ e malitere na Zcash n'afọ 2016.
-  
-
-
-Ka Zcash na-etolite, a pụrụ iwebata pool ọhụrụ nke e chebere echebe iji meziwanye nchekwa, Nzuzo, ịdị mfe iji, na ikike nyocha, ma na-edobe ndakọrịta na ego dị adị.
-
-<br/>
+Ọ naghị abụkarị gị onwe gị na-ahọrọ ọdọ mmiri. **Adreesị jikọtara ọnụ** (`u1...`) na-ejikọta ọtụtụ ndị nnata, e-akpa ego gị ahọrọkwa ọdọ mmiri kwesịrị ekwesị maka ịkwụ ụgwọ nke ọ bụla.
 
 ![img1](/content-images/4ba8cca2-cea5-42d2-8ec2-2122b26f5144-9db37e245e.webp)
-Ọnụ ọgụgụ 1: Chaatị na-egosi pool atọ nke e chebere echebe (Sprout, Sapling na Orchard) ruo 29 Ọktoba 2025, tupu Ironwood arụ ọrụ
+Fig 1: Ọdọ mmiri atọ e chebere echebe (Sprout, Sapling na Orchard) ruo 29 Ọktoba 2025, tupu Ironwood amalite ọrụ
 
-<br/>
+## Ọdọ mmiri ndị ahụ
 
-## Pool Ndị E Chebere Echebe 
+<h3 id="ironwood" class="text-3xl font-bold my-4">Ironwood</h3>
 
+Ironwood malitere ọrụ na 28 Julaị 2026 na block 3,428,143 dịka akụkụ nke network upgrade NU6.3.
 
-1. <h3 id="ironwood" class="text-3xl font-bold my-4">Pool Ironwood</h3>
+Ọ dị n'ihi na a chọpụtara adịghị ike n'ime usoro imepụta proof nke Orchard na Mee 2026. Enweghị ihe akaebe na e jiri ya mee ihe n'ụzọ ọjọọ, mana ntụpọ ahụ pụtara na proof ndị ahụ naanị ha enweghị ike igosi na mkpokọta ego e chebere echebe ziri ezi. Kama idozi ya n'otu ebe, network ahụ mepụtara ọdọ mmiri ọhụrụ nwere circuit edoziri ma bufee uru gafee turnstile nke na-agụ mkpụrụ ego niile n'ihu ọha. Ndekọ ego ahụ na-eweghachite nkwa na ego niile e chebere echebe nwere nkwado zuru ezu.
 
-Ironwood bụ pool nke e chebere echebe bụ isi ugbu a. Ọ malitere ịrụ ọrụ na 28 Julaị 2026 na block 3,428,143 dị ka akụkụ nke network upgrade NU6.3, ọ bụkwa ebe uru ọhụrụ e chebere echebe bi ugbu a.
+Ironwood na-eji ụdị Action nke Orchard na proof Halo 2 ọzọ, ya mere ọ na-arụkwa otu aka ahụ n'iji ya eme kwa ụbọchị. Ihe abụọ dị ọhụrụ:
 
-Ọ dị n'ihi na achọpụtara adịghị ike n'usoro proving nke Orchard na Mee 2026. Enweghị akaebe na e jirila ya mee ihe, mana ntụpọ ahụ pụtara na enweghị ike igosi na ọkọnọ nke e chebere echebe ziri ezi site na proofs naanị. Kama idozi ya n'ebe ọ dị, network ahụ kere pool ọhụrụ nwere circuit edoziri wee bugharịa uru gafee turnstile nke na-agụta mkpụrụ ego ọ bụla n'ihu ọha. Ndekọ ego ahụ bụ ihe na-eweghachi nkwa na ọkọnọ nke e chebere echebe nwere nkwado zuru ezu.
+- Azụmahịa na-eji usoro v6.
+- Note Ironwood bụ **nke a ga-enwe ike iweghachite site na quantum** n'okpuru [ZIP 2005](https://zips.z.cash/zip-2005): ndekọ mkpụrụ ego dị na on-chain ka ga-enwe ike iweghachite ma ọ bụrụ na kọmputa quantum n'ọdịnihu agbajie cryptography nke taa. Nke a bụ ụzọ mgbake, ọ bụghị iguzogide quantum, ọ naghịkwa emetụta ọdọ mmiri ndị ochie.
 
-Ironwood na-ejikwa ọzọ ụdị Action nke Orchard na proofs Halo 2, ya mere ọ na-arụ ọrụ n'otu ụzọ ahụ kwa ụbọchị. Ihe abụọ dị ọhụrụ: Azụmahia na-eji usoro v6, na note Ironwood bụ **nke enwere ike iweghachite n'oge quantum** n'okpuru [ZIP 2005](https://zips.z.cash/zip-2005), nke pụtara na ndekọ on-chain nke mkpụrụ ego ka ga-enwe ike iweghachite ma ọ bụrụ na kọmputa quantum n'ọdịnihu agbaji cryptography nke taa. Nke a bụ ụzọ mgbake, ọ bụghị mgbochi quantum, ọ naghịkwa emetụta pool ndị ochie.
+Ọ dịghị mkpa ka ị nweta Adreesị akpa ego ọhụrụ. Lee [Ironwood](/zcash-tech/ironwood) maka nkọwa gbasara upgrade ahụ.
 
-Ị chọghị Adreesị akpa ego ọhụrụ. Adreesị jikọtara ọnụ na-achịkọta ọtụtụ receivers, e-akpa ego na-ahọpụtara gị pool ziri ezi.
-
-____
-
-2. <h3 id="orchard" class="text-3xl font-bold my-4">Pool Orchard</h3>
-
+<h3 id="orchard" class="text-3xl font-bold my-4">Orchard</h3>
 
 ![img2](/content-images/a672e001-6dbc-4e76-ab31-0ed7d7d2ff72-93b5a23e5d.webp)
-Ọnụ ọgụgụ 2: Chaatị na-egosi pool Orchard ruo 29 Ọktoba 2025, tupu Ironwood arụ ọrụ
+Fig 2: Ọdọ mmiri Orchard ruo 29 Ọktoba 2025, tupu Ironwood amalite ọrụ
 
-<br/>
+Orchard malitere ọrụ na 31 Mee 2022 na network upgrade NU5. O webatara protocol nke e chebere echebe[](/zcash-tech/orchard) nke na-enweghị trusted setup, dabere na **Actions** kama iji ntinye na mpụta dị iche iche nke e chebere echebe, ọ ghọkwara ọdọ mmiri bụ isi nke adreesị jikọtara ọnụ na-eji.
 
-E mere ka pool nke e chebere echebe Orchard rụọ ọrụ na Mee 31, 2022 dị ka akụkụ nke network upgrade NU5. Orchard webatara [protocol nke e chebere echebe](/zcash-tech/orchard) ọhụrụ nke wepụrụ mkpa trusted setup ma ghọọ pool nke e chebere echebe bụ isi Adreesị Jikọtara Ọnụ (UA) na-eji.
+Kemgbe Ironwood malitere ọrụ, **Orchard bụ nke imefu naanị**. Uru ọhụrụ enweghị ike ịbanye na ya. A ka nwere ike imefu ego dị na ya, ọ na-abanyekwa na Ironwood site na turnstile. E-akpa ego na-elekọta njem ahụ, ọtụtụ n'ime ha na-ahapụkwa gị ka ị chịkwaa ọsọ ya. Ọnụ ego ọ bụla si na Orchard pụta na-apụta na blockchain, ya mere ụzọ e-akpa ego si kewaa ma hazie oge mmegharị ahụ dị mkpa maka Nzuzo.
 
-Orchard mere ka ịdị mfe iji, arụmọrụ, na Nzuzo ka mma nke ukwuu site n'ibelata mwepụta metadata Azụmahia na iwebata ụdị Azụmahia na-agbanwe agbanwe karị nke dabere na Actions kama ntinye na mmepụta e chebere echebe ọdịnala.
+Ọ bụrụ na ị nwere ego Orchard, lee [Ironwood](/zcash-tech/ironwood) ka ị mata ihe ịkwaga ego pụtara n'omume.
 
-Kemgbe mmelite Ironwood rụrụ ọrụ na 28 Julaị 2026, **Orchard bụ naanị maka imefu**. Uru ọhụrụ enweghị ike ịbanye na pool ahụ. Ego edeburu n'ebe ahụ ka nwere ike imefu, ma na-esi na turnstile akwaga na Ironwood. E-akpa ego na-ahụ maka nke a maka gị, n'agbanyeghị na ọtụtụ na-enye gị ikike ịchịkwa ọsọ ya. Mbugharị ọ bụla site na Orchard na-egosi ọnụọgụ ya na blockchain, ya mere otu e-akpa ego si ekewa ma hazie oge nkwaga ahụ dị mkpa maka Nzuzo.
-
-Ọ bụrụ na ị jidere ego Orchard, lee [Ironwood](/zcash-tech/ironwood) maka ihe nkwaga ahụ pụtara n'omume.
-
-____
-
-3. <h3 id="sapling" class="text-3xl font-bold my-4">Pool Sapling</h3>
-
+<h3 id="sapling" class="text-3xl font-bold my-4">Sapling</h3>
 
 ![img3](/content-images/b1c6bb71-9356-45eb-8e4a-19d7cf1790ae-5e3051b082.webp)
-Ọnụ ọgụgụ 3: Chaatị na-egosi pool Sapling ruo 29 Ọktoba 2025, tupu Ironwood arụ ọrụ
+Fig 3: Ọdọ mmiri Sapling ruo 29 Ọktoba 2025, tupu Ironwood amalite ọrụ
 
-<br/>
+E webatara [Sapling](https://z.cash/upgrade/sapling) na 28 Ọktoba 2018. O mere ka Azụmahia ndị e chebere echebe dị ngwa nke ga-ezuru iji ha eme ihe kwa ụbọchị, ebe Azụmahia Sprout na-ewe ogologo oge ma sie ike imepụta.
 
-[Zcash Sapling](https://z.cash/upgrade/sapling) bụ mmelite na protocol Zcash e webatara na 28 Ọktoba 2018. Ọ bụ nnukwu mmezi karịa ụdị mbụ a maara dị ka Sprout, nke nwere ụfọdụ mmachi gbasara Nzuzo, arụmọrụ na ịdị mfe iji. 
+Ihe Sapling gbakwunyere:
 
-Ụfọdụ n'ime mmelite ahụ gụnyere arụmọrụ ka mma maka Adreesị akpa ego e chebere echebe, viewing key ka mma iji mee ka ndị ọrụ hụ Azụmahia na-abata na nke na-apụ apụ n'ekpugheghị private key nke onye ọrụ, na zero-knowledge key nọọrọ onwe ya maka hardware wallet n'oge signature Azụmahia. 
+- Imepụta Azụmahia ndị e chebere echebe ngwa ngwa karịa nke ukwuu.
+- Igodo nlele (Viewing Key), ka i wee gosi ọrụ ego na-abata na nke na-apụ n'emeghị ka Igodo ego gị pụta ìhè.
+- Igodo dị iche iche na-eme ka hardware wallet nwee ike ịbanye aka na Azụmahia ndị e chebere echebe.
 
-Zcash Sapling na-eme ka ndị ọrụ nwee ike ime Azụmahia nzuzo n'ime sekọnd ole na ole, ma e jiri ya tụnyere ogologo oge ọ na-ewe na usoro Sprout. 
+Adreesị Sapling na-amalite na `zs`. Sapling adịghị emetụta ya na Orchard bụzi nke imefu naanị: ọ ka na-anabata ego, e-akpa ego ndị e chebere echebe na-akwado ya.
 
-Ichebe Azụmahia na-eme ka Nzuzo ka mma, na-eme ka ọ ghara ikwe omume ka ndị ọzọ jikọọ Azụmahia ma chọpụta ọnụọgụ ZEC a na-ebufe. Sapling na-emekwa ka ịdị mfe iji ka mma site n'ibelata ihe achọrọ n'akụkụ mgbakọ iji mepụta Azụmahia nzuzo, wee mee ka ọ dịrị ndị ọrụ mfe iru.
-
-Adreesị e-akpa ego Sapling na-amalite na "zs", a pụkwara ịhụ nke a na e-akpa ego nke e chebere echebe Zcash niile akwadoro (Zkool, Zingo Wallet wdg.) nke nwere Adreesị akpa ego Sapling arụnyere n'ime ya. Zcash Sapling na-anọchite anya nnukwu mmepe teknụzụ gbasara Nzuzo na arụmọrụ Azụmahia, nke na-eme Zcash ka ọ bụrụ cryptocurrency bara uru ma dị irè maka ndị ọrụ ji Nzuzo na nchekwa kpọrọ ihe.
-
-____
-
-4. <h3 id="sprout" class="text-3xl font-bold my-4">Pool Sprout</h3>
-
+<h3 id="sprout" class="text-3xl font-bold my-4">Sprout</h3>
 
 ![img4](/content-images/956eceed-f4d6-4087-99d0-32a770449dda-a3cc45305e.webp)
-Ọnụ ọgụgụ 4: Chaatị na-egosi pool Sprout ruo 29 Ọktoba 2025, tupu Ironwood arụ ọrụ
+Fig 4: Ọdọ mmiri Sprout ruo 29 Ọktoba 2025, tupu Ironwood amalite ọrụ
 
-Sprout bụ protocol mbụ nke Nzuzo zero-knowledge mepere emepe na-enweghị ikike a malitere. E malitere ya na 28 Ọktoba 2016.
+Sprout bụ protocol Nzuzo zero-knowledge mbụ mepere emepe nke permissionless. A malitere ya na 28 Ọktoba 2016, Adreesị akpa ego ya na-amalitekwa na `zc`. Aha ahụ gosiri na ngwa ngwanrọ ahụ ka dị ọhụrụ, na ọ ka na-etolite.
 
-A na-amata Adreesị akpa ego Sprout site n'akwụkwọ ozi abụọ mbụ ha, nke na-abụkarị "zc". A kpọrọ ya "Sprout" maka ebumnuche bụ isi nke imesi ike na software ahụ bụ blockchain ọhụrụ na-eto eto, nke nwere nnukwu ohere ito ma meghee maka mmepe. 
+Sprout bụkwa ọdọ mmiri e ji mee ihe n'oge [oge mmalite ịgwụputa](https://electriccoin.co/blog/slow-start-and-mining-ecosystem/), nke metụtara etu e si kesaa ZEC n'oge mbụ.
 
-Ejiri Sprout dị ka ngwá ọrụ mbụ maka [Zcash ịgwụputa mmalite nwayọ](https://electriccoin.co/blog/slow-start-and-mining-ecosystem/), nke wetara nkesa ZEC na ụgwọ ọrụ block maka ndị na-egwụputa. 
+Ka iji ego e chebere echebe na-abawanye, Sprout gosiri na ọ na-adị nwayọ, na o nwekwara oke n'ihe gbasara Nzuzo na ike ịba ụba, nke mere ka e nwee upgrade Sapling. Ọ bụrụ na ị ka nwere ego Sprout, jiri e-akpa ego na-akwado ya bufee ego ahụ n'ọdọ mmiri ọhụrụ.
 
-Ka ecosystem Zcash na-aga n'ihu na-agbasawanye, ọnụ ọgụgụ Azụmahia e chebere echebe na-abawanye, a hụrụ na usoro Zcash Sprout ghọrọ nke nwere mmachi ma ghara ịdị irè nke ọma gbasara Nzuzo onye ọrụ, scaling Azụmahia na nhazi. Nke a dugara na mgbanwe network na Mmelite Sapling. 
-
----
-5. <h3 id="transparent" class="text-3xl font-bold my-4">Pool Oha</h3>
-<br/>
+<h3 id="transparent" class="text-3xl font-bold my-4">Oha</h3>
 
 ![img5](/content-images/01de2907-b62d-4421-83d7-ea4908faa828-6f74b724ed.webp)
-Ọnụ ọgụgụ 5: Chaatị na-egosi pool Oha ruo 29 Ọktoba 2025, tupu Ironwood arụ ọrụ
+Fig 5: Ọdọ mmiri Oha ruo 29 Ọktoba 2025, tupu Ironwood amalite ọrụ
 
-<br/>
+Ọdọ mmiri Oha enweghị Nzuzo. Adreesị akpa ego ya na-amalite na `t`, Azụmahia ya na-arụkwa ọrụ ka nke Bitcoin: nkwado maka mbinye aka ọtụtụ, Adreesị akpa ego ọha, onye zitere, onye natara na ego niile na-apụtakwa ìhè na blockchain.
 
-Pool Oha Zcash echebeghị, ọ bụghịkwa nke nzuzo. Adreesị e-akpa ego Oha na Zcash na-amalite n'akwụkwọ ozi "t"; Nzuzo dị nnọọ ala mgbe a na-eji ụdị Adreesị akpa ego a eme Azụmahia.
+Ọtụtụ exchange etiti na-eji Adreesị akpa ego Oha maka itinye na iwepụ ZEC, ya mere ịkwụ ụgwọ metụtara otu n'ime Adreesị akpa ego ndị ahụ bụ nke ọha n'akụkụ ahụ. Ịmepụta Azụmahia ndị e chebere echebe na-ewe ọtụtụ mgbakọ karịa nke Oha, nke mere ụfọdụ ọrụ ji ahọrọ Adreesị akpa ego Oha.
 
-Azụmahia Oha na Zcash yiri Azụmahia Bitcoin, nke na-akwado Azụmahia multi-signature ma na-eji Adreesị akpa ego ọha ọkọlọtọ.
+## Ịkwaga uru n'etiti ọdọ mmiri
 
-Ndị exchange etiti na-ejikarị Oha Zcash iji hụ na e nwere nghọta dị elu na nkwenye network mgbe a na-eziga ma na-anata ZEC n'etiti ndị ọrụ.
+| Mmegharị | Aha | Nzuzo |
+| --- | --- | --- |
+| Site n'ọdọ mmiri e chebere echebe gaa n'ọdọ mmiri e chebere echebe | z to z | Nke nwere Nzuzo kachasị. Onye zitere, onye natara na ego anaghị apụta ìhè. |
+| Site n'ọdọ mmiri e chebere echebe gaa n'ọdọ mmiri Oha | Iwepụ ihe mkpuchi | Ego na onye natara Oha na-apụta ìhè na on-chain. |
+| Site n'ọdọ mmiri Oha gaa n'ọdọ mmiri e chebere echebe | Ichekwa n'okpuru mkpuchi | Akụkụ Oha na-apụta ìhè, ego a kwagara apụtakwa ìhè. |
+| Site n'ọdọ mmiri Oha gaa n'ọdọ mmiri Oha | t to t | Ihe niile pụtara ìhè. |
 
-Ọ dịkwa mkpa ịmara na ebe Adreesị e chebere echebe Zcash na-enye Nzuzo dị elu n'oge Azụmahia, ha na-achọkwa ihe mgbakọ karịa iji hazie Azụmahia. Ya mere, ụfọdụ ndị ọrụ nwere ike ịhọrọ Adreesị Oha maka Azụmahia na-achọghị otu ọkwa Nzuzo ahụ.
+Maka Nzuzo siri ike, debe ego n'ọdọ mmiri e chebere echebe ma zipụkwa ya site n'ọdọ mmiri e chebere echebe gaa n'ọzọ mgbe ọ bụla i nwere ike.
 
-<br/>
+## Orchard gaa na Ironwood
 
-## Omume Akwadoro Maka Mbufe Pool
+Orchard emechiela maka ego ọhụrụ a na-etinye, uru dị n'ime ya na-abanyekwa na Ironwood site na turnstile. Ị nwere ike iso mkpokọta ego ahụ na [ironwood.live](https://ironwood.live/).
 
-Mgbe a na-atụle ọkwa Nzuzo dị elu n'oge Azụmahia na Network Zcash, a na-atụ aro ka ị soro omume ndị a;
+Ihe nke a pụtara nye gị:
 
-Azụmahia na-eme n'etiti e-akpa ego "z ruo z" na blockchain Zcash na-adịkarị nke e chebere echebe, a na-akpọkwa ya mgbe ụfọdụ Azụmahia Nzuzo n'ihi ọkwa Nzuzo dị elu ọ na-emepụta. Nke a na-abụkarị ụzọ kacha mma na nke a kacha akwado iji zipu ma nata $ZEC mgbe a chọrọ Nzuzo. 
+1. **Ọrụ ọhụrụ nke e chebere echebe** na-abanye na Ironwood n'onwe ya. Ọ dịghị ihe ị ga-eme.
+2. **Ego Orchard dịbu adị** kwesịrị ịkwaga. E-akpa ego na-akwado Ironwood ga-emere gị nke a, na-emekarị ya n'ọtụtụ usoro.
+3. **Sapling emetụtaghị.** Naanị Orchard ka e mechiri.
+4. **Turnstile na-agụ ngafe ọ bụla**, nke a na-egosi na e chepụtaghị mkpụrụ ego n'ụzọ ahụ.
 
----
+> **Otu ihe gbasara Nzuzo ị ga-eburu n'uche.** Turnstile na-ebipụta *ego* gafere n'etiti ọdọ mmiri yana ịdị elu block. Onye zitere na onye natara ka zoro ezo, mana ego pụrụ iche nwere ike jikọta azụ na gị. Ọ bụ ya mere e-akpa ego ji eji ego a na-ejikarị eme ihe kwa ụbọchị kwaga ego n'ọtụtụ usoro kama ịkwaga ngụkọta ego n'otu nnukwu mmegharị a pụrụ ịmata. Hapụ e-akpa ego gị ka ọ hazie ọsọ ya, ma tụlee Tor ma ọ bụ VPN ka Adreesị IP gị ghara ijikọ na ego ị na-akwaga.
 
-Mgbe ị na-eziga ZEC site na "Z-address" gaa na "T-address", ọ pụtara naanị ụdị Azụmahia iwepụ nchebe. N'ụdị Azụmahia a, ọkwa Nzuzo anaghị adị elu mgbe niile, ebe ụfọdụ ozi ga-ahụ na blockchain n'ihi iziga ZEC na Adreesị Oha. A naghị akwado Azụmahia iwepụ nchebe mgbe a chọrọ Nzuzo dị elu. 
+Lee [The Turnstile](/zcash-tech/the-turnstile) ka ị mata etu ndekọ ego si arụ ọrụ.
 
----
+## Mmejọ ndị a na-emekarị
 
-Ibufe ZEC site na Adreesị Oha (T-address) gaa na Z-address ka a maara naanị dịka Ichebe. N'ụdị Azụmahia a, ọkwa Nzuzo anaghị adị elu mgbe niile ma e jiri ya tụnyere Azụmahia z-z, mana a na-akwadokwa ya mgbe a chọrọ Nzuzo. 
+- **Izipụ site na t-address gaa na t-address.** Ihe niile pụtara ìhè. Buru ụzọ chekwaa ego n'okpuru mkpuchi.
+- **Iche na Orchard ka na-anabata ego.** Ọ bụ nke imefu naanị kemgbe 28 Julaị 2026. Uru nwere ike ịpụ, ma ọ dịghị ihe ọhụrụ na-abanye.
+- **Ịgwakọta Sapling na adreesị jikọtara ọnụ.** Adreesị Sapling na-amalite na `zs`. Adreesị jikọtara ọnụ na-amalite na `u1` ma na-ejikọta ọtụtụ ndị nnata, ya mere ọdọ mmiri ịkwụ ụgwọ gị ga-adaba na-adabere n'ụdị ndị nnata Adreesị akpa ego ahụ nwere.
+- **Ịhapụ ego n'ime Sprout.** Bugharịa ya n'ọdọ mmiri ọhụrụ.
+- **Ịtụ anya na a gaghị ahụ ịkwaga ego.** Ego gafere turnstile bụ nke ọha, ọ bụ ezie na a naghị ahụ onye zitere na onye natara.
+- **Iche na ichekwa n'okpuru mkpuchi nwere Nzuzo zuru oke.** A na-ahụ ihe e mere iji chekwaa ego n'okpuru mkpuchi na on-chain. Ihe na-eme n'ime ọdọ mmiri e chebere echebe emechaa anaghị apụta ìhè.
 
----
+## Peeji ndị metụtara ya
 
-Izipu ZEC site na Adreesị Oha (T-address) gaa na Adreesị Oha ọzọ (T-address) na Network Zcash (Azụmahia T-T) yiri Azụmahia Bitcoin nke ukwuu; nke a mere Azụmahia T-T na Zcash ji bụrụ Azụmahia Ọha mgbe niile, n'ihi na nkọwa Azụmahia nke onye zitere na onye natara na-ahụ ọha, nke na-eme ọkwa Nzuzo dị nnọọ ala n'Azụmahia dị otu a. 
-
-Ọtụtụ exchange cryptocurrency etiti na-eji Adreesị Oha ("T-address) eme Azụmahia na blockchain Zcash, mana ụdị Azụmahia a (T-T) agaghị enwe àgwà nzuzo ọ bụla.
-
-<br/>
-
-## Nkwaga Sị Orchard Gaa Ironwood
-
-Nkwaga ahụ na-eme ugbu a. Emechiela Orchard maka nkwụnye ego ọhụrụ, uru ka dị n'ebe ahụ na-akwaga na Ironwood otu Azụmahia n'otu oge. Ị nwere ike ilele mkpokọta na [ironwood.live](https://ironwood.live/).
-
-Ihe nke a pụtara dabere n'ebe ego gị dị:
-
-1. **Ọrụ ọhụrụ e chebere echebe** na-abanye na Ironwood ozugbo. Ọ nweghị ihe ị ga-eme.
-2. **Ego Orchard dị adị** kwesịrị ịkwaga. E-akpa ego a na-elekọta na-eme nke a maka gị, na-adịkarị n'ọkwa kama ime ya niile n'otu oge.
-3. **Sapling anaghị emetụta** ma ka na-anabata ego. Ọ bụ naanị Orchard ka emechiri.
-4. **Turnstile na-agụta ihe niile** na-agafe n'etiti pool, nke na-egosi na ọ nweghị mkpụrụ ego e kere n'ụzọ ahụ.
-
-> **Otu ịdọ aka ná ntị Nzuzo kwesịrị ịma.** Turnstile na-ebipụta *ọnụọgụ* na-agafe n'etiti pool, yana ogo block. Onye zitere na onye natara na-anọgide zoro ezo dị ka mgbe niile, mana ọnụọgụ pụrụ iche nwere ike ijikọta gị azụ. Nke a bụ ihe kpatara e-akpa ego ji akwaga ego n'ọkwa site n'iji denominations ọkọlọtọ kama ibugharị ngụkọta ego gị n'otu nnukwu mkpokọta a ga-amata. Kwe ka e-akpa ego gị hazie ọsọ nke ya, ma tụlee iji Tor ma ọ bụ VPN ka IP gị ghara ijikọta na ọnụọgụ ị na-ebufe.
-
-Lee [Ironwood](/zcash-tech/ironwood) maka mmelite ahụ n'onwe ya, na [The Turnstile](/zcash-tech/the-turnstile) maka otu ndekọ ego si arụ ọrụ.
-
-<br/>
-
-## Njehie Ndị A Na-ahụkarị Ka A Zere
-
-- **Izipu site na t-address gaa na t-address** — ọha kpamkpam, enweghị Nzuzo. Chebe ego mgbe niile tupu ị zipu ya.
-- **Iche na Orchard ka na-anabata ego** — ọ bụ naanị maka imefu kemgbe 28 Julaị 2026. Uru nwere ike ịpụ, mana ọ nweghị uru ọhụrụ na-abanye
-- **Ịgwakọta Sapling na Adreesị Jikọtara Ọnụ** — Adreesị Sapling na-amalite na `zs`. Adreesị Jikọtara Ọnụ na-amalite na `u1` ma na-achịkọta ọtụtụ receivers, ya mere pool Kwụọ ụhwọ gị ga-adaba na-adabere na receivers Adreesị ahụ nwere
-- **Ịhapụ ego na pool Sprout** — ewepụla Sprout n'ọrụ kemgbe ọtụtụ afọ; wepụ ego ahụ
-- **Ịtụ anya na nkwaga agaghị ahụ kpamkpam** — ọnụọgụ na-agafe turnstile bụ nke ọha, n'agbanyeghị na onye zitere na onye natara abụghị
-- **Iche na t → z (ichebe) bụ nke nzuzo kpamkpam** — omume ichebe n'onwe ya na-ahụ on-chain; ọdịnaya ahụ anaghị ahụ
-
----
-
-## Peeji Ndị Metụtara
-
-- [Ironwood](/zcash-tech/ironwood) — Mmelite nke kere pool ugbu a
-- [The Turnstile](/zcash-tech/the-turnstile) — Otu esi enyocha uru na-agafe n'etiti pool
-- [E-akpa ego](/using-zcash/wallets) — E-akpa ego ndị a na-elekọta na ndị dị njikere Ironwood
-- [Azụmahia](/using-zcash/transactions) — Otu esi eziga Azụmahia e chebere echebe
-- [Ịzụ ZEC](/using-zcash/buying-zec) — Inweta ZEC tupu iji ya na pool
-- [zk-SNARKs](/zcash-tech/zk-snarks) — Ntọala cryptographic nke pool e chebere echebe
-- [Gịnị bụ ZEC na Zcash](/start-here/what-is-zec-and-zcash) — Ndabere gbasara Nzuzo Zcash
+- [Ironwood](/zcash-tech/ironwood): upgrade nke mepụtara ọdọ mmiri kachasị ọhụrụ
+- [The Turnstile](/zcash-tech/the-turnstile): etu e si enyocha uru na-esi n'otu ọdọ mmiri gaa n'ọzọ
+- [Wallets](/using-zcash/wallets): e-akpa ego ndị na-akwado ọdọ mmiri dị iche iche
+- [Transactions](/using-zcash/transactions): etu e si ezipu Azụmahia ndị e chebere echebe
+- [Ịzụta ZEC](/using-zcash/buying-zec): inweta ZEC tupu iji ya n'ọdọ mmiri
+- [zk-SNARKs](/zcash-tech/zk-snarks): cryptography dị n'azụ ọdọ mmiri ndị e chebere echebe
+- [Zcash Ntụnye](/start-here/what-is-zec-and-zcash): nkọwa ndabere banyere Nzuzo nke Zcash

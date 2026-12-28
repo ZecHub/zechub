@@ -1,139 +1,79 @@
-# <img src="/content-images/shopping-cart-free-15-svgrepo-com-991c5b52e9.svg" width="24" height="24" alt="Finanzsymbol"/> Zahlungen als Händler mit Zcash akzeptieren
+# Zahlungen als Händler mit Zcash annehmen
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Anfänger - 5 Min.
-</span>
+<span>Anfänger – 5 Min.</span>
 
-## TL;DR
+Nimm ZEC in deinem Geschäft an, ohne deine Einnahmen, die Käufe deiner Kunden oder deinen Bestellverlauf offenzulegen. Auf einer transparenten Blockchain kann jeder diese drei Dinge einsehen. Eine shielded Zcash payment verrät nicht, wer gezahlt oder empfangen hat und wie viel gezahlt wurde. So bleiben deine Geschäftsbücher privat.
 
-- Zahlungen mit einer Shielded-Adresse akzeptieren
-- Vermeiden, Transaktionsdaten von Kunden offenzulegen
-- Memos oder Off-Chain-Systeme zur Bestellverfolgung verwenden
-- Geschäftseinnahmen privat halten
+Dieser Leitfaden richtet sich an Onlineshops, Dienstleister und kleine Unternehmen, die Kryptowährungen annehmen möchten, ohne ihre Geschäftsdaten öffentlich zu machen.
 
-<br/>
+## Warum shielded Zahlungen für Händler geeignet sind
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Benutzersymbol"/> Für wen ist das?
+Öffentliche Blockchains machen jeden Verkauf zu einer öffentlichen Information. Jeder, der deine Zahlungsadresse kennt, kann deine Einnahmen, deine geschäftigsten Tage und deine Stammkunden nachverfolgen und den Kauf eines Kunden mit dem restlichen Verlauf seiner Wallet verknüpfen.
 
-- Online-Händler
-- Dienstleister
-- Kleine Unternehmen
-- Krypto-freundliche Geschäfte
+Shielded Zcash payments verschlüsseln Sender, Empfänger und Betrag. Kunden halten ihre Käufe privat, und Wettbewerber können deine Einnahmen nicht aus der Chain ablesen.
 
-<br/>
+## Was du brauchst
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Warnsymbol"/> Das Problem
+- Eine Wallet, die shielded Zcash und Unified Addresses unterstützt. Siehe das [Wallet-Verzeichnis](/wallets).
+- Eine Möglichkeit, Zahlungsdetails anzuzeigen: ein manueller Ablauf für wenige Bestellungen oder ein Zahlungsdienstleister für einen gut ausgelasteten Shop.
+- Eine einfache Möglichkeit, jede Zahlung einer Bestellung zuzuordnen.
 
-Traditionelle Krypto-Zahlungen legen Folgendes offen:
-- Kaufverhalten von Kunden
-- Umsätze von Händlern
-- Transaktionsverlauf
+## Zahlungen annehmen
 
-Das führt zu:
-- Verlust der Privatsphäre von Kunden
-- Abfluss wettbewerbsrelevanter Informationen
-- Finanzieller Transparenz, die Sie möglicherweise nicht möchten
+### Schritt 1: Wähle deinen Zahlungsablauf
 
-<br/>
+Bei wenigen Bestellungen pro Woche reicht eine Wallet. Für einen Onlineshop solltest du einen Zahlungsdienstleister verwenden, der die Rechnung erstellt und die Zahlung für dich prüft. Das [BTCPay Server Zcash-Plugin](/guides/btcpayserver-zcash-plugin) und die im Wiki aufgeführten [Zahlungsdienstleister](/payment-processors) unterstützen shielded Zahlungen.
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Werkzeugsymbol"/> Warum Zcash?
+### Schritt 2: Erstelle eine shielded Empfangsadresse
 
-Zcash ermöglicht:
-- Private Kundenzahlungen
-- Vertrauliche Umsatzverfolgung
-- Schutz geschäftlicher Aktivitäten
+Erstelle eine Unified Address mit einem shielded Receiver und halte sie von transparenten Adressen getrennt. Wenn deine Wallet für jede Bestellung eine neue Adresse erstellen kann, nutze diese Funktion. Dann hat jede Bestellung eine eigene Adresse, und du kannst Zahlungen ohne zusätzliche Tools unterscheiden.
 
+### Schritt 3: Gib klare Zahlungsanweisungen
 
-<br/>
+Gib dem Kunden für jede Bestellung Folgendes an:
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Werkzeugsymbol"/> Was Sie benötigen
+- Die Adresse als Text und als QR-Code
+- Den genauen Betrag in ZEC sowie einen Hinweis zur Gültigkeitsdauer des angegebenen Preises
+- Eine Bestellreferenz, falls der Kunde eine Memo hinzufügen soll
 
-- Eine Zcash-Wallet, die Shielded-Transaktionen unterstützt
-- Einen einfachen Zahlungsablauf (manuell oder integriert)
-- Optional: ein System zur Bestellverfolgung
+### Schritt 4: Ordne Zahlungen den Bestellungen zu
 
+Verwende eine dieser Methoden, geordnet nach Zuverlässigkeit:
 
-<br/>
+- Eine separate Adresse für jede Bestellung
+- Einen eindeutigen Betrag für jede Bestellung
+- Eine Memo mit der Bestellnummer, zum Beispiel Bestellung Nr. 4821
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Schrittsymbol"/> Schritt-für-Schritt-Anleitung
+Sender müssen keine Memo hinzufügen. Verlasse dich daher nicht allein auf Memos.
 
-### Schritt 1: Eine Zahlungsadresse einrichten
+### Schritt 5: Bestätige die Zahlung
 
-- Eine Shielded- (z-)Adresse generieren
-- Diese zum Empfangen von Zahlungen verwenden
+Behalte deine Wallet oder deinen Zahlungsdienstleister im Blick, um eingehende shielded Zahlungen zu erkennen und der Bestellung zuzuordnen. Zcash erzeugt etwa alle 25 Sekunden einen Block. Lege fest, wie viele Bestätigungen du vor dem Versand benötigst, und verlange bei Bestellungen mit höherem Wert mehr.
 
+### Schritt 6: Führe deine Geschäftsbücher
 
-### Schritt 2: Zahlungsanweisungen anzeigen
+Du musst dein Hauptbuch nicht offenlegen, um deine Konten zu führen. Ein Viewing Key gewährt einem Buchhalter Lesezugriff auf eingehende Zahlungen und ermöglicht nicht, deine Guthaben auszugeben. Im [Leitfaden zur Buchführung](/zcash-use-cases/keeping-records-with-shielded-zec) wird erklärt, wie du das einrichtest.
 
-Für jede Transaktion:
-- Ihre z-Adresse anzeigen
-- Zahlungsbetrag angeben
-- Optional eine Memo-Referenz hinzufügen
+## Häufige Fehler, die du vermeiden solltest
 
-### Schritt 3: Bestellungen nachverfolgen
+- **Zahlungen an einer transparenten Adresse annehmen.** Beträge und Verlauf werden öffentlich.
+- **Transaktions-IDs oder Zahlungsnachweise öffentlich teilen.** Ein geteilter Nachweis kann einen Kunden mit einer bestimmten Zahlung verknüpfen.
+- **Die Identität eines Kunden mit On-Chain-Daten verknüpfen.** Bewahre Bestelldetails in deinem eigenen System auf und veröffentliche sie nicht.
+- **Dich allein auf Memos verlassen.** Kunden können sie vergessen. Verwende daher zusätzlich Adressen oder Beträge pro Bestellung.
+- **Shielded Einnahmen an transparente Adressen senden.** Dadurch wird der Betrag sichtbar, wenn die Guthaben übertragen werden.
 
-Verwenden Sie:
-- Memos (z. B. Bestell-ID)
-- Oder Off-Chain-Tracking (Datenbank, Tabellenkalkulation)
-
-
-Beispiel:
-- Bestellung #4821
-
-
-### Schritt 4: Zahlung bestätigen
-
-- Eingehende Shielded-Transaktionen überwachen
-- Memo oder Betrag der Bestellung zuordnen
-
-
-### Schritt 5: Auf gute Datenschutzpraxis achten
-
-- Vermeiden Sie nach Möglichkeit die öffentliche Wiederverwendung von Adressen
-- Legen Sie den Transaktionsverlauf nicht offen
-- Bei Bedarf separate Wallets für verschiedene Geschäftseinheiten verwenden
-
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Abbrechen-Symbol"/> Häufige Fehler, die vermieden werden sollten
-
-- Transparente Adressen für Zahlungen verwenden  
-- Transaktionsnachweise öffentlich veröffentlichen  
-- Kundenidentität mit Blockchain-Daten verknüpfen  
-- Zahlungen nicht ordnungsgemäß nachverfolgen  
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="Erledigt-Symbol"/> Ergebnis
-
-Sie können:
-- Zahlungen privat akzeptieren
-- Ihre Kunden schützen
-- Ihre Geschäftsdaten vertraulich halten
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Kettenglieder-Symbol"/> Verwandt
-
+## Verwandte Themen
 
 - [Wallets](/wallets)
-- [Wer kann Ihre Zcash Zahlung](/start-here/who-can-see-your-zcash-payment) sehen
+- [Zahlungsdienstleister](/payment-processors)
+- [Wer kann deine Zcash payment](/start-here/who-can-see-your-zcash-payment) sehen?
 
-<br/>
+## Fortschritt
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Fortschrittssymbol"/> Fortschritt
+**Schritt 4 von 8**
 
-**Schritt 4 von 6**
-
-Sie können jetzt private Zahlungsabläufe für Ihr Geschäft umsetzen.
-
-<br/>
+Du kannst jetzt private Zahlungsabläufe für dein Unternehmen einrichten.
 
 ## Nächster Schritt
 
-- [Eine private Community-Treasury betreiben](/zcash-use-cases/private-community-treasury)
-<br/>
+- [Eine private Community-Kasse führen](/zcash-use-cases/private-community-treasury)

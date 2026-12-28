@@ -9,7 +9,7 @@
 > **Ndị e dere ya maka ha:** ndị ọhụrụ gụrụ Edemede 0 ruo 5. Nke a bụ ebe ihe niile jikọtara ọnụ.
 > **Ihe ị ga-enweta:** echiche zuru oke ma zie ezie banyere Azụmahia Zcash nke e chebere echebe, nke echiche ọ bụla n'ime usoro isiokwu a dị n'ebe ya kwesịrị ekwesị, na nke mechiri ajụjụ ọ bụla sitere na Edemede 0.
 
-Anyị malitere, n'ime [Edemede 0](article-0-shielded-transaction.md), site na ihe mgbagwoju anya na akụkọ gbasara envelopu e mechiri emechi n'elu bọọdụ ọha. Anyị wee jiri edemede ise wuo akụkụ ndị ahụ: finite fields, elliptic curves, commitments, Merkle trees, na zero-knowledge proofs. Ugbu a, anyị ga-achịkọta ha ma lelee otu Kwụọ ụhwọ nke onwe n'ezie si arụ ọrụ, site na mmalite ruo na njedebe.
+Anyị malitere, n'ime [Edemede 0](../article-0/article-0-shielded-transaction), site na ihe mgbagwoju anya na akụkọ gbasara envelopu e mechiri emechi n'elu bọọdụ ọha. Anyị wee jiri edemede ise wuo akụkụ ndị ahụ: finite fields, elliptic curves, commitments, Merkle trees, na zero-knowledge proofs. Ugbu a, anyị ga-achịkọta ha ma lelee otu Kwụọ ụhwọ nke onwe n'ezie si arụ ọrụ, site na mmalite ruo na njedebe.
 
 ---
 

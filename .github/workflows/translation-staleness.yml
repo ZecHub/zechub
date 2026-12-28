@@ -14,6 +14,7 @@ on:
       - "translation/curated-pages.txt"
       - "translation/detect-staleness.mjs"
       - "translation/lib/**"
+      - "translation/override-slug-map.json"
   schedule:
     - cron: "17 6 * * *" # daily safety-net sweep
   workflow_dispatch: {}
@@ -35,18 +36,35 @@ jobs:
           # Full history so the detector can read the prior source at each
           # entry's src_commit and judge safety-severity on the actual delta.
           fetch-depth: 0
+          path: zechub
+      - name: Checkout wiki frontend (served-EN snapshots)
+        uses: actions/checkout@v4
+        with:
+          # Public repo, no token needed. Shallow: only the snapshot directory
+          # is consumed. Override pages are judged against these snapshots, not
+          # raw EN — see translation/override-slug-map.json.
+          repository: ZecHub/zechub-wiki
+          ref: main
+          fetch-depth: 1
+          path: wiki-frontend
       - uses: actions/setup-node@v4
         with:
           node-version: 20
       - name: Detect staleness
-        run: node translation/detect-staleness.mjs --json staleness.json --markdown staleness.md
+        working-directory: zechub
+        env:
+          # Absolute workspace path — module-relative resolution from
+          # translation/detect-staleness.mjs would land INSIDE the zechub
+          # checkout, not at the sibling wiki-frontend checkout.
+          WIKI_FRONTEND_DIR: ${{ github.workspace }}/wiki-frontend/
+        run: node translation/detect-staleness.mjs --json translation/staleness.json --markdown translation/staleness.md
       - name: Publish dashboard issue
         uses: actions/github-script@v7
         with:
           script: |
             const fs = require('fs');
-            const body = fs.readFileSync('staleness.md', 'utf8');
-            const report = JSON.parse(fs.readFileSync('staleness.json', 'utf8'));
+            const body = fs.readFileSync('zechub/translation/staleness.md', 'utf8');
+            const report = JSON.parse(fs.readFileSync('zechub/translation/staleness.json', 'utf8'));
             const marker = '<!-- translation-staleness-dashboard -->';
             const title = '🌐 Translation staleness dashboard';
             const label = 'translation-staleness';
