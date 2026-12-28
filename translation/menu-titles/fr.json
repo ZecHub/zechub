@@ -159,7 +159,7 @@
   "Zcash_Tech/Shielded_Cold_Signing.md": "Signature hors ligne avec portefeuille protégé",
   "Zcash_Tech/Sprout.md": "Sprout",
   "Zcash_Tech/The_Turnstile.md": "Le sas comptable",
-  "Zcash_Tech/Unified_Addresses.md": "Adresses unifiées",
+  "Zcash_Tech/Unified_Addresses.md": "Validation des adresses unifiées (ZIP 316)",
   "Zcash_Tech/Viewing_Keys.md": "Clés pour lecture seule",
   "Zcash_Tech/What_a_Block_Explorer_Can_See.md": "Ce qu’un explorateur de blocs peut voir sur Zcash",
   "Zcash_Tech/Z3_Stack.md": "Z3 Stack",
