@@ -58,11 +58,7 @@ Sebagai contoh, pertimbangkan sebuah listing NFT di Solana; state publiknya (mis
 ***
 
 
-<<<<<<< Updated upstream
 **[Iron Fish Network](https://web.archive.org/web/20251205120607/https://ironfish.network/)**: Iron Fish mengenkripsi setiap transaksi, melindungi informasi aset sensitif Anda dari pandangan publik. Dengan viewing key yang hanya dapat digunakan untuk melihat, Anda tetap patuh dan memegang kendali. Iron Fish adalah proyek blockchain layer 1 terdesentralisasi, berbasis proof-of-work (PoW), tahan sensor, dan dapat diakses publik. Proyek ini dirancang untuk mendukung jaminan privasi yang kuat pada setiap transaksi - **Asset Swap**: Ya - [Whitepaper](https://web.archive.org/web/20251115204624/https://ironfish.network/learn/whitepaper/introduction) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
-=======
-**[Iron Fish Network](https://ironfish.network/)**: Iron Fish mengenkripsi setiap transaksi, melindungi informasi aset sensitif Anda dari pandangan publik. Dengan viewing key yang hanya dapat digunakan untuk melihat, Anda tetap patuh dan memegang kendali. Iron Fish adalah proyek blockchain layer 1 terdesentralisasi, berbasis proof-of-work (PoW), tahan sensor, dan dapat diakses publik. Proyek ini dirancang untuk mendukung jaminan privasi yang kuat pada setiap transaksi - **Asset Swap**: Ya - [Whitepaper](https://ironfish.network/learn/whitepaper) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
->>>>>>> Stashed changes
 ***
 
 

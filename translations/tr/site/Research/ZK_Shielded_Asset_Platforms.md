@@ -58,11 +58,7 @@ Gözetimsiz RAILGUN cüzdanınızı kurun, istediğiniz 0zk adresine herhangi bi
 ***
 
 
-<<<<<<< Updated upstream
 **[Iron Fish Network](https://web.archive.org/web/20251205120607/https://ironfish.network/)**: Iron Fish her işlemi Şifreleyerek hassas varlık bilgilerinizi herkese açık görünümden korur. Salt okunur görüntüleme anahtarlarıyla uyumluluğu korur ve kontrolü elinizde tutarsınız. Iron Fish, iş kanıtı (PoW) tabanlı, sansüre dayanıklı ve herkese açık, merkeziyetsiz bir Katman 1 blokzincir projesidir. Her işlemde güçlü gizlilik güvenceleri sağlamak üzere tasarlanmıştır - **Varlık Takası**: Evet - [Whitepaper](https://web.archive.org/web/20251115204624/https://ironfish.network/learn/whitepaper/introduction) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
-=======
-**[Iron Fish Network](https://ironfish.network/)**: Iron Fish her işlemi Şifreleyerek hassas varlık bilgilerinizi herkese açık görünümden korur. Salt okunur görüntüleme anahtarlarıyla uyumluluğu korur ve kontrolü elinizde tutarsınız. Iron Fish, iş kanıtı (PoW) tabanlı, sansüre dayanıklı ve herkese açık, merkeziyetsiz bir Katman 1 blokzincir projesidir. Her işlemde güçlü gizlilik güvenceleri sağlamak üzere tasarlanmıştır - **Varlık Takası**: Evet - [Whitepaper](https://ironfish.network/learn/whitepaper) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
->>>>>>> Stashed changes
 ***
 
 

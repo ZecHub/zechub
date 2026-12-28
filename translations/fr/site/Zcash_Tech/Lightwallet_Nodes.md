@@ -192,7 +192,6 @@ Serveurs répertoriés sur les tableaux de bord publics au moment de la rédacti
 |:--|:--|
 | zec.rocks:443 | Les points de terminaison régionaux sont indiqués à côté : na.zec.rocks, eu.zec.rocks, ap.zec.rocks et sa.zec.rocks |
 | zec-node.cakewallet.com:443 | Sur le domaine de Cake Wallet |
-<<<<<<< Updated upstream
 | zec.0xrpc.io:443 | Géré par 0xRPC, qui propose des points de terminaison publics gratuits pour plusieurs chaînes et sollicite des dons pour couvrir les coûts de capacité |
 | zaino.unsafe.zec.rocks:443 | Une instance Zaino. Notez le nom d’hôte et considérez-la comme expérimentale |
 | testnet.zec.rocks:443 | Testnet, avec une instance testnet Zaino répertoriée à zaino.testnet.unsafe.zec.rocks |
@@ -200,14 +199,6 @@ Serveurs répertoriés sur les tableaux de bord publics au moment de la rédacti
 | zec.global | Point de terminaison public de zingod, géré par Zingo Labs. Consultez status.zec.global. |
 | zero.zec.rocks:443 | zero-indexer (Shielded Labs). Synchronisez comme d’habitude ; les transactions de migration via le sas comptable Orchard/Sapling sont envoyées vers un hub partagé qui les publie regroupées et mélangées. État de l’attestation sur [ZecBlock](https://zecblock.com/network/attestations). |
 | shield.fastz.cash:443 | Serveur zero-indexer de Zcash Labs, de même conception que zero.zec.rocks. |
-=======
-| zec.0xrpc.io:443 | Géré par 0xRPC, qui propose des points de terminaison publics gratuits pour plusieurs chaînes et demande des dons pour couvrir sa capacité |
-| zaino.unsafe.zec.rocks:443 | Une instance de Zaino. Notez le nom d’hôte et considérez-la comme expérimentale |
-| testnet.zec.rocks:443 | Testnet, avec une instance de testnet Zaino répertoriée à zaino.testnet.unsafe.zec.rocks |
-| rpc.fastz.cash | Réseau ztreamer public géré par Zcash Labs. Consultez status.fastz.cash pour connaître les points de terminaison régionaux et l’état du réseau. |
-| zero.zec.rocks:443 | [zero-indexer](https://github.com/ShieldedLabs/zero-indexer) s’exécute : synchronisez comme d’habitude ; les transactions Orchard sont envoyées vers un hub partagé qui les publie. Statut de l’attestation : [ZecBlock](https://zecblock.com/network/attestations) |
-| shield.fastz.cash:443 | Serveur zero-indexer de Zcash Labs, selon la même conception que zero.zec.rocks |
->>>>>>> Stashed changes
 
 Consultez les tableaux de bord plutôt que de vous fier à cette liste. Les opérateurs vont et viennent, et une page comme celle-ci vieillit.
 

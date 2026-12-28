@@ -58,11 +58,7 @@ published: 2024-01-12
 ***
 
 
-<<<<<<< Updated upstream
 **[Iron Fish Network](https://web.archive.org/web/20251205120607/https://ironfish.network/)**：Iron Fish 会加密每笔交易，保护您的敏感资产信息不被公众查看。借助只读 viewing key，您可以保持合规并掌控一切。Iron Fish 是一个去中心化的第 1 层 blockchain，基于工作量证明（PoW）、抗审查且可公开访问。它旨在为每笔交易提供强大的隐私保障 - **资产兑换**：是 - [白皮书](https://web.archive.org/web/20251115204624/https://ironfish.network/learn/whitepaper/introduction) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
-=======
-**[Iron Fish Network](https://ironfish.network/)：** Iron Fish 会加密每笔交易，保护您的敏感资产信息不被公众查看。借助只读 viewing key，您可以保持合规并掌控一切。Iron Fish 是一个去中心化的第 1 层 blockchain，基于工作量证明（PoW）、抗审查且可公开访问。它旨在为每笔交易提供强大的隐私保障 - **资产兑换**：是 - [白皮书](https://ironfish.network/learn/whitepaper) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
->>>>>>> Stashed changes
 ***
 
 

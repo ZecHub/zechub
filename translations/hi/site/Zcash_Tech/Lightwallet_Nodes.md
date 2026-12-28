@@ -192,7 +192,6 @@ zec.rocks सर्वर [Zcash Stack](/guides/zcash-stack) के साथ �
 |:--|:--|
 | zec.rocks:443 | इसके साथ na.zec.rocks, eu.zec.rocks, ap.zec.rocks और sa.zec.rocks पर क्षेत्रीय एंडपॉइंट सूचीबद्ध हैं |
 | zec-node.cakewallet.com:443 | Cake Wallet के डोमेन पर |
-<<<<<<< Updated upstream
 | zec.0xrpc.io:443 | 0xRPC द्वारा चलाया जाता है, जो कई चेन के लिए मुफ़्त सार्वजनिक एंडपॉइंट देता है और क्षमता का खर्च पूरा करने के लिए दान माँगता है |
 | zaino.unsafe.zec.rocks:443 | एक Zaino इंस्टेंस। होस्टनेम पर ध्यान दें और इसे प्रायोगिक मानें |
 | testnet.zec.rocks:443 | टेस्टनेट; zaino.testnet.unsafe.zec.rocks पर Zaino टेस्टनेट इंस्टेंस भी सूचीबद्ध है |
@@ -200,14 +199,6 @@ zec.rocks सर्वर [Zcash Stack](/guides/zcash-stack) के साथ �
 | zec.global | Zingo Labs का सार्वजनिक zingod एंडपॉइंट। status.zec.global देखें। |
 | zero.zec.rocks:443 | zero-indexer (Shielded Labs)। सामान्य तरीके से सिंक करें; Orchard/Sapling टर्नस्टाइल लेनदेन एक साझा हब पर जाते हैं, जो उन्हें बैच में और फेरबदल करके प्रकाशित करता है। सत्यापन स्थिति [ZecBlock](https://zecblock.com/network/attestations) पर देखें। |
 | shield.fastz.cash:443 | Zcash Labs का zero-indexer सर्वर, जिसका डिज़ाइन zero.zec.rocks जैसा ही है। |
-=======
-| zec.0xrpc.io:443 | 0xRPC द्वारा संचालित, जो कई चेन के लिए मुफ्त सार्वजनिक एंडपॉइंट देता है और क्षमता का खर्च उठाने के लिए दान मांगता है |
-| zaino.unsafe.zec.rocks:443 | एक Zaino इंस्टेंस। होस्टनेम पर ध्यान दें और इसे प्रयोगात्मक मानें |
-| testnet.zec.rocks:443 | टेस्टनेट, जिसमें zaino.testnet.unsafe.zec.rocks पर एक Zaino टेस्टनेट इंस्टेंस सूचीबद्ध है |
-| rpc.fastz.cash | Zcash Labs द्वारा संचालित सार्वजनिक ztreamer नेटवर्क। क्षेत्रीय एंडपॉइंट और स्थिति देखने के लिए status.fastz.cash देखें। |
-| zero.zec.rocks:443 | [zero-indexer](https://github.com/ShieldedLabs/zero-indexer) चलाता है: सामान्य रूप से सिंक करें; Orchard लेनदेन एक साझा हब पर जाते हैं जो उन्हें प्रकाशित करता है। अटेस्टेशन की स्थिति [ZecBlock](https://zecblock.com/network/attestations) पर |
-| shield.fastz.cash:443 | Zcash Labs का zero-indexer सर्वर, zero.zec.rocks जैसी ही डिज़ाइन |
->>>>>>> Stashed changes
 
 डैशबोर्ड देखें, इस सूची पर भरोसा न करें। ऑपरेटर आते-जाते रहते हैं, और इस तरह का पेज पुराना पड़ जाता है।
 

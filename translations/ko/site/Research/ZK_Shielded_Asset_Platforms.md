@@ -58,11 +58,7 @@ Firn을 사용하려면 프로토콜에 ETH를 예치합니다. Firn 잔액이 �
 ***
 
 
-<<<<<<< Updated upstream
 **[Iron Fish 네트워크](https://web.archive.org/web/20251205120607/https://ironfish.network/)**: Iron Fish는 모든 거래를 암호화해 민감한 자산 정보가 공개되지 않도록 보호합니다. 읽기 전용 viewing key를 사용하면 규정을 준수하면서 자산을 직접 통제할 수 있습니다. Iron Fish는 작업 증명(PoW) 기반의 탈중앙화 레이어 1 블록체인이자 검열에 강하고 누구나 이용할 수 있는 공개 블록체인 프로젝트입니다. 모든 거래에 강력한 프라이버시 보장을 제공하도록 설계되었습니다 - **자산 스왑**: 가능 - [백서](https://web.archive.org/web/20251115204624/https://ironfish.network/learn/whitepaper/introduction) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
-=======
-**[Iron Fish Network](https://ironfish.network/)**: Iron Fish는 모든 거래를 암호화해 민감한 자산 정보를 공개되지 않도록 보호합니다. 읽기 전용 viewing key를 사용하면 규정을 준수하면서 자산을 직접 통제할 수 있습니다. Iron Fish는 작업 증명(PoW) 기반의 탈중앙화 레이어 1 블록체인이자 검열에 강하고 누구나 이용할 수 있는 공개 블록체인 프로젝트입니다. 모든 거래에 강력한 프라이버시 보장을 제공하도록 설계되었습니다 - **자산 스왑**: 가능 - [Whitepaper](https://ironfish.network/learn/whitepaper) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
->>>>>>> Stashed changes
 ***
 
 

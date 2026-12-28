@@ -193,20 +193,12 @@ ztreamer مفتوح المصدر ويمكن تشغيله بصورة مستقلة
 | zec.rocks:443 | نقاط الاتصال الإقليمية مدرجة بجانبه في na.zec.rocks وeu.zec.rocks وap.zec.rocks وsa.zec.rocks |
 | zec-node.cakewallet.com:443 | على نطاق Cake Wallet |
 | zec.0xrpc.io:443 | يديره 0xRPC، الذي يوفر نقاط اتصال عامة مجانية لعدد من السلاسل ويطلب التبرعات لتغطية السعة |
-<<<<<<< Updated upstream
 | zaino.unsafe.zec.rocks:443 | نسخة من Zaino. لاحظ اسم المضيف وتعامل معه على أنه تجريبي |
 | testnet.zec.rocks:443 | شبكة اختبار، مع إدراج نسخة شبكة اختبار من Zaino على zaino.testnet.unsafe.zec.rocks |
 | rpc.fastz.cash | شبكة ztreamer عامة بواسطة Zcash Labs. تحقّق من status.fastz.cash لمعرفة نقاط الاتصال الإقليمية وحالتها. |
 | zec.global | نقطة اتصال عامة لـ zingod بواسطة Zingo Labs. تحقّق من status.zec.global. |
 | zero.zec.rocks:443 | zero-indexer (Shielded Labs). زامِن كالمعتاد؛ معاملات البوابة الدوارة Orchard/Sapling تذهب إلى مركز مشترك ينشرها مجمّعةً ومبعثرةً. حالة التصديق على [ZecBlock](https://zecblock.com/network/attestations). |
 | shield.fastz.cash:443 | خادم zero-indexer التابع لـ Zcash Labs، بالتصميم نفسه لـ zero.zec.rocks. |
-=======
-| zaino.unsafe.zec.rocks:443 | نسخة من Zaino. انتبه إلى اسم المضيف وتعامل معه على أنه تجريبي |
-| testnet.zec.rocks:443 | شبكة اختبار، مع إدراج نسخة Zaino لشبكة الاختبار على zaino.testnet.unsafe.zec.rocks |
-| rpc.fastz.cash | شبكة ztreamer عامة من Zcash Labs. تحقق من status.fastz.cash لمعرفة نقاط الاتصال الإقليمية وحالتها. |
-| zero.zec.rocks:443 | يشغّل [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): زامِن كالمعتاد؛ تُرسل معاملات Orchard إلى مركز مشترك ينشرها. حالة التصديق على [ZecBlock](https://zecblock.com/network/attestations) |
-| shield.fastz.cash:443 | خادم zero-indexer الخاص بـ Zcash Labs، بالتصميم نفسه مثل zero.zec.rocks |
->>>>>>> Stashed changes
 
 تحقّق من لوحات المعلومات بدلًا من الوثوق بهذه القائمة. يتغير المشغّلون، وتتقادم صفحات كهذه بمرور الوقت.
 

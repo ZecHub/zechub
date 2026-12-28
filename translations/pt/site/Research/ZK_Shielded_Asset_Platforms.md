@@ -58,11 +58,7 @@ Por exemplo, considere um anúncio de NFT no Solana; seu estado público (por ex
 ***
 
 
-<<<<<<< Updated upstream
 **[Iron Fish Network](https://web.archive.org/web/20251205120607/https://ironfish.network/)**: Iron Fish criptografa todas as transações, protegendo as informações sensíveis dos seus ativos da visão pública. Com chaves de visualização somente leitura, você permanece em conformidade e no controle. Iron Fish é um projeto de blockchain de layer 1 descentralizado, baseado em proof-of-work (PoW), resistente à censura e acessível publicamente. Ele foi projetado para oferecer fortes garantias de privacidade em todas as transações - **Conversão de ativos**: Sim - [Whitepaper](https://web.archive.org/web/20251115204624/https://ironfish.network/learn/whitepaper/introduction) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
-=======
-**[Iron Fish Network](https://ironfish.network/)**: Iron Fish criptografa todas as transações, protegendo as informações sensíveis dos seus ativos da visão pública. Com chaves de visualização somente leitura, você permanece em conformidade e no controle. Iron Fish é um projeto de blockchain de layer 1 descentralizado, baseado em proof-of-work (PoW), resistente à censura e acessível publicamente. Ele foi projetado para oferecer fortes garantias de privacidade em todas as transações - **Conversão de ativos**: Sim - [Whitepaper](https://ironfish.network/learn/whitepaper) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
->>>>>>> Stashed changes
 ***
 
 

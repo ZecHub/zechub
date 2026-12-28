@@ -190,7 +190,6 @@ Pẹpẹ Àfihàn [hosh.zec.rocks](https://hosh.zec.rocks/zec) ń tọ́pasẹ̀
 
 | Server | Àwọn Àlàyé |
 |:--|:--|
-<<<<<<< Updated upstream
 | zec.rocks:443 | A ti ṣe àkójọ àwọn endpoint agbègbè lẹ́gbẹ̀ẹ́ rẹ̀ ní na.zec.rocks, eu.zec.rocks, ap.zec.rocks àti sa.zec.rocks |
 | zec-node.cakewallet.com:443 | Lórí domain Cake Wallet |
 | zec.0xrpc.io:443 | 0xRPC ló ń ṣiṣẹ́ rẹ̀; ó ń pèsè àwọn endpoint gbogbogbò ọ̀fẹ́ fún ọ̀pọ̀ chain, ó sì ń béèrè fún ẹ̀bùn láti bo agbára iṣẹ́ |
@@ -200,16 +199,6 @@ Pẹpẹ Àfihàn [hosh.zec.rocks](https://hosh.zec.rocks/zec) ń tọ́pasẹ̀
 | zec.global | Endpoint gbogbogbò zingod láti ọ̀dọ̀ Zingo Labs. Ṣàyẹ̀wò status.zec.global. |
 | zero.zec.rocks:443 | zero-indexer (Shielded Labs). Ṣe ìmúṣiṣẹpọ̀ bí o ṣe máa ń ṣe; àwọn Ìṣípò Owó turnstile Orchard/Sapling máa ń lọ sí ibùdó àjọlò kan tó máa ń tẹ̀ wọ́n jáde ní ìdìpọ̀, lẹ́yìn tí ó bá ti pò wọ́n pọ̀. Ipò ìjẹ́rìí wà ní [ZecBlock](https://zecblock.com/network/attestations). |
 | shield.fastz.cash:443 | Server zero-indexer ti Zcash Labs, ètò kan náà bíi ti zero.zec.rocks. |
-=======
-| zec.rocks:443 | A tún to àwọn ibi ìpẹ̀kun agbègbè sí ẹ̀gbẹ́ rẹ̀ ní na.zec.rocks, eu.zec.rocks, ap.zec.rocks àti sa.zec.rocks |
-| zec-node.cakewallet.com:443 | Wà lórí àgbègbè Cake Wallet |
-| zec.0xrpc.io:443 | 0xRPC ló ń ṣiṣẹ́ rẹ̀; ó ń pèsè àwọn ibi ìpẹ̀kun gbogbogbò ọ̀fẹ́ fún ọ̀pọ̀ chain, ó sì ń béèrè ẹ̀bùn láti bo agbára iṣẹ́ |
-| zaino.unsafe.zec.rocks:443 | Àpẹẹrẹ Zaino kan. Ṣàkíyèsí orúkọ agbàlejò, ka a sí ohun ìdánwò |
-| testnet.zec.rocks:443 | Testnet, pẹ̀lú àpẹẹrẹ testnet Zaino kan tí a tò sí zaino.testnet.unsafe.zec.rocks |
-| rpc.fastz.cash | Nẹ́tíwọ́ọ̀kì ztreamer gbogbogbò láti ọ̀dọ̀ Zcash Labs. Ṣàyẹ̀wò status.fastz.cash fún àwọn ibi ìpẹ̀kun agbègbè àti ipò wọn. |
-| zero.zec.rocks:443 | Ó ń ṣiṣẹ́ [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): mú ìmúdójúìwọ̀n ṣiṣẹ́ bí ó ṣe máa ń rí; àwọn Ìṣípò Owó Orchard ń lọ sí ibùdó àjọpín kan tó ń tẹ̀ wọ́n jáde. Ipò ìjẹ́rìí wà lórí [ZecBlock](https://zecblock.com/network/attestations) |
-| shield.fastz.cash:443 | Olùpèsè zero-indexer ti Zcash Labs, ètò kan náà bí ti zero.zec.rocks |
->>>>>>> Stashed changes
 
 Ṣàyẹ̀wò àwọn pẹpẹ àfihàn dípò kí o gbẹ́kẹ̀ lé àkójọ yìí. Àwọn olùṣiṣẹ́ máa ń wá, wọ́n sì máa ń lọ, ojú-ìwé bí èyí sì máa ń di àtijọ́.
 

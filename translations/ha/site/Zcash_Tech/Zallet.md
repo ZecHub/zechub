@@ -1,71 +1,71 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Zallet.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Zallet
 
-Zallet wallet ne mai amfani da full node Zcash wanda aka rubuta da Rust. Shi ne madadin wallet ɗin da a da aka saka cikin `zcashd`. Bayan `zcashd` ya kai ƙarshen tallafinsa a ranar 18 ga Yuli, 2026, a tsayin block 3417100, an raba ayyukan yarjejeniyar nodes da wallet: **Zebra** ko **Zakura** suna tabbatar da ingancin chain, yayin da **Zallet** ke riƙe da maɓallai, bincika kimar kudi ta sirri, kuma bayar da JSON-RPC na wallet.
+Zallet wallet ne mai cikakken node [full-node] ne na Zcash, wanda aka rubuta da Rust. Ya maye gurbin wallet ɗin da aka saka a cikin `zcashd` a da. Bayan `zcashd` ya kai ƙarshen tallafinsa a ranar 18 ga Yuli, 2026, a tsayin tubalin bayanai 3417100, an raba ayyukan yarjejeniyar nodes da na wallet: **Zebra** ko **Zakura** suna tabbatar da chain, yayin da **Zallet** ke riƙe da maɓallai, bincika Kimar kudi ta sirri, da samar da JSON-RPC na wallet.
 
-Zallet a halin yanzu yana **beta**. Ba a yi masa cikakken bita ba. Canje-canje masu karya daidaituwa na iya buƙatar a goge wallet a sake ƙirƙirarsa. Kada ku ɗauke shi a matsayin ajiyar kadarorin da aka shirya don amfani da kuɗaɗe masu yawa na ZEC ba tare da karanta gargaɗin tsaro a cikin [LittafinZallet](https://zcash.github.io/zallet/) ba.
+Zallet yana cikin **gwajin beta** a yanzu. Ba a yi cikakken nazari a kansa ba. Canje-canjen da ke karya tsohuwar dacewa na iya buƙatar share wallet ɗin sannan a sake ƙirƙirarsa. Kada ku ɗauke shi a matsayin ajiyar kuɗin samarwa don adadi mai yawa na ZEC ba tare da karanta gargaɗin tsaro a cikin [Littafin Zallet](https://zcash.github.io/zallet/) ba.
 
 ---
 
-## A taƙaice
+## Taƙaitaccen bayani
 
-- Zallet **wallet ne mai cikakken node kuma mai amfani da RPC**, ba wallet na wayar hannu mai sauƙi ba, kuma ba node na yarjejeniyar nodes ba.
+- Zallet **wallet ne na RPC na full node**, ba wallet Mai sauki na wayar hannu ba, kuma ba node na yarjejeniyar nodes ba.
 - Yana maye gurbin ɓangaren wallet na `zcashd`. ɓangaren node kuwa shi ne [Zebra](/zcash-tech/zebra-full-node) ko [Zakura](/zcash-tech/zakura-node).
-- An rubuta shi da **Rust**, kuma yana da lasisi biyu: MIT / Apache-2.0. Ana kula da shi a [zcash/zallet](https://github.com/zcash/zallet).
-- Sabon sigar da aka fitar: **v0.1.0-beta.4** (2 ga Nuwamba, 2026). Yana bin [NU7](NU7.md) kuma yana buƙatar `zebrad` **7.0.0 ko sama da haka**.
-- Yana karanta bayanan chain ta hanyar backend guda ɗaya, **zebra**: `ReadStateService` daga kundin halin da ake ciki na `zebrad` a kan wannan na'ura, tare da JSON-RPC na Zebra. An cire backend na Zaino a v0.1.0-beta.4.
-- Yana bayar da wani ɓangaren **JSON-RPC mai jituwa da zcashd**. An sauya wasu hanyoyi; an cire wasu da gangan.
-- Ana rufaffen maɓallan sirri da **age** a kowane lokaci. Tarihin mu'amalar kudi, adireshoshin karbar kudi, da viewing keys suna a sarari a cikin `wallet.db`.
-- Yana zuwa da fayilolin binary guda biyu a cikin rumbun ajiya guda da aka sa wa hannu: `zallet` (mai ƙaddamarwa) da `zallet-zebra`. Ana iya amfani da **Linux kaɗai** don daidaita wallet: babu backend na chain da ke aiki a macOS ko Windows tukuna.
-- `zallet backup` (sabon abu a beta.4) yana ɗaukar hoto mai daidaito daga wallet da ke aiki ko a kashe.
-- Takardun hukuma: [LittafinZallet](https://zcash.github.io/zallet/).
+- An rubuta shi da **Rust**, kuma yana da lasisin dual MIT / Apache-2.0. Ana kula da shi a [zcash/zallet](https://github.com/zcash/zallet).
+- Sabon sigar da aka fitar: **v0.1.0-beta.4** (2 ga Nuwamba, 2026). Yana bin [NU7](NU7.md) kuma yana buƙatar `zebrad` 7.0.0 ko sabuwa.
+- Yana karanta bayanan chain ta hanyar backend guda ɗaya, **zebra**: `ReadStateService` daga kundin bayanan yanayin `zebrad` da ke kan wannan na'ura, tare da JSON-RPC na Zebra. An cire backend na Zaino a v0.1.0-beta.4.
+- Yana samar da wani ɓangare na **JSON-RPC mai dacewa da zcashd**. An canza wasu hanyoyi; an cire wasu da gangan.
+- Ana rufaffen kayan maɓalli koyaushe da **age**. Tarihin mu'amalar kudi, adireshoshin karbar kudi, da viewing keys suna a bayyane a cikin `wallet.db`.
+- Yana zuwa da binaries guda biyu a cikin rumbun da aka sanya hannu: `zallet` (mai ƙaddamarwa) da `zallet-zebra`. **Linux kawai** ake amfani da shi don daidaita wallet: babu backend na chain da ke aiki a macOS ko Windows tukuna.
+- `zallet backup` (sabo a beta.4) yana ɗaukar hoton wallet mai daidaito, ko yana aiki ko a tsaye.
+- Takardun hukuma: [Littafin Zallet](https://zcash.github.io/zallet/).
 
 ---
 
 ## Dalilin da ya sa Zallet yake
 
-`zcashd` ya haɗa node na yarjejeniyar nodes da aka samo daga Bitcoin Core da wallet a cikin tsari guda. Wannan tsarin ya ƙare.
+`zcashd` ya haɗa node na yarjejeniyar nodes da aka samo daga Bitcoin Core da wallet a cikin tsari guda. An daina amfani da wannan tsarin.
 
 | Aiki | Tsohon tsarin | Tsarin yanzu |
 |------|-----------|---------------|
 | Yarjejeniyar nodes / P2P | `zcashd` | Zebra (`zebrad`) ko Zakura |
 | Wallet / maɓallai / ma'aunin kuɗi | `zcashd` `wallet.dat` | **Zallet** (`wallet.db`) |
-| Mai tsara bayanai na wallet mai sauƙi | `lightwalletd` | Zaino ko `lightwalletd` |
+| Mai ƙididdige wallet Mai sauki | `lightwalletd` | Zaino ko `lightwalletd` |
 
-Raba wallet da node yana nufin:
+Raba wallet da node yana nufin cewa:
 
-- Ana iya sauya manhajar node (Zebra da Zakura) ba tare da matsar da maɓallai ba.
+- Ana iya sauya manhajar node (Zebra ko Zakura) ba tare da motsa maɓallai ba.
 - Binciken wallet da ikon kashe kuɗi suna cikin wani tsari da za a iya kullewa dabam.
-- Ma'anar RPC za ta iya bunƙasa zuwa asusu 32 na ZIP, Unified Addresses, da PCZTs maimakon ta tsaya cak kan tsofaffin ƙa'idodin `zcashd`.
+- Ma'anar RPC za ta iya bunƙasa zuwa asusu 32 na ZIP, Unified Addresses, da PCZTs maimakon ta tsaya kan tsofaffin quirks na `zcashd`.
 
-Zallet wallet ne da aka yi niyya ga masu gudanarwa waɗanda a baya suke amfani da `zcashd` a matsayin wallet na kuɗi masu zafi, backend na dandali na cinikin kudaden dijital, gidan rabon kudin gwaji, ko wallet na biyan kuɗin hakar kudaden dijital.
+Zallet shi ne wallet ɗin da aka yi wa masu gudanarwa waɗanda a da suke gudanar da `zcashd` a matsayin wallet mai kuɗi a shirye, backend na dandali na cinikin kudaden dijital, gidan rabon kudin gwaji, ko wallet na biyan ladan hakar kudaden dijital.
 
 ---
 
 ## Matsayi
 
-Zallet yana cikin **beta**. An jera Zallet v0.1.0-beta.2 (28 ga Yuli, 2026) a matsayin mai iya Ironwood a cikin mai bibiyar wallet na [Zcash Community Forum](https://forum.zcashcommunity.com/t/ironwood-is-here-updated-wallets-libraries-aug-20/56557). Babu wannan mai bibiyar ko Littafin Zallet da ya ambaci NU7.
+Zallet yana cikin **gwajin beta**.
 
-Abin da wannan ke nufi a aikace:
+Ga abin da hakan yake nufi a aikace:
 
-- Canje-canje masu karya daidaituwa na iya bayyana a kowace beta. Wataƙila sai kun goge kundin bayanai sannan ku sake farawa.
-- Ba a mayar da dukkan RPC na wallet na `zcashd` ba.
-- Ma'anar wasu hanyoyin da aka mayar ta bambanta da ta `zcashd`. Dole ne haɗe-haɗe su karanta shafin [canje-canjen ma'ana](https://zcash.github.io/zallet/zcashd/json_rpc.html).
-- Ana ci gaba da haɓaka crates ɗin, kuma ba a yi musu cikakken bita ba.
+- Ana iya fitar da canje-canjen da ke karya tsohuwar dacewa a kowane beta. Wataƙila sai kun share kundin bayanai ku sake farawa.
+- Ba a kwafe duk RPC na wallet na `zcashd` ba.
+- Ma'anar wasu hanyoyin da aka kwafe ta bambanta da ta `zcashd`. Dole ne haɗe-haɗe su karanta [shafin sauye-sauyen ma'ana](https://zcash.github.io/zallet/zcashd/json_rpc.html).
+- Ana ci gaba da haɓaka crates ɗin, kuma ba a yi cikakken nazari a kansu ba.
 - Zallet **ba** ɗakin karatu na Rust ba ne. Babu tabbaci idan kun dogara da shi a matsayin ɗakin karatu.
 
-Aika ra'ayoyi zuwa [GitHub batutuwa](https://github.com/zcash/zallet/issues/new) ko tashar `#wallet-dev` a [Zcash R&D Discord](https://discord.gg/xpzPR53xtU).
+A aika da ra'ayoyi zuwa [GitHubissues](https://github.com/zcash/zallet/issues/new) ko tashar `#wallet-dev` a [Zcash R&D Discord](https://discord.gg/xpzPR53xtU).
 
-An shirya wani mataki na barga a nan gaba bayan an samar da tsarin RPC da aka nufa. A lokacin, za a sa ran masu kira su koma amfani da hanyoyin Zallet, har da bambance-bambancen ma'anar da aka rubuta.
+An tsara a shiga mataki na barga daga baya, bayan an samar da duk hanyoyin RPC da ake nufi. Daga nan za a sa ran masu kira su koma amfani da hanyoyin Zallet, tare da bambance-bambancen ma'ana da aka rubuta.
 
 ---
 
 ## Tsarin gine-gine
 
-An raba Zallet tsakanin wuraren aiki na Cargo domin kowane backend na chain ya iya bin tsarin dogarorinsa. Tun daga v0.1.0-beta.4, backend na zebra kaɗai ake rarrabawa.
+An raba Zallet zuwa wuraren aikin Cargo domin kowane backend na chain ya bi nasa jadawalin dogaro. Tun daga v0.1.0-beta.4, backend na zebra kaɗai ake fitarwa.
 
 ```
 zallet            launcher: reads `backend` in zallet.toml (default "zebra")
@@ -74,11 +74,11 @@ zallet-core       shared wallet: CLI, config, JSON-RPC, SQLite DB, sync
 zallet-zebra      zebra-state backend (ReadStateService + Zebra JSON-RPC)
 ```
 
-Duk fayilolin binary biyu suna buɗe `wallet.db` ɗaya. Har zuwa v0.1.0-beta.3, akwai kuma backend na `zallet-zaino`. Idan `zallet.toml` ɗinku ya ce `backend = "zaino"`, ku sauya shi zuwa `backend = "zebra"`. Ba a buƙatar sauya tsarin bayanan wallet, kuma za a iya goge tsohon babban fayil ɗin `zaino` daga kundin bayanai.
+Binaries ɗin biyu suna buɗe `wallet.db` iri ɗaya. Har zuwa v0.1.0-beta.3, akwai kuma backend na `zallet-zaino`. Idan `zallet.toml` ɗinku ya ce `backend = "zaino"`, ku canza shi zuwa `backend = "zebra"`. Ba a buƙatar yin ƙaura da rumbun bayanan wallet, kuma ana iya share tsohon babban fayil ɗin `zaino` daga kundin bayanai.
 
-Backend na zebra yana karanta rumbun bayanan halin `zebrad` kai tsaye, saboda haka yana buƙatar `zebrad` da aka gina da fasalin `indexer`, tare da kundin halinsa **a kan wannan na'ura**. Babu saitin da ake tallafawa inda Zallet a cikin wani akwati ke sadarwa da `zebrad` a wani akwati ta hanyar network har sai an samar da backend mai amfani da network kaɗai ([zallet#900](https://github.com/zcash/zallet/pull/900)).
+Backend na zebra yana karanta rumbun bayanan yanayin `zebrad` kai tsaye, don haka yana buƙatar `zebrad` da aka gina da fasalin `indexer`, tare da kundin yanayinsa **a kan na'ura ɗaya**. Zallet a cikin akwati ɗaya da ke magana da `zebrad` a wani akwati ta hanyar network ba shi da saitin da ake tallafawa har sai an samar da backend mai amfani da network kawai ([zallet#900](https://github.com/zcash/zallet/pull/900)).
 
-Tsarin tura manhajar da aka saba:
+Saitin turawa da aka saba:
 
 ```
 zebrad  (or Zakura)
@@ -90,60 +90,60 @@ Zallet  (zallet-zebra)
 Your application, exchange, faucet, or operator scripts
 ```
 
-Zallet **wallet ne na full node**: yana buƙatar node na gida da ke tabbatar da ingancin bayanai. Ba wallet mai sauƙi ba ne. Don wallet masu sauƙi da sabar tubalan bayanai ƙanƙantattu, duba [Zaino](/zcash-tech/zaino) da [Nodes na Lightwallet](/zcash-tech/lightwallet-nodes).
+Zallet **wallet ne na full node**: yana buƙatar node na gida mai tabbatar da mu'amalar kudi. Ba wallet Mai sauki ba ne. Don wallet Mai sauki da sabar compact-block, duba [Zaino](/zcash-tech/zaino) da [Nodes na Lightwallet](/zcash-tech/lightwallet-nodes).
 
-Tsarin compose na Zcash Foundation na [Z3](https://github.com/ZcashFoundation/z3) yana gudanar da Zebra + Zallet tare, tare da zaɓin gudanar da Zaino shi kaɗai don wallet masu sauƙi na waje. Hotunan da aka kulle a cikinsa sun riga NU7 da Zallet beta.4: duba [Tsarin Z3](Z3_Stack.md) kafin amfani da shi.
+Tarin compose na Zcash Foundation’s [Z3](https://github.com/ZcashFoundation/z3) yana gudanar da Zebra + Zallet tare, tare da zaɓin gudanar da Zaino shi kaɗai don wallet Mai sauki na waje. Hotunan da aka kayyade a cikinsa sun riga NU7 da beta.4 na Zallet: duba [Tarin Z3](Z3_Stack.md) kafin amfani da shi.
 
 ---
 
 ## Asusu, adireshoshin karbar kudi, da maɓallai
 
-An tsara Zallet bisa asusu 32 na ZIP, ba bisa asusu guda na ɓoye na `zcashd` ba.
+An gina Zallet bisa asusu 32 na ZIP, ba bisa asusu guda na ɓoye na `zcashd` ba.
 
-- Wallet na iya ƙunsar **jimlolin kalmomi BIP 39 da yawa**. Kowace jimlar kalmomi tushe ce mai zaman kanta ta kashe kuɗi, kuma ana gane ta da **tambarin yatsa na seed** (`zip32seedfp1…`).
-- Ana samar da **Asusu** daga seed tare da fihirisar asusun 32 ta ZIP. A cikin misalin Zallet guda, suna kuma da **UUID** na cikin gida. Asalin asusu mai iya ɗaukuwa shi ne `(seedfp, account index)`.
-- Adireshoshin karbar kudi su ne **Unified Addresses na ZIP 316**, waɗanda aka samar da `z_getaddressforaccount`. Asusu guda na iya samun adireshoshin da aka bambanta da yawa; ba za a iya haɗa masu karɓa masu kariya ta sirri da juna a kan blockchain ba.
-- Maɓallan kashe kuɗi da aka shigo da su (`z_importkey`) da adireshoshin karatu kawai (`z_importaddress`) suna zama asusun UUID waɗanda babu jimlar kalmomi da ke rufe su.
-- Ana iya fitarwa da shigo da viewing keys (`z_exportviewingkey`, `z_importviewingkey`), har da cikakkun unified viewing keys da incoming viewing keys.
+- Wallet na iya riƙe **mnemonics BIP 39 da yawa**. Kowace mnemonic tushen kashe kuɗi ce mai zaman kanta, wadda ake gane ta da **tambarin yatsa na seed** (`zip32seedfp1…`).
+- Ana samo **Asusu** daga seed tare da lambar asusu ta ZIP 32. A cikin misalin Zallet guda, suna kuma da **UUID** na cikin gida. Asalin asusun da za a iya ɗauka shi ne `(seedfp, account index)`.
+- Adireshoshin karbar kudi **Unified Addresses ne na ZIP 316**, waɗanda aka samar da `z_getaddressforaccount`. Asusu guda na iya samun adireshoshin karbar kudi masu bambance-bambancen da yawa; ba za a iya danganta masu karɓar kuɗi masu kariya ta sirri da juna a kan blockchain ba.
+- Maɓallan kashe kuɗi da aka shigo da su (`z_importkey`) da adireshoshin karbar kudi na sa-ido-kawai (`z_importaddress`) suna zama asusun UUID waɗanda babu mnemonic da ta ƙunshi su.
+- Ana iya fitar da viewing keys a shigo da su (`z_exportviewingkey`, `z_importviewingkey`), har da cikakkun viewing keys na unified da viewing keys masu shigowa.
 
 Ba a aiwatar da `getnewaddress` ba. Ku yi amfani da `z_getnewaccount` da `z_getaddressforaccount`.
 
-Idan `keystore.require_backup` yana kunne (sigar da aka sauya ta `zcashd` na `walletrequirebackup`), Zallet zai ƙi samar da sabon ikon kashe kuɗi daga jimlar kalmomi wadda ba a tabbatar da ajiyar kwafinta ba.
+Idan `keystore.require_backup` yana kunne (siffar da aka ƙaura daga `zcashd` na `walletrequirebackup`), Zallet ba zai samo sabon ikon kashe kuɗi daga mnemonic ba idan ba a tabbatar da ajiyar kwafinta ba.
 
 ---
 
-## Rufaffen bayanai da ajiyar kwafi
+## Rufaffen bayanai da madadin kwafi
 
-Ana **rufaffen bayanan maɓallai a kowane lokaci**. Babu yanayin da ba a ɓoye bayanai, kuma babu RPC na `encryptwallet` — ba a taɓa tallafa wa wannan hanyar `zcashd` cikakke ba.
+Ana **rufaffen** kayan maɓalli koyaushe. Babu yanayin da ba a yi rufaffen bayanai ba, kuma babu RPC na `encryptwallet` — ba a taɓa tallafa wa wannan hanyar `zcashd` cikakke ba.
 
-- Saitawa yana ƙirƙirar identity na **age**, tsohon hanyar ajiyarsa ita ce `{datadir}/encryption-identity.txt`.
-- Ana adana jimlolin kalmomi da maɓallan kashe kuɗi da aka shigo da su a matsayin bayanan age da aka ɓoye a cikin `wallet.db`.
-- Sauran rumbun bayanan ba a **rufaffen bayanai** ba. Ana iya karanta tarihin mu'amalar kudi, adireshoshin karbar kudi, da viewing keys idan wani ya sami fayil ɗin.
-- Ana iya kare identity da kalmar sirri (`generate-encryption-identity -p`). Buɗe ta da RPC na `walletpassphrase`; kulle ta da `walletlock`.
-- Idan aka rasa fayil ɗin identity ko kalmar sirrinsa, ba za a iya dawo da maɓallan kashe kuɗi ba. Ku yi ajiyar kwafin identity, kowace jimlar kalmomi, da kuma kowane kwafin `wallet.db` da kuke riƙe dabam, a ɓoye.
+- Saitawa yana ƙirƙirar identity na **age**, tare da tsohuwar hanya `{datadir}/encryption-identity.txt`.
+- Ana adana mnemonics da maɓallan kashe kuɗi da aka shigo da su a matsayin ciphertexts na age a cikin `wallet.db`.
+- Ba a yi rufaffen bayanai ga sauran rumbun bayanan ba. Tarihi, adireshoshin karbar kudi, da viewing keys ana iya karanta su idan wani ya sami fayil ɗin.
+- Ana iya nannade identity da passphrase (`generate-encryption-identity -p`). Buɗe ta da RPC na `walletpassphrase`; kulle ta da `walletlock`.
+- Idan aka rasa fayil ɗin identity ko passphrase ɗinsa, ba za a iya dawo da maɓallan kashe kuɗi ba. Ku yi madadin identity, kowace mnemonic, da kuma kowane kwafin `wallet.db` da kuke riƙe, a rufaffen bayanai dabam.
 
-Kwafar `wallet.db` da hannu yayin da Zallet ke aiki ba hanya ce mai aminci ta ajiyar kwafi ba: SQLite na iya lalacewa. Tun daga v0.1.0-beta.4, ku yi amfani da umarnin [`backup`](https://github.com/zcash/zallet/blob/main/book/src/cli/backup.md):
+Kwafar `wallet.db` da hannu yayin da Zallet ke aiki ba madadin kwafi mai aminci ba ne: SQLite na iya lalacewa. Tun daga v0.1.0-beta.4, ku yi amfani da umarnin [`backup`](https://github.com/zcash/zallet/blob/main/book/src/cli/backup.md):
 
 ```bash
 zallet -d /path/to/zallet/datadir backup /path/to/backups/
 ```
 
-Yana rubuta hoton ajiyar da ya dace da mu'amalar kudi kuma aka bincika amincinsa daga wallet da ke aiki ko a kashe. Idan aka ba shi kundin adireshi, zai sanya wa fayil ɗin suna `zallet-wallet-backup-<UTC time>.db`, kuma ba ya taɓa maye gurbin fayil ɗin da ya riga ya kasance. Zai daina aiki tare da saƙon kuskure bayan mintuna goma idan rubuce-rubucen wallet marasa yankewa (misali, yayin daidaitawar farko) suka ci gaba da sake fara kwafin: ku sake gwadawa daga baya ko ku fara kashe wallet. Ajiyar kwafin ba ta haɗa da fayil ɗin identity na age. Ku yi ajiyar kwafinsa sau ɗaya kuma ku adana shi dabam da ajiyar rumbun bayanai, domin duk mai riƙe da su biyun zai iya warware ɓoyayyen maɓallan.
+Yana rubuta hoton wallet mai daidaiton mu'amalar kudi, wanda aka duba ingancinsa, walau wallet ɗin yana aiki ko a tsaye. Idan aka ba shi kundin fayiloli, yana sanya wa fayil ɗin suna `zallet-wallet-backup-<UTC time>.db`, kuma ba ya taɓa rubuta a kan fayil ɗin da ya riga ya wanzu. Zai tsaya da saƙon kuskure bayan minti goma idan rubuce-rubucen wallet marasa tsayawa (misali, yayin daidaitawa na farko) suna ci gaba da sake fara aikin kwafa: ku sake gwadawa daga baya ko ku fara tsayar da wallet. Madadin kwafin **ba ya ƙunshi** fayil ɗin identity na age. Ku yi madadin kwafin wannan fayil sau ɗaya ku ajiye shi dabam da madadin rumbun bayanai, domin duk wanda ya riƙe su duka zai iya warware rufaffen maɓallai.
 
 ---
 
 ## JSON-RPC
 
-Zallet yana aiwatar da wani ɓangare na RPC na wallet na `zcashd` ta HTTP tare da Basic auth. Ku ɗaure shi da loopback. Amfani daga nesa ya kamata ya bi ta hanyar ramin sadarwa mai rufaffen bayanai. Akwai `rpc.allow_insecure_remote_bind`, amma amfani da shi ba shi da aminci.
+Zallet yana aiwatar da wani ɓangare na RPC na wallet na `zcashd` ta HTTP tare da Basic auth. Ku ɗaure shi ga loopback. Amfani daga nesa ya kamata ya bi ta rami mai rufaffen bayanai. Akwai `rpc.allow_insecure_remote_bind`, kuma ba shi da aminci.
 
-Muhimman bambance-bambance da `zcashd`:
+Bambance-bambance masu muhimmanci daga `zcashd`:
 
-- Filayen ma'aunin kuɗi a `getwalletinfo` ba su da komai. Ku yi amfani da `z_getbalances`, `z_getbalanceforaccount`, `z_gettotalbalance`.
-- Kudaden sarrafa mu'amalar suna bin **ZIP 317**. Babu `settxfee`.
-- Ana sauya gina kashe kuɗi zuwa **PCZTs** (Mu'amalar Kudi ta Zcash da Aka Ƙirƙira Ɗan Kaɗan, ZIP 374). An ƙara RPC na PCZT a jerin beta.
-- **Kulle daidaitawa** na duniya yana hana RPC na ma'aunin kuɗi da kashe kuɗi aiki yayin da wallet ke kamawa da bayanai ko murmurewa daga sake tsara chain (`ClientInInitialDownload` / `ForbiddenBySafeMode`).
+- Filayen ma'aunin kuɗi a kan `getwalletinfo` babu komai. Ku yi amfani da `z_getbalances`, `z_getbalanceforaccount`, `z_gettotalbalance`.
+- Kudin sarrafa mu'amalar suna bin **ZIP 317**. Babu `settxfee`.
+- Ana matsar da gina kashe kuɗi zuwa **PCZTs** (Partially Created Zcash Transactions, ZIP 374). An fitar da RPC na PCZT a cikin jerin beta.
+- **Kulle daidaitawa** na gaba ɗaya yana hana RPC na ma'aunin kuɗi da kashe kuɗi aiki yayin da wallet ke kamawa ko murmurewa daga sake tsarawa (`ClientInInitialDownload` / `ForbiddenBySafeMode`).
 
-Hanyoyin da aka cire da gangan sun haɗa da `createrawtransaction`, `fundrawtransaction`, `getnewaddress`, `getrawchangeaddress`, `keypoolrefill`, `importwallet`, da `encryptwallet`. An jera madadansu a cikin [LittafinZallet](https://zcash.github.io/zallet/zcashd/json_rpc.html).
+Hanyoyin da aka cire da gangan sun haɗa da `createrawtransaction`, `fundrawtransaction`, `getnewaddress`, `getrawchangeaddress`, `keypoolrefill`, `importwallet`, da `encryptwallet`. An jera hanyoyin maye gurbinsu a cikin [Littafin Zallet](https://zcash.github.io/zallet/zcashd/json_rpc.html).
 
 ---
 
@@ -151,19 +151,19 @@ Hanyoyin da aka cire da gangan sun haɗa da `createrawtransaction`, `fundrawtran
 
 Daga shafin littafin [Zebra game da Zallet](https://zebra.zfnd.org/user/zallet.html):
 
-- **Ku daidaita sigogin.** Zallet 0.1.0-beta.3 yana karanta tsarin rumbun bayanai na 28, wanda Zebra 6.x ke rubutawa. Zebra 7.0.0 yana rubuta tsarin 29, saboda haka backend na `zebra` na beta.3 ba zai iya karanta halinsa ba (jagorar haɓakawa ta Zebra ta ce wannan bai shafi backend na `zaino` ba). NU7 yana buƙatar Zebra 7.0.0 ko sama da haka, saboda haka ku duba bayanan sakin Zallet don sanin sigar Zebra da ake tallafawa kafin ku haɓaka ɗaya daga cikinsu.
-- **Na'ura ɗaya.** Zallet yana karanta kundin cache na zebrad kai tsaye, don haka dole ne ya yi aiki a na'ura ɗaya da zebrad. Backend na nesa shawara ce kawai ([zcash/wallet issue 899](https://github.com/zcash/wallet/issues/899)).
-- **Ginin indexer.** Dole ne a gina zebrad da fasalin `indexer`. Fayilolin binary na sakin hukuma da hotunan Docker da aka buga ba su ƙunsa wannan fasalin ba. Idan babu shi, Zallet zai fara aiki amma ya karanta fihirisar mu'amalar kudi ta kashe kuɗi babu komai.
-- **Ku kiyaye indexer daga jama'a.** Sabis ɗin gRPC na indexer ba shi da tantancewa. Ku ɗaure shi da loopback (littafin yana amfani da 127.0.0.1:8230, tare da JSON-RPC a 127.0.0.1:8232).
-- **Backends.** Littafin ya ce daga sakin da zai biyo bayan beta.3, Zebra ne kaɗai backend na chain na Zallet. Backend na Zaino da aka bayyana a ƙasa ya shafi beta.3 da waɗanda suka gabace shi.
+- **Ku daidaita sigogin.** Zallet 0.1.0-beta.4 yana bin NU7, kuma backend ɗinsa na `zebra` yana buƙatar zebrad 7.0.0 ko sabuwa ([bayanan sakin sigar](https://github.com/zcash/zallet/releases/tag/v0.1.0-beta.4)). Betas na baya (0.1.0-beta.3) suna karanta tsarin rumbun bayanai na 28, wanda Zebra 6.x ke rubutawa, kuma ba za su iya karanta yanayin tsarin 29 da Zebra 7.0.0 ke rubutawa ba.
+- **Na'ura ɗaya.** Zallet yana karanta kundin cache na zebrad kai tsaye, don haka dole ne ya yi aiki a kan na'ura ɗaya da zebrad. Backend mai nisa shawara ce kawai a yanzu ([zcash/wallet issue 899](https://github.com/zcash/wallet/issues/899)).
+- **Ginin indexer.** Dole ne a gina zebrad tare da fasalin `indexer`. Binaries na sakin sigar da hotunan Docker da aka wallafa ba su ƙunshi shi ba. Idan babu wannan fasali, Zallet zai fara aiki amma ya karanta babu komai a ma'aunin mu'amalar kudi na kashe kuɗi.
+- **Ku tsare indexer daga jama'a.** Sabis na gRPC na indexer ba shi da tantancewa. Ku ɗaure shi ga loopback (littafin yana amfani da 127.0.0.1:8230, tare da JSON-RPC a 127.0.0.1:8232).
+- **Backends.** Tun daga 0.1.0-beta.4, Zebra shi kaɗai ne backend ɗin chain na Zallet. An cire backend na Zaino.
 
 ---
 
-## Fara amfani
+## Farawa
 
-Hanyoyin shigarwa na hukuma (kunshin Debian, Docker, fayilolin binary na sakin hukuma) suna cikin [jagorar shigarwa](https://zcash.github.io/zallet/guide/installation/index.html). Sunayen rumbunan fayilolin sakin hukuma su ne `zallet-v<version>-linux-<amd64|arm64>.tar.gz`, kuma suna ƙunshe da `zallet` da `zallet-zebra`. Ana wallafa hotunan Docker a matsayin `zodlinc/zallet`.
+Hanyoyin shigarwa na hukuma (fakitin Debian, Docker, binaries na sakin sigar) suna cikin [jagorar shigarwa](https://zcash.github.io/zallet/guide/installation/index.html). Sunayen rumbun sakin sigar su ne `zallet-v<version>-linux-<amd64|arm64>.tar.gz`, kuma suna ƙunshe da `zallet` da `zallet-zebra`. Ana wallafa hotunan Docker a matsayin `zodlinc/zallet`.
 
-Mafi ƙarancin matakan ƙirƙirar sabon wallet:
+Matakai kaɗan don fara sabon wallet:
 
 ```bash
 # data directory; default is $HOME/.zallet
@@ -177,15 +177,15 @@ zallet -d /path/to/zallet/datadir confirm-backup
 zallet -d /path/to/zallet/datadir start
 ```
 
-Ku nuna wa `[indexer]` adireshin JSON-RPC na `zebrad` na gida ta amfani da `validator_address`. Ana buƙatar wannan, kuma ba ya saita localhost a matsayin tsoho. Backend na zebra yana kuma buƙatar `[indexer.read_state_service]` da `zebrad` 7.0.0 ko sama da haka, da aka gina da fasalin `indexer`, kuma kundin halinsa yana kan wannan na'ura, domin Zallet ya iya karanta halin chain kai tsaye. `indexer.db_path` ya saita backend na Zaino da aka cire ne kawai: yanzu ana yin watsi da shi tare da gargaɗi.
+Ku nuna wa `[indexer]` adireshin ƙarshen JSON-RPC na gida na `zebrad` da `validator_address`. Ana buƙatar wannan, kuma ba ya amfani da localhost a matsayin tsoho. Backend na zebra yana buƙatar kuma `[indexer.read_state_service]` da `zebrad` 7.0.0 ko sabuwa, wanda aka gina da fasalin `indexer`, kuma kundin yanayinsa yana kan wannan na'ura, domin Zallet ya iya karanta yanayin chain kai tsaye. `indexer.db_path` ya saita backend na Zaino da aka cire kawai: yanzu ana watsi da shi tare da gargaɗi.
 
-Ana iya gina hotuna masu iya sake samarwa ta amfani da [StageX](https://codeberg.org/stagex/stagex/) (Docker 25+, ma'ajiyar hotunan containerd, GNU Make).
+Ana iya gina hotuna masu maimaituwar sakamako da [StageX](https://codeberg.org/stagex/stagex/) (Docker 25+, containerd image store, GNU Make).
 
 ---
 
 ## Yin ƙaura daga zcashd
 
-Ku riƙe tsohon kundin bayanan `zcashd` har sai kun tabbatar da ma'aunin kuɗi kuma kun gwada dawo da ajiyar kwafi.
+Ku riƙe tsohon kundin bayanan `zcashd` har sai kun tabbatar da ma'aunin kuɗi kuma kun gwada dawo da madadin kwafi.
 
 ```bash
 zallet init-wallet-encryption
@@ -194,9 +194,9 @@ zallet migrate-zcash-conf --zcashd-datadir /path/to/zcashd/datadir \
 zallet migrate-zcashd-wallet --zcashd-datadir /path/to/zcashd/datadir
 ```
 
-`migrate-zcashd-wallet` yana cikin gine-ginen da aka gina da fasalin `zcashd-import` kawai. Karanta `wallet.dat` yana buƙatar `db_dump` daga **Berkeley DB 6.2**, sigar da `zcashd` ya yi amfani da ita.
+Ana samun `migrate-zcashd-wallet` ne kawai a gine-ginen da ke da fasalin `zcashd-import`. Karanta `wallet.dat` yana buƙatar `db_dump` daga **Berkeley DB 6.2**, sigar da `zcashd` ya yi amfani da ita.
 
-Bayanan mataki-mataki ga masu gudanarwa: [Jagorar Ƙaura: zcashd zuwa Zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
+Matakan aiki dalla-dalla: [Jagorar Yin Ƙaura: zcashd zuwa Zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
 ---
 
@@ -204,36 +204,34 @@ Bayanan mataki-mataki ga masu gudanarwa: [Jagorar Ƙaura: zcashd zuwa Zebrad/Zal
 
 | | Zallet | zecd | ZODL (Zashi) / Zingo / Zkool | Zebra / Zakura | Zaino |
 |--|--------|------|------------------------------|----------------|-------|
-| Menene shi | Wallet RPC na full node | Sabar wallet mai fifita kariyar sirri | Wallet na masu amfani | Node na yarjejeniyar nodes | Indexer / madadin lightwalletd |
-| Abin da yake maye gurbin | Wallet na `zcashd` | Ba kwafin `zcashd` ne da za a iya sakawa kai tsaye ba | Manhajojin waya/kwamfuta | Node na `zcashd` | `lightwalletd` |
-| Yana buƙatar node na gida | Eh | Eh (Zebra a matsayin tsoho) | A'a (wallet mai sauƙi) | Shi ne node ɗin | Eh |
-| Jituwa da RPC na zcashd | An tsara shi a matsayin hanyar jituwa | Ƙaramin ɓangaren da aka zaɓa kawai | Bai shafi ba | Yanayin jituwa na ɗan ɓangare / Zakura | API daban |
-| Tsarin riƙe kuɗi | Mai gudanarwa yana riƙe maɓallai a cikin `wallet.db` | Sabar da za a iya dawo da ita daga seed | Maɓallan na'urar mai amfani | Babu wallet | Babu maɓallai |
+| Menene shi | Wallet na RPC na full node | Sabar wallet mai fifita masu kariya ta sirri | Wallet na masu amfani | Node na yarjejeniyar nodes | Indexer / madadin lightwalletd |
+| Abin da yake maye gurbi | Wallet na `zcashd` | Ba kwafin `zcashd` kai tsaye ba | Manhajojin wayar hannu/kwamfuta | Node na `zcashd` | `lightwalletd` |
+| Yana buƙatar node na gida | Eh | Eh (Zebra a matsayin tsoho) | A'a (wallet Mai sauki) | Shi kansa node ne | Eh |
+| Dacewar RPC na zcashd | An tsara shi a matsayin hanyar dacewa | Ƙaramin ɓangare da aka zaɓa kawai | Babu | Yanayi na ɗan dacewa / Zakura | API dabam |
+| Tsarin ajiya | Mai gudanarwa yana riƙe da maɓallai a cikin `wallet.db` | Sabar da za a iya dawo da ita da seed | Maɓallai a na'urar mai amfani | Babu wallet | Babu maɓallai |
 
-Zallet da **zecd** duka za su iya kasancewa a gaban Zebra. Ku zaɓi Zallet idan kuna buƙatar tsarin wallet na `z_*` da hanyar ƙaura daga `wallet.dat`. Ku zaɓi zecd idan kuna son sabar da ta fi bayar da kariyar sirri, wadda a bayyane take cewa ba kwafin `zcashd` ba.
-
-Akwai wani samfurin masu amfani daban a [zallet.io](https://www.zallet.io/) mai amfani da wannan suna. Wannan manhaja ba wannan aikin ba ce.
+Zallet da **zecd** duka za su iya kasancewa a gaban Zebra. Ku zaɓi Zallet idan kuna buƙatar tsarin RPC na wallet na `z_*` da hanyar ƙaura daga `wallet.dat`. Ku zaɓi zecd idan kuna son sabar da ta fifita masu kariya ta sirri, wadda a fili ba kwafin `zcashd` ba ce.
 
 ---
 
 ## Shafuka masu alaƙa
 
-- [Cikakkun Nodes](/zcash-tech/full-nodes) — Zebra, Zakura, da node na `zcashd` da aka daina amfani da shi
-- [Zebra Cikakken Node](/zcash-tech/zebra-full-node) — node ɗin da tsohon backend na Zallet ke karantawa
-- [Zakura Node](/zcash-tech/zakura-node) — wani node na daban da ke tabbatar da inganci
-- [Zaino](/zcash-tech/zaino) — indexer da sabar wallet mai sauƙi (ba backend na Zallet ba tun beta.4)
-- [Tsarin Z3](Z3_Stack.md) — tsarin compose na Zebra + Zallet
+- [Full Nodes](/zcash-tech/full-nodes) — Zebra, Zakura, da tsohon node na `zcashd`
+- [Zebra Full Node](/zcash-tech/zebra-full-node) — node ɗin da backend na asali na Zallet ke karantawa
+- [Zakura Node](/zcash-tech/zakura-node) — wani node na daban mai tabbatar da mu'amalar kudi
+- [Zaino](/zcash-tech/zaino) — indexer da sabar wallet Mai sauki (ba backend na Zallet ba tun beta.4)
+- [Tarin Z3](Z3_Stack.md) — tarin compose na Zebra + Zallet
 - [zecd](/zcash-tech/zecd) — wani tsarin sabar wallet a kan librustzcash
 - [ZcashDaidaita Wallet](/zcash-tech/zcash-wallet-syncing) — yadda wallet masu kariya ta sirri ke bincika chain
 - [Viewing Keys](/zcash-tech/viewing-keys)
 
 ## Albarkatu
 
-- [LittafinZallet](https://zcash.github.io/zallet/)
+- [LittafinZallet ](https://zcash.github.io/zallet/)
 - [zcash/zallet a kan GitHub](https://github.com/zcash/zallet)
-- [Fitowar sigogi](https://github.com/zcash/zallet/releases) · [Tarihin canje-canjen v0.1.0-beta.4](https://github.com/zcash/zallet/blob/v0.1.0-beta.4/CHANGELOG.md)
-- [Canje-canjen ma'anar JSON-RPC](https://zcash.github.io/zallet/zcashd/json_rpc.html)
-- [Jagorar ƙaura ta ZecHub](/guides/migration-guide-zcashd-to-zebrad-zallet)
-- [ZecHub Jagorar Pi ta Raspberry (Zebra + Zallet)](/guides/raspberry-pi-4-full-node)
-- [Z3 (tsarin compose na Zebra + Zallet)](https://github.com/ZcashFoundation/z3)
-- [Zcash R&D Discord](https://discord.gg/xpzPR53xtU) — `#wallet-dev`
+- [Sakewa](https://github.com/zcash/zallet/releases) · [bayanan canje-canje na v0.1.0-beta.4](https://github.com/zcash/zallet/blob/v0.1.0-beta.4/CHANGELOG.md)
+- [Ma’anoni na JSON-RPC da aka sauya](https://zcash.github.io/zallet/zcashd/json_rpc.html)
+- [ZecHub jagorar ƙaura](/guides/migration-guide-zcashd-to-zebrad-zallet)
+- [ZecHub Raspberry Jagorar Pi (Zebra + Zallet)](/guides/raspberry-pi-4-full-node)
+- [Z3 (Zebra + Zallet tsarin compose)](https://github.com/ZcashFoundation/z3)
+- [Zcash Bincike da Ci gaba Discord](https://discord.gg/xpzPR53xtU) — `#wallet-dev`

@@ -192,7 +192,6 @@
 |:--|:--|
 | zec.rocks:443 | Τα περιφερειακά endpoints παρατίθενται μαζί του στα na.zec.rocks, eu.zec.rocks, ap.zec.rocks και sa.zec.rocks |
 | zec-node.cakewallet.com:443 | Στον τομέα του Cake Wallet |
-<<<<<<< Updated upstream
 | zec.0xrpc.io:443 | Το διαχειρίζεται το 0xRPC, το οποίο προσφέρει δωρεάν δημόσια endpoints για διάφορες αλυσίδες και ζητά δωρεές για την κάλυψη της χωρητικότητας |
 | zaino.unsafe.zec.rocks:443 | Ένα στιγμιότυπο του Zaino. Πρόσεξε το hostname και αντιμετώπισέ το ως πειραματικό |
 | testnet.zec.rocks:443 | Testnet, με ένα στιγμιότυπο testnet του Zaino καταχωρισμένο στο zaino.testnet.unsafe.zec.rocks |
@@ -200,14 +199,6 @@
 | zec.global | Δημόσιο endpoint zingod από το Zingo Labs. Έλεγξε το status.zec.global. |
 | zero.zec.rocks:443 | zero-indexer (Shielded Labs). Συγχρόνισε όπως συνήθως· οι συναλλαγές turnstile Orchard/Sapling κατευθύνονται σε ένα κοινόχρηστο κέντρο, το οποίο τις δημοσιεύει σε παρτίδες και ανακατεμένες. Κατάσταση attestation στο [ZecBlock](https://zecblock.com/network/attestations). |
 | shield.fastz.cash:443 | Ο διακομιστής zero-indexer του Zcash Labs, με τον ίδιο σχεδιασμό όπως το zero.zec.rocks. |
-=======
-| zec.0xrpc.io:443 | Το διαχειρίζεται η 0xRPC, η οποία προσφέρει δωρεάν δημόσια endpoint για αρκετές αλυσίδες και ζητά δωρεές για την κάλυψη της χωρητικότητας |
-| zaino.unsafe.zec.rocks:443 | Μια εγκατάσταση Zaino. Πρόσεξε το όνομα του host και θεώρησέ την πειραματική |
-| testnet.zec.rocks:443 | Testnet, με μια εγκατάσταση testnet Zaino καταχωρισμένη στο zaino.testnet.unsafe.zec.rocks |
-| rpc.fastz.cash | Δημόσιο δίκτυο ztreamer από το Zcash Labs. Έλεγξε το status.fastz.cash για περιφερειακά endpoint και την κατάστασή τους. |
-| zero.zec.rocks:443 | Λειτουργεί [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): συγχρόνισε όπως συνήθως· οι συναλλαγές Orchard καταλήγουν σε ένα κοινόχρηστο κέντρο που τις δημοσιεύει. Η κατάσταση πιστοποίησης στο [ZecBlock](https://zecblock.com/network/attestations) |
-| shield.fastz.cash:443 | Ο διακομιστής zero-indexer του Zcash Labs, με τον ίδιο σχεδιασμό όπως το zero.zec.rocks |
->>>>>>> Stashed changes
 
 Έλεγχε τους πίνακες ελέγχου αντί να εμπιστεύεσαι αυτή τη λίστα. Οι διαχειριστές έρχονται και φεύγουν, και μια σελίδα σαν κι αυτή παλιώνει.
 

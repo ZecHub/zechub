@@ -190,7 +190,6 @@ ztreamer має відкритий вихідний код і може прац�
 
 | Сервер | Примітки |
 |:--|:--|
-<<<<<<< Updated upstream
 | zec.rocks:443 | Регіональні кінцеві точки наведені поруч: na.zec.rocks, eu.zec.rocks, ap.zec.rocks і sa.zec.rocks |
 | zec-node.cakewallet.com:443 | У домені Cake Wallet |
 | zec.0xrpc.io:443 | Підтримується 0xRPC, який пропонує безкоштовні публічні кінцеві точки для низки ланцюгів і просить пожертви для покриття витрат на потужності |
@@ -200,16 +199,6 @@ ztreamer має відкритий вихідний код і може прац�
 | zec.global | Публічна кінцева точка zingod від Zingo Labs. Перевірте status.zec.global. |
 | zero.zec.rocks:443 | zero-indexer (Shielded Labs). Синхронізуйтеся як зазвичай; транзакції через турнікет Orchard/Sapling надходять до спільного вузла, який публікує їх пакетами та перемішує. Статус атестації: [ZecBlock](https://zecblock.com/network/attestations). |
 | shield.fastz.cash:443 | Сервер zero-indexer від Zcash Labs, із тією самою архітектурою, що й zero.zec.rocks. |
-=======
-| zec.rocks:443 | Поруч наведено регіональні кінцеві точки: na.zec.rocks, eu.zec.rocks, ap.zec.rocks і sa.zec.rocks |
-| zec-node.cakewallet.com:443 | На домені Cake Wallet |
-| zec.0xrpc.io:443 | Сервером керує 0xRPC, який надає безкоштовні загальнодоступні кінцеві точки для низки ланцюгів і просить пожертви на покриття витрат на пропускну здатність |
-| zaino.unsafe.zec.rocks:443 | Екземпляр Zaino. Зверніть увагу на назву хоста та вважайте його експериментальним |
-| testnet.zec.rocks:443 | Тестова мережа; екземпляр Zaino для тестової мережі наведено за адресою zaino.testnet.unsafe.zec.rocks |
-| rpc.fastz.cash | Загальнодоступна мережа ztreamer від Zcash Labs. Регіональні кінцеві точки та їхній стан перевіряйте на status.fastz.cash. |
-| zero.zec.rocks:443 | Працює [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): синхронізація відбувається як завжди; Orchard транзакції надходять до спільного вузла, який їх публікує. Статус атестації: [ZecBlock](https://zecblock.com/network/attestations) |
-| shield.fastz.cash:443 | Сервер zero-indexer від Zcash Labs, побудований за тією самою схемою, що й zero.zec.rocks |
->>>>>>> Stashed changes
 
 Перевіряйте панелі, а не покладайтеся на цей список. Оператори з'являються й зникають, тож така сторінка з часом застаріває.
 
