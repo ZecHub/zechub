@@ -3625,12 +3625,12 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "b6d3cfdaee69c548b1cfb85540897630b31f84a0",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+srvbase",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d",
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
       "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
@@ -3761,12 +3761,12 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "2fb3e9641c2df5cd84187491d6716544ceafe5c7",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565",
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
       "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -5894,12 +5894,12 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "97d0ef9deba83e904da79c847128052779103f16",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d",
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
       "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
@@ -6030,12 +6030,12 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "49a0e9d053df2efaf310b6fdbd71f9ef98397b18",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565",
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
       "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -10434,12 +10434,12 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "eaa2c902ebfcd9c6b965430907983c8fae0a0f45",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+panos-b3+srvbase",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d",
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
       "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
@@ -10570,12 +10570,12 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "82d0e3880c73ebb65519329af057834f29113e8f",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565",
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
       "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -12647,12 +12647,13 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "f816bc30071307cc5a928515e39f842d3677d748",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d"
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
+      "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
       "src": "sha256:5b7e4d0f6d395177aad7d30a86169d9580860924cc9f0f9f453dfe37066f79b2",
@@ -12772,12 +12773,13 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "f816bc30071307cc5a928515e39f842d3677d748",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565"
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
+      "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
       "src": "sha256:ee54fd0aba2a03a90910174e90fed831e0493f7242b5a23b3307d87ade99633d",
@@ -17125,12 +17127,12 @@
     },
     "Zcash_Tech/Zcash_Wallet_Syncing.md": {
       "src": "sha256:ac88ac77b71108ba094b2b1e234ee8b94a28b2516aa509646bf318da89f65a37",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:4d05ebac6a01b1fc6e6e9d64b5d65f64eea84efc904ee5909087e4a9075d307b",
+      "served_hash": "sha256:5f5c3fd902d988e503312c16c8c201bd1dcbe677a94898ff9a298f4556f3a021",
       "served_slug": "zcash-tech/zcash-wallet-syncing"
     },
     "Zcash_Tech/Zebra_Full_Node.md": {
@@ -17169,12 +17171,12 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "1995901925af9940639e909018000e92d8ace949",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+srvbase",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d",
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
       "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
@@ -17305,12 +17307,12 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "6d6087f8a5cace89aa418af61dfd6e9b6ff39d3b",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+handfix+linkrepair+srvbase",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565",
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
       "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -19395,12 +19397,12 @@
     },
     "Zcash_Tech/Zcash_Wallet_Syncing.md": {
       "src": "sha256:ac88ac77b71108ba094b2b1e234ee8b94a28b2516aa509646bf318da89f65a37",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:4d05ebac6a01b1fc6e6e9d64b5d65f64eea84efc904ee5909087e4a9075d307b",
+      "served_hash": "sha256:5f5c3fd902d988e503312c16c8c201bd1dcbe677a94898ff9a298f4556f3a021",
       "served_slug": "zcash-tech/zcash-wallet-syncing"
     },
     "Zcash_Tech/Zebra_Full_Node.md": {
@@ -19439,12 +19441,12 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "f2aafa14a860efc1e72f7e88cf7994af233a15be",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d",
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
       "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
@@ -19575,12 +19577,12 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "f2aafa14a860efc1e72f7e88cf7994af233a15be",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565",
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
       "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -21666,12 +21668,12 @@
     },
     "Zcash_Tech/Zcash_Wallet_Syncing.md": {
       "src": "sha256:ac88ac77b71108ba094b2b1e234ee8b94a28b2516aa509646bf318da89f65a37",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:4d05ebac6a01b1fc6e6e9d64b5d65f64eea84efc904ee5909087e4a9075d307b",
+      "served_hash": "sha256:5f5c3fd902d988e503312c16c8c201bd1dcbe677a94898ff9a298f4556f3a021",
       "served_slug": "zcash-tech/zcash-wallet-syncing"
     },
     "Zcash_Tech/Zebra_Full_Node.md": {
@@ -21710,12 +21712,12 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "78602484135cdfdd4154ddeecc13c8c54a0d3e64",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+srvbase",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d",
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
       "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
@@ -21846,12 +21848,12 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "5b637b685189abd6c97e4e13325c5e2f79f954eb",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565",
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
       "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -23981,12 +23983,12 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "97d0ef9deba83e904da79c847128052779103f16",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d",
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
       "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
@@ -24117,13 +24119,12 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "3336a9152b64b4e8894a412cd8de9a2263b90a77",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-sol parallel-shard v2+srvbase",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "dst": "sha256:7e0e8d897a0e9b4d3aeb571103ac2334c1c33aafd2c7a8a4253d7776f65ad4c4",
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565",
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
       "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -26209,12 +26210,12 @@
     },
     "Zcash_Tech/Zcash_Wallet_Syncing.md": {
       "src": "sha256:ac88ac77b71108ba094b2b1e234ee8b94a28b2516aa509646bf318da89f65a37",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:4d05ebac6a01b1fc6e6e9d64b5d65f64eea84efc904ee5909087e4a9075d307b",
+      "served_hash": "sha256:5f5c3fd902d988e503312c16c8c201bd1dcbe677a94898ff9a298f4556f3a021",
       "served_slug": "zcash-tech/zcash-wallet-syncing"
     },
     "Zcash_Tech/Zebra_Full_Node.md": {
@@ -26253,12 +26254,12 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d",
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
       "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
@@ -26389,12 +26390,12 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "5b637b685189abd6c97e4e13325c5e2f79f954eb",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565",
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
       "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -28427,12 +28428,12 @@
     },
     "Zcash_Tech/Zcash_Wallet_Syncing.md": {
       "src": "sha256:ac88ac77b71108ba094b2b1e234ee8b94a28b2516aa509646bf318da89f65a37",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:4d05ebac6a01b1fc6e6e9d64b5d65f64eea84efc904ee5909087e4a9075d307b",
+      "served_hash": "sha256:5f5c3fd902d988e503312c16c8c201bd1dcbe677a94898ff9a298f4556f3a021",
       "served_slug": "zcash-tech/zcash-wallet-syncing"
     },
     "Zcash_Tech/Zebra_Full_Node.md": {
@@ -28470,12 +28471,13 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "97d0ef9deba83e904da79c847128052779103f16",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d"
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
+      "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
       "src": "sha256:5b7e4d0f6d395177aad7d30a86169d9580860924cc9f0f9f453dfe37066f79b2",
@@ -28595,13 +28597,13 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "5e010993383601ece835e692b9b70da52dca01a6",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "dst": "sha256:b3c8f92d47c65437de30b9d74efe6ee3137dbb8b305abb0a016155bac8f936b5",
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565"
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
+      "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
       "src": "sha256:ee54fd0aba2a03a90910174e90fed831e0493f7242b5a23b3307d87ade99633d",
@@ -30678,12 +30680,12 @@
     },
     "Zcash_Tech/Zcash_Wallet_Syncing.md": {
       "src": "sha256:ac88ac77b71108ba094b2b1e234ee8b94a28b2516aa509646bf318da89f65a37",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:4d05ebac6a01b1fc6e6e9d64b5d65f64eea84efc904ee5909087e4a9075d307b",
+      "served_hash": "sha256:5f5c3fd902d988e503312c16c8c201bd1dcbe677a94898ff9a298f4556f3a021",
       "served_slug": "zcash-tech/zcash-wallet-syncing"
     },
     "Zcash_Tech/Zebra_Full_Node.md": {
@@ -30722,12 +30724,12 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex-regen/gpt-5.6-terra+srvbase",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d",
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
       "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
@@ -30858,12 +30860,12 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "2fb3e9641c2df5cd84187491d6716544ceafe5c7",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565",
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
       "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -32951,12 +32953,12 @@
     },
     "Zcash_Tech/Zcash_Wallet_Syncing.md": {
       "src": "sha256:ac88ac77b71108ba094b2b1e234ee8b94a28b2516aa509646bf318da89f65a37",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:4d05ebac6a01b1fc6e6e9d64b5d65f64eea84efc904ee5909087e4a9075d307b",
+      "served_hash": "sha256:5f5c3fd902d988e503312c16c8c201bd1dcbe677a94898ff9a298f4556f3a021",
       "served_slug": "zcash-tech/zcash-wallet-syncing"
     },
     "Zcash_Tech/Zebra_Full_Node.md": {
@@ -32995,12 +32997,12 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2+srvbase",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d",
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
       "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
@@ -33131,12 +33133,12 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "5b637b685189abd6c97e4e13325c5e2f79f954eb",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565",
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
       "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -35165,12 +35167,12 @@
     },
     "Zcash_Tech/Zcash_Wallet_Syncing.md": {
       "src": "sha256:ac88ac77b71108ba094b2b1e234ee8b94a28b2516aa509646bf318da89f65a37",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:4d05ebac6a01b1fc6e6e9d64b5d65f64eea84efc904ee5909087e4a9075d307b",
+      "served_hash": "sha256:5f5c3fd902d988e503312c16c8c201bd1dcbe677a94898ff9a298f4556f3a021",
       "served_slug": "zcash-tech/zcash-wallet-syncing"
     },
     "Zcash_Tech/Zebra_Full_Node.md": {
@@ -35208,12 +35210,13 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "aabed8b4dff136b636598f05c73980760db31a63",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d"
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
+      "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
       "src": "sha256:5b7e4d0f6d395177aad7d30a86169d9580860924cc9f0f9f453dfe37066f79b2",
@@ -35333,12 +35336,13 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "5b637b685189abd6c97e4e13325c5e2f79f954eb",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565"
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
+      "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
       "src": "sha256:ee54fd0aba2a03a90910174e90fed831e0493f7242b5a23b3307d87ade99633d",
@@ -37415,12 +37419,12 @@
     },
     "Zcash_Tech/Zcash_Wallet_Syncing.md": {
       "src": "sha256:ac88ac77b71108ba094b2b1e234ee8b94a28b2516aa509646bf318da89f65a37",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:4d05ebac6a01b1fc6e6e9d64b5d65f64eea84efc904ee5909087e4a9075d307b",
+      "served_hash": "sha256:5f5c3fd902d988e503312c16c8c201bd1dcbe677a94898ff9a298f4556f3a021",
       "served_slug": "zcash-tech/zcash-wallet-syncing"
     },
     "Zcash_Tech/Zebra_Full_Node.md": {
@@ -37459,12 +37463,12 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-02+codex-ru-editorial-2026-12-03+srvbase",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d",
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
       "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
@@ -37595,12 +37599,12 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "4f330419efc74032568e73e79ea0df2555e9142a",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03+srvbase",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565",
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
       "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -39686,12 +39690,12 @@
     },
     "Zcash_Tech/Zcash_Wallet_Syncing.md": {
       "src": "sha256:ac88ac77b71108ba094b2b1e234ee8b94a28b2516aa509646bf318da89f65a37",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:4d05ebac6a01b1fc6e6e9d64b5d65f64eea84efc904ee5909087e4a9075d307b",
+      "served_hash": "sha256:5f5c3fd902d988e503312c16c8c201bd1dcbe677a94898ff9a298f4556f3a021",
       "served_slug": "zcash-tech/zcash-wallet-syncing"
     },
     "Zcash_Tech/Zebra_Full_Node.md": {
@@ -39730,12 +39734,12 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "b1eb2f5a4ba62c739a4c5dd9ee85500743e442e0",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d",
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
       "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
@@ -39866,12 +39870,12 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "5b637b685189abd6c97e4e13325c5e2f79f954eb",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565",
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
       "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -41937,12 +41941,12 @@
     },
     "Zcash_Tech/Zallet.md": {
       "src": "sha256:8748e5c8a4e03bdd42a82f3fb1cb5198d502ade2f5bde866b16de0cffadc1e9e",
-      "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:9c2a5fe6b9766605d0f1dd4362212ef99f59279e34eef267e83fd417c6798f71",
+      "served_hash": "sha256:b21ef26471ad4557cf83928ad9c37b60bec173a0987875d4a84fbff54685cab6",
       "served_slug": "zcash-tech/zallet"
     },
     "Zcash_Tech/Zcash_Shielded_Assets.md": {
@@ -41957,12 +41961,12 @@
     },
     "Zcash_Tech/Zcash_Wallet_Syncing.md": {
       "src": "sha256:ac88ac77b71108ba094b2b1e234ee8b94a28b2516aa509646bf318da89f65a37",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:4d05ebac6a01b1fc6e6e9d64b5d65f64eea84efc904ee5909087e4a9075d307b",
+      "served_hash": "sha256:5f5c3fd902d988e503312c16c8c201bd1dcbe677a94898ff9a298f4556f3a021",
       "served_slug": "zcash-tech/zcash-wallet-syncing"
     },
     "Zcash_Tech/Zebra_Full_Node.md": {
@@ -42001,12 +42005,12 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "6d291adb9b7f062648847bf5d71d95a41720955b",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "openai/gpt-6-luna+handfix+srvbase",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d",
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
       "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
@@ -42137,12 +42141,12 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "2fb3e9641c2df5cd84187491d6716544ceafe5c7",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565",
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
       "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -44230,12 +44234,12 @@
     },
     "Zcash_Tech/Zcash_Wallet_Syncing.md": {
       "src": "sha256:ac88ac77b71108ba094b2b1e234ee8b94a28b2516aa509646bf318da89f65a37",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:4d05ebac6a01b1fc6e6e9d64b5d65f64eea84efc904ee5909087e4a9075d307b",
+      "served_hash": "sha256:5f5c3fd902d988e503312c16c8c201bd1dcbe677a94898ff9a298f4556f3a021",
       "served_slug": "zcash-tech/zcash-wallet-syncing"
     },
     "Zcash_Tech/Zebra_Full_Node.md": {
@@ -44274,12 +44278,12 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "97d0ef9deba83e904da79c847128052779103f16",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+ukregen+srvbase",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d",
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
       "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
@@ -44410,13 +44414,12 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "1e1f347c9da81e5eaa75536b7cbf86de53a6fd46",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-sol parallel-shard v2+ukregen+srvbase",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "dst": "sha256:f3d16a6716bc557e2e3682459e1eb52a60ef3c71cdc2c09b7cdfc5c21ac76efe",
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565",
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
       "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -46501,12 +46504,12 @@
     },
     "Zcash_Tech/Zcash_Wallet_Syncing.md": {
       "src": "sha256:ac88ac77b71108ba094b2b1e234ee8b94a28b2516aa509646bf318da89f65a37",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:4d05ebac6a01b1fc6e6e9d64b5d65f64eea84efc904ee5909087e4a9075d307b",
+      "served_hash": "sha256:5f5c3fd902d988e503312c16c8c201bd1dcbe677a94898ff9a298f4556f3a021",
       "served_slug": "zcash-tech/zcash-wallet-syncing"
     },
     "Zcash_Tech/Zebra_Full_Node.md": {
@@ -46545,12 +46548,12 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "6ae44f812db74fd21e83fcb66ce903e0be08d52c",
-      "engine": "gt",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
+      "engine": "llm",
       "mode": "full",
-      "tool": "gt-static+srvbase",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d",
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
       "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
@@ -46681,12 +46684,12 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565",
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
       "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -48772,12 +48775,12 @@
     },
     "Zcash_Tech/Zcash_Wallet_Syncing.md": {
       "src": "sha256:ac88ac77b71108ba094b2b1e234ee8b94a28b2516aa509646bf318da89f65a37",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:4d05ebac6a01b1fc6e6e9d64b5d65f64eea84efc904ee5909087e4a9075d307b",
+      "served_hash": "sha256:5f5c3fd902d988e503312c16c8c201bd1dcbe677a94898ff9a298f4556f3a021",
       "served_slug": "zcash-tech/zcash-wallet-syncing"
     },
     "Zcash_Tech/Zebra_Full_Node.md": {
@@ -48816,12 +48819,12 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "2aa876575f4889bb11f59dd426b8dd7357643c17",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d",
+      "served_hash": "sha256:5ac0f76901c0da1cce6dc331042e7b5ffc9bff24e5944ff158755754a6c85a53",
       "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
@@ -48952,12 +48955,12 @@
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
-      "src_commit": "5b637b685189abd6c97e4e13325c5e2f79f954eb",
+      "src_commit": "841b9afab48ec8e9ec76dd0c9d4f4f917f7b376f",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
-      "served_hash": "sha256:7b982033fc6f7036c2eb5c9142626de74bb8eff24be48c9be9c3a6751c8ce565",
+      "served_hash": "sha256:e9fc296be847dd534ee22e5e2f872b3ee2961f33012b8b517b3560210691198a",
       "served_slug": "zero-to-zero-knowledge/hash-functions"
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
