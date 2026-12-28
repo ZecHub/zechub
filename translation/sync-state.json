@@ -13927,8 +13927,8 @@
       "edited": false
     },
     "Using_Zcash/Non-Custodial_Exchanges.md": {
-      "src": "sha256:283146b48f2277652fe059f196e5b57be1f49656456bd1e6221835321854bbf5",
-      "src_commit": "dac28ed9af9c88bd1e1c0299e66eedd9aa2465ff",
+      "src": "sha256:78827c48fdccf0e9e4ca26c8638046cbc9aabd60e4ee0627883f20553555d430",
+      "src_commit": "faa2ee30a164fb814569ad7c222081f4d4e34b34",
       "engine": "llm",
       "mode": "full",
       "tool": "claude-opus-5-5+glossary-stage2+linkrepair+handfix+fa-stage2fix+fa-inherit+stampfix+linkrepair",
@@ -14567,11 +14567,11 @@
       "edited": false
     },
     "Zcash_Tech/Lightwallet_Nodes.md": {
-      "src": "sha256:e8ea55cfd0155141450beb17748eeecf2164f3518e06cf004ae143adf7f4cfbb",
-      "src_commit": "c4d303da4fd1c5c1f650d043edef4d12c5fb3f57",
+      "src": "sha256:688fa93c8ad66df852c5c3c42bf4e876a016c4fe61a9485a5e99a9e71c8d22d4",
+      "src_commit": "faa2ee30a164fb814569ad7c222081f4d4e34b34",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/openai/gpt-6-luna+handfix+fa-stage2fix",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
       "edited": false
     },
     "Zcash_Tech/NU5.md": {
