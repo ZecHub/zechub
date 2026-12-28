@@ -48,7 +48,7 @@
 - Operating System: Android | iOS | Windows | Linux | macOS
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sapling | Ironwood
-- Features: Address Book | Financial Insights | Batch Payments (desktop only) | Payment Request | PepperSync | Shielded Memo | Swaps | TEX Address | Testnet Support | Send to Post-Quantum Address
+- Features: Address Book | Financial Insights | Batch Payments (desktop only) | Payment Request | PepperSync | Shielded Memo | Swaps | TEX Address | Testnet Support | Send to Post-Quantum Address | ZNS NamesF
 - Nym Mixnet: Supported
 - NU8: Compatible
 - Source: Open Source
@@ -602,8 +602,8 @@
 - Devices: Mobile | Desktop
  - Operating System: Android | iOS | macOS
  - Wallet Support: Seed Phrase | 24-Word Seed Phrase | Self-Custodial | Secure Key Storage
- - Pools: Transparent | Shielded (Pool Specification Not Disclosed)
- - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | .zcash Names | Payment Notifications | Biometric Authentication
+ - Pools: Transparent | Ironwood
+ - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | ZNS Names | Payment Notifications | Biometric Authentication
 - NU8: Compatible
  - Stage: Beta
  - Source: Closed Source
@@ -668,6 +668,6 @@
 - Operating System: Linux (x86_64 | aarch64)
 - Wallet Support: Seed Phrase | Wallet Import | Viewing Keys | Cold Signing | Self-Custodial | Unified Address | 24-Word Seed Phrase
 - Pools: Transparent | Orchard | Ironwood
-- Features: Shielded Transactions | Offline Signing (PCZT) | Watch-Only Wallet | Multi Wallet | Pool Transfer (Sapling to Ironwood) | Batch Payouts | Deposit Webhooks | Bitcoin Core-style |JSON-RPC | Testnet Support | Voting | Post-Quantum Transparent Address (Bonsai)  
+- Features: Shielded Transactions | Offline Signing (PCZT) | Watch-Only Wallet | Multi Wallet | Pool Transfer | Batch Payouts | Deposit Webhooks | JSON-RPC | Testnet Support | Voting | Post-Quantum Transparent Address
 - NU8: Compatible
 - Source: Open Source
