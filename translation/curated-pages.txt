@@ -62,6 +62,7 @@ Using_Zcash/Faucets.md
 Using_Zcash/Memos.md
 Using_Zcash/Metamask_Snap.md
 Using_Zcash/Mobile_Top_Ups.md
+Using_Zcash/Moving_Out_Of_Sapling.md
 Using_Zcash/Non-Custodial_Exchanges.md
 Using_Zcash/Payment_Processors.md
 Using_Zcash/Payment_Request_URIs.md
