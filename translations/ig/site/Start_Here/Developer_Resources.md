@@ -14,8 +14,8 @@ Nchịkọta teknụzụ ahụ gbanwere nke ukwuu n'afọ 2026. zcashd, nke na-a
 | Oyi akwa | Ihe ị ga-eji | Malite na |
 |:--|:--|:--|
 | Full node | Zebra ma ọ bụ Zakura | [Akwụkwọ Zebra](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
-| E-akpa ego [wallet] full node | Zallet, nọ na beta | [Akwụkwọ Zallet](https://zcash.github.io/zallet/) |
-| Sava e-akpa ego light | Zaino ma ọ bụ lightwalletd | [Zaino](https://github.com/zingolabs/zaino), [lightwalletd](https://github.com/zcash/lightwalletd) |
+| Full node wallet | Zallet, nọ na beta | [Akwụkwọ Zallet](https://zcash.github.io/zallet/) |
+| Sava e-akpa ego light | Nhọrọ dị iche iche | [Peeji Lightwallet](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
 | Ọbá akwụkwọ e-akpa ego | Crates librustzcash | [librustzcash](https://github.com/zcash/librustzcash) |
 | Mkpanaaka | SDKs Android na iOS | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | Nkọwapụta | Nkọwapụta protocol na ZIPs | [zips.z.cash](https://zips.z.cash) |
@@ -74,23 +74,19 @@ Maka cryptography dị n'okpuru, gụọ [Akwụkwọ halo2](https://zcash.githu
 
 ## Testnet
 
-Testnet bụ chain dị iche nwere mkpụrụ ego [coins] na-enweghị uru, nke a na-akpọ TAZ. Ma Zebra na Zakura nwere ike ịgba megide ya, nduzi [testnet](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html) na-akọwakwa nhazi node.
+Testnet bụ chain dị iche nwere mkpụrụ ego na-enweghị uru, nke a na-akpọ TAZ. Ma Zebra na Zakura nwere ike ịgba megide ya, nduzi [testnet](https://zechub.wiki/using-zcash/testnet) na-akọwakwa nhazi node.
 
-[testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/) bụ block explorer testnet na-arụ ọrụ, nke nwere nke mainnet kwekọrọ na ya na [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/).
+[testnet.zecblock.com](https://testnet.zecblock.com/) bụ block explorer testnet na-arụ ọrụ sitere na ZecBlock (nke bụbu CipherScan), nke nwere nke mainnet kwekọrọ na ya na [zecblock.com](https://zecblock.com/). E depụtara [REST API](https://api.testnet.zecblock.com/v1/blocks) testnet ya na njedebe lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) na [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
-Inweta TAZ bụ akụkụ siri ike, n'ihi na faucets ejikọrọ na akwụkwọ ochie akwụsịla ịza. [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz) bụ faucet obodo na-agba “node, e-akpa ego na onye na-egwụputa [miner] nke ya”, na-akwụ “ntapụ z2z nke e chebere echebe”, ma jiri “proof [proof] ọrụ ihe nchọgharị kama onye na-enye captcha” chekwaa arịrịọ. Ọ bụ open source n'okpuru MIT. Ọ bụrụ na ọ naghị adị, jụọ na Zcash R&D Discord, nke bụ ihe akwụkwọ Zcash n'onwe ya tụrụ aro.
-
-## Akwụkwọ nkuzi izugbe
-
-[Zcash Documentation](https://zcash.readthedocs.io/en/latest/) ka bụ otu ebe kasị saa mbara, na-ekpuchi echiche protocol, njikọta na ịgwụputa [mining]. Jiri nlezianya gụọ ya. E debere ụdị ya dabere na zcashd, ya mere akụkụ ụfọdụ ya na-akọwa node na-adịghị agba ọzọ, ebe akụkụ protocol na light client ka bara uru. [Ihe Nlereanya Egwu App E-akpa ego Zcash](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html) dị ebe ahụ kwesịrị ịgụ tupu ịmepụta ihe ọ bụla metụtara Nzuzo [privacy] onye ọrụ.
-
-Ọ bụrụ na ị bụ onye ọhụrụ na blockchains n'ozuzu, [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook) bụ nkwado a na-enyekarị maka ntọala ha na-ekekọrịta, ọ bụkwa n'efu ịgụ ya dum. Ọ naghị ekpuchi Azụmahia nke e chebere echebe.
+Lee ibe Faucet anyị maka inweta TAZ: [ebe a](https://zechub.wiki/using-zcash/faucets)
 
 ## Ngwá ọrụ ndị ọzọ ndị onye mmepụta kwuru maka ha
 
 [Arti](https://docs.rs/arti/latest/arti/) bụ mmejuputa Rust nke Tor, nke zcash_client_backend ji eziga okporo ụzọ e-akpa ego. [Tailscale](https://github.com/tailscale/tailscale) na-apụta maka ijikọta na node ị na-agba n'onwe gị. [warp2](https://github.com/hhanh00/warp2) bụ mmejuputa sync ngwa ngwa nke Hanh, n'agbanyeghị na emelitebeghị ya kemgbe 2023.
 
 Ọ bụrụ na ị na-ewu ihe site n’aka onye nnọchi anya AI maka ide koodu [AI coding agent], [Zcash Nkà Onye Nnọchi Anya](/guides/zcash-agent-skills) na-ekpuchi Zcash Labs' zcash-skills: ndetu gbasara nhazi teknụzụ dị ugbu a [current stack] (Zakura, Ironwood, light clients, zcash.js) nke onye nnọchi anya ahụ na-agụ tupu o dee koodu. Lelee ụbọchị ha e kwadoro megide ibe network upgrade.
+
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) nwere ZIP vector ule adreesị 320 TEX, gụnyere ntinye na-adịghị mma nke ndị parser na-akọwahie, yana codec ntụaka (MIT).
 
 ## Obodo na mmemme
 
@@ -106,4 +102,4 @@ Edobere ha n'ihi na isiokwu ochie na-ejikọ ha, nakwa n'ihi na ha ka bụ ntụ
 
 Ọ bụrụ na ị nwere akụrụngwa ị ga-agbakwunye, ma ọ bụ hụ ihe ebe a nke ochiela, mepee issue ma ọ bụ pull request. Ndị otu anaghị enwe ike mgbe niile idebe ihe niile n'oge, ịkọkwa ihe ị zutere na-enyere aka iduzi nduzi ndị ahụ.
 
-**Emelitere ikpeazụ:** Ọgọọst 2026
+**Emelitere ikpeazụ:** Disemba 2026

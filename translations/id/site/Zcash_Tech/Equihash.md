@@ -97,7 +97,7 @@ Aturan lain yang penting bagi penambang:
 
 - **April 2016:** tulisan dari Zcash Company berjudul [Mengapa Equihash?](https://zodl.com/why-equihash/) menyatakan bahwa menurut mereka ASIC yang hemat biaya tidak mungkin hadir "dalam waktu dekat", dan mereka mungkin akan mengubah proof of work lagi jika menemukan kelemahan pada Equihash.
 - **November 2016:** analisis [Openwall](https://www.openwall.com/articles/Zcash-Equihash-Analysis) mencatat bahwa Equihash membutuhkan banyak memori, tetapi tidak bersifat sekuensial dalam penggunaan memori. Analisis itu memperkirakan perangkat keras penambangan khusus akan muncul "jika/ketika insentif yang dirasakan sudah cukup besar".
-- **Mei 2018:** Bitmain [mengumumkan](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) Antminer Z9 mini, ASIC untuk Equihash, yang dijadwalkan dikirim pada Juni. [Zcash Foundation](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/) menyatakan akan meneliti resistansi ASIC dan menyiapkan ZIP jika dianggap perlu. Zcash Company [menyatakan](https://zodl.com/zcash-company-statement-on-asics/) bahwa mereka tidak mengambil posisi teknis saat mengirimkan Overwinter dan Sapling, tetapi akan mempertimbangkan peningkatan yang melalui proses ZIP.
+- **Mei 2018:** Bitmain [mengumumkan](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) Antminer Z9 mini, ASIC untuk Equihash, yang dijadwalkan dikirim pada Juni. [Zcash Foundation](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/) menyatakan akan meneliti resistansi ASIC dan menyiapkan ZIP jika dianggap perlu. Zcash Company [menyatakan](https://zodl.com/zcash-company-statement-on-asics/) bahwa mereka tidak mengambil posisi teknis saat mengirimkan Overwinter dan Sapling, tetapi akan mempertimbangkan peningkatan yang melalui proses ZIP.
 - **Juni 2018:** di Zcon0, Montreal, sebuah panel tata kelola komunitas yang dijalankan oleh Zcash Foundation memberikan suara 45 banding 19 untuk tidak memprioritaskan resistansi ASIC, dan 38 banding 26 untuk meneliti opsi jangka panjang ([CoinDesk](https://www.coindesk.com/tech/2018/06/28/zcash-votes-against-asic-resistance-in-boon-for-big-miners/)).
 - **Hasilnya:** tidak ada perubahan. Spesifikasi protokol saat ini tetap menetapkan n = 200 dan k = 9. Koin lain yang menggunakan kembali parameter Zcash memilih langkah mereka sendiri. Misalnya, Bitcoin Gold [mengumumkan pada Juni 2018](https://www.bitcoingold.org/equihash-btg-our-new-pow-algorithm/) bahwa mereka akan beralih ke Equihash dengan n = 144 dan k = 5.
 
@@ -177,7 +177,7 @@ Jawaban: (1) 512 posisi yang masing-masing sepanjang 21 bit, dan 512 × 21 bit =
 
 [ASIC Kripto Terbaru Bitmain Dapat Menambang Zcash (CoinDesk, Mei 2018)](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)
 
-[Peran Zcash Foundation dalam Perdebatan Resistansi ASIC Zcash (Mei 2018, arsip)](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)
+[Peran Zcash Foundation dalam Perdebatan Resistansi ASIC Zcash (Mei 2018, arsip)](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)
 
 [Pernyataan Zcash Company tentang ASIC (Mei 2018)](https://zodl.com/zcash-company-statement-on-asics/)
 

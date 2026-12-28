@@ -1,105 +1,63 @@
-# Zero to Zero Knowledge: Nunya ƒe Gadzraɖoɖi Nyawo
+# Zero to Zero Knowledge: Gadraɖoɖi nya ƒe ŋkuɖoɖo
 
-**Series:** Zero to Zero Knowledge
+**Series:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Nunya ƒe gadzraɖoɖi nyawo [Mnemonic seed phrases] doa alɔ na cryptocurrency ƒe akpa vevi aɖe — **ɖokui ƒe asikplɔwɔwɔ [self-custody]**.  
-Egbe míesrɔ ale si wogbea gadzraɖoɖi nya ɖe eme eye wozae le gakotoku [wallet]wo me.
+Gadraɖoɖi nya si wogayɔ hã be nya siwo zɔna na nuŋlɔɖi, nye nya ƒe ɖoɖo si ƒo secret la ɖe go, eye wò to eme la gakotoku tsɔna wɔ eƒe safuiwo katã. Ame si le nya sia si la le ga la ƒe ŋusẽ te, eya ta esia nye eɖokui ƒe asi me dzidzenu ƒe gɔmeɖoanyi. Page sia ɖe gɔme ale si woɖoa nya sia ɖe anyi, ale si wòzu safuiwo kple gaɖoƒe ƒe dzesiwo, kple ale si nàwɔe nyuie la.
 
----
+## Gadraɖoɖi nya la ƒe nɔnɔme
 
-## Nukae Nye Nunya ƒe Gadzraɖoɖi Nyawo?
+Gakotoku geɖewo zɔna kple **BIP-39** ɖoɖo. Nya ƒe ɖoɖo la dzea egɔme tso data si wowɔ le random me, si woyɔna be entropy. Entropy si sɔ gbɔ wu la, nya ƒe ɖoɖo la lolo wu:
 
-Wode gagbɔɖoɖi nyawo [Recovery phrases] ƒe gɔme le **BIP-39** ƒe ɖoɖowɔwɔ nu, si nye gagbɔɖoɖi nya ƒome si wozã wu egbe.
+| Entropy | Checksum | Nya |
+|---|---|---|
+| bits 128 | bits 4 | 12 |
+| bits 256 | bits 8 | 24 |
 
-Gagbɔɖoɖi nyawo ƒe wɔwɔ dzea egɔme kple **dzodzro [randomness]** ƒe dzidzenu. Entropy geɖe fia dedienyenye geɖe. Wobu be **128 bits** ƒe entropy de na zãlawo ƒe akpa gãtɔ.
+BIP-39 hã ɖoɖo nya ƒe ŋkeke siwo le wo dome. Zcash gakotoku geɖewo zãna nya 24; kpɔ wò gakotoku me be nànya ŋkeke si wòwɔ.
 
-![Seed phrase concept](/content-images/FooM3qWWACgrwzn-f222c4081f.webp)
+## Ale si wowɔna nya 12 ƒe ɖoɖo
 
-Le entropy gɔmedzeƒe ƒe didime nu la, gagbɔɖoɖi nya la anɔ nya **12 va se ɖe 24** ƒe didime.
+1. **Wɔ entropy.** Gakotoku la tsɔ random ƒe mɔ nyuitɔ aɖe wɔna bits 128.
+2. **Tsɔ checksum kpe eŋu.** Etsɔ SHA-256 xɔ entropy la, eye etsɔ hash la ƒe bits 4 gbãtɔwo kpe eŋu. Checksum la naa gakotoku la nya typing vodada geɖe le wògaɖoɖo me.
+3. **Ma ɖe bits 11 ƒe ƒuƒoƒo me.** Bits 132 (128 + 4) la ma ɖe ƒuƒoƒo 12 siwo me bits 11 le.
+4. **Tsɔ nya ɖo woƒe nɔƒe.** Ƒuƒoƒo sia ƒe nɔmba nye 0 va se 2047, eye esia tia nya ɖeka tso BIP-39 nya ƒe ŋɔŋlɔgbalẽ me, si nya 2,048 pɛ le. Nya ƒe ŋɔŋlɔgbalẽ siawo le gbe geɖe me.
 
----
+Esi wòwu la, nya ƒe ɖoɖo si ame ŋu ate ŋu axlẽ nɔnɔme le, si woŋlɔna ɖe agbalẽ dzi eye woŋlɔe ake.
 
-## Ɖoɖoɖo Kple Ɖoɖoɖo: Ale Si Wogbea Nya 12 ƒe Gadzraɖoɖi Nya
+## Tso nya ƒe ɖoɖo me yi seed me eye yi gaɖoƒe ƒe dzesiwo me
 
-### 1. Gbe Entropy
-Míedzea egɔme kple entropy **128 bits** ƒe gbegbe.
+1. **Nya ƒe ɖoɖo me yi seed me.** BIP-39 tsɔ nya ƒe ɖoɖo la ɖoa ɖe eme, eye wòwɔe zu seed si bytes 64 (bits 512) le, to PBKDF2 (HMAC-SHA512, round 2,048) me. Wòate ŋu atsɔ passphrase kpe eŋu; passphrase bubu awɔ gakotoku si le vevie bubu.
+2. **Seed me yi master key me.** Le Zcash, ZIP 32 wòtsɔ seed la wɔna master key kple ɖoɖonu code, to BLAKE2b zãzã me. Ɖoɖonu code la naa gakotoku la dze viŋutsu safuiwo ɖo le tree ƒe ɖoɖo me.
+3. **Safuiwo me yi gaɖoƒe ƒe dzesiwo me.** Tso gaɖoɖo safui ɖe sia ɖe me la, gakotoku la dze ŋutinya nukpɔsafui si sɔ kplee, kple fexexe gaɖoƒe ƒe dzesi siwo hiã la.
 
-### 2. Tsɔ Checksum Kpee
-Míetsɔ **SHA256** hea entropy la. Hash sia ƒe bits gbãtɔ aɖewo zu checksum la.  
-Esia na dzesi si nye tɔxɛ na míawo ƒe entropy.
+Safui ƒe wɔwɔ nye deterministic: nya ƒe ɖoɖo ma ke la wɔna safui ma ke ɖesiaɖe, le ɖoɖo ma ke me. Esia wɔna be nàte ŋu agbugbɔ wò nuwo ɖe gakotoku bubu si sɔe me.
 
-![Entropy + Checksum diagram](/content-images/FooNoOEXgAAu-g6-613238fa7e.webp)
+## Zcash ƒe nɔnɔme veviwo
 
-### 3. Ma Ƒe Akpa 11-bitwo
-Bits 132 blibo la (entropy 128 kple checksum 4) mae ɖe akpa 11 bits ƒe akpa-akpa me.
+ZIP 32 ɖoɖo safui ƒe dɔwɔwɔ si yi hierachy me na Zcash ƒe ɣaɣla gaƒuƒoƒowo. Esi wozã tree ƒe ɖoɖo me dze safuiwo la, **nukpɔ** kple **gazazã** ŋusẽ ate ŋu ama ɖe asi me le tree ƒe akpa aɖe me, ne womeɖe master seed la fiana o. Tso gazazãsafui la gakotoku dze esiawo:
 
-### 4. Ɖe Nya Ƒe Ƒomea Ɖo
-11-bit ƒe ƒoƒo siawo dometɔ ɖe sia ɖe trɔna zu decimal xexlẽme (0-2047).  
-BIP-39 ƒe nya ƒomeawo me nya **2048** koe le tututu (English, Spanish, Chinese, kple bubuawo).
+- **nukpɔsafui blibo**, si kpɔ gaɖoɖo siwo gbɔna kple siwo dzo,
+- **nukpɔsafui si gbɔna**, si kpɔ gaɖoɖo siwo gbɔna ko,
+- **fexexe gaɖoƒe ƒe dzesiwo** ƒe set na Sapling kple Orchard gaƒuƒoƒowo.
 
-Wozã xexlẽme siawo be woakpɔ nya si sɔ kple wo le nya ƒomea me.
+Gakotokuwo hã dze *internal* gaɖoƒe ƒe dzesiwo na woƒe dɔwɔwɔwo, abe change xɔxɔ alo transparen ga auto-ɣaɣlaxɔxɔ ene; esiawo le gaɖoƒe ƒe dzesi siwo nàtsɔ na amesiwo xɔa ga la gbɔ.
 
-![Word mapping example](/content-images/FooN9rfXEBoQuU2-d11331fc0a.webp)
+## Gakotoku ƒe dzogbenyenye
 
-**Nɔnɔmetata:** Fifia míexɔ gagbɔɖoɖi nya 12 si wɔ dzodzro eye amegbetɔ ate ŋu axlẽ!
+Zcash gakotoku la ele be wòascan blockchain la, be yeakpɔ wò didienuwo. **Dzogbenyenyeƒe gaɖoɖowo ƒuƒoƒe** nye gaɖoɖowo ƒuƒoƒe si me wowɔ gakotoku la. Kpɔe ɖe nya ƒe ɖoɖo la ŋu: ne wògbugbɔ nuwo ɖo kple dzogbenyenye si sɔ la, mehiã be nàscan ɖoɖonu blibo la o; ne dzogbenyenye la le megbe akpa, ga aɖewo ate ŋu abu.
 
----
+## Ale si nàwɔ gadraɖoɖi nya la nyuie
 
-## Tso Gagbɔɖoɖi Nya Me -> Seed -> Fexexe ƒe Gaɖoƒe Ƒe Dzesiawo
+- **Ŋlɔe ɖe agbalẽ alo metal dzi** eye nàde ɖe teƒe si me internet mele o, le teƒe siwo le dedie geɖe.
+- **Mègana ame aɖeke nè le eŋu o**, mèŋlɔe ɖe website me alo dɔe ɖe message me o. Gakotoku ƒe hadɔwɔƒe alo support agent aɖeke mehiãe o.
+- **Mègadee ɖe foto, notes app alo cloud storage me o.**
+- **Dze backup la kpɔ** to gakotoku yeye me nuwo gbɔgbugbɔ ɖoɖo me kple ga sue, hafi nàlɔ̃ eŋu.
+- **De passphrase la ɖe dedie** le eɖokui me ne èzãa passphrase; ne èbu eŋu la, wòabu ga la hã.
 
-Kple gagbɔɖoɖi nya la, gakotoku atee agbe safuiwo be woawɔ fexexe [payment] ƒe gaɖoƒe ƒe dzesiwo [addresses] kple gakotoku ƒe akonta vovovowo.
+## Nu siwo nàxlẽ kpeɖeŋu
 
-Safui siwo wogbe la nye **deterministic** — gbedodonu ma ke ɣeaɣi kpɔa dzenu ma ke.
-
-### Seed Ƒe Gbebetata
-Wokpɔ gakotoku ƒe seed la tso nunya ƒe nya la me kple **Key Derivation Function (KDF)**:
-
-- Le **Bitcoin** me: PBKDF2  
-- Le **Zcash** me: Blake2b-256/512
-
-Esia doa **64-byte (512-bit)** ƒe seed.
-
-![Seed to master keys](/content-images/FooOuumXEAgcBm1-dc7c66b84a.webp)
-
-### Afi Ƒe Safuiwo
-Womaa seed la ɖe 32-byte ƒe ƒoƒo eve me:
-- **Afi Ƒe Gazazãsafui [Master Spending Key]**
-- **Afi Ƒe Ɖoɖonu ƒe Kode [Master Chain Code]**
-
-Wozã esiawo le **Hierarchical Deterministic (HD) Wallets** me be woakpɔ vi safuiwo.
-
----
-
-## Zcash Ƒe Tɔxɛwo (ZIP-32)
-
-Le Zcash me la, woate ŋu ade **nukpɔsafui [viewing] ƒe mɔɖeɖe** alo **gazazãsafui [spending] ƒe mɔɖeɖe** ɖe asi ɖeɖe na ati ƒe akpa suewo me tɔwo, eye esia magblẽ afi ƒe seed la o.
-
-**ZIP-32** ɖe hierarchical deterministic safui ƒe gbebetata ƒe ɖoɖowɔwɔ si wotrɔ be wanasɔ kple Zcash ƒe ɣaɣla [privacy] ƒe tɔxɛwo gɔme.
-
-Tso **Expanded Spending Key** me la, míekpɔ:
-- Full Viewing Key
-- Incoming Viewing Key
-- Fexexe ƒe gaɖoƒe ƒe dzesiwo ƒe ƒoƒo
-
-Safui ƒe gbebetata ƒome vovovowo wɔa gota ƒe gaɖoƒe ƒe dzesiwo siwo dze be woana na dɔlilawo le ɣaɣla [shielded] ƒe gaƒuƒoƒo [pools]wo katã me (Sapling kple Orchard).
-
-![Zcash key derivation hierarchy](/content-images/FooPKd4XEBUQhJ6-af133c01bf.webp)
-
-Zcash hã dea **emexɔ ƒe gaɖoƒe ƒe dzesiwo** alɔ na gakotoku ƒe dɔwɔwɔwo abe Auto-Shielding ene.
-
----
-
-## Nuƒoƒowo
-
-- [ZIP-32: Ɣaɣla ƒe Hierarchical Deterministic Gakotokuwo](https://zips.z.cash/zip-0032)  
-- [Zcash Protocol Ƒe Ɖoɖowɔwɔ (NU5)](https://zips.z.cash/protocol/protocol.pdf)  
-- [Ɣaɣla-le-gɔmedze me gakotokuwo ƒe nukpɔkpɔ](https://zechub.wiki)
-
----
-
-**Ɖeɖefɔ ƒe Dzetugbe Tso ZecHub (@ZecHub) Gbɔ**  
-https://x.com/ZecHub/status/1624125037945946145
-
----
-
-*Wotsɔ ɖeɖefɔ ƒe Zero to Zero Knowledge dzetugbe la ƒe nya wɔ axa sia na ZecHub wiki la.*
+- [ZIP 32: Gakotoku ɣaɣla ƒe hierachy deterministic safuiwo](https://zips.z.cash/zip-0032)
+- [Zcash Ɖoɖo ƒe nɔnɔme](https://zips.z.cash/protocol/protocol.pdf)
+- [BIP-39: Nya ƒe ɖoɖo si wozãna tsɔ wɔa deterministic safuiwo](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
+- [Ga ƒe gbugbɔxɔxɔ](/using-zcash/recovering-funds)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): series la katã

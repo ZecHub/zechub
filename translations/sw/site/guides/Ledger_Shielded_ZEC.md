@@ -8,11 +8,11 @@
 
 ## Kwa ufupi
 
-* Tangu 23 Septemba 2026, Ledger Wallet Desktop inaunga mkono ZEC ya faragha [shielded]. Akaunti moja ya Zcash ina salio la uwazi [transparent] na salio la faragha [private] katika bwawa la Ironwood.
+* Tangu 23 Septemba 2026, Ledger Wallet Desktop inaunga mkono ZEC ya faragha. Akaunti moja ya Zcash ina salio la uwazi na salio la faragha katika bwawa la Ironwood.
 * Kwa sasa, ni kwa kompyuta ya mezani pekee. Usaidizi wa simu umetangazwa kuwa “unakuja hivi karibuni”.
-* Unahitaji Nano S Plus, Nano X, Stax au Flex (si Nano S ya asili), Ledger Wallet Desktop 4.21+ na programu ya hivi karibuni ya Zcash.
-* Bofya **Washa faragha** mara moja: Ledger yako husafirisha ufunguo wa kutazama [viewing key] ili programu ya kompyuta ya mezani iweze kupata fedha zako za faragha. Funguo za kutumia pesa [spending keys] haziondoki kamwe kwenye kifaa.
-* Pokea kwenye anwani ya faragha [private address] (u1...) unapoweza. Kuhamisha ZEC kutoka salio lako la uwazi hadi la faragha kunawezekana, lakini huunganisha hayo mawili.
+* Unahitaji Nano S Plus, Nano X, Stax au Flex (si Nano S ya asili), toleo jipya zaidi la Ledger Wallet Desktop (angalau 4.25.0) na programu ya Zcash toleo la 3.12.0 au jipya zaidi. Matoleo ya zamani hayawezi kusaini miamala ya Zcash tangu NU7 (6 Novemba 2026), na matoleo ya programu yaliyo kabla ya 3.12.0 hayakubali kitambulisho cha tawi cha NU8 (NU8 itawashwa kwenye block ya 3,685,000, tarehe 17 Desemba 2026).
+* Bofya **Washa faragha** mara moja: Ledger yako husafirisha ufunguo wa kutazama ili programu ya kompyuta ya mezani iweze kupata fedha zako za faragha. Funguo za kutumia pesa haziondoki kamwe kwenye kifaa.
+* Pokea kwenye anwani ya faragha (u1...) unapoweza. Kuhamisha ZEC kutoka salio lako la uwazi hadi la faragha kunawezekana, lakini huunganisha hayo mawili.
 * Kila utumaji hukaguliwa na kutiwa sahihi kwenye skrini ya Ledger. Kagua anwani hapo, herufi kwa herufi.
 
 ## Maelezo ya Msingi [Core Explanation]
@@ -32,9 +32,9 @@ Tarehe 23 Septemba 2026, Ledger iliongeza usaidizi wa asili wa faragha kwa ZEC k
 ## Maandalizi
 
 - Kifaa cha Ledger kinachoendesha programu ya Zcash: Nano S Plus, Nano X, Stax au Flex. Programu ya sasa ya Zcash haijaundwa kwa ajili ya Nano S ya asili.
-- Wallet Desktop ya Ledger 4.21 au toleo la baadaye, iliyopakuliwa kutoka [ledger.com](https://www.ledger.com) pekee. Mwongozo huu ulitumia toleo la 4.24.0.
-- Programu ya hivi karibuni ya Zcash kwenye Ledger yako (3.9.4 wakati mwongozo huu ulipoandikwa).
-- Kiasi kidogo cha ZEC kwa ajili ya majaribio. Kila hatua hapa chini ilifanywa kwenye mainnet kwa 0.001 ZEC. Kila muamala hugharimu ada [fee] ndogo ya mtandao (0.00015 ZEC katika jaribio letu).
+- Toleo la hivi karibuni la Ledger Wallet Desktop, angalau 4.25.0, lililopakuliwa kutoka [ledger.com](https://www.ledger.com) pekee. ZEC za faragha zilianza kutumika katika toleo la 4.21, lakini toleo la 4.25.0 ndilo la kwanza kusaini kwa kutumia kitambulisho cha tawi la makubaliano cha NU7 ([ledger-live#23671](https://github.com/LedgerHQ/ledger-live/pull/23671)). NU7 iliwashwa kwenye block ya 3,543,405 tarehe 6 Novemba 2026. Toleo la 4.33.0 ndilo la kwanza ambalo kisaini cha Zcash ([device-signer-kit-zcash 0.12.0](https://github.com/LedgerHQ/device-sdk-ts/blob/main/packages/signer/signer-zcash/CHANGELOG.md)) kina usaidizi wa kitambulisho cha tawi la NU8. Ledger haijachapisha toleo la chini kabisa la Desktop kwa ajili ya NU8, kwa hiyo sasisha hadi toleo jipya zaidi. Picha za skrini katika mwongozo huu zilipigwa kwa kutumia toleo la 4.24.0.
+- Programu ya Zcash ya toleo la 3.12.0 au jipya zaidi kwenye Ledger yako. Toleo la 3.10.0 lilikuwa la kwanza kukubali kitambulisho cha tawi la makubaliano cha NU7, na toleo la 3.12.0 ndilo la kwanza kukubali kitambulisho cha NU8 ([app changelog](https://github.com/LedgerHQ/app-zcash/blob/main/CHANGELOG.md)). Mwongozo huu uliandikwa kwa kutumia toleo la 3.9.4.
+- Kiasi kidogo cha ZEC kwa ajili ya majaribio. Kila hatua hapa chini ilifanywa kwenye mainnet kwa 0.001 ZEC. Kila muamala hugharimu ada ndogo ya mtandao (0.00015 ZEC katika jaribio letu).
 - Kirai chako cha kurejesha cha maneno 24 kibaki kwenye karatasi. Kamwe usikiandike kwenye kompyuta wala kukishiriki.
 
 ## Mwongozo wa Hatua kwa Hatua (Wallet Desktop ya Ledger)
@@ -96,7 +96,7 @@ Tarehe 23 Septemba 2026, Ledger iliongeza usaidizi wa asili wa faragha kwa ZEC k
 - ZEC ya faragha kwenye Ledger ni ya desktop pekee kwa sasa (ilikaguliwa tarehe 15 Oktoba 2026).
 - Salio la faragha la Wallet ya Ledger hutumia bwawa la Ironwood.
 - Ledger inasema unaweza kushiriki ufikiaji wa kusoma pekee wa historia yako ya miamala na mshauri wa kodi. Mtu yeyote aliye na ufunguo wako wa kutazama anaweza kuona historia yako ya faragha, kwa hiyo ushiriki kwa makusudi pekee.
-- Skrini za kifaa katika mwongozo huu zilinaswa kwa kutumia emulator ya Speculos ya Ledger (Nano S Plus) inayotumia programu ya Zcash 3.9.4, iliyounganishwa na Wallet Desktop ya Ledger 4.24.0 kwenye mainnet ya Zcash. Ledger halisi huendesha programu hiyohiyo na huonyesha skrini zilezile.
+- Skrini za kifaa katika mwongozo huu zilinaswa kwa kutumia emulator ya Speculos ya Ledger (Nano S Plus) inayotumia programu ya Zcash 3.9.4, iliyounganishwa na Wallet Desktop ya Ledger 4.24.0 kwenye mainnet ya Zcash. Ledger halisi huendesha programu hiyohiyo na huonyesha skrini zilezile. Matoleo yote mawili yalitangulia NU7, kwa hiyo sakinisha matoleo yaliyoorodheshwa chini ya Maandalizi.
 
 ## Usaidizi Zaidi
 

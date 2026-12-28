@@ -91,9 +91,10 @@ ___
 
 - Sito web: [Gemini](https://gemini.com)
 - Coppie: ALL/ZEC
-- Supporta: Prelievi trasparenti, schermati e unificati, Orchard da novembre 2025
+- Supporta: Trasparenti | Depositi schermati a un indirizzo unificato emesso da Gemini (da novembre 2026) | Prelievi schermati e unificati
 - Tempo di deposito: 10 minuti
-- Ironwood: Prelievi schermati supportati, pool non indicato
+- Ironwood: Supportati per depositi e prelievi schermati
+___
 
 ### [HTX](https://www.htx.com)
 

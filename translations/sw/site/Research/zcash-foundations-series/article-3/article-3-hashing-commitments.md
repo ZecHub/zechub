@@ -5,11 +5,11 @@
 
 ### Jinsi ya kufunga siri hadharani na usiweze kamwe kudanganya kuihusu
 
-> **Mfululizo:** *Zcash kutoka Kanuni za Msingi* . **Makala ya 3 . Hashing na Commitment**
-> **Hadhira:** wanaoanza. Tunajenga juu ya [Makala ya 1 (nyuga zenye kikomo)](article-1-finite-fields.md) na [Makala ya 2 (mikondo duaradufu)](article-2-elliptic-curves.md), lakini intuisheni inajitegemea.
-> **Utakachobaki nacho:** ufahamu wazi wa vitendakazi vya hash [hash functions], maana halisi ya “kuficha” na “kufunga,” na jinsi Zcash hutengeneza commitment za dokezo zinazotia nanga kila malipo ya faragha [private payment].
+> **Mfululizo:** *Zcash kutoka Kanuni za Msingi* . **Makala ya 3 . Hashing na Commitments**
+> **Hadhira:** wanaoanza. Tunajenga juu ya [Makala ya 1 (nyuga zenye kikomo)](../article-1/article-1-finite-fields) na [Makala ya 2 (mikondo duaradufu)](../article-2/article-2-elliptic-curves), lakini intuisheni inajitegemea.
+> **Utakachobaki nacho:** ufahamu wazi wa vitendakazi vya hash [hash functions], maana halisi ya “kuficha” na “kufunga,” na jinsi Zcash hutengeneza commitments za dokezo zinazotia nanga kila malipo ya faragha.
 
-Katika [Makala ya 0](article-0-shielded-transaction.md) tulieleza “bahasha ya kiajabu iliyofungwa”: kitu unachoweza kubandika kwenye ubao wa umma kinachothibitisha kuwa bahasha ipo huku kikificha kilichomo, na ambacho huwezi kamwe kukibadilisha baadaye. Tuliahidi kueleza jinsi kitu kama hicho kinavyowezekana. Hii ndiyo makala hiyo. Tunahitaji viambato viwili: **vitendakazi vya hash** na **commitment**.
+Katika [Makala ya 0](../article-0/article-0-shielded-transaction) tulieleza “bahasha ya kiajabu iliyofungwa”: kitu unachoweza kubandika kwenye ubao wa umma kinachothibitisha kuwa bahasha ipo huku kikificha kilichomo, na ambacho huwezi kamwe kukibadilisha baadaye. Tuliahidi kueleza jinsi kitu kama hicho kinavyowezekana. Hii ndiyo makala hiyo. Tunahitaji viambato viwili: **vitendakazi vya hash** na **commitment**.
 
 ---
 

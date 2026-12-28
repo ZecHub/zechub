@@ -14,7 +14,7 @@ E guzobere ọrụ Onye Ndu Nchekwa nke usoro gburugburu nke Zcash site n'ikike 
 
 ## ZCG Mmemme Nchekwa na Mkpughe Adịghị Ike
 
-Mmemme Nchekwa na Mkpughe Adịghị Ike nke [ZCG](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) na-enye usoro maka mkpughe a haziri ahazi nke adịghị ike nchekwa n'ofe usoro gburugburu Zcash.
+Mmemme Nchekwa na Mkpughe Adịghị Ike nke [ZCG](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) mechiri na Mee 26, 2026, tinyere mmemme ụgwọ ọrụ maka ịkọ adịghị ike ya. A ga-emeso akụkọ e tinyere tupu mmechi ahụ dịka usoro mbụ siri dị. Usoro ikpughe n'ụzọ kwesịrị ekwesị ka na-anabata akụkọ adịghị ike e zigara n'ezi okwukwe site n'usoro nzuzo kwesịrị ekwesị. Hụ [ọkwa mmechi nke ZCG](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855) maka nkọwa.
 
 ## Mmelite Nchekwa Ndị Na-adịbeghị Anya (2026)
 

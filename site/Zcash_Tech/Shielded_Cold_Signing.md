@@ -335,7 +335,7 @@ On its own, though, a Ledger device is blank with respect to any specific crypto
 A Ledger device is blank with respect to any specific cryptocurrency therefore it needs an application that knows that currency’s cryptography. For Zcash there have been two generations:
 
 - The original Zondax-built “Zcash Shielded” app, used with companion wallets such as Zkool and being withdrawn on 5 November 2026 and,
-- Ledger’s newer Zcash app (3.9.4+), used natively by Ledger Wallet Desktop 4.21+ for Ironwood shielded ZEC.
+- Ledger’s newer Zcash app, used natively by Ledger Wallet Desktop for Ironwood shielded ZEC. Since NU7 it needs app 3.10.0+ and Ledger Wallet Desktop 4.25.0+, and since NU8 (block 3,685,000) app 3.12.0+ and the latest Desktop.
 
 The key isolation model below applies to both.
 
@@ -424,7 +424,7 @@ The app running inside the Ledger never sees or produces anything beyond the spe
 
 Ledger's latest Zcash integration provides a concrete example of how shielded transaction construction and security-critical signing can be separated between companion software and a hardware wallet.
 
-With Ledger Wallet Desktop 4.21+ and the Zcash device app 3.9.4+, users can send and receive Ironwood shielded ZEC directly through Ledger Wallet Desktop. The integration supports private-to-private transfers, shielding from the transparent pool, unshielding to the transparent pool, private receiving addresses, and memos. Transactions are verified and signed on the Ledger device rather than relying solely on information presented by the computer.
+With the latest Ledger Wallet Desktop (4.25.0+ for NU7) and the Zcash device app 3.12.0+ (3.10.0+ for NU7; 3.12.0 is the first that accepts the NU8 branch ID), users can send and receive Ironwood shielded ZEC directly through Ledger Wallet Desktop. The integration supports private-to-private transfers, shielding from the transparent pool, unshielding to the transparent pool, private receiving addresses, and memos. Transactions are verified and signed on the Ledger device rather than relying solely on information presented by the computer.
 
 A key part of this architecture is the separation of viewing and spending capabilities. During private balance synchronization, the Ledger exports a Unified Full Viewing Key (UFVK), which is stored locally on the computer. The UFVK allows Ledger Wallet Desktop to detect relevant shielded transactions and determine the wallet's balance, but it does not provide the authority to spend the funds. The security-critical spending authority remains on the Ledger device, which performs the final signing operation. This creates a clear boundary between the computer, which manages wallet state and constructs transactions, and the hardware device, which protects the capability required to authorize spending.
 

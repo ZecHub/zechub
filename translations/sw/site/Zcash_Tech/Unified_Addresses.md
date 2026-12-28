@@ -1,169 +1,166 @@
-# Anwani za Umoja (Unified Addresses)
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Unified_Addresses.md)
 
-> Anwani moja inayotoa njia kadhaa za kukulipa. Pochi yako (wallet) na pochi ya mtumaji huchagua kiotomatiki njia bora zaidi.
+# Uthibitishaji wa Anwani Jumuishi (unified address; UA) (ZIP 316)
 
-## Kwa kifupi
+## Kwa ufupi
 
-- Anwani ya Umoja (Unified Address, UA) hujumuisha vipokezi kadhaa, kama vile vipokezi vya faragha (shielded) na vya uwazi (transparent), katika mfuatano mmoja.
-- Pochi ya mtumaji huchagua kipokezi cha faragha zaidi inachounga mkono. Mpangilio ni Orchard, kisha Sapling, halafu kipokezi cha uwazi.
-- UA lazima iwe na angalau kipokezi kimoja cha faragha (ZIP 316, toleo la 0).
-- UAs za mainnet huanza na `u1`. Rasimu ya toleo la ZIP ingebadilisha hili, kwa hiyo angalia ZIP ikiwa unategemea viambishi awali.
+- Anwani jumuishi (UA) ni mfuatano mmoja unaobeba kipokezi kimoja au zaidi: cha uwazi (transparent), Sapling, au Orchard.
+- Usimbuaji una hatua nne: Bech32m, ubadilishaji wa kinyume wa F4Jumble, ukaguzi wa ujazaji, na uchanganuzi wa vipokezi.
+- Mfuatano unaoweza kusimbuliwa bado unaweza kuwa batili. ZIP 316 inaorodhesha kanuni ambazo kila programu inayotumia anwani lazima itekeleze.
+- Anwani zinazoanza na `u1` hufuata Revision 0 ya ZIP 316, ambayo iko Hai. Revision 2 inaongeza viambishi awali vya `zu` na `tu`, na bado ni Rasimu kufikia Desemba 2026.
+- Hakuna aina ya kipokezi cha Ironwood. Tangu NU6.3, pochi hutuma malipo ya kipokezi cha Orchard kwenye bwawa la Ironwood.
 
-## Kwa nini ilianzishwa
+## Maelezo ya Msingi
 
-Kabla ya UAs, watu walilazimika kuchagua kati ya anwani za uwazi, Sapling na Orchard, na watumaji walihitaji kujua bwawa (pool) gani mpokeaji alitumia. UA huondoa hitaji hilo la kuchagua: unashiriki anwani moja, na aina mpya za vipokezi zinaweza kuongezwa baadaye bila kutoa muundo mpya wa anwani.
+Huu ni mwongozo wa kujifunzia. Haujumuishi kisimbuaji wala maktaba ya malipo. Kwa chochote kinachoshughulikia fedha halisi, fuata [ZIP 316](https://zips.z.cash/zip-0316) na utumie utekelezaji unaodumishwa uliounganishwa hapa chini.
 
-## Hali ya ZIP 316
+### Kwa nini kusimbua Bech32m hakutoshi
 
-| Toleo | Hali | Kiambishi awali cha anwani ya mainnet |
-|---|---|---|
-| Toleo la 0 | Inatumika | `u1` (HRP `u`) |
-| Toleo la 1 | Limeondolewa | Halitumiki |
-| Toleo la 2 | Rasimu | `zu` kwa anwani za faragha pekee, `tu` kwa anwani zenye kipokezi cha uwazi |
+Anwani Jumuishi huandikwa kwa Bech32m, lakini baiti zilizomo ndani zimevurugwa. Kabla ya kusimba, ZIP 316 hutumia mgeuzo unaoweza kutenduliwa unaoitwa **F4Jumble** kwa mzigo wote wa data. Mabadiliko yoyote kwenye mzigo wa data huathiri sehemu yake yote.
 
-Toleo la 2 halijapitishwa. Katika rasimu hiyo, anwani ya `zu` huenda isiwe na vipokezi vya uwazi, jambo linalowawezesha watu kutambua kwa kuangalia tu iwapo anwani inaweza kuvuja taarifa on-chain. Pia hubadilisha viambishi awali vya funguo za kutazama kuwa `uvf` na `uvi`. Hadi litakapopitishwa, maelezo yote hapa chini yanaeleza toleo la 0.
+Hii hulinda dhidi ya mashambulizi mawili. Katika shambulizi moja, mshambuliaji hutengeneza anwani inayolingana na yako katika herufi za kwanza na za mwisho. Katika jingine, mshambuliaji hubadilisha anwani yako ili bado iweze kusimbuliwa lakini ikose kipokezi chake cha faragha. F4Jumble hufanya mashambulizi yote mawili kuwa ghali zaidi kwa kiasi kikubwa.
 
-## Vipi kuhusu Ironwood?
-
-ZIP 316 haifafanui kipokezi tofauti cha Ironwood. Kwa mujibu wa mwongozo wa [ZODL kuhusu Ironwood](https://support.zodl.com/article/56-what-is-the-ironwood-shielded-pool), fedha zako zilizopo za faragha hubaki katika Orchard hadi uzihamishe; anwani zako hazibadiliki. Tazama [Ironwood](/zcash-tech/ironwood).
-
-## Kwa wasanidi programu: muundo wa UA
-*Huu ni mwongozo wa kujifunza, si kifungua data kilichofungashwa wala maktaba ya malipo ya kunakili na kubandika. Unaeleza muundo wa Anwani ya Umoja ili uweze kuelewa jinsi maktaba zinazodumishwa zinavyofanya kazi ndani ya mfumo. Kwa chochote kinachoshughulikia fedha halisi, fuata vipimo vya [ZIP-316](https://zips.z.cash/zip-0316) na utekelezaji rasmi uliounganishwa hapa chini.*
-
-### Muhtasari
-
-Anwani ya Umoja (UA) ni mfuatano mmoja wa anwani unaobeba kipokezi kimoja au zaidi: **cha uwazi**, **Sapling** au **Orchard**. Pochi inayolipa huchagua kipokezi bora zaidi inachounga mkono.
-
-Fikiria UA kama bahasha iliyofungwa yenye kadi kadhaa zilizo na lebo. Kila kadi huwakilisha njia tofauti ya kukufikia. Ili kukagua anwani, programu lazima:
-
-1. **Ifungue bahasha:** Isimbue mfuatano wa maandishi.
-2. **Irekebishe mpangilio wa vilivyomo:** Itendue uchanganyaji wa kinga (**F4Jumble**).
-3. **Isome kila kadi:** Itoe vipokezi vya kibinafsi.
-4. **Itumie sheria za itifaki:** Ipuuze au ikatae vipengee kulingana na safu ya misimbo ya aina yake.
-
----
-
-### Kwa nini “kusimbua Bech32m tu” hakutoshi
-
-UA hutumia usimbaji wa maandishi wa Bech32m, lakini kusimbua Bech32m pekee hakufichui vipokezi vinavyoweza kutumika.
-
-ZIP-316 huchanganya kimakusudi sehemu ya data kwa kutumia **F4Jumble** kabla ya kuisimba. ZIP inaeleza malengo mawili ya F4Jumble: ukinzani wa karibu dhidi ya shambulio la second-preimage na kutoweza kubadilishwa kwa namna isiyoidhinishwa. Kwa vitendo, hali hii hufanya iwe vigumu sana kubadilisha sehemu ya anwani huku kiambishi awali na kiambishi tamati vikiendelea kuonekana kuwa halali.
-
-> **Kanuni muhimu:** Kinga dhidi ya uwezo wa kubadilisha data hufanya kazi tu ikiwa programu yako itatekeleza mchakato mzima wa kusimbua na kuthibitisha. Kusimbua kwa sehemu huondoa usalama huku kukiacha hatari yote.
-
----
-
-### Mchakato wa kusimbua, hatua kwa hatua
+Ulinzi huu hufanya kazi tu ikiwa programu yako inatekeleza kila hatua na ukaguzi wa usimbuaji.
 
 ### Hatua ya 1: Simbua Bech32m na ukague mtandao
-- **Sehemu inayosomeka na binadamu (HRP):** `u` hutambulisha mainnet; `utest` hutambulisha testnet. *(UAs za mainnet huanza na `u1`, ambapo `1` ni kitenganishi cha Bech32. Hili ni toleo la 0 la ZIP; toleo la 2 la rasimu hutumia viambishi awali tofauti.)*
-- **Kikomo cha urefu:** Bech32m ya kawaida hutumia kikomo cha herufi 90. Kwa kawaida UAs huzidi kikomo hiki, kwa hiyo ukaguzi wa kawaida wa urefu lazima uzimwe kwenye kisimbuaji.
-- Badilisha maneno ya Bech32m ya biti 5 kuwa baiti za kawaida za biti 8.
 
-### Hatua ya 2: Tendua F4Jumble
-F4Jumble ni mtandao wa Feistel wa raundi 4 uliojengwa kwa kutumia BLAKE2b:
-- **Urefu wa nusu ya kushoto:** baiti `min(64, floor(length / 2))`. Kikomo cha baiti 64 kinalingana na ukubwa wa juu zaidi wa matokeo ya BLAKE2b. Nusu ya kulia ina sehemu iliyobaki ya data.
-- **Vitendaji vya hash:** Hubadilishana kati ya G na H kwa kutumia lebo zisizobadilika za ubinafsishaji (`UA_F4Jumble_G` na `UA_F4Jumble_H`).
-- **Mpangilio wa raundi:** Usimbaji wa kuelekea mbele hutumia G(0) → H(0) → G(1) → H(1). Ugeuzaji (kutendua uchanganyaji) hutumia H(1) → G(1) → H(0) → G(0).
-- **Ukaguzi wa masafa:** Kataa ingizo lililo nje ya mipaka ya ukubwa wa sehemu ya data ya ZIP-316.
+- Soma sehemu inayosomeka na binadamu (HRP), maandishi kabla ya `1` ya mwisho. Kwa Revision 0, ni `u` kwenye Mainnet na `utest` kwenye Testnet. Anwani za Mainnet huanza na `u1`.
+- Thibitisha jumla ya ukaguzi ya Bech32m. Kataa mifuatano ambayo jumla yake ya ukaguzi ni sahihi kwa Bech32 pekee.
+- Kataa mifuatano inayochanganya herufi kubwa na ndogo.
+- Zima kikomo cha herufi 90 cha kiwango asili cha Bech32 kwa sababu anwani jumuishi kwa kawaida huwa ndefu zaidi.
+- Geuza thamani za biti 5 kuwa baiti za biti 8. Biti zozote zilizobaki lazima ziwe sifuri, zisizidi nne.
 
-### Hatua ya 3: Ondoa ujazaji na uthibitishe HRP
-Kabla ya kuchanganya data, kisimbaji huongeza baiti 16 zenye HRP, kisha hujaza nafasi iliyobaki kwa sufuri.
-- Ondoa baiti 16 za mwisho baada ya kutendua uchanganyaji.
-- Thibitisha kuwa HRP iliyopachikwa inalingana na mtandao unaotarajiwa (`u` au `utest`). Hili huzuia anwani za testnet kukubaliwa kimakosa kwenye mainnet.
+### Hatua ya 2: Geuza F4Jumble kinyume
 
-### Hatua ya 4: Toa vipokezi
-Sehemu ya data iliyobaki ina vipengee vya `(typecode, length, content)`, ambapo msimbo wa aina na urefu huhifadhiwa kama nambari za compact-size (baiti moja kwa thamani ndogo). Misimbo ya aina ya vipokezi inayojulikana:
+F4Jumble ni muundo wa Feistel wenye raundi 4, uliojengwa kwa kutumia kitendakazi cha heshi cha BLAKE2b.
 
-| Msimbo wa aina | Aina ya kipokezi       | Urefu wa maudhui |
-| :------- | :------------------ | :------------- |
-| `0x00`   | Cha uwazi (P2PKH) | Baiti 20       |
-| `0x01`   | Cha uwazi (P2SH)  | Baiti 20       |
-| `0x02`   | Sapling             | Baiti 43       |
-| `0x03`   | Orchard             | Baiti 43       |
+- **Urefu wa ingizo:** ZIP 316 hukubali baiti 38 hadi 4,194,368. Revision 0 awali iliweka kiwango cha chini kuwa baiti 48; kiwango chochote kati ya hivyo kinaruhusiwa kwa anwani ya Revision 0.
+- **Gawanya:** sehemu ya kushoto ina baiti `min(64, floor(length / 2))`; sehemu ya kulia ni baiti zilizobaki.
+- **Vitendakazi vya heshi:** G na H hutumia viambishi awali vya ubinafsishaji `UA_F4Jumble_G` na `UA_F4Jumble_H`, vikifuatwa na nambari ya raundi na, kwa G, kaunta ya block.
+- **Mpangilio:** Usimbaji hutumia G(0), H(0), G(1), H(1). Usimbuaji hutumia H(1), G(1), H(0), G(0).
 
-Zaidi ya hizi, ZIP-316 huhifadhi safu mbili zaidi kwa ajili ya uoanifu wa baadaye:
+### Hatua ya 3: Kagua na uondoe ujazaji
 
-- **`0xC0`–`0xDF` (metadata isiyohitaji kueleweka):** Wateja lazima wapuuze vipengee vya metadata wasivyovitambua katika safu hii.
-- **`0xE0` na `0xE1` (metadata ya muda wa kuisha iliyotengewa na inayohitaji kueleweka):** Sajili ya sasa ya ZIP-316 imetenga misimbo hii kwa urefu wa block na muda wa kuisha kwa anwani. Wateja lazima waelewe vipengee hivi au wakatae anwani.
-- **`0xE2`–`0xFC` (metadata isiyotengewa inayohitaji kueleweka):** Wateja lazima wakatae anwani wakikutana na kipengee wasichokitambua katika safu hii.
+Kabla ya kuvuruga data, kisimbaji huongeza baiti 16 mwishoni: HRP katika herufi ndogo za ASCII, iliyojazwa kwa baiti sifuri.
 
-Kwa aina za vipokezi zinazojulikana, thibitisha kuwa urefu uliosimbwa unalingana na urefu wa maudhui uliobainishwa kwa aina hiyo. Kwa vipengee vya metadata, tumia urefu wa compact-size uliosimbwa ili kubaini urefu wa maudhui. Kataa vipengee vilivyokatika au baiti zozote za ziada mwishoni.
+- Linganisha baiti 16 za mwisho na ujazaji unaotarajia kwa HRP kutoka hatua ya 1.
+- Ikiwa hazilingani, kataa anwani; zikilingana, ziondoe.
 
-**Mpangilio unaopendelewa wa vipokezi.** Anwani ikishachanganuliwa kwa mafanikio, pochi au kifaa cha malipo kinapaswa kuchagua kipokezi bora zaidi kwa mpangilio huu: Orchard, kisha Sapling, halafu kipokezi cha uwazi.
+### Hatua ya 4: Changanua vipengee
 
----
+Baiti zilizobaki ni orodha ya vipengee `(typecode, length, content)`. Nambari ya aina na urefu ni nambari za compactSize zinazotumia baiti moja kwa thamani ndogo. Zote mbili lazima ziwe zisizozidi `0x2000000`. Kataa thamani kubwa zaidi.
 
-### Kanuni za lazima za kukataa ZIP-316
+| Nambari ya aina | Kipokezi | Urefu wa maudhui |
+|---|---|---|
+| `0x00` | Cha uwazi (P2PKH) | Baiti 20 |
+| `0x01` | Cha uwazi (P2SH) | Baiti 20 |
+| `0x02` | Sapling | Baiti 43 |
+| `0x03` | Orchard | Baiti 43 |
 
-**Kusimbua kwa mafanikio hakumaanishi kuwa anwani ni halali.** Pochi rasmi za Zcash hukataa kabisa anwani zinazokiuka kanuni zifuatazo. Vifaa vya wavuti lazima pia vizikatae ili kuzuia hitilafu za malipo:
+Hakikisha urefu wa kila kipokezi kinachojulikana unalingana na jedwali. Kataa vipengee vilivyokatika na baiti za ziada mwishoni.
 
-- **Kukosekana kwa vipokezi vya faragha:** Anwani **lazima** iwe na angalau kipokezi kimoja cha Sapling au Orchard. UA iliyo na vipokezi vya uwazi pekee si halali kwa mujibu wa ZIP-316.
-- **Misimbo ya aina inayojirudia:** Kila aina ya kipokezi inaweza kutokea mara moja tu, au chini ya hapo.
-- **Misimbo ya aina isiyopangwa:** Vipokezi lazima viwekwe kwa mpangilio wa misimbo ya aina inayopanda kwa uthabiti.
-- **Vipokezi vya uwazi vinavyokinzana:** UA inaweza kuwa na P2PKH au P2SH, lakini **kamwe isiwe na vyote viwili**.
-- **Vipengee au ujazaji usio sahihi:** Viambishi awali vya mtandao visivyolingana, sehemu za data zilizokatika au urefu usiolingana lazima visababishe kukataliwa mara moja.
-- **Misimbo ya aina isiyotambulika:** Wateja lazima wapuuze vipengee wasivyovitambua isipokuwa vipengee vilivyo katika safu ya metadata inayohitaji kueleweka (`0xE0`–`0xFC`), ambavyo lazima wavikatae wasipovitambua. Katika sajili ya sasa, `0xE0` na `0xE1` zimetengewa aina za muda wa kuisha, huku `0xE2`–`0xFC` zikiwa hazijatengewa. Bila kujali hili, kataa anwani yoyote isiyofuata kanuni za lazima za uhalali zilizo hapo juu, ikiwemo sharti la kuwa na kipokezi cha Sapling au Orchard.
+### Ni kipokezi kipi cha kulipia
 
----
+Mtumaji lazima atumie aina ya kipokezi anayoipendelea zaidi kati ya zile anazotumia: Orchard, kisha Sapling, halafu cha uwazi. ZIP 316 hairuhusu watumiaji kubadilisha mpangilio huu isipokuwa katika majaribio ambayo wamechagua kushiriki.
 
-### Mbinu bora kwa wasanidi programu
+Maboresho mawili ya mtandao yanaathiri kinachofuata:
 
-- **Linganisha vipokezi vilivyochanganuliwa, si mfuatano ghafi.** Simbua anwani kwanza kabla ya kuangalia usawa.
-- **Tumia maktaba zinazodumishwa kwa chochote kinachoshughulikia fedha.** Kusanya crates rasmi za Rust (kama vile `zcash_address`) ili WebAssembly badala ya kusambaza visimbuaji maalum vya JavaScript.
-- **Kuwa mwangalifu unapoandika vichanganua data mwenyewe.** Ukiandika kimoja kwa ajili ya kujifunza, kichukulie kama mradi wa mafunzo na kijaribu dhidi ya vekta rasmi zilizo hapa chini kabla ya kukiamini kwa jambo lolote.
+- **NU6.3 (Julai 28, 2026).** Malipo kwa kipokezi cha nje cha Orchard lazima yaende kwenye bwawa la Ironwood ([ZIP 326](https://zips.z.cash/zip-0326)). Muundo wa anwani haukubadilika.
+- **NU8 (Desemba 17, 2026).** Hakuna thamani mpya inayoweza kuingia kwenye bwawa la Sapling, kwa hiyo pochi zinaweza kufadhili matokeo ya Sapling kutoka kwenye madokezo ya Sapling pekee. Pochi zinapaswa pia kuacha kuweka vipokezi vya Sapling katika anwani jumuishi mpya ([ZIP 219](https://zips.z.cash/zip-0219)).
 
----
+### Kanuni za kukataa anwani za `u1`
 
-### Vipimo rasmi na utekelezaji rejea
+Kataa anwani nzima ikiwa mojawapo ya yafuatayo ni kweli:
 
-- **[ZIP-316: Anwani za Umoja na Funguo za Kutazama](https://zips.z.cash/zip-0316)**
-- **[crate ya zcash_address (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/zcash_address)**
-- **[crate ya f4jumble (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/f4jumble)**
-- **Vekta rasmi za majaribio:**
-  - [Vekta za majaribio za F4Jumble](https://github.com/zcash/librustzcash/blob/main/components/f4jumble/src/test_vectors.rs)
-  - [Vekta za majaribio za Anwani za Umoja](https://github.com/zcash/librustzcash/blob/main/components/zcash_address/src/kind/unified/address/test_vectors.rs)
+- **Hakuna kipokezi cha faragha.** Anwani ya Revision 0 inahitaji angalau kipokezi kimoja cha Sapling au Orchard. Kipengee kisichotambulika hakihesabiwi.
+- **Nambari za aina zinazorudiwa.** Kila nambari ya aina inaweza kutokea mara moja tu.
+- **Mpangilio usio sahihi.** Vipengee lazima viwe katika mpangilio wa kupanda wa nambari za aina.
+- **Vipokezi viwili vya uwazi.** Anwani inaweza kuwa na P2PKH au P2SH, lakini si vyote viwili.
+- **Maudhui batili.** Kila kipokezi kinachotambuliwa lazima kiwe halali kulingana na kanuni zake za usimbaji.
+- **Muundo usio sahihi.** Hii inajumuisha ujazaji usio sahihi, urefu usio sahihi, vipengee vilivyokatika na baiti za ziada mwishoni.
+- **Nambari ya aina inayopaswa kueleweka.** Vipengee kuanzia `0xE0` hadi `0xFC` haviruhusiwi katika anwani ya Revision 0, hata kama programu yako inajua maana yake.
 
----
+Puuza vipengee vingine usivyovitambua. Kanuni hii huruhusu pochi za zamani kusoma anwani zenye aina mpya zaidi za vipokezi.
 
-## Maswali ya kawaida
+### Vipengee vya metadata
 
-<FaqItem q="Do I need a new address after Ironwood?">
+Nambari za aina kuanzia `0xC0` hadi `0xFC` zimehifadhiwa kwa metadata, yaani, maelezo ambayo si kipokezi. Mtumaji hapaswi kamwe kuchagua kipengee cha metadata kama mahali pa kutuma malipo.
 
-Hapana. ZODL inasema kuwa anwani zilizopo hazibadiliki.
+| Nambari ya aina | Maana | Cha kufanya kwenye anwani |
+|---|---|---|
+| `0xC0` | Urefu wa block wa siku ya kuzaliwa, kwa funguo za kutazama pekee | Puuza |
+| `0xC1`, `0xC2` | Data ya utoaji wa funguo, kwa funguo kamili za kutazama pekee | Puuza |
+| `0xC3` hadi `0xDF` | Haijagawiwa | Puuza |
+| `0xE0` | Urefu wa block wa mwisho wa muda wa anwani | Kwa Revision 2 pekee: itekeleze, au kataa anwani |
+| `0xE1` | Muda wa mwisho wa anwani | Kwa Revision 2 pekee: itekeleze, au kataa anwani |
+| `0xE2` | Ulinganifu wa faharasa ya baada ya quantum, kwa funguo za kutazama pekee | Hairuhusiwi kwenye anwani |
+| `0xE3` hadi `0xFC` | Haijagawiwa | Kataa anwani |
 
-</FaqItem>
+### Mabadiliko ya Revision 2
 
-<FaqItem q="Can a UA contain only a transparent receiver?">
+Revision 2 ya ZIP 316 ni Rasimu, kwa hiyo maelezo yanaweza kubadilika. Revision 1 iliondolewa.
 
-Si katika toleo la 0. Lazima iwe na angalau kipokezi kimoja cha Sapling au Orchard, na UA yenye vipokezi vya uwazi pekee si halali.
+| | Revision 0 | Revision 2 `zu` | Revision 2 `tu` |
+|---|---|---|---|
+| Kiambishi awali cha Mainnet | `u1` | `zu1` | `tu1` |
+| Vipokezi vya uwazi | Si lazima | Haviruhusiwi | Vinaruhusiwa |
+| Kipokezi cha faragha kinahitajika | Ndiyo | Kwa vitendo, ndiyo | Hapana |
+| Metadata ya mwisho wa muda | Hairuhusiwi | Inaruhusiwa | Inaruhusiwa |
 
-</FaqItem>
+Viambishi awali vipya humwezesha mtu kuona kupitia herufi za mwanzo ikiwa anwani inaweza kupokea fedha za uwazi.
 
-<FaqItem q="Will my u1 address stop working if revision 2 is adopted?">
+NU8 pia ilianzisha matokeo ya uwazi yanayolindwa na sahihi za baada ya quantum (PQ). [ZIP 273](https://zips.z.cash/zip-0273), ambayo pia ni Rasimu, inayapa nambari ya aina ya kipokezi ya muda `0x04` yenye baiti 33 za maudhui. Wazalishaji wanaweza kukiweka tu katika anwani ya `tu`, peke yake au pamoja na kipokezi cha Orchard. Kwa anwani za kizingiti (sahihi nyingi) za ZIP 48, kipokezi cha PQ lazima kiwe kipokezi pekee.
 
-ZIP haisemi. Toleo la 2 ni rasimu, kwa hiyo hakuna kilichobadilika bado. Fuata ZIP na maelezo ya matoleo ya pochi yako.
+### Ushauri kwa wasanidi programu
 
-</FaqItem>
+- **Tumia maktaba zinazodumishwa kwa fedha halisi.** Kwa programu ya wavuti, fikiria kukompaili crate ya Rust `zcash_address` hadi WebAssembly badala ya kuandika kisimbuaji katika JavaScript.
+- **Linganisha vipokezi vilivyosimbuliwa.** Mifuatano miwili tofauti ya anwani jumuishi inaweza kuwa na kipokezi kimoja, kwa hiyo kulinganisha mifuatano pekee kunaweza kukosa ulinganifu.
+- **Onyesha sehemu ya kutosha ya anwani.** Ukifupisha anwani jumuishi kwenye skrini, ZIP 316 inahitaji kuonyesha angalau herufi 20 za mwanzo.
+- **Jaribu kwa kutumia vielelezo rasmi.** Ichukulie kichanganuzi ulichoandika mwenyewe kama mradi wa kujifunzia hadi kipitishe majaribio hayo.
 
-<FaqItem q="Can I decode a UA with a plain Bech32m decoder?">
-
-Hapana. Sehemu ya data huchanganywa kwa F4Jumble kabla ya kusimbwa, kwa hiyo unahitaji mchakato kamili wa ZIP 316. Tumia maktaba inayodumishwa kwa chochote kinachoshughulikia fedha.
-
-</FaqItem>
-
----
-
-## Istilahi
+### Istilahi
 
 | Istilahi | Maana |
-| :----------------------- | :-------------------------------------------------------------------- |
-| **Anwani ya Umoja (UA)** | Mfuatano mmoja wa anwani unaojumuisha mabwawa mengi ya vipokezi. |
-| **Kipokezi** | Aina mahususi ya mahali pa kupokea malipo (cha uwazi, Sapling au Orchard). |
-| **Bech32m** | Mpangilio wa usimbaji wa maandishi unaotumika kwa mifuatano ya UA. |
-| **HRP** | Sehemu inayosomeka na binadamu au kiambishi awali cha mtandao (`u` au `utest`). |
-| **F4Jumble** | Algoriti ya kuficha data inayoweza kutenduliwa na inayohakikisha uadilifu wa anwani. |
-| **Msimbo wa aina** | Nambari katika kila kipengee inayobainisha aina ya kipokezi katika sehemu ya data. |
-| **Uwezo wa kubadilisha data** | Kubadilisha baiti za anwani bila idhini na bila kugunduliwa. |
+|---|---|
+| Unified address (UA) | Mfuatano mmoja wa anwani wenye kipokezi kimoja au zaidi |
+| Receiver | Data inayohitajika kumlipa mtu kwa kutumia itifaki maalumu |
+| Item | Ingizo moja katika anwani jumuishi: kipokezi au kipande cha metadata |
+| Typecode | Nambari inayotambulisha aina ya kipengee |
+| Consumer | Programu inayosoma anwani, kama pochi inayotuma |
+| Producer | Programu inayounda anwani |
+| HRP | Sehemu inayosomeka na binadamu, kiambishi awali kinachotaja aina ya anwani na mtandao |
+| Bech32m | Usimbaji wa maandishi unaotumiwa kwa mifuatano ya anwani jumuishi |
+| F4Jumble | Hatua ya kuvuruga data inayoweza kutenduliwa, inayolinda anwani jumuishi dhidi ya kubadilishwa |
+| Malleability | Uwezo wa kubadilisha anwani kuwa nyingine halali bila funguo za mmiliki wake |
 
-Tazama pia: [Funguo za Kutazama](/zcash-tech/viewing-keys) · [Ironwood](/zcash-tech/ironwood) · [Kichunguzi cha block kinaweza kuona nini kwenye Zcash](/zcash-tech/what-a-block-explorer-can-see)
+## Picha / Mfano
+
+Fikiria anwani jumuishi kama bahasha iliyofungwa yenye kadi kadhaa zilizo na lebo ndani. Kila kadi ni njia tofauti ya kumlipa mtu yuleyule.
+
+Ili kuitumia, fungua bahasha (Bech32m), panga tena vilivyomo vilivyochanganywa (F4Jumble), kagua muhuri (ujazaji), kisha soma kadi (vipokezi). Ikiwa muhuri umevunjika au kadi imerudiwa, kataa bahasha nzima.
+
+## Makosa ya Kawaida
+
+- **Kusimama baada ya Bech32m.** Jumla sahihi ya ukaguzi haisemi chochote kuhusu vipokezi vilivyomo ndani.
+- **Kuchukulia mpangilio wa nambari za aina kuwa mpangilio wa malipo.** Vipengee huhifadhiwa kuanzia nambari ya aina ya chini hadi ya juu. Upendeleo wa malipo ni orodha tofauti inayoanza na Orchard.
+- **Kutafuta kipokezi cha Ironwood.** Kipokezi cha Orchard (`0x03`) kinajumuisha mabwawa yote mawili kwa sababu kipokezi ni sehemu ya itifaki.
+- **Kutumia kanuni za Revision 2 kwa anwani ya `u1`.** Metadata ya mwisho wa muda ni halali tu pamoja na viambishi awali vya `zu` na `tu`.
+
+## Rasilimali
+
+- [ZIP 316: Anwani Jumuishi na Funguo Jumuishi za Kutazama](https://zips.z.cash/zip-0316)
+- Crate ya [`zcash_address`](https://github.com/zcash/librustzcash/tree/main/components/zcash_address) na [vielelezo vyake vya majaribio ya anwani jumuishi](https://github.com/zcash/librustzcash/blob/main/components/zcash_address/src/kind/unified/address/test_vectors.rs)
+- Crate ya [`f4jumble`](https://github.com/zcash/librustzcash/tree/main/components/f4jumble) na [vielelezo vyake vya majaribio](https://github.com/zcash/librustzcash/blob/main/components/f4jumble/src/test_vectors.rs)
+- [ZIP 326: Matokeo ya NU6.3 kwa Pochi](https://zips.z.cash/zip-0326) (Rasimu)
+- [ZIP 219: Kuzima Uongezaji wa Thamani Mpya kwenye Bwawa la Thamani la Mnyororo wa Sapling](https://zips.z.cash/zip-0219) (hali ya Rasimu, inatumika Mainnet tangu NU8)
+- [ZIP 273: Itifaki ya Uwazi ya Baada ya Quantum](https://zips.z.cash/zip-0273) (hali ya Rasimu, inatumika Mainnet tangu NU8)
+
+## Kurasa Zinazohusiana
+
+- [Anwani Jumuishi](/using-zcash/unified-addresses): mwongozo wa mtumiaji, bila maelezo ya usimbaji.
+- [Zcash Anwani](/zero-to-zero-knowledge/zcash-addresses): utangulizi wa aina za anwani kwa wanaoanza.
+- [Kuonyesha Zcash Anwani](/guides/visualizing-zcash-addresses): mifano ya anwani jumuishi zenye vipokezi tofauti.
+- [Funguo za Kutazama](/zcash-tech/viewing-keys): funguo zinazotumia usimbaji wa ZIP 316.
+- [Orchard](/zcash-tech/orchard): itifaki iliyo nyuma ya kipokezi cha `0x03`.
+- [Ironwood](/zcash-tech/ironwood): bwawa ambalo sasa hupokea malipo hayo.
+- [NU8](/zcash-tech/nu8): uboreshaji uliozuia Sapling kuongezewa thamani mpya.

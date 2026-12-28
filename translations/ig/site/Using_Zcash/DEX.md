@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Weebụsaịtị: https://github.com/firoorg/FiroDEX-Desktop
 - Nkọwa: Ngwa kọmputa maka Mgbawe atomic. A naghị elekọta ya ọzọ: Firo edobela ebe nchekwa FiroDEX-Desktop n'akwụkwọ ndekọ, ewepụtara ụdị ikpeazụ ya bụ 0.8.2-beta (Febụwarị 2025).
@@ -121,9 +121,18 @@ ___
 
 ___
 
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- Weebụsaịtị: https://swap.shieldz.cash/swap/btc-to-zec
+- Nkọwa: Mgbawe cross-chain na-abanye na ZEC ma na-apụ na ya n’enweghị Onye nlekota. Okwu ọnụahịa nke ọ bụla na-agba NEAR Intents na Maya Protocol ọsọ, ma gosipụta ụzọ niile tupu izipu. Enweghị akaụntụ; egosiri ugwo 0.15% n’ọnụahịa ahụ. A na-eziga ZEC na Adreesị Oha (t1, t3 ma ọ bụ tex1), ya mere biko chebe ya echebe n’e-akpa ego nke gị ma emechaa.
+
+___
+
 ### Unpair
 
-<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - Weebụsaịtị: https://unpair.xyz
 - Nkọwa: Gbanwee akụ ọ bụla maka nke ọzọ site na pool nke e chebere echebe nke Zcash. Họrọ onye ga-edobe ZEC n'etiti nzọụkwụ abụọ ahụ: e-akpa ego eji otu ugboro n’ihe nchọgharị gị, sava nke Unpair, ma ọ bụ e-akpa ego Zcash nke gị. Enweghị akaụntụ. Mmalite mepere emepe.

@@ -81,10 +81,10 @@ Zcash में दो तरह के एड्रेस होते है�
 
 ## संसाधन
 
-- [Miller v Race (1758) 1 Burr 452, मामले का सारांश](https://swarb.co.uk/miller-v-race-1758/)
+- [Miller v Race (1758) 1 Burr 452, निर्णय](https://vlex.co.uk/vid/miller-v-race-803121617)
 - [CoinDesk: कोई व्यक्ति Tornado Cash से ETH भेजकर मशहूर हस्तियों को परेशान कर रहा है (अगस्त 2022)](https://www.coindesk.com/policy/2022/08/09/someone-is-trolling-celebs-by-sending-eth-from-tornado-cash/)
 - [The Block: Aave का कहना है कि ऑन-चेन वॉलेट एड्रेस सेंसरशिप के लिए DAO कंसेंसस ज़रूरी होगा (अगस्त 2022)](https://www.theblock.co/post/163586/aave-says-on-chain-wallet-address-censorship-will-require-dao-consensus)
-- [U.S. Treasury: Tornado Cash प्रतिबंध हटाना (मार्च 2025)](https://content.govdelivery.com/accounts/USTREAS/bulletins/3d80cdc)
+- [U.S. Treasury: Tornado Cash को सूची से हटाना (मार्च 2025)](https://content.govdelivery.com/accounts/USTREAS/bulletins/3d80cdc)
 
 <br/>
 

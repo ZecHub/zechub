@@ -6,10 +6,10 @@
 ### Riassumere milioni di commitment in un'unica minuscola impronta
 
 > **Serie:** *Zcash from First Principles* . **Articolo 4 . Alberi di Merkle**
-> **Pubblico:** nuovi arrivati. Costruiamo a partire dall'[Articolo 3 (hashing e commitment)](article-3-hashing-commitments.md). Se sai cos'è un'impronta digitale e cos'è un commitment, sei pronto.
+> **Pubblico:** nuovi arrivati. Costruiamo a partire dall'[Articolo 3 (hashing e commitment)](../article-3/article-3-hashing-commitments). Se sai cos'è un'impronta digitale e cos'è un commitment, sei pronto.
 > **Cosa porterai con te:** un quadro intuitivo e corretto degli alberi di Merkle, di come provare l'appartenenza senza rivelare a quale elemento ti riferisci, ed esattamente di come tutto questo diventa l'albero dei commitment delle note di Zcash.
 
-L'[Articolo 0](article-0-shielded-transaction.md) ha descritto una "bacheca pubblica" che contiene ogni nota mai creata e che si limita a crescere. Ormai puoi intuire cosa vi è appuntato: i **commitment** (Articolo 3), le buste sigillate. Ma una bacheca reale ne conterrebbe *centinaia di milioni*. Come fa la rete a memorizzarli, a verificarli e a permetterti di provare che la tua busta è sulla bacheca senza indicarla? La risposta è una delle strutture più eleganti dell'informatica: l'**albero di Merkle.**
+[](../article-0/article-0-shielded-transaction) ha descritto una "bacheca pubblica" che contiene ogni nota mai creata e che continua solo a crescere. Ormai puoi intuire cosa vi è appuntato: i **commitment** (Articolo 3), le buste sigillate. Ma una bacheca reale ne conterrebbe *centinaia di milioni*. Come fa la rete a memorizzarli, a verificarli e a permetterti di provare che la tua busta è sulla bacheca senza indicarla? La risposta è una delle strutture più eleganti dell'informatica: l'**albero di Merkle.**
 
 ---
 

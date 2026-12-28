@@ -94,6 +94,7 @@ Bedingungen ändern sich; lies daher vor einem großen Swap die aktuellen Versio
 - **Beginne mit der App, die du nutzt.** Sie ist dein wichtigster Ansprechpartner. Die 1Click API-Bedingungen besagen, dass Intents Technology keine direkte Beziehung zu Nutzern von darauf aufgebauten Apps hat.
 - **NEAR Intents:** die Bedingungen und Datenschutzerklärung unter near.com/terms und near.com/privacy sowie die [1Click API-Bedingungen](https://docs.near-intents.org/security-compliance/terms-of-service) und [Risiko und Compliance](https://docs.near-intents.org/security-compliance/risk-and-compliance).
 - **Nachverfolgung und Support:** Suche einen Swap im [NEAR Intents Explorer](https://explorer.near-intents.org) oder frage im [NEAR Intents Telegram](https://t.me/near_intents).
+- **THORChain-Swaps und Omni-Bridge-Einzahlungen:** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) nimmt eine Zcash Transaktions-ID oder Adresse entgegen und zeigt, was damit passiert ist. Der Dienst ist kostenlos, benötigt keine Schlüssel und ist schreibgeschützt.
 - **Rückerstattungen:** Ein fehlgeschlagener Swap kann an die von dir angegebene Rückerstattungsadresse zurückgesendet werden, doch laut den Bedingungen von near.com ist eine Rückerstattung nicht garantiert. Die 1Click-Bedingungen besagen außerdem, dass Wiederherstellungsanfragen bei Nutzerfehlern unter 300 USD nicht berücksichtigt werden.
 
 Lass uns nun einige der zugänglichen nicht-verwahrenden Börsen erkunden, die den Handel mit Zcash ermöglichen. Die Nutzung dieser Plattformen bietet dir eine bequeme Möglichkeit, mehr Zcash-Coins zu erwerben.
@@ -122,6 +123,6 @@ Wie bei jeder finanziellen Entscheidung sollten Händler ihre Prioritäten, Risi
 - [Unified Addresses](/using-zcash/unified-addresses): die `u1`-Adresse, die dir die meisten Wallets zum Empfang von ZEC geben.
 - [Solana ZEC zu Shielded](/using-zcash/solana-zec-to-shielded): Verschieben von ZEC aus Solana in eine Shielded-Adresse.
 - [ZEC privat verwenden](/guides/using-zec-privately): was du mit deinem ZEC tun kannst, sobald es angekommen ist.
-- [Wer deine Zcash-Zahlung sehen kann](/start-here/who-can-see-your-zcash-payment): was auf jeder Seite einer Zahlung sichtbar bleibt.
+- [Wer kann deine Zcash Payment](/start-here/who-can-see-your-zcash-payment) sehen: was auf jeder Seite einer Zahlung sichtbar bleibt.
 
 **Letzte Aktualisierung:** Oktober 2026

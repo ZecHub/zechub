@@ -1,92 +1,100 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Crosslink_Protocol.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Peeji"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Ibe"/>
 </a>
 
-# Protocol Crosslink
+# Crosslink Usoro
 
-Crosslink bụ atụmatụ e chepụtara maka ọkwa ọzọ nke consensus Zcash: ngwakọta Proof-of-Work (PoW) na Proof-of-Stake (PoS). Ndị na-egwụputa na-aga n’ihu imepụta blocks, otu ndị validator kpọchiri ego na-agbakwụnyekwa oyi akwa nke abụọ nke na-eme ka blocks bụrụ nke ikpeazụ. Ọ bụ Shielded Labs mepụtara ya.
+Crosslink bụ atụmatụ e chepụtara maka ọkwa na-esote nke Zcash consensus: ngwakọta nke Proof-of-Work (PoW) na Proof-of-Stake (PoS). Ndị na-egwụputa na-aga n’ihu imepụta blocks, otu ndị validators tinyere ego na-agbakwụnyekwa ọkwa nke abụọ nke na-eme ka blocks sie ike. Shielded Labs na-emepụta ya.
 
-> **Ọnọdụ:** Crosslink bụ atụmatụ. Ọ naghị arụ ọrụ na mainnet Zcash, ọ ga-ebu ụzọ gafere usoro Gọọmentị ọkọlọtọ nke Zcash. Ọ na-arụ ọrụ taa na Shielded Labs' Feature Net, netwọk nnwale ọha.
+> **Ọnọdụ:** Crosslink bụ atụmatụ. Ọ naghị arụ ọrụ na Zcash mainnet, ọ ga-agakwa n’usoro Gọọmentị ọkọlọtọ nke Zcash tupu e mee ka ọ rụọ ọrụ. Ọ na-arụ ọrụ ugbu a na Shielded Labs’ Feature Net, netwọkụ nnwale ọha.
 
 ## Nchịkọta ngwa ngwa
 
 | | |
 |---|---|
-| **Ihe ọ bụ** | Atụmatụ ngwakọta PoW/PoS nke na-ejikọta PoW na protocol Byzantine Fault Tolerance (BFT) |
-| **Nkwa bụ isi** | A na-ekwe nkwa ikpeazụ ma ọ bụrụhaala na PoW ma ọ bụ PoS ka dị nchebe |
-| **Akwụkwọ ndekọ abụọ** | Akwụkwọ ndekọ nke e mechara ikpeazụ (`LOG_fin`) na akwụkwọ ndekọ nwere oge igbu oge dị ala (`LOG_ba`) |
-| **Ụzọ nchekwa** | Safety Mode na-akwụsị ọrụ akụ na ụba ma ọ bụrụ na ikpeazụ adalata nke ukwuu |
-| **Onye na-arụ ya** | Shielded Labs, ya na ndị mmekọ dịka ZODL |
-| **Ebe ọ na-arụ ọrụ** | Crosslink Feature Net (netwọk nnwale) |
+| **Ihe ọ bụ** | Atụmatụ PoW/PoS ngwakọ nke jikọtara PoW na usoro Byzantine Fault Tolerance (BFT) |
+| **Nkwa bụ isi** | A na-ekwe nkwa na blocks agaghị agbanwe ma ọ bụrụhaala na PoW ma ọ bụ PoS ka dị nchebe |
+| **Akwụkwọ ndekọ abụọ** | Akwụkwọ ndekọ e mechiri emechi (`LOG_fin`) na akwụkwọ ndekọ nwere latency dị ala (`LOG_ba`) |
+| **Nchekwa mberede** | Safety Mode na-akwụsị ọrụ akụ na ụba ma ọ bụrụ na finality dị nnọọ anya n’azụ |
+| **Nkewa ụgwọ ọrụ (atụmatụ ugbu a)** | 40% ndị na-egwụputa / 40% PoS (36% ndị tinyere ego, 4% finalizers) / 20% Dev Fund |
+| **Onye na-ewu ya** | Shielded Labs, ya na ndị mmekọ dịka ZODL |
+| **Ebe ọ na-arụ ọrụ** | Crosslink Feature Net (netwọkụ nnwale) |
 
-## Ihe mere e ji jiri atụmatụ ngwakọta
+## Ihe kpatara atụmatụ ngwakọ
 
-- **Ịdabere ntakịrị n’ihe igwe ịgụpụta na-eji.** Mkpọchi ego na-enye ọtụtụ ndị nwere mkpụrụ ego ohere inye aka n’ichekwa netwọk, kama ịdabere naanị n’aka ndị na-arụ ASIC pụrụ iche.
-- **Nchekwa siri ike karị.** Ndị validator kpọchiri ego na-agbakwụnye nchedo megide nhazigharị chain na mwakpo 51%.
-- **Iji ume dị ala karị.** Akụkụ nke nchekwa na-esi n’ịgbakọ gaa n’ego e kpọchiri.
-- **Ụzọ mgbanwe nwayọ nwayọ.** Ngwakọta a bụ nzọụkwụ mbụ n’ụzọ gaa na PoS dị ọcha. Ọ na-eme ka ịgwụputa na mkpọchi ego dịrịkọọ, ma na-amachi ihe ize ndụ ka ego ndị validator kpọchiri na ntụkwasị obi na-eto. Ethereum ejirila ụzọ yiri nke a rụọ ọrụ n’ezie.
+- **Ịdabere ntakịrị n’akụrụngwa ịgwụputa.** Mkpọchi ego na-enye ọtụtụ ndị ji mkpụrụ ego ohere inye aka chebe netwọkụ, kama naanị ndị na-arụ ASIC pụrụ iche.
+- **Nchekwa siri ike karị.** Validators tinyere ego na-agbakwụnye nchebe megide mgbanwe chain na mwakpo 51%.
+- **Iji ume dị ala.** Akụkụ nke nchekwa na-esi na mgbakọ gaa n’ego e tinyere.
+- **Ụzọ na-aga nwayọọ nwayọọ.** Ngwakọta bụ nzọụkwụ mbụ iji ruo PoS dị ọcha. Ọ na-eme ka ịgwụputa na staking biri ọnụ, ma na-egbochi ihe ize ndụ ka ego validators na ntụkwasị obi na-abawanye. Ethereum ejirila ụzọ yiri nke a rụọ ọrụ n’ezie.
 
 ![image](/content-images/a2ffb19d-e570-4723-b669-a66e14fc6b71-a727c958de.webp)
 
-## Otú o si arụ ọrụ
+## Otu o si arụ ọrụ
 
 Crosslink na-enye Zcash echiche abụọ banyere otu chain:
 
-- **Akwụkwọ ndekọ e mechara ikpeazụ (`LOG_fin`).** Ozugbo block banyere na ya, a gaghị eweghachi ya azụ, ma ọ bụrụhaala na protocol BFT ma ọ bụ PoW chain ka dị nchebe. Ọ na-aga n’ihu ọbụna mgbe netwọk kewara, oge igbu oge ya dịkwa ntakịrị karịa okpukpu abụọ nke blockchain Zcash dị ugbu a maka nkwenye ndị kwekọrọ.
-- **Akwụkwọ ndekọ nwere oge igbu oge dị ala (`LOG_ba`).** Echiche ngwa ngwa. Ọ na-agbatị akwụkwọ ndekọ e mechara ikpeazụ ruo ihe na-erughị ma ọ bụ hà *L* blocks, nchekwa na oge igbu oge ya adịghịkwa njọ karịa nke Zcash taa. N’ime atụmatụ Crosslink 2* e mere ka ọ dị mfe, ọ bụ PoW chain.
+- **Akwụkwọ ndekọ e mechiri emechi (`LOG_fin`).** Ozugbo block banyere n’ime ya, a gaghị alaghachi azụ gbanwee ya, ma ọ bụrụhaala na usoro BFT ma ọ bụ chain PoW ka dị nchebe. Ọ na-aga n’ihu ọbụna mgbe netwọkụ kewara, ma latency ya dị ntakịrị karịa okpukpu abụọ nke blockchain Zcash dị ugbu a maka nkwenye kwekọrọ.
+- **Akwụkwọ ndekọ nwere latency dị ala (`LOG_ba`).** Echiche ọsọ ọsọ. Ọ na-agbatị akwụkwọ ndekọ e mechiri emechi site n’ọtụtụ blocks na-erughị *L*, nchekwa na latency ya adịghịkwa njọ karịa nke Zcash taa. N’ime atụmatụ Crosslink 2* dị mfe, ọ bụ chain PoW.
 
 ![image](/content-images/fd039664-4852-4fb0-8c88-0615f1ed116e-41459b81dc.webp)
 
-**Finalizer.** Ndị validator a na-akpọ finalizer na-akwado blocks dabere n’ego ZEC e kpọchiri. Ndị na-akpọchi ego na-enyefe mkpụrụ ego ha n’aka finalizer, finalizer ndị nwere ego kacha ukwuu e kpọchiri na-eme votu iji mechaa blocks ikpeazụ. Akwụkwọ ochie na-akpọ ha notary. N’oge mbụ, a na-eji otu ndị edobere tupu oge eruo; n’oge ndị sochirinụ, a na-ahọpụta ha dabere n’ego e kpọchiri.
+**Finalizers.** Validators a na-akpọ finalizers na-akwado blocks dabere na ZEC e tinyere. Ndị tinyere ego na-enyefe mkpụrụ ego ha n’aka finalizer, finalizers ndị nwere ego kacha ukwuu e tinyere na-atụ vootu iji mechie blocks. Akwụkwọ ochie na-akpọ ha notaries. Ọkwa mbụ na-eji otu a họpụtara tupu oge eruo, ọkwa ndị ọzọ na-ahọpụta ha site n’ego e tinyere.
 
-**Crosslink 2.** Atụmatụ a e mere ka ọ dị mfe na-eme ka ndị na-atụ aro BFT na ndị na-egwụputa bụrụ otu. Nke a pụtara na mgbanwe nhazi ga-adị ole na ole, ma na-eme ka o kwe omume iji oyi akwa BFT …dummy… nke na-eme ka ịnwale ma tinye ya n’ọrụ dị mfe.
+**Crosslink 2.** Atụmatụ a dị mfe na-eme ka ndị na-atụpụta BFT na ndị na-egwụputa bụrụ otu. Nke a pụtara mgbanwe nhazi ole na ole, ọ na-emekwa ka o kwe omume inwe ọkwa BFT “dummy”, nke na-eme ka imepụta ụdị nnwale na itinye ya n’ọrụ dị mfe.
 
-### Safety Mode
+### Ọnọdụ Nchekwa
 
-Ọ bụrụ na akwụkwọ ndekọ e mechara ikpeazụ adalata n’azụ akwụkwọ ndekọ nwere oge igbu oge dị ala karịa *L* blocks, Crosslink na-abanye **Safety Mode**. Mmepụta block PoW na-aga n’ihu, ya mere nchekwa bụ isi ka dị, ma a na-akwụsị ọrụ akụ na ụba ruo mgbe ikpeazụ rutere. Nke a na-egbochi akwụkwọ ndekọ ngwa ngwa ịga n’ihu nke ukwuu karịa ihe mechara bụrụ ikpeazụ, ma na-akwado mgbake mgbe ihe pụrụ iche dịka nnukwu mwakpo mere.
+Ọ bụrụ na akwụkwọ ndekọ e mechiri emechi dị n’azụ akwụkwọ ndekọ latency dị ala karịa *L* blocks, Crosslink na-abanye **Safety Mode**. Ịmepụta blocks PoW na-aga n’ihu, ya mere nchekwa bụ isi ka dị, mana ọrụ akụ na ụba na-akwụsị ruo mgbe finality rutere ya. Nke a na-egbochi akwụkwọ ndekọ ọsọ ọsọ ịga n’ihu karịa ihe mechiri emechi, ọ na-enyekwa aka n’ịgbake site n’ihe pụrụ iche dịka nnukwu mwakpo.
 
 ## Ihe atụ
 
 ![image](/content-images/b34afda4-fe33-448f-b0dd-279fd6cef1f5-73f58cdcc6.webp)
 
-Ụlọ ọrụ mbufe ngwugwu na-enye akwụkwọ abụọ maka otu nnyefe. **Nnyocha nsuso** na-apụta ngwa ngwa, a na-emezigharịkwa ya mgbe ụfọdụ. **Akwụkwọ nnata nnyefe e binyere aka** na-abịa ma e mesịa, ma ozugbo ọ dị, ọ dịghị onye na-arụ ụka banyere ya. Akwụkwọ ndekọ nwere oge igbu oge dị ala bụ nyocha nsuso, akwụkwọ ndekọ e mechara ikpeazụ bụkwa akwụkwọ nnata. Safety Mode bụ ebe mbufe na-ajụ ịkwụ ụgwọ dabere naanị na nyocha nsuso mgbe akwụkwọ nnata e binyere aka akwụsịla ịbịa.
+Ụlọ ọrụ nnyefe ngwugwu na-enye akwụkwọ abụọ maka otu nnyefe. **Ndekọ nlele ọnọdụ ngwugwu** na-apụta ngwa ngwa, a na-emezigharịkwa ya mgbe ụfọdụ. **Akwụkwọ nnata nnyefe e binyere aka** na-abịa mgbe e mesịrị, mana ozugbo ọ dị, ọ dịghị onye na-arụ ụka banyere ya. Akwụkwọ ndekọ latency dị ala bụ ndekọ nlele ahụ, akwụkwọ ndekọ e mechiri emechi bụkwa akwụkwọ nnata ahụ. Safety Mode bụ mgbe ebe a na-ebuga ngwugwu jụrụ ịkwụ ụgwọ dabere naanị na ndekọ nlele, ebe akwụkwọ nnata ndị e binyere aka akwụsịla ịbịa.
 
 ## Ọnọdụ Crosslink
 
-Crosslink ka bụ atụmatụ. FAQ Shielded Labs' [Crosslink ](https://shieldedlabs.net/crosslink-faq/) na-ekwu na ọ “ga-adị mkpa ka ọ gafee usoro Gọọmentị ọkọlọtọ nke Zcash” tupu e nwee ike ịrụ ọrụ ya na mainnet.
+Crosslink ka bụ atụmatụ. Shielded Labs’ [Crosslink FAQ](https://shieldedlabs.net/crosslink-faq/) kwuru na ọ “ga-achọ ịgafe usoro Gọọmentị ọkọlọtọ nke Zcash” tupu e nwee ike ịgbalite ya na mainnet.
 
-Ihe dị taa bụ **Feature Net**: netwọk nnwale nke Shielded Labs na-arụ, nke nwere mkpụrụ ego nnwale nke ya, cTAZ, ebe onye ọ bụla nwere ike ịgụpụta, kpọchie ego ma rụọ finalizer. E wuru ya site na [crosslink_monolith](https://github.com/ShieldedLabs/crosslink_monolith/releases), a na-ewepụtakwa ụdị ọhụrụ nwere nọmba kwa izu ole na ole. Ụdị 16 bụ ụdị kwụsiri ike kachasị ọhụrụ na 2 November 2026, ebe Ụdị 17 nọ n’oge tupu mwepụta na 5 November, e nwekwara atụmatụ Feature Net network upgrade.
+Ihe dị taa bụ **Feature Net**: netwọkụ nnwale nke Shielded Labs na-arụ, nke nwere mkpụrụ ego nnwale nke ya, cTAZ, ebe onye ọ bụla nwere ike ịgwụputa, itinye ego na ịrụ finalizer. [Version 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14), nke e wepụtara na 1 Ọktoba 2026, malitere dị ka proof-of-work nkịtị, wee jiri nwayọọ nwayọọ gbanye Crosslink: staking malitere na block 20,736, e wepụtara ndepụta finalizers mbụ na block 34,560, BFT finality malitekwara na block 36,288. Mwepụta ndị sochiri kwalitere otu netwọkụ ahụ: [version 15](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15) na PoW height 55,296, [version 17](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v17) (5 Nọvemba 2026) na height 165,000, na [version 18](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18) (17 Nọvemba 2026) na block 189,000. Versions [19](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v19) (24 Nọvemba), [20](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v20) (2 Disemba), [21](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v21) (8 Disemba) na [22](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v22) (17 Disemba 2026) sochiri n’otu netwọkụ ahụ na-enweghị upgrade heights ọhụrụ; nke ọ bụla nwere ike iso nodes nke version bu ya ụzọ kwurịta okwu. Version 22 na-emelite nchekwa data node mgbe ọ malitere nke mbụ, ya mere debe ndabere tupu imelite ya. Ọ na-akwụsị na block 342,376, ihe dịka 7 Jenụwarị 2027. Malite na [version 16](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v16), version ọ bụla na-akwụsị ịrụ ọrụ izu abụọ ka e wepụtara ya, ya mere na-agba [mwepụta kacha ọhụrụ](https://github.com/ShieldedLabs/crosslink_monolith/releases/latest) mgbe niile.
 
-Mwepụta ọ bụla na-amalite dị ka proof-of-work nkịtị, ma na-arụ ọrụ Crosslink n’usoro n’usoro: mkpọchi ego mbụ, mgbe ahụ otu finalizer mbụ, emesịa ikpeazụ BFT. Ogo block kpọmkwem na-agbanwe site n’otu mwepụta gaa n’ọzọ, ya mere gụọ ndetu mwepụta tupu i sonyere.
+Ihe ole na ole dị na ibe a agbanweela kemgbe e dere ya:
 
-Ịrụ ọrụ Crosslink na mainnet ga-achọkwa mgbanwe consensus (ịkọwa nkesa ego e kpọchiri na imelite iwu netwọk maka consensus ngwakọta), nhazigharị usoro ụgwọ ọrụ, na ntinye ya n’usoro n’usoro. Ihe nlereanya mbụ dị na ebe nchekwa [zebra-crosslink repository](https://github.com/ShieldedLabs/zebra-crosslink) na [akwụkwọ ntuziaka ya](https://shieldedlabs.github.io/zebra-crosslink/). Atụmatụ dị ugbu a dị n’akwụkwọ ntuziaka [Crosslink](https://shieldedlabs.github.io/crosslink_book/).
+- **A na-akpọ ọrụ a kpọrọ notary ebe a finalizer** na sọftụwia Shielded Labs na ndetu mwepụta ya. Ndị tinyere ego na-enyefe mkpụrụ ego ha n’aka finalizer, finalizers ndị nwere ego kacha ukwuu e tinyere na-atụ vootu iji mechie blocks.
+- **Ebugharịla koodu ahụ.** E wepụrụ ebe nchekwa zebra-crosslink na 12 Nọvemba 2026. Mwepụta Feature Net na-esite na [crosslink_monolith](https://github.com/ShieldedLabs/crosslink_monolith/releases), e dekwara nkọwa atụmatụ ahụ n’ime akwụkwọ [Crosslink](https://shieldedlabs.github.io/crosslink_book/).
+- **Staking na-eji pool Ironwood.** FAQ[Crosslink](https://shieldedlabs.net/crosslink-faq/) ka na-ekwu na ndị ji mkpụrụ ego na-etinye ego site na Orchard, mana Orchard abụrụla naanị nke a na-eji emefu kemgbe e mere ka [Ironwood](/zcash-tech/ironwood) rụọ ọrụ, Shielded Labs ekwenyekwala na a na-etinye ego ugbu a site na Ironwood. Ndị tinyere ego na-ekpughe naanị nha ego ha tinyere, nke e mere ka ọ bụrụ ike nke 10 kacha nso.
+- **E dozila nkewa ụgwọ ọrụ na atụmatụ ugbu a,** a naghị ewebata ya nwayọọ nwayọọ ka oge na-aga: 40% nye ndị na-egwụputa, 40% nye ụgwọ ọrụ proof-of-stake (e kewara ya 90/10 n’etiti ndị tinyere ego na finalizers, ya bụ 36% na 4%), na 20% nye Dev Fund. A naghị emepụta mkpụrụ ego ọhụrụ.
+- **E kpebibeghị oge finality.** Ihe dịka blocks 10 bụ ihe atụ ezi uche dị na ya, mana Shielded Labs ekwubeghị ọnụ ọgụgụ. E wuru Crosslink ka ọ bụrụ usoro nchekwa mbụ; a nabatara finality ọsọ ọsọ mana ọ bụ ihe nke abụọ.
+- **Ndị ọrụ na-ahụ maka finalizers na-akpa àgwà ọjọọ.** Atụmatụ ahụ dabere na ntaramahụhụ nke ndị ọrụ na-arụ ọrụ: ndị ọrụ nwere ike ịhazi hard fork nke ga-akpọ ọkụ ego niile e nyefere n’aka finalizer na-akpa àgwà ọjọọ, ka ndị tinyere ego soro buru ibu ọrụ maka finalizer ha họọrọ. Shielded Labs edepụtala atụmatụ n’ime sọftụwia ya iji mee ka ịhazi nke a dị mfe.
 
-Iji nwalee ya, soro ntuziaka [Crosslink Feature Net](/guides/crosslink-feature-net). Iji lelee netwọk n’enweghị ịrụ ihe ọ bụla, mepee taabụ Crosslink na [ZecHub Ngwá ọrụ](https://zechub.wiki/tools?tool=crosslink).
+E nyochara ihe ndị a na Shielded Labs na Disemba 2026, e kpuchikwara ha na [nkọwa e tinyere na forum nke Shielded Labs](https://forum.zcashcommunity.com/t/no-take-backs-crosslink/60102) nyochara.
+
+Iji nwaa ya, soro ntuziaka [Crosslink Feature Net](/guides/crosslink-feature-net). Iji lelee netwọkụ n’enweghị ịrụ ihe ọ bụla, mepee taabụ Crosslink na [ZecHub Ngwá ọrụ](https://zechub.wiki/tools?tool=crosslink).
 
 ## Ihe ọ pụtara nye ndị na-egwụputa
 
-Ka oge na-aga, akụkụ na-arịwanye elu nke ụgwọ ọrụ block ga-agara ndị na-akpọchi ego, ya mere ndị na-egwụputa PoW ga-enweta obere ego. Atụmatụ a na-ewebata nke a nwayọ nwayọ, ka ndị na-egwụputa nwee oge ime mgbanwe, dịka ịkpọchi ego ma ọ bụ ịrụ ọrụ netwọk ndị ọzọ. PoW n’onwe ya agaghị akwụsị: ọbụna na Safety Mode, ịgwụputa na-aga n’ihu.
+Dị ka atụmatụ ugbu a si dị, ndị na-egwụputa ga-enweta 40% nke ụgwọ ọrụ block ọ bụla, 40% ọzọ agaara ụgwọ ọrụ proof-of-stake (36% nye ndị tinyere ego, 4% nye finalizers), 20% ga-aga Dev Fund. Ụgwọ ọrụ si n’ihe a na-ewepụta ugbu a, ya mere oke mkpụrụ ego nde 21 agbanwebeghị. Ndị na-egwụputa na-aga n’ihu imepụta blocks. Onye ọ bụla, gụnyere ndị na-egwụputa, nwekwara ike itinye ZEC ego ma ọ bụ rụọ finalizer. Ịrụ PoW agaghị akwụsị: ọbụna n’ime Safety Mode, ịgwụputa na-aga n’ihu.
 
 ## Mmejọ a na-emekarị
 
-- **Iwere ya dị ka ihe na-arụ ọrụ ugbu a.** Ọ bụ atụmatụ nwere netwọk nnwale, ọ bụghị iwu mainnet.
-- **Iche na PoS ga-anọchi ịgwụputa.** Ọ bụ ngwakọta. Mmepụta block PoW na-aga n’ihu n’akụkụ nkwado nke ndị kpọchiri ego.
-- **Iwere ikpeazụ dị ka nkwenye ngwa ngwa.** Ikpeazụ na-agbakwụnye nchedo megide iweghachi azụ, ọ bụghị ọsọ. Akwụkwọ ndekọ nwere oge igbu oge dị ala bụ echiche ngwa ngwa.
-- **Ịgwakọta akwụkwọ ndekọ abụọ ahụ.** `LOG_ba` abụghị chain dị iche: ọ na-agbatị akwụkwọ ndekọ e mechara ikpeazụ ruo ihe na-erughị ma ọ bụ hà *L* blocks.
+- **Iche na ọ na-arụ ọrụ ugbu a.** Ọ bụ atụmatụ nwere netwọkụ nnwale, ọ bụghị iwu mainnet.
+- **Iche na PoS ga-anọchi ịgwụputa.** Ọ bụ ngwakọta. Ịmepụta blocks PoW na-aga n’ihu n’akụkụ nkwenye ndị tinyere ego na-eme.
+- **Iche na finality pụtara nkwenye ngwa ngwa.** Finality na-agbakwụnye nchekwa megide ịlaghachi azụ, ọ bụghị ọsọ. Akwụkwọ ndekọ latency dị ala bụ echiche ọsọ ọsọ.
+- **Ịgwakọta akwụkwọ ndekọ abụọ ahụ.** `LOG_ba` abụghị chain dị iche: ọ na-agbatị akwụkwọ ndekọ e mechiri emechi site n’ọtụtụ blocks na-erughị *L*.
 
-## Peeji ndị metụtara ya
+## Ibe ndị metụtara ya
 
-- [Crosslink Feature Net](/guides/crosslink-feature-net): tinye ngwa kọmputa desktọpụ, kpọchie ego n’aka finalizer ma lelee ọnọdụ gị.
-- [Zebra Full Node](/zcash-tech/zebra-full-node): onye ahịa nke Crosslink 2* bụ nke a na-eme atụmatụ itinye n’ime ya.
-- [Full Nodes](/zcash-tech/full-nodes): otú nodes si enyocha iwu consensus taa.
-- [Network Upgrades](/start-here/network-upgrades): otú mgbanwe iwu consensus si erute netwọk.
-- [Zcash Iwu Ego](/start-here/zcash-monetary-policy): usoro ụgwọ ọrụ block nke Crosslink ga-ekesa ọzọ.
+- [Crosslink Feature Net](/guides/crosslink-feature-net): tinye ngwa kọmputa, tinye ego n’aka finalizer ma lelee ọnọdụ gị.
+- [Zebra Full Node](/zcash-tech/zebra-full-node): e mere atụmatụ ka e tinye client Crosslink 2* n’ime ya.
+- [Full Nodes](/zcash-tech/full-nodes): otu nodes si enyocha iwu consensus taa.
+- [Network Upgrades](/start-here/network-upgrades): otu mgbanwe iwu consensus si erute netwọkụ.
+- [Zcash Iwu Ego](/start-here/zcash-monetary-policy): usoro ụgwọ ọrụ block Crosslink ga-ekesa ọzọ.
 
-## Ihe ndị ọzọ
+## Akụrụngwa
 
 - [Crosslink: Incentivized Feature Net (Zcash Community Forum)](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210)
 - [Crosslink na Shielded Labs](https://shieldedlabs.net/crosslink/) na mwepụta [Feature Net](https://github.com/ShieldedLabs/crosslink_monolith/releases)
-- [Akwụkwọ ntuziaka Crosslink](https://shieldedlabs.github.io/crosslink_book/)
+- [Akwụkwọ Crosslink](https://shieldedlabs.github.io/crosslink_book/)
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
      <iframe

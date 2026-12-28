@@ -14,7 +14,7 @@ The Zcash Ecosystem Security Lead role was established through a ZCG grant to pr
 
 ## ZCG Security & Vulnerability Disclosure Initiative
 
-The [ZCG Security & Vulnerability Disclosure Initiative](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) provides a framework for coordinated disclosure of security vulnerabilities across the Zcash ecosystem.
+The [ZCG Security & Vulnerability Disclosure Initiative](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) closed on May 26, 2026, along with its vulnerability bounty program. Reports submitted before closure remain subject to the original terms. The responsible disclosure process remains open for good-faith vulnerability reports through the appropriate private channels. See [ZCG's closure announcement](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855) for details.
 
 ## Recent Security Updates (2026)
 

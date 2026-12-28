@@ -13,11 +13,11 @@ The stack changed a great deal in 2026. zcashd, which ran the network for most o
 
 | Fẹlẹfẹlẹ | Kí ni a lè lò | Bẹ̀rẹ̀ pẹ̀lú |
 |:--|:--|:--|
-| Odidi kikun | Zebra tàbí Zakura | [Ìwé Zebra](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
-| Àpò owó nódù kíkún | Zallet, ní beta | [Ìwé Zallet](https://zcash.github.io/zallet/) |
-| Olupin apamọwọ ina | Zaino tabi lightwalletd | [Zaino](https://github.com/zingolabs/zaino), [lightwalletd](https://github.com/zcash/lightwalletd) |
-| Àwọn ilé ìkàwé àpò owó | Àwọn àpótí librustzcash | [librustzcash](https://github.com/zcash/librustzcash) |
-| Foonu alagbeka | Awọn SDK Android ati iOS | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
+| Nódù Kíkún | Zebra tàbí Zakura | [Ìwé Zebra](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
+| Àpò Owó Nódù Kíkún | Zallet, ní beta | [Ìwé Zallet](https://zcash.github.io/zallet/) |
+| Àwọn olupin Àpò Owó Fẹ́ẹ̀rẹ́ | Àwọn àṣàyàn púpọ̀ | [Ojú-ewé Àpò Owó Fẹ́ẹ̀rẹ́](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
+| Àwọn ilé ìkàwé Àpò Owó | Àwọn crates librustzcash | [librustzcash](https://github.com/zcash/librustzcash) |
+| Foonu alagbeka | Android àti àwọn SDK iOS | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | Ìlànà ìpele | Àlàyé ìlànà àti àwọn ZIP | [zips.z.cash](https://zips.z.cash) |
 
 ## Àwọn ìsọ̀rí
@@ -74,23 +74,19 @@ Fun awọn cryptography labẹ, ka [Ìwé halo2 Book](https://zcash.github.io/ha
 
 ## Àwòdì ìdánwò
 
-Testnet jẹ ẹwọn ti o yatọ pẹlu awọn owó-owo ti ko ni iye, ti a npe ni TAZ. Awọn mejeeji Zebra ati Zakura le ṣiṣe lodi si rẹ, ati pe [ìwé tó ń darí àwọ̀n ìdánwò.](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html) ó kan ìtòlẹ́sẹẹsẹ àwọn àpò.
+Testnet jẹ chain ọ̀tọ̀ pẹ̀lú àwọn owó tí kò ní iye, tí a ń pè ní TAZ. Àwọn méjèèjì Zebra àti Zakura lè ṣiṣẹ́ lórí rẹ̀, àti pé [ìtọ́sọ́nà Testnet](https://zechub.wiki/using-zcash/testnet) ṣàlàyé bí a ṣe ń tún nódù ṣe.
 
-[testnet.zcashexplorer.app ì í ë ¤ì ' ê° ì ¬ë¦¬í °ê ̧°](https://testnet.zcashexplorer.app/) jẹ iṣẹ-ṣiṣe testnet block explorer, pẹlu a mainnet counterpart ni awọn ti o wa ninu rẹ. [ì ë¦¬ì ¤í ¬ë¥1⁄4 í êμ°ê ̧°.zcashexplorer.app](https://mainnet.zcashexplorer.app/).
+[](https://testnet.zecblock.com/) jẹ́ olùwárí Búlọ́ọ̀kù testnet tí ń ṣiṣẹ́ láti ọ̀dọ̀ ZecBlock (tí a mọ̀ tẹ́lẹ̀ sí CipherScan), pẹ̀lú ẹ̀dà mainnet rẹ̀ ní [](https://zecblock.com/). A ṣe àkójọ [REST API](https://api.testnet.zecblock.com/v1/blocks) testnet rẹ̀ àti ibi ìkẹyìn lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) nínú [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
-Gbígba TAZ ni apá tí ó nira, nítorí pé àwọn ìsọ̀rí tó so mọ́ láti inú ìwé-ìwé àtijọ́ ti dáwọ̀n ìdáhùn. [ìkànnì zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz) jẹ́ àgbékalẹ̀ tí àwùjọ ń darí tó n ṣiṣẹ "nódù tirẹ, wallet àti miner", ó sanwó fún àwọn z2z drips ti a fi ọṣọ bojú" ati ẹtọ ìlépa pẹlú "ìrí iṣẹ aṣàwákiri dípò olùtajà captcha". O jé orísun ìmọ lábẹ MIT. Bí kò bá sí nílè̩, béèrè nínú Zcash R&D Discord, èyí ni ohun tí ìwé-ẹ̀dà Zcash fúnra rẹ sọ pé o yẹ kí wọ́n ṣe.
-
-## Àwọn ìwé tó wà fún gbogbo èèyàn
-
-[Àkọsílẹ̀ Zcash](https://zcash.readthedocs.io/en/latest/) jẹ́ orísun kan ṣoṣo tó gbòòrò jùlọ, tí ó bo àwọn èròjà ìlànà ìṣàkóso, ìsowọ̀pọ̀ àti ìdásílẹ̀. ka rẹ pẹlú àfiyèsí díẹ̀. o ni ẹ̀dà lòdì sí zcashd, nítorí náà apá ibìkan nínú rèé ṣàpèjúwe kókó ti kò ṣiṣẹ mọ́, nígbàtí ètò ìṣàpẹẹrẹ ati abala oníṣe alágbára ṣì wúlò. [Àpẹẹrẹ Ìṣòro App Wallet Zcash](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html) tó ń gbé ibẹ̀ yẹ ká kà á kí a tó ṣe ohunkóhun tí yóò kan ìpamọ́ àwọn olùṣe.
-
-Ti o ba jẹ tuntun si awọn blockchains ni gbogbogbo, [Mímọ Bitcoin Lọ́nà Tó Dára Jù Lọ](https://github.com/bitcoinbook/bitcoinbook) ni awọn ti o wọpọ iṣeduro fun pín fundamentals, ati ki o jẹ free lati ka ninu kikun. O ko ba bo shielded owo-owo.
+Wo ojúewé Faucet wa fún bí a ṣe ń Gba TAZ: [níbí](https://zechub.wiki/using-zcash/faucets)
 
 ## Àwọn irinṣẹ́ mìíràn tí àwọn olùdàgbà ti mẹnuba
 
 [Arti](https://docs.rs/arti/latest/arti/) jẹ́ ìmúṣẹ Rust ti Tor, tí zcash_client_backend ń lò láti darí ìrìnàjò Àpò Owó. [Tailscale](https://github.com/tailscale/tailscale) máa ń wá sí ọkàn nígbà tí a bá fẹ́ sopọ̀ mọ́ nódù tí ìwọ fúnra rẹ ń ṣiṣẹ́. [warp2](https://github.com/hhanh00/warp2) jẹ́ ìmúṣẹ ìmúṣiṣẹpọ̀ yíyára tí Hanh ṣe, bí ó tilẹ̀ jẹ́ pé a kò tíì ṣe àtúnṣe sí i láti 2023.
 
 Bí o bá ń kọ́ pẹ̀lú aṣojú kóòdù AI, [Zcash Agent Skills](/guides/zcash-agent-skills) bo Zcash Labs' zcash-skills: àwọn àkọsílẹ̀ nípa stack tó wà lọ́wọ́lọ́wọ́ (Zakura, Ironwood, light clients, zcash.js) tí aṣojú náà máa ń kà kí ó tó kọ kóòdù. Ṣàyẹ̀wò àwọn ọjọ́ tí a ti fìdí múlẹ̀ wọn ní ìfiwéra pẹ̀lú àwọn ojú-ewé Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì.
+
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) ní ZIP àwọn vector ìdánwò Àdírẹ́sì 320 TEX, pẹ̀lú àwọn ìṣàkópọ̀ tí kò bófin mu tí àwọn parser máa ń ṣàṣìṣe sí, àti codec ìtọ́kasí (MIT).
 
 ## Ìjọ àti àwọn ìṣẹ̀lẹ̀
 
@@ -106,4 +102,4 @@ A pa wọn mọ́ nítorí pé àwọn àpilẹ̀kọ tí ó ti pẹ́ ní ìjá
 
 If you have a resource to add, or you spot something here that has gone stale, open an issue or a pull request. Teams do not always have capacity to keep everything current, and flagging what you ran into helps direct the guides.
 
-** Àtúnṣe ìkẹyìn:** August 2026
+**Ìgbà tí a ṣe àtúnṣe rẹ̀ gbẹ̀yìn:** Oṣù Kejìlá 2026

@@ -811,7 +811,8 @@ if (baseArgInvalid) {
         // PR (false/absent → true). `edited:true` already at base is not a
         // standing licence to mutate the file forever with no manifest trace.
         const editFlipped = now.edited === true && was?.edited !== true;
-        const provenanceChanged = !was || now.src !== was.src || now.mode !== was.mode || now.tool !== was.tool || now.engine !== was.engine;
+        const provenanceChanged = !was || now.src !== was.src || now.mode !== was.mode || now.tool !== was.tool || now.engine !== was.engine ||
+          (now.served_hash ?? null) !== (was.served_hash ?? null) || (now.served_slug ?? null) !== (was.served_slug ?? null);
         if (!provenanceChanged && !editFlipped) {
           fail(`${loc}/${page}: translation changed but manifest provenance did not — record the pass in \`tool\` (free-form, e.g. "${now.tool || "gpt-5.4"}+linkrepair"). Only flip edited:true for a human-authored fix you want protected from machine re-translation: it removes the page from automated sync permanently.`);
         }

@@ -10,7 +10,7 @@
 
 * Kemgbe 23 Septemba 2026, Ledger Wallet Desktop na-akwado ZEC nke e chebere echebe [shielded]. Otu akaụntụ Zcash nwere nguzozi Oha [transparent] na nguzozi nzuzo n'ime pool Ironwood.
 * Maka Desktop naanị ugbu a. Ekwuputala nkwado Mobile dị ka …na-abịa n’oge adịghị anya….
-* Ị chọrọ Nano S Plus, Nano X, Stax ma ọ bụ Flex (ọ bụghị Nano S mbụ), Ledger Wallet Desktop 4.21+ na ngwa Zcash kachasị ọhụrụ.
+* Ị chọrọ Nano S Plus, Nano X, Stax ma ọ bụ Flex (ọ bụghị Nano S mbụ), Wallet Desktop Ledger kachasị ọhụrụ (opekata mpe 4.25.0) na ngwa Zcash 3.12.0+. Ụdị ochie enweghị ike ịbịanye aka na Azụmahia Zcash kemgbe NU7 (6 Nọvemba 2026), ngwa ndị dị tupu ụdị 3.12.0 anabataghị ID alaka NU8 (NU8 ga-arụ ọrụ na block 3,685,000, 17 Disemba 2026).
 * Pịa **Kwado nke e chebere echebe** otu ugboro: Ledger gị na-ebupụ viewing key ka ngwa desktop wee nwee ike ịchọta ego nzuzo gị. Igodo ego [spending keys] anaghị ahapụ ngwaọrụ ahụ.
 * Nata ego na Adreesị akpa ego nzuzo (u1...) mgbe ị nwere ike. Ibufe ZEC site na nguzozi Oha gị gaa na nke nzuzo na-arụ ọrụ, mana ọ na-ejikọta ha abụọ.
 * A na-enyocha ma bịanye aka na izipu ọ bụla na ihuenyo Ledger. Lelee Adreesị akpa ego ebe ahụ, mkpụrụedemede site na mkpụrụedemede.
@@ -31,11 +31,11 @@ N'ụbọchị 23 Septemba 2026, Ledger gbakwụnyere ZEC nke e chebere echebe n
 
 ## Nkwadebe
 
-- Ngwaọrụ Ledger nke na-agba ngwa Zcash: Nano S Plus, Nano X, Stax ma ọ bụ Flex. Ewubereghị ngwa Zcash ugbu a maka Nano S mbụ.
-- Ledger Wallet Desktop 4.21 ma ọ bụ nke ka ọhụrụ, ebudatara naanị site na [ledger.com](https://www.ledger.com). Nduzi a jiri ụdị 4.24.0.
-- Ngwa Zcash kachasị ọhụrụ dị na Ledger gị (3.9.4 mgbe edere nduzi a).
-- Obere ego ZEC iji nwalee. Emere nzọụkwụ ọ bụla dị n'okpuru na mainnet na 0.001 ZEC. Azụmahia ọ bụla na-efu obere ugwo netwọk (0.00015 ZEC n'ule anyị).
-- Nkebiokwu mgbake mkpụrụokwu 24 gị ga-anọgide n'akwụkwọ. Etinyela ya n'ime kọmputa ma ọ bụ kesaa ya.
+- Ngwaọrụ Ledger nke na-agba ngwa Zcash: Nano S Plus, Nano X, Stax ma ọ bụ Flex. Ewubereghị ngwa Zcash dị ugbu a maka Nano S mbụ.
+- Ngwa Ledger Wallet Desktop kachasị ọhụrụ, opekata mpe ụdị 4.25.0, nke ebudatara naanị na [ledger.com](https://www.ledger.com). ZEC nke e chebere echebe bịara na 4.21, mana 4.25.0 bụ mbipụta mbụ na-abịanye aka n'okpuru branch ID nke consensus NU7 ([ledger-live#23671](https://github.com/LedgerHQ/ledger-live/pull/23671)). NU7 malitere ịrụ ọrụ na block 3,543,405 na 6 Nọvemba 2026. 4.33.0 bụ mbipụta mbụ nke onye na-abịanye aka Zcash ([device-signer-kit-zcash 0.12.0](https://github.com/LedgerHQ/device-sdk-ts/blob/main/packages/signer/signer-zcash/CHANGELOG.md)) nwere nkwado maka branch ID NU8. Ledger ebipụtabeghị opekempe ụdị Desktop maka NU8, ya mere melite na mbipụta kachasị ọhụrụ. E sere onyonyo dị na nduzi a na 4.24.0.
+- Ngwa Zcash ụdị 3.12.0 ma ọ bụ nke ka ọhụrụ dị na Ledger gị. 3.10.0 bụ ụdị mbụ nabatara branch ID nke consensus NU7, 3.12.0 bụkwa nke mbụ nabatara nke NU8 ([app changelog](https://github.com/LedgerHQ/app-zcash/blob/main/CHANGELOG.md)). E dere nduzi a na ụdị 3.9.4.
+- Obere ego ZEC iji nwalee. E mere nzọụkwụ ọ bụla dị n'okpuru na mainnet, jiri 0.001 ZEC. Azụmahia ọ bụla na-efu obere ugwo netwọk (0.00015 ZEC n'ule anyị).
+- Nkebiokwu mgbake mkpụrụokwu 24 gị ga-anọgide n'akwụkwọ. Etinyela ya na kọmputa ma ọ bụ kesaa ya.
 
 ## Nduzi Nzọụkwụ site na Nzọụkwụ (Ledger Wallet Desktop)
 
@@ -93,10 +93,10 @@ N'ụbọchị 23 Septemba 2026, Ledger gbakwụnyere ZEC nke e chebere echebe n
 
 ## Ihe Dị Mma Ịmara
 
-- ZEC nke e chebere echebe na Ledger bụ naanị desktop ugbu a (enyochara n'ụbọchị 15 Ọktoba 2026).
+- ZEC nke e chebere echebe na Ledger bụ naanị maka desktop ugbu a (enyochara n'ụbọchị 15 Ọktoba 2026).
 - Nguzozi nzuzo Ledger Wallet na-eji pool Ironwood.
-- Ledger na-ekwu na ị nwere ike kesaa onye ndụmọdụ ụtụ isi ohere naanị ịgụ akụkọ Azụmahia gị. Onye ọ bụla nwere viewing key gị nwere ike ịhụ akụkọ gị nke e chebere echebe, yabụ kesaa ya naanị n'ebumnuche.
-- E jidere ihuenyo ngwaọrụ ndị dị na nduzi a site na emulator Speculos Ledger (Nano S Plus) na-agba ngwa Zcash 3.9.4, jikọtara na Ledger Wallet Desktop 4.24.0 na mainnet Zcash. Ledger anụ ahụ na-agba otu ngwa ahụ ma na-egosi otu ihuenyo ndị ahụ.
+- Ledger na-ekwu na ị nwere ike inye onye ndụmọdụ ụtụ isi ohere naanị ịgụ akụkọ Azụmahia gị. Onye ọ bụla nwere viewing key gị nwere ike ịhụ akụkọ gị nke e chebere echebe, yabụ kesaa ya naanị mgbe i bu n'obi ime ya.
+- E sere ihuenyo ngwaọrụ ndị dị na nduzi a site na emulator Speculos Ledger (Nano S Plus) nke na-agba ngwa Zcash 3.9.4, jikọtara ya na Ledger Wallet Desktop 4.24.0 na mainnet Zcash. Ngwa Ledger anụ ahụ na-agba otu ngwa ahụ ma na-egosi otu ihuenyo ndị ahụ. Ụdị abụọ ahụ dị tupu NU7, yabụ wụnye ụdị ndị e depụtara n'okpuru Nkwadebe.
 
 ## Enyemaka Ndị Ọzọ
 

@@ -4,7 +4,7 @@
 
 Це розрізнення найчастіше неправильно розуміють, коли йдеться про ZCSH, і саме з нього починається ця сторінка. 25 серпня 2026 року фонд почав торгуватися на NYSE Arca під назвою *The Zcash ETF* — перший американський біржовий продукт на спотовий Zcash, а нині це один із найбільших окремих власників ZEC.
 
-![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](https://raw.githubusercontent.com/ZecHub/zechub/main/assets/ZCSH_ETP_Structure.png)
+![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](/content-images/ZCSH_ETP_Structure.png)
 
 ## Той самий фонд, три етапи
 

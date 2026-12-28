@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Веб-сайт: https://github.com/firoorg/FiroDEX-Desktop
 - Описание: Десктопное приложение для атомарных свопов. Больше не поддерживается: Firo архивировал репозиторий FiroDEX-Desktop, последний релиз — 0.8.2-beta (февраль 2025 года).
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Веб-сайт: https://ff.io
 - Описание: Мгновенный, полностью автоматический обмен криптовалют с Lightning Network.
@@ -150,3 +150,12 @@ ___
 
 - Сайт: https://ghostswap.io/zcash-exchange/
 - Описание: Обменивайте ZEC на более чем 1,600 монет, включая BTC, ETH, USDT и XMR. Для начала обмена не нужны аккаунт, электронная почта или загрузка удостоверения личности, а монеты поступают прямо на ваш кошелёк. Доступно Tor onion-зеркало.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- Сайт: https://zcashswap.app/
+- Описание: Обменивайте более 600 монет в более чем 60 сетях, например BTC, ETH, SOL, USDT, USDC и XMR, на ZEC или с ZEC без KYC и создания аккаунта. Отправьте средства с любого кошелька на одноразовый депозитный адрес; ZEC поступит на ваш собственный прозрачный адрес (t1), обычно за 1–20 минут. ИИ-агенты могут выполнять те же свопы через MCP-сервер сервиса.

@@ -97,7 +97,7 @@ Láìdà bíi Bitcoin, Zcash tún ń ṣe target, àti nítorí náà ìṣòro,
 
 - **April 2016:** àpilẹ̀kọ [Why Equihash?](https://zodl.com/why-equihash/) ti Ilé-iṣẹ́ Zcash sọ pé ó rò pé ASICs tó ní iye tó yẹ kò ṣeé ṣe “…ní ọjọ́ iwájú tí a lè rí”, àti pé ó lè tún proof of work padà bí ó bá rí àṣìṣe kan nínú Equihash.
 - **November 2016:** ìtúpalẹ̀ [Openwall](https://www.openwall.com/articles/Zcash-Equihash-Analysis) sọ pé Equihash nílò ìrántí púpọ̀, ṣùgbọ́n kì í nílò kí ìrántí ṣiṣẹ́ ní ìtòlẹ́sẹẹsẹ kan ṣoṣo, ó sì retí pé àwọn ohun èlò mining pàtó yóò farahàn “…bí/tí ìwúrí tó pé bá wà.”
-- **May 2018:** Bitmain [](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) Antminer Z9 mini, ASIC fún Equihash, tó yẹ kí ó bẹ̀rẹ̀ sí í kó ní June. [Zcash Foundation](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/) sọ pé yóò ṣe ìwádìí ìdènà ASIC, yóò sì pèsè ZIP bí ó bá rí i pé ó yẹ. Ilé-iṣẹ́ Zcash[](https://zodl.com/zcash-company-statement-on-asics/) pé kò ní gbèjà èrò ìmọ̀-ẹ̀rọ kankan nígbà tí ó ń kó Overwinter àti Sapling, ṣùgbọ́n yóò gbé ìmúdójúìwọ̀n kan yẹ̀ wò bí ó bá la ìlànà ZIP kọjá.
+- **May 2018:** Bitmain [](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) Antminer Z9 mini, ASIC fún Equihash, tó yẹ kí ó bẹ̀rẹ̀ sí í kó ní June. [Zcash Foundation](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/) sọ pé yóò ṣe ìwádìí ìdènà ASIC, yóò sì pèsè ZIP bí ó bá rí i pé ó yẹ. Ilé-iṣẹ́ Zcash[](https://zodl.com/zcash-company-statement-on-asics/) pé kò ní gbèjà èrò ìmọ̀-ẹ̀rọ kankan nígbà tí ó ń kó Overwinter àti Sapling, ṣùgbọ́n yóò gbé ìmúdójúìwọ̀n kan yẹ̀ wò bí ó bá la ìlànà ZIP kọjá.
 - **June 2018:** ní Zcon0 ní Montreal, ìgbìmọ̀ Ìṣàkóso àwùjọ kan tí Zcash Foundation ṣètò dìbò 45 láti 19 lòdì sí fífi ìdènà ASIC ṣe pàtàkì, àti 38 láti 26 fún ṣíṣe ìwádìí àwọn àṣàyàn ìgbà pípẹ́ ([CoinDesk](https://www.coindesk.com/tech/2018/06/28/zcash-votes-against-asic-resistance-in-boon-for-big-miners/)).
 - **Àbájáde:** kò sí ìyípadà. Ìlànà ìlànà tó wà lọ́wọ́lọ́wọ́ ṣì sọ n = 200 àti k = 9. Àwọn owó mìíràn tí wọ́n tún lo àwọn pàrámítà Zcash ṣe àṣàyàn tiwọn: Bitcoin Gold, fún àpẹẹrẹ, [](https://www.bitcoingold.org/equihash-btg-our-new-pow-algorithm/) ní June 2018 pé yóò yí sí Equihash pẹ̀lú n = 144 àti k = 5.
 
@@ -177,7 +177,7 @@ Láìdà bíi Bitcoin, Zcash tún ń ṣe target, àti nítorí náà ìṣòro,
 
 [ASIC Crypto Tuntun Jù Lọ ti Bitmain Lè Ṣe Mining Zcash (CoinDesk, May 2018)](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)
 
-[Ipa Zcash Foundation Nínú Àríyànjiyàn Ìdènà ASIC ti Zcash (May 2018, tí a fi pamọ́)](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)
+[Ipa Zcash Foundation Nínú Àríyànjiyàn Ìdènà ASIC ti Zcash (May 2018, tí a fi pamọ́)](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)
 
 [Gbólóhùn Ilé-iṣẹ́ Zcash Nípa ASICs (May 2018)](https://zodl.com/zcash-company-statement-on-asics/)
 

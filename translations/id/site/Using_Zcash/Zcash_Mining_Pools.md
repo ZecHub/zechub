@@ -85,13 +85,13 @@ Setiap penambang mengirimkan potongan kecil pekerjaan yang telah selesai, yang d
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Logo Antpool" width="200" height="100"/>
 </a>
 
-- Situs web: [Antpool](https://v3.antpool.com/home)
+- Situs web: [AntPool](https://v3.antpool.com/home)
 - Pembayaran Privat: Tidak
 - Jenis Pool: Pay Per Share
 - Biaya pool: 3%
@@ -161,6 +161,16 @@ Setiap penambang mengirimkan potongan kecil pekerjaan yang telah selesai, yang d
 - Jenis Pool: Pay Per Last N Shares (PPLNS)
 - Biaya pool: 1%
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="MineZec Logo" width="200" height="100"/>
+</a>
+
+- Situs web: [MineZec](https://minezec.org/)
+- Pembayaran Pribadi: Mencantumkan pool yang mendukung pembayaran terlindungi, Unified Addresses (u1), dan imbalan coinbase terlindungi
+- Jenis Pool: Direktori Pool Penambangan / Sumber Edukasi Independen
+- Biaya Pool: 0% - 3%
 
 ---
 

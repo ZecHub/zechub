@@ -14,7 +14,7 @@ Zcash 생태계 보안 책임자 역할은 ZCG 개발 지원금을 통해 마련
 
 ## ZCG 보안 및 취약점 공개 이니셔티브
 
-[ZCG 보안 및 취약점 공개 이니셔티브](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545)는 Zcash 생태계 전반에서 보안 취약점을 조율하여 공개하기 위한 체계를 제공합니다.
+[ZCG 보안 및 취약점 공개 이니셔티브](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545)는 취약점 포상 프로그램과 함께 2026년 5월 26일에 종료되었습니다. 종료 전에 제출된 보고서에는 기존 약관이 계속 적용됩니다. 선의로 제출하는 취약점 보고는 적절한 비공개 채널을 통해 계속 접수됩니다. 자세한 내용은 [ZCG의 종료 공지](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855)를 참조하세요.
 
 ## 최근 보안 업데이트 (2026)
 

@@ -94,10 +94,9 @@ ___
 
 - Weebụsaịtị: [Gemini](https://gemini.com)
 - Nchịkọta abụọ: ALL/ZEC
-- Ihe ọ na-akwado: Oha | iwepụ ego nke e chebere echebe na nke jikọtara ọnụ, Orchard kemgbe ọnwa Nọvemba 2025
+- Ihe ọ na-akwado: Oha | nkwụnye ego nke e chebere echebe n’Adreesị jikọtara ọnụ nke Gemini nyere (kemgbe ọnwa Nọvemba 2026) | iwepụ ego nke e chebere echebe na nke jikọtara ọnụ
 - Oge nkwụnye ego: Nkeji 10
-- Ironwood: A na-akwado iwepụ ego nke e chebere echebe, ekwughị pool
-___
+- Ironwood: A na-akwado ya maka nkwụnye ego na iwepụ ego nke e chebere echebe
 
 ### [HTX](https://www.htx.com)
 

@@ -6,10 +6,10 @@
 ### Una calle de sentido único construida con puntos de una curva
 
 > **Serie:** *Zcash desde primeros principios* . **Artículo 2 . Curvas elípticas**
-> **Público:** principiantes. Solo asumimos [Artículo 1 (campos finitos)](article-1-finite-fields.md): aritmética que se envuelve módulo un primo. No se necesita ningún otro conocimiento previo.
+> **Público:** principiantes. Solo asumimos [Artículo 1 (campos finitos)](../article-1/article-1-finite-fields): aritmética que se envuelve módulo un primo. No se necesita ningún otro conocimiento previo.
 > **Con qué te quedarás:** una imagen intuitiva y correcta de las curvas elípticas, la «trampa» que las hace útiles y exactamente cómo Zcash las convierte en claves y compromisos.
 
-[Artículo 1](article-1-finite-fields.md) nos dio un terreno de juego perfecto para la aritmética: el campo finito. Pero un campo por sí solo son solo números. Para construir claves y los «sobres sellados» de [Artículo 0](article-0-shielded-transaction.md), Zcash necesita un objeto con un tipo especial de dificultad unidireccional: fácil de calcular hacia delante, prácticamente imposible de invertir. Ese objeto es una **curva elíptica [elliptic curve]**. Este artículo la construye desde cero, con intuición antes que álgebra.
+[Artículo 1](../article-1/article-1-finite-fields) nos dio un terreno de juego perfecto para la aritmética: el campo finito. Pero un campo por sí solo son solo números. Para construir claves y los «sobres sellados» de [Artículo 0](../article-0/article-0-shielded-transaction), Zcash necesita un objeto con un tipo especial de dificultad unidireccional: fácil de calcular hacia delante, prácticamente imposible de invertir. Ese objeto es una **curva elíptica**. Este artículo la construye desde cero, con intuición antes que álgebra.
 
 ---
 
@@ -224,6 +224,6 @@ Usando la tabla verificada de la Sección 3, ¿cuánto es `9G + 10G` en nuestra 
 
 ### Lo siguiente
 
-**Artículo 3 . Hashing y compromisos:** abriremos correctamente el «sobre sellado mágico». Ya has visto una forma de construir un compromiso a partir de puntos de curva; a continuación preguntaremos qué significan realmente ocultamiento y vinculación, conoceremos las funciones hash y conectaremos ambos conceptos con los compromisos de notas que anclan cada pago de Zcash.
+**Artículo 3 . Hashing y compromisos:** abriremos correctamente el «sobre sellado mágico». Ya has visto una forma de construir un compromiso a partir de puntos de curva; a continuación preguntaremos qué significan realmente el ocultamiento y la vinculación, conoceremos las funciones hash y conectaremos ambos conceptos con los compromisos de notas que anclan cada Zcash payment.
 
 *Parte de la serie* Zcash desde primeros principios *para [ZecHub](https://zechub.org). Con licencia CC BY-SA 4.0.*

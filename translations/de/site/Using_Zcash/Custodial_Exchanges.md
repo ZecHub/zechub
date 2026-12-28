@@ -94,10 +94,9 @@ ___
 
 - Website: [Gemini](https://gemini.com)
 - Handelspaare: ALLE/ZEC
-- Unterstützt: Transparente | abgeschirmte und einheitliche Auszahlungen, Orchard seit November 2025
+- Unterstützt: Transparent | abgeschirmte Einzahlungen an eine von Gemini ausgestellte einheitliche Adresse (seit November 2026) | abgeschirmte und einheitliche Auszahlungen
 - Einzahlungszeit: 10 Minuten
-- Ironwood: Abgeschirmte Auszahlungen unterstützt, Pool nicht angegeben
-___
+- Ironwood: Für abgeschirmte Ein- und Auszahlungen unterstützt
 
 ### [HTX](https://www.htx.com)
 

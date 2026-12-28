@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Tovuti: https://github.com/firoorg/FiroDEX-Desktop
 - Maelezo: Programu ya kompyuta ya mezani ya kubadilishana kwa atomiki. HaitunzwI tena: Firo imehifadhi hazina ya FiroDEX-Desktop kwenye kumbukumbu, na toleo lake la mwisho ni 0.8.2-beta (Februari 2025).
@@ -121,9 +121,18 @@ ___
 
 ___
 
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- Tovuti: https://swap.shieldz.cash/swap/btc-to-zec
+- Maelezo: Kubadilisha sarafu za cross-chain kuingia na kutoka ZEC bila mhifadhi mwingine. Kila bei inaombwa kupitia NEAR Intents na Maya Protocol kwa wakati mmoja na huonyesha njia zote kabla ya kutuma. Hakuna akaunti; ada ya 0.15% huonyeshwa kwenye bei. ZEC huwasilishwa kwenye anwani ya uwazi (t1, t3 au tex1), kwa hivyo ihifadhi kwa faragha kwenye pochi yako mwenyewe baadaye.
+
+___
+
 ### Unpair
 
-<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - Tovuti: https://unpair.xyz
 - Maelezo: Badilisha [Swap] mali yoyote kwa nyingine kupitia bwawa la faragha [shielded pool] la Zcash. Chagua ni nani anayeshikilia ZEC kati ya hatua mbili: pochi [wallet] ya matumizi ya mara moja katika kivinjari chako, seva ya Unpair, au pochi yako mwenyewe ya Zcash. Hakuna akaunti. Chanzo huria [Open source].

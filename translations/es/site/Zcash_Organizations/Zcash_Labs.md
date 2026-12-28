@@ -1,59 +1,63 @@
 # Zcash Labs
 
-**Zcash Labs** es una organización independiente que ayuda a empresas, instituciones y desarrolladores a integrar y usar Zcash. Se describe como una empresa de «entrada al mercado»: ofrece consultoría, integración técnica, infraestructura y financiación inicial, y paga parte de este trabajo con su propio capital antes de pedir a los titulares de ZEC que se lo reembolsen.
+**Zcash Labs** es una organización independiente que ayuda a empresas, instituciones y desarrolladores a integrar y usar Zcash. Se describe como una empresa de «go to market»: ofrece consultoría, integración técnica, infraestructura y financiación inicial, y paga parte de este trabajo con capital propio antes de pedir a los titulares de ZEC que se lo reembolsen.
 
-<OrgLinks items='[{"label": "Website", "href": "https://zcashlabs.org/"}, {"label": "Announcement", "href": "https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975"}, {"label": "X", "href": "https://x.com/ZcashLabs"}]' />
+<OrgLinks items='[{"label": "Sitio web", "href": "https://zcashlabs.org/"}, {"label": "Anuncio", "href": "https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975"}, {"label": "X", "href": "https://x.com/ZcashLabs"}]' />
 
-## En resumen
+## De un vistazo
 
 | | |
 |---|---|
 | **Tipo** | Organización independiente, no afiliada a Zcash Foundation ni a [ZODL](/zcash-organizations/zodl) |
-| **Anuncio** | El sitio web se hizo público el 6 August 2026 y el anuncio en el foro se publicó el 12 August |
-| **Equipo** | No se nombró en el anuncio. Lo publicó un usuario del foro, thowar2 |
+| **Anuncio** | El sitio web se hizo público el 6 de agosto de 2026 y el anuncio en el foro se publicó el 12 de agosto |
+| **Equipo** | No se identificó en el anuncio. Lo publicó un usuario del foro, thowar2 |
 | **Ofertas** | Consultoría, integración técnica, infraestructura, subvenciones iniciales y marketing conjunto |
-| **Modelo de financiación** | Adelanta su propio capital y luego pide a los titulares de ZEC que cubran el costo más un 20% |
+| **Modelo de financiación** | Aporta capital propio por adelantado y luego pide a los titulares de ZEC que cubran el costo más un 20 % |
 | **Primer proyecto** | ZcashToCash, un servicio entre pares para convertir ZEC en moneda fiduciaria |
 
 ## Qué hace
 
-- **Consultoría.** Empieza preguntando si Zcash se ajusta a las necesidades de una empresa y dice que lo dirá si no es así.
-- **Integración técnica.** Ayuda a empresas e instituciones a planificar y desarrollar integraciones de Zcash, incluidas soluciones personalizadas cuando las herramientas existentes no son suficientes.
-- **Infraestructura.** Opera un validador de [Voto protegido](/zcash-tech/shielded-coinholder-voting) y está desarrollando instancias de nodo completo y de lightwalletd. Tiene previsto añadir servicios RPC. Véase [Nodos completos](/zcash-tech/full-nodes).
+- **Consultoría.** Empieza por preguntar si Zcash se ajusta a las necesidades de una empresa y dice que lo indicará si no es así.
+- **Integración técnica.** Ayuda a empresas e instituciones a planificar y crear integraciones de Zcash, incluidas soluciones a medida cuando las herramientas existentes no bastan.
+- **Infraestructura.** Opera un validador de [Shielded Vote](/zcash-tech/shielded-coinholder-voting) y está creando instancias de nodo completo y lightwalletd. Planea añadir servicios RPC. Consulta [Nodos completos](/zcash-tech/full-nodes).
 - **Subvenciones iniciales y marketing conjunto.** Proporciona financiación inicial a proyectos centrados en Zcash y los ayuda a llegar a su público.
 
-Zcash Labs dice que ya trabajaba con proyectos de Zcash antes del anuncio público.
+Zcash Labs afirma que ya trabajaba con proyectos de Zcash antes del anuncio público.
 
 ## Cómo se financia
 
-Zcash Labs paga por adelantado con su propio capital, así que un equipo no tiene que esperar a recibir una subvención. Una vez terminado el trabajo, puede pedir a los titulares de ZEC que reembolsen el costo a través del programa [Subvenciones retroactivas dirigidas por los titulares de monedas](/zcash-organizations/coinholder-directed-retroactive-grants).
+Zcash Labs paga por adelantado con capital propio, para que los equipos no tengan que esperar a recibir una subvención. Una vez terminado el trabajo, puede pedir a los titulares de ZEC que reembolsen el costo mediante el programa [Coinholder-Directed Retroactive Grants](/zcash-organizations/coinholder-directed-retroactive-grants).
 
-- **Recargo.** Tiene previsto pedir el reembolso de sus costos más un 20%. Por ejemplo, un proyecto que costara USD 5,000 se presentaría por USD 6,000. Zcash Labs dice que el recargo compensa el riesgo financiero y lo compara con las tarifas habituales de consultoría, que oscilan entre el 10 y el 20%.
+- **Recargo.** Planea pedir el costo más un 20 %. Por ejemplo, presentaría por 6.000 USD un proyecto que costó 5.000 USD. Zcash Labs afirma que el recargo cubre el riesgo financiero y lo compara con las comisiones habituales de consultoría, que oscilan entre el 10 y el 20 %.
 - **Riesgo.** Los titulares deciden si reembolsan el costo. Si se niegan, Zcash Labs asume el costo.
-- **Participación accionaria.** Dice que no ha adquirido participaciones en los proyectos que apoya, que se paga a los equipos por el trabajo acordado y que lo revelaría si eso cambiara.
+- **Participación accionaria.** Afirma que no ha adquirido participaciones en los proyectos que apoya, que los equipos reciben el pago acordado por su trabajo y que lo comunicaría si eso cambiara.
 
 ## Proyectos
 
-- **ZcashToCash** ([zcashto.cash](https://zcashto.cash)) es un servicio para convertir ZEC en moneda fiduciaria mediante intercambios entre pares. Zcash Labs invirtió USD 5,000 en el proyecto como prueba de concepto. Cuando le preguntaron por su bajo volumen, Zcash Labs dijo que el dinero se destinaba a conseguir tracción inicial y que la financiación adicional dependería del uso.
-- **Ledger.** En September 2026, AMBCrypto informó que Zcash Labs se comprometió a aportar USD 80,000 para ayudar a Ledger a integrar Ironwood, de modo que los usuarios puedan conservar sus propios ZEC con las billeteras de hardware de Ledger. Véase [ZEC protegido en Ledger](/guides/ledger-shielded-zec) para conocer el estado de ese apoyo.
+- **ZcashToCash** ([zcashto.cash](https://zcashto.cash)) es un servicio para convertir ZEC en moneda fiduciaria mediante intercambios entre pares. Zcash Labs invirtió 5.000 USD en el proyecto como prueba de concepto. Cuando le preguntaron por el bajo volumen, Zcash Labs dijo que el dinero buscaba generar tracción inicial y que cualquier financiación adicional dependería del uso.
+- **Ledger.** En septiembre de 2026, AMBCrypto informó que Zcash Labs comprometió 80.000 USD para ayudar a Ledger a integrar Ironwood, de modo que los usuarios puedan conservar sus propios ZEC con las hardware wallets de Ledger. Consulta [Ledger blindado ZEC](/guides/ledger-shielded-zec) para conocer el estado de esa compatibilidad.
+
+## Herramientas para desarrolladores
+
+Zcash Labs también publica herramientas de código abierto para desarrolladores en **[GitHub](https://github.com/zcashlabs)**. Incluyen **zcash.js**, un SDK de TypeScript/JavaScript (consulta la [ZcashGuía para desarrolladores de JS](/guides/zcash-js)); **Thus Spoke Zakura**, un entorno Regtest desechable con un nodo, un servidor de billetera ligera, un panel y un faucet (consulta [Thus Spoke Zakura en Akash](/guides/thus-spoke-zakura-akash)); y **zcash-skills**, un conjunto de habilidades para agentes que proporciona a los agentes de programación con IA conocimientos actualizados sobre el protocolo, las bibliotecas y las herramientas de Zcash (consulta [ZcashHabilidades para agentes](/guides/zcash-agent-skills)).
 
 ## Preguntas planteadas por la comunidad
 
-El hilo del foro bajo el anuncio planteó preguntas que los lectores deberían conocer:
+En el hilo del foro del anuncio se plantearon preguntas que conviene conocer:
 
-- Si los solicitantes financiados por Zcash Labs podrían votar con sus propias monedas en las votaciones sobre subvenciones retroactivas.
-- Que Zcash Labs posee ZEC y no ha dicho cuántos.
-- Si una organización que decide qué financiar y luego pide a los titulares que se lo reembolsen con un recargo tiene los incentivos adecuados, y en qué se diferencia de un inversor de capital de riesgo. Zcash Labs dice que los titulares conservan la decisión final y que asume la pérdida si dicen que no.
+- Si los solicitantes financiados por Zcash Labs podrían votar con sus propias monedas en las votaciones de subvenciones retroactivas.
+- Que Zcash Labs posee ZEC y no ha indicado cuántos.
+- Si una organización que decide qué financiar y luego pide a los titulares que le reembolsen el dinero con un recargo tiene los incentivos adecuados, y en qué se diferencia de un inversor de capital de riesgo. Zcash Labs afirma que los titulares conservan la decisión final y que asume la pérdida si dicen que no.
 
 ## Páginas relacionadas
 
-- [Subvenciones retroactivas dirigidas por los titulares de monedas](/zcash-organizations/coinholder-directed-retroactive-grants): el programa que usa Zcash Labs para recibir el reembolso
-- [Subvenciones de la comunidad de Zcash](/zcash-organizations/zcash-community-grants): el flujo de financiación gestionado por el comité
-- [ZEC blindados en Ledger](/guides/ledger-shielded-zec): compatibilidad con billeteras de hardware para Zcash
-- [Valar Group](/zcash-organizations/valar-group): desarrolla el sistema de votación protegida que Zcash Labs utiliza para operar un validador
+- [Coinholder-Directed Retroactive Grants](/zcash-organizations/coinholder-directed-retroactive-grants): el programa que Zcash Labs utiliza para obtener reembolsos
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): el fondo gestionado por un comité
+- [Ledger blindado ZEC](/guides/ledger-shielded-zec): compatibilidad con hardware wallets para Zcash
+- [Valar Group](/zcash-organizations/valar-group): desarrolla el sistema Shielded Vote para el que Zcash Labs opera un validador
 
 ## Fuentes
 
-- [Presentamos Zcash Labs: una empresa de comercialización de Zcash](https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975), Zcash Community Forum, 12 August 2026
-- [Zcash impulsa la privacidad con una iniciativa de Ledger de 80.000 dólares](https://ambcrypto.com/zcash-boosts-privacy-with-80k-ledger-push-what-it-means-for-zec/), AMBCrypto, 16 September 2026
-- [Laboratorios de Zcash](https://zcashlabs.org/)
+- [Anuncio de Zcash Labs: una empresa de Zcash Go To Market](https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975), Zcash Foro de la comunidad, 12 de agosto de 2026
+- [Zcash impulsa la privacidad con su apuesta por Ledger](https://ambcrypto.com/zcash-boosts-privacy-with-80k-ledger-push-what-it-means-for-zec/), AMBCrypto, 16 de septiembre de 2026
+- [Zcash Labs](https://zcashlabs.org/)

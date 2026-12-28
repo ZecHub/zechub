@@ -130,7 +130,7 @@
 const PROXY = "https://zec-ledger-proxy.mrwealthking1.workers.dev/?url=";
 const THREEXPL_TOKEN = "3A0_t3st3xplor3rpub11cb3t4efcd21748a5e"; // 3xpl shared test JSON API key (from their Discord #faq)
 const THREEXPL_API = "https://api.3xpl.com/zcash";
-const ZCHAIN_API = "https://api.zcha.in/v2/mainnet";
+const ZECBLOCK_API = "https://api.zecblock.com/v1";
 const statusEl = document.getElementById('status');
 const loadBtn = document.getElementById('loadBtn');
 const addrInput = document.getElementById('addr');
@@ -197,39 +197,33 @@ async function loadFrom3xpl(address) {
   };
 }
 
-async function loadFromZchain(address) {
-  const accountResp = await fetch(PROXY + encodeURIComponent(`${ZCHAIN_API}/accounts/${address}`));
-  if (!accountResp.ok) throw new Error("Address not found or has no on-chain activity yet.");
-  const account = await accountResp.json();
+async function loadFromZecBlock(address) {
+  // ZecBlock's API allows CORS from any origin and needs no key, so it is called directly.
+  const resp = await fetch(`${ZECBLOCK_API}/addresses/${address}?limit=100`);
+  if (!resp.ok) throw new Error("Address not found or has no on-chain activity yet.");
+  const account = (await resp.json()).data;
 
-  const txResp = await fetch(PROXY + encodeURIComponent(`${ZCHAIN_API}/accounts/${address}/recvTransactions?limit=100`));
-  const sentResp = await fetch(PROXY + encodeURIComponent(`${ZCHAIN_API}/accounts/${address}/sentTransactions?limit=100`));
-  const received = txResp.ok ? await txResp.json() : [];
-  const sent = sentResp.ok ? await sentResp.json() : [];
-
-  const combined = [
-    ...received.map(tx => ({ ...tx, direction: "in" })),
-    ...sent.map(tx => ({ ...tx, direction: "out" }))
-  ].sort((a, b) => a.timestamp - b.timestamp);
+  // Newest first in the response; amounts are in zatoshi.
+  const txs = (account.transactions || []).slice().reverse();
 
   let running = 0;
-  const ledger = combined.map(tx => {
-    const amountZec = satToZec(Math.abs(tx.value));
-    running += tx.direction === "in" ? amountZec : -amountZec;
+  const ledger = txs.map(tx => {
+    const amountZec = satToZec(tx.netChange);
+    running += amountZec;
     return {
-      date: new Date(tx.timestamp * 1000).toISOString().slice(0, 19).replace('T', ' '),
-      type: tx.direction === "in" ? "Received" : "Sent",
-      amount: tx.direction === "in" ? amountZec : -amountZec,
+      date: new Date(Number(tx.blockTime) * 1000).toISOString().slice(0, 19).replace('T', ' '),
+      type: amountZec >= 0 ? "Received" : "Sent",
+      amount: amountZec,
       running,
-      txid: tx.hash,
-      link: `https://zcha.in/transactions/${tx.hash}`
+      txid: tx.txid,
+      link: `https://zecblock.com/tx/${tx.txid}`
     };
   });
 
   return {
-    balance: satToZec(account.balance),
-    received: satToZec(account.totalRecv || 0),
-    sent: satToZec(account.totalSent || 0),
+    balance: satToZec(account.balanceZat),
+    received: satToZec(account.totalReceivedZat || 0),
+    sent: satToZec(account.totalSentZat || 0),
     txCount: ledger.length,
     ledger
   };
@@ -259,7 +253,7 @@ async function loadLedger() {
     primaryError = err;
     statusEl.textContent = "Primary source unavailable, trying backup source...";
     try {
-      result = await loadFromZchain(address);
+      result = await loadFromZecBlock(address);
     } catch (err2) {
       secondaryError = err2;
     }

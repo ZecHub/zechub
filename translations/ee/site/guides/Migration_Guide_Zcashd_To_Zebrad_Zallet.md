@@ -17,10 +17,11 @@ Mɔfia sia akplɔ wò to ɖeɖe tso **zcashd** yi **Zebrad** kple **Zallet** me,
 
 **Nusi esia fia**
 
-- zcashd ƒe kpekpeɖeŋu ƒe nuwuwu va le 18 July 2026. Wòmagale asɔ ɖo ɖoɖonu [chain] ƒe dzogbe o, eye wòmate ŋu aɖo ga alo axɔ ga o. Esia wu vavã, menye nu si wole ɖoɖom be woawɔ o.
-- zcashd ƒe dɔ eve la mama ƒe te: **zebrad** nye ɣaɣla dzesi ŋɔŋlɔ blibo, eye **Zallet** nye gakotoku.
+- zcashd ƒe kpekpeɖeŋu ƒe nuwuwu va le 18 July 2026. Wòmagasɔ ɖo ɖoɖonu ƒe dzogbe o ake, eye wòmate ŋu aɖo ga alo axɔ ga o. Esia wu vavã, menye nu si woɖo ɖo be woawɔ o.
+- zcashd ƒe dɔ eve la le mɔ eve dzi: **zebrad** nye ɣaɣla dzesi ŋɔŋlɔ blibo, eye **Zallet** nye gakotoku.
+- Ne wòƒe ɖoɖowɔnuwo de ŋu le zcashd RPC mɔnu dzi la, mɔ bubu si wòate ŋu azɔe nye [Zakura](/zcash-tech/zakura-node), ɣaɣla dzesi ŋɔŋlɔ blibo si wotu tso Zebra me. Eƒe [zcashd mɔnu si sɔ kple nu xoxo](https://github.com/zakura-core/zakura/blob/main/docs/zcashd-compat.md) tsɔna nu xoxo la ƒe zcashd RPC mɔnu va ɖe edzi, ale be gakotoku xoxo kple dɔwɔnu siwo kplɔ wo me la azɔ edzi.
 - Zallet le **beta** me. Tso ɖeɖe aɖe me yi bubu me la, tɔtrɔ siwo gbãa nu ate ŋu ava, eye zcashd ƒe JSON-RPC mɔnu aɖewo mede bɔ o haɖe. Kpɔ [mɔnu ƒe nɔnɔ ƒe kpekpeɖeŋu ƒe kɔkɔe](https://zcash.github.io/zallet/) hafi nàtsɔ yɔyɔ aɖe si tututu na wò.
-- Ne **Sprout** ƒe ga le asiwo haɖe la, xlẽ nyagblɔɖi si le afɔ 6 me gbã. Zallet mekplɔa Sprout gaƒuƒoƒo [pool] o, eye mɔ si woɖua zi geɖe be woatsɔ ga mawo ayi la bia be zcashd nanɔ dɔ wɔm.
+- Ne **Sprout** ƒe ga le asiwo haɖe la, xlẽ nyagblɔɖi si le afɔ 6 me gbã. Zallet mekplɔa Sprout gaƒuƒoƒo o, eye mɔ si woɖua zi geɖe be woatsɔ ga mawo ayi la bia be zcashd nanɔ dɔ wɔm.
 
 **Nu ka ta wòawɔ ɖeɖe - Le Ɖeɖeɖeƒeƒe wu**
 

@@ -3,10 +3,10 @@
 </a>
 
 
-# Kutumia Wiki
+# Jinsi ya Kutumia Wiki
 
 
-Kuna taarifa nyingi kwenye wiki hii. Ukurasa huu unaonyesha pa kuanzia, yaliyomo katika kila sehemu ya wiki na jinsi ya kupata ukurasa kwa haraka.
+Kuna habari nyingi kwenye wiki hii. Ukurasa huu unaonyesha pa kuanzia, kila sehemu ya wiki ina nini na jinsi ya kupata ukurasa haraka.
 
 ## Pa kuanzia
 
@@ -18,24 +18,24 @@ Kuna taarifa nyingi kwenye wiki hii. Ukurasa huu unaonyesha pa kuanzia, yaliyomo
 
 **Mimi ni mgeni kwa Zcash**
 
-Jifunze mambo ya msingi kabla ya kushughulikia fedha zozote.
+Jifunze misingi kabla ya kushughulikia fedha zozote.
 
 - [Zcash Mwongozo kwa Watumiaji Wapya](/start-here/new-user-guide): utangulizi wa kwanza
 - [Zcash Rasilimali](/start-here/zcash-resources): mahali pa kuendelea kujifunza
-- [Zcash Mambo ya Msingi](/start-here/what-is-zec-and-zcash): ZEC na Zcash ni nini
+- [Zcash Misingi](/start-here/what-is-zec-and-zcash): ZEC na Zcash ni nini
 
 </div>
 
 <div className="flex h-full flex-col rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-3 [&_ul]:list-none [&_ul]:!pl-0 [&_li]:!my-0 [&_li]:border-t [&_li]:border-slate-200 [&_li]:py-2 dark:[&_li]:border-slate-700">
 
-<p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">Jifunze kwa vitendo</p>
+<p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">Matumizi kwa vitendo</p>
 
 **Niko tayari kutumia Zcash**
 
 Baada ya kusoma kurasa za utangulizi, jifunze jinsi ya kuhifadhi, kutuma na kupokea ZEC.
 
-- [Kutumia ZEC kwa Faragha](/guides/using-zec-privately): hatua kwa hatua za matumizi ya faragha [shielded]
-- [Mafunzo](https://youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O&si=4vleWUbCGbNJu1-M): maelekezo ya video kuhusu kutumia ZEC
+- [Kutumia ZEC kwa Faragha](/guides/using-zec-privately): mwongozo wa hatua kwa hatua wa matumizi ya faragha
+- [Mafunzo](https://youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O&si=4vleWUbCGbNJu1-M): maelekezo ya video ya kutumia ZEC
 
 </div>
 
@@ -45,10 +45,10 @@ Baada ya kusoma kurasa za utangulizi, jifunze jinsi ya kuhifadhi, kutuma na kupo
 
 **Mimi ni mwanajumuiya wa Zcash**
 
-Njia bora ya kupata taarifa za karibuni ni kufuatilia jarida la habari [newsletter] na akaunti za jumuiya.
+Njia bora ya kupata habari za hivi punde ni kufuatilia jarida la habari na akaunti za jumuiya.
 
 - [Zcash Muhtasari wa Mfumo wa Ikolojia](https://zechub.substack.com/s/zcash-ecosystem-digest): jarida la habari la kila wiki
-- [Orodha ya kurasa za jumuiya ya Zcash](/zcash-community/community-links): akaunti zinazofaa kufuatiliwa
+- [Orodha ya Zcash kurasa za jumuiya](/zcash-community/community-links): akaunti zinazofaa kufuatiliwa
 
 </div>
 
@@ -56,7 +56,7 @@ Njia bora ya kupata taarifa za karibuni ni kufuatilia jarida la habari [newslett
 
 <p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">Changia</p>
 
-**Ninataka kuchangia katika ZecHub**
+**Ninataka kuchangia kwa ZecHub**
 
 Jifunze ZecHub ni nini, kisha uone jinsi unavyoweza kusaidia kuijenga.
 
@@ -67,18 +67,30 @@ Jifunze ZecHub ni nini, kisha uone jinsi unavyoweza kusaidia kuijenga.
 
 </div>
 
+## Endelea ulipoishia
+
+Fungua [Njia Yangu](/my-path), chagua mada na uchague **Anza njia hii**. Chagua **Weka alama kuwa imekamilika** unapomaliza kila hatua. Ili kuhifadhi makala kwenye alamisho, chagua **Hifadhi ukurasa**. Ipate tena chini ya **Kurasa zilizohifadhiwa** katika Njia Yangu.
+
+Mara ya kwanza unapoanza njia au kuhifadhi ukurasa, Njia Yangu hukuuliza unachotaka kihifadhiwe.
+
+- **Hifadhi kwenye kivinjari hiki** huhifadhi maendeleo yako na kurasa ulizohifadhi kwenye wasifu huu wa kivinjari. Watu wengine wanaotumia wasifu huo wanaweza kuziona.
+- **Endelea bila kuhifadhi** huondoa data ya awali ya Njia Yangu kwenye wasifu huu. Utapoteza maendeleo yako mapya utakapopakia upya au kufunga ukurasa.
+- **Ghairi** huacha data iliyopo bila mabadiliko.
+
+Ili kuanza upya huku ukihifadhi kurasa zako zilizohifadhiwa, chagua **Weka upya njia hii**. Ili kuondoa kurasa zote zilizohifadhiwa na maendeleo katika njia zote kwenye kivinjari hiki, chagua **Futa data yote ya Njia Yangu** na uthibitishe.
+
 ## Jinsi wiki ilivyopangwa
 
 <div className="hidden md:block">
 
 | Kichupo | Utakachopata |
 | --- | --- |
-| **Jifunze Zcash** | Dhana na maelezo ya msingi: Zcash ni nini, jinsi faragha inavyofanya kazi, sera ya fedha, maboresho ya mtandao na utafiti unaoyaunga mkono |
-| **Tumia Zcash** | Matumizi ya vitendo: pochi [wallet], kununua ZEC, masoko ya kubadilishana sarafu, matumizi, mabwawa ya faragha [pool], jumbe na uchimbaji |
-| **Mfumo wa Ikolojia** | Watu na miradi inayohusiana na Zcash: mashirika, viungo vya jumuiya, mikutano, vyombo vya habari na matukio |
+| **Jifunze Zcash** | Dhana na maelezo ya msingi: Zcash ni nini, jinsi faragha inavyofanya kazi, sera ya fedha, maboresho ya mtandao na utafiti unaohusiana nayo |
+| **Tumia Zcash** | Matumizi ya vitendo: pochi, kununua ZEC, masoko ya kubadilishana sarafu, matumizi, mabwawa ya faragha, jumbe na uchimbaji |
+| **Mfumo wa ikolojia** | Watu na miradi inayozunguka Zcash: mashirika, viungo vya jumuiya, mikutano, vyombo vya habari na matukio |
 | **Miongozo** | Maelekezo ya hatua kwa hatua: kuendesha node, kusanidi pochi, malipo, DeFi na vifaa vya wasanidi programu |
 | **Mtandao** | Data na vifaa vya moja kwa moja: dashibodi ya mfumo wa ikolojia, kichunguzi cha hali ya mnyororo, vigezo vya itifaki na vionyeshi |
-| **DAO** | Jinsi ZecHub inavyofanya maamuzi ya ufadhili na jinsi ya kushiriki |
+| **DAO** | Jinsi ZecHub hufanya maamuzi ya ufadhili na jinsi ya kushiriki |
 
 </div>
 
@@ -88,7 +100,7 @@ Jifunze ZecHub ni nini, kisha uone jinsi unavyoweza kusaidia kuijenga.
 
 **Jifunze Zcash**
 
-Dhana na maelezo ya msingi: Zcash ni nini, jinsi faragha inavyofanya kazi, sera ya fedha, maboresho ya mtandao na utafiti unaoyaunga mkono.
+Dhana na maelezo ya msingi: Zcash ni nini, jinsi faragha inavyofanya kazi, sera ya fedha, maboresho ya mtandao na utafiti unaohusiana nayo.
 
 </div>
 
@@ -102,9 +114,9 @@ Matumizi ya vitendo: pochi, kununua ZEC, masoko ya kubadilishana sarafu, matumiz
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-2">
 
-**Mfumo wa Ikolojia**
+**Mfumo wa ikolojia**
 
-Watu na miradi inayohusiana na Zcash: mashirika, viungo vya jumuiya, mikutano, vyombo vya habari na matukio.
+Watu na miradi inayozunguka Zcash: mashirika, viungo vya jumuiya, mikutano, vyombo vya habari na matukio.
 
 </div>
 
@@ -128,7 +140,7 @@ Data na vifaa vya moja kwa moja: dashibodi ya mfumo wa ikolojia, kichunguzi cha 
 
 **DAO**
 
-Jinsi ZecHub inavyofanya maamuzi ya ufadhili na jinsi ya kushiriki.
+Jinsi ZecHub hufanya maamuzi ya ufadhili na jinsi ya kushiriki.
 
 </div>
 
@@ -136,7 +148,7 @@ Jinsi ZecHub inavyofanya maamuzi ya ufadhili na jinsi ya kushiriki.
 
 ## Kupata unachohitaji
 
-- **Tafuta:** Kitufe cha kutafuta kilicho kwenye upau wa juu hukusaidia kwenda moja kwa moja kwenye ukurasa.
-- **Vinjari makala zote:** Kila kichupo cha menyu kinaishia kwa kitufe hiki. Kinafungua sehemu yenye menyu ya pembeni inayoorodhesha kila makala iliyomo.
-- **Ramani ya tovuti:** [Ramani ya tovuti](/sitemap) inaorodhesha kila ukurasa wa wiki, na ina kichujio cha kupunguza orodha.
-- **Lugha:** Kichagua lugha kilicho kwenye upau wa juu hubadilisha wiki iwe katika lugha yako pale ambapo tafsiri inapatikana.
+- **Tafuta:** kitufe cha kutafuta kwenye upau wa juu hukusaidia kurukia ukurasa moja kwa moja.
+- **Vinjari makala zote:** kila kichupo cha menyu kinaishia kwa kitufe hiki. Hufungua sehemu yenye menyu ya pembeni inayoorodhesha kila makala humo.
+- **Ramani ya tovuti:** [Ramani ya Tovuti](/sitemap) huorodhesha kila ukurasa kwenye wiki, ikiwa na kichujio cha kupunguza orodha.
+- **Lugha:** kiteuzi cha lugha kwenye upau wa juu hubadilisha wiki iwe katika lugha yako pale ambapo tafsiri inapatikana.

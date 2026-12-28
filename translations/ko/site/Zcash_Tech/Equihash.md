@@ -97,7 +97,7 @@ Bitcoin과 달리 Zcash는 블록이 생성될 때마다 타깃, 즉 난이도�
 
 - **2016년 4월:** Zcash Company의 게시물 [Why Equihash?](https://zodl.com/why-equihash/)는 가까운 미래에 비용 효율적인 ASIC이 등장할 가능성은 낮다고 보며, Equihash에서 결함을 발견하면 작업 증명 방식을 다시 변경할 수도 있다고 밝혔습니다.
 - **2016년 11월:** [Openwall 분석](https://www.openwall.com/articles/Zcash-Equihash-Analysis)은 Equihash가 메모리 집약적이지만 순차적 메모리 집약 방식은 아니라고 지적하고, “충분한 인센티브가 있다고 인식되면, 혹은 인식되는 즉시” 맞춤형 채굴 하드웨어가 등장할 것으로 예상했습니다.
-- **2018년 5월:** Bitmain는 6월 출시 예정인 Equihash용 ASIC Antminer Z9 mini를 [발표했습니다](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash). [Zcash Foundation](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)는 ASIC 저항성을 연구하고 필요하다고 판단하면 ZIP를 준비하겠다고 밝혔습니다. Zcash Company는 [입장을 밝혔습니다](https://zodl.com/zcash-company-statement-on-asics/). Overwinter와 Sapling를 출하하는 동안에는 기술적 입장을 취하지 않지만, ZIP 절차를 거치는 업그레이드는 검토하겠다고 했습니다.
+- **2018년 5월:** Bitmain는 6월 출시 예정인 Equihash용 ASIC Antminer Z9 mini를 [발표했습니다](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash). [Zcash Foundation](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)는 ASIC 저항성을 연구하고 필요하다고 판단하면 ZIP를 준비하겠다고 밝혔습니다. Zcash Company는 [입장을 밝혔습니다](https://zodl.com/zcash-company-statement-on-asics/). Overwinter와 Sapling를 출하하는 동안에는 기술적 입장을 취하지 않지만, ZIP 절차를 거치는 업그레이드는 검토하겠다고 했습니다.
 - **2018년 6월:** 몬트리올에서 열린 Zcon0에서 Zcash Foundation가 주관한 커뮤니티 거버넌스 패널은 ASIC 저항성을 우선 과제로 삼는 안에 45 대 19로 반대하고, 장기적인 선택지를 연구하는 안에 38 대 26으로 찬성했습니다([CoinDesk](https://www.coindesk.com/tech/2018/06/28/zcash-votes-against-asic-resistance-in-boon-for-big-miners/)).
 - **결과:** 변경 사항은 없었습니다. 현재 프로토콜 명세도 여전히 n = 200, k = 9로 규정합니다. Zcash의 매개변수를 재사용한 다른 코인들은 각자 결정을 내렸습니다. 예를 들어 Bitcoin Gold는 [2018년 6월 발표](https://www.bitcoingold.org/equihash-btg-our-new-pow-algorithm/)에서 n = 144, k = 5인 Equihash로 전환하겠다고 밝혔습니다.
 
@@ -177,7 +177,7 @@ Bitcoin과 달리 Zcash는 블록이 생성될 때마다 타깃, 즉 난이도�
 
 [Bitmain의 최신 암호화폐 ASIC으로 Zcash 채굴 가능(CoinDesk, 2018년 5월)](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)
 
-[Zcash Foundation의 Zcash ASIC 저항성 논쟁에서의 역할(2018년 5월, 보관본)](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)
+[Zcash Foundation의 Zcash ASIC 저항성 논쟁에서의 역할(2018년 5월, 보관본)](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)
 
 [Zcash의 ASIC 관련 입장문(2018년 5월)](https://zodl.com/zcash-company-statement-on-asics/)
 

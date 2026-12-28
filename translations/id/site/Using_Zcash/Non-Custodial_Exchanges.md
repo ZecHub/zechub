@@ -92,9 +92,10 @@ Apa yang terjadi setelah jendela itu berakhir terserah kamu. Masukkan koin baru 
 Ketentuan dapat berubah, jadi bacalah versi terbaru sebelum melakukan swap besar.
 
 - **Mulailah dengan aplikasi yang kamu gunakan.** Ini adalah titik kontak utamamu. Ketentuan 1Click API menyatakan bahwa Intents Technology tidak memiliki hubungan langsung dengan pengguna aplikasi yang dibangun di atasnya.
-- **Terkait Intents:** ketentuan dan kebijakan privasi di near.com/terms dan near.com/privacy, ditambah dengan [ketentuan 1Click API](https://docs.near-intents.org/security-compliance/terms-of-service) serta [risiko dan kepatuhan](https://docs.near-intents.org/security-compliance/risk-and-compliance).
+- **NEAR Intents:** ketentuan dan kebijakan privasi di near.com/terms dan near.com/privacy, ditambah dengan [ketentuan 1Click API](https://docs.near-intents.org/security-compliance/terms-of-service) serta [risiko dan kepatuhan](https://docs.near-intents.org/security-compliance/risk-and-compliance).
 - **Pelacakan dan dukungan:** cari swap pada [NEAR Intents Explorer](https://explorer.near-intents.org) atau tanyakan di [NEAR Intents Telegram](https://t.me/near_intents).
-- **Pengembalian dana (Refund):** swap yang gagal mungkin akan dikirim kembali ke alamat pengembalian dana yang kamu berikan, tetapi ketentuan near.com menyatakan bahwa pengembalian dana tidak dijamin. Ketentuan 1Click juga menyatakan bahwa permintaan pemulihan untuk kesalahan pengguna di bawah USD 300 tidak akan dipertimbangkan.
+- **THORChain swap dan deposit Omni bridge:** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) menerima Zcash ID transaksi atau alamat dan menampilkan apa yang terjadi padanya. Layanan ini gratis, tanpa kunci, dan hanya-baca.
+- **Pengembalian dana:** swap yang gagal mungkin akan dikirim kembali ke alamat pengembalian dana yang kamu berikan, tetapi ketentuan near.com menyatakan bahwa pengembalian dana tidak dijamin. Ketentuan 1Click juga menyatakan bahwa permintaan pemulihan untuk kesalahan pengguna di bawah USD 300 tidak akan dipertimbangkan.
 
 Sekarang, mari kita jelajahi beberapa exchange non-kustodial yang dapat diakses yang memfasilitasi perdagangan Zcash. Menggunakan platform ini akan memberimu cara yang nyaman untuk mendapatkan lebih banyak koin Zcash.
 
@@ -119,9 +120,9 @@ Seperti halnya keputusan finansial lainnya, trader harus menilai prioritas, tole
 - [Swap Terpusat](/using-zcash/centralized-swaps): layanan swap instan yang bekerja tanpa akun exchange.
 - [Exchange Kustodial](/using-zcash/custodial-exchanges): exchange yang menyimpan dana kamu dalam sebuah akun.
 - [Pool Terlindungi](/using-zcash/shielded-pools): tempat ZEC kamu menjadi privat setelah swap.
-- [Alamat Terpadu](/using-zcash/unified-addresses): alamat `u1` yang diberikan sebagian besar dompet kepada kamu untuk menerima ZEC.
+- [Alamat Terpadu](/using-zcash/unified-addresses): alamat `u1` yang diberikan sebagian besar dompet untuk menerima ZEC.
 - [Solana ZEC ke Terlindungi](/using-zcash/solana-zec-to-shielded): memindahkan ZEC dari Solana ke alamat terlindungi.
 - [Menggunakan ZEC Secara Privat](/guides/using-zec-privately): hal yang perlu dilakukan dengan ZEC kamu setelah tiba.
-- [Siapa yang Dapat Melihat Pembayaran Zcash Kamu](/start-here/who-can-see-your-zcash-payment): hal yang tetap terlihat di setiap sisi pembayaran.
+- [Siapa yang Dapat Melihat Zcash Payment](/start-here/who-can-see-your-zcash-payment): hal yang tetap terlihat di setiap sisi pembayaran.
 
 **Terakhir diperbarui:** Oktober 2026

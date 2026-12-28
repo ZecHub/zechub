@@ -1,9 +1,8 @@
 # कठोर सुरक्षा वाला Zebra फुल नोड
 
-- एक समर्पित अप्रिविलेज्ड उपयोगकर्ता और कर्नेल-स्तर की systemd सैंडबॉक्सिंग का उपयोग करता है (Docker जैसा ही पृथक्करण)।  
-- RPC केवल लोकलहोस्ट पर उपलब्ध है और सुरक्षित कुकी प्रमाणीकरण का उपयोग करता है (डिफ़ॉल्ट और अनुशंसित)।  
-- NixOS पर, [zcash.nix](/guides/zcash-nixos) कॉन्फ़िगरेशन की कुछ पंक्तियों से समान रूप से सैंडबॉक्स की गई `zebrad` सेवा स्थापित करता है।
-
+- एक समर्पित, अप्रिविलेज्ड उपयोगकर्ता और कर्नेल-स्तर की systemd सैंडबॉक्सिंग का उपयोग करता है (Docker जितना ही आइसोलेशन)।  
+- RPC केवल लोकलहोस्ट पर उपलब्ध है और सुरक्षित कुकी ऑथ का उपयोग करता है (डिफ़ॉल्ट और अनुशंसित)।  
+- NixOS पर, [zcash.nix](/guides/zcash-nixos) कुछ पंक्तियों के कॉन्फ़िगरेशन से इसी तरह सैंडबॉक्स की गई `zebrad` सेवा सेट अप करता है।  
 
 ---
 
@@ -11,8 +10,7 @@
 
 - Ubuntu-आधारित कोई भी डिस्ट्रो
 - Rust टूलचेन इंस्टॉल हो (`rustup` + `cargo`)
-- कम से कम 300 GB खाली डिस्क स्थान (`/var` पार्टीशन)
-
+- कम से कम 300 GB खाली डिस्क स्थान (`/var` पार्टिशन)
 
 ---
 
@@ -20,15 +18,17 @@
 
 ### 1. सिस्टम अपडेट करें और बिल्ड निर्भरताएँ इंस्टॉल करें
 
-```
+```bash
 sudo apt update && sudo apt install -y build-essential pkg-config libclang-dev clang libssl-dev protobuf-compiler
 ```
 
-## Rust अपडेट करें और नवीनतम zebrad (7.0.0 या नया) इंस्टॉल करें
+### Rust अपडेट करें और नवीनतम zebrad इंस्टॉल करें
 
-NU7 Mainnet पर ब्लॉक 3,543,405 पर सक्रिय हुआ। उसके बाद चेन का अनुसरण केवल [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) और उसके बाद के संस्करण करते हैं, इसलिए 6.x या उससे पुराना `zebrad` पुराने नियमों पर अटक जाता है। इसे बिल्ड करने के लिए Rust 1.91 या नया संस्करण चाहिए, जिसे `rustup update` इंस्टॉल करता है। यदि आप किसी मौजूदा नोड को Zebra 6.x से अपग्रेड कर रहे हैं, तो पहले `/var/lib/zebrad/state/v28` का बैकअप लें: पहली बार शुरू होने पर Zebra 7 इसे नए v29 डेटाबेस फ़ॉर्मैट में बदल देता है, और उसके बाद 6.x इसे पढ़ नहीं सकता।
+NU8 17 दिसंबर 2026 को ब्लॉक 3,685,000 पर Mainnet पर सक्रिय हुआ। उस ऊँचाई के बाद चेन का अनुसरण केवल Zebra 8.0.0 और उसके बाद के संस्करण करते हैं; 7.x या उससे पुराना `zebrad` पुराने नियमों पर अटक जाता है। बिल्ड के लिए Rust 1.91 या नया संस्करण चाहिए, जिसे `rustup update` इंस्टॉल करता है।
 
-```
+अगर आप Zebra 7.x से मौजूदा नोड अपग्रेड कर रहे हैं, तो `zebrad` और उसकी स्थिति को सीधे पढ़ने वाली किसी भी चीज़ (जैसे Zaino या Zallet) को रोकें, फिर `/var/lib/zebrad/state/v29` का बैकअप लें। पहली बार शुरू होने पर Zebra 8 इसे v30 डेटाबेस फ़ॉर्मैट में ले जाता है (रीसिंक नहीं होगा), और इसके बाद 7.x इसे पढ़ नहीं सकता। सीधे 6.x से अपग्रेड करने पर पूरा रीसिंक करना होगा।
+
+```bash
 rustup update
 cargo install --locked --force zebrad
 sudo cp ~/.cargo/bin/zebrad /usr/local/bin/zebrad
@@ -37,16 +37,17 @@ sudo chmod 755 /usr/local/bin/zebrad
 zebrad --version
 ```
 
-## समर्पित अप्रिविलेज्ड ज़ेब्रा उपयोगकर्ता बनाएँ
+`cargo install --locked --force zebrad` हमेशा crates.io से नवीनतम प्रकाशित रिलीज़ प्राप्त करता है (कोई संस्करण पिन नहीं)। बाद में अपग्रेड करने के लिए यही कमांड फिर चलाएँ।
 
-```
+### समर्पित अप्रिविलेज्ड zebra उपयोगकर्ता बनाएँ
+
+```bash
 sudo adduser --system --group --no-create-home --shell /usr/sbin/nologin zebra
 ```
 
+### सुरक्षित डेटा डायरेक्टरी बनाएँ
 
-## सुरक्षित डेटा डायरेक्टरी बनाएँ
-
-```
+```bash
 sudo mkdir -p /var/lib/zebrad
 sudo chown zebra:zebra /var/lib/zebrad
 sudo chmod 700 /var/lib/zebrad
@@ -55,11 +56,11 @@ sudo chown zebra:zebra /var/lib/zebrad-rpc
 sudo chmod 750 /var/lib/zebrad-rpc
 ```
 
-`/var/lib/zebrad-rpc` में RPC प्रमाणीकरण कुकी रखी जाती है। नीचे दी गई सेवा केवल इन दो डायरेक्टरियों में लिख सकती है, और यदि इनमें से कोई भी मौजूद न हो तो systemd इसे शुरू करने से मना कर देता है।
+`/var/lib/zebrad-rpc` RPC ऑथ कुकी रखता है। नीचे दी गई सेवा केवल इन दोनों डायरेक्टरी में लिख सकती है, और इनमें से कोई भी मौजूद न होने पर systemd इसे शुरू करने से मना कर देता है।
 
-## सुरक्षित कॉन्फ़िगरेशन बनाएँ (/etc/zebrad/zebrad.toml)
+### सुरक्षित कॉन्फ़िगरेशन बनाएँ (`/etc/zebrad/zebrad.toml`)
 
-```
+```bash
 sudo mkdir -p /etc/zebrad
 sudo tee /etc/zebrad/zebrad.toml > /dev/null <<EOF
 [network]
@@ -86,9 +87,9 @@ sudo chown zebra:zebra /etc/zebrad/zebrad.toml
 sudo chmod 600 /etc/zebrad/zebrad.toml
 ```
 
-## कठोर सुरक्षा वाली systemd सेवा बनाएँ
+### कठोर सुरक्षा वाली systemd सेवा बनाएँ
 
-```
+```bash
 sudo tee /etc/systemd/system/zebrad.service > /dev/null <<EOF
 [Unit]
 Description=Zebra Zcash Full Node (zebrad)
@@ -121,20 +122,23 @@ EOF
 sudo systemctl daemon-reload
 ```
 
-Zebra हर बार शुरू होने पर एक नई कुकी लिखता है, जिसे केवल `zebra` उपयोगकर्ता पढ़ सकता है (मोड 600), और सेवा बंद होने पर इसे मिटा देता है। इसे नीचे दिए अनुसार `sudo` से पढ़ें। ऐसी `ExecStartPost=` पंक्ति न जोड़ें जो कुकी का मोड बदलती हो: यह zebrad के कुकी लिखने से पहले चल सकती है, और `ExecStartPost=` कमांड विफल होने पर सेवा बंद हो जाती है।
+Zebra हर बार शुरू होने पर नई कुकी लिखता है, जिसे केवल `zebra` उपयोगकर्ता पढ़ सकता है (मोड 600), और सेवा रुकने पर इसे मिटा देता है। इसे नीचे दिखाए अनुसार `sudo` से पढ़ें। ऐसी `ExecStartPost=` पंक्ति न जोड़ें जो कुकी का मोड बदलती हो: यह zebrad के कुकी लिखने से पहले चल सकती है, और `ExecStartPost=` कमांड विफल होने पर सेवा रुक जाती है।
+
+---
 
 ## रोज़मर्रा का उपयोग - एक-कमांड कार्यप्रवाह
 
-| कार्रवाई                  | कमांड                                      | नोट्स |
+| क्रिया                  | कमांड                                      | टिप्पणियाँ |
 |-------------------------|----------------------------------------------|-------|
 | **शुरू करें**               | `sudo systemctl start zebrad`                | एक कमांड |
-| **बंद करें**                | `sudo systemctl stop zebrad`                 | एक कमांड |
-| **स्थिति**              | `sudo systemctl status zebrad`               | दिखाता है कि चल रहा है या नहीं |
+| **रोकें**                | `sudo systemctl stop zebrad`                 | एक कमांड |
+| **स्थिति**              | `sudo systemctl status zebrad`               | चलता है या नहीं, दिखाता है |
 | **लाइव लॉग**           | `journalctl -u zebrad -f -o short-precise`  | `screen -r` की जगह लेता है |
-| **RPC कुकी प्राप्त करें**      | `sudo cat /var/lib/zebrad-rpc/.cookie`           | केवल चलते समय |
+| **RPC कुकी प्राप्त करें**      | `sudo cat /var/lib/zebrad-rpc/.cookie`       | केवल चलते समय |
 
-**सुविधाजनक उपनाम** (`~/.bashrc` या `~/.zshrc` में जोड़ें):
-```
+**सुविधाजनक अलायस** (`~/.bashrc` या `~/.zshrc` में जोड़ें):
+
+```bash
 alias zebra-start='sudo systemctl start zebrad'
 alias zebra-stop='sudo systemctl stop zebrad'
 alias zebra-status='sudo systemctl status zebrad'

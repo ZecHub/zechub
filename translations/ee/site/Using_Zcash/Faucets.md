@@ -2,15 +2,22 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Ga suewo nanaƒe [Faucets]
+# Ga suewo nanaƒe
 
 <img width="2138" height="878" alt="Screenshot_2025-10-30_10-36-45" src="/content-images/bba0da3b-7064-4680-9535-a0dfcf50cc00-1827fccf4b.webp" />
 
 
-Ga suewo nanaƒe nye dɔwɔƒewo siwo nana crypto ga ƒe akpa suewo kple ablɔɖe. Mɔ̃ ƒe ɖoɖoŋlalawo zã wo zi geɖe be woate ŋu akpɔ crypto ga ado wɔwɔ, eye zãlawo hã zã wo be woaxɔ crypto ga ƒe akpa suewo ne womexle wo o. Zi geɖe la, wode liƒo crypto ga ƒe akpa si zãla aɖe ate ŋu axɔ le ɣeyiɣi si wode xoxo la me ŋu.
+Ga suewo nanaƒe nye dɔwɔƒewo siwo naa cryptocurrency sue aɖewo le mɔxexlẽ me. Mɔ̃ ƒe ɖoɖoŋlɔlawo zãa wo zi geɖe be woatsɔ aƒo nu tso cryptocurrency ŋu, eye zãlaawo hã ate ŋu akpɔ cryptocurrency sue aɖewo, ele be wòaxɔe o. Wonaa cryptocurrency si zãla ate ŋu axɔ le ɣeyiɣi ɖoɖo aɖe me la ƒe didi ɖe te.
 
-Mainnet: <a href="https://zecfaucet.com">zecfaucet</a>
+### Mainnet
 
-Testnet: <a href="https://fauzec.com/">fauzec.com</a>
+| Ŋkɔ      | URL                                    |
+|-----------|----------------------------------------|
+| zecfaucet | [zecfaucet.com](https://zecfaucet.com) |
 
-Testnet: <a href="https://zcashfaucet.jinolabs.xyz/">zcashfaucet.jinolabs.xyz</a>
+### Testnet
+
+| Ŋkɔ        | URL                                          |
+|------------|----------------------------------------------|
+| fauzec     | [fauzec.com](https://fauzec.com/)            |
+| faucet-taz | [faucet-taz](https://jacknrose.co.uk/faucet-taz) |

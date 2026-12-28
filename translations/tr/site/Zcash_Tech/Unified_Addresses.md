@@ -1,169 +1,166 @@
-# Birleşik Adresler
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Unified_Addresses.md)
 
-> Size ödeme yapmanın birkaç yolunu içeren tek bir adres. Cüzdanınız ve gönderenin cüzdanı en uygun olanı otomatik olarak seçer.
+# Birleşik adres (Unified Address; ZIP 316) doğrulaması
 
-## Özetle
+## Kısaca
 
-- Bir Birleşik Adres (Unified Address, UA), korumalı ve şeffaf gibi birkaç alıcıyı tek bir dizgede bir araya getirir.
-- Gönderenin cüzdanı, desteklediği en gizli alıcıyı seçer. Sıralama Orchard, ardından Sapling ve son olarak şeffaf şeklindedir.
-- Bir UA en az bir korumalı alıcı içermelidir (ZIP 316, revizyon 0).
-- Mainnet UA’ları `u1` ile başlar. ZIP için hazırlanan bir taslak revizyon bunu değiştirebilir; bu nedenle öneklere güveniyorsanız ZIP belgesini kontrol edin.
+- Birleşik adres (UA), bir veya daha fazla alıcı (receiver) taşıyan tek bir dizgedir: şeffaf (transparent), Sapling veya Orchard.
+- Kod çözme dört adımdan oluşur: Bech32m, F4Jumble işlemini tersine çevirme, dolgu denetimi ve alıcıları ayrıştırma.
+- Kodu çözülebilen bir adres yine de geçersiz olabilir. ZIP 316, her tüketicinin uygulaması gereken kuralları listeler.
+- `u1` ile başlayan adresler, Etkin olan Revision 0 of ZIP 316'yı izler. Revision 2, `zu` ve `tu` öneklerini ekler ve Aralık 2026 itibarıyla hâlâ Taslak durumundadır.
+- Ironwood alıcı türü yoktur. NU6.3'ten bu yana cüzdanlar, Orchard alıcısına yapılan ödemeleri Ironwood havuzuna gönderir.
 
-## Neden geliştirildi?
+## Temel Açıklama
 
-UA’lardan önce kullanıcıların şeffaf, Sapling ve Orchard adresleri arasında seçim yapması gerekiyordu ve gönderenlerin alıcının hangi havuzu kullandığını bilmesi gerekiyordu. UA bu seçimi ortadan kaldırır: Tek bir adres paylaşırsınız ve yeni alıcı türleri daha sonra yeni bir adres biçimi paylaşmanıza gerek kalmadan eklenebilir.
+Bu bir öğrenme rehberidir. Kod çözücü veya ödeme kütüphanesi içermez. Gerçek fonları yöneten her şey için [ZIP 316](https://zips.z.cash/zip-0316) belgesini izleyin ve aşağıda bağlantıları verilen bakımı sürdürülen uygulamaları kullanın.
 
-## ZIP 316 durumu
+### Bech32m kodunu çözmek neden yeterli değildir
 
-| Revizyon | Durum | Mainnet adres öneki |
-|---|---|---|
-| Revizyon 0 | Etkin | `u1` (HRP `u`) |
-| Revizyon 1 | Geri çekildi | Kullanımda değil |
-| Revizyon 2 | Taslak | Yalnızca korumalı adresler için `zu`, şeffaf alıcı içeren adresler için `tu` |
+Bir UA, Bech32m biçiminde yazılır ancak içindeki baytlar karıştırılmıştır. Kodlamadan önce ZIP 316, yükün tamamına F4Jumble adı verilen tersine çevrilebilir bir dönüşüm uygular. Yükte yapılan herhangi bir değişiklik onun tamamını etkiler.
 
-Revizyon 2 kabul edilmemiştir. Taslakta, bir `zu` adres şeffaf alıcı içeremez; bu sayede kullanıcılar bir adresin görünüşüne bakarak zincir üstünde bilgi sızdırıp sızdıramayacağını anlayabilir. Görüntüleme anahtarı önekleri de `uvf` ve `uvi` olarak değiştirilir. Kabul edilene kadar aşağıdaki tüm bilgiler revizyon 0’ı açıklar.
+Bu işlem iki saldırıya karşı koruma sağlar. İlkinde saldırgan, ilk ve son karakterleri sizinkilerle eşleşen bir adres oluşturur. İkincisinde saldırgan, adresinizi hâlâ kodu çözülebilecek ancak korumalı alıcısını kaybedecek şekilde değiştirir. F4Jumble, her iki saldırının maliyetini de çok daha fazla artırır.
 
-## Ironwood hakkında ne bilmeliyim?
+Koruma, yalnızca yazılımınız tüm kod çözme adımlarını ve denetimlerini çalıştırırsa işe yarar.
 
-ZIP 316 ayrı bir Ironwood alıcısı tanımlamaz. [ZODL kılavuzunun Ironwood](https://support.zodl.com/article/56-what-is-the-ironwood-shielded-pool) bölümüne göre, mevcut korumalı fonlarınızı taşıyana kadar Orchard içinde kalır ve adresleriniz değişmez. Bkz. [Ironwood](/zcash-tech/ironwood).
+### 1. adım: Bech32m kodunu çözün ve ağı denetleyin
 
-## Geliştiriciler için: UA nasıl yapılandırılır?
-*Bu, hazır bir kod çözücü ya da kopyalayıp yapıştırabileceğiniz bir ödeme kitaplığı değil, bir öğrenme kılavuzudur. Birleşik Adresin nasıl yapılandırıldığını açıklayarak, bakımı yapılan kitaplıkların arka planda nasıl çalıştığını anlamanıza yardımcı olur. Gerçek fonları işleyen her türlü işlem için aşağıdaki [ZIP-316 belirtimine](https://zips.z.cash/zip-0316) ve bağlantıları verilen resmî uygulamalara başvurun.*
-
-### Genel bakış
-
-Bir Birleşik Adres (UA), bir veya daha fazla alıcı içeren tek bir adres dizgesidir: **Şeffaf**, **Sapling** veya **Orchard**. Ödeme yapan cüzdan, desteklediği en uygun alıcıyı seçer.
-
-UA’yı, içinde etiketli birkaç kart bulunan mühürlü bir zarf gibi düşünün. Her kart size ulaşmanın farklı bir yolunu temsil eder. Bir adresi denetlemek için uygulamanın şunları yapması gerekir:
-
-1. **Zarfı açın:** Metin dizgesini çözün.
-2. **İçindekilerin karışıklığını giderin:** Koruyucu karıştırma işlemini (**F4Jumble**) geri alın.
-3. **Her kartı okuyun:** Alıcıları tek tek çıkarın.
-4. **Protokol kurallarını uygulayın:** Tür kodu aralığına göre girdileri yoksayın veya reddedin.
-
----
-
-### “Sadece Bech32m kodunu çözmek” neden yeterli değil?
-
-UA’lar Bech32m metin kodlamasını kullanır, ancak yalnızca Bech32m kodunu çözmek kullanılabilir alıcıları ortaya çıkarmaz.
-
-ZIP-316, kodlamadan önce yükü **F4Jumble** kullanarak kasıtlı olarak karıştırır. ZIP, F4Jumble için iki hedef belirtir: ikinci ön görüntü saldırılarına karşı neredeyse tam direnç ve değiştirilemezlik. Uygulamada bu, önek ve sonek geçerli görünmeye devam ederken bir adresin bir bölümünü değiştirmenin uygulanabilir olmadığı anlamına gelir.
-
-> **Temel kural:** Değiştirilebilirliğe karşı koruma, yalnızca uygulamanız kod çözme ve doğrulama işlem hattının tamamını yürütürse işe yarar. Kısmi kod çözme, tüm riski korurken güvenliği ortadan kaldırır.
-
----
-
-### Kod çözme işlem hattı: adım adım
-
-### 1. adım: Bech32m kodunu çözün ve ağı kontrol edin
-- **İnsan tarafından okunabilir bölüm (HRP):** `u` mainnet’i, `utest` ise testnet’i belirtir. *(Mainnet UA’ları `u1` ile başlar; burada `1` Bech32 ayırıcısıdır. Bu, ZIP için revizyon 0’dır; taslak revizyon 2 farklı önekler kullanır.)*
-- **Uzunluk sınırı:** Standart Bech32m, 90 karakterlik bir sınır uygular. UA’lar genellikle bu sınırı aşar; bu nedenle kod çözücüde standart uzunluk denetimleri devre dışı bırakılmalıdır.
-- 5 bitlik Bech32m sözcüklerini standart 8 bitlik baytlara dönüştürün.
+- İnsan tarafından okunabilir bölümü (HRP), son `1` öncesindeki metni okuyun. Revision 0 için bu bölüm Mainnet'te `u`, Testnet'te ise `utest` olur. Mainnet adresleri `u1` ile başlar.
+- Bech32m sağlama toplamını doğrulayın. Sağlama toplamı yalnızca Bech32 olarak geçerliyse dizgeleri reddedin.
+- Büyük ve küçük harfleri bir arada kullanan dizgeleri reddedin.
+- UA'lar genellikle daha uzun olduğundan, özgün Bech32 standardındaki 90 karakter sınırını devre dışı bırakın.
+- 5 bitlik değerleri 8 bitlik baytlara dönüştürün. Artan bitlerin tümü sıfır olmalı ve sayıları en fazla dört olmalıdır.
 
 ### 2. adım: F4Jumble işlemini tersine çevirin
-F4Jumble, BLAKE2b üzerine kurulu 4 turlu bir Feistel ağıdır:
-- **Sol yarının uzunluğu:** `min(64, floor(length / 2))` bayt. 64 baytlık üst sınır, BLAKE2b’nin maksimum çıktı boyutuna karşılık gelir. Sağ yarı, yükün geri kalanını içerir.
-- **Özet işlevleri:** Sabit kişiselleştirme etiketleri (`UA_F4Jumble_G` ve `UA_F4Jumble_H`) kullanılarak G ve H sırayla uygulanır.
-- **Tur sıralaması:** İleri yöndeki kodlama G(0) → H(0) → G(1) → H(1) sırasıyla çalışır. Ters yönde çalıştırma (karıştırmayı geri alma) H(1) → G(1) → H(0) → G(0) sırasını izler.
-- **Aralık denetimi:** ZIP-316 yük boyutu sınırlarının dışındaki girdileri reddedin.
 
-### 3. adım: Dolguyu kaldırın ve HRP’yi doğrulayın
-Karıştırmadan önce kodlayıcı, HRP’yi sıfırlarla doldurarak 16 bayt ekler.
-- Karıştırmayı geri aldıktan sonra son 16 baytı kaldırın.
-- Gömülü HRP’nin beklenen ağla (`u` veya `utest`) eşleştiğini doğrulayın. Bu, testnet adreslerinin yanlışlıkla mainnet’te kabul edilmesini önler.
+F4Jumble, BLAKE2b karma işlevini kullanan, 4 turlu bir Feistel yapısıdır.
 
-### 4. adım: Alıcıları çıkarın
-Yükün geri kalanı, tür kodu ve uzunluğu kompakt boyutlu tamsayılar olarak (küçük değerler için tek bayt) kaydedilen `(typecode, length, content)` girdilerden oluşur. Bilinen alıcı türü kodları:
+- **Girdi uzunluğu:** ZIP 316, 38 ile 4.194.368 bayt arasını kabul eder. Revision 0, başlangıçta alt sınırı 48 bayt olarak belirlemiştir; Revision 0 adresi için iki alt sınır da kabul edilir.
+- **Bölme:** Sol kısım `min(64, floor(length / 2))` bayttır; geri kalanı sağ kısmı oluşturur.
+- **Karma işlevleri:** G ve H, `UA_F4Jumble_G` ve `UA_F4Jumble_H` kişiselleştirme öneklerini kullanır; bunları tur numarası ve G için bir blok sayacı izler.
+- **Sıralama:** Kodlama G(0), H(0), G(1), H(1) sırasıyla çalışır. Kod çözme ise H(1), G(1), H(0), G(0) sırasıyla çalışır.
 
-| Tür kodu | Alıcı türü       | İçerik uzunluğu |
-| :------- | :------------------ | :------------- |
-| `0x00`   | Şeffaf (P2PKH) | 20 bayt       |
-| `0x01`   | Şeffaf (P2SH)  | 20 bayt       |
-| `0x02`   | Sapling             | 43 bayt       |
-| `0x03`   | Orchard             | 43 bayt       |
+### 3. adım: Dolguyu denetleyin ve kaldırın
 
-Bunlara ek olarak ZIP-316, ileriye dönük uyumluluk için iki aralık daha ayırır:
+Kodlayıcı, karıştırmadan önce sona 16 bayt ekler: küçük harfli ASCII biçimindeki HRP, sıfır baytlarıyla doldurulur.
 
-- **`0xC0`–`0xDF` (anlaşılması ZORUNLU OLMAYAN meta veriler):** Tüketiciler bu aralıktaki tanımadıkları meta veri öğelerini yoksaymalıdır.
-- **`0xE0` ve `0xE1` (atanmış, anlaşılması ZORUNLU meta veri süre sonu bilgileri):** Mevcut ZIP-316 kayıt defteri bunları adresin süre sonu yüksekliği ve zamanı için ayırır. Tüketiciler bu öğeleri anlamalı, aksi hâlde adresi reddetmelidir.
-- **`0xE2`–`0xFC` (atanmamış, anlaşılması ZORUNLU meta veriler):** Tüketiciler bu aralıkta tanımadıkları bir öğeyle karşılaşırsa adresi reddetmelidir.
+- Son 16 baytı, 1. adımdaki HRP için beklediğiniz dolguyla karşılaştırın.
+- Eşleşmiyorsa adresi reddedin; eşleşiyorsa dolguyu kaldırın.
 
-Bilinen alıcı türlerinde kodlanmış uzunluğun, tür için belirtilen içerik uzunluğuyla eşleştiğini doğrulayın. Meta veri öğelerinde içerik uzunluğunu belirlemek için kodlanmış kompakt boyutlu uzunluğu kullanın. Kesilmiş girdileri veya sondaki ek baytları reddedin.
+### 4. adım: Öğeleri ayrıştırın
 
-**Tercih edilen alıcı sıralaması.** Bir adres başarıyla ayrıştırıldıktan sonra cüzdan veya ödeme aracı en uygun alıcıyı şu sırayla seçmelidir: Orchard, ardından Sapling ve son olarak şeffaf.
+Geriye kalan baytlar, `(typecode, length, content)` öğelerinin listesidir. Tür kodu ve uzunluk, küçük değerler için bir bayt kullanan compactSize tamsayılarıdır. Her ikisi de en fazla `0x2000000` olmalıdır. Daha büyük değerleri reddedin.
 
----
+| Tür kodu | Alıcı | İçerik uzunluğu |
+|---|---|---|
+| `0x00` | Şeffaf (P2PKH) | 20 bayt |
+| `0x01` | Şeffaf (P2SH) | 20 bayt |
+| `0x02` | Sapling | 43 bayt |
+| `0x03` | Orchard | 43 bayt |
 
-### Zorunlu ZIP-316 reddetme kuralları
+Bilinen her alıcının uzunluğunun tabloyla eşleştiğini denetleyin. Kesilmiş öğeleri ve sondaki fazla baytları reddedin.
 
-**Bir adresin başarıyla kodunun çözülmesi, onun geçerli olduğu anlamına gelmez.** Resmî Zcash cüzdanları, aşağıdaki kuralları ihlal eden adresleri kesinlikle reddeder. Ödeme hatalarını önlemek için web araçları da bu adresleri reddetmelidir:
+### Hangi alıcıya ödeme yapılmalı
 
-- **Korumalı alıcıların eksik olması:** Adres en az bir Sapling veya Orchard alıcısı içermelidir. Yalnızca şeffaf alıcılar içeren bir UA, ZIP-316 kapsamında geçersizdir.
-- **Yinelenen tür kodları:** Her alıcı türü en fazla bir kez görünebilir.
-- **Sıralanmamış tür kodları:** Alıcılar, tür kodları kesin artan sırada olacak şekilde görünmelidir.
-- **Çakışan şeffaf alıcılar:** Bir UA, P2PKH veya P2SH taşıyabilir; ancak **ikisini birden asla taşıyamaz**.
-- **Hatalı girdiler veya dolgu:** Ağ öneklerinin eşleşmemesi, yüklerin kesilmiş olması ya da uzunlukların uyuşmaması derhâl reddetmeye yol açmalıdır.
-- **Tanınmayan tür kodları:** Tüketiciler, tanınmayan öğeleri yoksaymalıdır. Bunun tek istisnası, tanınmadığında reddedilmesi gereken anlaşılması ZORUNLU meta veri aralığındaki (`0xE0`–`0xFC`) öğelerdir. Mevcut kayıt defterinde `0xE0` ve `0xE1` atanmış süre sonu türleri, `0xE2`–`0xFC` ise atanmamış türlerdir. Ayrıca, Sapling veya Orchard alıcısı bulundurma zorunluluğu da dâhil olmak üzere, yukarıdaki zorunlu geçerlilik kurallarını karşılamayan tüm adresleri reddedin.
+Gönderen, desteklediği en çok tercih edilen alıcı türünü kullanmalıdır: önce Orchard, ardından Sapling, sonra da şeffaf. ZIP 316, kullanıcıların katılmayı seçtikleri deneyler dışında bu sırayı değiştirmelerine izin vermez.
 
----
+İki ağ yükseltmesi (network upgrade) sonrasında ne olacağını etkiler:
 
-### Geliştiriciler için en iyi uygulamalar
+- **NU6.3 (28 Temmuz 2026).** Harici bir Orchard alıcısına yapılan ödeme Ironwood havuzuna gitmelidir ([ZIP 326](https://zips.z.cash/zip-0326)). Adres biçimi değişmemiştir.
+- **NU8 (17 Aralık 2026).** Sapling havuzuna artık yeni değer giremez; bu nedenle cüzdanlar Sapling çıktısını yalnızca Sapling notelardan finanse edebilir. Cüzdanlar ayrıca yeni UA'lara Sapling alıcıları eklemeyi bırakmalıdır ([ZIP 219](https://zips.z.cash/zip-0219)).
 
-- **Ham dizgeleri değil, ayrıştırılmış alıcıları karşılaştırın.** Eşitliği denetlemeden önce adreslerin kodunu çözün.
-- **Fonları işleyen her türlü işlemde bakımı yapılan kitaplıkları kullanın.** Resmî Rust crate’lerini (`zcash_address` gibi) WebAssembly için derleyin; özel JavaScript kod çözücüler kullanıma sunmayın.
-- **Elle yazılmış ayrıştırıcılara karşı dikkatli olun.** Öğrenmek için bir ayrıştırıcı yazarsanız, ona herhangi bir konuda güvenmeden önce bunu bir çalışma projesi olarak ele alın ve aşağıdaki resmî test vektörleriyle sınayın.
+### `u1` adresleri için reddetme kuralları
 
----
+Aşağıdakilerden herhangi biri geçerliyse adresin tamamını reddedin:
 
-### Resmî belirtimler ve referans uygulamaları
+- **Korumalı alıcı yok.** Revision 0 adresinde en az bir Sapling veya Orchard alıcı bulunmalıdır. Tanınmayan bir öğe bu koşulu karşılamaz.
+- **Yinelenen tür kodları.** Her tür kodu yalnızca bir kez görünebilir.
+- **Yanlış sıralama.** Öğeler, tür kodları artan sırada olacak şekilde sıralanmalıdır.
+- **İki şeffaf alıcı.** Bir adres P2PKH veya P2SH içerebilir, ancak ikisini birden içeremez.
+- **Geçersiz içerik.** Tanınan her alıcı, kendi kodlama kurallarına göre geçerli olmalıdır.
+- **Hatalı yapı.** Bu kapsama yanlış dolgu, yanlış uzunluk, kesilmiş öğeler ve sondaki fazla baytlar girer.
+- **Anlaşılması ZORUNLU tür kodu.** `0xE0` ile `0xFC` arasındaki öğelere, yazılımınız ne anlama geldiklerini bilse bile Revision 0 adresinde izin verilmez.
 
-- **[ZIP-316: Birleşik Adresler ve Görüntüleme Anahtarları](https://zips.z.cash/zip-0316)**
-- **[zcash_address crate (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/zcash_address)**
-- **[f4jumble crate (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/f4jumble)**
-- **Resmî test vektörleri:**
-  - [F4Jumble test vektörleri](https://github.com/zcash/librustzcash/blob/main/components/f4jumble/src/test_vectors.rs)
-  - [Birleşik Adres test vektörleri](https://github.com/zcash/librustzcash/blob/main/components/zcash_address/src/kind/unified/address/test_vectors.rs)
+Tanınmayan diğer öğeleri yok sayın. Bu kural, eski cüzdanların yeni alıcı türleri içeren adresleri okuyabilmesini sağlar.
 
----
+### Üstveri öğeleri
 
-## Sık sorulan sorular
+`0xC0` ile `0xFC` arasındaki tür kodları, alıcı olmayan bilgileri ifade eden üstveriler için ayrılmıştır. Gönderen, ödeme yapılacak yer olarak üstveri öğesini asla seçmemelidir.
 
-<FaqItem q="Ironwood sonrasında yeni bir adrese ihtiyacım var mı?">
+| Tür kodu | Anlamı | Adreste yapılması gereken |
+|---|---|---|
+| `0xC0` | Yalnızca görüntüleme anahtarları için doğum yüksekliği | Yok sayın |
+| `0xC1`, `0xC2` | Yalnızca tam görüntüleme anahtarları için anahtar türetme verileri | Yok sayın |
+| `0xC3` ile `0xDF` arası | Atanmamış | Yok sayın |
+| `0xE0` | Adres sona erme yüksekliği | Yalnızca Revision 2: Uygulayın veya adresi reddedin |
+| `0xE1` | Adres sona erme zamanı | Yalnızca Revision 2: Uygulayın veya adresi reddedin |
+| `0xE2` | Yalnızca görüntüleme anahtarları için kuantum sonrası dizin eşlemesi | Adreslerde izin verilmez |
+| `0xE3` ile `0xFC` arası | Atanmamış | Adresi reddedin |
 
-Hayır. ZODL, mevcut adreslerin değişmediğini belirtir.
+### Revision 2 neleri değiştiriyor
 
-</FaqItem>
+Revision 2 of ZIP 316 bir Taslak olduğundan ayrıntılar değişebilir. Revision 1 geri çekilmiştir.
 
-<FaqItem q="Bir UA yalnızca şeffaf bir alıcı içerebilir mi?">
+| | Revision 0 | Revision 2 `zu` | Revision 2 `tu` |
+|---|---|---|---|
+| Mainnet öneki | `u1` | `zu1` | `tu1` |
+| Şeffaf alıcılar | İsteğe bağlı | İzin verilmez | İzin verilir |
+| Korumalı alıcı zorunluluğu | Evet | Uygulamada evet | Hayır |
+| Sona erme üstverisi | İzin verilmez | İzin verilir | İzin verilir |
 
-Revizyon 0 kapsamında hayır. En az bir Sapling veya Orchard alıcısı içermelidir ve yalnızca şeffaf alıcılar içeren bir UA geçersizdir.
+Yeni önekler, bir kişinin adresin şeffaf fon kabul edip edemeyeceğini ilk harflerinden anlamasını sağlar.
 
-</FaqItem>
+NU8 ayrıca kuantum sonrası (PQ) imzalarla korunan şeffaf çıktıları da kullanıma sundu. Yine bir Taslak olan [ZIP 273](https://zips.z.cash/zip-0273), bunlara 33 baytlık içerikle geçici `0x04` alıcı tür kodunu verir. Üreticiler bu alıcıyı yalnızca `tu` adresine, tek başına veya bir Orchard alıcısıyla birlikte yerleştirebilir. ZIP 48 eşikli (çoklu imzalı) adreslerde PQ alıcısı tek alıcı olmalıdır.
 
-<FaqItem q="Revizyon 2 kabul edilirse u1 adresim çalışmayı durdurur mu?">
+### Geliştiricilere tavsiyeler
 
-ZIP bu konuda bir şey söylemiyor. Revizyon 2 bir taslaktır; dolayısıyla henüz hiçbir şey değişmedi. ZIP ve cüzdanınızın sürüm notlarını takip edin.
+- **Gerçek fonlar için bakımı sürdürülen kütüphaneleri kullanın.** Bir web uygulaması için, Rust crate'ini `zcash_address` kullanarak WebAssembly biçimine derlemeyi, JavaScript içinde kendi kod çözücünüzü yazmaya tercih edebilirsiniz.
+- **Kodu çözülmüş alıcıları karşılaştırın.** İki farklı UA dizgesi aynı alıcıyı içerebilir; bu nedenle yalnızca dizgeleri karşılaştırmak eşleşmeyi gözden kaçırmanıza yol açabilir.
+- **Adresin yeterli bölümünü gösterin.** Ekranda bir UA'yı kısaltırsanız ZIP 316, en azından ilk 20 karakterin gösterilmesini zorunlu kılar.
+- **Resmî test vektörleriyle sınayın.** Kendi yazdığınız ayrıştırıcıyı, bu vektörleri geçene kadar bir çalışma projesi olarak değerlendirin.
 
-</FaqItem>
-
-<FaqItem q="Bir UA’nın kodunu sıradan bir Bech32m kod çözücüyle çözebilir miyim?">
-
-Hayır. Yük, kodlamadan önce F4Jumble ile karıştırılır; bu nedenle ZIP 316 işlem hattının tamamına ihtiyacınız vardır. Fonları işleyen her türlü işlemde bakımı yapılan bir kitaplık kullanın.
-
-</FaqItem>
-
----
-
-## Terimler sözlüğü
+### Sözlük
 
 | Terim | Anlamı |
-| :----------------------- | :-------------------------------------------------------------------- |
-| **Birleşik Adres (UA)** | Birden fazla alıcı havuzunu bir araya getiren tek bir adres dizgesi. |
-| **Alıcı** | Belirli bir ödeme hedefi türü (şeffaf, Sapling veya Orchard). |
-| **Bech32m** | UA dizgeleri için kullanılan metin kodlama şeması. |
-| **HRP** | İnsan tarafından okunabilir bölüm veya ağ öneki (`u` ya da `utest`). |
-| **F4Jumble** | Adres bütünlüğünü sağlayan tersine çevrilebilir gizleme algoritması. |
-| **Tür kodu** | Yükteki her girdide alıcı türünü tanımlayan sayı. |
-| **Değiştirilebilirlik** | Adres baytlarının tespit edilmeden yetkisiz biçimde değiştirilmesi. |
+|---|---|
+| Unified address (UA) | Bir veya daha fazla alıcı içeren tek bir adres dizgesi |
+| Receiver | Belirli bir protokolü kullanarak birine ödeme yapmak için gereken veriler |
+| Item | UA'daki tek bir girdi: bir alıcı veya üstveri parçası |
+| Typecode | Bir öğenin türünü tanımlayan sayı |
+| Consumer | Ödeme gönderen cüzdan gibi bir adresi okuyan yazılım |
+| Producer | Adres oluşturan yazılım |
+| HRP | İnsan tarafından okunabilir bölüm; adres türünü ve ağı belirten önek |
+| Bech32m | UA dizgeleri için kullanılan metin kodlaması |
+| F4Jumble | UA'yı kurcalanmaya karşı koruyan, tersine çevrilebilir karıştırma adımı |
+| Malleability | Bir adresi, sahibinin anahtarları olmadan farklı ve geçerli bir adrese dönüştürebilme olanağı |
 
-Ayrıca bkz.: [Görüntüleme Anahtarları](/zcash-tech/viewing-keys) · [Ironwood](/zcash-tech/ironwood) · [Bir blok gezgini Zcash üzerinde neleri görebilir](/zcash-tech/what-a-block-explorer-can-see)
+## Görsel / Benzetme
+
+Bir UA'yı, içinde etiketli birkaç kart bulunan mühürlü bir zarf gibi düşünün. Her kart, aynı kişiye ödeme yapmanın farklı bir yoludur.
+
+Kullanmak için zarfı açın (Bech32m), karıştırılmış içeriği yeniden sıraya koyun (F4Jumble), mührü denetleyin (dolgu) ve kartları okuyun (alıcılar). Mühür bozulmuşsa veya bir kart iki kez görünüyorsa zarfın tamamını reddedin.
+
+## Sık Yapılan Hatalar
+
+- **Bech32m'den sonra durmak.** Geçerli bir sağlama toplamı, içindeki alıcılar hakkında hiçbir şey söylemez.
+- **Tür kodu sırasını ödeme sırası sanmak.** Öğeler, tür kodları en düşükten en yükseğe olacak şekilde saklanır. Ödeme tercihi, Orchard ile başlayan ayrı bir listedir.
+- **Ironwood alıcı aramak.** Orchard alıcısı (`0x03`), her iki havuzu da kapsar; çünkü alıcı protokole aittir.
+- **Revision 2 kurallarını `u1` adresine uygulamak.** Sona erme üstverisi yalnızca `zu` ve `tu` önekleriyle geçerlidir.
+
+## Kaynaklar
+
+- [ZIP 316: Birleşik Adresler ve Birleşik Görüntüleme Anahtarları](https://zips.z.cash/zip-0316)
+- [`zcash_address` crate'i](https://github.com/zcash/librustzcash/tree/main/components/zcash_address) ve [birleşik adres test vektörleri](https://github.com/zcash/librustzcash/blob/main/components/zcash_address/src/kind/unified/address/test_vectors.rs)
+- [`f4jumble` crate'i](https://github.com/zcash/librustzcash/tree/main/components/f4jumble) ve [test vektörleri](https://github.com/zcash/librustzcash/blob/main/components/f4jumble/src/test_vectors.rs)
+- [ZIP 326: Cüzdanlar için NU6.3 Sonuçları](https://zips.z.cash/zip-0326) (Taslak)
+- [ZIP 219: Sapling Zincir Değer Havuzuna Yeni Değer Eklenmesinin Devre Dışı Bırakılması](https://zips.z.cash/zip-0219) (Taslak durumunda; NU8 tarihinden bu yana Mainnet'te etkin)
+- [ZIP 273: Kuantum Sonrası Şeffaf Protokol](https://zips.z.cash/zip-0273) (Taslak durumunda; NU8 tarihinden bu yana Mainnet'te etkin)
+
+## İlgili Sayfalar
+
+- [Birleşik Adresler](/using-zcash/unified-addresses): Kodlama ayrıntılarını içermeyen kullanıcı rehberi.
+- [Zcash Adresler](/zero-to-zero-knowledge/zcash-addresses): Adres türlerine yönelik başlangıç düzeyinde bir giriş.
+- [Zcash Adresleri Görselleştirme](/guides/visualizing-zcash-addresses): Farklı alıcılar içeren UA örnekleri.
+- [Görüntüleme Anahtarları](/zcash-tech/viewing-keys): ZIP 316 kodlamasını kullanan anahtarlar.
+- [Orchard](/zcash-tech/orchard): `0x03` alıcısının arkasındaki protokol.
+- [Ironwood](/zcash-tech/ironwood): Artık bu ödemeleri alan havuz.
+- [NU8](/zcash-tech/nu8): Sapling için yeni değer girişini durduran yükseltme.

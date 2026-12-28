@@ -6,10 +6,10 @@
 ### Resumir millones de compromisos [commitments] en una diminuta huella digital
 
 > **Serie:** *Zcash desde primeros principios* . **Artículo 4 . Árboles de Merkle**
-> **Audiencia:** principiantes. Partimos de [Artículo 3 (hashing y compromisos)](article-3-hashing-commitments.md). Si sabes qué son una huella digital y un compromiso, estás listo.
+> **Audiencia:** principiantes. Partimos de [Artículo 3 (hashing y compromisos)](../article-3/article-3-hashing-commitments). Si sabes qué son una huella digital y un compromiso, estás listo.
 > **Con qué terminarás:** una imagen intuitiva y correcta de los árboles de Merkle, cómo demostrar pertenencia sin revelar a qué elemento te refieres y exactamente cómo esto se convierte en el árbol de compromisos de notas de Zcash.
 
-[Artículo 0](article-0-shielded-transaction.md) describió un «tablero público» que contiene cada nota creada y que solo crece. A estas alturas puedes adivinar qué está fijado en él: **compromisos** (Artículo 3), los sobres sellados. Pero un tablero real contendría *cientos de millones* de ellos. ¿Cómo almacena la red eso, lo verifica y te permite demostrar que tu sobre está en el tablero sin señalarlo? La respuesta es una de las estructuras más elegantes de la informática: el **árbol de Merkle.**
+[Artículo 0](../article-0/article-0-shielded-transaction) describió un «tablero público» que contiene cada nota creada y que solo crece. A estas alturas puedes adivinar qué está fijado en él: **compromisos** (Artículo 3), los sobres sellados. Pero un tablero real contendría *cientos de millones* de ellos. ¿Cómo almacena la red esa información, la verifica y te permite demostrar que tu sobre está en el tablero sin señalarlo? La respuesta es una de las estructuras más elegantes de la informática: el **árbol de Merkle.**
 
 ---
 

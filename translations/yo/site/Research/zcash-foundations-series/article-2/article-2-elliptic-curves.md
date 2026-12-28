@@ -5,11 +5,11 @@
 
 ### Òpópónà tí ọ̀nà rẹ̀ kan ṣoṣo ni wọ́n fi àwọn ibi tó wà lórí ìlà kan ṣe
 
-> **Series:** *Zcash from First Principles* . **Article 2 . Elliptic Curves** (Àdàkọ:Ojúewé ojúewé)
-> A ro pe [Abala 1 (awọn aaye to lopin)](article-1-finite-fields.md): iṣiro ti o yika mod a akọkọ. Ko si ipilẹṣẹ miiran ti o nilo.
-> ** Ohun tí ẹ ó fi sílẹ̀:** àwòrán tó ṣe kedere tó sì tọ̀nà nípa àwọn ìyí elliptic, "ibi ìdẹkùn" tí ó jẹ́ kí wọ́n wúlò, àti bí Zcash ṣe sọ wọ̀n di kókó àti àdéhùn.
+> **Series:** *Zcash from First Principles* . **Article 2 . Elliptic Curves**
+> **Àwọn olùkà:** àwọn olùbẹ̀rẹ̀. A rò pé [Abala 1 (àwọn pápá oníwọ̀n òpin)](../article-1/article-1-finite-fields) nìkan ni o mọ̀: ìṣirò tí ó ń yí ká lórí mod nọ́ńbà àkọ́kọ́ kan. Kò sí ìmọ̀ ìpìlẹ̀ mìíràn tí o nílò.
+> **Ohun tí o máa mọ̀ nígbà tó o bá parí:** àwòrán tó rọrùn láti lóye tó sì péye nípa àwọn Elliptic Curves, “ilẹ̀kùn àṣírí” tí ó mú wọn wúlò, àti bí Zcash ṣe ń sọ wọ́n di àwọn kọ́kọ́rọ́ àti commitments.
 
-[Àpilẹ̀kọ 1](article-1-finite-fields.md) fún wa ní ibi eré ìdárayá tó dára fún ìṣirò: àgbègbè tí ó ní òpin. ṣùgbọ́n àgbègbè kan ní tirẹ̀ jẹ́ àwọn nọ́ńbà lásán. láti ṣe kókó àti "àwọn àpòòwé tí a fi èdìdì dì" láti inú [ìpínrọ̀ 0](article-0-shielded-transaction.md), Zcash nilo ohun kan pẹlu pataki, ọkan-itọsọna iru ti isoro: rorun lati ṣe iṣiro siwaju, fere soro lati yi pada. Ohun ti o jẹ a ** elliptic iyipo **. Yi article kọ o lati ilẹ soke, inu ilohunsoke ṣaaju ki o to algebra.
+[Àpilẹ̀kọ 1](../article-1/article-1-finite-fields) fún wa ní ibi eré ìdárayá tó dára fún ìṣirò: àgbègbè tí ó ní òpin. Ṣùgbọ́n àgbègbè kan ní tirẹ̀ jẹ́ àwọn nọ́ńbà lásán. Láti ṣe kókó àti “àwọn àpòòwé tí a fi èdìdì dì” láti inú [Àpilẹ̀kọ 0](../article-0/article-0-shielded-transaction), Zcash nílò ohun kan tó ní ìṣòro pàtàkì kan tó ń lọ sí ọ̀nà kan ṣoṣo: ó rọrùn láti ṣírò síwájú, ó fẹ́rẹ̀ẹ́ má ṣeé yí padà. Ohun náà ni **elliptic curve**. Àpilẹ̀kọ yìí kọ́ ọ láti ìbẹ̀rẹ̀ pátápátá, pẹ̀lú òye àkọ́kọ́ kí a tó dé algebra.
 
 ---
 

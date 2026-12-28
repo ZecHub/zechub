@@ -1,174 +1,252 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Payment_Processors.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Editar página"/>
 </a>
 
-# Zcash Payment Proprocessadores
+# Processadores Zcash Payment
 
-Oito maneiras de aceitar ZEC como comerciante, comparadas lado a lado. Cada uma foi verificada no próprio site e na API do provedor em **29 July 2026**. O suporte a moedas de privacidade muda com frequência, então confirme no site do provedor antes de fazer a integração.
+Formas de aceitar ZEC como comerciante, comparadas lado a lado. Cada item foi verificado no próprio site e na API do provedor em **29 jul 2026**, exceto Zcash Payment Service, adicionado em **1 nov 2026**, e PetraPay, adicionado em **9 dez 2026**.
 
-## Qual escolher
+O suporte a ativos de privacidade muda com frequência, então cada linha tem sua própria data de verificação. Se você estiver lendo isto meses depois, confira o site do provedor antes de fazer a integração.
 
-Para ter o máximo de privacidade e controle, use **BTCPay Server**, um **CipherPay** auto-hospedado ou **Zcash Payment Service**, se puder adicionar um pouco de código ao seu site. As três opções são protegidas, de código aberto e não custodiam seus fundos.
+<div class="processor-table">
 
-Para aceitar pagamentos em uma loja, em vez de online, use **Flexa**.
+| Processador | Custódia | ZEC blindado | Hospedagem própria | Taxa do comerciante | Regiões / KYC | Verificado |
+|:--|:--|:--|:--|:--|:--|:--|
+| [CipherPay](https://www.cipherpay.app) | Não custodiante | Sim, Orchard por meio de Unified Addresses | Sim, código aberto | 1% por pagamento, grátis se hospedado por você | Sem KYC, regiões não informadas | 2026-07-29 |
+| [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) | Não custodiante, somente chave de visualização | Sim, somente blindado (Sapling, Orchard, UA) | Sim, código aberto | Nenhuma, você paga apenas as taxas de rede | Global, sem KYC | 2026-07-29 |
+| [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service) | Não custodiante, somente chave de visualização de entrada | Sim, somente blindado (Sapling e Orchard) | Sim, apenas hospedagem própria, código aberto | Nenhuma, você paga apenas as taxas de rede | Sem conta, sem KYC | 2026-11-01 |
+| [PetraPay](https://www.petrapay.xyz) | Não custodiante | Sim, somente Orchard, endereço novo para cada pagamento | Sim, código aberto (MIT) | Sem taxa para o comerciante, a cotação do cliente inclui taxas de conversão | Sem conta, sem KYC | 2026-12-09 |
+| [ZGo](https://zgo.cash/) | Não custodiante | Sim, Sapling e Orchard | Não, serviço hospedado | Sessão pré-paga, preço não publicado | KYC não informado, regiões não informadas | 2026-07-29 |
+| [Flexa](https://flexa.co/) | Cliente mantém a própria custódia, comerciante recebe em moeda fiduciária | Cliente paga com fundos blindados; recebimento não documentado | Não | 1% por pagamento | EUA e 37 países SEPA, ZEC na UE não confirmado | 2026-07-29 |
+| [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) | Não custodiante por padrão | Não, somente endereço transparente | Não | 0,5%, ou 1% com conversão | Global, exceto onde proibido, sem KYC para começar | 2026-07-29 |
+| Plisio — pagamentos suspensos, site inacessível | Custodiante, apesar do marketing | Não documentado | Não | 0,5% pela API, 1,5% white label | Sem KYC para receber | 2026-07-29 |
+| [Binance Pay](https://pay.binance.com/en) | Custodiante, off-chain | Não, depósitos blindados são rejeitados | Não | Transferências gratuitas entre carteiras, 0,8% nos saques | Com restrição geográfica, ZEC removido da França, Espanha, Itália e Polônia | 2026-07-29 |
 
-Para um gateway hospedado em que pagamentos transparentes sejam aceitáveis, use **NOWPayments**. **Plisio** suspendeu os pagamentos (veja o aviso datado na entrada abaixo), então não escolha essa opção por enquanto.
+</div>
 
-Vale repetir uma ressalva: um processador que aceita apenas pagamentos transparentes publica o valor e o endereço de cada pagamento na blockchain. E, com qualquer processador hospedado e não custodial, você entrega sua chave de visualização, então a empresa pode ver seus pagamentos, embora não possa gastá-los. A única maneira de evitar isso é hospedar você mesmo o serviço.
+### O que significam as colunas
 
-**Aviso sobre o serviço ZGo, 29 July 2026.** O backend de ZGo em api.zgo.cash retornou HTTP 503 em todos os endpoints enquanto esta página estava sendo verificada. O projeto não foi abandonado e seu mantenedor esteve ativo na comunidade neste mês, mas confirme se o serviço está funcionando antes de depender dele.
+**Custódia** indica se o processador mantém seus ZEC. Não custodiante significa que eles vão para uma carteira que você controla.
 
-## Compare as opções
+**ZEC blindado** indica se você pode receber pagamentos no pool blindado. Somente transparente significa que os valores e endereços ficam públicos na blockchain.
 
-[[processors:W3sibmFtZSI6IkNpcGhlclBheSIsImhyZWYiOiJodHRwczovL3d3dy5jaXBoZXJwYXkuYXBwIiwiYW5jaG9yIjoiY2lwaGVycGF5Iiwic3RhdHVzIjoic2hpZWxkZWQiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIFpFQyIsInJvd3MiOltbIkN1c3RvZHkiLCJOb24tY3VzdG9kaWFsIl0sWyJTaGllbGRlZCBaRUMiLCJZZXMsIE9yY2hhcmQgdmlhIFVuaWZpZWQgQWRkcmVzc2VzIl0sWyJTZWxmLWhvc3QiLCJZZXMsIG9wZW4gc291cmNlIl0sWyJNZXJjaGFudCBmZWUiLCIxJSBwZXIgcGF5bWVudCwgZnJlZSBpZiBzZWxmLWhvc3RlZCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQywgcmVnaW9ucyBub3Qgc3RhdGVkIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiL2NvbnRlbnQtaW1hZ2VzL2NpcGhlcnBheS1tYXJrLnBuZyIsImluaXRpYWwiOiJDIn0seyJuYW1lIjoiQlRDUGF5IFNlcnZlciIsImhyZWYiOiJodHRwczovL2dpdGh1Yi5jb20vYnRjcGF5LXpjYXNoL2J0Y3BheXNlcnZlci16Y2FzaC1wbHVnaW4iLCJhbmNob3IiOiJidGNwYXktc2VydmVyIiwic3RhdHVzIjoic2hpZWxkZWQiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIFpFQyIsInJvd3MiOltbIkN1c3RvZHkiLCJOb24tY3VzdG9kaWFsLCB2aWV3IGtleSBvbmx5Il0sWyJTaGllbGRlZCBaRUMiLCJZZXMsIHNoaWVsZGVkIG9ubHkgKFNhcGxpbmcsIE9yY2hhcmQsIFVBKSJdLFsiU2VsZi1ob3N0IiwiWWVzLCBvcGVuIHNvdXJjZSJdLFsiTWVyY2hhbnQgZmVlIiwiTm9uZSwgeW91IHBheSBuZXR3b3JrIGZlZXMgb25seSJdLFsiUmVnaW9ucyAvIEtZQyIsIkdsb2JhbCwgbm8gS1lDIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiL2NvbnRlbnQtaW1hZ2VzL2J0Y3BheS1tYXJrLnBuZyIsImluaXRpYWwiOiJCIn0seyJuYW1lIjoiWmNhc2ggUGF5bWVudCBTZXJ2aWNlIiwiaHJlZiI6Imh0dHBzOi8vZ2l0aHViLmNvbS9uZXJkY2FzaC96Y2FzaC1wYXltZW50LXNlcnZpY2UiLCJhbmNob3IiOiJ6Y2FzaC1wYXltZW50LXNlcnZpY2UiLCJzdGF0dXMiOiJzaGllbGRlZCIsInN0YXR1c0xhYmVsIjoiU2hpZWxkZWQgWkVDIiwicm93cyI6W1siQ3VzdG9keSIsIk5vbi1jdXN0b2RpYWwsIGluY29taW5nIHZpZXcga2V5IG9ubHkiXSxbIlNoaWVsZGVkIFpFQyIsIlllcywgc2hpZWxkZWQgb25seSAoU2FwbGluZyBhbmQgT3JjaGFyZCkiXSxbIlNlbGYtaG9zdCIsIlllcywgc2VsZi1ob3N0ZWQg b25seSwgb3BlbiBzb3VyY2UiXSxbIk1lcmNoYW50IGZlZSIsIk5vbmUsIHlvdSBwYXkgbmV0d29yayBmZWVzIG9ubHkiXSxbIlJlZ2lvbnMgLyBLWUMiLCJObyBhY2NvdW50LCBubyBLWUMiXV0sInZlcmlmaWVkIjoiMjAyNi0xMS0wMSIsImxvZ28iOiIiLCJpbml0aWFsIjoiWiJ9LHsibmFtZSI6IlpHbyIsImhyZWYiOiJodHRwczovL3pnby5jYXNoLyIsImFuY2hvciI6InpnbyIsInN0YXR1cyI6InNoaWVsZGVkIiwic3RhdHVzTGFiZWwiOiJTaGllbGRlZCBaRUMiLCJyb3dzIjpbWyJDdXN0b2R5IiwiTm9uLWN1c3RvZGlhbCJdLFsiU2hpZWxkZWQgWkVDIiwiWWVzLCBTYXBsaW5nIGFuZCBPcmNoYXJkIl0sWyJTZWxmLWhvc3QiLCJObywgaG9zdGVkIHNlcnZpY2UiXSxbIk1lcmNoYW50IGZlZSIsIlByZXBhaWQgc2Vzc2lvbiwgcHJpY2Ugbm90IHB1Ymxpc2hlZCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQyBzdGF0ZWQsIHJlZ2lvbnMgbm90IHN0YXRlZCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy96Z28tcHJwMi00OTc2NzkwMzliLndlYnAiLCJpbml0aWFsIjoiWiJ9LHsibmFtZSI6IkZsZXhhIiwiaHJlZiI6Imh0dHBzOi8vZmxleGEuY28vIiwiYW5jaG9yIjoiZmxleGEiLCJzdGF0dXMiOiJ1bmNsZWFyIiwic3RhdHVzTGFiZWwiOiJTaGllbGRlZCB1bmNsZWFyIiwicm93cyI6W1siQ3VzdG9keSIsIkN1c3RvbWVyIHNlbGYtY3VzdG9keSwgbWVyY2hhbnQgc2V0dGxlcyBpbiBmaWF0Il0sWyJTaGllbGRlZCBaRUMiLCJDdXN0b21lciBzcGVuZHMgc2hpZWxkZWQsIHJlY2VpdmluZyBzaWRlIG5vdCBkb2N1bWVudGVkIl0sWyJTZWxmLWhvc3QiLCJObyJdLFsiTWVyY2hhbnQgZmVlIiwiMSUgcGVyIHBheW1lbnQiXSxbIlJlZ2lvbnMgLyBLWUMiLCJVUyBhbmQgMzcgU0VQQSBjb3VudHJpZXMsIFpFQyBpbiBFVSB1bmNvbmZpcm1lZCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy9mbGV4YS1tYXJrLnBuZyIsImluaXRpYWwiOiJGIn0seyJuYW1lIjoiTk9XUGF5bWVudHMiLCJocmVmIjoiaHR0cHM6Ly9ub3dwYXltZW50cy5pby9zdXBwb3J0ZWQtY29pbnMvemNhc2gtcGF5bWVudHMiLCJhbmNob3IiOiJub3dwYXltZW50cyIsInN0YXR1cyI6InRyYW5zcGFyZW50Iiwic3RhdHVzTGFiZWwiOiJUcmFuc3BhcmVudCBvbmx5Iiwicm93cyI6W1siQ3VzdG9keSIsIk5vbi1jdXN0b2RpYWwgYnkgZGVmYXVsdCJdLFsiU2hpZWxkZWQgWkVDIiwiTm8sIHRyYW5zcGFyZW50IGFkZHJlc3Mgb25seSJdLFsiU2VsZi1ob3N0IiwiTm8iXSxbIk1lcmNoYW50IGZlZSIsIjAuNSUsIG9yIDElIHdpdGggY29udmVyc2lvbiJdLFsiUmVnaW9ucyAvIEtZQyIsIkdsb2JhbCBleGNlcHQgd2hlcmUgcHJvaGliaXRlZCwgbm8gS1lDIHRvIHN0YXJ0Il1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiIiwiaW5pdGlhbCI6Ik4ifSx7Im5hbWUiOiJQbGlzaW8g4oCUIHBheW1lbnRzIHN1c3BlbmRlZCIsImhyZWYiOiJodHRwczovL3BsaXNpby5uZXQvIiwiYW5jaG9yIjoicGxpc2lvLXBheW1lbnRzLXN1c3BlbmRlZCIsInN0YXR1cyI6InVuY2xlYXIiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIHVuY2xlYXIiLCJyb3dzIjpbWyJDdXN0b2R5IiwiQ3VzdG9kaWFsLCBkZXNwaXRlIG1hcmtldGluZyJdLFsiU2hpZWxkZWQgWkVDIiwiTm90IGRvY3VtZW50ZWQiXSxbIlNlbGYtaG9zdCIsIk5vIl0sWyJNZXJjaGFudCBmZWUiLCIwLjUlIEFQSSwgMS41JSB3aGl0ZSBsYWJlbCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQyB0byByZWNlaXZlIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiIiwiaW5pdGlhbCI6IlAifSx7Im5hbWUiOiJCaW5hbmNlIFBheSIsImhyZWYiOiJodHRwczovL3BheS5iaW5hbmNlLmNvbS9lbiIsImFuY2hvciI6ImJpbmFuY2UtcGF5Iiwic3RhdHVzIjoidHJhbnNwYXJlbnQiLCJzdGF0dXNMYWJlbCI6IlRyYW5zcGFyZW50IG9ubHkiLCJyb3dzIjpbWyJDdXN0b2R5IiwiQ3VzdG9kaWFsLCBvZmYtY2hhaW4iXSxbIlNoaWVsZGVkIFpFQyIsIk5vLCBzaGllbGRlZCBkZXBvc2l0cyByZWplY3RlZCJdLFsiU2VsZi1ob3N0IiwiTm8iXSxbIk1lcmNoYW50IGZlZSIsIkZyZWUgd2FsbGV0IHRvIHdhbGxldCwgMC44JSBwYXlvdXRzIl0sWyJSZWdpb25zIC8gS1lDIiwiR2VvLXJlc3RyaWN0ZWQsIFpFQyBkZWxpc3RlZCBpbiBGUiwgRVMsIElULCBQTCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy9iaW5hbmNlcGF5LW1hcmsucG5nIiwiaW5pdGlhbCI6IkIifV0=]]
-### Como ler os cartões
+**Hospedagem própria** indica se você pode executar o software por conta própria, sem uma empresa intermediária.
 
-- **Custódia** indica se o processador mantém seu ZEC. Não custodial significa que ele vai para uma carteira que você controla.
-- **ZEC blindado** indica se você pode receber pagamentos no pool blindado. Somente transparente significa que o valor e os endereços são públicos na blockchain.
-- **Auto-hospedagem** indica se você pode executar o software por conta própria, sem uma empresa no meio.
-- **Taxa do comerciante** não inclui as taxas da rede Zcash, que alguém paga em todos os casos.
+**Taxa do comerciante** não inclui as taxas de rede do Zcash, que alguém paga em todos os casos.
 
-Quando um provedor não publica alguma informação, a entrada diz "não informado" ou "não documentado", em vez de fazer suposições. Isso não é o mesmo que "não".
+Quando um provedor não publica uma informação, o item diz "não informado" ou "não documentado", em vez de fazer suposições. Isso não significa "nenhum".
 
-## [CipherPay](https://www.cipherpay.app)
+### Qual escolher
 
-*Aceite Zcash em minutos, não custodial, zero dados do comprador, sem intermediário.*
+Para ter mais privacidade e controle, use **BTCPay Server**, um **CipherPay** hospedado por você ou **Zcash Payment Service**, se você puder adicionar um pouco de código ao seu site. Os três oferecem suporte a pagamentos blindados, têm código aberto e não mantêm fundos seus.
 
-Você fornece a CipherPay uma chave somente para visualização, então os pagamentos vão diretamente para sua própria carteira, que nunca mantém fundos. Ela usa um endereço novo para cada fatura.
+Para aceitar pagamentos em uma loja física, em vez de online, use **Flexa**.
+
+Para um gateway hospedado que aceite pagamentos transparentes, use **NOWPayments**. **Plisio** suspendeu os pagamentos e o site não resolve mais o endereço (veja o aviso datado na seção abaixo), então não o escolha.
+
+Vale repetir uma ressalva: um processador que aceita somente pagamentos transparentes publica cada valor e endereço de pagamento na blockchain. E, em qualquer processador hospedado e não custodiante, você entrega sua chave de visualização, então a empresa pode ver seus pagamentos, embora não possa gastá-los. A hospedagem própria é a única maneira de evitar isso.
+
+<div class="processor-note">
+
+**Aviso sobre o serviço ZGo, 29 jul 2026.** O backend ZGo em api.zgo.cash retornou HTTP 503 em todos os endpoints durante a verificação desta página. O projeto não foi abandonado e seu responsável esteve ativo na comunidade neste mês, mas confirme se o serviço está funcionando antes de depender dele.
+
+</div>
+
+---
+
+## [CipherPay](https://www.cipherpay.app) <img src="/content-images/cipherpay-mark.png" alt="Logotipo de CipherPay" class="processor-logo" />
+- **Tipo de suporte**: Blindado (Orchard, por meio de Unified Addresses)
+- **Descrição**: Aceite Zcash em minutos. Não custodiante, nenhum dado do comprador, sem intermediários.
+- **URL**: [CipherPay](https://www.cipherpay.app)
+<img src="/content-images/cipherpay-mark.png" alt="Logotipo de CipherPay" width="200" hidden />
+
+Você fornece a CipherPay uma chave somente para visualização, então os pagamentos vão diretamente para sua própria carteira e ela nunca mantém fundos. O sistema usa um endereço novo para cada fatura.
 
 Somente Orchard. Não há suporte a Sapling nem a endereços transparentes, embora o README do repositório mencione Sapling.
 
-Custa 1% por pagamento e nada se você executar por conta própria. Tudo é de código aberto, como um binário Rust com SQLite ou como uma imagem Docker. Não há KYC, e os compradores não precisam de uma conta.
+O custo é de 1% por pagamento, e nada se você executar o sistema por conta própria. Tudo é de código aberto, como binário Rust com SQLite ou como imagem Docker. Não há KYC, e os compradores não precisam de conta.
 
 As integrações incluem Shopify, WooCommerce, uma API REST, checkout hospedado, links de pagamento e QR presencial.
 
-Dois pontos a considerar. Foi lançado em fevereiro de 2026 e não tem auditoria de segurança publicada. E, no plano hospedado, o operador mantém sua chave de visualização, podendo ver seus pagamentos. A auto-hospedagem elimina isso. Os pagamentos blindados também são definitivos, então, para um reembolso, o comprador precisa fornecer um endereço.
+Há dois pontos a considerar. O serviço foi lançado em fevereiro de 2026 e não tem auditoria de segurança publicada. No plano hospedado, o operador mantém sua chave de visualização e pode ver seus pagamentos. A hospedagem própria elimina isso. Os pagamentos blindados também são definitivos, então, para receber um reembolso, o comprador precisa fornecer um endereço.
 
 **Última verificação:** 2026-07-29
 
-## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
+---
 
-*BTCPay Server é um processador de pagamentos em criptomoedas de código aberto e auto-hospedado.*
+## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) <img src="/content-images/btcpay-mark.png" alt="Logotipo de BTCPay Server" class="processor-logo" />
+- **Tipo de suporte**: Somente blindado (Sapling, Orchard, Unified Address)
+- **Descrição**: BTCPay Server é um processador de pagamentos em criptomoedas, hospedado pelo próprio usuário e de código aberto.
+- **URL**: [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
+<img src="/content-images/btcpay-mark.png" alt="Logotipo de BTCPay Server" width="200" hidden />
 
-A opção mais robusta em termos de custódia. Seu backend de carteira é somente para visualização e não mantém nenhuma seed nem chave secreta, então, mesmo que o servidor seja comprometido, não é possível gastar seu dinheiro.
+É a opção mais segura em relação à custódia. O backend da carteira permite apenas a visualização e não mantém a seed nem a chave secreta, então nem mesmo um servidor comprometido pode gastar seu dinheiro.
 
-Somente blindado, com suporte a Sapling, Orchard e endereços unificados. Não há alternativa transparente, então não conte com uma.
+Aceita somente pagamentos blindados, incluindo Sapling, Orchard e Unified Addresses. Não há alternativa transparente, então não conte com ela.
 
-Para instalá-lo, você precisa do fork btcpay-zcash Docker no branch feat/zec, além de uma chave de visualização exportada de uma carteira como Zkool ou Zingo. Por padrão, ele se conecta a um lightwalletd remoto, ou você pode executar Zebra e lightwalletd por conta própria.
+Para instalar, você precisa do fork Docker btcpay-zcash no branch feat/zec, além de uma chave de visualização exportada de uma carteira como Zkool ou Zingo. Por padrão, ele se conecta a um lightwalletd remoto, ou você pode executar Zebra e lightwalletd por conta própria.
 
-Uma limitação a conhecer: o plugin usa uma única carteira Zcash para todas as lojas em uma instância, então não o execute em um servidor compartilhado. O suporte a carteiras por loja está em desenvolvimento.
+Uma limitação que você deve conhecer: o plugin usa uma única carteira Zcash para todas as lojas em uma instância, então não o execute em um servidor compartilhado. O suporte a carteiras por loja está em desenvolvimento.
 
-O software em si não tem taxa. Você paga as taxas de rede de Zcash e os custos de hospedagem.
+O software não cobra taxa. Você paga as taxas de rede do Zcash e o custo da hospedagem.
 
 **Última verificação:** 2026-07-29
-## [Serviço de Pagamento Zcash](https://github.com/nerdcash/zcash-payment-service)
 
-*Um processador Zcash payment gratuito e auto-hospedado para comerciantes online, executado como um contêiner Docker ou incorporado como uma crate Rust.*
+---
 
-Um processador gratuito e de código aberto (MIT), criado por Andrew Arnott, que já o usa para pagamentos reais em seu próprio aplicativo.
+## [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
+- **Tipo de suporte**: Somente blindado (Sapling e Orchard)
+- **Descrição**: Um processador Zcash payment gratuito e hospedado por você para comerciantes online, executado em um contêiner Docker ou incorporado como crate Rust.
+- **URL**: [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
 
-Ele só mantém uma chave de visualização de entrada (uma UIVK). Pode ver os pagamentos chegando, mas não pode gastá-los; assim, mesmo que o servidor seja comprometido, ninguém poderá movimentar seus fundos. A chave fica no seu próprio servidor, então nenhuma empresa também vê seus pagamentos.
+Um processador gratuito e de código aberto (MIT), criado por Andrew Arnott, que já o usa para pagamentos reais no próprio aplicativo.
 
-Cada finalização de compra recebe um endereço unificado novo, com receptores Sapling e Orchard, e sem um receptor transparente. Os pagamentos vão direto para sua própria carteira.
+Ele mantém apenas uma chave de visualização de entrada (uma UIVK). Pode ver os pagamentos chegarem, mas não pode gastá-los, então nem um servidor comprometido pode movimentar seus fundos. A chave fica no seu próprio servidor, portanto nenhuma empresa vê seus pagamentos.
 
-Não há taxa, conta ou medidor de uso. Você paga as taxas de rede Zcash e a hospedagem.
+Cada checkout recebe um Unified Address novo, com receptores Sapling e Orchard, sem receptor transparente. Os pagamentos vão diretamente para sua própria carteira.
 
-Ele só pode ser auto-hospedado: um contêiner Docker ou uma crate Rust dentro de um aplicativo que você já executa. Ele lê a blockchain de um servidor lightwalletd que você escolher, então não precisa de um nó completo.
+Não há taxa, conta nem medidor de uso. Você paga as taxas de rede do Zcash e a hospedagem.
 
-A configuração exige código, não um plugin. No checkout, seu site solicita ao serviço um endereço de pagamento e um código QR, e o serviço informa seu site quando o dinheiro chega, por meio de webhooks assinados. Há um cliente npm para backends JavaScript e TypeScript, e um [loja de demonstração](https://github.com/nerdcash/zcash-payment-demo-store) de código aberto para copiar. Não há plugin para Shopify ou WooCommerce, então você precisa ter controle do código do seu site ou contar com um desenvolvedor que tenha esse controle.
+É apenas para hospedagem própria: um contêiner Docker ou um crate Rust dentro de um aplicativo que você já executa. Ele lê a chain de um servidor lightwalletd à sua escolha, então você não precisa de um nó integral.
 
-Pontos a considerar. O projeto é novo: o repositório começou em junho de 2026, o cliente npm está na versão 0.1, ainda não há versões marcadas e não foi publicada nenhuma auditoria de segurança. A API não tem autenticação própria, então mantenha-a em uma rede privada e nunca a exponha à internet. E, como ocorre com qualquer pagamento protegido, para fazer um reembolso o comprador precisa fornecer um endereço.
+A configuração exige código, não um plugin. Seu site solicita ao serviço um endereço de pagamento e um código QR no checkout, e o serviço informa ao site quando o dinheiro chega, por meio de webhooks assinados. Há um cliente npm para backends JavaScript e TypeScript, além de uma [loja de demonstração](https://github.com/nerdcash/zcash-payment-demo-store) de código aberto para servir de modelo. Não há plugin Shopify nem WooCommerce, então você precisa controlar o código do seu site ou contar com um desenvolvedor que tenha esse controle.
+
+Pontos a considerar. O projeto é novo: o repositório começou em junho de 2026, o cliente npm está na versão 0.1, ainda não há versões marcadas e não há auditoria de segurança publicada. A API não tem login próprio, então mantenha-a em uma rede privada e nunca a exponha à internet. E, como em qualquer pagamento blindado, para receber um reembolso o comprador precisa fornecer um endereço.
 
 **Última verificação:** 2026-11-01
 
-## [ZGo](https://zgo.cash/)
+---
 
-*ZGo é uma plataforma de pagamentos eletrônicos que conecta diretamente seu cliente a você, sem envolver terceiros.*
+## [PetraPay](https://www.petrapay.xyz)
+- **Tipo de suporte**: Somente blindado (Orchard)
+- **Descrição**: Um gateway de pagamento não custodiante em que os clientes pagam com qualquer um dos mais de 190 tokens e o comerciante recebe ZEC blindado.
+- **URL**: [PetraPay](https://www.petrapay.xyz)
 
-Um caixa que você executa no navegador, transformando um laptop, tablet ou celular em um terminal de pagamento. Há também um plugin WooCommerce e uma API REST. Foi criado pela Vergara Technologies e financiado por Zcash Community Grants, inclusive para viabilizar a migração de zcashd para Zebra.
+Os clientes pagam com USDC, ETH, SOL, BTC ou outro token, e uma conversão NEAR Intents envia ZEC blindado para sua própria carteira. Os clientes também podem pagar ZEC blindado diretamente com um QR ZIP-321. PetraPay afirma que nunca mantém fundos nem chaves, e a documentação e o código de código aberto (MIT) confirmam isso.
 
-Os fundos vão direto do cliente para sua carteira, sem intermediários.
+Você fornece um pool de Unified Addresses da sua carteira, e cada fatura ou checkout usa um endereço novo. O serviço nunca pede uma chave de visualização. Aceita somente endereços com receptor Orchard e rejeita endereços somente Sapling ou transparentes.
 
-Protegido, com suporte a Sapling e Orchard por meio de endereços unificados, e segue a ZIP 321. Nenhuma fonte atual informa que ele lida com endereços transparentes, então esta página não afirma mais que lida.
+Você pode vender usando faturas, links de pagamento reutilizáveis, checkout hospedado, um botão npm "Pague com PetraPay", uma API REST com webhooks assinados ou um aplicativo de ponto de venda Android com impressão de recibos. As contas usam chaves derivadas de uma frase de 12 palavras, mantida no navegador, então não há e-mail, senha nem KYC. Você também pode executar sua própria instância.
 
-Na prática, não é possível auto-hospedá-lo. ZGo opera a infraestrutura Zcash para você e não publica um guia de implantação. O código-fonte está disponível no próprio servidor Git do mantenedor, embora a cópia GitLab que as pessoas costumam encontrar seja um espelho desatualizado de 2022.
+O comerciante recebe o valor exato do checkout. As taxas de conversão e de rede estão incluídas na cotação exibida ao cliente, e uma instância hospedada pode adicionar uma taxa de plataforma, também mostrada nessa cotação.
 
-Também não é gratuito. ZGo vende sessões pré-pagas e exige uma sessão Pro para WooCommerce, mas a página de preços está inacessível no momento, então nenhum valor é informado aqui.
+Pontos a considerar. O projeto é novo: o repositório começou em setembro de 2026 e o pacote npm está na versão 0.1.0. A etapa de conversão é pública na chain do próprio pagador e no explorador NEAR Intents, mas o destinatário blindado de uso único impede que seus pagamentos sejam associados uns aos outros. O README diz que a liquidação Orchard foi verificada com cotações reais, mas ainda não com um pagamento de ponta a ponta usando fundos. Não há auditoria de segurança publicada. E, como em qualquer pagamento blindado, para receber um reembolso o comprador precisa fornecer um endereço.
+
+**Última verificação:** 2026-12-09
+
+---
+
+## [ZGo](https://zgo.cash/) <img src="/content-images/zgo-prp2-497679039b.webp" alt="Logotipo de ZGo" class="processor-logo" />
+- **Tipo de suporte**: Blindado (Sapling e Orchard)
+- **Descrição**: ZGo é uma plataforma de pagamentos eletrônicos que envia o pagamento diretamente do cliente para você, sem terceiros envolvidos.
+- **URL**: [ZGo](https://zgo.cash/)
+<img src="/content-images/zgo-prp2-497679039b.webp" alt="Logotipo de ZGo" width="200" hidden />
+
+Um caixa que você executa no navegador, transformando um notebook, tablet ou celular em um terminal de checkout. Também há um plugin WooCommerce e uma API REST. Foi desenvolvido pela Vergara Technologies e financiado por Zcash Community Grants, incluindo a migração de zcashd para Zebra.
+
+Os fundos vão diretamente do cliente para sua carteira, sem intermediários.
+
+Aceita pagamentos blindados, incluindo Sapling e Orchard por meio de Unified Addresses, e segue o padrão ZIP 321. Nenhuma fonte atual diz que aceita endereços transparentes, então esta página não afirma mais isso.
+
+Na prática, você não pode hospedá-lo por conta própria. ZGo executa a infraestrutura Zcash para você e não publica um guia de implantação. O código está disponível no próprio Git server do mantenedor, embora a cópia GitLab que as pessoas costumam encontrar seja um espelho desatualizado de 2022.
+
+Ele também não é gratuito. ZGo vende sessões pré-pagas e exige uma sessão Pro para WooCommerce, mas a página de preços está inacessível no momento, então nenhum valor é informado aqui.
 
 **Última verificação:** 2026-07-29
-## [Flexa](https://flexa.co/)
 
-*Flexa é uma rede de pagamentos que permite aos clientes gastar ativos digitais, incluindo Zcash, em estabelecimentos comerciais usando uma carteira de autocustódia.*
+---
 
-Flexa não é um gateway de checkout, portanto não é uma alternativa aos demais aqui. O cliente abre uma carteira compatível com Flexa, como Zodl, mostra um código de uso único e a loja o escaneia. Não há fatura de ZEC nem plugin de comércio eletrônico.
+## [Flexa](https://flexa.co/) <img src="/content-images/flexa-mark.png" alt="Logotipo de Flexa" class="processor-logo" />
+- **Tipo de suporte**: O cliente paga com fundos blindados; recebimento não documentado
+- **Descrição**: Flexa é uma rede de pagamentos que permite aos clientes gastar ativos digitais, incluindo Zcash, em lojas físicas usando uma carteira sob sua própria custódia.
+- **URL**: [Flexa](https://flexa.co/)
+<img src="/content-images/flexa-mark.png" alt="Logotipo de Flexa" width="200" hidden />
 
-O cliente mantém suas próprias moedas até o momento do pagamento. Você, como comerciante, nunca recebe ZEC. Flexa faz a liquidação com você na moeda que escolher, então eles cuidam da parte cripto.
+Flexa não é um gateway de checkout, então não é uma alternativa equivalente às outras opções desta página. O cliente abre uma carteira compatível com Flexa, como Zodl, exibe um código de uso único e a loja o escaneia. Não há fatura ZEC nem plugin de e-commerce.
 
-O próprio anúncio de Flexa descreve a integração com Zcash como pagamento com ZEC protegido. O tipo de endereço para o qual Flexa recebe os fundos não é informado em lugar algum.
+O cliente mantém as próprias moedas até o momento do pagamento. Você, como comerciante, nunca recebe ZEC. Flexa liquida o pagamento com você na moeda que escolher, então a parte de criptomoedas fica sob responsabilidade dela.
+
+O anúncio da própria Flexa descreve a integração com Zcash como uma forma de pagar com ZEC blindado. Não há informação publicada sobre o tipo de endereço para o qual Flexa envia os fundos.
 
 A taxa é de 1% por pagamento, incluindo conversão e custódia, sem custo adicional.
 
-Funciona nos Estados Unidos e, desde julho de 2026, em 37 países e territórios de SEPA. Não é informado se é possível gastar especificamente ZEC na Europa.
+Funciona nos Estados Unidos e, desde julho de 2026, em 37 países e territórios SEPA. Não foi informado se é possível gastar ZEC especificamente na Europa.
 
 **Última verificação:** 2026-07-29
 
-## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
+---
 
-*NOWPayments é um gateway de pagamento cripto que permite que comerciantes aceitem Zcash payments e doações com facilidade.*
+## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) <img src="/content-images/nowpayments-wordmark.png" alt="Logotipo de NOWPayments" class="processor-logo processor-logo-wide" />
+- **Tipo de suporte**: Somente transparente
+- **Descrição**: NOWPayments é um gateway de pagamentos em criptomoedas que permite aos comerciantes aceitar Zcash payments e doações com facilidade.
+- **URL**: [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
+<img src="/content-images/nowpayments-wordmark.png" alt="Logotipo de NOWPayments" width="200" hidden />
 
-Não há suporte a transações protegidas. A documentação orienta você a definir um endereço transparente para Zcash, e ZEC é a única moeda que eles destacam dessa forma. Todos os pagamentos recebidos são públicos na blockchain.
+Não oferece suporte a pagamentos blindados. A documentação orienta você a definir um endereço transparente para Zcash, e ZEC é a única moeda para a qual faz essa indicação. Todos os pagamentos que você recebe ficam públicos na blockchain.
 
-Por padrão, não há custódia. O FAQ deles diz que não armazenam fundos nem mantêm chaves privadas. Há um saldo opcional sob custódia, então verifique as configurações da sua conta se precisar ter certeza.
+Não custodiante por padrão. A página de perguntas frequentes diz que eles não armazenam fundos nem mantêm chaves privadas. Há um saldo opcional sob custódia, então confira as configurações da sua conta se precisar ter certeza.
 
-As taxas são de 0.5% para um pagamento direto ou 1% para pagamentos com várias moedas, taxa fixa ou “taxa paga pelo usuário”, além das taxas de rede.
+As taxas são de 0,5% para um pagamento direto ou 1% para pagamentos com várias moedas, taxa fixa ou "taxa paga pelo usuário", além das taxas de rede.
 
-Disponível globalmente, exceto onde a lei proíbe. Você não precisa de KYC para começar a aceitar cripto; apenas para sacar moeda fiduciária.
+Disponível globalmente, exceto onde a lei proíbe. Você não precisa de KYC para começar a aceitar criptomoedas, apenas para sacar moeda fiduciária.
 
 **Última verificação:** 2026-07-29
 
-## [Plisio](https://plisio.net/)
+---
 
-*Plisio é um gateway de pagamento em criptomoedas que listou suporte a Zcash. O processamento de pagamentos está suspenso no momento; consulte o aviso datado acima.*
+## Plisio <img src="/content-images/plisio-wordmark.png" alt="Logotipo de Plisio" class="processor-logo processor-logo-wide" />
 
-> **Pagamentos suspensos — verificado em 12 de novembro de 2026.** O [página inicial](https://plisio.net/) de Plisio informa que os pagamentos de entrada e saída estão temporariamente suspensos enquanto o trabalho de restauração está em andamento. Consulte o provedor antes de enviar fundos. A página específica de Zcash retorna 404 no momento; isso não comprova que ZEC tenha sido removido da lista. Os detalhes sobre taxas, custódia e suporte a endereços abaixo foram revisados pela última vez em 29 de julho de 2026 e não foram verificados novamente.
+> **Site inacessível — verificado em 16 dez 2026.** plisio.net não resolve mais no DNS, então os links para ele foram removidos desta página. Na última verificação do site, em 12 nov 2026, a página inicial informava que os pagamentos recebidos e enviados estavam temporariamente suspensos enquanto o serviço era restaurado. Não envie fundos para Plisio, a menos que o provedor volte a estar acessível e confirme que os pagamentos foram retomados. Os detalhes abaixo sobre taxas, custódia e suporte a endereços foram revisados pela última vez em 29 jul 2026 e não foram verificados novamente.
 
-Considere que há custódia. O material de marketing de Plisio o descreve como sem custódia, mas as próprias páginas de ajuda descrevem saldos mantidos na plataforma, armazenamento a frio e um processo de saque. Não foi possível confirmar a alegação de ausência de custódia.
+- **Tipo de suporte**: Transparente (não documentado)
+- **Descrição**: Plisio é um gateway de pagamentos em criptomoedas que já listou suporte a Zcash. O processamento de pagamentos foi suspenso e o site está inacessível no momento; veja o aviso datado acima.
+- **URL**: plisio.net (atualmente inacessível)
+<img src="/content-images/plisio-wordmark.png" alt="Logotipo de Plisio" width="200" hidden />
 
-Plisio nunca informa quais tipos de endereço de Zcash utiliza, então considere que são transparentes até que alguém confirme o contrário.
+Considere-o custodiante. O marketing da Plisio o chama de não custodiante, mas as próprias páginas de ajuda descrevem saldos mantidos na plataforma, armazenamento a frio e um processo de saque. Não foi possível confirmar a alegação de que não é custodiante.
 
-A carteira é gratuita, o gateway e a API custam 0.5%, e o White Label custa 1.5%. White Label é uma reformulação da marca do serviço hospedado deles, não uma hospedagem própria.
+A Plisio nunca informa quais tipos de endereços Zcash usa, então considere que são transparentes até que alguém confirme o contrário.
+
+A carteira é gratuita, o gateway e a API custam 0,5%, e o White Label custa 1,5%. White Label é uma versão rebranded do serviço hospedado deles, não hospedagem própria.
 
 Você não precisa de KYC para receber pagamentos, e não há uma lista publicada de países com restrições.
 
 **Última verificação:** 2026-07-29
-## [Binance Pay](https://pay.binance.com/en)
 
-*Binance Pay é uma plataforma de pagamentos em criptomoedas que oferece suporte a Zcash payments.*
+---
 
-Binance rejeita ZEC enviados de endereços protegidos. Essa rejeição é o motivo pelo qual os endereços TEX foram criados.
+## [Binance Pay](https://pay.binance.com/en) <img src="/content-images/binancepay-mark.png" alt="Logotipo do Pay Binance" class="processor-logo" />
+- **Tipo de suporte**: Somente transparente; depósitos blindados são rejeitados
+- **Descrição**: O Pay Binance é uma plataforma de pagamentos em criptomoedas compatível com Zcash payments.
+- **URL**: [Binance Pay](https://pay.binance.com/en)
+<img src="/content-images/binancepay-mark.png" alt="Logotipo do Pay Binance" width="200" hidden />
 
-É totalmente custodial. Os pagamentos são movimentados off-chain entre carteiras Binance Pay, e você precisa de uma conta Binance verificada.
+Binance rejeita ZEC enviados de endereços blindados. Foi por causa dessa rejeição que os endereços TEX foram criados.
 
-As transferências entre carteiras são gratuitas, os repasses a comerciantes custam 0.8%, com limite máximo de 5 USD, e os comerciantes do Mini Program pagam 1%.
+É totalmente custodiante. Os pagamentos são movimentados off-chain entre carteiras do Pay Binance, e você precisa de uma conta Binance verificada.
 
-Verifique a disponibilidade na sua região antes de depender do serviço. Binance Pay não é oferecido em alguns países e setores; ZEC foi removido da lista de serviços disponíveis para usuários na França, Espanha, Itália e Polônia desde 2023; e o serviço no EEE foi interrompido devido ao MiCA.
+As transferências entre carteiras são gratuitas, os pagamentos a comerciantes custam 0,8%, com limite de 5 USD, e comerciantes de Mini Program pagam 1%.
+
+Confira a disponibilidade na sua região antes de depender do serviço. O Pay Binance não é oferecido em alguns países e setores, ZEC foi removido para usuários na França, Espanha, Itália e Polônia desde 2023, e o serviço no EEE sofreu interrupções por causa da MiCA.
 
 **Última verificação:** 2026-07-29
 
-## Já não aceita ZEC
+---
 
-Ambos eram listados aqui anteriormente. A lista de moedas atual de cada provedor foi verificada em 29 de julho de 2026, e Zcash não consta mais em nenhuma delas.
+### Não aceita mais ZEC
+
+Ambos já foram listados aqui. A lista de moedas atual de cada provedor foi verificada em 29 jul 2026, e Zcash não aparece mais em nenhum dos dois.
 
 **CoinPayments** não lista ZEC na lista de moedas v2, na lista legada nem na API de moedas atual, e seu artigo sobre Zcash agora redireciona para a página inicial.
 
-**CoinGate** não lista ZEC na página de moedas aceitas nem na API pública. Não foi anunciada nenhuma remoção da lista, então o motivo e a data são desconhecidos.
+**CoinGate** não lista ZEC na página de moedas aceitas nem na API pública. Nenhuma remoção foi anunciada, então o motivo e a data são desconhecidos.
 
 Se algum deles voltar a aceitar Zcash, adicione-o novamente com uma nova data de verificação.
 
-## Mantendo esta página precisa
+### Como manter esta página atualizada
 
-O suporte a moedas de privacidade muda com frequência, então a precisão desta página depende da data da última verificação. Ao revisá-la:
+O suporte a moedas de privacidade muda bastante, então a precisão desta página depende da última verificação. Quando você fizer uma revisão:
 
-1. Consulte a lista de moedas ou a API do próprio provedor. As listas de terceiros estavam desatualizadas para ambos os processadores removidos acima.
-2. Verifique quais tipos de endereço Zcash são aceitos. «Oferece suporte a Zcash» geralmente significa apenas endereços transparentes.
-3. Atualize a data de verificação na tabela e na seção do respectivo provedor.
+1. Confira a lista de moedas ou a API do próprio provedor. As listas de terceiros estavam desatualizadas para ambos os processadores removidos acima.
+2. Confira quais tipos de endereço Zcash são aceitos. "Aceita Zcash" geralmente significa apenas endereços transparentes.
+3. Atualize a data de verificação na tabela e na seção do provedor correspondente.

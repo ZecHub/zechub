@@ -10,7 +10,7 @@
 - "后量子"是指在普通计算机上运行、但旨在抵御未来量子计算机攻击的密码学。
 - Zcash 如今尚未完全具备后量子能力。
 - 屏蔽 [shielded] Zcash 减少了未来攻击者能够研究的公开交易数据量，但使用屏蔽功能并不等同于完全抵抗量子攻击。
-- Zcash 正通过研究、ZIP 以及诸如 ZIP 2005 和 Project Tachyon 等升级提案进行准备。
+- Zcash 正通过研究、ZIP、以及诸如 ZIP 2005、Project Tachyon、面向透明 pool 的近期 **Bonsai** 签名提案，以及针对屏蔽后量子密码学的长期 **Epoch** 项目进行准备。
 - 安全的后量子迁移必须同时保护资金、隐私、钱包、交易所和共识规则。
 
 如需了解 Ironwood 已经改变了什么，以及各部分按日期更新的状态，请参阅 [Zcash 是否具备后量子能力？](/zcash-tech/is-zcash-post-quantum)。
@@ -126,6 +126,33 @@ ZIP 2005 的标题是"Orchard Quantum Recoverability"。它提出了一些变更
 
 对于初学者，可以把它想象成紧急出口方案。它不会替换整栋建筑，但如果旧锁变得脆弱，它能帮助人们安全地离开旧房间。
 
+Ironwood（NU6.3）推出了可量子恢复的 note 作为桥梁。如果椭圆曲线假设变得不再安全，这为持有大多数屏蔽 ZEC 的人提供了一条恢复途径，同时也在开发长期的后量子设计。
+
+### Bonsai：透明 pool 的 NEAR期限后量子签名
+
+在 2026 年 12 月初，Zakura（由 Project Tachyon 和 Valar Group 开发的 Zcash 全节点项目）推出了 **Bonsai**，这是一种专为 Zcash 的透明 pool 设计的后量子签名方案。
+
+Bonsai 是 SPHINCS 系列基于哈希的签名的一种 160 位安全变体（技术标识符为 ZPQ-SHA2-160）。它基于 NIST 的 SLH-DSA 标准（FIPS 205）中的理念设计，但参数针对 blockchain 使用进行了调整。其主要特性包括：
+
+- 公钥大小：40 字节
+- 签名大小：7,812 字节（约为一些可比标准化参数集大小的一半）
+- 在硬件钱包和移动设备上具有实用的签名性能
+- 两种配置：适合日常用户和硬件钱包的常规配置（每个密钥可支持约数百万次签名），以及适用于交易所、挖矿 pool 和类似服务的高容量配置
+
+Zakura陈述了在数周内向Zcash推出Bonsai的目标。公告当天，据报道，生态系统中的工程师和密码学家普遍达成共识，将于2026年12月部署类似Bonsai的SPHINCS式方案。
+
+**重要状态说明**：Bonsai目前仍是一项研究提案。截至 2026 年 12 月初，它尚无正式安全证明、独立外部审查、ZIP或激活高度。即使部署后，透明资产持有者也需要自行将资金转移到由新的 Bonsai保护的地址；此次升级不会自动保护现有的透明币。
+
+Bonsai 地址可在相对较短的时间内应对透明 pool 风险（椭圆曲线签名）。它不涵盖屏蔽交易。
+
+### Epoch：面向屏蔽Zcash的长期后量子密码学
+
+2026 年 10 月，Shielded Labs宣布了**Epoch**，这是一个专门的研究与工程项目，旨在为Zcash开发可用于生产环境、具有高保障性的后量子密码学。
+
+Epoch 的目标是让 Zcash 能够抵御量子计算、日益强大的人工智能、老练的黑客和敌对政府，从而面向未来。该项目计划在 2027 年底前完成可用于生产环境的密码学实现，为保密性和可靠性提供至少 128 位安全性，依赖尽可能少且充分理解的假设，并包含形式化验证。该项目旨在补充其他工作（包括 Project Tachyon），并让量子计算时间表的不确定性基本不再影响 Zcash 用户的资金和隐私。
+
+Epoch 密码学团队包括 Ulrich Haböck（首席密码学家）、Luke Edwards 和 Suyash Bagad。
+
 ### Project Tachyon 着眼于更大规模的协议改进
 
 Project Tachyon 是一项拟议的 Zcash 升级，重点关注规模、同步和状态增长。其公开网站称，该提案旨在缩小交易、减少验证者状态增长，并将完整的后量子隐私作为附带效果获得。
@@ -147,6 +174,8 @@ Zcash 最终可能需要不依赖易受量子攻击签名方案的花费授权�
 这可能使用后量子签名、混合签名或其他设计。混合设计会在过渡期间同时使用经典检查和后量子检查，因此系统不会只依赖一种假设。
 
 挑战在于大小和成本。后量子签名可能比当今签名更大，这会影响交易大小、带宽、手续费、移动钱包和硬件钱包。
+
+Bonsai 是这种方法近期应用于透明 pool 的一个具体示例：一种基于哈希的签名方案，专为在硬件钱包上实用地签名以及控制链上签名大小而设计。
 
 ### 新的地址和密钥格式
 
@@ -181,7 +210,7 @@ Zcash 最终可能需要不依赖易受量子攻击签名方案的花费授权�
 - Merkle 树假设
 - Note 加密和 viewing key 行为
 
-某些组件可能可通过调整参数而接受。其他组件可能需要新的设计。
+某些组件在调整参数后可能可以接受。其他组件可能需要采用新的设计。诸如Epoch这样的项目正专注于这些长期的屏蔽挑战。
 
 ## 初学者示例
 
@@ -242,7 +271,7 @@ ZIP 2005 将这一理念应用于 Orchard note。
 
 量子计算机最终可能威胁 blockchain 使用的一些密码学。后量子密码学是长期答案，但必须谨慎部署。
 
-Zcash 如今尚未完全具备后量子能力。然而，Zcash 拥有有用的优势：屏蔽交易减少公开暴露，网络具有密码学升级的历史，而且诸如 ZIP 2005 和 Project Tachyon 等当前研究已经瞄准未来量子风险。
+Zcash 目前还没有完全实现后量子安全。不过，Zcash 有一些实用优势：屏蔽交易可以减少公开暴露，网络有过多次密码学升级的历史，而当前的研究和提案——包括 ZIP 2005 / Ironwood 可恢复性、Bonsai 透明签名提案、Project Tachyon 以及 Epoch 项目——已经在着眼于未来的量子风险。
 
 对于初学者，核心理念很简单：今天的隐私可减少未来的数据暴露，谨慎的升级可以帮助 Zcash 在不牺牲可用性的情况下迈向更强的量子时代安全性。
 
@@ -257,9 +286,11 @@ Zcash 如今尚未完全具备后量子能力。然而，Zcash 拥有有用的�
 
 ## 参考资料
 
-- [NIST：首批最终确定的后量子加密标准](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
+- [NIST：首批定稿的后量子加密标准](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
 - [NIST 后量子密码学项目](https://csrc.nist.gov/projects/post-quantum-cryptography)
-- [ZIP 2005：Orchard Quantum Recoverability](https://zips.z.cash/zip-2005)
-- [Project Tachyon](https://tachyon.z.cash/)
-- [Zcash 协议规范](https://zips.z.cash/protocol/protocol.pdf)
-- [Halo 2 手册](https://zcash.github.io/halo2/)
+- [ZIP 2005 年：Orchard量子可恢复性](https://zips.z.cash/zip-2005)
+- [项目 Tachyon](https://tachyon.z.cash/)
+- [Bonsai（Zakura提案）](https://bonsai.zakura.com/)
+- [Epoch：面向未来的Zcash密码学（Shielded Labs）](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/)
+- [Zcash协议规范](https://zips.z.cash/protocol/protocol.pdf)
+- [Halo第 2 册](https://zcash.github.io/halo2/)

@@ -14,15 +14,17 @@ Mmemme onyinye ZecHub bụ ụzọ a na-akwụ ụgwọ maka ọrụ a: [ZEC Bou
 
 - [ZecHub Nduzi onye mmepụta](https://zechub.wiki/developers)
 
-- [Zcash Gụọ akwụkwọ](https://zcash.readthedocs.io/en/latest/)
+- [Zcash Readthedocs](https://zcash.readthedocs.io/en/latest/)
 
 - [Akwụkwọ nke Zebra](https://zebra.zfnd.org)
+
+- [Zakura](https://github.com/zakura-core/zakura)
 
 - [Akwụkwọ Akash Network](https://akash.network/docs/)
 
 - [Ịtọlite Zebrad na Akash Network](https://zechub.wiki/guides/akash-network-zebra#content)
 
-- [Zcash A kọwara arịrịọ Kwụọ ụhwọ (vidiyo)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
+- [Zcash Payment A kọwara arịrịọ (vidiyo)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
 
 - [ZIP-321 Nkọwapụta](https://zips.z.cash/zip-0321)
 

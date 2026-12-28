@@ -1,87 +1,132 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Full_Nodes.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Editar página"/>
 </a>
 
-# Nós completos
-
-Um nó completo mantém uma cópia completa da blockchain Zcash e verifica cada novo bloco e transação em relação às regras de consenso. Executar seu próprio nó significa verificar a cadeia por conta própria, em vez de confiar no servidor de outra pessoa.
+# Nós integrais
 
 ## Em resumo
 
-<FaqGlance items='[{"label":"Zebra · Recommended","text":"Zcash Foundation, written in Rust. Independent implementation. Wallet is separate (Zallet).","href":"/zcash-tech/zebra-full-node"},{"label":"Zakura · Alternative","text":"Valar Group with Project Tachyon. Consensus-compatible fork of Zebra, wallet separate.","href":"/zcash-tech/zakura-node"},{"label":"zcashd · Retired","text":"Electric Coin Company. Original implementation with the wallet built in. Halted on 18 July 2026.","href":"/guides/migration-guide-zcashd-to-zebrad-zallet"}]' />
+- Um nó integral mantém uma cópia completa da blockchain do Zcash e verifica cada novo bloco e transação de acordo com as regras de consenso.
+- Zebra (`zebrad`) é o nó para instalar hoje. Zakura é uma segunda implementação, derivada do Zebra.
+- zcashd foi descontinuado. O encerramento automático por fim do suporte ocorreu em 18 jul 2026, na altura de bloco 3417100, e esses nós não iniciam mais.
+- O nó e a carteira agora são programas separados. [Zallet](https://github.com/zcash/zallet) funciona com um nó e mantém as chaves.
+- Ao executar seu próprio nó, você obtém verificação independente e elimina a necessidade de confiar no servidor de outra pessoa.
 
-> **Qual usar:** instale Zebra (`zebrad`) hoje. zcashd foi descontinuado: a parada por fim do suporte ocorreu em 18 de julho de 2026, na altura do bloco 3417100, e esses nós não iniciam mais. O nó e a carteira agora são programas separados, e Zallet se conecta a um nó e armazena as chaves.
 
-## Sincronização e requisitos
+## Versão e atualizações da rede
 
-| | Zebra | Zakura |
-|---|---|---|
-| **Versão mais recente** | 7.0.0 (30 de out. de 2026) | 1.8.3 (5 de nov. de 2026) |
-| **Sincronização inicial** | Desde o bloco gênese, cerca de 20 horas, segundo a comparação do próprio Zakura | Cerca de 5x mais rápido, segundo Zakura |
-| **Início rápido** | Nenhum | Instantâneos da cadeia: arquivo em cerca de 37 minutos, podado em menos de 2 minutos |
-| **Disco (mainnet)** | Cerca de 300 GB e aumentando | Cerca de 11 GB com um instantâneo podado |
-| **Hardware** | Recomendados 4 núcleos e 16 GB de RAM (mínimo de 2 núcleos e 4 GB) | Consulte [guia de download](https://zakura.com/download/) |
-| **Portas** | 8233 para mainnet, 18233 para testnet | Mesmas portas de protocolo |
-| **Mais informações** | [Nó completo Zebra](/zcash-tech/zebra-full-node) | [Nó Zakura](/zcash-tech/zakura-node) |
+Sempre instale a **versão mais recente** na página de versões do projeto GitHub. As versões do Zebra e do Zakura deixam de funcionar na Mainnet ao atingir uma altura de bloco de fim do suporte integrada (muitas vezes apenas algumas semanas após o lançamento), então o número de versão copiado de um guia fica desatualizado.
 
-As velocidades de sincronização e os tempos dos instantâneos para Zakura são dados fornecidos pelo próprio projeto, não resultados de testes independentes.
+- Versões do [Zebra](https://github.com/ZcashFoundation/zebra/releases)
+- Versões do [Zakura](https://github.com/zakura-core/zakura/releases)
 
-> **Atualização NU7:** NU7 foi ativado na mainnet em 6 de novembro de 2026, na altura do bloco 3,543,405, e Zebra 7.0.0 oferece suporte a ele. Os nós da mainnet precisam executar uma versão compatível com NU7 para acompanhar a cadeia de consenso. A versão 7 do Zebra também atualiza o formato do banco de dados de v28 para v29 na primeira inicialização, sem exigir nova sincronização, mas o Zebra 6.x não consegue ler v29, então reverter para uma versão anterior exige uma sincronização completa. Faça backup do diretório `state/v28` antes de atualizar. Consulte [Lançamentos do Zebra](https://github.com/ZcashFoundation/zebra/releases) para ver a versão atual.
+> **Atualização NU8**  
+> NU8 é ativada na Mainnet no bloco **3,685,000** (por volta das 03:22 UTC de 17 dez 2026).  
+> - O Zebra 8.0.0 e versões posteriores oferecem suporte. Os nós da Mainnet precisam executar uma versão compatível com NU8 para seguir a chain de consenso depois dessa altura.  
+> - O Zakura 1.10.0 e versões posteriores oferecem suporte.  
+>  
+> NU8 adiciona transações V7 e pagamentos transparentes pós-quânticos (assinaturas Bonsai). Os fundos que já estão em Sapling ainda podem ser retirados, mas nenhum valor novo pode entrar no pool Sapling.  
+>  
+> **Banco de dados (Zebra):** O Zebra 8.0.0 migra o banco de dados de estado do formato v29 para v30 na primeira inicialização (não é necessário sincronizar novamente). A migração é unidirecional: versões anteriores não conseguem ler a v30. Faça backup de `state/v29` (fora do diretório de cache) antes de atualizar. A atualização direta do Zebra 6.x exige uma sincronização completa.  
+>  
+> Consulte as páginas de versões acima para verificar a versão atual e quaisquer datas posteriores de fim do suporte.
 
-## O que um nó completo faz
+## Explicação principal
 
-Um nó completo executa uma cópia completa de uma blockchain e dá acesso aos recursos do protocolo. Ele mantém um registro completo de cada transação desde o bloco gênese, para que possa verificar a validade de novas transações e blocos à medida que são adicionados.
+Um nó integral é um software que executa uma cópia completa da blockchain de uma criptomoeda, dando acesso aos recursos do protocolo.
 
-## As implementações
+Ele mantém um registro completo de todas as transações ocorridas desde o bloco gênese e, por isso, pode verificar a validade de novas transações e blocos adicionados à blockchain.
+
+## Implementações de nós
 
 ### Zebra
 
-Zebra é um nó completo independente e pronto para produção, criado pela Zcash Foundation e escrito em Rust. Ele valida blocos e transações, participa da rede ponto a ponto e disponibiliza uma interface RPC para aplicativos.
+Zebra é uma implementação independente e pronta para produção de nó integral do protocolo Zcash, criada pela Zcash Foundation e escrita em Rust. Como o zcashd foi descontinuado, Zebra (`zebrad`) é o nó integral recomendado para novas implantações.
 
-A carteira é um componente separado: [Zallet](https://github.com/zcash/zallet) se conecta a um nó Zebra e gerencia chaves e saldos. Isso substitui zcashd, que reunia o nó e a carteira em um único processo.
+Zebra valida blocos e transações, participa da rede peer-to-peer e disponibiliza uma interface RPC para aplicativos. A carteira é um componente separado: [Zallet](https://github.com/zcash/zallet) funciona com um nó Zebra e gerencia chaves e saldos. Isso substitui o zcashd, que reunia o nó e a carteira em um único processo.
 
-Para atender carteiras leves protegidas, o nó é executado junto a um indexador: o já consolidado [lightwalletd](https://github.com/zcash/lightwalletd) ou o mais recente [Zaino](/zcash-tech/zaino).
+Para atender carteiras leves blindadas, o nó funciona junto a um indexador: o já estabelecido [lightwalletd](https://github.com/zcash/lightwalletd) ou o mais recente [Zaino](/zcash-tech/zaino).
 
-- [GitHub](https://github.com/ZcashFoundation/zebra/)
-- [O Livro do Zebra](https://zebra.zfnd.org), para instruções de configuração
-- [Nó completo do Zebra](/zcash-tech/zebra-full-node): etapas de instalação, configuração e requisitos de hardware
+[GitHub](https://github.com/ZcashFoundation/zebra/)  
+[O livro do Zebra](https://zebra.zfnd.org)  
+[Zebra Nó integral](/zcash-tech/zebra-full-node) — etapas de instalação, configuração e requisitos de hardware
 
 ### Zakura
 
-Zakura é um segundo nó completo compatível com o consenso, derivado de Zebra e desenvolvido por Valar Group em conjunto com Project Tachyon. Ele segue as mesmas regras de protocolo e adiciona sincronização mais rápida, poda de blocos e uma camada de compatibilidade RPC do zcashd. Consulte [Nó Zakura](/zcash-tech/zakura-node).
+Zakura é um segundo nó integral compatível com o consenso, derivado do Zebra e desenvolvido por Valar Group junto com o Project Tachyon. Ele segue as mesmas regras do protocolo e adiciona sincronização mais rápida, poda de blocos e uma camada de compatibilidade RPC do zcashd. Consulte [Nó Zakura](/zcash-tech/zakura-node).
 
 ### zcashd (descontinuado)
 
-> **zcashd foi descontinuado.** O [anunciou a descontinuação](https://z.cash/support/zcashd-deprecation/) de Electric Coin Company. A parada automática por fim do suporte ocorreu em 18 de julho de 2026, na altura do bloco 3417100: todos os nós zcashd 6.20.0 sem modificações foram desligados nessa altura e se recusam a reiniciar, e o software não oferece suporte a NU6.3. Use Zebra. Se você tiver um `wallet.dat` de zcashd, siga as instruções em [Guia de migração: zcashd para zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
+> **Nota:** zcashd foi descontinuado. O Electric Coin Company [anunciou a descontinuação](https://z.cash/support/zcashd-deprecation/), e o encerramento automático por fim do suporte ocorreu em 18 jul 2026, na altura de bloco 3417100. Todos os nós zcashd 6.20.0 sem modificações foram desligados nessa altura e se recusam a reiniciar. O software não oferece suporte a NU6.3. Use Zebra. Se você tem uma zcashd `wallet.dat`, siga o [Guia de migração: zcashd para zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
-zcashd era o nó completo original de Zcash, desenvolvido e mantido pela Electric Coin Company, e disponibilizava suas funções para aplicativos por meio de uma interface RPC. [lightwalletd](https://github.com/zcash/lightwalletd) é um exemplo de aplicativo criado com base em um nó completo, para que desenvolvedores possam oferecer carteiras leves protegidas e compatíveis com dispositivos móveis sem se comunicar diretamente com o nó. Referência: [O livro do zcashd](https://zcash.github.io/zcash/).
+zcashd era a implementação original de nó integral do Zcash, desenvolvida e mantida pela Electric Coin Company. Ela não pode mais ser usada na mainnet.
 
-## Por que executar seu próprio nó
+[O livro do zcashd](https://zcash.github.io/zcash/) (histórico)  
+[Documentação RPC](https://zcash.github.io/rpc/) (histórica)
 
-- **Saúde da rede.** Cada nó contribui para a descentralização, ajuda a evitar o controle por agentes mal-intencionados e mantém a rede resiliente a algumas formas de interrupção. Os semeadores DNS disponibilizam uma lista de nós confiáveis para que as transações possam se propagar.
-- **Verificação independente.** Você verifica cada transação e bloco por conta própria, evitando alguns riscos à privacidade de usar um serviço de terceiros para fazer essa verificação por você.
-- **Conexões privadas.** Seu próprio nó pode se conectar à rede por meio do [Tor](https://zcash.github.io/zcash/user/tor.html), e outros usuários podem então acessar seu nó de forma privada pelo endereço .onion dele.
-- **Mineração.** Os mineradores precisam de um nó completo para as chamadas RPC de mineração, como `getblocktemplate` e `getmininginfo`. Consulte [O Guia de Mineração](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) ou a página do Fórum da Comunidade sobre [Mineradores de Zcash](https://forum.zcashcommunity.com/c/mining/13).
-- **Dados da rede.** Exemplos de plataformas: [Explorador de blocos do Zcash](https://mainnet.zcashexplorer.app) e [Coin Metrics](https://docs.coinmetrics.io/info/assets/zec). Você também pode ajudar executando testes, propondo melhorias e fornecendo métricas.
+## Implicações práticas
+
+### A rede
+
+Ao executar um nó integral, você ajuda a fortalecer a rede Zcash, apoiando sua descentralização. Isso ajuda a evitar o controle adversarial e mantém a rede resiliente a algumas formas de interrupção.
+
+Os servidores DNS seed expõem uma lista de outros nós confiáveis. Os servidores seed do Zcash Foundation executam [Zeeder](https://github.com/ZcashFoundation/zeeder), um servidor DNS seed escrito em Rust que substituiu seu servidor dnsseeder baseado em CoreDNS. Suas imagens são publicadas como `zfnd/zeeder`; o nome antigo `zfnd/dnsseeder` está sendo descontinuado.
+
+### Estatísticas da rede
+
+Exemplos de plataformas que dão acesso aos dados da rede Zcash:
+
+- Painel [ZecHub](https://zechub.wiki/dashboard)
+- Estatísticas da chain do [ZecHub](https://zechub.wiki/chain-stats)
+- [ZEC Stats](https://zecstats.com/)
+- Dados da rede [Coin Metrics](https://docs.coinmetrics.io/network-data/network-data-overview)
+
+Você também pode contribuir executando testes, propondo melhorias ou fornecendo métricas.
+
+### Mineração
+
+Os mineradores precisam de um nó integral para acessar RPCs relacionados à mineração, como `getblocktemplate` e `getmininginfo`.
+
+Leia [O guia de mineração](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) ou participe da seção de fórum [Mineração de Zcash](https://forum.zcashcommunity.com/c/mining/13).
+
+### Privacidade
+
+Ao executar um nó integral, você pode verificar de forma independente todas as transações e blocos na rede Zcash e evita alguns riscos à privacidade associados a serviços de terceiros.
+
+Você também pode se conectar à rede por meio de [Tor](https://zcash.github.io/zcash/user/tor.html), permitindo que outros usuários acessem seu nó pelo endereço `.onion`.
 
 ## Erros comuns
 
-- Compilar ou instalar zcashd esperando obter um nó funcional. zcashd parou na altura de descontinuação e não será reiniciado.
-- Executar um nó e presumir que sua carteira móvel agora o utiliza. Uma carteira leve continua se comunicando com o servidor para o qual está configurada até que você a direcione ao seu próprio nó. Consulte [Nós de carteiras leves](/zcash-tech/lightwallet-nodes).
-- Executar apenas `zebrad` e esperar que as carteiras leves se conectem. O nó precisa ter um indexador ao lado, seja lightwalletd ou [Zaino](/zcash-tech/zaino).
-- Procurar RPCs da carteira no nó. As chaves e os saldos passaram para Zallet.
+- Compilar o zcashd seguindo instruções antigas e esperar ter um nó funcional. Esses binários param de funcionar na altura de descontinuação.
+- Executar um nó e presumir que sua carteira para celular agora o utiliza. Uma carteira leve continua se comunicando com o servidor para o qual está configurada até você direcioná-la para o seu próprio servidor. Consulte [Nós de carteira leve](/zcash-tech/lightwallet-nodes).
+- Executar apenas o `zebrad` e esperar que carteiras leves se conectem. O nó precisa de um indexador junto dele: lightwalletd ou [Zaino](/zcash-tech/zaino).
+- Procurar RPCs de carteira no nó. As chaves e os saldos foram transferidos para Zallet.
 
-## Páginas relacionadas
+## Guias relacionados
 
-- [Nó completo Zebra](/zcash-tech/zebra-full-node) - instalar, configurar e executar o nó recomendado
-- [Nó Zakura](/zcash-tech/zakura-node) - a segunda implementação de nó, derivada de Zebra
-- [Nós de carteira leve](/zcash-tech/lightwallet-nodes) - os servidores consultados pelas carteiras leves
-- [Zaino](/zcash-tech/zaino) - o indexador Rust que atende carteiras leves
-- [Zinder](/zcash-tech/zinder) - o indexador alfa de Zcash Foundation para Zebra e Zakura
-- [Executando serviços do Zcash no NixOS](/guides/zcash-nixos) - Zebra, Zakura e os indexadores como serviços NixOS isolados com zcash.nix
-- [Sincronização da carteira Zcash](/zcash-tech/zcash-wallet-syncing) - por que a sincronização funciona da maneira como funciona
+**Configuração e variantes**
+- [Zebra Nó integral](/zcash-tech/zebra-full-node) — instale, configure e execute o nó recomendado
+- [Execute um nó integral em um Raspberry Pi 4 (Zebra + Zallet)](/guides/raspberry-pi-4-full-node)
+- [Nó integral Zebra reforçado](/guides/hardened-zebrad) — isolamento em sandbox com systemd
+- [Stack Z3](/zcash-tech/z3-stack) — Zebra + Zallet empacotados (+ Zaino opcional)
+- [Executando serviços Zcash no NixOS](/guides/zcash-nixos)
+- [Nó Zakura](/zcash-tech/zakura-node)
+
+**Migração e operações**
+- [Guia de migração: zcashd para zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet)
+- [Guia prático: RPC do nó Zcash e indexação da blockchain](/guides/zcash-node-rpc-and-indexing)
+- [Zcash Stack](/guides/zcash-stack) — implantações com Kubernetes / Docker Compose
+
+**Componentes relacionados**
+- [Nós de carteira leve](/zcash-tech/lightwallet-nodes)
+- [Zaino](/zcash-tech/zaino)
+- [Zinder](/zcash-tech/zinder)
+- [Zallet](/zcash-tech/zallet)
+- [Zcash Sincronização da carteira](/zcash-tech/zcash-wallet-syncing)
+- [Zcash Guia de mineração](/using-zcash/zcash-mining-guide)
 
 ## Para saber mais
 
 - [Documentação de suporte](https://zcash.readthedocs.io/en/latest/)
-- [Servidor do Discord](https://discord.gg/zcash) ou entre em contato pelo [X](https://X.com/ZecHub)
+- [Servidor Discord](https://discord.gg/zcash)
+- [X](https://x.com/ZecHub)
