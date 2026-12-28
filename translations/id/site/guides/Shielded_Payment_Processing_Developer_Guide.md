@@ -246,7 +246,7 @@ Tidak ada jumlah konfirmasi resmi bagi pedagang. Panduan yang paling mendekati:
 | 30 | 12,5 menit | Pesanan biasa: waktu tunggu yang sama dengan 10 blok sebelum NU7 |
 | 60 atau lebih | 25 menit atau lebih | Pengiriman barang bernilai tinggi atau yang tidak dapat dibatalkan |
 
-[NU7halaman](/zcash-tech/nu7) menekankan hal yang sama: pilih jumlah konfirmasi berdasarkan waktu dan keamanan yang kamu butuhkan, bukan karena kebiasaan. Apa pun pilihanmu, hitung konfirmasi hingga `fully_synced_height`, bukan hingga blok terbaru node-mu, agar kamu tidak pernah mengkreditkan blok yang belum dipindai dompet.
+[halaman NU7](/zcash-tech/nu7) menekankan hal yang sama: pilih jumlah konfirmasi berdasarkan waktu dan keamanan yang kamu butuhkan, bukan karena kebiasaan. Apa pun pilihanmu, hitung konfirmasi hingga `fully_synced_height`, bukan hingga blok terbaru node-mu, agar kamu tidak pernah mengkreditkan blok yang belum dipindai dompet.
 
 ## Tangani reorg
 

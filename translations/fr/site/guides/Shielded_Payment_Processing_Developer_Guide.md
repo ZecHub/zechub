@@ -246,7 +246,7 @@ Il n’existe pas de nombre officiel de confirmations pour les commerçants. Voi
 | 30 | 12,5 minutes | Commandes ordinaires : la même attente que pour 10 blocs avant NU7 |
 | 60 ou plus | 25 minutes ou plus | Livraisons de grande valeur ou irréversibles |
 
-La [NU7page](/zcash-tech/nu7) souligne le même principe : choisissez ce nombre en fonction du délai et du niveau de sécurité dont vous avez besoin, et non par habitude. Quel que soit votre choix, comptez les confirmations jusqu’à `fully_synced_height`, et non jusqu’au sommet de la chaîne de votre nœud, afin de ne jamais créditer des blocs que le portefeuille n’a pas encore analysés.
+La [page NU7](/zcash-tech/nu7) souligne le même principe : choisissez ce nombre en fonction du délai et du niveau de sécurité dont vous avez besoin, et non par habitude. Quel que soit votre choix, comptez les confirmations jusqu’à `fully_synced_height`, et non jusqu’au sommet de la chaîne de votre nœud, afin de ne jamais créditer des blocs que le portefeuille n’a pas encore analysés.
 
 ## Gérer les réorganisations
 

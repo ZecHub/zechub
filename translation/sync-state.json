@@ -17932,7 +17932,7 @@
       "src_commit": "d7dd5bc1e156b189df8ed8d3c8791a9b6359331d",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+handfix",
       "edited": false
     }
   },
@@ -24768,7 +24768,7 @@
       "src_commit": "d7dd5bc1e156b189df8ed8d3c8791a9b6359331d",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+handfix",
       "edited": false
     }
   },
