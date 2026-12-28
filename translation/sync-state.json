@@ -14804,9 +14804,7 @@
       "engine": "llm",
       "mode": "full",
       "tool": "claude-opus-5-5+srvbase+glossary-stage2",
-      "edited": false,
-      "served_hash": "sha256:9d483dbe1d1380b3387dd005828bbb8e45bca78ac3e3301b1e050820af4872ac",
-      "served_slug": "zcash-tech/unified-addresses"
+      "edited": false
     },
     "Zcash_Tech/Viewing_Keys.md": {
       "src": "sha256:4639f21a38fb92dd2b922a3ab4dc9f99f8b5c23dcb0f21acbba9d90308328c03",
