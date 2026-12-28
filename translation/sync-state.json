@@ -7983,11 +7983,11 @@
       "served_slug": "zcash-tech/shielded-coinholder-voting"
     },
     "Zcash_Tech/Shielded_Cold_Signing.md": {
-      "src": "sha256:a0ba6e5a699218d5226a94c2577c74fb0ce5aa77b19233729e0bd4e818b35d60",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:04491628378baa5c7556f63f30be81e079e2a6a55e49b28499d45a0c8cdc11e7",
+      "src_commit": "c417041af344129f4be6c881d2d680c99a782468",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna+srvbase+handfix",
+      "tool": "codex/gpt-6-luna+srvbase+handfix+stampfix+ee-regen",
       "edited": false,
       "served_hash": "sha256:5d3325f7e51d59f2b01e038fd80489ae605ecc586564c9ef98a891268f51bbc2",
       "served_slug": "zcash-tech/shielded-cold-signing"
