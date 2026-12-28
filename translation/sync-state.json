@@ -13904,7 +13904,7 @@
       "src_commit": "dac28ed9af9c88bd1e1c0299e66eedd9aa2465ff",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+glossary-stage2+linkrepair+handfix+fa-stage2fix",
+      "tool": "claude-opus-5-5+glossary-stage2+linkrepair+handfix+fa-stage2fix+fa-inherit",
       "edited": false
     },
     "Using_Zcash/Payment_Processors.md": {
