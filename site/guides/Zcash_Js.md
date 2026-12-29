@@ -20,10 +20,10 @@ Use **Node.js 22.23.4+, 24.22.1+ or 26.12.1+**, the first versions on each line 
 npm install @zcashlabs/zcash.js
 ```
 
-**Mainnet wallets need 2.0.1 or newer.** NU8 activated at block 3,685,000 on 17 December 2026. Older versions don't know this on Mainnet: they fail to connect to current servers, and nodes refuse the transactions they build. A wallet created with 0.1.3 or older does not open in 2.0.1 (`NETWORK_MISMATCH`); restore it from its mnemonic. Later wallets are updated on first open and older versions can't read them afterwards, so back up the wallet directory first. See the [changelog](https://github.com/zcashlabs/zcashjs/blob/main/CHANGELOG.md).
+**Mainnet wallets need 2.0.1 or newer.** NU8 activated at block 3,685,000 on 17 December 2026. Older versions don't know this on Mainnet: they fail to connect to current servers, and nodes refuse the transactions they build. A wallet created with 0.1.3 or older does not open in 2.0.1 (`NETWORK_MISMATCH`); restore it from its mnemonic into a new storage path. Later wallets are updated on first open and older versions can't read them afterwards, so back up the wallet directory first. See the [changelog](https://github.com/zcashlabs/zcashjs/blob/main/CHANGELOG.md).
 
 - Prefer TypeScript with ESM (`"type": "module"` in `package.json`).
-- Browser applications work through a modern ESM bundler. The bundler will emit lazy WASM and worker files — these must be deployed with your application. With Vite 8, set `build.assetsInlineLimit` to `0` and test the built app: with the default setting, and on Vite's dev server, opening a wallet fails with `RUNTIME_UNAVAILABLE`.
+- Browser applications work through a modern ESM bundler. The bundler will emit lazy WASM and worker files — these must be deployed with your application. With Vite 8, set `build.assetsInlineLimit` to `0` and test the built app: with the default setting, and on Vite's dev server, opening a wallet fails with `RUNTIME_UNAVAILABLE`. With webpack 5, exclude the package's `.mjs` files from minification or turn minimization off. esbuild does not emit the WASM and worker files, so copy `node_modules/@zcashlabs/zcash.js/dist/src/runtime/assets/wallet` to `assets/wallet` next to the bundle. Otherwise opening a wallet fails with the same error.
 
 ## First Chain Query (No Wallet)
 
