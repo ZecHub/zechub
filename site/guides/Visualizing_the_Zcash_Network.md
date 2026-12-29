@@ -24,13 +24,13 @@ The linked video below follows the same process.
 
 Rust -> [https://rustup.rs/](https://rustup.rs/)
 
-## Optional:
 jq -> [https://jqlang.github.io/jq/download/](https://jqlang.github.io/jq/download/)
 (for displaying json information in the terminal)
 
 curl -> [https://everything.curl.dev/install/linux.html](https://everything.curl.dev/install/linux.html)
 (for querying the crawler RPC)
 
+## Optional:
 npm (with nvm) -> [https://medium.com/@iam_vinojan/how-to-install-node-js-and-npm-using-node-version-manager-nvm-143165b16ce1](https://medium.com/@iam_vinojan/how-to-install-node-js-and-npm-using-node-version-manager-nvm-143165b16ce1)
 (for displaying P2P-Viz in the browser)
 
@@ -56,6 +56,11 @@ sudo apt update
 sudo apt upgrade
 ```
 
+>  Install what the tools need to build and run (a C compiler, the OpenSSL headers, git, curl and jq). Do this before installing Rust, because the Rust installer needs curl:
+```bash
+sudo apt install build-essential pkg-config libssl-dev git curl jq
+```
+
 ----------------
 
 ## Zcash Network Crawler
@@ -63,7 +68,7 @@ sudo apt upgrade
 The Zcash Crawler lives inside of a folder named 'zcash' so it may be advisable to create a new directory before cloning the crawler. The Ziggurat repositories moved from `runziggurat` to the `equilibriumco` GitHub account; the commands below use the new addresses and keep the folder name `zcash`.
 
 
->  From the /Home directory, Run the following commands:
+>  From your home directory, run the following commands:
 ```bash
 mkdir runziggurat
 cd runziggurat
@@ -75,7 +80,7 @@ Navigate in browser to
 [https://github.com/equilibriumco/ziggurat-zcash/blob/main/src/tools/crawler/README.md](https://github.com/equilibriumco/ziggurat-zcash/blob/main/src/tools/crawler/README.md)
 
 Or open the readme at 
-'/runziggurat/zcash/src/tools/crawler/README.md'
+'~/runziggurat/zcash/src/tools/crawler/README.md'
 
 This page contains information about specific usage. 
 
@@ -129,7 +134,7 @@ This will compile the program and ensure everything is working properly.
 
 To run the Crawler, it is required to add a '--seed-addrs' flag to the start command, containing at least one reachable Zcash node or DNS seeder. Use the Mainnet DNS seeders `mainnet.seeder.zfnd.org` and `seeder.zec.rocks`: they return a fresh list of live nodes every time, while a fixed node IP address stops working once that node goes offline. The crawler should be allowed to run for a reasonable amount of time to get an accurate result.
 
-To get information from the Crawler while its running, it is required to add the '--rpc-addr' flag to the start command. This isn't required to only run the crawler itself but will otherwise require stopping the crawler (ctrl+c or SIGKILL) to display any information at all.
+To get information from the Crawler while its running, it is required to add the '--rpc-addr' flag to the start command. This isn't required to only run the crawler itself but will otherwise require stopping the crawler (ctrl+c) to display any information at all.
 
 
 >  Run the command
@@ -141,7 +146,7 @@ The crawler will begin communicating with the network (default every 20 secs) an
 Information from the Crawler can be displayed by using curl to query the node (this requires jq for displaying that info). 
 The Crawler RPC address in this example is set to '127.0.0.1:54321'
 
-If the log shows `no connections after seed dial` and `num_known_nodes` stays at 0, none of the seeds answered. If instead every node shows `Connection reset by peer`, try again without a VPN: in testing, every seed node reset connections that came from a VPN exit address.
+If the log shows `no connections after seed dial` and `num_known_nodes` stays at 0, none of the seeds answered. Many `Connection reset by peer` lines are normal: in testing, more than half of the seed nodes reset the connection, with and without a VPN. Let the crawler keep running. If it finds few nodes, try again without a VPN: in testing, crawls without one found more nodes.
 
 
 >  In another Terminal, Run the command
@@ -149,7 +154,7 @@ If the log shows `no connections after seed dial` and `num_known_nodes` stays at
 curl --data-binary '{"jsonrpc": "2.0", "id":0, "method": "getmetrics", "params": [] }' -H 'content-type: application/json' http://127.0.0.1:54321/ | jq .result.protocol_versions
 ```
 
-This will display the current collected '.protocol_version' data contained within the '.result' field. The '.result' field is very large so it is useful to call specific portions of it instead. Other useful data types are '.num_known_nodes', '.num_good_nodes', '.user_agents' etc. See the metrics section [Here](https://github.com/equilibriumco/ziggurat-zcash/tree/main/src/tools/crawler#metrics)
+This will display the current collected '.protocol_versions' data contained within the '.result' field. The '.result' field is very large so it is useful to call specific portions of it instead. Other useful data types are '.num_known_nodes', '.num_good_nodes', '.user_agents' etc. See the metrics section [Here](https://github.com/equilibriumco/ziggurat-zcash/tree/main/src/tools/crawler#metrics)
 
 ----------------
 
@@ -175,7 +180,7 @@ At this point, the Crawler may be stopped with 'ctrl+c' if no more data is requi
 Crunchy is required to aggregate the output json file for use with P2P-Viz.
 
 
-To build Crunchy, navigate to your '/runziggurat' folder 
+To build Crunchy, navigate to your '~/runziggurat' folder 
 
 >  To  clone into the Crunchy repo, Run the following commands
 ```bash
@@ -193,7 +198,9 @@ Copy and paste the 'latest.json' file into the 'crunchy/testdata/' folder.
 cargo run --release -- -i testdata/latest.json -o testdata/state.json -g testdata/geoip-cache.json -f Zcash
 ```
 
-This will create a Zcash node filtered 'state.json' file in the 'crunchy/testdata/' folder to be used with P2P-Viz.
+If Crunchy stops with `There are more than one massive island in the network`, it writes no 'state.json': too few of the nodes found so far are connected to each other. Let the crawler run longer, save 'latest.json' again and repeat the command. In testing, one crawl failed this way for its first 6 minutes and worked after 7.
+
+When it succeeds, this will create a Zcash node filtered 'state.json' file in the 'crunchy/testdata/' folder to be used with P2P-Viz.
 
 ----------------
 
@@ -204,7 +211,7 @@ To build P2P-Viz, it is required to have npm. The P2P-Viz repository has been ar
 
 >  To install npm with nvm, run the following commands:
 ```bash
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.42.0/install.sh | bash
 ```
 
 Close and restart the terminal.
@@ -215,7 +222,7 @@ Close and restart the terminal.
 nvm install --lts
 ```
 
-navigate to your '/runziggurat' folder
+navigate to your '~/runziggurat' folder
 
 
 >  To clone into the P2P-Viz repo and start, Run the following commands
@@ -249,10 +256,12 @@ The following command will start and also automatically stop the crawler after 5
 timeout --signal=2 50m cargo run --release --features crawler --bin crawler -- --seed-addrs mainnet.seeder.zfnd.org seeder.zec.rocks --rpc-addr 127.0.0.1:54321
 ```
 
+The RPC stops together with the crawler, so save 'latest.json' from another terminal before the time runs out. After the crawl, only two short text files remain, 'crawler-log.txt' and 'crawler-targets.txt'; Crunchy cannot use them.
+
 ----------------
 TIPS! 
 
-The 'latest.json' can be called and written into the '/testdata' so you don't have to manually copy and paste it.
+The 'latest.json' can be called and written into 'crunchy/testdata/' so you don't have to manually copy and paste it.
 
 ----------------
 TIPS! 
