@@ -56,7 +56,7 @@ Le NU8 megbe la, nu yeye aɖeke mate ŋu age ɖe Sapling ƒe gaƒuƒoƒo me azɔ
 
 Eƒe nu vovo nye be ne quantum ƒe aʋawɔ bla ɣaɣla la, womate ŋu axɔ Sapling ƒe didienuwo atrɔ o. Mɔ nu tuwɔ la tsi tsitre be gaƒuƒoƒo la megagã azɔ o, eye wòna mɔ̃ ƒe ɖoɖoŋlɔlawo te ŋu tsɔa yewoƒe susu ɖo Ironwood dzi. Zcash Wɔ esia xoxo. Wotu mɔ na ga yeye le Sprout me le Canopy, eye wotu mɔ le Orchard me hã le NU6.3.
 
-Wò Sapling ƒe gawo mele aɖabu me o.
+Wò Sapling ƒe gawo mele aɖabu me o, NU8 mewɔe o. Mɔɖeɖe bubu aɖe ana be Sapling ƒe gaɖoɖowo katã natsi fifi tso January 12, 2027. Woɖo taɖodzinu aɖeke o haɖe. Kpɔ [Moving ZEC Out of Sapling](/using-zcash/moving-out-of-sapling) be nànya nu si nàwɔ hafi ɣemaɣi.
 
 ### Gaɖoɖo ƒe nɔnɔme yeye, v7
 
@@ -86,7 +86,7 @@ Fifia la, nu aɖeke o. Ne wò gakotoku ƒe dɔwɔlawo ɖe eƒe trɔtrɔ yeye si 
 2. Ɖe ga siwo nye nuwo ƒe ʋuʋuɖi la ɖo ɖe wò post-quantum ƒe gaɖoƒe ƒe dzesi yeye la dzi.
 3. Tsɔ nuɖoɖo trɔtrɔ ƒe dɔwɔnu (tool) si wò gakotoku naa wò la de Sapling ƒe ga ɖo ɖe Ironwood me.
 
-Àte ŋu azã ga xoxowo, eya ta mele vevie be nàdzɔ o.
+Gaɖoɖe ƒe nuwo ƒe ʋuʋuɖi siwo xoxo la ate ŋu azã, eya ta mele vevie be nàdzɔ be nàwɔ nu siawo o. Sapling le vovototo: ɖoɖo le asiwɔm be nàwɔ pause le January 12, 2027, eya ta [move Sapling gaɖoɖewo](/using-zcash/moving-out-of-sapling) hafi ŋkeke ma va.
 
 ### Ne èwɔa gakotoku
 
@@ -118,7 +118,7 @@ Susu bibiabia la menye se si wowui be woazui o. ZODL Ɖo dɔwɔwɔ etɔ̃awo kat
 
 - **"NU8 Wɔna be quantum mate ŋu abla Zcash katã o."** Ekpɔa nuwo ƒe ʋuʋuɖi ƒe akpa dzi, eye wòdzea Sapling tutu gɔme. Gaƒuƒoƒo ɣaɣla si akpɔ quantum ƒe aʋawɔ ŋu bliboe la nye afɔɖeɖe si ava emegbe.
 - **"Nye t-address xoxo la nɔa dedie eɖokui tɔ."** Ga siwo wode ɖo ɖe post-quantum ƒe gaɖoƒe ƒe dzesi yeye dzi koe xɔa dedienu la.
-- **"Woɖo nye Sapling ƒe ga aɖabu me."** Ga la zãzã kple eɖoɖo ɖe teƒe bubu gali wɔa dɔ le NU8 megbe.
+- **"NU8 ɖe nye Sapling ƒe ga ɖi."** Ga la zãzã kple eɖoɖo ɖe teƒe bubu gali wɔa dɔ le NU8 megbe. Woɖo gbe be woatɔ asiwa le 2027 ƒe Dzome 12, gake woɖo gbe ɖe eŋu haɖe o, eye menye ɖeɖe si woɖo ta o.
 - **"Susu bibiabia lae ɖo NU8 ta."** Susu bibiabia la menye se si wowui be woazui o. ZIPwo kple mɔ̃ ƒe ɖoɖoŋlɔlawo ɖoa mɔ̃ ƒe sewo trɔtrɔ la ɖo teƒe.
 - **"Bonsai Nye ZIP 248."** Bonsai Nye ZIP 274. ZIP 248 Nye gaɖoɖo ƒe nɔnɔme la.
 - **"Gaɖoɖowo ƒuƒoƒewo gagbɔna kaba wu azɔ."** Gaɖoɖowo ƒuƒoƒewo dzi 25 seconds.
