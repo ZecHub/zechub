@@ -58,7 +58,7 @@ On x86_64 or aarch64 Linux with glibc 2.34 or newer (Ubuntu 22.04+, Debian 12+, 
 cargo binstall zebrad
 ```
 
-Since Zebra 7.2.0, `cargo binstall zebrad` no longer falls back to third-party QuickInstall builds when a release has no archive for your platform. It builds from source instead, which needs the build dependencies above. On older platforms, use the Docker image or build from source.
+Since Zebra 7.2.0, `cargo binstall zebrad` no longer falls back to third-party `cargo-quickinstall` builds when a release has no archive for your platform. It builds from source instead, which needs the build dependencies above. On older platforms, use the Docker image or build from source.
 
 To build from source, get the code and build the release binary:
 
