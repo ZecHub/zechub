@@ -56,7 +56,7 @@ NU8 sonrasında Sapling havuzuna yeni hiçbir şey giremeyecek ([ZIP 219](https:
 
 Bunun nedeni, kuantum kırılması sonrasında Sapling note'larının kurtarılamayacak olmasıdır. Girişi kapatmak, havuzun büyümesini durdurur ve geliştiricilerin Ironwood'e odaklanmasını sağlar. Zcash bunu daha önce yaptı. Sprout, Canopy'te yeni coinlere kapatıldı; Orchard ise NU6'te kapatıldı.3.
 
-Sapling coinleriniz dondurulmuyor.
+Sapling coinleriniz NU8 tarafından dondurulmuyor. Ayrı bir öneri, 12 Ocak 2027'den itibaren tüm Sapling harcamalarını duraklatacak. Henüz karar verilmedi. O zamana kadar ne yapmanız gerektiğini öğrenmek için [ZEC'ı Sapling](/using-zcash/moving-out-of-sapling)'dan Çıkarma konusuna bakın.
 
 ### Yeni işlem biçimi: v7
 
@@ -86,7 +86,7 @@ Sapling coinleriniz dondurulmuyor.
 2. Şeffaf coinlerinizi yeni kuantum sonrası adresinize taşıyın.
 3. Sapling coinlerinizi, cüzdanınızın sunduğu taşıma aracıyla Ironwood'a taşıyın.
 
-Eski coinler harcanabilir kalıyor; bu yüzden acele etmeniz gerekmiyor.
+Eski şeffaf coinler harcanabilir kalıyor; bu yüzden onlar için acele etmeniz gerekmiyor. Sapling farklı: 12 Ocak 2027 için bir duraklama öneriliyor, bu yüzden o tarihten önce [coinleriSapling taşıyın](/using-zcash/moving-out-of-sapling).
 
 ### Cüzdan geliştiriyorsanız
 
@@ -118,7 +118,7 @@ Anket bağlayıcı değildir. ZODL, üç önlemin de amaçlarını destekledi an
 
 - **“NU8, Zcash'ın tamamını kuantuma dayanıklı hâle getiriyor.”** Şeffaf tarafı kapsıyor ve Sapling'ı kapatmaya başlıyor. Tamamen kuantum sonrası korumalı bir havuz daha sonraki bir adım.
 - **“Eski t-adresim kendiliğinden güvenli hâle geliyor.”** Korumayı yalnızca yeni bir kuantum sonrası adrese taşınan coinler alıyor.
-- **“Sapling coinlerim dondurulacak.”** NU8 sonrasında da harcama ve taşıma işlemleri devam ediyor.
+- **“NU8, Sapling coinlerimi dondurdu.”** NU8 sonrasında da harcama ve taşıma işlemleri devam ediyor. 12 Ocak 2027'de başlayacak bir duraklama ayrıca öneriliyor ve henüz karara bağlanmadı.
 - **“Anket NU8'i karara bağladı.”** Anket bağlayıcı değildi. Yükseltmeyi ZIP'ler ve geliştiriciler belirliyor.
 - **“Bonsai, ZIP 248'dir.”** Bonsai, ZIP 274'tür. ZIP 248 işlem biçimidir.
 - **“Bloklar yeniden hızlanıyor.”** Bloklar 25 saniyede kalıyor.

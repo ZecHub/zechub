@@ -56,7 +56,7 @@ NU8之后，将无法再向Sapling pool（[ZIP 219](https://zips.z.cash/zip-0219
 
 原因是量子攻击成功后，Sapling note 将无法找回。关闭入口可以阻止 pool 继续扩大，让开发者专注于Ironwood。Zcash以前也采取过这种做法。Sprout已于Canopy停止接收新币，Orchard则于NU6停止接收。3。
 
-你的Sapling币并未被冻结。
+你的Sapling币并未被NU8冻结。另有一项提案，将从 2027 年 1 月 12 日起暂停所有Sapling支出。目前尚未作出决定。届时之前该怎么做，请参阅[将ZEC移出Sapling](/using-zcash/moving-out-of-sapling)。
 
 ### 新的交易格式 v7
 
@@ -86,7 +86,7 @@ NU8之后，将无法再向Sapling pool（[ZIP 219](https://zips.z.cash/zip-0219
 2. 将透明币转到新的后量子地址。
 3. 使用钱包提供的迁移工具，将Sapling币转到Ironwood。
 
-旧币仍可消费，因此无需着急。
+旧的透明币仍可消费，因此无需急着处理这些币。Sapling则有所不同：[提议于 2027 年 1 月 12 日暂停，因此请在此之前Sapling移动](/using-zcash/moving-out-of-sapling)币。
 
 ### 如果你在开发钱包
 
@@ -118,7 +118,7 @@ NU8 自区块 3,685,000 起已激活。不支持 NU8 主网的节点版本已在
 
 - **"NU8能让Zcash全部具备抗量子能力。"**它涵盖透明一侧，并开始关闭Sapling。完全后量子安全的屏蔽 pool 将在后续步骤推出。
 - **"我的旧 t 地址会自动变安全。"**只有转到新的后量子地址的币才能获得保护。
-- **"我的Sapling币会被冻结。"**NU8之后仍可消费和迁移。
+- **"NU8冻结了我的Sapling币。"**NU8之后仍可消费和迁移。2027年1月12日起暂停交易的提议另行提出，目前尚未决定。
 - **"投票决定了NU8。"**投票不具约束力。升级由 ZIP 和开发者决定。
 - **"Bonsai就是ZIP 248。"**Bonsai是ZIP 274。ZIP 248 是交易格式。
 - **"区块会再次加快。"**区块仍为 25 秒。

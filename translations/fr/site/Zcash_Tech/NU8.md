@@ -56,7 +56,7 @@ Après NU8, aucune nouvelle valeur ne peut entrer dans le pool Sapling ([ZIP 219
 
 La raison est que les notes Sapling ne peuvent pas être récupérées après une rupture quantique. Fermer l’entrée empêche le pool de croître et permet aux développeurs de se concentrer sur Ironwood. Zcash l’a déjà fait. Sprout a cessé d’accepter de nouvelles pièces à Canopy, et Orchard à NU6.3.
 
-Vos pièces Sapling ne sont pas gelées.
+Vos pièces Sapling ne sont pas gelées par NU8. Une proposition distincte suspendrait toutes les dépenses Sapling à partir du 12 janvier 2027. La décision n’a pas encore été prise. Consultez [Déplacer ZEC hors de Sapling](/using-zcash/moving-out-of-sapling) pour savoir quoi faire d’ici là.
 
 ### Un nouveau format de transaction, v7
 
@@ -86,7 +86,7 @@ Pour le moment, rien. Lorsque votre portefeuille proposera une mise à jour pren
 2. Transférez vos pièces transparentes vers votre nouvelle adresse post-quantique.
 3. Transférez vos pièces Sapling vers Ironwood à l’aide de l’outil de migration proposé par votre portefeuille.
 
-Vos anciennes pièces restent dépensables, vous n’avez donc pas besoin de vous précipiter.
+Les anciennes pièces transparentes restent dépensables, vous n’avez donc pas besoin de vous précipiter pour celles-ci. Sapling est différent : une pause est proposée pour le 12 janvier 2027, alors [déplacez Sapling pièces](/using-zcash/moving-out-of-sapling) avant cette date.
 
 ### Si vous développez un portefeuille
 
@@ -118,7 +118,7 @@ Le sondage n’est pas contraignant. ZODL a soutenu les objectifs des trois mesu
 
 - **« NU8 rend tout Zcash à l’épreuve du quantique. »** Elle concerne le côté transparent et amorce la fermeture de Sapling. Un pool protégé entièrement post-quantique sera introduit lors d’une étape ultérieure.
 - **« Mon ancienne adresse t devient sûre automatiquement. »** Seules les pièces transférées vers une nouvelle adresse post-quantique bénéficient de la protection.
-- **« Mes pièces Sapling seront gelées. »** Vous pourrez toujours les dépenser et les migrer après NU8.
+- **« NU8 a gelé mes pièces Sapling. »** Vous pourrez toujours les dépenser et les migrer après NU8. Une pause à partir du 12 janvier 2027 est proposée séparément et n’a pas encore été décidée.
 - **« Le sondage a décidé NU8. »** Le sondage n’était pas contraignant. Les ZIP et les développeurs définissent la mise à niveau.
 - **« Bonsai correspond à ZIP 248. »** Bonsai correspond à ZIP 274. ZIP 248 désigne le format de transaction.
 - **« Les blocs vont de nouveau accélérer. »** Les blocs restent à 25 secondes.
