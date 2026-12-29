@@ -80,11 +80,11 @@ Zodl app setup on your mobile device.
     - Insert the SD card into your computer and format it as FAT32.
     - Download the latest Cypherpunk firmware version from the [Keystone Firmware Update page](https://keyst.one/firmware) and save the keystone3.bin file to the root of your MicroSD card.
     - Place the SD card with the firmware into your Keystone wallet.
-    - Access the "Upgrade" option on your Keystone wallet, then follow the on-screen instructions to initiate the update process.
+    - On a new Keystone, the update screen opens after Device Verification (tap **Update Firmware** if it asks). If your wallet is already set up, tap **···** > **Device Settings** > **About**, then the row with your firmware version. Tap **Via MicroSD Card** and follow the on-screen instructions.
   - **Update via USB Cable**
     - If your firmware version is below 1.0.4, you will need to perform the initial update using a MicroSD card before you can proceed with USB updates.
     - Ensure your Keystone wallet has at least 40% battery charge.
-    - Tap on via USB and use the USB cable to connect your Keystone wallet to your computer. Tap [Approve] to grant your Keystone wallet USB access, as it might otherwise only allow charging.
+    - Open the same update screen: after Device Verification on a new Keystone, or **···** > **Device Settings** > **About** > the row with your firmware version. Tap **Via USB**, then connect the Keystone to your computer with the USB cable. Tap [Approve] to grant your Keystone wallet USB access, as it might otherwise only allow charging.
     - Open your computers web browser and go to the [Keystone Firmware Update page](https://keyst.one/firmware)
     - On the update page, click the Install Update button and follow the provided instructions to install the latest firmware.
 - **Create Wallet:**
