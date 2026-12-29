@@ -32,7 +32,7 @@ Zebra's and Zallet's pre-built binaries and Docker images require **glibc 2.34+*
 ## Step 2: Attach and mount external storage
 1. Connect your external SSD/HDD via USB 3.0.
 2. Identify the device: `lsblk`
-3. Format (if new) and mount it, e.g. to `/mnt/zcash-data`, with a standard `mkfs`/`fstab` setup so it auto-mounts on reboot.
+3. Format (if new) and mount it, e.g. to `/mnt/zcash-data`, with a standard `mkfs`/`fstab` setup so it auto-mounts on reboot. Then make it yours: `sudo chown $USER: /mnt/zcash-data`.
 
 ## Step 3: Update the system
 ```bash
@@ -41,7 +41,7 @@ sudo reboot
 ```
 
 ## Step 4: Install and run Zebra
-If you plan to run Zallet (Step 5 onward), use **Option C**. Zallet reads chain data straight from Zebra's state database, and the [Zallet Book](https://zcash.github.io/zallet/guide/setup.html#reading-chain-state-from-a-local-zebrad) asks for a `zebrad` built with the `indexer` feature. The Docker image and the pre-built binaries leave that feature out. Zallet still starts with Options A and B and shows no error, but it can't look up which transaction spent a transparent output, so your transparent balance or history may be wrong ([Zebra Book: known issues](https://zebra.zfnd.org/user/zallet.html#known-issues)).
+If you plan to run Zallet (Step 5 onward), use **Option C**. Zallet reads chain data straight from Zebra's state database, and the [Zallet Book](https://zcash.github.io/zallet/guide/setup.html#reading-chain-state-from-a-local-zebrad) asks for a `zebrad` built with the `indexer` feature. The Docker image and the pre-built binaries leave that feature out. Options A and B as shown here also leave Zebra's RPC and indexer ports off, so `zallet start` stops with an error such as "transport error". If you turn those ports on and `zebra_state_path` (Step 6) points at Zebra's data, Zallet starts and shows no error, but without the feature it can't look up which transaction spent a transparent output, so your transparent balance or history may be wrong ([Zebra Book: known issues](https://zebra.zfnd.org/user/zallet.html#known-issues)).
 
 Whichever option you pick, use Zebra 8.0.1 or newer. [NU8](/zcash-tech/nu8) activated on Mainnet at block 3,685,000 (17 December 2026), and Zebra 7 and older can't follow the chain past that height ([release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1)). Zebra 8.0.1 stops itself after block 3,777,123 (about 12 January 2027), so install a newer one before then. If you already run Zebra 7, back up `state/v29` first: Zebra 8 converts the database one way ([upgrade steps](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0)). Zallet 0.1.0-beta.5 can only read the new database format (v30).
 
@@ -109,7 +109,11 @@ cargo install --locked --git https://github.com/zcash/zallet.git zallet
 Zallet is two binaries: `zallet`, a launcher, and `zallet-zebra`, the backend it runs. Install both; the launcher alone stops with "failed to run the backend binary `zallet-zebra`". The `zcashd-import` feature provides the migration commands in Steps 6 and 9 and is off by default in a source build. `CARGO_TARGET_DIR` keeps the build directory, which holds the `db_dump` tool that Step 9 needs; without it, Cargo deletes that directory after installing. If you import a zcashd wallet, keep `~/zallet-build` until the import is done. Zallet's crates aren't yet published to crates.io during the beta, so installing from the git repo is the supported source method. The [release page](https://github.com/zcash/zallet/releases) also has a pre-built `linux-arm64` archive with both binaries, but without `db_dump`.
 
 ## Step 6: Configure Zallet
-Create `zallet.toml` in your chosen datadir (e.g. `/mnt/zcash-data/zallet`):
+Create the data directory:
+```bash
+mkdir -p /mnt/zcash-data/zallet
+```
+Then create `zallet.toml` in it:
 ```toml
 [builder.limits]
 [consensus]
@@ -129,27 +133,27 @@ zebra_state_path = "/mnt/zcash-data/zebra"   # Zebra's [state] cache_dir
 [keystore]
 [note_management]
 [rpc]
-bind = ["127.0.0.1:SOMEPORT"]
+bind = ["127.0.0.1:28232"]
 ```
 Zallet must run on the same machine as Zebra, because it opens Zebra's state directory (read-only). Without the `[indexer.read_state_service]` section, `zallet start` fails with "the zebra-state backend requires an [indexer.read_state_service] config section". Zebra protects its RPC port with a cookie by default; `validator_cookie_path` points at that file. If you set `rpc_user`/`rpc_password` in Zebra instead, use `validator_user` and `validator_password`. There is no `validator_cookie_auth` option, and Zallet refuses to load a config with an unknown key.
 
-**Migrating from zcashd?** If you still have an old `zcash.conf`:
+**Migrating from zcashd?** If you still have an old `zcash.conf`, let Zallet write the file instead of creating it by hand (it doesn't overwrite an existing `zallet.toml` unless you add `--force`):
 ```bash
 zallet migrate-zcash-conf --zcashd-datadir /path/to/old/zcashd/datadir -o /mnt/zcash-data/zallet/zallet.toml \
   --this-is-beta-code-and-you-will-need-to-redo-the-migration-later
 ```
-The flag is `--zcashd-datadir`; `--datadir` is rejected here. During the beta, both migration commands refuse to run without the `--this-is-beta-code-...` flag. The generated file leaves the `[indexer]` section empty, so fill it in and add `[indexer.read_state_service]` as shown above.
+The flag is `--zcashd-datadir`; `--datadir` is rejected here. During the beta, both migration commands refuse to run without the `--this-is-beta-code-...` flag. The generated file leaves the `[indexer]` section empty, so fill it in and add `[indexer.read_state_service]` as shown above. Also check that `[rpc]` has a `bind` line: without one, Zallet's RPC server stays off and the `zallet rpc` commands below fail.
 
 ## Step 7: Set up wallet encryption
 Zallet encrypts all key material using `age`/`rage`:
 ```bash
-cargo install rage
-rage -p -o /mnt/zcash-data/zallet/encryption-identity.txt <(rage-keygen)
+zallet -d /mnt/zcash-data/zallet generate-encryption-identity -p
+cargo install rage   # reads the exported recovery phrase in Step 8
 ```
-This prints a public key and an autogenerated passphrase — **save the passphrase; you cannot recover the identity file without it.**
+Choose a passphrase when asked; it can't be empty. **Save it: you cannot recover the identity file without it.** Don't make the identity with `rage-keygen` 0.13.0 and its default settings: Zallet 0.1.0-beta.5 can't read that newer key type ([zallet#1051](https://github.com/zcash/zallet/issues/1051)).
 
 ## Step 8: Initialize and start the wallet
-Importing a zcashd wallet (Step 9)? Skip `generate-mnemonic`.
+Importing a zcashd wallet? Run only `init-wallet-encryption` here, then do Step 9, then come back for the backup and `start`.
 
 ```bash
 zallet -d /mnt/zcash-data/zallet init-wallet-encryption
@@ -157,22 +161,38 @@ zallet -d /mnt/zcash-data/zallet generate-mnemonic
 ```
 **Only run `generate-mnemonic` once** unless you deliberately want multiple independent spending roots.
 
+Back up the recovery phrase before you start Zallet. These commands fail while Zallet is running, and Zallet gives out no new address until the backup is confirmed.
+
+```bash
+zallet -d /mnt/zcash-data/zallet export-mnemonic --armor > mnemonic.age
+rage -d -i /mnt/zcash-data/zallet/encryption-identity.txt mnemonic.age
+zallet -d /mnt/zcash-data/zallet confirm-backup
+```
+`rage` shows the 24 words. Write them down with their numbers; `confirm-backup` asks for three of them.
+
+If you imported a zcashd wallet, the phrase doesn't cover everything. Also keep the original `wallet.dat`, a copy made with `zallet backup`, and the identity file with its passphrase ([Zallet Book](https://zcash.github.io/zallet/zcashd/index.html)).
+
+With Zebra running, start Zallet. It keeps running, so use a second terminal for other commands.
+
 ```bash
 zallet -d /mnt/zcash-data/zallet start
 ```
+The identity file has a passphrase, so unlock a new wallet before you create an account in it: `zallet -d /mnt/zcash-data/zallet rpc walletpassphrase @- 60`. This asks for the passphrase and unlocks the wallet for 60 seconds. Then create the account: `zallet -d /mnt/zcash-data/zallet rpc z_getnewaccount main`.
 
 ## Step 9: Migrating an existing zcashd wallet (optional)
+Do this after `init-wallet-encryption` and before `start` in Step 8: Zebra must be running and Zallet stopped. Wait until Zebra is fully synced, or Zallet can miss older funds ([Zallet Book](https://zcash.github.io/zallet/zcashd/index.html)).
+
 ```bash
 zallet -d /mnt/zcash-data/zallet migrate-zcashd-wallet --zcashd-datadir /path/to/old/zcashd/datadir \
   --this-is-beta-code-and-you-will-need-to-redo-the-migration-later
 ```
-Reading `wallet.dat` needs Berkeley DB 6.2's `db_dump`. A source build from Step 5 uses the copy in `~/zallet-build`, so you don't need zcashd installed. If Zallet says `db_dump` was not found, run the `zallet-zebra` command from Step 5, Option B, with `--force` added, or point `--zcashd-install-dir` at a zcashd install that has it. If you are importing a zcashd wallet, skip `generate-mnemonic` in Step 8: the migration brings the wallet's own mnemonic across.
+Reading `wallet.dat` needs Berkeley DB 6.2's `db_dump`. A source build from Step 5 uses the copy in `~/zallet-build`, so you don't need zcashd installed. If Zallet says `db_dump` was not found, first check that `wallet.dat` is in the directory you gave: a missing file gives the same message. Otherwise run the `zallet-zebra` command from Step 5, Option B, with `--force` added, or point `--zcashd-install-dir` at a zcashd install that has it. If you are importing a zcashd wallet, skip `generate-mnemonic` in Step 8: the migration brings the wallet's own mnemonic across.
 
 ## Step 10: Verify everything works
 ```bash
-zallet -d /mnt/zcash-data/zallet help
+zallet -d /mnt/zcash-data/zallet rpc getwalletstatus
 ```
-Confirm the wallet responds, and once Zebra finishes syncing, that balances/addresses match expectations.
+Run this while Zallet is running. When the wallet is synced, the `wallet_tip` height equals `node_tip`. Then check that balances and addresses match expectations.
 
 ## Troubleshooting
 - **Zebra build/runtime issues on ARM:** if building from source, install the Rust ARM toolchain — running x86_64 build tools on ARM hardware will run noticeably slower, per Zebra's own documentation.

@@ -83,6 +83,7 @@ Installation guide: [zebra.zfnd.org/user/install.html](https://zebra.zfnd.org/us
   - Generate a configuration file using the command:
 
   ```
+  mkdir -p ~/.config
   zebrad generate -o ~/.config/zebrad.toml
 
   ```
