@@ -18,50 +18,62 @@ Follow installation instructions provided [here](https://docs.ipfs.tech/install/
 
 In this example we use Linux, other OS versions are available.
 
-Check installation was successful using   ipfs –version
+If the download from `dist.ipfs.tech` does not connect, use the [Kubo releases on GitHub](https://github.com/ipfs/kubo/releases/latest).
+
+Check that the installation worked, then create your node's data folder. You do this once:
+
+```bash
+ipfs --version
+ipfs init
+```
+
+If you already use IPFS Desktop, keep it open and skip `ipfs init` and `ipfs daemon`: it runs a node for you.
 
 ## Clone Repository
 
-To start, select a Git repository you want to host & clone it:
+Make a bare clone of the repository you want to host. A bare clone holds only Git's own data, which is what `git clone` needs to read. A normal clone does not work here, because `ipfs add` skips its hidden `.git` folder.
 
-Run Command: `git clone https://github.com/zechub/zechub`
+```bash
+git clone --bare https://github.com/zechub/zechub
+cd zechub.git
+git update-server-info
+```
 
-![https://i.ibb.co/HxFX37b/Screenshot-from-2023-05-20-14-14-46.png](/content-images/Screenshot-from-2023-05-20-14-14-46-8503afccc3.webp)
+Optional: unpack Git's objects, so that IPFS can reuse unchanged ones when you add a newer copy later. For the ZecHub repository this makes about 112,000 small files and needs 1.6 GB instead of 579 MB.
 
-Now, to get it ready to be cloned via IPFS.
-
-cd zechub git update-server-info
-
-Unpack Gits objects:
-
-![](/content-images/image-2024-04-20-175848513-2ceb90dd7b.webp)
-
-Doing this will allow IPFS to deduplicate objects if you update the Git repository later on.
+```bash
+mv objects/pack/*.pack . && git unpack-objects < *.pack && rm -f *.pack objects/pack/*
+git update-server-info
+```
 
 ## Add to IPFS
 
-Once you have done that, that repository is ready to be served. All that is left to do is to add it to IPFS:
+Still inside `zechub.git`, add the folder. The dot at the end means "this folder":
 
-$ pwd
+```bash
+ipfs add -r .
+```
 
-/code/myrepo
+The last line shows the CID of the whole repository, for example `added Qm... zechub.git`. Copy it. IPFS keeps its own copy of the files, so this needs the same disk space again.
 
-$ ipfs add -r 
+So far the files are only on your computer. Start your node to share them, and keep it running:
 
-![https://i.ibb.co/LJgK1q3/Screenshot-from-2023-05-20-14-22-38.png](/content-images/Screenshot-from-2023-05-20-14-22-38-3fc2f72d91.webp)
+```bash
+ipfs daemon
+```
 
-The resulting CID: Qmbgqox5g3614gjTb43s5mdSmmk95aGWWA9EHksL2T91A2
-
-![https://i.ibb.co/GvhCLwn/Screenshot-from-2023-05-20-14-26-34.png](/content-images/Screenshot-from-2023-05-20-14-26-34-6e00fee828.webp)
-
-Brilliant! Now your repository is uploaded to the network.
+Others can get the repository only while your node, or another node that pinned the CID, is online and reachable.
 
 ## Clone using IPFS
 
-You should now be able to retrieve the GitHub repository using:
+The person who wants the repository also installs Kubo, runs `ipfs init` once and starts `ipfs daemon`. In a second terminal, with your CID in place of `yourCID`:
 
-git clone http://ipfs.io/ipfs/yourCID
+```bash
+git clone http://localhost:8080/ipfs/yourCID zechub-from-ipfs
+```
 
-Alternatively you are able to search & retrieve using your local IPFS node.
+Git prints a "redirecting" warning. That is normal. Public gateways are not a replacement: since August 2026 `ipfs.io` [limits traffic that does not come from a browser](https://blog.ipfs.tech/2026-08-beyond-sponsored-gateways/), and on 29 December 2026 it refused our `git clone` with error 429.
 
-Final Note: The repo folder on IPFS does not receive updates alongside the actual github repository. It is recommended to reupload the folder at regular intervals.
+To help keep the repository online, run `ipfs pin add yourCID` while your node is running.
+
+Final Note: The copy on IPFS does not follow the GitHub repository. For a newer version, go back to the parent folder (`cd ..`), rename or delete the old `zechub.git` folder, make a new bare clone and add it again. It gets a new CID.

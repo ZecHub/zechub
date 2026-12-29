@@ -2,21 +2,27 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# P2P File Sharing with IPFS and Brave Browser
+# P2P File Sharing with IPFS Desktop
 
-We can use IPFS to share large media files between us in a Peer to-Peer way.
+We can use IPFS to share large media files between us in a peer-to-peer way.
 
-So what is the problem: IPFS gateways do not work for large files, they will timeout.
+**You need**: [IPFS Desktop](https://docs.ipfs.tech/install/ipfs-desktop/) on both computers, the sender's and the receiver's. Brave can no longer open IPFS files by itself: it [removed its IPFS support](https://brave.com/ipfs-support/) in August 2024. Public gateways such as `ipfs.io` are [being limited](https://blog.ipfs.tech/2026-08-beyond-sponsored-gateways/) and are not meant for this.
 
-**Requirements**: [IPFS Desktop](https://docs.ipfs.tech/install/ipfs-desktop/) + [Brave Browser](https://brave.com/)
+Everything you add to IPFS is public. Your node [announces the CIDs it holds](https://docs.ipfs.tech/concepts/privacy-and-encryption/), so a CID is not a password. Encrypt private files first.
 
-We can use this between us in the ZF AV Club for transferring large media files and document it for you all because its fun and super cool!!
+## Share a file
 
-*PLUS*, we will collaborate directly with the IPFS team at Protocol Labs to develop this use case.
-Another benefit that came from connections made at DWeb Camp!
+1. Open IPFS Desktop and go to **Files**.
+2. Click **Import**, then **File**, and choose your file.
+3. Click the three dots next to the file and choose **Copy CID**.
+4. Send the CID and the file's name (with its ending, such as `.mp4`) to the other person. Keep IPFS Desktop running until they have the file.
 
-Without IPFS installed on the receiving machine AND using a browser that is not Brave: You will need to wait for a the gateway to load the file. *This will will return a 504 error on large files.*
+## Get a file
 
-Next: How to pin other peoples files on your machine so that we dont have the single point of failure problem when the original node goes offline.
+1. In IPFS Desktop, go to **Files**, click **Import**, then **From IPFS**.
+2. Paste the CID. In the **Name** field, type the file's name with its ending, such as `video.mp4`. Without it, the file is named after its CID. Click **Import**. This adds a pointer, not the whole file yet.
+3. Click the three dots next to the file and choose **Download**. Your web browser opens to save the file.
 
-The file we shared as an example is [https://ipfs.io/ipfs/QmU8SDV1ozFf2n7FVq52jxuQ3jKjHXj48V6k4xbDqojmNy?filename=MadBitcoinsOnABoat_kaiber.mp4](https://ipfs.io/ipfs/QmU8SDV1ozFf2n7FVq52jxuQ3jKjHXj48V6k4xbDqojmNy?filename=MadBitcoinsOnABoat_kaiber.mp4)
+## Keep a file online
+
+If the first computer goes offline, the file stays available only if another node holds it. To hold a copy, click the three dots next to the file, choose **Set pinning**, tick **Local node** and click **Apply**. Do this while the first computer is still online, and wait until the pin is complete. Leave IPFS Desktop running.
