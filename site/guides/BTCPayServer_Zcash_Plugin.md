@@ -85,7 +85,7 @@ This example enables ZEC. To accept Bitcoin too, run `export BTCPAYGEN_CRYPTO2="
 
 Use the **official `btcpayserver/btcpayserver-docker` repository**. Its current [Zcash fragment](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash.yml) runs Zkool GraphQL. Older instructions that use the `btcpay-zcash` fork's `feat/zec` branch describe the previous wallet backend.
 
-> **Check the Zkool version before you take payments.** The official fragment has pinned `hhanh00/zkool-graphql:6.42.0` or later since [27 December 2026](https://github.com/btcpayserver/btcpayserver-docker/commit/9069e994d25dca2c18d9dabe658874bc191964eb). Before that it pinned 6.37.0, which predates NU8 (block 3,685,000, 17 December 2026). With 6.37.0 the wallet keeps running but can miss payments made after that block ([plugin issue #27](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/issues/27)). If your server still runs it, [update the image](#update-the-zkool-image).
+> **Check the Zkool version before you take payments.** The official fragment has pinned `hhanh00/zkool-graphql:6.42.0` or later since [28 December 2026](https://github.com/btcpayserver/btcpayserver-docker/pull/1301). Before that it pinned 6.37.0, which predates NU8 (block 3,685,000, 17 December 2026). With 6.37.0 the wallet keeps running but can miss payments made after that block ([plugin issue #27](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/issues/27)). If your server still runs it, [update the image](#update-the-zkool-image).
 
 Open your HTTPS address and register the first account promptly; it becomes the server administrator. Create a store, then open **Plugins → Plugin Directory** and install **Zcash**. Confirm that the selected package is **2.0.0**, as listed in the [plugin directory entry](https://plugin-builder.btcpayserver.org/public/plugins/zcash-plugin), and restart BTCPay when prompted. Check the result under **Plugins → Installed Plugins**.
 
@@ -110,7 +110,9 @@ The standard `zcash` fragment starts Zkool with `--lwd-url https://zec.rocks:443
 
 ### Update the Zkool image
 
-If you installed BTCPay before 27 December 2026 and haven't updated it since, it still runs the old image. [Back up BTCPay](https://docs.btcpayserver.org/Docker/backup-restore/) first, including the `zec_graphql_wallet` Docker volume. Then run `btcpay-update.sh`, which gets the official fragment with the newer image.
+If your store uses a plugin older than 2.0.0, follow [Upgrading an existing store](#upgrading-an-existing-store) instead of this section.
+
+If you installed BTCPay before 28 December 2026 and haven't updated it since, it still runs the old image. [Back up BTCPay](https://docs.btcpayserver.org/Docker/backup-restore/) first, including the `zec_graphql_wallet` Docker volume. Then run `btcpay-update.sh`, which gets the official fragment with the newer image.
 
 The update doesn't change a custom copy of the fragment, such as `zcash-external.custom.yml`. After the backup, set its Zkool image to `hhanh00/zkool-graphql:6.42.0` or later yourself, then run `btcpay-update.sh`.
 
@@ -122,7 +124,7 @@ Let the wallet sync, then check ZEC invoices created since 17 December. In tests
 
 ### Connect to another service
 
-Copy the current Zcash fragment before customizing it:
+Copy the current Zcash fragment before customizing it. On an existing server, [update](#update-the-zkool-image) first: the copy keeps the Zkool version that your server's fragment has at that moment.
 
 ```bash
 cd ~/BTCPayServer/btcpayserver-docker
@@ -146,7 +148,7 @@ If you already use other optional fragments, retain them in the semicolon-separa
 
 ### Run your own node
 
-The official deployment also includes a [Zcash full-node fragment](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash-fullnode.yml) containing Zebra, `lightwalletd`, and Zkool. NU8 needs Zebra 8.0.0, lightwalletd 0.7.0 and Zkool 6.40.1 or later. The fragment has met that since 27 December 2026, when it moved to Zebra 8.0.1. If you installed it earlier, back up and run `btcpay-update.sh`. Each Zebra release stops at a set block. Zebra 8.0.1 stops after block 3,777,123, around 12 January 2027, so make sure the fragment has a newer Zebra by then. Review its images, resource requirements, and configuration before enabling it. In a configuration without other optional fragments, select it with:
+The official deployment also includes a [Zcash full-node fragment](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash-fullnode.yml) containing Zebra, `lightwalletd`, and Zkool. NU8 needs Zebra 8.0.0, lightwalletd 0.7.0 and Zkool 6.40.1 or later. The fragment has met that since 28 December 2026, when it moved to Zebra 8.0.1. If you installed or last updated BTCPay before that, back up and run `btcpay-update.sh` first. Each Zebra release stops at a set block. Zebra 8.0.1 stops after block 3,777,123, around 12 January 2027, so make sure the fragment has a newer Zebra by then. Review its images, resource requirements, and configuration before enabling it. In a configuration without other optional fragments, select it with:
 
 ```bash
 export BTCPAYGEN_EXCLUDE_FRAGMENTS="zcash"
