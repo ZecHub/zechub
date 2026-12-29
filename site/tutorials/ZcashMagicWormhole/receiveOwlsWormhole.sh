@@ -45,7 +45,8 @@ do
             if [ -n "$note" ] && [ "$note_id" != "$last_note" ]
             then
                 last_note=$note_id
-                result=$(jq -r '.memoStr' <<<"$note")
+                # A code is plain text, so drop control characters from the memo.
+                result=$(jq -r '.memoStr | gsub("[[:cntrl:]]"; "")' <<<"$note")
                 clear
                 echo
                 echo "Current Memo: $result"
@@ -53,7 +54,7 @@ do
                 read -r -p "Use memo for Secret code? [y/N] " response
                 case "$response" in
                     [yY][eE][sS]|[yY])
-                        wormhole receive --accept-file "$result"
+                        wormhole receive --accept-file -- "$result"
                         ;;
                     *)
                         clear
