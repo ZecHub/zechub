@@ -1,79 +1,79 @@
-# Ɖe Zcash Zã Nɔnɔmetata Wɔwɔe Ƒe Fexexe Le Wò Dɔwɔƒe
+# Axɛ fexexewo sɛ asitɔ la kple Zcash
 
-<span>Gɔmedzedzea - ŋkeke 5 ƒe mɔfiame</span>
+<span>Beginner - 5 min</span>
 
-Zã ZEC le wò asitsatsaƒe, gake mèɖe wò asitsatsa ƒe gaɖoɖowo, wò ƒletɔwo ƒe nuƒlewo alo wò ɖoɖo ƒe ŋɔŋlɔdzesiwo fia amewo o. Le gaɖoɖowo ƒe ɖoɖonu si me nuwo ƒe ʋuʋuɖi le la, amesi sia amesi ate ŋu akpɔ nu etɔ̃ siawo katã. Zcash payment ɣaɣla ƒe gaɖoɖo la ɖeɖeɖe mefia amesi ƒe gaheɖe, amesi ƒe gaɖoɖe alo ga si nɔ anyi o, eye wò asitsatsa ƒe ŋɔŋlɔdzesiwo anɔ wò tɔ.
+Wò ŋlɔ ZEC le wò asitsiaƒe, evɔ wò ŋuɖoɖowo, wò asiƒeƒleɖeƒewo alo wò ɖoɖoŋkɔŋkɔwo meɖe le mɔa dzi o. Le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu si nuwo ƒe ʋuʋuɖi le la, ame sia ame ate ŋu akplɔ wo katã. Zcash payment si ɣaɣla la meɖe naneke fia le ame si ɖo ga, ame si xɔe alo ga si wòe nye la ŋuti o, eye wò nudzraɖoƒe la zu wò tɔ ko.
 
-Mɔfiame sia le internet ƒe asitsatsaƒewo, dɔwɔwɔ ƒe nɔnɔmetata tsɔtsɔna kple dɔwɔƒe suewo, siwo di be woaxɔ crypto me, gake womana be woƒe dɔwɔwɔ nanye amewo katã ƒe nyawo o.
+Nyaŋlɔɖi sia le online asitɔƒewo, dɔwɔƒeawo kple asitɔɖeviwo siwo di be yewoaxɔ crypto, evɔ yewoana be amewo makpɔ yewoƒe asitɔnyawo ɖe amewo ƒe ŋkume o.
 
-## Nu ka ta ɣaɣla ƒe fexexe wɔa dɔe na asitsanuwɔla
+## Nu ka ta ɣaɣla fexexe nye dɔmenyo na asitɔlawo
 
-Ame sia ame ate ŋu akpɔ asitsatsa ɖesiaɖe ƒe nyawo le gaɖoɖonu si me nuwo ƒe ʋuʋuɖi le la. Ne ame aɖe nya wò fexexe ƒe gaɖoƒe ƒe dzesi, ate ŋu akpɔ wò asitsatsa ƒe gaɖoɖowo, ŋkeke siwo asitsatsa lolo wu, kple wò ƒletɔ siwo trɔ geɖe, eye ate ŋu akpa ƒletɔ aɖe ƒe nuƒle kple nya siwo katã le eƒe gakotoku ƒe ŋɔŋlɔdzesi me.
+Gakɔta ɖoɖonu siwo ƒe ʋuʋuɖi le la, wotsɔ fexexe ɖesiaɖe wɔa nyatakaka si xɔa amewo katã. Ame sia ame si nya wò fexexe gaɖoƒe ƒe dzesi la ate ŋu akplɔ wò gaɖuɖu, ŋkeke siwo wòƒe asitɔ nyɔ ŋutɔ, kple wò asitɔlawo siwo trɔna vovo, eye ate ŋu akpe asitɔlɔ̃ aɖe ƒe nuƒle kple gaɖoƒe ƒe dzesi siwo le eƒe gakotoku ƒe ɖoɖonu me.
 
-Zcash payments ɣaɣla ƒe gaɖoɖowo ɣaɣla gaɖoɖola, gaɖoɖexɔla kple gaƒome. Ɖeɖeɖe ƒletɔwo ƒe nuƒlewo ɣaɣla, eye wò asitsatsa siwo tsɔ le dziwò la mate ŋu akpɔ wò gaheɖe le ɖoɖonu dzi o.
+Ɣaɣla (Shielded) Zcash payments ɣaɣlaŋlɔŋlɔa ɖoɖeɖoɖeɖeɖeŋu, amegã, amegã si xɔa, kple ga ƒe didi. Asiŋuƒeawo lé nu siwo wò dzra la ɣaɣla me, eye wò dɔwɔhaŋutɔwo mate ŋu axlẽ wò ŋudzedze le ɖoɖonu dzi o.
 
-## Nu Siwo Wò Hiã
+## Nu si hiã wò
 
-- Gakotoku si zã ɣaɣla ƒe Zcash kple gaɖoƒe ƒe dzesi siwo kplɔa nuwo ɖe ɖoɖo me. Kpɔ [gakotoku ƒe nyatakakadzraɖoƒe](/wallets).
-- Mɔ si dzi wò afia fexexe ƒe nyawo: dɔwɔwɔ si wò awɔ ŋutɔ na ɖoɖo sue aɖewo, alo fexexe ƒe dɔwɔnu na asitsatsaƒe si me dɔwɔwɔ lolo.
-- Mɔ bɔbɔe si dzi wò akpɔ fexexe ɖesiaɖe ƒe ŋkɔ kple ɖoɖo.
+- Gakotoku si wò kpɔ ɣaɣla Zcash kple gaɖoƒe ƒe dzesi siwo wogbɔ ɖe ɖeka. Kpɔ [gakotokuwo ƒe nyanyadɔwɔƒe](/wallets).
+- Mɔ bɔbɔe si wò ato afia fexexe ƒe nyawo: dɔwɔwɔ si wò wɔa ŋutɔ le ɖoɖo geɖewo ƒe asi me, alo fexexe ŋudɔwɔla ne ashop ƒe dɔwo sɔ gbɔ.
+- Mɔ bɔbɔe si wò ato sɔ fexexe ɖe ɖoɖo ɖesiaɖe ŋu.
 
-## Ale si wò axɔ fexexe
+## Mɔ si wòato axɔ fexexe
 
-### Ɖoɖo 1: Tia wò fexexe ƒe mɔ
+### Step 1: Tia wò fexexe mɔ
 
-Ne ɖoɖo fewu aɖewo koe wò wɔa le kwasiɖa ɖesiaɖe me la, gakotoku koe hiã wò. Ne wò wɔa asitsatsa le internet dzi la, zã dɔwɔnu si wɔa fexexe ƒe nyatakakadzraɖoƒe eye wò kpɔa fexexe le wò ŋkume. [BTCPay Server Zcash plugin](/guides/btcpayserver-zcash-plugin) kple [fexexe ƒe dɔwɔnu](/payment-processors) siwo ɖe wiki me la katã zã ɣaɣla ƒe fexexe.
+Ne ɖoɖo aɖewo koe le kwasiɖa ɖesiaɖe me la, gakotoku koe hiã. Na online asitɔƒe la, zã fexexe dɔwɔwɔƒe aɖe si wɔa fexexe dɔdzesi eye kpɔa fexexe la na wò. [BTCPay Server Zcash plugin](/guides/btcpayserver-zcash-plugin) kple [fexexe dɔwɔwɔƒewo](/payment-processors) siwo woŋlɔ ɖe wiki la me, wo katã doa ɣaɣla fexexe.
 
-### Ɖoɖo 2: Wɔ ɣaɣla ƒe gaɖoƒe ƒe dzesi si wò axɔ ga ɖo ɖe
+### Step 2: Wɔ ɣaɣla xɔxɔ gaɖoƒe ƒe dzesi
 
-Wɔ gaɖoƒe ƒe dzesi si kplɔa gaɖoƒe ɣaɣla aɖe ɖe ɖoɖo me, eye nàdzra ɖe nuwo ƒe ʋuʋuɖi ƒe gaɖoƒe ƒe dzesiwo gbɔ. Ne wò gakotoku ate ŋu awɔ gaɖoƒe ƒe dzesi yeye na ɖoɖo ɖesiaɖe la, zã esi. Ɖoɖo ɖesiaɖe anɔ eya ŋutɔ ƒe gaɖoƒe ƒe dzesi si, eye wò ate ŋu akpa fexexewo dome ne wò mehiã dɔwɔnu bubuwo o.
+Wɔ gaɖoƒe ƒe dzesi si ƒu ɣaɣla xɔxɔƒe ɖe ɖeka me, eye tsɔe ɖe vovo tso nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo gbɔ. Ne wò gakotoku ate ŋu awɔ gaɖoƒe ƒe dzesi yeye na ɖoɖo ɖesiaɖe la, zã esia. Eya ta ɖoɖo ɖesiaɖe anɔ eya ŋutɔ ƒe gaɖoƒe ƒe dzesi; ekema àte ŋu asɔ fexexewo le vovototo me ne wòmakpɔ dɔwɔnu bubuwo hia o.
 
-### Ɖoɖo 3: Ɖe fexexe ƒe mɔfiame si me nya bɔbɔe le fia
+### Step 3: Na fexexe mɔfiamewo le bɔbɔe me
 
-Na ƒletɔ la nu siawo na ɖoɖo ɖesiaɖe:
+Na ɖoɖo ɖesiaɖe, na asitɔlɔ̃ la:
 
-- Gaɖoƒe ƒe dzesi la, abe ŋɔŋlɔ kple QR code ene
-- Ga ƒome si wò ɖo ɖe ZEC me, kple nya si ɖe ɣeyiɣi si wò ɖo ga la anɔ eŋu la ŋu
-- Ɖoɖo ƒe ŋɔŋlɔdzesi, ne èdi be woatsɔ nya kpui aɖe kpe ɖe eŋu
+- Gaɖoƒe ƒe dzesi la, abe nuŋlɔɖi kple QR code ene
+- Ga home si le ZEC me, kple nya aɖe tso ɣeyiɣi si quoted ƒe home la nɔa dzeɖoɖo me
+- ɖoɖo ƒe ŋkɔdzesi, ne èdi be woatsɔ nya kpui ɖe eŋu
 
-### Ɖoɖo 4: Kpɔ fexexewo kple ɖoɖowo ƒe ŋu
+### Step 4: Kpe fexexe kple ɖoɖowo
 
-Zã mɔ siawo dometɔ ɖeka, siwo ɖo ɖe ŋutete ƒe ɖoɖo nu:
+Zã mɔ siawo dometɔ ɖeka, tsɔ dzesi le ɖoɖo siwo le bɔbɔe wò:
 
-- Gaɖoƒe ƒe dzesi yeye na ɖoɖo ɖesiaɖe
-- Ga ƒome yeye na ɖoɖo ɖesiaɖe
-- Nya kpui si xɔ ɖoɖo ƒe ID, abe Order #4821 ene
+- Gaɖoƒe ƒe dzesi vovovowo na ɖoɖo ɖesiaɖe
+- Ga home vovovowo na ɖoɖo ɖesiaɖe
+- Nya kpui si xɔ ɖoɖo ID, abe Order #4821 ene
 
-Womedi be gaɖoɖola la atsɔ nya kpui aɖe kpe ɖe gaɖoɖo ŋu o, eya ta mègbɔ nya kpuiwo ɖeɖe dzi o.
+Womeɖe be nuɖoɖola nàtsɔ nya kpui ɖe eŋu o, eya ta mègaɖo ŋu ɖe nya kpuiwo ŋutɔ ko ŋu o.
 
-### Ɖoɖo 5: Ɖo kpe ɖe fexexe la ŋu
+### Step 5: Tsɔ fexexe la ɖe eme
 
-Kpɔ wò gakotoku alo dɔwɔnu la nu be wòakpɔ ɣaɣla ƒe fexexe si wò le ɖoɖo me la, eye nàkpɔ eƒe ŋu kple ɖoɖo la. Zcash wɔa gaɖoɖowo ƒuƒoƒe aɖe le ŋkeke 75 ɖe sia ɖe me. Ɖoɖo nɔnɔmetata ƒe ɖoɖowo siwo wò hia hafi wòaɖo nu, eye nàbia nu ƒe ɖoɖo geɖe na ɖoɖo si ƒe asi le dzi wu.
+Kpɔ wò gakotoku alo dɔwɔwɔƒe la ne ɣaɣla fexexe va, eye kpe eƒe gaɖoɖo kple ɖoɖo la. Zcash wɔa gaɖoɖowo ƒuƒoƒe ɖeka le ŋkekeawo ƒe 25 seƒe. Tia xɔɖase siwo wòhiã hafi ètsɔ nu ɖa, eye bia xɔɖase bubuwo na ɖoɖo siwo ƒe home sɔ ŋutɔ.
 
-### Ɖoɖo 6: Dzra wò asitsatsa ƒe ŋɔŋlɔdzesiwo ɖo
+### Step 6: Ŋlɔ wò gaŋlɔɖiwo
 
-Mèhiã be nàɖe wò gaɖoɖowo fia amewo be nàwɔ wò gaŋɔŋlɔdzesiwo o. Nukpɔsafui nana gaŋɔŋlɔdzela ŋutɔkpɔkpɔ ƒe mɔ be wòakpɔ fexexe siwo wò le ɖoɖo me, gake mate ŋu atsɔ wò ga azã o. [ŋɔŋlɔdzesiwo dzraɖoƒe ƒe mɔfiame](/zcash-use-cases/keeping-records-with-shielded-zec) ɖe ale si wò awɔ esia ɖo ŋu.
+Mèhiã be nàtsɔ wò gaŋlɔɖiwo ade ame bubuwo ŋkume hafi wòakpɔ wò gaŋlɔɖiwo dzi o. Nukpɔsafui na accountant ate ŋu axlẽ fexexe siwo va, eye mate ŋu azã wò ga o. [gaŋlɔɖi dzraɖoƒe ɖoɖo](/zcash-use-cases/keeping-records-with-shielded-zec) ɖe mɔ si wòato awɔe ɖo.
 
-## Nu Siwo Wò Aɖe Le
+## Nu siwo wòle be nàwɔ o
 
-- **Xɔ fexexewo ɖe gaɖoƒe ƒe dzesi si me nuwo ƒe ʋuʋuɖi le dzi.** Gaƒome kple ŋɔŋlɔdzesiwo anɔ amewo katã ƒe nyawo.
-- **Ɖe gaɖoɖo ƒe ID alo fexexe ƒe ɖaseɖigbalɛwo fia amewo katã le internet dzi.** ɖaseɖigbalɛ si wokpɔa ɖe amewo ŋu la ate ŋu akpe ƒletɔ aɖe kple fexexe si le eŋu.
-- **Kpe ƒletɔ ƒe ŋkɔ kple ɖoɖonu dzi ƒe nyawo.** Dzra ɖoɖo ƒe nyawo le wò ŋutɔ ƒe ɖoɖo me, menye amewo katã ƒe internet ŋɔŋlɔ me o.
-- **Gbɔ nya kpuiwo ɖeɖe dzi.** Ƒletɔwo ate ŋu aŋlɔ be yewoana nya kpuiwo ŋu, eya ta tsɔ wo kpe ɖe gaɖoƒe ƒe dzesi alo ga si wò ɖo na ɖoɖo ɖesiaɖe ŋu.
-- **Ɖo ɣaɣla ƒe gaheɖe ɖe gaɖoƒe ƒe dzesi si me nuwo ƒe ʋuʋuɖi le.** Esia ɖea gaƒome la fia ne ga la le mɔ dzi.
+- **Xɔ fexexe le nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi dzi.** Ga home kple ŋutinya la ava ɖe amewo katã ƒe ŋkume.
+- **Da gaɖoɖo ƒe ID alo fexexe ƒe ɖaseɖigbalɛwo ɖe ame katã ƒe ŋkume.** ɖaseɖigbalɛ si woɖo ɖe amewo dome ate ŋu akpe asitɔlɔ̃ aɖe kple fexexe ɖesiaɖe.
+- **Kpe asitɔlɔ̃ ƒe ŋkɔ kple ɖoɖonu dzi nyatakakawo.** Dzra ɖoɖo ƒe nyatakakawo le wò ŋutɔ ƒe ɖoɖo me, menye amewo katã ƒe postwo me o.
+- **Ɖo ŋu ɖe nya kpuiwo ŋutɔ ko ŋu.** Asitɔlawo ate ŋu aŋlɔ nya kpuiwo ŋu be woɖe ŋku le wo ŋu, eya ta kpe wo kple gaɖoƒe ƒe dzesi alo ga home si le vovo na ɖoɖo ɖesiaɖe.
+- **Ɖo ɣaɣla gaɖuɖu ɖe nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo dzi.** Esia na ga home la ava ɖe amewo katã ƒe ŋkume ne ga la nɔa asi vovo.
 
-## Ɖoɖo Siwo Kpe ɖe Eŋu
+## Nyawo siwo kpe ɖe eŋu
 
 - [Gakotoku](/wallets)
-- [Fexexe ƒe dɔwɔnu](/payment-processors)
-- [Ame ka ate ŋu akpɔ wò Zcash payment](/start-here/who-can-see-your-zcash-payment)
+- [Fexexe dɔwɔwɔƒewo](/payment-processors)
+- [Ame kae ate ŋu akpɔ wò Zcash payment](/start-here/who-can-see-your-zcash-payment)
 
-## Gɔmedzedze
+## Gɔmeɖoɖo
 
-**Ɖoɖo 4 le 8 me**
+**Step 4 of 8**
 
-Àte ŋu azã ɣaɣla ƒe fexexe ƒe mɔwo na wò dɔwɔwɔ fifia.
+Àte ŋu azã ɣaɣla fexexe mɔwo na wò asitɔnyawo fifia.
 
-## Ɖoɖo Si Kplɔe
+## Step si kplɔe ɖo
 
-- [Wɔ Gadzraɖoƒe Si Le Hame Si Ɖo Ŋu La Me ɣaɣla](/zcash-use-cases/private-community-treasury)
+- [Wɔ Dɔme ƒe Gadzraɖoƒe si le ɣaɣla me](/zcash-use-cases/private-community-treasury)

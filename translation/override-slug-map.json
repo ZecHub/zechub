@@ -5,10 +5,6 @@
   "Glossary_and_FAQs/Zcash_Library.md": "glossary-and-faqs/zcash-library",
   "Glossary_and_FAQs/ZecHub_Hackathon_Builders_Guide.md": "glossary-and-faqs/zechub-hackathon-builders-guide",
   "Privacy_Tools/2FA_Hardware_Devices.md": "privacy-tools/2fa-hardware-devices",
-  "Privacy_Tools/Arti_Tor.md": {
-    "slug": "privacy-tools/arti-tor",
-    "identity": true
-  },
   "Privacy_Tools/GrapheneOS.md": "privacy-tools/grapheneos",
   "Privacy_Tools/Namada_Protocol.md": "privacy-tools/namada-protocol",
   "Privacy_Tools/Nym_Zcash_Anonymity.md": "privacy-tools/nym-zcash-anonymity",
@@ -111,10 +107,12 @@
   "Zcash_Tech/Project_Tachyon.md": "zcash-tech/project-tachyon",
   "Zcash_Tech/Sapling.md": "zcash-tech/sapling",
   "Zcash_Tech/Shielded_Coinholder_Voting.md": "zcash-tech/shielded-coinholder-voting",
-  "Zcash_Tech/Shielded_Cold_Signing.md": "zcash-tech/shielded-cold-signing",
   "Zcash_Tech/Sprout.md": "zcash-tech/sprout",
   "Zcash_Tech/The_Turnstile.md": "zcash-tech/the-turnstile",
-  "Zcash_Tech/Unified_Addresses.md": "zcash-tech/unified-addresses",
+  "Zcash_Tech/Unified_Addresses.md": {
+    "slug": "zcash-tech/unified-addresses",
+    "identity": true
+  },
   "Zcash_Tech/Viewing_Keys.md": "zcash-tech/viewing-keys",
   "Zcash_Tech/What_a_Block_Explorer_Can_See.md": "zcash-tech/what-a-block-explorer-can-see",
   "Zcash_Tech/ZAP1_Attestation_Protocol.md": "zcash-tech/zap1-attestation-protocol",
