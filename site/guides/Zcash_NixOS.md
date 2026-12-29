@@ -16,19 +16,24 @@
 
 ## What it packages
 
-Versions pinned on `main` as of 18 November 2026. The project bumps them as upstream releases land (on 17 November alone: Zebra 7.1.0, Zakura 1.8.9, Zinder 0.16.4), so check [`packages/`](https://github.com/cypherpunktech/zcash.nix/tree/main/packages) for the current pins.
+The pinned versions change as upstream releases land. [`packages/`](https://github.com/cypherpunktech/zcash.nix/tree/main/packages) has the current ones.
 
-| Package | What it is | Pinned | Binaries |
-| --- | --- | --- | --- |
-| `zakura` | [Zakura](/zcash-tech/zakura-node) full node | 1.8.9 | `zakurad`, `zakura-prune-state`, `zakura-rollback-state` |
-| `zebra` | The Zcash Foundation's [Zebra](/zcash-tech/zebra-full-node) node | 7.1.0 | `zebrad` |
-| `zaino` | Zingo Labs' indexer and light-wallet server ([Zaino](/zcash-tech/zaino)) | 0.10.2 | `zainod` |
-| `zinder` | The Zcash Foundation's alpha indexer ([Zinder](/zcash-tech/zinder)) | 0.16.4 | `zinder-ingest`, `zinder-projector`, `zinder-query`, `zinder-compat-lightwalletd` |
-| `ztreamer` | Light-wallet server with an embedded Zakura node | unstable snapshot (17 November 2026) | `ztreamerd` |
-| `lightwalletd` | The Go light-client server ([Lightwallet Nodes](/zcash-tech/lightwallet-nodes)) | 0.6.1 | `lightwalletd` |
-| `lightwalletd-rs` | A Rust light-client server | 0.2.0 | `lightwalletd-rs` |
-| `zallet` | The RPC wallet that replaces zcashd's wallet | 0.1.0-beta.3 | `zallet` |
-| `zpay` | Payments facilitator for x402 and MPP | unstable snapshot (21 July 2026) | `zpay-runtime`, `zspend-runtime` |
+| Package | What it is | Binaries |
+| --- | --- | --- |
+| `zakura` | [Zakura](/zcash-tech/zakura-node) full node | `zakurad`, `zakura-prune-state`, `zakura-rollback-state` |
+| `zebra` | The Zcash Foundation's [Zebra](/zcash-tech/zebra-full-node) node | `zebrad` |
+| `zaino` | Zingo Labs' indexer and light-wallet server ([Zaino](/zcash-tech/zaino)) | `zainod` |
+| `zinder` | The Zcash Foundation's alpha indexer ([Zinder](/zcash-tech/zinder)) | `zinder-ingest`, `zinder-projector`, `zinder-query`, `zinder-compat-lightwalletd` |
+| `ztreamer` | Light-wallet server with an embedded Zakura node (unreleased snapshot) | `ztreamerd` |
+| `lightwalletd` | The Go light-client server ([Lightwallet Nodes](/zcash-tech/lightwallet-nodes)) | `lightwalletd` |
+| `lightwalletd-rs` | A Rust light-client server | `lightwalletd-rs` |
+| `zallet` | The RPC wallet that replaces zcashd's wallet | `zallet` |
+| `zpay` | Payments facilitator for x402 and MPP (unreleased snapshot) | `zpay-runtime`, `zspend-runtime` |
+
+> **Check the pins before you run Mainnet.**
+>
+> * **Older than [NU8](/zcash-tech/nu8) on 29 December 2026:** `zaino` 0.10.2, `zinder` 0.17.0, `zallet` 0.1.0-beta.3, `lightwalletd-rs` 0.2.0 and `zpay`. Don't run them on Mainnet until their pins support NU8: NU8 activated there at block 3,685,000 on 17 December 2026. NU8 support starts with Zaino 0.12.0, Zinder 0.41.0 and Zallet 0.1.0-beta.5.
+> * **Every Zebra and Zakura release stops at a fixed Mainnet block**, sometimes less than two weeks after it ships. Zakura 1.10.2 stops after block 3,728,739 (29 December 2026) and Zebra 8.0.1 after block 3,777,123 (about 12 January 2027). When `packages/` has a newer one, run `nix flake update zcash-nix` and rebuild.
 
 There is no zcashd package: zcashd is retired (see [Full Nodes](/zcash-tech/full-nodes)).
 
@@ -70,7 +75,7 @@ This creates the unit `zebra-mainnet` with its state in `/var/lib/zebra-mainnet`
 
 ## Add an indexer for light wallets
 
-A node alone doesn't serve light wallets (see [Lightwallet Nodes](/zcash-tech/lightwallet-nodes)). Zaino can follow the node above:
+A node alone doesn't serve light wallets (see [Lightwallet Nodes](/zcash-tech/lightwallet-nodes)). On Mainnet use `lightwalletd` for now, because the packaged Zaino is older than NU8 (see [What it packages](#what-it-packages)). Once its pin is 0.12.0 or later, Zaino can follow the node above:
 
 ```nix
 services.zcash.zaino.mainnet = {
@@ -83,7 +88,7 @@ services.zcash.zaino.mainnet = {
 };
 ```
 
-With `node` set, the Zaino unit starts once the node's RPC answers, restarts when the node restarts, and authenticates with the node's RPC cookie, which systemd hands over as a credential. lightwalletd and lightwalletd-rs have their own modules (`services.zcash.lightwalletd.<name>`, `services.zcash.lightwalletd-rs.<name>`). They won't build without a TLS certificate and key (`tls.certFile`, `tls.keyFile`). The `insecureNoTLS` switch exists, but its own documentation warns that wallets send their viewing-key query patterns over that connection, so use it only behind a TLS-terminating reverse proxy on the same host, or in a test.
+With `node` set, the Zaino unit starts once the node's RPC answers, restarts when the node restarts, and authenticates with the node's RPC cookie, which systemd hands over as a credential. lightwalletd and lightwalletd-rs have their own modules (`services.zcash.lightwalletd.<name>`, `services.zcash.lightwalletd-rs.<name>`). They won't build without a TLS certificate and key (`tls.certFile`, `tls.keyFile`). lightwalletd also needs `zcashConfPath`, a file with `rpcuser=` and `rpcpassword=` lines, because it can't use Zebra's RPC cookie. Set the same login in Zebra with `settings.rpc.rpc_user` and `settings.rpc.rpc_password_file`. The `insecureNoTLS` switch exists, but its own documentation warns that wallets send their viewing-key query patterns over that connection, so use it only behind a TLS-terminating reverse proxy on the same host, or in a test.
 
 The full list of options is in [`docs/options.md`](https://github.com/cypherpunktech/zcash.nix/blob/main/docs/options.md).
 
@@ -114,7 +119,7 @@ The project's [SECURITY.md](https://github.com/cypherpunktech/zcash.nix/blob/mai
 ## Common Mistakes
 
 * **Expecting `nixConfig` to enable the cache.** For an untrusted Nix user, `--accept-flake-config` is silently ignored, and the first sign is a very long compile. Use `services.zcash.binaryCache.enable` (or your own `nix.settings`) instead.
-* **Running only a node and expecting light wallets to connect.** Add Zaino, Zinder's lightwalletd adapter, or lightwalletd next to it.
+* **Running only a node and expecting light wallets to connect.** Add lightwalletd next to it, or Zaino or Zinder's lightwalletd adapter once their pins support NU8.
 * **Exposing RPC to fix a connection problem.** Keep RPC on `127.0.0.1` and run indexers on the same host with `node` set. `openFirewall` deliberately never opens the RPC port.
 * **Turning on the watchdog without a health address.** The module stops with an error until `settings.health.listen_addr` is set.
 * **Treating a pinned version as a recommendation.** Zinder is alpha, Zallet is beta and Ztreamer is an unreleased snapshot. Pinning makes them reproducible, not stable.

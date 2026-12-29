@@ -8,6 +8,8 @@ This page is a cookbook for talking to a running Zcash full node over JSON-RPC a
 
 For how to bring the post-`zcashd` stack up (Zebra + Zallet, optional Zaino, ports, volumes, two-phase boot), use the [Z3 Stack](/zcash-tech/z3-stack) page and the [Z3 repository](https://github.com/ZcashFoundation/z3). For consensus-node background, see [Full Nodes](/zcash-tech/full-nodes) and [Zebra Full Node](/zcash-tech/zebra-full-node).
 
+> **December 2026: the mainnet and testnet commands below need newer images than Z3's defaults.** Z3's `docker-compose.yml` was last changed in August 2026. Its Zebra 6.2.3, Zaino 0.6.0 and Zallet beta.1 all predate [NU7](/zcash-tech/nu7) and [NU8](/zcash-tech/nu8). The first releases that follow NU8 are Zebra 8.0.0, Zaino 0.12.0 and Zallet v0.1.0-beta.5. Changing only the Zebra image doesn't fix the wallet: Z3 starts Zallet as `zallet-zaino`, a binary that Zallet dropped in beta.4. Regtest isn't affected, because Z3's local chain only schedules upgrades up to NU6.3. See the status note on [Z3 Stack](/zcash-tech/z3-stack).
+
 `zcashd` reached end of life on 18 July 2026. New operator work should target Zebra (or [Zakura](/zcash-tech/zakura-node)) plus a wallet/indexer, not `zcashd`.
 
 ---
@@ -84,7 +86,7 @@ Validation and indexing are different jobs.
 
 ### Zaino (what Z3 ships)
 
-Zaino reads Zebra and serves a lightwalletd-compatible gRPC API plus a JSON-RPC proxy. Zallet does **not** need the standalone Zaino container; it embeds Zaino libraries and talks to Zebra over JSON-RPC. Start standalone Zaino when you want external light wallets, explorers, or faucets:
+Zaino reads Zebra and serves a lightwalletd-compatible gRPC API plus a JSON-RPC proxy. Zallet does **not** need the standalone Zaino container: the beta.1 that Z3 pins embeds Zaino libraries and talks to Zebra over JSON-RPC, and from beta.4 on, Zallet only reads Zebra's state directly. Start standalone Zaino when you want external light wallets, explorers, or faucets:
 
 ```bash
 docker compose --env-file .env.mainnet --profile indexer up -d
@@ -160,4 +162,4 @@ Zaino gRPC is plaintext h2c on all networks. Terminate TLS at a reverse proxy if
 * [Zallet Book](https://zcash.github.io/zallet/)
 * [Ztreamer](https://github.com/zcashlabs/ztreamer)
 
-**Last updated:** September 2026
+**Last updated:** December 2026

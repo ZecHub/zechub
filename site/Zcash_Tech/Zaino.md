@@ -87,6 +87,8 @@ docker compose --env-file .env.<network> --profile indexer up -d
 
 Run the normal Z3 setup first and wait for Zebra to sync before starting dependent services on mainnet or testnet.
 
+> **December 2026: Z3's default images can't follow mainnet or testnet.** They were last changed in August 2026 and predate [NU7](/zcash-tech/nu7) and [NU8](/zcash-tech/nu8). Zebra follows both upgrades from 8.0.0 and Zaino follows NU8 from [0.12.0](https://github.com/umbriel-sys/zaino/releases/tag/zainod-0.12.0), but Z3 pins Zebra 6.2.3 and Zaino 0.6.0. Regtest isn't affected, because Z3's local chain only schedules upgrades up to NU6.3. See the status note on [Z3 Stack](/zcash-tech/z3-stack).
+
 Zaino exposes two kinds of network services. The gRPC service is the lightwallet-facing API. The JSON-RPC service is intended for loopback or trusted private networks unless an external layer provides protection. Do not expose an unauthenticated or unencrypted JSON-RPC endpoint to the public internet.
 
 ## Common Mistakes
