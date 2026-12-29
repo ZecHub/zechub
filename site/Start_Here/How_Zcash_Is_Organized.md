@@ -82,7 +82,7 @@ The work today is spread across independent organizations, each owning a clear p
 
 ### Funding
 
-10. Zcash Community Grants funds independent contributors and community projects from a portion of the block reward, spreading work across many teams beyond the core organizations. See [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants).
+10. Zcash Community Grants funds independent contributors and community projects from its existing treasury (its 8% share of the block reward ended at NU8 in December 2026), spreading work across many teams beyond the core organizations. See [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants).
 11. The Financial Privacy Foundation supports the Zcash ecosystem and community projects. See [Financial Privacy Foundation](https://zechub.wiki/zcash-organizations/financial-privacy-foundation).
 
 All of these organizations maintain open source repositories, so their work can be read, checked, and built on by anyone. And the organizations are not the whole story. Many significant contributions come from individuals and from contracted companies funded through grants, rather than from the core organizations alone. Alongside them sit wallet teams, regional communities, independent developers, and investors who hold and support ZEC without building the protocol. The list above is the backbone, not the full picture.

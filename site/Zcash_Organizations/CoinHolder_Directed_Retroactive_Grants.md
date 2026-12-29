@@ -8,7 +8,7 @@ The program runs quarterly until the 3rd halving (~2028). Funds are held in mult
 
 ---
 
-Grants are **retroactive only** - rewarding past contributions (e.g., development, integrations, community building). Prospective work should apply to Zcash Community Grants (ZCG, 8% of rewards).
+Grants are **retroactive only** - rewarding past contributions (e.g., development, integrations, community building). Prospective work should apply to Zcash Community Grants (ZCG), which is funded from its existing treasury since its 8% share of block rewards ended at NU8.
 
 ---
 

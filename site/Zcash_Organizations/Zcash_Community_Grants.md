@@ -30,7 +30,7 @@ The Zcash Community Grants is an independent organization from the Electric Coin
 
 ## Funding
 
-Zcash Community Grants receives 8% of the block subsidy, under the funding model established at NU6.1 by [ZIP 1016](https://zips.z.cash/zip-1016). The stream began when the earlier [ZIP 1015](https://zips.z.cash/zip-1015) stream expired, and runs until Zcash's third halving at block 4,406,400 under the current block spacing. ZCG uses these funds to support independent teams across the Zcash ecosystem.
+Zcash Community Grants no longer receives a share of new block rewards. From NU6.1 it was paid 8% of the block subsidy under [ZIP 1016](https://zips.z.cash/zip-1016), which continued the earlier [ZIP 1015](https://zips.z.cash/zip-1015) stream. That stream ended when [NU8](/zcash-tech/nu8) activated at block 3,685,000 on 17 December 2026, and the same 8% now goes to the Future Dev and Legal Defense Fund Lockbox ([ZIP 1018](https://zips.z.cash/zip-1018)). ZCG continues to operate from its existing treasury and uses these funds to support independent teams across the Zcash ecosystem.
 
 ## Resources
 
