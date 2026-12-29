@@ -56,7 +56,7 @@ Después de NU8 ya no se puede introducir nada nuevo en el pool de Sapling ([ZIP
 
 El motivo es que las notas de Sapling no se pueden recuperar después de una ruptura cuántica. Cerrar la entrada impide que el pool crezca y permite que los desarrolladores se centren en Ironwood. Zcash ya lo ha hecho antes. Sprout dejó de aceptar monedas nuevas en Canopy, y Orchard en NU6.3.
 
-Tus monedas de Sapling no están congeladas.
+Tus monedas de Sapling no están congeladas por NU8. Una propuesta aparte pausaría todos los gastos de Sapling a partir del 12 de enero de 2027. Aún no se ha decidido. Consulta [Moving ZEC Out of Sapling](/using-zcash/moving-out-of-sapling) para saber qué hacer antes de esa fecha.
 
 ### Un nuevo formato de transacción, v7
 
@@ -86,7 +86,7 @@ Por ahora, nada. Cuando se publique una actualización de tu billetera compatibl
 2. Traslada las monedas transparentes a tu nueva dirección poscuántica.
 3. Traslada las monedas de Sapling a Ironwood con la herramienta de migración que ofrezca tu billetera.
 
-Las monedas antiguas se pueden seguir gastando, así que no hay prisa.
+Las monedas transparentes antiguas se pueden seguir gastando, así que no hay prisa por gastarlas. Sapling es diferente: se propone una pausa para el 12 de enero de 2027, así que [traslada Sapling monedas](/using-zcash/moving-out-of-sapling) antes de esa fecha.
 
 ### Si desarrollas una billetera
 
@@ -110,7 +110,7 @@ Las recompensas de bloque ya no se pueden pagar a Sapling, y deja de funcionar e
 
 Una encuesta independiente a los titulares de monedas se realizó desde el 5 de diciembre hasta las 8:00 a. m. EST del 8 de diciembre de 2026 (el [anuncio](https://x.com/ZakuraZcash/status/2129364079995478024) lo hizo Zakura). Planteó tres preguntas: firmas basadas en hash para transacciones transparentes, una pausa temporal de Ironwood si se demuestra una vulnerabilidad y la desactivación de los depósitos en Sapling. Participaron alrededor de 1,63 millones de ZEC, y cada propuesta recibió más del 99,5 % de votos afirmativos ([The Block](https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502), [CoinMarketCap](https://coinmarketcap.com/academy/article/zcash-holders-vote-quantum-security-measures)).
 
-La encuesta no es vinculante. ZODL respaldó los objetivos de las tres medidas, pero no avaló la encuesta en sí, y señala que los depósitos en Sapling ya están incluidos en el borrador del alcance de NU8 (la postura de [ZODL en el ZcashCommunity Forum](https://forum.zcashcommunity.com/t/zodls-position-on-the-independent-coinholder-poll/59952)). Los desarrolladores coordinan la actualización mediante ZIP. La pausa de Ironwood era solo una pregunta de la encuesta para casos de emergencia, y NU8 no cuenta con ese interruptor. Consulta [Votación blindada de titulares de monedas](/zcash-tech/shielded-coinholder-voting).
+La encuesta no es vinculante. ZODL respaldó los objetivos de las tres medidas, pero no avaló la encuesta en sí, y señala que los depósitos en Sapling ya están incluidos en el borrador del alcance de NU8 (la postura de [ZODL en el Zcash Community Forum](https://forum.zcashcommunity.com/t/zodls-position-on-the-independent-coinholder-poll/59952)). Los desarrolladores coordinan la actualización mediante ZIP. La pausa de Ironwood era solo una pregunta de la encuesta para casos de emergencia, y NU8 no cuenta con ese interruptor. Consulta [Votación blindada de titulares de monedas](/zcash-tech/shielded-coinholder-voting).
 
 <br/>
 
@@ -118,7 +118,7 @@ La encuesta no es vinculante. ZODL respaldó los objetivos de las tres medidas, 
 
 - **«NU8 hace que todo Zcash sea resistente a la computación cuántica».** Abarca la parte transparente y comienza a cerrar Sapling. El pool blindado totalmente poscuántico llegará en una etapa posterior.
 - **«Mi antigua dirección t pasa a ser segura por sí sola».** La protección solo se aplica a las monedas trasladadas a una nueva dirección poscuántica.
-- **«Mis monedas de Sapling quedarán congeladas».** Se podrá seguir gastándolas y migrándolas después de NU8.
+- **«NU8 congeló mis monedas de Sapling».** Se podrá seguir gastándolas y migrándolas después de NU8. Por separado, se propone una pausa a partir del 12 de enero de 2027, pero aún no se ha decidido.
 - **«La encuesta decidió NU8».** La encuesta no era vinculante. Los ZIP y los desarrolladores establecen la actualización.
 - **«Bonsai es ZIP 248».** Bonsai es ZIP 274. ZIP 248 es el formato de transacción.
 - **«Los bloques volverán a ser más rápidos».** Los bloques siguen durando 25 segundos.

@@ -56,7 +56,7 @@ Baada ya NU8, hakuna kitu kipya kitakachoweza kuingia kwenye bwawa la Sapling ([
 
 Sababu ni kwamba madokezo ya Sapling hayawezi kurejeshwa baada ya kuvunjwa kwa usalama wa quantum. Kufunga njia ya kuingilia kunazuia bwawa kukua na huwawezesha wasanidi programu kuzingatia Ironwood. Zcash imewahi kufanya hivi. Sprout lilifungwa kwa sarafu mpya katika Canopy, na Orchard katika NU6.3.
 
-Sarafu zako za Sapling hazitagandishwa.
+Sarafu zako za Sapling hazitagandishwi na NU8. Pendekezo tofauti lingesitisha matumizi yote ya Sapling kuanzia Januari 12, 2027. Bado halijaamuliwa. Tazama [Kuhamisha ZEC kutoka Sapling](/using-zcash/moving-out-of-sapling) ili kujua cha kufanya kabla ya wakati huo.
 
 ### Muundo mpya wa muamala, v7
 
@@ -86,7 +86,7 @@ Kwa sasa, hakuna unachohitaji kufanya. Pochi yako itakapotoa sasisho lenye usaid
 2. Hamisha sarafu za uwazi kwenye anwani yako mpya ya baada ya quantum.
 3. Hamisha sarafu za Sapling kwenda Ironwood kwa kutumia kifaa cha uhamishaji kinachotolewa na pochi yako.
 
-Sarafu za zamani zitaendelea kutumika, kwa hiyo hakuna haja ya kuharakisha.
+Sarafu za zamani za uwazi zitaendelea kutumika, kwa hiyo hakuna haja ya kuziharakisha. Sapling ni tofauti: kusitishwa kwa muda kunapendekezwa kuanzia Januari 12, 2027, kwa hiyo [hamisheni Sapling sarafu](/using-zcash/moving-out-of-sapling) kabla ya hapo.
 
 ### Ikiwa unatengeneza pochi
 
@@ -116,9 +116,9 @@ Kura hii si ya lazima. ZODL iliunga mkono malengo ya hatua zote tatu lakini haik
 
 ## Makosa ya kawaida
 
-- **“NU8 hufanya Zcash yote kuwa salama dhidi ya quantum.”** Inahusu upande wa uwazi na inaanza kufunga Sapling. Bwawa la faragha lililo salama kikamilifu dhidi ya quantum ni hatua ya baadaye.
+- **“NU8 hufanya Zcash yote kuwa salama dhidi ya quantum.”** Inahusu upande wa uwazi na inaanza kufunga Sapling. Bwawa la faragha lililo salama kikamilifu baada ya quantum ni hatua ya baadaye.
 - **“Anwani yangu ya zamani ya t inakuwa salama yenyewe.”** Sarafu zinazohamishiwa kwenye anwani mpya ya baada ya quantum pekee ndizo hupata ulinzi.
-- **“Sarafu zangu za Sapling zitagandishwa.”** Kutumia na kuhamisha sarafu kutaendelea kufanya kazi baada ya NU8.
+- **“NU8 iligandisha sarafu zangu za Sapling.”** Matumizi na uhamishaji wa sarafu vitaendelea kufanya kazi baada ya NU8. Kusitisha shughuli kuanzia Januari 12, 2027 kumependekezwa kando na bado hakujapitishwa.
 - **“Kura iliamua NU8.”** Kura haikuwa ya lazima. ZIPs na wasanidi programu ndio huweka uboreshaji.
 - **“Bonsai ni ZIP 248.”** Bonsai ni ZIP 274. ZIP 248 ni muundo wa muamala.
 - **“Blocks zitaongezeka kasi tena.”** Blocks zitabaki kuwa za sekunde 25.

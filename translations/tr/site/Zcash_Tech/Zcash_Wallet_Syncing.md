@@ -1,134 +1,135 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Zcash_Wallet_Syncing.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Zcash Cüzdan Senkronizasyonu
 
-> Senkronizasyon, bir cüzdanın kendi korumalı fonlarını bulma yöntemidir. Yavaştır; çünkü Zcash aramayı bir sunucuya yaptıramaz, bu yüzden her cüzdan işin bir kısmını kendisi yapmak zorundadır.
+> Senkronizasyon, bir cüzdanın kendi korumalı fonlarını bulma yöntemidir. Yavaştır, çünkü Zcash arama işini bir sunucuya yaptıramaz; bu yüzden her cüzdan işin bir kısmını kendisi yapmak zorundadır.
 
 ## Kısaca
 
-- Bir sunucu, korumalı bakiyeyi Bitcoin'de olduğu gibi sorgulayamaz; çünkü korumalı işlemler ayrıntılarını gizler.
-- Hafif cüzdanlar, lightwalletd gibi bir sunucudan küçük ve kompakt bloklar indirir, ardından ilgili verileri anahtarlarıyla yerel olarak çözer.
-- Bu blokları çözmek ve işlemek zaman alır; bu nedenle cüzdanlar daha erken harcama yapabilmeniz için daha hızlı yöntemler kullanır.
-- Bu yöntemlerin çoğu hız karşılığında daha fazla bellek veya işlem gücü kullanır.
+- Bir sunucu, Bitcoin'de olduğu gibi korumalı bakiyeyi sorgulayamaz; çünkü korumalı işlemler ayrıntılarını gizler.
+- Hafif cüzdanlar, lightwalletd gibi bir sunucudan küçük kompakt bloklar indirir ve ilgili verilerin şifresini kendi anahtarlarıyla yerel olarak çözer.
+- Bu blokların şifresini çözmek ve işlemek zaman alır; bu nedenle cüzdanlar daha erken harcama yapabilmeniz için daha hızlı yöntemler kullanır.
+- Bu yöntemlerin çoğu, hız karşılığında daha fazla bellek veya işlem gücü kullanır.
 
-## Senkronizasyon neden zor?
+## Senkronizasyon neden zor
 
-Zcash, işlem ayrıntılarını dışarıdan gizlemek için sıfır bilgi kanıtları kullanır. Zinciri kilitli kutularla dolu dev bir posta odası gibi düşünün. Şeffaf bir coin söz konusu olduğunda görevli etiketleri okuyup hangi kutuların size ait olduğunu söyleyebilir. Zcash söz konusu olduğunda etiketler gizlidir; bu nedenle cüzdanınız anahtarlarını alıp kutuları sessizce kendisi denemek zorundadır.
+Zcash, işlem ayrıntılarını dışarıdan gizlemek için sıfır bilgi kanıtları (zero-knowledge proofs) kullanır. Zinciri, kilitli kutularla dolu dev bir posta odası olarak düşünün. Şeffaf bir coin söz konusu olduğunda görevli etiketleri okuyabilir ve hangi kutuların size ait olduğunu söyleyebilir. Zcash söz konusu olduğunda etiketler gizlidir; bu yüzden cüzdanınız anahtarlarını alıp kutuları sessizce tek tek denemek zorundadır.
 
-Hafif bir cüzdan blokzincirin tamamını saklamaz. Bir sunucuya güvenir, ancak sunucu işlem ayrıntılarını göremez ve bu yüzden “”Bakiyem ne kadar?”” sorusunu yanıtlayamaz. Zcash bu işi bölerek çözer:
+Hafif bir cüzdan, blokzincirin tamamını saklamaz. Bir sunucuya dayanır; ancak sunucu işlem ayrıntılarını göremez, bu yüzden “bakiyem ne kadar?” sorusunu yanıtlayamaz. Zcash bu işi şu şekilde bölüştürür:
 
-1. **Kompakt bloklar.** lightwalletd gibi bir sunucu, tam bir düğümden veri alır ve cüzdanın işlemlerini belirlemesi için gerekenleri tutar. Bu kompakt bloklar tam bloklardan çok daha küçüktür.
-2. **Yerel çözme.** Cüzdan kompakt blokları indirir ve her korumalı çıktıyı kendi anahtarlarıyla çözmeyi dener. Çözülenler, cüzdanın ödemeleridir. Buna deneme yoluyla çözme denir.
-3. **Yerel kayıt tutma.** Bir note harcamak için cüzdan ayrıca bir tanık tutar; bu, note'un taahhüt ağacında bulunduğunu gösteren bir kanıttır. Tanıkları güncel tutmak da senkronizasyon işinin bir parçasıdır.
+1. **Kompakt bloklar.** lightwalletd gibi bir sunucu, tam bir düğümden veri alır ve cüzdanın işlemlerini belirlemesi için gerekenleri tutar. Bu kompakt bloklar, tam bloklardan çok daha küçüktür.
+2. **Yerel şifre çözme.** Cüzdan kompakt blokları indirir ve her korumalı çıktının şifresini kendi anahtarlarıyla çözmeye çalışır. Şifresi çözülenler, cüzdanın ödemeleridir. Buna deneme yoluyla şifre çözme denir.
+3. **Yerel kayıt tutma.** Bir note'u harcamak için cüzdan ayrıca bir tanık tutar; bu, note'un kriptografik taahhüt ağacında bulunduğunun kanıtıdır. Tanıkları güncel tutmak, senkronizasyon işinin bir parçasıdır.
 
-<div className="my-5 mx-auto" style={{ maxWidth: 640 }}><img src="/content-images/wallet-sync-merkle-tree.svg" alt="Bir Merkle ağacı: Sekiz işlem tek tek, ardından ikili gruplar hâlinde tek bir kök özet oluşana kadar hash'lenir" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
+<div className="my-5 mx-auto" style={{ maxWidth: 640 }}><img src="/content-images/wallet-sync-merkle-tree.svg" alt="Bir Merkle ağacı: sekiz işlem ayrı ayrı özetlenir, ardından ikili gruplar halinde tek bir kök özet elde edilene kadar birleştirilir" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
-Kompakt blokların işlenmesi bile zaman alır; özellikle bloklar çok sayıda işlem içerdiğinde. Aşağıdaki her yöntem bu bekleme süresini kısaltmanın farklı bir yoludur. Sunucu tarafı için [Hafif Cüzdan Düğümleri](/zcash-tech/lightwallet-nodes) sayfasına bakın.
+Kompakt blokların işlenmesi bile zaman alır; özellikle bloklarda çok sayıda işlem olduğunda. Aşağıdaki yöntemlerin her biri bu bekleme süresini kısaltmanın farklı bir yoludur. Sunucu tarafı için [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) sayfasına bakın.
 
 ## Yöntemlere genel bakış
 
 | Yöntem | Temel fikir | Nerede kullanılıyor | Durum |
 |---|---|---|---|
-| Doğrusal olmayan tarama ve senkronizasyondan önce harcama | Harcanabilir note'ların bulunma olasılığının en yüksek olduğu aralıkları önce taramak | Zcash Android SDK (kararsız özellik), Zingo'ün [Pepper Sync](/zcash-tech/pepper-sync) | Pepper Sync yayımlandı; SDK özelliği README dosyasına göre hâlâ geliştiriliyordu |
-| Slipstream | Paralel blok indirme, seyrek bir kriptografik taahhüt ağacı ve yazma sonrası kalıcılaştırma | Zodl'ün arkasındaki şirket olan Znewco tarafından yayımlandı (AGPL-3.0) | Yayımlandı; kıyaslama sonuçları öz bildirim |
-| Warp Sync | Deneme yoluyla çözmeyi yeniden uygulamak, daha düşük maliyetli tanık güncellemeleri ve sunucu tarafı spam filtresi | Ywallet ve Zkool (“Warp Sync 2”) | Ywallet artık bakımlı değil; Zkool iddialarını kendisi ortaya koyuyor |
-| Blaze Sync | En yeni bloktan geriye doğru taramak ve senkronizasyon aşamalarını paralel çalıştırmak | Zecwallet | Tarihsel: Bakım sorumlusu 2022'de projeden çekildi |
-| DAGSync | Bilinen note'lardan harcanmamış güncel note'lara doğru harcama zincirini izlemek | Jack Grigg (str4d) tarafından Temmuz 2022'de önerildi | Öneri; kullanıma sunulduğu doğrulanmadı |
-| Gizliliği koruyan veri alma | Ne istediğinizi gizlerken yalnızca kendi verinizi almak | [PIR](/zcash-tech/private-information-retrieval), [Tachyon](/zcash-tech/project-tachyon), OMR | Araştırma |
+| Doğrusal olmayan tarama ve senkronizasyon tamamlanmadan harcama | Harcanabilir note'ların bulunma olasılığı en yüksek aralıkları önce taramak | Zcash Android SDK (kararsız özellik), Zingo'ın [Pepper Sync](/zcash-tech/pepper-sync) | Pepper Sync yayımlandı; README'sinde SDK özelliği hâlâ geliştirme aşamasındaydı |
+| Slipstream | Paralel blok getirme, seyrek kriptografik taahhüt ağacı ve yazma ertelemeli kalıcılık | Zodl'ın arkasındaki şirket Znewco tarafından yayımlandı (AGPL-3.0) | Yayımlandı; kıyaslama sonuçları proje tarafından raporlandı |
+| Warp Sync | Deneme yoluyla şifre çözmenin yeniden uygulanması, daha düşük maliyetli tanık güncellemeleri ve sunucu taraflı spam filtresi | Ywallet ve Zkool (“Warp Sync 2”) | Ywallet artık bakımı yapılmıyor; Zkool iddiaları kendisine ait |
+| Blaze Sync | En yeni bloktan geriye doğru tarama ve senkronizasyon aşamalarını paralel yürütme | Zecwallet | Tarihsel: bakım sorumlusu 2022'de geri çekildi |
+| DAGSync | Bilinen note'lardan harcanmamış güncel note'lara doğru harcama zincirini izleme | Jack Grigg'in (str4d) Temmuz 2022 tarihli önerisi | Öneri; kullanıma sunulduğu doğrulanmadı |
+| Gizliliği koruyan getirme | İstediğiniz veriyi ne istediğinizi gizleyerek getirme | [PIR](/zcash-tech/private-information-retrieval), [Tachyon](/zcash-tech/project-tachyon), OMR | Araştırma |
 
-## Senkronizasyondan önce harcama ve doğrusal olmayan tarama
+## Senkronizasyon tamamlanmadan harcama ve doğrusal olmayan tarama
 
-Senkronizasyondan önce harcama, tam senkronizasyonu beklemeden cüzdanı açtıktan kısa süre sonra fonlarınızı harcamanızı sağlar. Bu, blokların doğrusal olmayan bir sırayla taranmasıyla çalışır. Cüzdan, zinciri en eskiden en yeniye işlemek yerine birkaç aralığı tarar ve genellikle eski bloklar indirilmeye devam ederken yeni işlemleri arar. Yeni ve harcanmamış bir note bulursa bu note hemen harcanabilir hâle gelir. Bunun bedeli biraz daha fazla bellek ve işlem gücüdür.
+Senkronizasyon tamamlanmadan harcama, tam senkronizasyonu beklemeden cüzdanı açtıktan kısa süre sonra fonlarınızı harcamanızı sağlar. Bu, blokları doğrusal olmayan bir sırayla tarayarak çalışır. Cüzdan, zinciri en eskiden en yeniye işlemek yerine birkaç aralığı tarar; genellikle eski bloklar inmeye devam ederken yakın tarihli işlemleri arar. Harcanmamış yakın tarihli bir note bulursa bu note hemen harcanabilir hâle gelir. Bunun bedeli biraz daha fazla bellek ve işlem gücüdür.
 
-Zcash Android SDK README dosyası, kararsız özellikleri arasında “”Senkronizasyondan Önce Harcama”” algoritmasını listeler. Kompakt blok işleyicisinin lightwalletd sunucusundan gelen blokları doğrusal olmayan sırada işlediğini ve özelliğin hâlâ geliştirilmekte olduğunu belirtir. Aynı README'de, 4.0.0 sürümünün SDK'nın son sürümü olduğunu belirten bir destek sonu bildirimi de bulunur; bu nedenle cüzdanınızın hangi SDK'yı kullandığını kontrol edin.
+Zcash Android SDK README'si, kararsız özellikleri arasında “Spend-before-Sync” algoritmasını listeler; kompakt blok işlemcisinin lightwalletd sunucusundan gelen blokları doğrusal olmayan sırayla işlediğini belirtir ve özelliğin hâlâ geliştirme aşamasında olduğunu söyler. Aynı README'de, 4.0.0 sürümünün SDK'nın son sürümü olacağını bildiren bir destek sonu duyurusu da bulunur; bu nedenle cüzdanınızın hangi SDK'yı kullandığını kontrol edin.
 
-Zingo'ün [Pepper Sync](/zcash-tech/pepper-sync) uygulaması yayımlanmış bir örneğidir. Bu crate, blok aralıklarına öncelik verir ve en yüksek öncelikli aralığı önce tarar; ayrıca tarama duraklatılıp sürdürülebilir.
+Zingo'ın [Pepper Sync](/zcash-tech/pepper-sync) uygulaması, bu fikrin yayımlanmış bir örneğidir. Bu crate blok aralıklarına öncelik verir ve en yüksek öncelikli aralığı önce tarar; ayrıca tarama duraklatılıp sürdürülebilir.
 
 ## Slipstream
 
-Slipstream, Zcash hafif cüzdanları için Rust ile yazılmış ve Znewco, Inc. (Zcash Open Development Lab) tarafından GitHub üzerindeki zodl-inc organizasyonu altında bakımı yapılan açık kaynaklı bir senkronizasyon motorudur. Kriptografiyi ve cüzdan mantığını değiştirilmemiş librustzcash crate'lerine bırakır ve orkestrasyonu üstlenir: paralel blok indirme, seyrek bir kriptografik taahhüt ağacı, yazma sonrası kalıcılaştırma, zincirin ucunu izleme ve Tor aktarım ilkesi. README dosyası, başvuru yoluyla aynı cüzdan veritabanını ürettiğini belirtir.
+Slipstream, Zcash hafif cüzdanları için Znewco, Inc. (Zcash Open Development Lab) tarafından Rust ile yazılmış ve GitHub üzerindeki zodl-inc organizasyonu tarafından bakımı yapılan açık kaynaklı bir senkronizasyon motorudur. Kriptografi ve cüzdan mantığını değiştirilmemiş librustzcash crate'lerine bırakır ve düzenleme işlerini üstlenir: paralel blok getirme, seyrek kriptografik taahhüt ağacı, yazma ertelemeli kalıcılık, zincirin ucunu izleme ve Tor aktarım politikası. README'si, referans yoluyla aynı cüzdan veritabanını oluşturduğunu belirtir.
 
-README, 4 cihazda tek bir cüzdanla yapılan kıyaslama sonuçlarını içerir. M4 çipli bir MacBook Pro'da senkronizasyonun yaklaşık 20 saniye sürdüğünü, başvuru SDK'sının ise 22 dakika 30 saniye sürdüğünü bildirir. 2016 model bir iPad'de süre 4 dakika 43 saniyeye karşı 1 saat olarak verilmiştir. Bunlar bağımsız testler değil, projenin kendi ölçümleridir ve cüzdana ve cihaza bağlıdır. Proje AGPL-3.0-only lisansıyla sunulur; ticari lisanslar da mevcuttur.
+README'de tek bir cüzdanla dört cihazda yapılan kıyaslamalar yer alır. M4 çipli bir MacBook Pro'da senkronizasyonun referans SDK'daki 22 dakika 30 saniyeye kıyasla yaklaşık 20 saniye sürdüğü; 2016 model bir iPad'de ise 1 saat 4 dakikaya kıyasla 4 dakika 43 saniye sürdüğü raporlanır. Bunlar bağımsız testler değil, projenin kendi ölçümleridir ve kullanılan cüzdana ve cihaza bağlıdır. Proje AGPL-3.0-only lisansına sahiptir; ticari lisanslar da sunulur.
 
-Ayrıca, 25 Haziran 2026 tarihli bir ZecHub bülteninde, Zodl 3.6.0'ın yeni cüzdanları mevcut zincir ucundan senkronize ettiği ve gereksiz taramaları atladığı bildirildi.
+Ayrıca, ZecHub bülteninin 25 Haziran 2026 tarihli sayısında Zodl 3.6.0 sürümünün yeni cüzdanları mevcut zincir ucundan senkronize ettiği ve gereksiz taramayı atladığı bildirildi.
 
 ## Warp Sync
 
-Warp, Ywallet geliştiricisi Hanh tarafından geliştirilen bir senkronizasyon motorudur. Zcash Topluluk Forumu'nda 6 Eylül 2024'te erken erişim duyurusu yapılmış ve Ywallet içindeki motorun yerini alması planlanmıştır. Bu gönderilere göre Warp, deneme yoluyla çözmeyi yeniden uyguladı, yalnızca tanıkları güncellemek için spam note taahhütlerinin gönderilmesini ve hash'lenmesini durdurdu, 32'den fazla çıktı içeren işlemleri atan sunucu tarafı bir spam filtresi kullandı. Ayrıca yoğun blok aralıklarını daha küçük bölümlere ayırdı.
+Warp, Ywallet'ın geliştiricisi Hanh tarafından geliştirilen bir senkronizasyon motorudur. Ywallet içindeki motorun yerini alması için 6 Eylül 2024'te Zcash Community Forum'da erken erişim sürümü duyuruldu. Bu gönderilere göre, deneme yoluyla şifre çözmeyi yeniden uyguladı; yalnızca tanıkları güncellemek için spam note taahhütlerini göndermeyi ve özetlemeyi durdurdu; ayrıca 32'den fazla çıktı içeren işlemleri eleyen sunucu taraflı bir spam filtresi kullanıyor. Ağır blok aralıklarını daha küçük bölümlere de ayırıyor.
 
-Geliştiricinin kendi testinde, yerel sunucuyla bir cüzdanı Sapling etkinleştirmesinden itibaren yaklaşık 5 dakikada senkronize etti; spam filtresi olmadan bu süre 1 saat 26 dakikaydı. Bir forum kullanıcısı, uzak sunucuyla Intel i7'de yaklaşık 8 dakika sürdüğünü bildirdi. Aynı testte filtre 7 işlemi yanlışlıkla attı; bu da filtrelemenin getirdiği ödünleşimi gösteriyor. Bu rakamlar geliştiriciyle bir kullanıcının bildirimleridir, bağımsız kıyaslama sonucu değildir. [forum başlığı](https://forum.zcashcommunity.com/t/warp-the-next-engine-for-ywallet/48722) ve [Warp Sync](https://ywallet.app/warp/) sayfalarına bakın.
+Geliştiricinin kendi testinde, cüzdanı Sapling etkinleştirmesinden itibaren yerel sunucuyla Mac Air M1 üzerinde yaklaşık 5 dakikada senkronize etti; spam filtresi olmadan bu süre 1 saat 26 dakikaydı. Bir forum kullanıcısı, uzak sunucuyla Intel i7 üzerinde yaklaşık 8 dakika sürdüğünü bildirdi. Aynı testte filtre 7 işlemi de yanlışlıkla eledi; bu, filtrelemenin ödünleşimini gösteriyor. Bu rakamlar geliştiriciyle bir kullanıcıya aittir, bağımsız kıyaslama sonuçları değildir. [forum thread](https://forum.zcashcommunity.com/t/warp-the-next-engine-for-ywallet/48722) ve [Warp Sync](https://ywallet.app/warp/) sayfalarına bakın.
 
-> Ywallet artık bakımlı değildir ve Ironwood için güncellenmeyecektir; bu nedenle bugün yüklemeniz gereken bir cüzdan değildir. Yerine geçen ürün Zkool'tür. Kendini Ywallet'ün devamı olarak tanımlar ve “”Warp Sync 2”” ile senkronize olduğunu belirtir. Bu hız iddiası geliştiricilerin kendi iddiasıdır.
+> Ywallet artık desteklenmiyor ve Ironwood için güncellenmeyecek; bu nedenle bugün kurulacak bir cüzdan değil. Yerini alan Zkool, kendisini Ywallet’ın halefi olarak tanımlıyor ve “”Warp Sync 2”” ile eşitlendiğini söylüyor. Bu hız iddiası geliştiricilerin kendi iddiasıdır.
 
 ## Blaze Sync
 
-Zecwallet ekibi tarafından geliştirilen Blaze Sync, blokzinciri en yeni bloktan başlayarak geriye doğru tarıyordu. Böylece cüzdan, alınan note'lardan önce harcanan note'ları bulabiliyor ve tam senkronizasyonu beklemeden harcanmamış note'ları kullanılabilir hâle getirebiliyordu. Ayrıca senkronizasyon aşamalarını (blokları indirme, deneme yoluyla çözme ve tanıkları güncelleme) birbirinden ayırıp paralel çalıştırıyordu; bu da hız karşılığında daha fazla bellek ve CPU kullanıyordu. Bu artık tarihsel bir bilgidir: Mayıs 2022'de Zecwallet'in bakım sorumlusu projeden çekildiğini duyurdu ve yeni bir ekip çıkmazsa cüzdanın sonraki 6 ay içinde kullanımdan kaldırılacağını söyledi ([forum başlığı](https://forum.zcashcommunity.com/t/future-of-zecwallet/41681)). Haziran 2022'de zingolabs organizasyonu altında bir topluluk çatallanması ortaya çıktı.
+Zecwallet ekibi tarafından geliştirilen Blaze Sync, en yeni bloktan başlayarak blokzinciri geriye doğru tarıyordu. Böylece cüzdan, alınan note'lardan önce harcanan note'ları bulabiliyor ve tam senkronizasyonu beklemeden harcanmamış note'ları kullanılabilir hâle getirebiliyordu. Ayrıca senkronizasyon aşamalarını (blokları indirme, deneme yoluyla şifre çözme ve tanıkları güncelleme) birbirinden ayırıp paralel yürütüyordu; hız karşılığında daha fazla bellek ve CPU kullanıyordu. Bu tarihsel bir bilgidir: Mayıs 2022'de Zecwallet'ın bakım sorumlusu geri çekildiğini duyurdu ve yeni bir ekip çıkmazsa cüzdanın sonraki 6 ay içinde kullanımdan kaldırılacağını söyledi ([forum thread](https://forum.zcashcommunity.com/t/future-of-zecwallet/41681)). Haziran 2022'de zingolabs organizasyonu altında bir topluluk çatallaması yayımlandı.
 
 ## DAGSync
 
-DAGSync, Jack Grigg (str4d) tarafından 20 Temmuz 2022'de önerilen bir cüzdan senkronizasyon algoritmasıdır. Cüzdanın işlemleri yönlü çevrimsiz bir grafik (DAG) oluşturur: Fonlar kaynak işlemlerden harcamalara, oradan da harcanmamış note'lara akar. DAGSync, zinciri doğrusal olarak taramak yerine bilinen note'lardan cüzdanın güncel harcanmamış note'larına doğru harcama zincirini hedefli çözümeyle izler. Amaç, bakiyenin harcanabilir alt sınırını daha erken sunmak ve tam bakiyeyi daha sonra kesinleştirmektir. Yazı yayımlandığında ECC çekirdek ekibinin bunu Zcash Rust crate'lerinde uygulamakta olduğu belirtilmişti. Yazı, özelliğin kullanıma sunulup sunulmadığını söylemiyor; bu sayfa da bunu doğrulayamadı. [özgün yazıya](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/) bakın.
+DAGSync, Jack Grigg (str4d) tarafından 20 Temmuz 2022'de önerilen bir cüzdan senkronizasyon algoritmasıdır. Bir cüzdanın işlemleri yönlü çevrimsiz bir grafik (DAG) oluşturur: fonlar kaynak işlemlerden harcamalar yoluyla harcanmamış note'lara akar. DAGSync, zinciri doğrusal taramak yerine bilinen note'lardan cüzdanın mevcut harcanmamış note'larına doğru bu harcama zincirini izler ve hedefli şifre çözme kullanır. Amaç, harcanabilir bakiyenin alt sınırını daha erken sunup tam bakiyeyi daha sonra kesinleştirmektir. Yazı yayımlandığında, ECC çekirdek ekibinin bunu Zcash Rust crate'lerinde uygulamakta olduğu belirtilmişti. Yazı, özelliğin kullanıma sunulup sunulmadığını söylemiyor; bu sayfada da doğrulanamadı. [original post](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/) sayfasına bakın.
 
-<div className="my-5 mx-auto" style={{ maxWidth: 380 }}><img src="/content-images/wallet-sync-dag.svg" alt="Okların yalnızca ileri yönü gösterdiği ve bir düğüme geri dönmediği, a'dan e'ye kadar 5 düğümlü yönlü çevrimsiz bir grafik" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
+<div className="my-5 mx-auto" style={{ maxWidth: 380 }}><img src="/content-images/wallet-sync-dag.svg" alt="Okların yalnızca ileriye yöneldiği ve hiçbir düğüme geri dönmediği; a'dan e'ye beş düğüm içeren yönlü çevrimsiz bir grafik" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
 ## 25 saniyelik bloklar senkronizasyonu yavaşlatır mı?
 
-NU7 hedef blok süresini 75 saniyeden 25 saniyeye düşürdü; bu nedenle cüzdanlar 3 kat daha fazla blok görür. 25 saniyelik öneri için yayımlanan bir topluluk kıyaslaması, Zodl'ün Swift SDK'sında (v0.18.1-beta) bir iPhone 17 simülatöründe, gerçek ana ağ işlemlerinin kullanıldığı sahte bir lightwalletd ile tarama süresini ölçtü. Orchard eylemlerinin sayısı aynı kaldığında blok sayısının 3 katına çıkması tarama süresine yaklaşık 18 milisaniye (yaklaşık %2) ekledi. Yazar, tarama maliyetinin blok sayısından çok eylem sayısıyla ilişkili olduğu sonucuna vardı. Yazar öneriyi birlikte yazmış, gerçek donanımda değil simülatörde test yapmış ve indirme süresini ölçmemiştir; bu nedenle sonucu sınırlı olarak değerlendirin ([HackMD](https://hackmd.io/@FK8-oLpkSJ6U-VQEemQY7A/HkqDYuy2bg)).
+NU7, hedef blok süresini 75 saniyeden 25 saniyeye düşürdü; bu yüzden cüzdanlar 3 kat fazla blok görüyor. 25 saniyelik blok önerisi için yayımlanan bir topluluk kıyaslaması, Zodl'ın Swift SDK'sında (v0.18.1-beta) bir iPhone 17 simülatöründe tarama süresini ölçtü ve gerçek mainnet işlemlerini içeren sahte bir lightwalletd kullandı. Orchard eylem sayısı aynı tutulduğunda blok sayısının 3 katına çıkması tarama süresine yaklaşık 18 milisaniye (%2 civarı) ekledi. Yazar, tarama maliyetinin blok sayısını değil eylem sayısını izlediği sonucuna vardı. Önerinin ortak yazarlarından olan yazar testi gerçek donanımda değil simülatörde yaptı ve indirme süresini ölçmedi; bu nedenle sonucu sınırlı kabul edin ([HackMD](https://hackmd.io/@FK8-oLpkSJ6U-VQEemQY7A/HkqDYuy2bg)).
 
 ## Daha hızlı taramanın ötesinde
 
-Daha hızlı taramada bile cüzdan çok miktarda veriyi işler. İki çalışma alanı bu ihtiyacı ortadan kaldırmaya çalışıyor.
+Daha hızlı tarama bile cüzdanın çok fazla veriye dokunması anlamına gelir. İki çalışma alanı bundan kaçınmaya çalışıyor.
 
-- **Gizliliği koruyan veri alma.** Zcash Foundation, cüzdan kullanıcılarını etkileyen yakın tarihli performans sorunlarını çözüp çözemeyeceğini görmek için [Oblivious Message Retrieval (OMR)](https://zfnd.org/oblivious-message-retrieval/) üzerine çalıştı. [Özel bilgi erişimi](/zcash-tech/private-information-retrieval), sunucu hangi öğeyi istediğinizi öğrenmeden cüzdanın bir öğeyi almasını sağlar.
-- **Ödeme ayrıntılarını zincir dışına taşıma.** [Proje Tachyon](/zcash-tech/project-tachyon), ödeme sırlarını iletmek için blokzincirin kullanımını bırakmayı öneriyor; böylece cüzdanların deneme yoluyla çözme yapması hiç gerekmeyecek. Henüz kullanıma sunulmadı.
+- **Gizliliği koruyan getirme.** Zcash Foundation, cüzdan kullanıcılarını etkileyen güncel performans sorunlarını çözmeye yardımcı olup olamayacağını görmek için [Oblivious Message Retrieval (OMR)](https://zfnd.org/oblivious-message-retrieval/) yöntemini inceledi. [Private information retrieval](/zcash-tech/private-information-retrieval), cüzdanın sunucuya hangi öğeyi istediğini bildirmeden bir öğe getirmesini sağlar.
+- **Ödeme ayrıntılarını zincir dışına taşıma.** [Project Tachyon](/zcash-tech/project-tachyon), ödeme sırlarını iletmek için blokzinciri kullanmayı bırakmayı amaçlayan bir öneridir; böylece cüzdanların deneme yoluyla şifre çözmesi gerekmez. Henüz kullanıma açık değildir.
 
-Zcash Security'nin [ölçeklenebilir özel mesajlaşma](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/) hakkındaki yazısı da aynı sorunu ele alıyor. Bazı cüzdanlar, bir adrese ait olanlar dışındaki tüm memo verilerini de indirir; bu, gizliliği artırırken ek kaynak kullanımı gerektirir.
+Zcash Security'nin [scalable private messaging](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/) başlıklı yazısı da aynı sorunu ele alır. Bazı cüzdanlar ayrıca bir adrese ait olanlar dışındaki tüm memo verilerini indirir; bu, daha fazla kaynak kullanımı pahasına gizliliği artırır.
 
 ## Sık yapılan hatalar
 
-- **Sunucunun bakiyenizi bildiğini varsaymak.** Sunucu yalnızca kompakt blokları iletir. Cüzdanınız bunları kendi anahtarlarıyla yerel olarak çözer ve yorumlar.
-- **Senkronizasyonu çok erken durdurmak.** Bazı yöntemler senkronizasyon tamamlanmadan yeni harcanabilir fonları kullanılabilir kılar; ancak eski geçmiş ve note'lar hâlâ işleniyor olabilir.
-- **Zcash senkronizasyonunu şeffaf Zincir senkronizasyonuyla karşılaştırmak.** Daha yavaş olması, gizliliği korumanın bedeli olabilir. Cüzdan, herkese açık bir coin sunucusunun hesabınızı açıkça okuyarak yapacağı işi üstlenir.
+- **Sunucunun bakiyenizi bildiğini varsaymak.** Sunucu yalnızca kompakt blokları iletir. Cüzdanınız bunların şifresini kendi anahtarlarıyla yerel olarak çözer ve yorumlar.
+- **Senkronizasyonu çok erken durdurmak.** Bazı yöntemler, senkronizasyon tamamlanmadan yakın tarihli harcanabilir fonları kullanıma açar; ancak eski geçmiş ve note'lar hâlâ işleniyor olabilir.
+- **Zcash senkronizasyonunu şeffaf Zincir senkronizasyonuyla karşılaştırmak.** Daha yavaş bir yöntem, gizliliği korumanın bedeli olabilir. Cüzdan, halka açık coin sunucusunun hesabınızı açıkça okuyarak yapacağı işi üstlenir.
 
 ## Sık sorulan sorular
 
-<FaqItem q="Cüzdanımın senkronizasyonu neden bu kadar uzun sürüyor?">
+<FaqItem q="Why does my wallet take so long to sync?">
 
-Cüzdan, korumalı çıktıları kendisi çözmeyi denemek zorundadır ve gereken çaba, aldığınız ödeme sayısına değil zincirin boyutuna bağlıdır. Bir süredir kapalı olan cüzdanın tamamlaması gereken daha çok işlem vardır.
-
-</FaqItem>
-
-<FaqItem q="Senkronizasyon sırasında sunucu bakiyemi öğrenir mi?">
-
-Hayır. Sunucu kompakt blokları gönderir ve hangi çıktıların sizin için çözüldüğünü görmez. Hafif cüzdan sunucusunun görebildiği diğer bilgiler [Hafif Cüzdan Düğümleri](/zcash-tech/lightwallet-nodes) sayfasında ele alınır.
+Cüzdan, korumalı çıktıların şifresini kendisi çözmeye çalışmak zorundadır ve gereken çaba, aldığınız ödeme sayısına değil Zincir'in boyutuna bağlıdır. Bir süredir kapalı olan cüzdanın telafi etmesi gereken daha fazla veri vardır.
 
 </FaqItem>
 
-<FaqItem q="Senkronizasyon bitmeden harcama yapabilir miyim?">
+<FaqItem q="Does the server learn my balance when I sync?">
 
-Doğrusal olmayan tarama yapan cüzdanlarda, evet; cüzdanın zaten bulduğu note'ları harcayabilirsiniz. Eski geçmiş hâlâ yükleniyor olabilir.
+Hayır. Sunucu kompakt blokları gönderir ve hangi çıktıların sizin için çözüldüğünü görmez. Hafif cüzdan sunucusunun gözlemleyebilecekleri [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) sayfasında ele alınır.
 
 </FaqItem>
 
-<FaqItem q="Senkronizasyon hızlanacak mı?">
+<FaqItem q="Can I spend before the sync finishes?">
 
-Birkaç ekip bu konu üzerinde çalışıyor ve bazıları kıyaslama sonuçlarını yayımlıyor; ancak bu rakamlar projelerin kendi ölçümleridir. Gizliliği koruyan veri alma ve Tachyon gibi taramayı tamamen önleyen yaklaşımlar araştırma veya öneri aşamasındadır ve henüz kullanıma sunulmamıştır.
+Doğrusal olmayan tarama yapan cüzdanlarda, cüzdanın bulduğu note'lar için evet. Eski geçmiş hâlâ yükleniyor olabilir.
+
+</FaqItem>
+
+<FaqItem q="Will syncing get faster?">
+
+Birkaç ekip bu konu üzerinde çalışıyor ve bazıları kıyaslama sonuçları yayımlıyor; ancak bu rakamlar projelerin kendi ölçümleridir. Gizliliği koruyan veri getirme ve Tachyon gibi taramayı tümüyle önleyen yaklaşımlar araştırma veya öneri aşamasındadır ve kullanıma açık değildir.
 
 </FaqItem>
 
 ## İlgili sayfalar
 
-- [Hafif Cüzdan Düğümleri](/zcash-tech/lightwallet-nodes) - hafif cüzdanların dayandığı lightwalletd altyapısı
-- [Görüntüleme Anahtarları](/zcash-tech/viewing-keys) - cüzdanların kendi note'larını tespit edip çözmek için kullandığı anahtarlar
-- [Pepper Sync](/zcash-tech/pepper-sync) - Zingo'ün doğrusal olmayan tarama kullanan senkronizasyon motoru
-- [Özel Bilgi Erişimi](/zcash-tech/private-information-retrieval) - ne istediğinizi açıklamadan veri alma
-- [Proje Tachyon](/zcash-tech/project-tachyon) - deneme yoluyla çözmeyi kaldırmaya yönelik bir öneri
-- [FROST](/zcash-tech/frost) - korumalı ZEC için dağıtık imza yetkisi
+- [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) - hafif cüzdanların dayandığı lightwalletd altyapısı
+- [Viewing Keys](/zcash-tech/viewing-keys) - cüzdanların kendi note'larını tespit etmek ve şifrelerini çözmek için kullandığı anahtarlar
+- [Pepper Sync](/zcash-tech/pepper-sync) - doğrusal olmayan tarama kullanan Zingo senkronizasyon motoru
+- [Private Information Retrieval](/zcash-tech/private-information-retrieval) - istediğiniz veriyi ne istediğinizi açığa çıkarmadan getirme
+- [Project Tachyon](/zcash-tech/project-tachyon) - deneme yoluyla şifre çözmeyi kaldırmaya yönelik bir öneri
+- [Wallet Birthday Height](/using-zcash/wallet-birthday-height) - cüzdanı geri yüklediğinizde taramaya başladığı blok
+- [FROST](/zcash-tech/frost) - korumalı ZEC için dağıtık imzalama yetkisi
 
 ## Kaynaklar
 
-- [Slipstream, GitHub](https://github.com/zodl-inc/slipstream) hakkında
-- [DAGSync: Graf farkındalığına sahip Zcash cüzdanları](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/)
+- [Slipstream hakkında GitHub](https://github.com/zodl-inc/slipstream)
+- [DAGSync: Grafik farkındalığına sahip Zcash cüzdanlar](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/)
 - [Oblivious Message Retrieval](https://zfnd.org/oblivious-message-retrieval/)
-- [Ölçeklenebilir özel para, ölçeklenebilir özel mesajlaşma gerektirir](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/)
+- [Ölçeklenebilir özel para için ölçeklenebilir özel mesajlaşma gerekir](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/)
