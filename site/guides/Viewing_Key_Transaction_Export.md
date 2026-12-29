@@ -113,7 +113,7 @@ jq -n --rawfile q history.graphql '{query: $q}' |
     -H 'content-type: application/json' --data-binary @- > history.json
 ```
 
-Every transaction should show a fee above 0, mining rewards aside. If one shows `"fee": "0"` and no memo, its details didn't download. Zkool fetches the full transactions one at a time after the scan and skips any that fail. Zkool 6.39.0 and older fail on every transaction from block 3,685,000 on. To list any affected:
+Every transaction should show a fee above 0. If one shows `"fee": "0"` and no memo, its details didn't download, and its `value` and `outputs` are missing too. Zkool fetches the full transactions one at a time after the scan and skips any that fail. Zkool 6.39.0 and older fail on every transaction from block 3,685,000 on. If one of those used a transparent address in your key, the sync stops with an error and the export has no transactions after the account's `height`, so check that first. You can repair an export made with an old version: start 6.42.0 on the same data, sync and export again. To list any affected:
 
 ```bash
 jq -r '.data.transactionsByAccount[] | select(.fee == "0") | .txid' history.json
@@ -136,7 +136,7 @@ jq -r '["txid","height","time_utc","net_zec","fee_zec","memos"],
 | Field | Meaning |
 |---|---|
 | `value` | Net change to the account in ZEC, fee included. Negative for sends. |
-| `fee` | Fee in ZEC. On payments you received, the sender paid it and it isn't in `value`. |
+| `fee` | Fee in ZEC. Zkool works it out at the standard rate, so it can be wrong if the sender paid more, and mining rewards show a fee they didn't pay. On payments you received, the sender paid it and it isn't in `value`. |
 | `time` | Block time in UTC, without a timezone marker |
 | `notes` | What the account received in this transaction, including change. Memos sent to you are here. Transparent entries have no address. |
 | `spends` | The account's own notes that this transaction used up |
