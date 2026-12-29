@@ -59,6 +59,7 @@ Check progress: `docker logs -f zebra`
 
 ### Option B — Pre-built binary via cargo binstall
 ```bash
+sudo apt install -y build-essential   # C compiler and linker for cargo install
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 source "$HOME/.cargo/env"
 cargo install cargo-binstall
