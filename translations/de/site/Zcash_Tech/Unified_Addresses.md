@@ -1,115 +1,166 @@
-# Unified Address (ZIP-316) Validierung
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Unified_Addresses.md)
 
-*Dies ist ein Lernleitfaden, kein fertiger Decoder oder eine Zahlungsbibliothek zum Kopieren und Einfügen. Er erklärt, wie eine Unified Address aufgebaut ist, damit du verstehst, was gepflegte Bibliotheken intern tun. Bei allem, was echte Gelder verarbeitet, solltest du dich an die [ZIP-316-Spezifikation](https://zips.z.cash/zip-0316) und die unten verlinkten offiziellen Implementierungen halten.*
+# Validierung einheitlicher Adressen (ZIP 316)
 
----
+## Kurzfassung
 
-## Das große Ganze
+- Eine einheitliche Adresse (UA) ist eine Zeichenfolge, die einen oder mehrere Empfänger enthält: transparent, Sapling oder Orchard.
+- Das Decodieren umfasst vier Schritte: Bech32m, inverse F4Jumble-Transformation, eine Padding-Prüfung und das Parsen der Empfänger.
+- Eine Zeichenfolge kann sich decodieren lassen und trotzdem ungültig sein. ZIP 316 enthält Regeln, die jede Software, die Adressen verarbeitet, durchsetzen muss.
+- Adressen, die mit `u1` beginnen, folgen Revision 0 von ZIP 316, das den Status „Active“ hat. Revision 2 fügt die Präfixe `zu` und `tu` hinzu und ist im Dezember 2026 weiterhin ein Draft.
+- Es gibt keinen Empfängertyp für Ironwood. Seit NU6.3 senden Wallets Zahlungen an einen Orchard-Empfänger an den Ironwood-Pool.
 
-Eine Unified Address (UA) ist eine einzelne Adresszeichenfolge, die mehrere Empfängertypen enthält: **Transparent**, **Sapling**, **Orchard** oder eine Kombination davon. Das zahlende Wallet wählt automatisch den besten unterstützten Empfänger-Pool aus.
+## Grundlagen
 
-Stell dir eine UA als versiegelten Umschlag mit mehreren beschrifteten Karten vor. Jede Karte stellt eine andere Möglichkeit dar, dich zu erreichen. Um eine Adresse zu prüfen, muss eine Anwendung:
+Dies ist ein Lernleitfaden. Er enthält weder einen Decoder noch eine Zahlungslibrary. Wenn reale Gelder verarbeitet werden, folge [ZIP 316](https://zips.z.cash/zip-0316) und verwende die unten verlinkten, gepflegten Implementierungen.
 
-1. **Den Umschlag öffnen:** Die Zeichenfolge dekodieren.
-2. **Den Inhalt entmischen:** Die schützende Vermischung (**F4Jumble**) rückgängig machen.
-3. **Jede Karte lesen:** Einzelne Empfänger extrahieren.
-4. **Protokollregeln durchsetzen:** Einträge gemäß ihrem Typecode-Bereich ignorieren oder ablehnen.
+### Warum das Decodieren von Bech32m nicht ausreicht
 
----
+Eine UA wird in Bech32m geschrieben, aber die darin enthaltenen Bytes sind durcheinandergebracht. Vor der Kodierung wendet ZIP 316 auf die gesamte Nutzlast eine umkehrbare Transformation namens **F4Jumble** an. Jede Änderung an der Nutzlast wirkt sich auf die gesamte Nutzlast aus.
 
-## Warum „einfach Bech32m dekodieren“ nicht genügt
+Dies schützt vor zwei Angriffen. Beim ersten erstellt ein Angreifer eine Adresse, deren erste und letzte Zeichen mit deinen übereinstimmen. Beim zweiten verändert ein Angreifer deine Adresse so, dass sie sich weiterhin decodieren lässt, aber ihren abgeschirmten Empfänger verliert. F4Jumble macht beide Angriffe erheblich aufwendiger.
 
-Eine UA verwendet die Bech32m-Textkodierung, doch allein durch das Dekodieren von Bech32m werden die nutzbaren Empfänger nicht offengelegt.
+Der Schutz funktioniert nur, wenn deine Software jeden Decodierschritt und jede Prüfung ausführt.
 
-ZIP-316 vermischt die Nutzlast vor der Kodierung absichtlich mit **F4Jumble**. F4Jumble stellt sicher, dass bereits die Änderung eines einzigen Zeichens in der Adresse die dekodierte Ausgabe vollständig verändert. Das verhindert Angriffe auf die Formbarkeit von Adressen, bei denen ein Angreifer Bytes in der Mitte einer Adresse austauscht, während Präfix und Suffix weiterhin gültig aussehen.
+### Schritt 1: Bech32m decodieren und das Netzwerk prüfen
 
-> **Wichtige Regel:** Der Schutz vor Formbarkeit funktioniert nur, wenn deine Anwendung die vollständige Dekodierungs- und Validierungspipeline ausführt. Eine teilweise Dekodierung entfernt die Sicherheit, behält aber sämtliche Risiken bei.
+- Lies den Human-Readable Part (HRP), den Text vor dem letzten `1`. Für Revision 0 lautet er im Mainnet `u` und im Testnet `utest`. Mainnet-Adressen beginnen mit `u1`.
+- Prüfe die Bech32m-Prüfsumme. Lehne Zeichenfolgen ab, deren Prüfsumme nur als Bech32 gültig ist.
+- Lehne Zeichenfolgen ab, die Groß- und Kleinbuchstaben mischen.
+- Deaktiviere die 90-Zeichen-Grenze des ursprünglichen Bech32-Standards, da UAs üblicherweise länger sind.
+- Wandle die 5-Bit-Werte in 8-Bit-Bytes um. Übrig gebliebene Bits müssen null sein, und es dürfen höchstens vier sein.
 
----
+### Schritt 2: F4Jumble rückgängig machen
 
-## Die Dekodierungspipeline, Schritt für Schritt
+F4Jumble ist eine Feistel-Konstruktion mit 4 Runden, die auf der Hashfunktion BLAKE2b basiert.
 
-### Schritt 1: Bech32m dekodieren und das Netzwerk prüfen
-- **Menschenlesbarer Teil (HRP):** `u` kennzeichnet das Mainnet; `utest` kennzeichnet das Testnet. *(Mainnet-UAs beginnen mit `u1`, wobei `1` das Bech32-Trennzeichen ist.)*
-- **Längenbegrenzung:** Standard-Bech32m erzwingt eine Begrenzung auf 90 Zeichen. UAs überschreiten diese Grenze typischerweise, daher müssen standardmäßige Längenprüfungen im Decoder deaktiviert werden.
-- Die 5-Bit-Bech32m-Wörter wieder in Standard-8-Bit-Bytes umwandeln.
+- **Eingabelänge:** ZIP 316 akzeptiert 38 bis 4.194.368 Bytes. Revision 0 setzte die Mindestlänge ursprünglich auf 48 Bytes; beide Mindestlängen sind für eine Adresse nach Revision 0 zulässig.
+- **Aufteilung:** Der linke Teil umfasst `min(64, floor(length / 2))` Bytes; der rechte Teil besteht aus dem Rest.
+- **Hashfunktionen:** G und H verwenden die Personalisierungspräfixe `UA_F4Jumble_G` und `UA_F4Jumble_H`, gefolgt von der Rundennummer und bei G zusätzlich einem Blockzähler.
+- **Reihenfolge:** Bei der Kodierung werden G(0), H(0), G(1), H(1) ausgeführt. Bei der Decodierung werden H(1), G(1), H(0), G(0) ausgeführt.
 
-### Schritt 2: F4Jumble invertieren
-F4Jumble ist ein Feistel-Netzwerk mit vier Runden auf Basis von BLAKE2b:
-- **Länge der linken Hälfte:** `min(64, floor(length / 2))` Bytes. Die Obergrenze von 64 Bytes entspricht der maximalen Ausgabegröße von BLAKE2b. Die rechte Hälfte enthält die verbleibende Nutzlast.
-- **Hash-Funktionen:** Wechselt zwischen G und H unter Verwendung fester Personalisierungskennzeichnungen (`UA_F4Jumble_G` und `UA_F4Jumble_H`).
-- **Reihenfolge der Runden:** Die Vorwärtskodierung führt G(0) → H(0) → G(1) → H(1) aus. Die Umkehrung (Entmischung) führt H(1) → G(1) → H(0) → G(0) aus.
-- **Bereichsprüfung:** Eingaben außerhalb der ZIP-316-Nutzlastgrößenbegrenzungen ablehnen.
+### Schritt 3: Das Padding prüfen und entfernen
 
-### Schritt 3: Auffüllung entfernen und HRP verifizieren
-Vor der Vermischung fügt der Encoder 16 Bytes hinzu, die den HRP enthalten und mit Nullen aufgefüllt sind.
-- Die letzten 16 Bytes nach der Entmischung entfernen.
-- Bestätigen, dass der eingebettete HRP dem erwarteten Netzwerk entspricht (`u` oder `utest`). Dadurch wird verhindert, dass Testnet-Adressen versehentlich im Mainnet akzeptiert werden.
+Vor dem Durcheinanderbringen fügt der Encoder am Ende 16 Bytes hinzu: den HRP in kleingeschriebenem ASCII, aufgefüllt mit Nullbytes.
 
-### Schritt 4: Empfänger extrahieren
-Die verbleibende Nutzlast besteht aus `(typecode, length, content)` Einträgen, wobei Typecode und Länge als Compact-Size-Ganzzahlen gespeichert sind (für kleine Werte ein einzelnes Byte). Bekannte Empfänger-Typecodes:
+- Vergleiche die letzten 16 Bytes mit dem Padding, das du für den HRP aus Schritt 1 erwartest.
+- Wenn sie nicht übereinstimmen, lehne die Adresse ab; stimmen sie überein, entferne sie.
 
-| Typecode | Empfängertyp       | Inhaltslänge |
-| :------- | :------------------ | :------------- |
-| `0x00`   | Transparent (P2PKH) | 20 Bytes       |
-| `0x01`   | Transparent (P2SH)  | 20 Bytes       |
-| `0x02`   | Sapling             | 43 Bytes       |
-| `0x03`   | Orchard             | 43 Bytes       |
+### Schritt 4: Die Elemente parsen
 
-Darüber hinaus reserviert ZIP-316 zwei weitere Bereiche für Vorwärtskompatibilität:
+Die verbleibenden Bytes sind eine Liste von `(typecode, length, content)`-Elementen. Typecode und Länge sind compactSize-Ganzzahlen, die bei kleinen Werten jeweils ein Byte belegen. Beide dürfen höchstens `0x2000000` betragen. Lehne größere Werte ab.
 
-- **`0xC0`–`0xDF` (Metadaten ohne MUST-understand-Anforderung):** Verbraucher müssen Metadatenelemente in diesem Bereich ignorieren, die sie nicht erkennen.
-- **`0xE0` und `0xE1` (zugewiesene MUST-understand-Ablaufmetadaten):** Das aktuelle ZIP-316-Register weist diese der Ablaufhöhe und -zeit der Adresse zu. Verbraucher müssen diese Elemente verstehen oder die Adresse ablehnen.
-- **`0xE2`–`0xFC` (nicht zugewiesene MUST-understand-Metadaten):** Verbraucher müssen die Adresse ablehnen, wenn sie in diesem Bereich auf ein nicht erkanntes Element stoßen.
+| Typecode | Empfänger | Inhaltliche Länge |
+|---|---|---|
+| `0x00` | Transparent (P2PKH) | 20 Bytes |
+| `0x01` | Transparent (P2SH) | 20 Bytes |
+| `0x02` | Sapling | 43 Bytes |
+| `0x03` | Orchard | 43 Bytes |
 
-Bei bekannten Empfängertypen muss überprüft werden, dass die kodierte Länge der für den Typ festgelegten Inhaltslänge entspricht. Bei Metadatenelementen wird deren kodierte Compact-Size-Länge zur Bestimmung der Inhaltslänge verwendet. Gekürzte Einträge oder verbleibende Bytes ablehnen.
+Prüfe, ob die Länge jedes bekannten Empfängers mit der Tabelle übereinstimmt. Lehne abgeschnittene Elemente und zusätzliche Bytes am Ende ab.
 
-**Bevorzugte Empfängerreihenfolge.** Sobald eine Adresse erfolgreich geparst wurde, sollte ein Wallet oder Zahlungstool den besten Empfänger in dieser Reihenfolge auswählen: Orchard, dann Sapling, dann transparent.
+### An welchen Empfänger soll gezahlt werden?
 
----
+Der Sender muss den am meisten bevorzugten Empfängertyp verwenden, den er unterstützt: Orchard, dann Sapling, dann transparent. ZIP 316 erlaubt es Benutzern nicht, diese Reihenfolge zu ändern, außer bei Experimenten, für die sie sich ausdrücklich entschieden haben.
 
-## Obligatorische ZIP-316-Ablehnungsregeln
+Zwei Netzwerk-Upgrades beeinflussen die weiteren Schritte:
 
-**Eine erfolgreiche Dekodierung macht eine Adresse nicht gültig.** Offizielle Zcash-Wallets lehnen Adressen, die gegen die folgenden Regeln verstoßen, strikt ab. Auch Webtools müssen sie ablehnen, um Zahlungsfehler zu verhindern:
+- **NU6.3 (28. Juli 2026).** Eine Zahlung an einen externen Orchard-Empfänger muss an den Ironwood-Pool gehen ([ZIP 326](https://zips.z.cash/zip-0326)). Das Adressformat hat sich nicht geändert.
+- **NU8 (17. Dezember 2026).** Es können keine neuen Werte mehr in den Sapling-Pool gelangen. Daher können Wallets ein Sapling-Output nur aus Sapling-Notes finanzieren. Wallets sollten außerdem keine Sapling-Empfänger mehr in neue UAs aufnehmen ([ZIP 219](https://zips.z.cash/zip-0219)).
 
-- **Fehlende abgeschirmte Empfänger:** Die Adresse **muss** mindestens einen Sapling- oder Orchard-Empfänger enthalten. Eine UA mit ausschließlich transparenten Empfängern ist gemäß ZIP-316 ungültig.
-- **Doppelte Typecodes:** Jeder Empfängertyp darf höchstens einmal vorkommen.
-- **Unsortierte Typecodes:** Empfänger müssen in strikt aufsteigender Typecode-Reihenfolge erscheinen.
-- **Konfligierende transparente Empfänger:** Eine UA darf entweder P2PKH oder P2SH enthalten, aber **niemals beide**.
-- **Fehlerhafte Einträge oder Auffüllung:** Nicht übereinstimmende Netzwerkpräfixe, gekürzte Nutzlasten oder Längenabweichungen müssen zur sofortigen Ablehnung führen.
-- **Nicht erkannte Typecodes:** Verbraucher müssen nicht erkannte Elemente ignorieren, außer Elementen im MUST-understand-Metadatenbereich (`0xE0`–`0xFC`), die sie bei fehlender Erkennung ablehnen müssen. Im aktuellen Register sind `0xE0` und `0xE1` zugewiesene Ablauf-Typen, während `0xE2`–`0xFC` nicht zugewiesen sind. Unabhängig davon ist jede Adresse abzulehnen, die die oben genannten obligatorischen Gültigkeitsregeln nicht erfüllt, einschließlich der Anforderung eines Sapling- oder Orchard-Empfängers.
+### Regeln zum Ablehnen von `u1`-Adressen
 
----
+Lehne die gesamte Adresse ab, wenn eine der folgenden Bedingungen zutrifft:
 
-## Bewährte Praktiken für Entwickler
+- **Kein abgeschirmter Empfänger.** Eine Adresse nach Revision 0 benötigt mindestens einen Sapling- oder Orchard-Empfänger. Ein unbekanntes Element zählt nicht.
+- **Doppelte Typecodes.** Jeder Typecode darf nur einmal vorkommen.
+- **Falsche Reihenfolge.** Die Elemente müssen in aufsteigender Typecode-Reihenfolge angeordnet sein.
+- **Zwei transparente Empfänger.** Eine Adresse kann P2PKH oder P2SH enthalten, aber nicht beides.
+- **Ungültiger Inhalt.** Jeder erkannte Empfänger muss gemäß seinen eigenen Kodierungsregeln gültig sein.
+- **Fehlerhafte Struktur.** Dazu gehören falsches Padding, falsche Länge, abgeschnittene Elemente und nachfolgende Bytes.
+- **Ein Typecode, der verstanden werden MUSS.** Elemente von `0xE0` bis `0xFC` sind in einer Adresse nach Revision 0 nicht zulässig, selbst wenn deine Software ihre Bedeutung kennt.
 
-- **Geparste Empfänger vergleichen, nicht Rohzeichenfolgen.** Adressen vor dem Gleichheitsvergleich zunächst dekodieren.
-- **Für alles, was Gelder verarbeitet, gepflegte Bibliotheken verwenden.** Offizielle Rust-Crates (wie `zcash_address`) nach WebAssembly kompilieren, statt eigene JavaScript-Decoder bereitzustellen.
-- **Bei handgeschriebenen Parsern vorsichtig sein.** Wenn du einen zum Lernen schreibst, behandle ihn als Studienprojekt und teste ihn anhand der untenstehenden offiziellen Vektoren, bevor du ihm irgendetwas anvertraust.
+Ignoriere andere Elemente, die du nicht erkennst. So können ältere Wallets Adressen mit neueren Empfängertypen lesen.
 
----
+### Metadatenelemente
 
-## Offizielle Spezifikationen und Referenzimplementierungen
+Typecodes von `0xC0` bis `0xFC` sind Metadaten vorbehalten, also Informationen, die keine Empfänger darstellen. Ein Sender darf niemals ein Metadatenelement als Zahlungsziel auswählen.
 
-- **[ZIP-316: Unified Addresses und Viewing Keys](https://zips.z.cash/zip-0316)**
-- **[zcash_address-Crate (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/zcash_address)**
-- **[f4jumble-Crate (librustzcash)](https://github.com/zcash/librustzcash/tree/main/components/f4jumble)**
-- **Offizielle Testvektoren:**
-  - [F4Jumble-Testvektoren](https://github.com/zcash/librustzcash/blob/main/components/f4jumble/src/test_vectors.rs)
-  - [Unified Address-Testvektoren](https://github.com/zcash/librustzcash/blob/main/components/zcash_address/src/kind/unified/address/test_vectors.rs)
+| Typecode | Bedeutung | Vorgehen bei einer Adresse |
+|---|---|---|
+| `0xC0` | Geburtstagshöhe, nur für Viewing Keys | Ignorieren |
+| `0xC1`, `0xC2` | Schlüsselableitungsdaten, nur für vollständige Viewing Keys | Ignorieren |
+| `0xC3` bis `0xDF` | Nicht zugewiesen | Ignorieren |
+| `0xE0` | Ablaufhöhe der Adresse | Nur bei Revision 2: anwenden oder Adresse ablehnen |
+| `0xE1` | Ablaufzeit der Adresse | Nur bei Revision 2: anwenden oder Adresse ablehnen |
+| `0xE2` | Post-Quanten-Indexzuordnung, nur für Viewing Keys | In Adressen nicht zulässig |
+| `0xE3` bis `0xFC` | Nicht zugewiesen | Adresse ablehnen |
 
----
+### Was sich mit Revision 2 ändert
 
-## Glossar
+Revision 2 von ZIP 316 ist ein Draft, daher können sich Details noch ändern. Revision 1 wurde zurückgezogen.
+
+| | Revision 0 | Revision 2 `zu` | Revision 2 `tu` |
+|---|---|---|---|
+| Mainnet-Präfix | `u1` | `zu1` | `tu1` |
+| Transparente Empfänger | Optional | Nicht zulässig | Zulässig |
+| Abgeschirmter Empfänger erforderlich | Ja | In der Praxis ja | Nein |
+| Ablaufmetadaten | Nicht zulässig | Zulässig | Zulässig |
+
+An den neuen Präfixen lässt sich bereits an den ersten Buchstaben erkennen, ob eine Adresse transparente Gelder empfangen kann.
+
+NU8 führte außerdem transparente Outputs ein, die durch Post-Quanten-Signaturen (PQ) geschützt sind. [ZIP 273](https://zips.z.cash/zip-0273), ebenfalls ein Draft, weist ihnen vorläufig den Empfänger-Typecode `0x04` mit einem Inhalt von 33 Bytes zu. Ersteller dürfen ihn nur in einer Adresse nach `tu` platzieren, entweder allein oder zusammen mit einem Orchard-Empfänger. Bei Adressen nach ZIP 48 mit Schwellenwert (Multisignatur) muss der PQ-Empfänger der einzige Empfänger sein.
+
+### Empfehlungen für Entwickler
+
+- **Verwende für reale Gelder gepflegte Libraries.** Für eine Web-App kannst du in Erwägung ziehen, den Crate Rust `zcash_address` zu WebAssembly zu kompilieren, statt einen Decoder in JavaScript zu schreiben.
+- **Vergleiche die decodierten Empfänger.** Zwei unterschiedliche UA-Zeichenfolgen können denselben Empfänger enthalten. Ein Vergleich nur der Zeichenfolgen kann daher eine Übereinstimmung übersehen.
+- **Zeige genügend von der Adresse an.** Wenn du eine UA auf dem Bildschirm kürzt, verlangt ZIP 316, dass mindestens die ersten 20 Zeichen angezeigt werden.
+- **Teste mit den offiziellen Testvektoren.** Betrachte einen selbst geschriebenen Parser als Lernprojekt, bis er diese Tests besteht.
+
+### Glossar
 
 | Begriff | Bedeutung |
-| :----------------------- | :-------------------------------------------------------------------- |
-| **Unified Address (UA)** | Einzelne Adresszeichenfolge, die mehrere Empfänger-Pools bündelt. |
-| **Receiver** | Spezifischer Zahlungsempfängertyp (transparent, Sapling oder Orchard). |
-| **Bech32m** | Textkodierungsschema für UA-Zeichenfolgen. |
-| **HRP** | Menschenlesbarer Teil oder Netzwerkpräfix (`u` oder `utest`). |
-| **F4Jumble** | Umkehrbarer Verschleierungsalgorithmus, der die Adressintegrität sicherstellt. |
-| **Typecode** | Nummer in jedem Eintrag, die den Empfängertyp in der Nutzlast definiert. |
-| **Malleability** | Unbefugte Änderung von Adress-Bytes ohne Erkennung. |
+|---|---|
+| Unified address (UA) | Eine Adresszeichenfolge, die einen oder mehrere Empfänger enthält |
+| Receiver | Die Daten, die erforderlich sind, um jemandem über ein bestimmtes Protokoll Geld zu senden |
+| Item | Ein Eintrag in einer UA: ein Empfänger oder ein Metadatenbestandteil |
+| Typecode | Die Nummer, die den Typ eines Elements angibt |
+| Consumer | Software, die eine Adresse liest, zum Beispiel eine Wallet, die Geld sendet |
+| Producer | Software, die eine Adresse erstellt |
+| HRP | Human-Readable Part, das Präfix, das Adresstyp und Netzwerk angibt |
+| Bech32m | Die Textkodierung für UA-Zeichenfolgen |
+| F4Jumble | Der umkehrbare Verschleierungsschritt, der eine UA vor Manipulation schützt |
+| Malleability | Die Möglichkeit, eine Adresse ohne die Schlüssel ihres Besitzers in eine andere gültige Adresse umzuwandeln |
 
-Siehe auch: [Viewing Keys](./Viewing_Keys.md)
+## Visualisierung / Analogie
+
+Stell dir eine UA als versiegelten Umschlag mit mehreren beschrifteten Karten darin vor. Jede Karte ist eine andere Möglichkeit, derselben Person Geld zu senden.
+
+Um sie zu verwenden, öffnest du den Umschlag (Bech32m), bringst den durcheinandergebrachten Inhalt wieder in die richtige Reihenfolge (F4Jumble), prüfst das Siegel (das Padding) und liest die Karten (die Empfänger). Wenn das Siegel beschädigt ist oder eine Karte doppelt vorkommt, lehne den ganzen Umschlag ab.
+
+## Häufige Fehler
+
+- **Nach Bech32m aufhören.** Eine gültige Prüfsumme sagt nichts über die darin enthaltenen Empfänger aus.
+- **Die Typecode-Reihenfolge mit der Zahlungsreihenfolge verwechseln.** Die Elemente werden in aufsteigender Typecode-Reihenfolge gespeichert. Die Zahlungspräferenz ist eine separate Liste, die mit Orchard beginnt.
+- **Nach einem Ironwood-Empfänger suchen.** Der Orchard-Empfänger (`0x03`) deckt beide Pools ab, da ein Empfänger zum Protokoll gehört.
+- **Die Regeln von Revision 2 auf eine Adresse nach `u1` anwenden.** Ablaufmetadaten sind nur mit den Präfixen `zu` und `tu` gültig.
+
+## Ressourcen
+
+- [ZIP 316: Einheitliche Adressen und einheitliche Viewing Keys](https://zips.z.cash/zip-0316)
+- Crate [`zcash_address`](https://github.com/zcash/librustzcash/tree/main/components/zcash_address) und seine [Testvektoren für einheitliche Adressen](https://github.com/zcash/librustzcash/blob/main/components/zcash_address/src/kind/unified/address/test_vectors.rs)
+- Crate [`f4jumble`](https://github.com/zcash/librustzcash/tree/main/components/f4jumble) und seine [Testvektoren](https://github.com/zcash/librustzcash/blob/main/components/f4jumble/src/test_vectors.rs)
+- [ZIP 326: Folgen von NU6.3 für Wallets](https://zips.z.cash/zip-0326) (Draft)
+- [ZIP 219: Deaktivierung des Hinzufügens neuer Werte zum Sapling-Chain-Value-Pool](https://zips.z.cash/zip-0219) (Draft-Status, seit NU8 im Mainnet aktiv)
+- [ZIP 273: Post-Quanten-Protokoll für transparente Transaktionen](https://zips.z.cash/zip-0273) (Draft-Status, seit NU8 im Mainnet aktiv)
+
+## Verwandte Seiten
+
+- [Einheitliche Adressen](/using-zcash/unified-addresses): der Benutzerleitfaden ohne die Details zur Kodierung.
+- [Zcash Adressen](/zero-to-zero-knowledge/zcash-addresses): eine Einführung in Adresstypen für Einsteiger.
+- [Visualisierung von Zcash-Adressen](/guides/visualizing-zcash-addresses): Beispiele für UAs mit unterschiedlichen Empfängern.
+- [Viewing Keys](/zcash-tech/viewing-keys): die Schlüssel, die dieselbe Kodierung nach ZIP 316 verwenden.
+- [Orchard](/zcash-tech/orchard): das Protokoll hinter dem Empfänger `0x03`.
+- [Ironwood](/zcash-tech/ironwood): der Pool, der diese Zahlungen nun empfängt.
+- [NU8](/zcash-tech/nu8): das Upgrade, durch das Sapling für neue Werte geschlossen wurde.

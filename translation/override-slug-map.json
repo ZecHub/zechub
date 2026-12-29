@@ -109,7 +109,10 @@
   "Zcash_Tech/Shielded_Coinholder_Voting.md": "zcash-tech/shielded-coinholder-voting",
   "Zcash_Tech/Sprout.md": "zcash-tech/sprout",
   "Zcash_Tech/The_Turnstile.md": "zcash-tech/the-turnstile",
-  "Zcash_Tech/Unified_Addresses.md": "zcash-tech/unified-addresses",
+  "Zcash_Tech/Unified_Addresses.md": {
+    "slug": "zcash-tech/unified-addresses",
+    "identity": true
+  },
   "Zcash_Tech/Viewing_Keys.md": "zcash-tech/viewing-keys",
   "Zcash_Tech/What_a_Block_Explorer_Can_See.md": "zcash-tech/what-a-block-explorer-can-see",
   "Zcash_Tech/ZAP1_Attestation_Protocol.md": "zcash-tech/zap1-attestation-protocol",

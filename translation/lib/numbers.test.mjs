@@ -420,3 +420,19 @@ test("English words that are Object.prototype names are not number words", () =>
   assert.doesNotThrow(() => compare(en, tr));
   assert.deepEqual(errors(en, tr), []);
 });
+
+test("CJK-glued minus stays a sign (ja/zh/ko never space before numerals)", () => {
+  // 2026-12-28 #3267 tail: ja "エラー-18" parsed as positive 18 → 4 false
+  // blocking findings on real correct translations. negativeAt() must treat
+  // a minus glued to a CJK/Hangul/kana char as unary; ASCII-glued hyphens
+  // (identifier/range readings) stay excluded.
+  const en = "Both `z_getnewaccount` and `z_getaddressforaccount` refuse with error -18. It also fails with error -13.";
+  assert.deepEqual(numbers(["エラー-18で拒否されます"]).map((n) => n.value), ["-18"]);
+  assert.deepEqual(numbers(["错误-13"]).map((n) => n.value), ["-13"]);
+  assert.deepEqual(numbers(["오류-13"]).map((n) => n.value), ["-13"]);
+  assert.deepEqual(numbers(["エラー -18 で"]).map((n) => n.value), ["-18"]);
+  assert.deepEqual(numbers(["確認、-13が返される"]).map((n) => n.value), ["-13"]);
+  // ASCII-glued hyphen is still an identifier, not a sign
+  assert.deepEqual(numbers(["cache-13 v2 tests"]).map((n) => n.value), ["13", "2"]);
+  assert.deepEqual(compare(en, "エラー-18と-13で拒否されます。"), []);
+});

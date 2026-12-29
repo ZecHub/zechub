@@ -62,6 +62,7 @@ Using_Zcash/Faucets.md
 Using_Zcash/Memos.md
 Using_Zcash/Metamask_Snap.md
 Using_Zcash/Mobile_Top_Ups.md
+Using_Zcash/Moving_Out_Of_Sapling.md
 Using_Zcash/Non-Custodial_Exchanges.md
 Using_Zcash/Payment_Processors.md
 Using_Zcash/Payment_Request_URIs.md
@@ -229,6 +230,7 @@ guides/Raspberry_Pi_4_Full_Node.md
 guides/Raspberry_pi5_Zebra_Lightwalletd_Zingo.md
 guides/Raspberry_pi_4_Zebra_Node.md
 guides/ShapeShift_Zcash.md
+guides/Shielded_Payment_Processing_Developer_Guide.md
 guides/Thus_Spoke_Zakura_Akash.md
 guides/Thus_Spoke_Zakura_Local.md
 guides/Using_ZEC_Privately.md
