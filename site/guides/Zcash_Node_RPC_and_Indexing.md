@@ -8,7 +8,7 @@ This page is a cookbook for talking to a running Zcash full node over JSON-RPC a
 
 For how to bring the post-`zcashd` stack up (Zebra + Zallet, optional Zaino, ports, volumes, two-phase boot), use the [Z3 Stack](/zcash-tech/z3-stack) page and the [Z3 repository](https://github.com/ZcashFoundation/z3). For consensus-node background, see [Full Nodes](/zcash-tech/full-nodes) and [Zebra Full Node](/zcash-tech/zebra-full-node).
 
-> **December 2026: the mainnet and testnet commands below need newer images than Z3's defaults.** Z3's `docker-compose.yml` was last changed in August 2026. Its Zebra 6.2.3, Zaino 0.6.0 and Zallet beta.1 all predate [NU7](/zcash-tech/nu7) and [NU8](/zcash-tech/nu8). The first releases that follow NU8 are Zebra 8.0.0, Zaino 0.12.0 and Zallet v0.1.0-beta.5. Changing only the Zebra image doesn't fix the wallet: Z3 starts Zallet as `zallet-zaino`, a binary that Zallet dropped in beta.4. Regtest isn't affected, because Z3's local chain only schedules upgrades up to NU6.3. See the status note on [Z3 Stack](/zcash-tech/z3-stack).
+> **December 2026: the mainnet and testnet commands below need newer images than Z3's defaults.** Z3's `docker-compose.yml` was last changed in August 2026. Its Zebra 6.2.3, Zaino 0.6.0 and Zallet beta.1 all predate [NU7](/zcash-tech/nu7) and [NU8](/zcash-tech/nu8). The first releases that follow NU8 are Zebra 8.0.0, Zaino 0.12.0 and Zallet v0.1.0-beta.5. Changing only the Zebra image doesn't fix the wallet: Z3 starts Zallet as `zallet-zaino`, a binary that Zallet dropped in beta.4. Changing only the Zaino image doesn't work either: Zaino 0.12.0 refuses the setting names in Z3's files. Regtest isn't affected, because Z3's local chain only schedules upgrades up to NU6.3. See the status note on [Z3 Stack](/zcash-tech/z3-stack).
 
 `zcashd` reached end of life on 18 July 2026. New operator work should target Zebra (or [Zakura](/zcash-tech/zakura-node)) plus a wallet/indexer, not `zcashd`.
 
@@ -17,7 +17,7 @@ For how to bring the post-`zcashd` stack up (Zebra + Zallet, optional Zaino, por
 ## TL;DR
 
 * **JSON-RPC** is how operators and wallets ask a node about chain tip, peers, and (on a wallet process) balances. On Z3, Zebra serves node RPC; Zallet serves wallet RPC.
-* **Regtest** is the right place to learn the calls. Z3's rpc-router on `http://127.0.0.1:8181` accepts `zebra` / `zebra` and forwards node methods to Zebra and wallet methods to Zallet.
+* **Regtest** is the right place to learn the calls. Z3's rpc-router on `http://127.0.0.1:8181` needs no login and forwards node methods to Zebra and wallet methods to Zallet.
 * **Mainnet and testnet** use cookie auth on Zebra. Do not copy the regtest username/password onto a public node.
 * **Indexing** is a separate job from validation. Zebra validates. [Zaino](/zcash-tech/zaino) (Z3 `--profile indexer`) serves lightwalletd-compatible gRPC. [Ztreamer](https://github.com/zcashlabs/ztreamer) is a Zakura-backed indexer; it is not what Z3 ships.
 * Zaino JSON-RPC and Zebra's optional indexer gRPC are for loopback or a trusted network. Do not expose them unauthenticated on the public internet.
@@ -32,7 +32,7 @@ For how to bring the post-`zcashd` stack up (Zebra + Zallet, optional Zaino, por
 | Wallet balance, addresses, send | Zallet RPC | 28232 | Separate process; beta software |
 | Compact blocks for light wallets | Zaino gRPC | 8137 | Only with `--profile indexer`; plaintext h2c |
 | Explorer / faucet JSON-RPC proxy | Zaino JSON-RPC | 8237 | Trusted network only |
-| Practice all of the above without sync | Z3 regtest rpc-router | 8181 | Username `zebra` / password `zebra` |
+| Practice all of the above without sync | Z3 regtest rpc-router | 8181 | No login needed; direct Zallet calls use `zebra` / `zebra` |
 
 Port matrix and Compose project names: [Z3 Stack](/zcash-tech/z3-stack) and [`z3-contract.yaml`](https://github.com/ZcashFoundation/z3/blob/main/z3-contract.yaml).
 
@@ -54,7 +54,7 @@ curl -s -X POST -H "Content-Type: application/json" \
   http://127.0.0.1:8181
 ```
 
-A healthy `getblockchaininfo` result includes `"blocks"` and an `"upgrades"` map. If curl hangs, the router is not up; if you get `401`, you are hitting Zebra directly instead of the router (direct Zebra on regtest is `29232` and still expects the router credentials unless you changed them).
+A healthy `getblockchaininfo` result includes `"blocks"` and an `"upgrades"` map. If curl can't connect, the router is not up. If you get `401`, you are most likely calling Zallet directly (`50232`), which needs `zebra` / `zebra`; the router adds that login for you. Zebra itself (`29232`) asks for no login on Z3's regtest, but it has no wallet methods.
 
 Full regtest workflow, including mining the activation blocks: [Z3 `docs/regtest.md`](https://github.com/ZcashFoundation/z3/blob/main/docs/regtest.md).
 
@@ -86,13 +86,13 @@ Validation and indexing are different jobs.
 
 ### Zaino (what Z3 ships)
 
-Zaino reads Zebra and serves a lightwalletd-compatible gRPC API plus a JSON-RPC proxy. Zallet does **not** need the standalone Zaino container: the beta.1 that Z3 pins embeds Zaino libraries and talks to Zebra over JSON-RPC, and from beta.4 on, Zallet only reads Zebra's state directly. Start standalone Zaino when you want external light wallets, explorers, or faucets:
+Zaino reads Zebra and serves a lightwalletd-compatible gRPC API plus a JSON-RPC proxy. Zallet does **not** need the standalone Zaino container: the beta.1 that Z3 pins embeds Zaino libraries and talks to Zebra over JSON-RPC, and from beta.4 on, Zallet reads Zebra's state files directly. It still needs Zebra's JSON-RPC and indexer ports (`rpc.listen_addr` and `rpc.indexer_listen_addr`), and stops at startup if either is off. [Zallet's guide](https://github.com/zcash/zallet/blob/v0.1.0-beta.5/book/src/guide/installation/README.md) also asks for a Zebra built with the `indexer` feature, which the official binaries and Docker images don't have. Start standalone Zaino when you want external light wallets, explorers, or faucets:
 
 ```bash
 docker compose --env-file .env.mainnet --profile indexer up -d
 ```
 
-Wait until Zebra is synced before pointing clients at Zaino. A bulk indexer in catch-up with high fetch concurrency can slow Zebra's verifier; keep `fetch_concurrency` in the low single digits until the indexer has caught up.
+Wait until Zebra is synced before pointing clients at Zaino. A bulk indexer in catch-up with high fetch concurrency can slow Zebra's verifier; if your indexer has a `fetch_concurrency` setting, keep it in the low single digits until it has caught up. In Zaino it is under `[ingest]` from 0.11.0 on; the 0.6.0 that Z3 pins doesn't have it.
 
 Regtest gRPC (plaintext; port `28137`):
 
@@ -101,13 +101,13 @@ Regtest gRPC (plaintext; port `28137`):
 # and: docker compose --env-file .env.regtest --profile indexer up -d zaino
 
 grpcurl -plaintext \
-  -import-path vendor/zaino/zaino-proto/proto \
+  -import-path vendor/zaino/packages/zaino-proto/proto \
   -proto service.proto \
   127.0.0.1:28137 \
   cash.z.wallet.sdk.rpc.CompactTxStreamer/GetLightdInfo
 
 grpcurl -plaintext \
-  -import-path vendor/zaino/zaino-proto/proto \
+  -import-path vendor/zaino/packages/zaino-proto/proto \
   -proto service.proto \
   -d '{}' \
   127.0.0.1:28137 \
@@ -121,7 +121,7 @@ Zaino gRPC is plaintext h2c on all networks. Terminate TLS at a reverse proxy if
 * **lightwalletd** — the older compact-block server. Still deployed in the wild; Zaino is the successor path for this role.
 * **Ztreamer** — a Zakura-backed indexer and `CompactTxStreamer` implementation. It is not a Z3 service. See the [Ztreamer repository](https://github.com/zcashlabs/ztreamer).
 * **Zinder** — the Zcash Foundation's indexer (alpha). It reads from an archive Zebra or Zakura node and serves its own `WalletQuery` gRPC API plus a lightwalletd-compatible `CompactTxStreamer` adapter. Its quickstart runs next to a Z3 node, but it is not a Z3 service. See [Zinder](/zcash-tech/zinder).
-* **Zebra `rpc.indexer_listen_addr`** — an optional gRPC listener *inside* Zebra. Z3 does not require it and does not publish it to the host.
+* **Zebra `rpc.indexer_listen_addr`** — an optional gRPC listener *inside* Zebra. Z3's pinned versions do not require it, and Z3 does not publish it to the host. Zallet needs it from beta.4 on.
 
 ---
 

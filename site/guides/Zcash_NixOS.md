@@ -75,7 +75,7 @@ This creates the unit `zebra-mainnet` with its state in `/var/lib/zebra-mainnet`
 
 ## Add an indexer for light wallets
 
-A node alone doesn't serve light wallets (see [Lightwallet Nodes](/zcash-tech/lightwallet-nodes)). On Mainnet use `lightwalletd` for now, because the packaged Zaino is older than NU8 (see [What it packages](#what-it-packages)). Once its pin is 0.12.0 or later, Zaino can follow the node above:
+A node alone doesn't serve light wallets (see [Lightwallet Nodes](/zcash-tech/lightwallet-nodes)). On Mainnet use `lightwalletd` for now, because the packaged Zaino is older than NU8 (see [What it packages](#what-it-packages)). Zaino can follow the node above once zcash.nix packages 0.12.0 or later. The block below uses the setting names of the packaged 0.10.2. Zaino 0.12.0 refuses them (`grpc_settings` is now `serve.grpc`, and `validator_settings` is now `validator`), so check [`docs/options.md`](https://github.com/cypherpunktech/zcash.nix/blob/main/docs/options.md) for the new example first:
 
 ```nix
 services.zcash.zaino.mainnet = {
@@ -88,7 +88,22 @@ services.zcash.zaino.mainnet = {
 };
 ```
 
-With `node` set, the Zaino unit starts once the node's RPC answers, restarts when the node restarts, and authenticates with the node's RPC cookie, which systemd hands over as a credential. lightwalletd and lightwalletd-rs have their own modules (`services.zcash.lightwalletd.<name>`, `services.zcash.lightwalletd-rs.<name>`). They won't build without a TLS certificate and key (`tls.certFile`, `tls.keyFile`). lightwalletd also needs `zcashConfPath`, a file with `rpcuser=` and `rpcpassword=` lines, because it can't use Zebra's RPC cookie. Set the same login in Zebra with `settings.rpc.rpc_user` and `settings.rpc.rpc_password_file`. The `insecureNoTLS` switch exists, but its own documentation warns that wallets send their viewing-key query patterns over that connection, so use it only behind a TLS-terminating reverse proxy on the same host, or in a test.
+With `node` set, the Zaino unit starts once the node's RPC answers, restarts when the node restarts, and authenticates with the node's RPC cookie, which systemd hands over as a credential. lightwalletd and lightwalletd-rs have their own modules (`services.zcash.lightwalletd.<name>`, `services.zcash.lightwalletd-rs.<name>`). They won't build without a TLS certificate and key (`tls.certFile`, `tls.keyFile`). lightwalletd also needs `zcashConfPath`, a file with `rpcuser=` and `rpcpassword=` lines, because it can't use Zebra's RPC cookie. Set the same login in Zebra. Its unit runs as a temporary user that can't read root's files, so let systemd pass the password file in:
+
+```nix
+services.zcash.zebra.mainnet.settings.rpc = {
+  rpc_user = "lightwalletd";
+  rpc_password_file = "/run/credentials/zebra-mainnet.service/rpc-password";
+};
+systemd.services.zebra-mainnet.serviceConfig.LoadCredential =
+  [ "rpc-password:/run/secrets/zebra-rpc-password" ];
+```
+
+Create `/run/secrets/zebra-rpc-password` yourself, for example with sops-nix; a file put in `/run` by hand is gone after a reboot. It holds only the password, the same one as `rpcpassword=`. `rpcuser=` must be `lightwalletd`. Use only letters and digits, because lightwalletd cuts the password at `#` or `;`.
+
+With a fixed login, Zebra no longer writes an RPC cookie, so a Zaino instance that uses `node` can't log in to the same Zebra.
+
+The `insecureNoTLS` switch exists, but its own documentation warns that wallets send their viewing-key query patterns over that connection, so use it only behind a TLS-terminating reverse proxy on the same host, or in a test.
 
 The full list of options is in [`docs/options.md`](https://github.com/cypherpunktech/zcash.nix/blob/main/docs/options.md).
 
