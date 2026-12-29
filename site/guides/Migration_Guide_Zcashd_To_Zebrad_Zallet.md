@@ -147,7 +147,7 @@ zallet -d /path/to/zallet/datadir start
 
 Back up `encryption-identity.txt`. Without it, the keys in the Zallet wallet can't be decrypted.
 
-`migrate-zcashd-wallet` is only present in builds with the `zcashd-import` feature. If you have more than one wallet file, run the command once per file and add `--allow-multiple-wallet-imports` on the later runs; each becomes its own set of accounts. Your `rpcuser` and `rpcpassword` are carried over as an `[[rpc.auth]]` entry that stores a hash of the password. Without them, Zallet uses cookie authentication; add a login with `zallet add-rpc-user`. Zallet's RPC server only starts if `rpc.bind` is set in `zallet.toml`, and the migration only sets it if your `zcash.conf` had `rpcbind`.
+The official release binary includes `migrate-zcashd-wallet`; a source build needs the `zcashd-import` feature. If you have more than one wallet file, run the command once per file and add `--allow-multiple-wallet-imports` on the later runs; each becomes its own set of accounts. Your `rpcuser` and `rpcpassword` are carried over as an `[[rpc.auth]]` entry that stores a hash of the password. Without them, Zallet uses cookie authentication; add a login with `zallet add-rpc-user`. Zallet's RPC server only starts if `rpc.bind` is set in `zallet.toml`, and the migration only sets it if your `zcash.conf` had `rpcbind`.
 
 **What comes across**
 

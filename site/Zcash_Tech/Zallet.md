@@ -204,7 +204,7 @@ zallet -d /path/to/zallet/datadir migrate-zcashd-wallet \
   --this-is-beta-code-and-you-will-need-to-redo-the-migration-later
 ```
 
-`migrate-zcashd-wallet` is only in builds with the `zcashd-import` feature. Reading `wallet.dat` needs `db_dump` from **Berkeley DB 6.2**, the version `zcashd` used, on your `PATH`. The beta.5 Linux archive does not include it. Building Zallet from source with that feature builds a copy; keep the build directory, because Zallet runs it from there.
+The official release binary includes `migrate-zcashd-wallet`; a source build needs the `zcashd-import` feature. Reading `wallet.dat` needs `db_dump` from **Berkeley DB 6.2**, the version `zcashd` used, on your `PATH`. The beta.5 Linux archive does not include it. Building Zallet from source with that feature builds a copy; keep the build directory, because Zallet runs it from there.
 
 Step-by-step operator notes: [Migration Guide: zcashd to Zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
