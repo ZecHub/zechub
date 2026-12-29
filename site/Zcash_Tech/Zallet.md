@@ -13,7 +13,7 @@ Zallet is currently in **beta**. It has not been fully reviewed. Breaking change
 ## TL;DR
 
 - Zallet is a **full-node RPC wallet**, not a mobile light wallet and not a consensus node.
-- It replaces the wallet half of `zcashd`. The node half is [Zebra](Zebra_Full_Node.md) or [Zakura](Zakura_Node.md).
+- It replaces the wallet half of `zcashd`. The node half is [Zebra](Zebra_Full_Node.md) or [Zakura](Zakura_Node.md); Zallet itself works only with Zebra.
 - Written in **Rust**, dual-licensed MIT / Apache-2.0, maintained in [zcash/zallet](https://github.com/zcash/zallet).
 - Latest published release: **v0.1.0-beta.5** (17 December 2026). It follows [NU7](NU7.md) and [NU8](NU8.md), and needs `zebrad` **8.0.0 or later**.
 - Reads chain data through one backend, **zebra**: `ReadStateService` against the state directory of a `zebrad` on the same host, plus Zebra's JSON-RPC. The Zaino backend was removed in v0.1.0-beta.4.
@@ -104,12 +104,12 @@ Zallet is built around ZIP 32 accounts, not `zcashd`’s single implicit account
 - **Accounts** are derived from a seed with a ZIP 32 account index. Inside one Zallet instance they also have a local **UUID**. The portable identity of an account is `(seedfp, account index)`.
 - Addresses are **ZIP 316 Unified Addresses**, produced with `z_getaddressforaccount`. One account can have many diversified addresses; shielded receivers are not linkable on-chain.
 - An imported Sapling spending key (`z_importkey`) becomes its own UUID account. `z_importaddress` adds a transparent public key or redeem script, watch-only, to an existing account you name. No mnemonic covers either.
-- `z_exportviewingkey` returns a unified full viewing key for a unified address, and a Sapling extended full viewing key (`zxviews…`) for a Sapling address. Set its second parameter to `true` to get the account's unified incoming viewing key instead.
+- `z_exportviewingkey` returns a unified full viewing key for a unified address. For a Sapling address of an account derived from a mnemonic, it returns a Sapling extended full viewing key (`zxviews…`); for an imported Sapling key that export fails. Set its second parameter to `true` to get the account's unified incoming viewing key instead, which works for both and covers every pool of the account.
 - `z_importviewingkey` takes less: in v0.1.0-beta.5 it accepts only Sapling extended full viewing keys (`zxviews…` on Mainnet). A unified key, including one Zallet exported itself, fails with an error that starts "Invalid viewing key:". Support for unified full viewing keys is proposed in [zallet#1012](https://github.com/zcash/zallet/pull/1012), which is not merged yet.
 
 `getnewaddress` is not implemented. Use `z_getnewaccount` and `z_getaddressforaccount`.
 
-`keystore.require_backup` (the migrated form of `zcashd`’s `walletrequirebackup`) is on by default on Mainnet and Testnet. Until you confirm a mnemonic's backup, Zallet won't derive new accounts or addresses from it.
+`keystore.require_backup` (the migrated form of `zcashd`’s `walletrequirebackup`) is on by default on Mainnet and Testnet. Until you confirm the backup of a mnemonic that Zallet generated or migrated from `zcashd`, Zallet won't derive new accounts or addresses from it. A mnemonic you add with `import-mnemonic` needs no confirmation.
 
 ---
 
@@ -121,7 +121,7 @@ Key material is **always** encrypted. There is no unencrypted mode and no `encry
 - Mnemonics and imported spending keys are stored as age ciphertexts in `wallet.db`.
 - The rest of the database is **not** encrypted. History, addresses, and viewing keys are readable if someone gets the file.
 - The identity can be passphrase-wrapped (`generate-encryption-identity -p`). Unlock with the `walletpassphrase` RPC; lock with `walletlock`.
-- Without the identity file or its passphrase, the keys in any copy of `wallet.db` can't be decrypted. Only accounts whose mnemonic you wrote down can be restored. Back up the identity, every mnemonic, and (separately, encrypted) any `wallet.db` copy you keep.
+- Without the identity file or its passphrase, the mnemonics and spending keys in any copy of `wallet.db` can't be decrypted. You can then restore only accounts whose mnemonic you wrote down, and imported keys you also kept elsewhere. Back up the identity, every mnemonic, and (separately, encrypted) any `wallet.db` copy you keep.
 
 Copying `wallet.db` by hand while Zallet is running is not a safe backup: SQLite can tear. Since v0.1.0-beta.4, use the [`backup` command](https://github.com/zcash/zallet/blob/main/book/src/cli/backup.md):
 
@@ -165,11 +165,15 @@ zallet -d /path/to/zallet/datadir example-config \
 zallet -d /path/to/zallet/datadir generate-encryption-identity
 zallet -d /path/to/zallet/datadir init-wallet-encryption
 zallet -d /path/to/zallet/datadir generate-mnemonic
+# export the phrase, decrypt it with the separate `age` tool, and write the words down
+zallet -d /path/to/zallet/datadir export-mnemonic --armor > mnemonic.age
+age -d -i /path/to/zallet/datadir/encryption-identity.txt mnemonic.age
+# asks for three of the words you wrote down
 zallet -d /path/to/zallet/datadir confirm-backup
 zallet -d /path/to/zallet/datadir start
 ```
 
-Point `[indexer]` at the local `zebrad` JSON-RPC endpoint with `validator_address`. It is required and does not default to localhost. The zebra backend also needs `[indexer.read_state_service]` and a `zebrad` 8.0.0 or later, built with the `indexer` feature, whose state directory is on the same host, so Zallet can read chain state directly. Set `indexer_listen_addr` in the `[rpc]` section of `zebrad.toml`, and give `grpc_address` in `[indexer.read_state_service]` the same address. `indexer.db_path` only configured the removed Zaino backend: it is now ignored with a warning.
+Point `[indexer]` at the local `zebrad` JSON-RPC endpoint with `validator_address`. It is required and does not default to localhost. The zebra backend also needs `[indexer.read_state_service]` and a `zebrad` 8.0.0 or later, built with the `indexer` feature, whose state directory is on the same host, so Zallet can read chain state directly. In the `[rpc]` section of `zebrad.toml`, set `listen_addr` (the address `validator_address` points to) and `indexer_listen_addr`; both are off by default. In `[indexer.read_state_service]`, set `grpc_address` to the same address as `indexer_listen_addr`, and `zebra_state_path` to `zebrad`'s cache directory. Cookie login is on by default in `zebrad`, so set `validator_cookie_path` to its cookie file. `indexer.db_path` only configured the removed Zaino backend: it is now ignored with a warning.
 
 Reproducible images can be built with [StageX](https://codeberg.org/stagex/stagex/) (Docker 25+, containerd image store, GNU Make).
 
