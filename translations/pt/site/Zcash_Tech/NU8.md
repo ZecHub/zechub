@@ -56,7 +56,7 @@ Depois de NU8, nada novo poderá entrar no pool Sapling ([ZIP 219](https://zips.
 
 O motivo é que as notes de Sapling não podem ser recuperadas depois de uma quebra quântica. Fechar a entrada impede o crescimento do pool e permite que os desenvolvedores se concentrem em Ironwood. Zcash já fez isso antes. Sprout foi fechado para novas moedas em Canopy, e Orchard em NU6.3.
 
-Suas moedas Sapling não estão congeladas.
+Suas moedas Sapling não estão congeladas por NU8. Uma proposta separada pausaria todos os gastos de Sapling a partir de 12 de janeiro de 2027. Ainda não foi decidido. Consulte [Movendo ZEC para fora de Sapling](/using-zcash/moving-out-of-sapling) para saber o que fazer antes disso.
 
 ### Um novo formato de transação, v7
 
@@ -86,7 +86,7 @@ Por enquanto, nada. Quando sua carteira lançar uma atualização com suporte a 
 2. Mova as moedas transparentes para seu novo endereço pós-quântico.
 3. Mova as moedas Sapling para Ironwood com a ferramenta de migração oferecida pela sua carteira.
 
-As moedas antigas continuam podendo ser gastas, então não há necessidade de correr.
+As moedas transparentes antigas continuam podendo ser gastas, então não há necessidade de correr com elas. Sapling é diferente: uma pausa está proposta para 12 de janeiro de 2027, então [mova Sapling moedas](/using-zcash/moving-out-of-sapling) antes disso.
 
 ### Se você desenvolve uma carteira
 
@@ -118,7 +118,7 @@ A votação não é vinculante. ZODL apoiou os objetivos das três medidas, mas 
 
 - **"NU8 torna todo o Zcash resistente a ataques quânticos."** Ela abrange o lado transparente e começa a fechar Sapling. Um pool blindado totalmente pós-quântico virá em uma etapa posterior.
 - **"Meu endereço t antigo se torna seguro por conta própria."** A proteção só se aplica às moedas movidas para um novo endereço pós-quântico.
-- **"Minhas moedas Sapling serão congeladas."** Os gastos e a migração continuam funcionando depois de NU8.
+- **"NU8 congelou minhas moedas Sapling."** Os gastos e a migração continuam funcionando depois de NU8. Uma pausa a partir de 12 de janeiro de 2027 está sendo proposta separadamente e ainda não foi decidida.
 - **"A votação decidiu NU8."** A votação não era vinculante. Os ZIPs e os desenvolvedores definem a atualização.
 - **"Bonsai é ZIP 248."** Bonsai é ZIP 274. ZIP 248 é o formato de transação.
 - **"Os blocos ficam mais rápidos de novo."** Os blocos continuam com 25 segundos.

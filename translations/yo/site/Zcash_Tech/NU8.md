@@ -56,7 +56,7 @@ Lẹ́yìn NU8, kò sí ohun tuntun tí yóò wọ Púùlù Sapling ([ZIP 219](h
 
 Ìdí ni pé a kò lè gba àwọn Ẹyọ-owó Sapling padà lẹ́yìn ìkọlù quantum. Títì ẹnu ọ̀nà náà yóò dá Púùlù dúró kí ó má bàa túbọ̀ tóbi, yóò sì jẹ́ kí àwọn Olùdàgbàsókè Sọ́fítíwè dojúkọ Ironwood. Zcash ti ṣe èyí tẹ́lẹ̀. A ti ti Sprout mọ́ fún àwọn owó tuntun ní Canopy, àti Orchard ní NU6.3.
 
-Àwọn owó Sapling rẹ kò dì mọ́.
+Àwọn owó Sapling rẹ kò dì mọ́ nítorí NU8. Àbá mìíràn yóò dá gbogbo ìnáwó Sapling dúró láti ọjọ́ 12 Oṣù Kínní, 2027. A kò tíì ṣe ìpinnu lórí rẹ̀. Wo [Yíyọ ZEC kúrò ní Sapling](/using-zcash/moving-out-of-sapling) fún ohun tó yẹ kí o ṣe ṣáájú àkókò yẹn.
 
 ### Ọ̀nà àgbékalẹ̀ Ìṣípò Owó tuntun, v7
 
@@ -86,7 +86,7 @@ Lọ́wọ́lọ́wọ́, kò sí ohun kankan. Nígbà tí Àpò Owó rẹ bá �
 2. Gbé àwọn owó Gbangba sí Àdírẹ́sì post-quantum tuntun rẹ.
 3. Gbé àwọn owó Sapling sí Ironwood pẹ̀lú irinṣẹ́ ìṣípadà tí Àpò Owó rẹ pèsè.
 
-A ṣì lè ná àwọn owó àtijọ́, nítorí náà kò sídìí láti yára.
+A ṣì lè ná àwọn owó Gbangba àtijọ́, nítorí náà kò sídìí láti yára láti ná àwọn wọ̀nyẹn. Sapling yàtọ̀: a dábàá ìdádúró fún January 12, 2027, nítorí náà [gbe Sapling àwọn owó ](/using-zcash/moving-out-of-sapling) ṣáájú ìgbà náà.
 
 ### Tí o bá ń kọ Àpò Owó
 
@@ -118,7 +118,7 @@ A kò lè san ẹ̀san Búlọ́ọ̀kù (block) sí Sapling mọ́, dídáàbò
 
 - **“NU8 mú kí gbogbo Zcash lè kojú quantum.”** Ó kan apá Gbangba, ó sì bẹ̀rẹ̀ sí í ti Sapling. Púùlù Tí a dáàbò bò tó jẹ́ post-quantum ní kíkún yóò wá ní ìgbésẹ̀ tó tẹ̀ lé.
 - **“Àdírẹ́sì t-àtijọ́ mi yóò ní ààbò fúnra rẹ̀.”** Àwọn owó tí a bá gbé sí Àdírẹ́sì post-quantum tuntun nìkan ni yóò ní ààbò náà.
-- **“Àwọn owó Sapling mi yóò dì.”** Ná owó àti ìṣípadà ṣì máa ṣiṣẹ́ lẹ́yìn NU8.
+- **“NU8 dì àwọn owó Sapling mi.”** Ná owó àti ìṣípadà ṣì máa ṣiṣẹ́ lẹ́yìn NU8. Ìdádúró kan láti ọjọ́ 12 Oṣù Kini, 2027 ni a dábàá lọ́tọ̀, kò tíì sì pinnu.
 - **“Ìdìbò náà ló pinnu NU8.”** Ìdìbò náà kò di ẹnikẹ́ni mú lábẹ́ òfin. Àwọn ZIP àti àwọn Olùdàgbàsókè ló ń pinnu ìmúdójúìwọ̀n náà.
 - **“Bonsai ni ZIP 248.”** Bonsai ni ZIP 274. ZIP 248 ni ọ̀nà àgbékalẹ̀ Ìṣípò Owó.
 - **“Àkókò Búlọ́ọ̀kù á tún yára sí i.”** Àkókò Búlọ́ọ̀kù ṣì jẹ́ ìṣẹ́jú-àáyá 25.
