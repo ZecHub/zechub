@@ -56,7 +56,7 @@ Setelah NU8, tidak ada lagi yang dapat masuk ke pool Sapling ([ZIP 219](https://
 
 Alasannya, catatan Sapling tidak dapat dipulihkan setelah terjadi kerusakan kuantum. Menutup pintu masuk mencegah pool bertambah besar dan memungkinkan developer berfokus pada Ironwood. Zcash pernah melakukan hal ini sebelumnya. Sprout ditutup untuk koin baru pada Canopy, dan Orchard pada NU6.3.
 
-Koin Sapling Anda tidak dibekukan.
+Koin Sapling Anda tidak dibekukan oleh NU8. Proposal terpisah akan menghentikan sementara semua pengeluaran Sapling mulai 12 Januari 2027. Keputusan belum dibuat. Lihat [Memindahkan ZEC Keluar dari Sapling](/using-zcash/moving-out-of-sapling) untuk mengetahui apa yang perlu Anda lakukan sebelum itu.
 
 ### Format transaksi baru, v7
 
@@ -86,7 +86,7 @@ Untuk saat ini, tidak ada. Setelah dompet Anda merilis pembaruan dengan dukungan
 2. Pindahkan koin transparan ke alamat pascakuantum baru Anda.
 3. Pindahkan koin Sapling ke Ironwood menggunakan alat migrasi yang disediakan dompet Anda.
 
-Koin lama tetap dapat dibelanjakan, jadi Anda tidak perlu terburu-buru.
+Koin transparan lama tetap dapat dibelanjakan, jadi Anda tidak perlu terburu-buru menggunakannya. Sapling berbeda: jeda diusulkan mulai 12 Januari 2027, jadi [pindahkan Sapling koin](/using-zcash/moving-out-of-sapling) sebelum tanggal tersebut.
 
 ### Jika Anda membuat dompet
 
@@ -118,7 +118,7 @@ Polling ini tidak mengikat. ZODL mendukung tujuan ketiga langkah tersebut dan ti
 
 - **"NU8 membuat seluruh Zcash tahan terhadap kuantum."** Peningkatan ini mencakup sisi transparan dan mulai menutup Sapling. Pool terlindungi pascakuantum sepenuhnya merupakan tahap berikutnya.
 - **"Alamat t lama saya otomatis menjadi aman."** Perlindungan hanya berlaku untuk koin yang dipindahkan ke alamat pascakuantum baru.
-- **"Koin Sapling saya akan dibekukan."** Pembelanjaan dan migrasi tetap berfungsi setelah NU8.
+- **"NU8 membekukan koin Sapling saya."** Pembelanjaan dan migrasi tetap berfungsi setelah NU8. Jeda mulai 12 Januari 2027 diusulkan secara terpisah dan belum diputuskan.
 - **"Jajak pendapat memutuskan NU8."** Jajak pendapat ini tidak mengikat. ZIP dan developer menetapkan peningkatan.
 - **"Bonsai adalah ZIP 248."** Bonsai adalah ZIP 274. ZIP 248 adalah format transaksi.
 - **"Blok akan kembali menjadi lebih cepat."** Blok tetap berdurasi 25 detik.
