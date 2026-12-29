@@ -104,7 +104,8 @@ Zallet is built around ZIP 32 accounts, not `zcashd`’s single implicit account
 - **Accounts** are derived from a seed with a ZIP 32 account index. Inside one Zallet instance they also have a local **UUID**. The portable identity of an account is `(seedfp, account index)`.
 - Addresses are **ZIP 316 Unified Addresses**, produced with `z_getaddressforaccount`. One account can have many diversified addresses; shielded receivers are not linkable on-chain.
 - Imported spending keys (`z_importkey`) and watch-only addresses (`z_importaddress`) become UUID accounts that no mnemonic covers.
-- Viewing keys can be exported and imported (`z_exportviewingkey`, `z_importviewingkey`), including unified full viewing keys and incoming viewing keys.
+- `z_exportviewingkey` returns a unified full viewing key for a unified address, or a unified incoming viewing key if you ask for one.
+- `z_importviewingkey` takes less: in v0.1.0-beta.5 it accepts only Sapling extended full viewing keys (`zxviews…`). A unified key, including one Zallet exported itself, fails with "Invalid viewing key". Support for unified full viewing keys is proposed in [zallet#1012](https://github.com/zcash/zallet/pull/1012), which is not merged yet.
 
 `getnewaddress` is not implemented. Use `z_getnewaccount` and `z_getaddressforaccount`.
 
