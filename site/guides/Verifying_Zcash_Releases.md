@@ -14,7 +14,7 @@
 - `gpg` reports the **subkey** that signed a file, not the primary key named in announcements. A fingerprint that looks wrong is usually a subkey, not an attack.
 - If verification fails, do not run the binary.
 
-*Verified against Zebra `v8.0.1` and Zallet `v0.1.0-beta.5` on 2026-12-22.*
+*Verified against Zebra `v8.0.1` and Zallet `v0.1.0-beta.5` on 2026-12-29.*
 
 ## Why this matters more for Zcash
 
@@ -126,7 +126,7 @@ $actual = (Get-FileHash .\zebrad-8.0.1-x86_64-unknown-linux-gnu.tar.gz -Algorith
 if ($actual -eq $expected) { "OK" } else { "MISMATCH" }
 ```
 
-> **On macOS:** the workflow is the same, but BSD userland ships `shasum` rather than `sha256sum` — use `shasum -a 256 -c --ignore-missing SHA256SUMS`. This page's author had no macOS machine available, so that command is documented from Apple's tooling rather than run. If you verify on macOS, please open a PR confirming or correcting it.
+> **On macOS:** the workflow is the same, but BSD userland ships `shasum` rather than `sha256sum` — use `shasum -a 256 -c --ignore-missing SHA256SUMS`. If your `openssl` is LibreSSL, Step 4 needs a different command, given there. This page's author had no macOS machine available, so the `shasum` command is documented from Apple's tooling rather than run. If you verify on macOS, please open a PR confirming or correcting it.
 
 ### Step 3 — Verify the Sigstore bundle
 
@@ -148,15 +148,15 @@ Real output with cosign `v3.1.7`:
 Verified OK
 ```
 
-The two `--certificate-*` flags are the whole point. **Without them you are only confirming that somebody, somewhere signed the file.** With them you are confirming it was signed by a workflow in the Zebra repository, authenticated by GitHub's OIDC issuer.
+The two `--certificate-*` flags are the whole point. **Without an identity to check, a valid signature only shows that somebody, somewhere signed the file**, so cosign stops with an error if you leave them out. With them you are confirming it was signed by a workflow in the Zebra repository, authenticated by GitHub's OIDC issuer.
 
-> ⚠️ **Version matters.** Older cosign builds cannot read the current Sigstore bundle format. Running the above with cosign `v2.4.1` produces:
+> ⚠️ **Version matters.** cosign `v2.4.1` and older do not read the current Sigstore bundle format by default. Running the above with cosign `v2.4.1` produces:
 >
 > ```
 > Error: bundle does not contain cert for verification, please provide public key
 > ```
 >
-> The bundle *does* contain a certificate — it sits under `verificationMaterial.certificate.rawBytes`, which older releases do not look for. This is a client limitation, not a broken release. If you hit it, upgrade cosign rather than concluding the download is bad. Distribution-packaged cosign is often well behind upstream.
+> The bundle *does* contain a certificate — it sits under `verificationMaterial.certificate.rawBytes`, where these versions do not look by default. This is a client limitation, not a broken release. If you hit it, upgrade cosign rather than concluding the download is bad: `v2.4.2` and later run the command as printed. On `v2.4.1` itself, adding `--new-bundle-format` also works. Distribution-packaged cosign is often well behind upstream.
 
 The next two steps show how to verify the same bundle by hand, which is worth understanding regardless — and is a workable fallback when your cosign build won't cooperate.
 
@@ -179,6 +179,12 @@ Real output for Zebra v8.0.1 (OpenSSL 3.6; older versions print spaces around `=
 issuer=O=sigstore.dev, CN=sigstore-intermediate
 X509v3 Subject Alternative Name: critical
     URI:https://github.com/ZcashFoundation/zebra/.github/workflows/zfnd-release-binaries.yml@refs/tags/v8.0.1
+```
+
+If `openssl version` says LibreSSL, there is no `-ext` option and the command stops with `unknown option -ext`. Use this instead. It prints the same `URI:` line:
+
+```bash
+openssl x509 -in cert.der -inform DER -noout -text | grep -A1 'Subject Alternative Name'
 ```
 
 The Subject Alternative Name is the identity. It names the repository, the exact workflow file, and the tag. Sigstore embeds further build metadata in custom extensions:
@@ -216,6 +222,16 @@ Verified OK
 ```
 
 The bundle also records the digest it signed. Confirm it matches your local file:
+
+```bash
+python3 -c "
+import json,base64
+d=json.load(open('SHA256SUMS.sigstore.json'))
+print('bundle digest :', base64.b64decode(d['messageSignature']['messageDigest']['digest']).hex())"
+echo "local  digest : $(openssl dgst -sha256 -r SHA256SUMS | cut -d' ' -f1)"
+```
+
+Real output:
 
 ```
 bundle digest : 0c95ca7f6d20166c323f21487b3fa5344237bc116046d802333ee978421c2942
@@ -354,7 +370,7 @@ Zcash release signing moved from Electric Coin Company to Zcash Open Development
 | Type | RSA 3072-bit, created 2023-06-19 | RSA 4096-bit, created 2026-03-23. The statement gives an expiry of 2028-03-22, but the published key has no expiry date set |
 | Published at | `https://apt.z.cash/zcash.asc` | `https://apt.z.cash/zodl.asc` |
 
-Published timeline: new key generated 2026-03-23, announced 2026-03-27, exclusive signing from 2026-04-23, old ECC key revocation planned 2026-06-23. On 2026-12-22 the copy at `https://apt.z.cash/zcash.asc` still carried no revocation.
+Published timeline: new key generated 2026-03-23, announced 2026-03-27, exclusive signing from 2026-04-23, old ECC key revocation planned 2026-06-23. On 2026-12-29 the copy at `https://apt.z.cash/zcash.asc` still carried no revocation.
 
 A rotation announcement on a website is only as trustworthy as the website. The correct mechanism is a statement **clear-signed by both keys**, so the old key vouches for the new one. ZODL publishes exactly that:
 
@@ -382,7 +398,9 @@ Primary key fingerprint: 0338 34DD 49DE CF9D BB99  34BC 6C93 CA8E 58E2 6AB1
      Subkey fingerprint: 1FE9 9324 758F 2967 18B4  5706 7F4B BBBA 23F0 617F
 ```
 
-Two `Good signature` results on one document, from the old key and the new one. If you trusted the ECC key for earlier releases, that trust now carries forward to the ZODL key without you having to trust `zodl.com`, `apt.z.cash`, or a forum post. This is the property to look for whenever a project rotates keys — and its absence is worth asking about.
+Two `Good signature` results on one document, from the old key and the new one. If you already had the ECC key from earlier releases, that trust now carries forward to the ZODL key without you having to trust `zodl.com`, `apt.z.cash`, or a forum post. If you downloaded the ECC key just now, first compare its fingerprint with a source other than `apt.z.cash`, such as the [zcashd documentation](https://zcash.readthedocs.io/en/latest/rtd_pages/install_debian_bin_packages.html), which [already printed it in June 2023](https://github.com/zodl-inc/zcash-docs/commit/15db927b21b09966a1531af80bcb67a083c8b8f1), before the rotation. The `zodl.com` link redirects to `apt.z.cash`, so the statement and both keys come from the same server.
+
+A handover statement signed by both keys is what to look for whenever a project rotates keys — and its absence is worth asking about.
 
 ### Where to get a key — and where not to
 
@@ -476,4 +494,4 @@ Verification works differently once you leave direct downloads.
 
 ---
 
-*Commands in this page were run against Zebra `v8.0.1` and Zallet `v0.1.0-beta.5` on 2026-12-22. The PowerShell and macOS commands and the cosign `v2.4.1` error were not re-run for these versions. Release tooling changes: if output differs from what is shown here, trust your own run and please open a PR.*
+*Commands in this page were run against Zebra `v8.0.1` and Zallet `v0.1.0-beta.5` on 2026-12-29. The PowerShell commands were run in PowerShell 7.7.1 on Linux, not on Windows. The macOS commands were not run on a Mac. Release tooling changes: if output differs from what is shown here, trust your own run and please open a PR.*
