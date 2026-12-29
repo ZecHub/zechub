@@ -56,7 +56,7 @@ Bayan NU8, babu sabon kuɗin da zai iya shiga pool na Sapling ([ZIP 219](https:/
 
 Dalili kuwa shi ne, ba za a iya dawo da Kimar kudi ta sirri ta Sapling ba idan kwamfutar kwantam ta karya kariyar. Rufe hanyar shiga yana hana pool ƙara girma, kuma yana ba duk mai habbaka manhaja damar mayar da hankali kan Ironwood. Zcash ya taɓa yin haka. An hana sabbin kuɗi shiga Sprout a lokacin Canopy, haka kuma an hana su shiga Orchard a lokacin NU6.3.
 
-Ba a daskarar da kuɗinku na Sapling ba.
+Ba a daskarar da kuɗin Sapling ɗinku ta hanyar NU8 ba. Wata shawara dabam za ta dakatar da duk kashewar Sapling daga ranar 12 ga Janairu, 2027. Ba a yanke shawara ba tukuna. Ku duba [Fitar da ZEC daga Sapling](/using-zcash/moving-out-of-sapling) don sanin abin da za ku yi kafin lokacin.
 
 ### Sabon tsarin mu'amalar kudi, v7
 
@@ -86,7 +86,7 @@ A yanzu, ba sai kun yi komai ba. Idan wallet ɗinku ya fitar da sabuntawa mai ta
 2. Ku motsa kuɗin da suke bayyane ga jama'a zuwa sabon adireshin karbar kudi na ku mai jure barazanar kwantam.
 3. Ku motsa kuɗin Sapling zuwa Ironwood ta amfani da kayan aikin software na ƙaura (migration tool) da wallet ɗinku ya tanada.
 
-Za ku ci gaba da iya kashe tsofaffin kuɗin, don haka babu buƙatar gaggawa.
+Tsofaffin kuɗaɗen da suke bayyane ga jama'a [transparent] za su ci gaba da kasancewa abin kashewa, don haka babu buƙatar gaggauta kashe su. Sapling ya bambanta: ana shawarar dakatarwa a ranar 12 ga Janairu, 2027, don haka [motsa Sapling kuɗaɗe](/using-zcash/moving-out-of-sapling) kafin lokacin.
 
 ### Idan kuna gina wallet
 
@@ -116,10 +116,10 @@ Sakamakon ƙuri'ar bai zama wajibi a bi ba. ZODL ya goyi bayan manufofin dukkan 
 
 ## Kurakuran fahimta da aka saba yi
 
-- **“NU8 ya sa dukkan Zcash ya zama mai cikakkiyar kariya daga barazanar kwantam.”** Ya shafi sashen da yake bayyane ga jama'a, kuma ya fara rufe Sapling. Pool Mai kariya ta sirri da zai ba da cikakkiyar kariya daga barazanar kwantam zai zo ne a wani mataki na gaba.
+- **“NU8 ya sa dukkan Zcash ya zama mai cikakkiyar kariya daga barazanar kwantam.”** Ya shafi ɓangaren da yake bayyane ga jama'a, kuma ya fara rufe Sapling. Pool Mai kariya ta sirri da zai ba da cikakkiyar kariya daga barazanar kwantam zai zo ne a wani mataki na gaba.
 - **“Tsohon adireshin karbar kudi na nau'in t-address zai sami kariya da kansa.”** Kuɗin da aka motsa zuwa sabon adireshin karbar kudi mai jure barazanar kwantam ne kawai za su sami kariyar.
-- **“Za a daskarar da kuɗina na Sapling.”** Ana ci gaba da iya kashe kuɗi da yin ƙaura bayan NU8.
-- **“Ƙuri'ar ce ta yanke shawara kan NU8.”** Sakamakon ƙuri'ar bai zama wajibi a bi ba. An ƙayyade sabuntawar ta hanyar ZIPs da aikin kowane mai habbaka manhaja.
+- **“NU8 ya daskarar da kuɗina na Sapling.”** Ana ci gaba da iya kashe kuɗi da yin ƙaura bayan NU8. Ana ba da shawarar tsayarwa daga 12 ga Janairu, 2027 a matsayin wani batu dabam, kuma ba a yanke shawara a kai ba tukuna.
+- **“Ƙuri'ar ce ta yanke shawara kan NU8.”** Sakamakon ƙuri'ar bai zama wajibi a bi ba. An ƙayyade sabuntawar ta hanyar ZIPs da aikin masu habbaka manhaja.
 - **“Bonsai shi ne ZIP 248.”** Bonsai shi ne ZIP 274. ZIP 248 shi ne tsarin mu'amalar kudi.
 - **“Za a sake ƙara saurin samar da tubalin bayanai.”** Ana ci gaba da samar da tubalin bayanai duk bayan daƙiƙa 25.
 
