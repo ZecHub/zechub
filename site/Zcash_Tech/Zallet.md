@@ -37,7 +37,7 @@ Zallet is currently in **beta**. It has not been fully reviewed. Breaking change
 
 Splitting the wallet out of the node means:
 
-- Node software can be swapped (Zebra vs Zakura) without moving keys.
+- The node can be upgraded or replaced without moving keys. Zallet v0.1.0-beta.5 itself works only with `zebrad`: it can't read the state database of current Zakura releases.
 - Wallet scanning and spend authority live in a process that can be locked down separately.
 - RPC semantics can evolve toward ZIP 32 accounts, Unified Addresses, and PCZTs instead of staying frozen on `zcashd` quirks.
 
@@ -74,14 +74,14 @@ zallet-core       shared wallet: CLI, config, JSON-RPC, SQLite DB, sync
 zallet-zebra      zebra-state backend (ReadStateService + Zebra JSON-RPC)
 ```
 
-Both binaries open the same `wallet.db`. Up to v0.1.0-beta.3 there was also a `zallet-zaino` backend. If your `zallet.toml` says `backend = "zaino"`, change it to `backend = "zebra"`. The wallet database needs no migration, and the old `zaino` folder in the data directory can be deleted.
+The launcher only reads `zallet.toml`; `zallet-zebra` opens `wallet.db`. Up to v0.1.0-beta.3 there was also a `zallet-zaino` backend. If your `zallet.toml` says `backend = "zaino"`, change it to `backend = "zebra"`. The wallet database needs no migration, and the old `zaino` folder in the data directory can be deleted.
 
 The zebra backend reads `zebrad`'s state database directly, so `zebrad`'s state directory must be **on the same host**. Build `zebrad` with the `indexer` feature, which the release binaries leave out. Without it Zallet still starts and shows no error, but it can't look up which transaction spent a transparent output, so your transparent balance or history may be wrong ([build command and known issues](https://zebra.zfnd.org/user/zallet.html)). A Zallet in one container talking to a `zebrad` in another over the network has no supported setup until a network-only backend lands ([zallet#900](https://github.com/zcash/zallet/pull/900)).
 
 Typical deployment:
 
 ```
-zebrad  (or Zakura)
+zebrad  (8.0.0 or later)
    │  JSON-RPC / ReadStateService
    ▼
 Zallet  (zallet-zebra)
@@ -103,13 +103,13 @@ Zallet is built around ZIP 32 accounts, not `zcashd`’s single implicit account
 - A wallet can hold **multiple BIP 39 mnemonics**. Each mnemonic is an independent spend root, identified by a **seed fingerprint** (`zip32seedfp1…`).
 - **Accounts** are derived from a seed with a ZIP 32 account index. Inside one Zallet instance they also have a local **UUID**. The portable identity of an account is `(seedfp, account index)`.
 - Addresses are **ZIP 316 Unified Addresses**, produced with `z_getaddressforaccount`. One account can have many diversified addresses; shielded receivers are not linkable on-chain.
-- Imported spending keys (`z_importkey`) and watch-only addresses (`z_importaddress`) become UUID accounts that no mnemonic covers.
-- `z_exportviewingkey` returns a unified full viewing key for a unified address, or a unified incoming viewing key if you ask for one.
-- `z_importviewingkey` takes less: in v0.1.0-beta.5 it accepts only Sapling extended full viewing keys (`zxviews…`). A unified key, including one Zallet exported itself, fails with "Invalid viewing key". Support for unified full viewing keys is proposed in [zallet#1012](https://github.com/zcash/zallet/pull/1012), which is not merged yet.
+- An imported Sapling spending key (`z_importkey`) becomes its own UUID account. `z_importaddress` adds a transparent public key or redeem script, watch-only, to an existing account you name. No mnemonic covers either.
+- `z_exportviewingkey` returns a unified full viewing key for a unified address, and a Sapling extended full viewing key (`zxviews…`) for a Sapling address. Set its second parameter to `true` to get the account's unified incoming viewing key instead.
+- `z_importviewingkey` takes less: in v0.1.0-beta.5 it accepts only Sapling extended full viewing keys (`zxviews…` on Mainnet). A unified key, including one Zallet exported itself, fails with an error that starts "Invalid viewing key:". Support for unified full viewing keys is proposed in [zallet#1012](https://github.com/zcash/zallet/pull/1012), which is not merged yet.
 
 `getnewaddress` is not implemented. Use `z_getnewaccount` and `z_getaddressforaccount`.
 
-If `keystore.require_backup` is on (the migrated form of `zcashd`’s `walletrequirebackup`), Zallet refuses to derive new spend authority from a mnemonic whose backup has not been confirmed.
+`keystore.require_backup` (the migrated form of `zcashd`’s `walletrequirebackup`) is on by default on Mainnet and Testnet. Until you confirm a mnemonic's backup, Zallet won't derive new accounts or addresses from it.
 
 ---
 
@@ -121,7 +121,7 @@ Key material is **always** encrypted. There is no unencrypted mode and no `encry
 - Mnemonics and imported spending keys are stored as age ciphertexts in `wallet.db`.
 - The rest of the database is **not** encrypted. History, addresses, and viewing keys are readable if someone gets the file.
 - The identity can be passphrase-wrapped (`generate-encryption-identity -p`). Unlock with the `walletpassphrase` RPC; lock with `walletlock`.
-- Losing the identity file or its passphrase makes spending keys unrecoverable. Back up the identity, every mnemonic, and (separately, encrypted) any `wallet.db` copy you keep.
+- Without the identity file or its passphrase, the keys in any copy of `wallet.db` can't be decrypted. Only accounts whose mnemonic you wrote down can be restored. Back up the identity, every mnemonic, and (separately, encrypted) any `wallet.db` copy you keep.
 
 Copying `wallet.db` by hand while Zallet is running is not a safe backup: SQLite can tear. Since v0.1.0-beta.4, use the [`backup` command](https://github.com/zcash/zallet/blob/main/book/src/cli/backup.md):
 
@@ -139,10 +139,10 @@ Zallet implements a subset of the `zcashd` wallet RPCs over HTTP with Basic auth
 
 Notable differences from `zcashd`:
 
-- Balance fields on `getwalletinfo` are empty. Use `z_getbalances`, `z_getbalanceforaccount`, `z_gettotalbalance`.
+- Balance fields on `getwalletinfo` are placeholders that always read zero, whatever the wallet holds. Use `z_getbalances`, `z_getbalanceforaccount`, `z_gettotalbalance`.
 - Fees follow **ZIP 317**. There is no `settxfee`.
 - Spend construction is moving onto **PCZTs** (Partially Created Zcash Transactions, ZIP 374). PCZT RPCs landed in the beta series.
-- A global **sync lock** blocks balance and spend RPCs while the wallet is catching up or recovering from a reorg (`ClientInInitialDownload` / `ForbiddenBySafeMode`).
+- A global **sync lock** blocks the balance RPCs and most spend RPCs while the wallet is catching up or recovering from a reorg (`ClientInInitialDownload` / `ForbiddenBySafeMode`).
 
 Intentionally omitted methods include `createrawtransaction`, `fundrawtransaction`, `getnewaddress`, `getrawchangeaddress`, `keypoolrefill`, `importwallet`, and `encryptwallet`. Replacements are listed in the [Zallet Book](https://zcash.github.io/zallet/zcashd/json_rpc.html).
 
@@ -156,7 +156,10 @@ Minimal new-wallet flow:
 
 ```bash
 # data directory; default is $HOME/.zallet
-zallet -d /path/to/zallet/datadir example-config > /path/to/zallet/datadir/zallet.toml
+mkdir -p /path/to/zallet/datadir
+zallet -d /path/to/zallet/datadir example-config \
+  -o /path/to/zallet/datadir/zallet.toml \
+  --this-is-beta-code-and-you-will-need-to-recreate-the-example-later
 # edit zallet.toml: network, indexer.validator_address, [indexer.read_state_service], rpc.bind
 
 zallet -d /path/to/zallet/datadir generate-encryption-identity
@@ -166,7 +169,7 @@ zallet -d /path/to/zallet/datadir confirm-backup
 zallet -d /path/to/zallet/datadir start
 ```
 
-Point `[indexer]` at the local `zebrad` JSON-RPC endpoint with `validator_address`. It is required and does not default to localhost. The zebra backend also needs `[indexer.read_state_service]` and a `zebrad` 8.0.0 or later, built with the `indexer` feature, whose state directory is on the same host, so Zallet can read chain state directly. `indexer.db_path` only configured the removed Zaino backend: it is now ignored with a warning.
+Point `[indexer]` at the local `zebrad` JSON-RPC endpoint with `validator_address`. It is required and does not default to localhost. The zebra backend also needs `[indexer.read_state_service]` and a `zebrad` 8.0.0 or later, built with the `indexer` feature, whose state directory is on the same host, so Zallet can read chain state directly. Set `indexer_listen_addr` in the `[rpc]` section of `zebrad.toml`, and give `grpc_address` in `[indexer.read_state_service]` the same address. `indexer.db_path` only configured the removed Zaino backend: it is now ignored with a warning.
 
 Reproducible images can be built with [StageX](https://codeberg.org/stagex/stagex/) (Docker 25+, containerd image store, GNU Make).
 
