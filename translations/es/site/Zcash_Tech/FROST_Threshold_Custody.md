@@ -37,17 +37,17 @@ Propiedades clave:
 
 Zcash ha admitido durante mucho tiempo la multifirma transparente: se requieren varias claves para gastar desde una dirección t. Pero la multifirma transparente tiene un coste significativo para la privacidad: **la estructura de la multifirma, todas las claves públicas y todos los firmantes son visibles en la cadena de bloques**.
 
-FROST lo resuelve operando dentro del pool protegido:
+FROST lo resuelve operando dentro del pool blindado:
 
 <div className="hidden md:block">
 
-| | Transparent multisig | FROST threshold (shielded) |
+| | Multisig transparente | Umbral FROST (blindado) |
 |--|---------------------|--------------------------|
-| Pool | Transparent (public) | Orchard (shielded) |
-| Signers visible on-chain | Yes — all public keys exposed | No — indistinguishable from a single-signer spend |
-| Amounts visible | Yes | No |
-| Coordination required | On-chain script | Off-chain round of communication |
-| Privacy | None | Full shielded privacy |
+| Pool | Transparente (público) | Orchard (blindado) |
+| Firmantes visibles on-chain | Sí: todas las claves públicas expuestas | No: indistinguible de un gasto de un solo firmante |
+| Importes visibles | Sí | No |
+| Coordinación necesaria | Script on-chain | Ronda de comunicación off-chain |
+| Privacidad | Ninguna | Privacidad blindada total |
 
 </div>
 
@@ -57,49 +57,49 @@ FROST lo resuelve operando dentro del pool protegido:
 
 **Pool**
 
-Transparent multisig: Transparent (public)
+Multisig transparente: Transparente (público)
 
-FROST threshold (shielded): Orchard (shielded)
-
-</div>
-
-<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
-
-**Signers visible on-chain**
-
-Transparent multisig: Yes — all public keys exposed
-
-FROST threshold (shielded): No — indistinguishable from a single-signer spend
+Umbral FROST (blindado): Orchard (blindado)
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Amounts visible**
+**Firmantes visibles on-chain**
 
-Transparent multisig: Yes
+Multisig transparente: Sí: todas las claves públicas expuestas
 
-FROST threshold (shielded): No
-
-</div>
-
-<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
-
-**Coordination required**
-
-Transparent multisig: On-chain script
-
-FROST threshold (shielded): Off-chain round of communication
+Umbral FROST (blindado): No: indistinguible de un gasto de un solo firmante
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Privacy**
+**Importes visibles**
 
-Transparent multisig: None
+Multisig transparente: Yes
 
-FROST threshold (shielded): Full shielded privacy
+Umbral FROST (blindado): No
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Coordinación necesaria**
+
+Multisig transparente: Script on-chain
+
+Umbral FROST (blindado): Ronda de comunicación off-chain
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Privacidad**
+
+Multisig transparente: ninguna
+
+Umbral FROST (blindado): privacidad blindada total
 
 </div>
 
@@ -137,19 +137,19 @@ Un punto de partida práctico para la mayoría de los equipos: **2-de-3** (resil
 - **Sobrecarga de coordinación.** Los firmantes deben estar en línea simultáneamente (o casi) para completar una ronda de firma. Si tus t firmantes están repartidos entre distintas zonas horarias o tienen conexiones poco fiables, gastar requiere una coordinación que una cartera individual no necesita.
 - **No se puede firmar si no hay quórum.** Si no están disponibles suficientes titulares de claves (por enfermedad, viaje o falta de respuesta), los fondos no se pueden gastar temporalmente. Elige cuidadosamente tu umbral y la cantidad de fragmentos: 2 de 3 ofrece más resiliencia que 2 de 2.
 - **Ceremonia de generación de claves.** Configurar FROST requiere una ceremonia de generación distribuida de claves (DKG) en la que todos los n participantes estén conectados al mismo tiempo. Es un evento único, pero debe realizarse con cuidado: si los participantes se ven comprometidos durante la DKG, la seguridad queda socavada.
-- **Las herramientas aún están madurando.** FROST para Zcash es relativamente nuevo. FROST es un estándar publicado ([RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html), junio de 2024), pero las integraciones con carteras son limitadas. Es de esperar que haya algunos aspectos poco pulidos en comparación con una cartera estándar de una sola clave.
+- **Las herramientas aún están madurando.** FROST para Zcash es relativamente nuevo. FROST es un estándar publicado ([RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html), junio de 2024), pero las integraciones con billeteras son limitadas. Es de esperar que haya algunos aspectos poco pulidos en comparación con una billetera estándar de una sola clave.
 - **Complejidad de la recuperación.** Perder un fragmento no es el fin del mundo (esa es la finalidad del umbral), pero los planes de recuperación deben documentarse de antemano. ¿Quién guarda las copias de seguridad? ¿Qué ocurre si se pierden dos fragmentos a la vez?
 
 ## Quién usa FROST
 
 <div className="hidden md:block">
 
-| Project | What it is | Use it for |
+| Proyecto | Qué es | Úsalo para |
 | --- | --- | --- |
-| **2** | Rust implementations of 3 maintained by the Zcash Foundation, documented in the ZF FROST Book. | Reference implementation for building and testing |
-| **4** | Multi-signature shielded accounts built on FROST, with distributed key generation and no centralized coordinator. The maintained successor to Ywallet. See the 5. | Hands-on multisig with a wallet |
-| **6** | An early FROST integration. Ywallet is no longer maintained and will not be updated for Ironwood. | Background reading only |
-| **Coinbase (outside Zcash)** | A production FROST implementation for their threshold signing systems, for Bitcoin, with the preprocessing stage removed and the aggregator role shared among all participants. | Evidence that the model works at production scale |
+| **2** | Implementaciones en Rust de 3 mantenidas por la Zcash Foundation y documentadas en el ZF FROST Book. | Implementación de referencia para desarrollar y probar |
+| **4** | Cuentas blindadas multifirma construidas sobre FROST, con generación distribuida de claves y sin coordinador centralizado. El sucesor con mantenimiento de Ywallet. Consulta 5. | Multisig práctica con una billetera |
+| **6** | Una integración temprana de FROST. Ywallet ya no tiene mantenimiento y no se actualizará para Ironwood. | Solo lectura de contexto |
+| **Coinbase (fuera de Zcash)** | Una implementación de FROST en producción para sus sistemas de firma con umbral, para Bitcoin, sin la etapa de preprocesamiento y con el rol de agregador compartido entre todos los participantes. | Prueba de que el modelo funciona a escala de producción |
 
 </div>
 
@@ -159,9 +159,9 @@ Un punto de partida práctico para la mayoría de los equipos: **2-de-3** (resil
 
 **7**
 
-Rust implementations of 8 maintained by the Zcash Foundation, documented in the ZF FROST Book.
+Implementaciones en Rust de 8 mantenidas por la Zcash Foundation y documentadas en el ZF FROST Book.
 
-*Reference implementation for building and testing.*
+*Implementación de referencia para desarrollar y probar.*
 
 </div>
 
@@ -169,9 +169,9 @@ Rust implementations of 8 maintained by the Zcash Foundation, documented i
 
 **9**
 
-Multi-signature shielded accounts built on FROST, with distributed key generation and no centralized coordinator. The maintained successor to Ywallet. See the 10.
+Cuentas blindadas multifirma construidas sobre FROST, con generación distribuida de claves y sin coordinador centralizado. El sucesor con mantenimiento de Ywallet. Consulta 10.
 
-*Hands-on multisig with a wallet.*
+*Multisig práctica con una billetera.*
 
 </div>
 
@@ -179,19 +179,19 @@ Multi-signature shielded accounts built on FROST, with distributed key generatio
 
 **11**
 
-An early FROST integration. Ywallet is no longer maintained and will not be updated for Ironwood.
+Una integración temprana de FROST. Ywallet ya no tiene mantenimiento y no se actualizará para Ironwood.
 
-*Background reading only.*
+*Solo lectura de contexto.*
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Coinbase (outside Zcash)**
+**Coinbase (fuera de Zcash)**
 
-A production FROST implementation for their threshold signing systems, for Bitcoin, with the preprocessing stage removed and the aggregator role shared among all participants.
+Una implementación de FROST en producción para sus sistemas de firma con umbral, para Bitcoin, sin la etapa de preprocesamiento y con el rol de agregador compartido entre todos los participantes.
 
-*Evidence that the model works at production scale.*
+*Prueba de que el modelo funciona a escala de producción.*
 
 </div>
 
