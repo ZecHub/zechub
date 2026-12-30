@@ -32,6 +32,10 @@ Think of each shielded pool as a room with a single counted doorway. Every time 
 
 The rule is simple: a pool can never let more value out than has gone in. Nodes reject any block that would push a pool's balance below zero. The amount believed to be inside a pool is known at all times, because it is just the total that entered minus the total that left. This public tally is the turnstile.
 
+![Turnstile accounting: public inflows increase a shielded pool's balance, public outflows decrease it, private transfers stay inside the pool, and consensus rejects any outflow that would make the balance negative](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Zcash_Tech/assets/turnstile-accounting.svg)
+
+The diagram shows one pool's running total. A transfer between two shielded pools is counted at both boundaries: as an outflow from the sending pool and an inflow to the receiving pool.
+
 <br/>
 
 ## How it works
