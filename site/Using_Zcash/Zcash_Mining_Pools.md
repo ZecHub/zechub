@@ -172,6 +172,14 @@ Each miner sends the pool small pieces of finished work called shares. The pool 
 - Pool Fee: 0% - 3%
 
 
+#### [PointSixPool](https://pointsixpool.com/pools/zec)
+
+- Website: [PointSixPool](https://pointsixpool.com/pools/zec)
+- Status: New, small pool suggested by its operator in #2732. Check its current status, fee, and payout rules on its own site before pointing hashrate at it (checked 27 December 2026).
+- Private Payouts: No
+- Pool Type: Pay Per Last N Shares (PPLNS), PPS+, SOLO, and MICRO (shared PPLNS)
+- Pool fee: 0.6%
+
 ---
 
 ### Former Zcash pools
