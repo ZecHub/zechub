@@ -6,6 +6,8 @@
 
 > Maya Protocol is a cross-chain DEX for native swaps (for example ETH or BTC to ZEC) without wrapped tokens, accounts or KYC.
 
+> **ZEC and ETH trading on Maya is halted (checked December 29, 2026).** Maya cannot do the ETH to ZEC swap from the tutorial below, or any other ZEC swap, right now. Its last ZEC swap was on December 16, 2026. Do not send ZEC or ETH to Maya during the halt: a ZEC deposit made on December 23 was still waiting for its refund on December 29. LeoDex and some other apps also use [other routes](/using-zcash/dex), so check which one you get before you send. To see if trading is back, open Maya's [inbound addresses](https://mayanode.mayachain.info/mayachain/inbound_addresses) list and find `ZEC` and the other chain in your swap. `halted` must be `false` for both.
+
 ## TL;DR
 
 * Maya swaps native coins across blockchains: you send one asset and receive another on its own chain. No wrapped tokens, no account, no KYC.

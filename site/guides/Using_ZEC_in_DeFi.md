@@ -26,6 +26,8 @@ Zcash and NEAR Intents have been integrated, allowing users to swap Zcash (ZEC) 
 
 Maya Protocol has integrated Zcash to enhance its decentralization, liquidity, and transaction privacy. This integration allows Zcash users to benefit from decentralized swaps, giving them greater flexibility and liquidity while preserving privacy. Learn More: [https://www.mayaprotocol.com/blog-maya-academy/zcash-integrates-maya](https://www.mayaprotocol.com/blog-maya-academy/zcash-integrates-maya)
 
+**Halted (checked December 29, 2026):** ZEC and ETH trading on Maya is paused, so Maya cannot do the swap in this video right now. Do not send ZEC or ETH to Maya before you [check if trading is back](/guides/maya-protocol).
+
 
 <div class="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
