@@ -53,7 +53,7 @@ jobs:
   curation-check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/github-script@v7
+      - uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7.1.0
         with:
           script: |
             const marker = '<!-- uncurated-page-advisory -->';
@@ -145,7 +145,7 @@ jobs:
               '**Deleted or moved page(s) still in a translation list** — run this from the repository root and commit the result (it removes the list line, its translations and their manifest entries; it does not touch the English):',
               '', '```', `node translation/decurate.mjs ${stillCurated.map(shellQuote).join(' ')}`, '```', '');
             body.push(
-              'Then refresh the menu titles and commit them too:', '', '```', 'node translation/gen-menu-titles.mjs', '```', '',
+              'Then refresh the menu titles and translation status, and commit them too:', '', '```', 'node translation/gen-menu-titles.mjs && node scripts/gen-translation-status.mjs', '```', '',
               'This check turns green by itself once the lists match the pages. Questions: see the translation section of `CONTRIBUTING.md`.');
             const text = body.join('\n');
 
