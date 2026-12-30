@@ -1,78 +1,155 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/guides/Visualizing_Zcash_Addresses.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Seite bearbeiten"/>
-</a>
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/guides/Visualizing_Zcash_Addresses.md)
 
+# Zcash-Adressen visualisieren
 
-# Visualisierung von Zcash-Adressen
+## Kurzfassung
 
-Wenn du dich zum ersten Mal mit Zcash beschäftigst, wirst du sofort feststellen, dass es zwei Arten von [Transaktionen](https://zechub.wiki/using-zcash/transactions) gibt, die stattfinden können: *transparent* und *shielded*.
-Außerdem hast du, wenn du die neuesten Entwicklungen im Zcash-Ökosystem verfolgt hast, vielleicht schon von [Unified Addresses](https://zips.z.cash/zip-0316) oder UA's gehört.
-Wenn Menschen in der Zcash-Branche von *shielded* Transaktionen sprechen, meinen sie Transaktionen, an denen Adressen beteiligt sind, die entweder für die sapling- oder orchard-Protokolle codiert sind. 
-UA's wurden entwickelt, um *jede* Art von shielded oder transparenten Transaktionen in einer einzigen Adresse zu vereinen. Diese Verallgemeinerung ist der Schlüssel dazu, die UX in Zukunft zu vereinfachen. Der Zweck dieses Leitfadens ist es, das Verständnis von UA's mit konkreten visuellen Beispielen zu ergänzen.
+- Das Präfix zeigt den Adresstyp an: `t1` ist transparent, `zs` ist Sapling und `u1` ist vereinheitlicht.
+- Eine vereinheitlichte Adresse (UA) enthält einen oder mehrere Empfänger. Je mehr Empfänger, desto länger die Adresse und desto dichter der QR-Code.
+- Die fünf vereinheitlichten Adressen auf dieser Seite sehen nicht miteinander verwandt aus, verwenden aber unterschiedliche Kombinationen derselben drei Empfänger.
+- An einer `u1`-Adresse lässt sich nicht erkennen, welche Empfänger sie enthält. Dazu muss eine Software sie decodieren.
+- Es gibt keine separate Ironwood-Adresse. Wallets senden Zahlungen an einen Orchard-Empfänger jetzt an den Ironwood-Pool, und bestehende vereinheitlichte Adressen funktionieren weiterhin.
+- Die Adressen hier sind Beispiele. Sende keine ZEC an sie.
 
-## Arten von Zcash-Adressen
+## Grundlegende Erklärung
 
-Derzeit sind bis heute drei Haupttypen von Adressen in Gebrauch. Dazu gehören
+Zcash unterstützt transparente, abgeschirmte und gemischte [Transaktionen](/using-zcash/transactions). Bei einer vollständig abgeschirmten Transaktion innerhalb eines Pools bleiben Sender, Empfänger und Betrag verborgen. Transaktionen mit transparenten Adressen geben einige oder alle dieser Informationen preis; auch bei der Übertragung von Geldern zwischen abgeschirmten Pools wird der Betrag offengelegt.
 
-* transparent
+Eine vereinheitlichte Adresse, definiert in [ZIP 316](https://zips.z.cash/zip-0316), kann sowohl transparente als auch abgeschirmte Empfänger enthalten. Ein Empfänger ist der Teil einer Adresse, der einem Wallet mitteilt, wie es dich über ein bestimmtes Protokoll bezahlen kann.
 
-![img1](/content-images/219261771-a9957ec3-2841-4073-9cfd-1db9d6-574fc930f0.webp)
+### Drei Haupttypen von Adressen
 
-* sapling
+#### Transparent
 
-![img2](/content-images/219261784-1a617e70-f588-4eed-96bf-f0789d-e10ebfc543.webp)
+![QR code of a transparent address that starts with t1](/content-images/219261771-a9957ec3-2841-4073-9cfd-1db9d6-574fc930f0.webp)
 
-* Unified Address (vollständig)
+35 Zeichen:
 
-![img3](/content-images/219261794-bcc79db6-4dc6-4c6a-867b-3717b8-a3650f8968.webp)
+`t1goiSyw2JinFCmUnfiwwp72LEZzD42TyYu`
 
+#### Sapling
 
-Als Erstes fällt auf, dass die Länge jedes Adresstyps unterschiedlich ist. Du kannst das visuell an der Anzahl der Zeichen in der Adresszeichenfolge *oder* anhand der zugehörigen QR-Codes erkennen. Je länger die Adresse ist, desto weiter zoomt der QR-Code tendenziell heraus, um mehr Daten im Quadrat unterzubringen.
+![QR code of a Sapling address that starts with zs1](/content-images/219261784-1a617e70-f588-4eed-96bf-f0789d-e10ebfc543.webp)
 
-* `t1goiSyw2JinFCmUnfiwwp72LEZzD42TyYu` ist 35 Zeichen lang
-* `zs1cpf4prtmnqpg6x2ngcrwelu9a39z9l9lqukq9fwagnaqrknk34a7n3szwxpjuxfjdxkuzykel53` ist 78 Zeichen lang
-* `u1ckeydud0996ftppqrnpdsqyeq4e57qcyjr4raht4dc8j3njuyj3gmm9yk7hq9k88cdkqfuqusgpcpjfhwu3plm2vrd32g8du78kzkm5un357r4vkhz4vhxd4yfl8zvszk99cmsc89qv4trd7jzkcs8h6lukzgy25j8cv76p0g603nrrg6yt6cxsh2v8rmkasskd69ylfyphhjyv0cxs` ist 213 Zeichen lang
+78 Zeichen:
 
-Als Zweites fällt das Präfix jeder Adresszeichenfolge auf -- transparente Adressen beginnen mit einem *t*, sapling mit einem *zs* und schließlich UA's mit *u1*.
+`zs1cpf4prtmnqpg6x2ngcrwelu9a39z9l9lqukq9fwagnaqrknk34a7n3szwxpjuxfjdxkuzykel53`
 
-Wichtig ist dabei:
+#### Vereinheitlicht, mit allen drei Empfängern
 
-#### "Orchard payment addresses do not have a stand-alone string encoding. Instead, we define "unified addresses" that can bundle together addresses of different types, including Orchard. Unified addresses have a Human-Readable Part of "u" on Mainnet, i.e. they will have the prefix "u1". "
+![QR code of a unified address with transparent, Sapling, and Orchard receivers](/content-images/219261794-bcc79db6-4dc6-4c6a-867b-3717b8-a3650f8968.webp)
 
-## Unified Address Empfänger
+213 Zeichen:
 
-Wie [hier](https://medium.com/@hanh425/transaction-privacy-78f80f9f175e) besprochen, kann man UA's mit unterschiedlichen Empfängern erstellen -- also mit einer Kombination aus transparent-, sapling- und orchard-Adresstypen.
-Neben einer vollständigen UA sind dies die häufigsten Varianten, die du in freier Wildbahn finden wirst:
+`u1ckeydud0996ftppqrnpdsqyeq4e57qcyjr4raht4dc8j3njuyj3gmm9yk7hq9k88cdkqfuqusgpcpjfhwu3plm2vrd32g8du78kzkm5un357r4vkhz4vhxd4yfl8zvszk99cmsc89qv4trd7jzkcs8h6lukzgy25j8cv76p0g603nrrg6yt6cxsh2v8rmkasskd69ylfyphhjyv0cxs`
 
-* transparent + sapling
+Ein QR-Code benötigt mehr Module (die kleinen Quadrate), um eine längere Adresse zu speichern. Bei gleicher Druckgröße wird jedes Quadrat kleiner.
 
-![img4](/content-images/219267475-38ad1419-0aac-4205-b18e-687328-46b8f12f80.webp)
+Orchard und Ironwood haben keine eigenen Adressformate. Ein Orchard-Empfänger befindet sich immer innerhalb einer vereinheitlichten Adresse, und Zahlungen an ihn kommen jetzt im Ironwood-Pool an.
 
-* transparent + orchard
+### Dieselben Empfänger in verschiedenen Kombinationen
 
+Ein Wallet kann auswählen, welche Empfänger enthalten sein sollen. Die vier folgenden Adressen verwenden Empfänger aus der oben gezeigten 213-Zeichen-Adresse wieder.
 
-![img5](/content-images/219267496-90db21ff-f4e1-4a50-8f2a-1a71d9-7423486eb5.webp)
+#### Transparent und Sapling
 
-* sapling + orchard
+![QR code of a unified address with transparent and Sapling receivers](/content-images/219267475-38ad1419-0aac-4205-b18e-687328-46b8f12f80.webp)
 
+141 Zeichen:
 
-![img6](/content-images/219267520-6b731ec2-e911-4469-acc5-c39d4a-a89ba01b88.webp)
+`u13qutpuktq026dwczvxmnh8mxdacsjx3kg2rrhzgns8zsty53t9y0hqp5d440zc9w7z7zkkjqw8dq0uuc0mkt883464mq8mkys7l4xjnhylh7u3u02ukknurm5yxerqlf500y2atq28e`
 
-* orchard
-  
-![img7](/content-images/219267538-1a748fff-4034-4559-96ac-182723-3d69e23dac.webp)
+#### Transparent und Orchard
 
-Als Erstes ist zu beachten, dass all diese UA's vom selben privaten Schlüssel stammen! Als Zweites ist die Länge jedes UA-Typs zu beachten:
+![QR code of a unified address with transparent and Orchard receivers](/content-images/219267496-90db21ff-f4e1-4a50-8f2a-1a71d9-7423486eb5.webp)
 
-* t+s `u13qutpuktq026dwczvxmnh8mxdacsjx3kg2rrhzgns8zsty53t9y0hqp5d440zc9w7z7zkkjqw8dq0uuc0mkt883464mq8mkys7l4xjnhylh7u3u02ukknurm5yxerqlf500y2atq28e` 141 Zeichen
-* t+o `u1yvwppp7ann6n3pgkysdu0spvr50w4jf4jwgme3c8x8fp4av59rupgvdd3fddc3f2cwrk3ghs5lxt87ggj8cvjuzcrf4jkejwlu9pc83gk2vtx03ucqcc3ed0furcuypqs6d6swu3nws` 141 Zeichen
-* s+o `u1dq8kg78fgpjsc7dn2ynpdzc8xu99wra0jec4jy30rjqk5frsj62qtgqcu9nn0j8g352phlwprshancgxcuhdcclx0wxtvqylhmuegas7ul8hwnwggy727l05pyujuywtnn4nkfznctaelpkcrqcm9cxhkgv3t9jtrvgym7la5varrmzc` 178 Zeichen
-* o   `u1cysntkxwt0h4sahp7rhj7u27pgc2ga7685ekf65g0d5ht5glkfm4zkumhvkd2zg2pdrgv3mrwq2x3vw2yl5u7zef3cr2nqwrzu7v2dsa` 106 Zeichen
+141 Zeichen:
 
-Als Drittes ist zu beachten, dass jede dieser UA's visuell leicht unterschiedlich ist! Die Stärke von UA's ist die *Wahlfreiheit*, die sie den Endnutzern ermöglichen. Falls in Zukunft ein neues Protokoll benötigt wird, sind UA's dafür bereit.
+`u1yvwppp7ann6n3pgkysdu0spvr50w4jf4jwgme3c8x8fp4av59rupgvdd3fddc3f2cwrk3ghs5lxt87ggj8cvjuzcrf4jkejwlu9pc83gk2vtx03ucqcc3ed0furcuypqs6d6swu3nws`
 
-## Quellen
+#### Sapling und Orchard
 
-https://zcash.github.io/orchard/design/keys.html
+![QR code of a unified address with Sapling and Orchard receivers](/content-images/219267520-6b731ec2-e911-4469-acc5-c39d4a-a89ba01b88.webp)
 
-https://medium.com/@hanh425/transaction-privacy-78f80f9f175e
+178 Zeichen:
+
+`u1dq8kg78fgpjsc7dn2ynpdzc8xu99wra0jec4jy30rjqk5frsj62qtgqcu9nn0j8g352phlwprshancgxcuhdcclx0wxtvqylhmuegas7ul8hwnwggy727l05pyujuywtnn4nkfznctaelpkcrqcm9cxhkgv3t9jtrvgym7la5varrmzc`
+
+#### Nur Orchard
+
+![QR code of a unified address with only an Orchard receiver](/content-images/219267538-1a748fff-4034-4559-96ac-182723-3d69e23dac.webp)
+
+106 Zeichen:
+
+`u1cysntkxwt0h4sahp7rhj7u27pgc2ga7685ekf65g0d5ht5glkfm4zkumhvkd2zg2pdrgv3mrwq2x3vw2yl5u7zef3cr2nqwrzu7v2dsa`
+
+### Alle sieben im Vergleich
+
+| Adresstyp | Transparent | Sapling | Orchard | Zeichen |
+|---|---|---|---|---|
+| Transparent | Ja | Nein | Nein | 35 |
+| Sapling | Nein | Ja | Nein | 78 |
+| Vereinheitlicht | Ja | Ja | Ja | 213 |
+| Vereinheitlicht | Ja | Ja | Nein | 141 |
+| Vereinheitlicht | Ja | Nein | Ja | 141 |
+| Vereinheitlicht | Nein | Ja | Ja | 178 |
+| Vereinheitlicht | Nein | Nein | Ja | 106 |
+
+Zwei der vereinheitlichten Adressen sind gleich lang, weil Sapling- und Orchard-Empfänger jeweils 43 Byte groß sind. Ein transparenter Empfänger benötigt 20 Byte.
+
+Auch die einzelnen Adressen stimmen überein. Decodiert man die 213-Zeichen-Adresse, findet man dieselben transparenten und Sapling-Empfänger, die auch in den Adressen `t1` und `zs1` codiert sind.
+
+### Wo die Zahlung seit Ironwood ankommt
+
+Das Wallet des Senders verwendet den besten von ihm unterstützten Empfänger: zuerst Orchard, dann Sapling, danach transparent. Zwei Upgrades im Jahr 2026 haben geändert, in welchem Pool die Gelder ankommen:
+
+| Empfänger | Wo eine neue Zahlung ankommt |
+|---|---|
+| Orchard | Im Ironwood-Pool, seit NU6.3 am 28. Juli 2026 ([ZIP 326](https://zips.z.cash/zip-0326)) |
+| Sapling | Im Sapling-Pool, aber nur aus bereits darin befindlichen Geldern, seit NU8 am 17. Dezember 2026 ([ZIP 219](https://zips.z.cash/zip-0219)) |
+| Transparent | Im transparenten Pool, wo die Zahlung öffentlich ist |
+
+[Ironwood](/zcash-tech/ironwood) ist der derzeit wichtigste abgeschirmte Pool. Die Adressformate wurden nicht geändert ([ZIP 229](https://zips.z.cash/zip-0229)), daher sind die Beispiele auf dieser Seite, die vor dem Upgrade erstellt wurden, weiterhin gültig.
+
+- **Wenn deine vereinheitlichte Adresse einen Orchard-Empfänger hat,** kannst du sie weiterhin verwenden. Halte dein Wallet auf dem neuesten Stand, damit es Zahlungen finden kann, die in Ironwood ankommen.
+- **Wenn sie nur transparente und Sapling-Empfänger enthält,** kann sie keine abgeschirmte Zahlung aus Ironwood-Geldern empfangen. Erstelle mit einem aktuellen Wallet eine neue Adresse mit einem Orchard-Empfänger. ZIP 219 empfiehlt Wallets außerdem, Sapling-Empfänger aus neuen vereinheitlichten Adressen herauszulassen.
+
+Der ältere Orchard-Pool kann nur noch zum Ausgeben verwendet werden. Wenn dein Wallet dort noch Gelder anzeigt, verwende die Migrationsoption, um sie nach Ironwood zu verschieben. Der verschobene Betrag ist öffentlich.
+
+### Warum ähnlich aussehende Adressen so verschieden wirken
+
+Bevor eine vereinheitlichte Adresse als Text dargestellt wird, durchlaufen ihre Inhalte einen Verschleierungsschritt namens F4Jumble. Eine kleine Änderung der Inhalte verändert die gesamte Zeichenfolge. Deshalb haben die fünf Beispiele nach `u1` nichts gemeinsam, obwohl sie Empfänger teilen.
+
+Die Verschleierung verbirgt nichts. Jede Person kann eine vereinheitlichte Adresse decodieren und ihre Empfänger auslesen. Wenn du zwei Personen Adressen gibst, die einen Empfänger gemeinsam haben, können sie diese vergleichen und herausfinden, dass beide zu dir gehören. Bitte dein Wallet, für jede Person eine frische Adresse mit neuen Empfängern zu erstellen.
+
+Die Decodierungsschritte findest du unter [Vereinheitlichte Adresse (ZIP 316) – Validierung](/zcash-tech/unified-addresses).
+
+## Bild / Analogie
+
+Stell dir einen Schlüsselring mit bis zu drei Schlüsseln vor, der in einer undurchsichtigen Schachtel versiegelt ist. Anhand der Größe der Schachtel kannst du vermuten, wie viele Schlüssel darin liegen, aber du kannst nicht sehen, welche es sind. Zwei Schachteln können völlig unterschiedlich aussehen und trotzdem eine Kopie desselben Schlüssels enthalten.
+
+Die Schachtel ist die vereinheitlichte Adresse, und die Schlüssel sind ihre Empfänger.
+
+## Häufige Irrtümer
+
+- **Die Privatsphäre am Präfix `u1` festmachen.** Die Adresse kann einen transparenten Empfänger enthalten, und eine Zahlung an diesen Empfänger ist öffentlich.
+- **Annehmen, dass unterschiedliche Zeichenfolgen unterschiedliche Wallets bedeuten.** Vereinheitlichte Adressen, die nicht miteinander verwandt aussehen, können dieselben Empfänger enthalten.
+- **Nach einer Ironwood-Adresse suchen.** Ironwood verwendet den Orchard-Empfänger innerhalb einer vereinheitlichten Adresse. Eine `u1`-Adresse sieht genauso aus wie vor dem Upgrade.
+
+## Ressourcen
+
+- [ZIP 316: Vereinheitlichte Adressen und vereinheitlichte Viewing Keys](https://zips.z.cash/zip-0316)
+- [ZIP 229: Transaktionsformat Version 6](https://zips.z.cash/zip-0229) zu Ironwood und Adressformaten
+- [ZIP 326: Folgen von NU6.3 für Wallets](https://zips.z.cash/zip-0326) (Entwurf)
+- [ZIP 219: Hinzufügen neuer Werte zum Sapling-Chain-Value-Pool deaktivieren](https://zips.z.cash/zip-0219) (Entwurfsstatus, seit NU8 im Mainnet aktiv)
+- [Orchard-Entwurfsnotizen: Schlüssel und Adressen](https://zcash.github.io/orchard/design/keys.html)
+- [Transaktionsprivatsphäre](https://medium.com/@hanh425/transaction-privacy-78f80f9f175e) von Hanh Huynh Huu, 2022
+
+## Verwandte Seiten
+
+- [Vereinheitlichte Adressen](/using-zcash/unified-addresses): Verwendung vereinheitlichter Adressen im Alltag.
+- [Vereinheitlichte Adressen (technisch)](/zcash-tech/unified-addresses): Codierung und Prüfung des Formats.
+- [Zcash Adressen](/zero-to-zero-knowledge/zcash-addresses): eine Einführung in Adresstypen für Einsteiger.
+- [Ironwood](/zcash-tech/ironwood): der derzeit wichtigste abgeschirmte Pool und warum er geschaffen wurde.
+- [Abgeschirmte Pools](/using-zcash/shielded-pools): wozu die einzelnen Pools dienen und ihr aktueller Status.
+- [Orchard](/zcash-tech/orchard): das Protokoll hinter dem Orchard-Empfänger.
