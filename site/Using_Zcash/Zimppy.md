@@ -12,7 +12,7 @@
 - Works with **TypeScript and Rust SDKs** for easy integration into AI pipelines and API servers
 - Perfect for **LLM APIs, data marketplaces, MCP tool servers**, and any M2M payment use case
 
-> **The CLI is Testnet only.** The Zimppy CLI 0.5.0 (April 2026, still the newest release on 29 December 2026) creates **Testnet** wallets, and the wallet library in its source code only covers network upgrades up to NU6.1. It can't receive Mainnet ZEC. Testnet has run NU8 since block 4,726,000, and this version can't read the transaction formats in use there. `whoami` and `balance` can fail with `Unknown transaction format`. Payments should fail too, because nodes reject transactions built for an older upgrade. The steps below need a Zimppy update before they work in full.
+> **The CLI is Testnet only.** The Zimppy CLI 0.5.0 (April 2026, still the newest release on 29 December 2026) creates **Testnet** wallets, and the wallet library in its source code only covers network upgrades up to NU6.1. It can't receive Mainnet ZEC. Testnet has run NU8 since block 4,726,000, and this version can't read the transaction formats in use there. `whoami` and `balance` can fail with `Unknown transaction format`. `wallet send` and `wallet shield` fail too, because nodes reject transactions built for an older upgrade (`transaction uses an incorrect consensus branch id`). With CLI 0.5.0 a refused payment doesn't spend your coins: the balance shows as pending for a while and then comes back. The steps below need a Zimppy update before they work in full.
 
 ---
 
@@ -256,7 +256,7 @@ Shows a per-account balance breakdown across all ZIP-32 accounts.
 
 ### Step 3 : Fund Your Wallet
 
-The CLI creates a Testnet wallet, which only takes test coins (TAZ) with no value. Mainnet wallets and exchanges can't pay a Testnet address. **Don't fund a wallet made with CLI 0.5.0.** It can't read the transactions Testnet uses now, so a payment to its T-address is likely to stop it syncing with `Unknown transaction format`, and a payment to its Unified Address may never show up. Once Zimppy supports the current network upgrade, you can get TAZ from a [Testnet faucet](/using-zcash/faucets).
+The CLI creates a Testnet wallet, which only takes test coins (TAZ) with no value. Mainnet wallets and exchanges can't pay a Testnet address. **Don't fund a wallet made with CLI 0.5.0.** It can't read the transactions Testnet uses now, so a payment to its T-address is likely to stop it syncing with `Unknown transaction format`, and a payment to its Unified Address doesn't show up in the balance. Once Zimppy supports the current network upgrade, you can get TAZ from a [Testnet faucet](/using-zcash/faucets).
 
 ### Step 4 : Send and Shield Funds
 
