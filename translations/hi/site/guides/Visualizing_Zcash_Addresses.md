@@ -1,78 +1,155 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/guides/Visualizing_Zcash_Addresses.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/guides/Visualizing_Zcash_Addresses.md)
 
+# Zcash एड्रेस का दृश्यांकन
 
-# Zcash एड्रेस का विज़ुअलाइज़ेशन
+## संक्षेप में
 
-यदि आप पहली बार Zcash के बारे में सीख रहे हैं, तो आपको तुरंत पता चल जाएगा कि दो प्रकार के [लेनदेन](https://zechub.wiki/using-zcash/transactions) हो सकते हैं: *ट्रांसपेरेंट (transparent)* और *शील्डेड (shielded)*।
-इसके अलावा, यदि आप Zcash इकोसिस्टम (ecosystem) के नवीनतम विकास पर नज़र रखते आए हैं, तो आपने [यूनिफ़ाइड एड्रेस](https://zips.z.cash/zip-0316) या UA के बारे में जाना होगा।
-जब Zcash उद्योग के लोग *शील्डेड* लेनदेन की बात करते हैं, तो उनका अर्थ ऐसे लेनदेन से होता है जिनमें वे एड्रेस शामिल होते हैं जो सैपलिंग (sapling) या ऑर्चर्ड (orchard) प्रोटोकॉल (protocol) के लिए एन्कोड किए गए हैं।
-UA को *किसी भी* प्रकार के शील्डेड या ट्रांसपेरेंट लेनदेन को एक ही एड्रेस में एकीकृत करने के लिए डिज़ाइन किया गया है। यह सामान्यीकरण आगे चलकर UX को सरल बनाने की कुंजी है। इस गाइड का उद्देश्य ठोस विज़ुअल उदाहरणों के माध्यम से UA की समझ को और मज़बूत करना है।
+- प्रीफ़िक्स से एड्रेस का प्रकार पता चलता है: `t1` ट्रांसपेरेंट है, `zs` Sapling है, और `u1` यूनिफ़ाइड है।
+- एक यूनिफ़ाइड एड्रेस (UA) में एक या अधिक रिसीवर होते हैं। ज़्यादा रिसीवर होने पर एड्रेस लंबा और QR कोड अधिक घना होता है।
+- इस पेज के पाँच यूनिफ़ाइड एड्रेस देखने में एक-दूसरे से असंबंधित लगते हैं, लेकिन वे उन्हीं तीन रिसीवरों के अलग-अलग संयोजन इस्तेमाल करते हैं।
+- `u1` एड्रेस में कौन-से रिसीवर हैं, यह देखकर आप नहीं जान सकते। सॉफ़्टवेयर को इसे डिकोड करना पड़ता है।
+- अलग से कोई Ironwood एड्रेस नहीं होता। वॉलेट अब Orchard रिसीवर के लिए भुगतान Ironwood पूल में भेजते हैं, और मौजूदा यूनिफ़ाइड एड्रेस अब भी काम करते हैं।
+- यहाँ दिए गए एड्रेस उदाहरण हैं। इन्हें ZEC न भेजें।
 
-## Zcash एड्रेस के प्रकार
+## मुख्य व्याख्या
 
-वर्तमान में तीन मुख्य प्रकार के एड्रेस उपयोग में हैं। इनमें शामिल हैं
+Zcash ट्रांसपेरेंट, शील्डेड और मिश्रित [लेनदेन](/using-zcash/transactions) का समर्थन करता है। एक ही पूल के भीतर पूरी तरह शील्डेड लेनदेन में भेजने वाला, प्राप्तकर्ता और राशि छिपे रहते हैं। ट्रांसपेरेंट एड्रेस से जुड़े लेनदेन में इस जानकारी का कुछ हिस्सा या पूरी जानकारी उजागर होती है, और शील्डेड पूल के बीच फ़ंड भेजने पर राशि उजागर होती है।
 
-* ट्रांसपेरेंट
+यूनिफ़ाइड एड्रेस, जिसे [ZIP 316](https://zips.z.cash/zip-0316) में परिभाषित किया गया है, ट्रांसपेरेंट और शील्डेड दोनों रिसीवर रख सकता है। रिसीवर एड्रेस का वह हिस्सा है जो वॉलेट को बताता है कि एक खास प्रोटोकॉल से आपको भुगतान कैसे करना है।
 
-![img1](/content-images/219261771-a9957ec3-2841-4073-9cfd-1db9d6-574fc930f0.webp)
+### एड्रेस के तीन मुख्य प्रकार
 
-* सैपलिंग
+#### ट्रांसपेरेंट
 
-![img2](/content-images/219261784-1a617e70-f588-4eed-96bf-f0789d-e10ebfc543.webp)
+![QR code of a transparent address that starts with t1](/content-images/219261771-a9957ec3-2841-4073-9cfd-1db9d6-574fc930f0.webp)
 
-* यूनिफ़ाइड एड्रेस (Unified Address) (पूर्ण)
+35 अक्षर:
 
-![img3](/content-images/219261794-bcc79db6-4dc6-4c6a-867b-3717b8-a3650f8968.webp)
+`t1goiSyw2JinFCmUnfiwwp72LEZzD42TyYu`
 
+#### Sapling
 
-पहली बात जिस पर ध्यान देना है, वह यह है कि हर प्रकार के एड्रेस की लंबाई अलग होती है। आप इसे एड्रेस स्ट्रिंग (string) में अक्षरों की संख्या से *या* संबंधित QR कोड को देखकर विज़ुअल रूप से समझ सकते हैं। जैसे-जैसे एड्रेस की लंबाई बढ़ती है, QR कोड ज़ूम आउट होता जाता है और वर्ग में अधिक डेटा समा लेता है।
+![QR code of a Sapling address that starts with zs1](/content-images/219261784-1a617e70-f588-4eed-96bf-f0789d-e10ebfc543.webp)
 
-* `t1goiSyw2JinFCmUnfiwwp72LEZzD42TyYu` 35 अक्षर लंबा है
-* `zs1cpf4prtmnqpg6x2ngcrwelu9a39z9l9lqukq9fwagnaqrknk34a7n3szwxpjuxfjdxkuzykel53` 78 अक्षर लंबा है
-* `u1ckeydud0996ftppqrnpdsqyeq4e57qcyjr4raht4dc8j3njuyj3gmm9yk7hq9k88cdkqfuqusgpcpjfhwu3plm2vrd32g8du78kzkm5un357r4vkhz4vhxd4yfl8zvszk99cmsc89qv4trd7jzkcs8h6lukzgy25j8cv76p0g603nrrg6yt6cxsh2v8rmkasskd69ylfyphhjyv0cxs` 213 अक्षर लंबा है
+78 अक्षर:
 
-दूसरी बात जिस पर ध्यान देना है, वह है हर एड्रेस स्ट्रिंग का प्रीफ़िक्स (prefix) -- ट्रांसपेरेंट एड्रेस *t* से शुरू होते हैं, सैपलिंग *zs* से, और अंत में UA *u1* से।
+`zs1cpf4prtmnqpg6x2ngcrwelu9a39z9l9lqukq9fwagnaqrknk34a7n3szwxpjuxfjdxkuzykel53`
 
-यह ध्यान रखना महत्वपूर्ण है:
+#### तीनों रिसीवर वाला यूनिफ़ाइड एड्रेस
 
-#### “Orchard भुगतान एड्रेस का कोई स्वतंत्र स्ट्रिंग एन्कोडिंग नहीं होता। इसके बजाय, हम ‘यूनिफ़ाइड एड्रेस’ परिभाषित करते हैं जो Orchard सहित विभिन्न प्रकार के एड्रेस को एक साथ बंडल कर सकते हैं। मेननेट (Mainnet) पर यूनिफ़ाइड एड्रेस का ह्यूमन-रीडेबल पार्ट (Human-Readable Part) “u” होता है, अर्थात उनका प्रीफ़िक्स “u1” होगा।”
+![QR code of a unified address with transparent, Sapling, and Orchard receivers](/content-images/219261794-bcc79db6-4dc6-4c6a-867b-3717b8-a3650f8968.webp)
 
-## यूनिफ़ाइड एड्रेस रिसीवर
+213 अक्षर:
 
-जैसा कि [यहाँ](https://medium.com/@hanh425/transaction-privacy-78f80f9f175e) चर्चा की गई है, कोई भी अलग-अलग रिसीवर (receiver) के साथ UA बना सकता है -- ट्रांसपेरेंट, सैपलिंग और ऑर्चर्ड एड्रेस प्रकारों का कोई संयोजन।
-पूर्ण UA के अलावा, ये सबसे आम प्रकार हैं जो आपको व्यवहार में मिलेंगे:
+`u1ckeydud0996ftppqrnpdsqyeq4e57qcyjr4raht4dc8j3njuyj3gmm9yk7hq9k88cdkqfuqusgpcpjfhwu3plm2vrd32g8du78kzkm5un357r4vkhz4vhxd4yfl8zvszk99cmsc89qv4trd7jzkcs8h6lukzgy25j8cv76p0g603nrrg6yt6cxsh2v8rmkasskd69ylfyphhjyv0cxs`
 
-* ट्रांसपेरेंट + सैपलिंग
+लंबे एड्रेस को स्टोर करने के लिए QR कोड में ज़्यादा मॉड्यूल (छोटे वर्ग) चाहिए। प्रिंट का आकार समान होने पर हर वर्ग छोटा हो जाता है।
 
-![img4](/content-images/219267475-38ad1419-0aac-4205-b18e-687328-46b8f12f80.webp)
+Orchard और Ironwood के अपने एड्रेस फ़ॉर्मैट नहीं होते। Orchard रिसीवर हमेशा यूनिफ़ाइड एड्रेस के अंदर होता है, और अब इस पर आने वाले भुगतान Ironwood पूल में पहुँचते हैं।
 
-* ट्रांसपेरेंट + ऑर्चर्ड
+### अलग-अलग संयोजनों में वही रिसीवर
 
+वॉलेट चुन सकता है कि कौन-से रिसीवर शामिल करने हैं। नीचे दिए गए चार एड्रेस ऊपर दिए गए 213 अक्षरों वाले एड्रेस के रिसीवरों का फिर से इस्तेमाल करते हैं।
 
-![img5](/content-images/219267496-90db21ff-f4e1-4a50-8f2a-1a71d9-7423486eb5.webp)
+#### ट्रांसपेरेंट और Sapling
 
-* सैपलिंग + ऑर्चर्ड
+![QR code of a unified address with transparent and Sapling receivers](/content-images/219267475-38ad1419-0aac-4205-b18e-687328-46b8f12f80.webp)
 
+141 अक्षर:
 
-![img6](/content-images/219267520-6b731ec2-e911-4469-acc5-c39d4a-a89ba01b88.webp)
+`u13qutpuktq026dwczvxmnh8mxdacsjx3kg2rrhzgns8zsty53t9y0hqp5d440zc9w7z7zkkjqw8dq0uuc0mkt883464mq8mkys7l4xjnhylh7u3u02ukknurm5yxerqlf500y2atq28e`
 
-* ऑर्चर्ड
-  
-![img7](/content-images/219267538-1a748fff-4034-4559-96ac-182723-3d69e23dac.webp)
+#### ट्रांसपेरेंट और Orchard
 
-पहली बात ध्यान देने योग्य यह है कि ये सभी UA एक ही प्राइवेट की (private key) से बने हैं! दूसरी बात ध्यान देने योग्य है हर प्रकार के UA की लंबाई:
+![QR code of a unified address with transparent and Orchard receivers](/content-images/219267496-90db21ff-f4e1-4a50-8f2a-1a71d9-7423486eb5.webp)
 
-* t+s `u13qutpuktq026dwczvxmnh8mxdacsjx3kg2rrhzgns8zsty53t9y0hqp5d440zc9w7z7zkkjqw8dq0uuc0mkt883464mq8mkys7l4xjnhylh7u3u02ukknurm5yxerqlf500y2atq28e` 141 अक्षर
-* t+o `u1yvwppp7ann6n3pgkysdu0spvr50w4jf4jwgme3c8x8fp4av59rupgvdd3fddc3f2cwrk3ghs5lxt87ggj8cvjuzcrf4jkejwlu9pc83gk2vtx03ucqcc3ed0furcuypqs6d6swu3nws` 141 अक्षर
-* s+o `u1dq8kg78fgpjsc7dn2ynpdzc8xu99wra0jec4jy30rjqk5frsj62qtgqcu9nn0j8g352phlwprshancgxcuhdcclx0wxtvqylhmuegas7ul8hwnwggy727l05pyujuywtnn4nkfznctaelpkcrqcm9cxhkgv3t9jtrvgym7la5varrmzc` 178 अक्षर
-* o   `u1cysntkxwt0h4sahp7rhj7u27pgc2ga7685ekf65g0d5ht5glkfm4zkumhvkd2zg2pdrgv3mrwq2x3vw2yl5u7zef3cr2nqwrzu7v2dsa` 106 अक्षर
+141 अक्षर:
 
-तीसरी बात ध्यान देने योग्य यह है कि विज़ुअल रूप से हर UA थोड़ा अलग है! UA की शक्ति वह *विकल्प* है जो वे अंतिम उपयोगकर्ताओं को देते हैं। यदि भविष्य में किसी नए प्रोटोकॉल की आवश्यकता होती है, तो UA उसके लिए तैयार रहेंगे।
+`u1yvwppp7ann6n3pgkysdu0spvr50w4jf4jwgme3c8x8fp4av59rupgvdd3fddc3f2cwrk3ghs5lxt87ggj8cvjuzcrf4jkejwlu9pc83gk2vtx03ucqcc3ed0furcuypqs6d6swu3nws`
 
-## स्रोत
+#### Sapling और Orchard
 
-https://zcash.github.io/orchard/design/keys.html
+![QR code of a unified address with Sapling and Orchard receivers](/content-images/219267520-6b731ec2-e911-4469-acc5-c39d4a-a89ba01b88.webp)
 
-https://medium.com/@hanh425/transaction-privacy-78f80f9f175e
+178 अक्षर:
+
+`u1dq8kg78fgpjsc7dn2ynpdzc8xu99wra0jec4jy30rjqk5frsj62qtgqcu9nn0j8g352phlwprshancgxcuhdcclx0wxtvqylhmuegas7ul8hwnwggy727l05pyujuywtnn4nkfznctaelpkcrqcm9cxhkgv3t9jtrvgym7la5varrmzc`
+
+#### केवल Orchard
+
+![QR code of a unified address with only an Orchard receiver](/content-images/219267538-1a748fff-4034-4559-96ac-182723-3d69e23dac.webp)
+
+106 अक्षर:
+
+`u1cysntkxwt0h4sahp7rhj7u27pgc2ga7685ekf65g0d5ht5glkfm4zkumhvkd2zg2pdrgv3mrwq2x3vw2yl5u7zef3cr2nqwrzu7v2dsa`
+
+### सभी सात की तुलना
+
+| एड्रेस का प्रकार | ट्रांसपेरेंट | Sapling | Orchard | अक्षर |
+|---|---|---|---|---|
+| ट्रांसपेरेंट | हाँ | नहीं | नहीं | 35 |
+| Sapling | नहीं | हाँ | नहीं | 78 |
+| यूनिफ़ाइड | हाँ | हाँ | हाँ | 213 |
+| यूनिफ़ाइड | हाँ | हाँ | नहीं | 141 |
+| यूनिफ़ाइड | हाँ | नहीं | हाँ | 141 |
+| यूनिफ़ाइड | नहीं | हाँ | हाँ | 178 |
+| यूनिफ़ाइड | नहीं | नहीं | हाँ | 106 |
+
+दो यूनिफ़ाइड एड्रेस की लंबाई समान है, क्योंकि Sapling और Orchard रिसीवर एक ही आकार के हैं: हर एक 43 बाइट का। ट्रांसपेरेंट रिसीवर 20 बाइट का होता है।
+
+अलग-अलग एड्रेस भी इससे मेल खाते हैं। 213 अक्षरों वाले एड्रेस को डिकोड करने पर आपको वही ट्रांसपेरेंट और Sapling रिसीवर मिलेंगे, जिन्हें `t1` और `zs1` एड्रेस एन्कोड करते हैं।
+
+### Ironwood से भुगतान कहाँ पहुँचता है
+
+भेजने वाले का वॉलेट उस सबसे बेहतर रिसीवर का इस्तेमाल करता है जिसका वह समर्थन करता है: पहले Orchard, फिर Sapling, फिर ट्रांसपेरेंट। 2026 में हुए दो अपग्रेड से फ़ंड किस पूल में पहुँचते हैं, यह बदल गया:
+
+| रिसीवर | नया भुगतान कहाँ पहुँचता है |
+|---|---|
+| Orchard | Ironwood पूल में, 28 जुलाई, 2026 को NU6.3 से ([ZIP 326](https://zips.z.cash/zip-0326)) |
+| Sapling | Sapling पूल में, लेकिन केवल उसी पूल में पहले से मौजूद फ़ंड से, 17 दिसंबर, 2026 को NU8 से ([ZIP 219](https://zips.z.cash/zip-0219)) |
+| ट्रांसपेरेंट | ट्रांसपेरेंट पूल में, जहाँ भुगतान सार्वजनिक होता है |
+
+[Ironwood](/zcash-tech/ironwood) मौजूदा मुख्य शील्डेड पूल है। इसके एड्रेस फ़ॉर्मैट नहीं बदले ([ZIP 229](https://zips.z.cash/zip-0229)), इसलिए इस पेज के उदाहरण, जो अपग्रेड से पहले बनाए गए थे, अब भी मान्य हैं।
+
+- **अगर आपके यूनिफ़ाइड एड्रेस में Orchard रिसीवर है,** तो आप उसका इस्तेमाल जारी रख सकते हैं। अपने वॉलेट को अप टू डेट रखें, ताकि वह Ironwood में पहुँचने वाले भुगतान ढूँढ़ सके।
+- **अगर उसमें केवल ट्रांसपेरेंट और Sapling रिसीवर हैं,** तो वह Ironwood फ़ंड से शील्डेड भुगतान नहीं ले सकता। अप टू डेट वॉलेट से Orchard रिसीवर वाला नया एड्रेस लें। ZIP 219 यह भी सलाह देता है कि वॉलेट नए यूनिफ़ाइड एड्रेस में Sapling रिसीवर शामिल न करें।
+
+पुराना Orchard पूल केवल खर्च करने के लिए है। अगर आपका वॉलेट अब भी वहाँ फ़ंड दिखाता है, तो उन्हें Ironwood में भेजने के लिए उसका माइग्रेशन विकल्प इस्तेमाल करें। आपके द्वारा भेजी गई राशि सार्वजनिक होगी।
+
+### मिलते-जुलते एड्रेस इतने अलग क्यों दिखते हैं
+
+यूनिफ़ाइड एड्रेस को टेक्स्ट के रूप में लिखने से पहले, उसकी सामग्री F4Jumble नाम के स्क्रैम्बलिंग चरण से गुज़रती है। सामग्री में थोड़ा-सा बदलाव पूरी स्ट्रिंग को बदल देता है। इसीलिए `u1` के बाद पाँचों उदाहरणों में कुछ भी एक जैसा नहीं दिखता, जबकि उनके रिसीवर समान हैं।
+
+इस स्क्रैम्बलिंग से कुछ भी छिपता नहीं है। कोई भी यूनिफ़ाइड एड्रेस डिकोड करके उसके रिसीवर देख सकता है। अगर आप दो लोगों को ऐसे एड्रेस देते हैं जिनमें एक रिसीवर साझा है, तो वे उनकी तुलना करके जान सकते हैं कि दोनों आपके हैं। अपने वॉलेट से हर व्यक्ति के लिए नए रिसीवर वाला नया एड्रेस बनवाएँ।
+
+डिकोड करने के चरणों के लिए, [यूनिफ़ाइड एड्रेस (ZIP 316) का सत्यापन](/zcash-tech/unified-addresses) देखें।
+
+## दृश्य / उपमा
+
+ऐसे की-रिंग की कल्पना करें जिसमें अधिकतम तीन चाबियाँ हों और जिसे एक अपारदर्शी डिब्बे में बंद किया गया हो। डिब्बे के आकार से आप अंदाज़ा लगा सकते हैं कि अंदर कितनी चाबियाँ हैं, लेकिन यह नहीं देख सकते कि कौन-सी चाबियाँ हैं। दो डिब्बे बिल्कुल अलग दिख सकते हैं, फिर भी उनमें एक ही चाबी की प्रति हो सकती है।
+
+डिब्बा यूनिफ़ाइड एड्रेस है और चाबियाँ उसके रिसीवर हैं।
+
+## आम गलतियाँ
+
+- **`u1` प्रीफ़िक्स से गोपनीयता का अंदाज़ा लगाना।** एड्रेस में ट्रांसपेरेंट रिसीवर शामिल हो सकता है, और उस रिसीवर पर किया गया भुगतान सार्वजनिक होता है।
+- **यह मानना कि अलग स्ट्रिंग का मतलब अलग वॉलेट है।** देखने में असंबंधित लगने वाले यूनिफ़ाइड एड्रेस में वही रिसीवर हो सकते हैं।
+- **Ironwood एड्रेस ढूँढ़ना।** Ironwood यूनिफ़ाइड एड्रेस के अंदर Orchard रिसीवर इस्तेमाल करता है। `u1` एड्रेस अपग्रेड से पहले जैसा ही दिखता है।
+
+## संसाधन
+
+- [ZIP 316: यूनिफ़ाइड एड्रेस और यूनिफ़ाइड व्यूइंग की](https://zips.z.cash/zip-0316)
+- [ZIP 229: संस्करण 6 लेनदेन फ़ॉर्मैट](https://zips.z.cash/zip-0229), Ironwood और एड्रेस फ़ॉर्मैट पर
+- [ZIP 326: वॉलेट के लिए NU6.3 के नतीजे](https://zips.z.cash/zip-0326) (मसौदा)
+- [ZIP 219: Sapling चेन वैल्यू पूल में नए मूल्य के जुड़ने को अक्षम करना](https://zips.z.cash/zip-0219) (मसौदा स्थिति, NU8 से मेननेट पर सक्रिय)
+- [Orchard डिज़ाइन नोट्स: की और एड्रेस](https://zcash.github.io/orchard/design/keys.html)
+- [लेनदेन की गोपनीयता](https://medium.com/@hanh425/transaction-privacy-78f80f9f175e), Hanh Huynh Huu द्वारा, 2022
+
+## संबंधित पेज
+
+- [यूनिफ़ाइड एड्रेस](/using-zcash/unified-addresses): रोज़मर्रा में यूनिफ़ाइड एड्रेस का इस्तेमाल कैसे करें।
+- [यूनिफ़ाइड एड्रेस (तकनीकी)](/zcash-tech/unified-addresses): फ़ॉर्मैट को कैसे एन्कोड और जाँचा जाता है।
+- [Zcash एड्रेस](/zero-to-zero-knowledge/zcash-addresses): एड्रेस के प्रकारों का शुरुआती परिचय।
+- [Ironwood](/zcash-tech/ironwood): मौजूदा मुख्य शील्डेड पूल और इसे बनाने का कारण।
+- [शील्डेड पूल](/using-zcash/shielded-pools): हर पूल का उपयोग और उसकी मौजूदा स्थिति।
+- [Orchard](/zcash-tech/orchard): Orchard रिसीवर के पीछे का प्रोटोकॉल।

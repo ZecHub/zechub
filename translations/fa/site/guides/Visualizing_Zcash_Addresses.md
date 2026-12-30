@@ -1,78 +1,155 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/guides/Visualizing_Zcash_Addresses.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/guides/Visualizing_Zcash_Addresses.md)
 
+# مصورسازی آدرس‌های Zcash
 
-# تصویرسازی آدرس‌های Zcash
+## خلاصه
 
-اگر برای نخستین بار با Zcash آشنا می‌شوید، بلافاصله متوجه خواهید شد که دو نوع [تراکنش](https://zechub.wiki/using-zcash/transactions) می‌تواند رخ دهد: *شفاف* و *محافظت‌شده*.
-افزون بر این، اگر آخرین تحولات اکوسیستم Zcash را دنبال کرده باشید، ممکن است با [آدرس‌های یکپارچه](https://zips.z.cash/zip-0316) یا UA‌ها آشنا شده باشید.
-وقتی افراد در صنعت Zcash از تراکنش‌های *محافظت‌شده* صحبت می‌کنند، منظورشان تراکنش‌هایی است که شامل آدرس‌هایی هستند که برای پروتکل‌های sapling یا orchard رمزگذاری شده‌اند.
-UA‌ها به گونه‌ای طراحی شده‌اند که *هر* نوع تراکنش محافظت‌شده یا شفاف را در یک آدرس واحد یکپارچه کنند. این تعمیم، کلید ساده‌سازی تجربه کاربری در آینده است. هدف این راهنما تکمیل درک شما از UA‌ها با نمونه‌های تصویری ملموس است.
+- پیشوند نوع آدرس را نشان می‌دهد: `t1` شفاف است، `zs` Sapling است و `u1` یکپارچه است.
+- یک آدرس یکپارچه (UA) یک یا چند گیرنده دارد. هرچه تعداد گیرنده‌ها بیشتر باشد، آدرس طولانی‌تر و کد QR متراکم‌تر می‌شود.
+- پنج آدرس یکپارچه در این صفحه نامرتبط به نظر می‌رسند، اما از ترکیب‌های متفاوت همان سه گیرنده استفاده می‌کنند.
+- با نگاه‌کردن نمی‌توانید بفهمید یک آدرس `u1` چه گیرنده‌هایی دارد. نرم‌افزار باید آن را رمزگشایی کند.
+- آدرس جداگانه‌ای برای Ironwood وجود ندارد. کیف‌پول‌ها اکنون پرداخت‌ها را برای گیرنده Orchard به استخر Ironwood می‌فرستند و آدرس‌های یکپارچه موجود همچنان کار می‌کنند.
+- آدرس‌های اینجا نمونه هستند. ZEC به آن‌ها نفرستید.
 
-## انواع آدرس‌های Zcash
+## توضیح اصلی
 
-در حال حاضر سه نوع اصلی آدرس مورد استفاده قرار می‌گیرد. این‌ها عبارتند از
+Zcash از تراکنش‌های شفاف، محافظت‌شده و ترکیبی [transactions](/using-zcash/transactions) پشتیبانی می‌کند. یک تراکنش کاملاً محافظت‌شده درون یک استخر، فرستنده، گیرنده و مبلغ را پنهان می‌کند. تراکنش‌هایی که آدرس‌های شفاف را دربرمی‌گیرند، بخشی یا همه این اطلاعات را آشکار می‌کنند و جابه‌جایی وجوه بین استخرهای محافظت‌شده، مبلغ را آشکار می‌کند.
 
-* شفاف
+یک آدرس یکپارچه که در [ZIP 316](https://zips.z.cash/zip-0316) تعریف شده، می‌تواند گیرنده‌های شفاف و محافظت‌شده را در خود داشته باشد. گیرنده بخشی از یک آدرس است که به کیف‌پول می‌گوید چگونه با یک پروتکل مشخص به شما پرداخت کند.
 
-![img1](/content-images/219261771-a9957ec3-2841-4073-9cfd-1db9d6-574fc930f0.webp)
+### سه نوع اصلی آدرس
 
-* sapling
+#### شفاف
 
-![img2](/content-images/219261784-1a617e70-f588-4eed-96bf-f0789d-e10ebfc543.webp)
+![QR code of a transparent address that starts with t1](/content-images/219261771-a9957ec3-2841-4073-9cfd-1db9d6-574fc930f0.webp)
 
-* آدرس یکپارچه (کامل)
+35 نویسه:
 
-![img3](/content-images/219261794-bcc79db6-4dc6-4c6a-867b-3717b8-a3650f8968.webp)
+`t1goiSyw2JinFCmUnfiwwp72LEZzD42TyYu`
 
+#### Sapling
 
-نخستین نکته‌ای که باید به آن توجه کنید این است که طول هر نوع آدرس متفاوت است. شما می‌توانید این را به‌صورت تصویری از روی تعداد کاراکترهای رشته آدرس *یا* با نگاه کردن به کدهای QR مربوطه ببینید. با افزایش طول آدرس، کد QR کوچک‌نمایی می‌شود و داده‌های بیشتری را در مربع جای می‌دهد.
+![QR code of a Sapling address that starts with zs1](/content-images/219261784-1a617e70-f588-4eed-96bf-f0789d-e10ebfc543.webp)
 
-* `t1goiSyw2JinFCmUnfiwwp72LEZzD42TyYu` دارای 35 کاراکتر است
-* `zs1cpf4prtmnqpg6x2ngcrwelu9a39z9l9lqukq9fwagnaqrknk34a7n3szwxpjuxfjdxkuzykel53` دارای 78 کاراکتر است
-* `u1ckeydud0996ftppqrnpdsqyeq4e57qcyjr4raht4dc8j3njuyj3gmm9yk7hq9k88cdkqfuqusgpcpjfhwu3plm2vrd32g8du78kzkm5un357r4vkhz4vhxd4yfl8zvszk99cmsc89qv4trd7jzkcs8h6lukzgy25j8cv76p0g603nrrg6yt6cxsh2v8rmkasskd69ylfyphhjyv0cxs` دارای 213 کاراکتر است
+78 نویسه:
 
-دومین نکته‌ای که باید به آن توجه کنید پیشوند هر رشته آدرس است -- آدرس‌های شفاف با *t*، آدرس‌های sapling با *zs* و در نهایت UA‌ها با *u1* آغاز می‌شوند.
+`zs1cpf4prtmnqpg6x2ngcrwelu9a39z9l9lqukq9fwagnaqrknk34a7n3szwxpjuxfjdxkuzykel53`
 
-توجه به این نکته مهم است:
+#### یکپارچه، با هر سه گیرنده
 
-#### «آدرس‌های پرداخت Orchard رمزگذاری رشته‌ای مستقلی ندارند. در عوض، ما «آدرس‌های یکپارچه» را تعریف می‌کنیم که می‌توانند آدرس‌هایی از انواع مختلف، از جمله Orchard‏، را با هم ترکیب کنند. آدرس‌های یکپارچه در Mainnet دارای بخش قابل‌خواندن برای انسان «u» هستند، یعنی پیشوند آن‌ها «u1» خواهد بود.»
+![QR code of a unified address with transparent, Sapling, and Orchard receivers](/content-images/219261794-bcc79db6-4dc6-4c6a-867b-3717b8-a3650f8968.webp)
 
-## گیرنده‌های آدرس یکپارچه
+213 نویسه:
 
-همان‌طور که [اینجا](https://medium.com/@hanh425/transaction-privacy-78f80f9f175e) بحث شد، می‌توان UA‌ها را با گیرنده‌های مختلف ساخت -- ترکیبی از انواع آدرس شفاف، sapling و orchard.
-علاوه بر یک UA کامل، رایج‌ترین انواعی که در عمل با آن‌ها روبه‌رو خواهید شد عبارتند از:
+`u1ckeydud0996ftppqrnpdsqyeq4e57qcyjr4raht4dc8j3njuyj3gmm9yk7hq9k88cdkqfuqusgpcpjfhwu3plm2vrd32g8du78kzkm5un357r4vkhz4vhxd4yfl8zvszk99cmsc89qv4trd7jzkcs8h6lukzgy25j8cv76p0g603nrrg6yt6cxsh2v8rmkasskd69ylfyphhjyv0cxs`
 
-* شفاف + sapling
+کد QR برای ذخیره آدرس طولانی‌تر به ماژول‌های بیشتری (مربع‌های کوچک) نیاز دارد. در اندازه چاپ یکسان، هر مربع کوچک‌تر می‌شود.
 
-![img4](/content-images/219267475-38ad1419-0aac-4205-b18e-687328-46b8f12f80.webp)
+Orchard و Ironwood قالب آدرس جداگانه‌ای ندارند. گیرنده Orchard همیشه درون یک آدرس یکپارچه قرار می‌گیرد و پرداخت‌های ارسالی به آن اکنون به استخر Ironwood می‌رسند.
 
-* شفاف + orchard
+### همان گیرنده‌ها در ترکیب‌های مختلف
 
+کیف‌پول می‌تواند انتخاب کند کدام گیرنده‌ها را بگنجاند. چهار آدرس زیر از گیرنده‌های آدرس 213 نویسه‌ای بالا دوباره استفاده می‌کنند.
 
-![img5](/content-images/219267496-90db21ff-f4e1-4a50-8f2a-1a71d9-7423486eb5.webp)
+#### شفاف و Sapling
 
-* sapling + orchard
+![QR code of a unified address with transparent and Sapling receivers](/content-images/219267475-38ad1419-0aac-4205-b18e-687328-46b8f12f80.webp)
 
+141 نویسه:
 
-![img6](/content-images/219267520-6b731ec2-e911-4469-acc5-c39d4a-a89ba01b88.webp)
+`u13qutpuktq026dwczvxmnh8mxdacsjx3kg2rrhzgns8zsty53t9y0hqp5d440zc9w7z7zkkjqw8dq0uuc0mkt883464mq8mkys7l4xjnhylh7u3u02ukknurm5yxerqlf500y2atq28e`
 
-* orchard
-  
-![img7](/content-images/219267538-1a748fff-4034-4559-96ac-182723-3d69e23dac.webp)
+#### شفاف و Orchard
 
-نخستین نکته‌ای که باید به آن توجه کنید این است که همه این UA‌ها از یک کلید خصوصی یکسان هستند! دومین نکته، طول هر نوع UA است:
+![QR code of a unified address with transparent and Orchard receivers](/content-images/219267496-90db21ff-f4e1-4a50-8f2a-1a71d9-7423486eb5.webp)
 
-* t+s `u13qutpuktq026dwczvxmnh8mxdacsjx3kg2rrhzgns8zsty53t9y0hqp5d440zc9w7z7zkkjqw8dq0uuc0mkt883464mq8mkys7l4xjnhylh7u3u02ukknurm5yxerqlf500y2atq28e` 141 کاراکتر
-* t+o `u1yvwppp7ann6n3pgkysdu0spvr50w4jf4jwgme3c8x8fp4av59rupgvdd3fddc3f2cwrk3ghs5lxt87ggj8cvjuzcrf4jkejwlu9pc83gk2vtx03ucqcc3ed0furcuypqs6d6swu3nws` 141 کاراکتر
-* s+o `u1dq8kg78fgpjsc7dn2ynpdzc8xu99wra0jec4jy30rjqk5frsj62qtgqcu9nn0j8g352phlwprshancgxcuhdcclx0wxtvqylhmuegas7ul8hwnwggy727l05pyujuywtnn4nkfznctaelpkcrqcm9cxhkgv3t9jtrvgym7la5varrmzc` 178 کاراکتر
-* o   `u1cysntkxwt0h4sahp7rhj7u27pgc2ga7685ekf65g0d5ht5glkfm4zkumhvkd2zg2pdrgv3mrwq2x3vw2yl5u7zef3cr2nqwrzu7v2dsa` 106 کاراکتر
+141 نویسه:
 
-سومین نکته این است که هر UA از نظر تصویری اندکی متفاوت است! قدرت UA‌ها در *حق انتخابی* است که به کاربران نهایی می‌دهند. اگر در آینده به پروتکل جدیدی نیاز باشد، UA‌ها آماده به کار خواهند بود.
+`u1yvwppp7ann6n3pgkysdu0spvr50w4jf4jwgme3c8x8fp4av59rupgvdd3fddc3f2cwrk3ghs5lxt87ggj8cvjuzcrf4jkejwlu9pc83gk2vtx03ucqcc3ed0furcuypqs6d6swu3nws`
+
+#### Sapling و Orchard
+
+![QR code of a unified address with Sapling and Orchard receivers](/content-images/219267520-6b731ec2-e911-4469-acc5-c39d4a-a89ba01b88.webp)
+
+178 نویسه:
+
+`u1dq8kg78fgpjsc7dn2ynpdzc8xu99wra0jec4jy30rjqk5frsj62qtgqcu9nn0j8g352phlwprshancgxcuhdcclx0wxtvqylhmuegas7ul8hwnwggy727l05pyujuywtnn4nkfznctaelpkcrqcm9cxhkgv3t9jtrvgym7la5varrmzc`
+
+#### فقط Orchard
+
+![QR code of a unified address with only an Orchard receiver](/content-images/219267538-1a748fff-4034-4559-96ac-182723-3d69e23dac.webp)
+
+106 نویسه:
+
+`u1cysntkxwt0h4sahp7rhj7u27pgc2ga7685ekf65g0d5ht5glkfm4zkumhvkd2zg2pdrgv3mrwq2x3vw2yl5u7zef3cr2nqwrzu7v2dsa`
+
+### مقایسه هر هفت آدرس
+
+| نوع آدرس | شفاف | Sapling | Orchard | نویسه‌ها |
+|---|---|---|---|---|
+| شفاف | بله | خیر | خیر | 35 |
+| Sapling | خیر | بله | خیر | 78 |
+| یکپارچه | بله | بله | بله | 213 |
+| یکپارچه | بله | بله | خیر | 141 |
+| یکپارچه | بله | خیر | بله | 141 |
+| یکپارچه | خیر | بله | بله | 178 |
+| یکپارچه | خیر | خیر | بله | 106 |
+
+دو آدرس یکپارچه طول یکسانی دارند، چون گیرنده‌های Sapling و Orchard هم‌اندازه‌اند و هرکدام 43 بایت هستند. یک گیرنده شفاف 20 بایت فضا می‌گیرد.
+
+آدرس‌های مستقل هم با هم جور درمی‌آیند. آدرس 213 نویسه‌ای را رمزگشایی کنید تا همان گیرنده‌های شفاف و Sapling را پیدا کنید که آدرس‌های `t1` و `zs1` کدگذاری می‌کنند.
+
+### پرداخت از Ironwood به کجا می‌رسد
+
+کیف‌پول فرستنده از بهترین گیرنده‌ای استفاده می‌کند که پشتیبانی می‌کند: اول Orchard، بعد Sapling و سپس شفاف. دو ارتقا در سال 2026 استخری را که وجوه به آن می‌رسند تغییر دادند:
+
+| گیرنده | پرداخت جدید به کجا می‌رسد |
+|---|---|
+| Orchard | استخر Ironwood، از NU6.3 در 28 ژوئیه 2026 ([ZIP 326](https://zips.z.cash/zip-0326)) |
+| Sapling | استخر Sapling، اما فقط از وجوهی که از قبل در آن هستند، از NU8 در 17 دسامبر 2026 ([ZIP 219](https://zips.z.cash/zip-0219)) |
+| شفاف | استخر شفاف، جایی که پرداخت عمومی است |
+
+[Ironwood](/zcash-tech/ironwood) در حال حاضر استخر اصلی محافظت‌شده است. قالب‌های آدرس تغییر نکردند ([ZIP 229](https://zips.z.cash/zip-0229))، بنابراین نمونه‌های این صفحه که پیش از ارتقا ساخته شده‌اند، همچنان معتبر هستند.
+
+- **اگر آدرس یکپارچه شما گیرنده Orchard دارد،** می‌توانید همچنان از آن استفاده کنید. کیف‌پول خود را به‌روز نگه دارید تا بتواند پرداخت‌هایی را که به Ironwood می‌رسند پیدا کند.
+- **اگر آدرس فقط گیرنده‌های شفاف و Sapling دارد،** نمی‌تواند پرداخت محافظت‌شده‌ای از وجوه Ironwood دریافت کند. با کیف‌پولی به‌روز، آدرس تازه‌ای با گیرنده Orchard بگیرید. ZIP 219 همچنین به کیف‌پول‌ها توصیه می‌کند گیرنده‌های Sapling را از آدرس‌های یکپارچه جدید حذف کنند.
+
+استخر قدیمی Orchard فقط برای خرج‌کردن است. اگر کیف‌پول شما هنوز وجوهی را آنجا نشان می‌دهد، از گزینه مهاجرت آن استفاده کنید تا وجوه را به Ironwood منتقل کنید. مبلغی که جابه‌جا می‌کنید عمومی است.
+
+### چرا آدرس‌های مشابه بسیار متفاوت به نظر می‌رسند
+
+پیش از آنکه یک آدرس یکپارچه به‌صورت متن نوشته شود، محتوای آن از مرحله‌ای به نام F4Jumble می‌گذرد که آن را درهم‌ریخته می‌کند. یک تغییر کوچک در محتوا، کل رشته را تغییر می‌دهد. به همین دلیل، پنج نمونه پس از `u1` هیچ وجه مشترکی ندارند، هرچند گیرنده‌هایشان مشترک است.
+
+این درهم‌ریزی چیزی را پنهان نمی‌کند. هرکسی می‌تواند یک آدرس یکپارچه را رمزگشایی کند و گیرنده‌هایش را بخواند. اگر به دو نفر آدرس‌هایی بدهید که گیرنده‌ای مشترک دارند، آن‌ها می‌توانند آدرس‌ها را با هم مقایسه کنند و بفهمند هر دو متعلق به شما هستند. از کیف‌پول خود بخواهید برای هر فرد آدرسی تازه با گیرنده‌های جدید بسازد.
+
+برای مراحل رمزگشایی، به [اعتبارسنجی آدرس یکپارچه (ZIP 316)](/zcash-tech/unified-addresses) مراجعه کنید.
+
+## تصویر / تشبیه
+
+یک جاکلیدی با حداکثر سه کلید را تصور کنید که درون جعبه‌ای کدر مهروموم شده است. از اندازه جعبه می‌توانید حدس بزنید چند کلید داخل آن است، اما نمی‌توانید ببینید کدام کلیدها هستند. دو جعبه ممکن است کاملاً متفاوت به نظر برسند، اما نسخه‌ای از یک کلید یکسان را در خود داشته باشند.
+
+جعبه همان آدرس یکپارچه است و کلیدها گیرنده‌های آن هستند.
+
+## اشتباهات رایج
+
+- **قضاوت درباره حریم خصوصی بر اساس پیشوند `u1`.** آدرس ممکن است گیرنده‌ای شفاف داشته باشد و پرداخت به آن گیرنده عمومی است.
+- **فرض اینکه رشته‌های متفاوت به معنی کیف‌پول‌های متفاوت هستند.** آدرس‌های یکپارچه‌ای که نامرتبط به نظر می‌رسند، ممکن است گیرنده‌های یکسانی داشته باشند.
+- **جست‌وجوی آدرس Ironwood.** Ironwood از گیرنده Orchard درون آدرس یکپارچه استفاده می‌کند. آدرس `u1` مانند پیش از ارتقا باقی می‌ماند.
 
 ## منابع
 
-https://zcash.github.io/orchard/design/keys.html
+- [ZIP 316: آدرس‌های یکپارچه و کلیدهای مشاهده یکپارچه](https://zips.z.cash/zip-0316)
+- [ZIP 229: قالب تراکنش نسخه 6](https://zips.z.cash/zip-0229)، درباره Ironwood و قالب‌های آدرس
+- [ZIP 326: پیامدهای NU6.3 برای کیف‌پول‌ها](https://zips.z.cash/zip-0326) (پیش‌نویس)
+- [ZIP 219: غیرفعال‌کردن افزودن ارزش جدید به استخر ارزش زنجیره Sapling](https://zips.z.cash/zip-0219) (وضعیت پیش‌نویس، از NU8 در Mainnet فعال است)
+- [Orchard یادداشت‌های طراحی: کلیدها و آدرس‌ها](https://zcash.github.io/orchard/design/keys.html)
+- [حریم خصوصی تراکنش](https://medium.com/@hanh425/transaction-privacy-78f80f9f175e) نوشته Hanh Huynh Huu، 2022
 
-https://medium.com/@hanh425/transaction-privacy-78f80f9f175e
+## صفحه‌های مرتبط
+
+- [آدرس‌های یکپارچه](/using-zcash/unified-addresses): روش استفاده روزمره از آدرس یکپارچه.
+- [آدرس‌های یکپارچه (فنی)](/zcash-tech/unified-addresses): نحوه کدگذاری و بررسی قالب.
+- [Zcash آدرس‌ها](/zero-to-zero-knowledge/zcash-addresses): مقدمه‌ای برای تازه‌کاران درباره انواع آدرس.
+- [Ironwood](/zcash-tech/ironwood): استخر اصلی محافظت‌شده فعلی و دلیل ایجاد آن.
+- [استخرهای محافظت‌شده](/using-zcash/shielded-pools): کاربرد هر استخر و وضعیت فعلی آن.
+- [Orchard](/zcash-tech/orchard): پروتکل پشت گیرنده Orchard.

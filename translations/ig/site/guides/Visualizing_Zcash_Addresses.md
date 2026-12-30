@@ -1,78 +1,155 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/guides/Visualizing_Zcash_Addresses.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Peeji"/>
-</a>
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/guides/Visualizing_Zcash_Addresses.md)
 
+# Iji Adreesị Zcash anya
 
-# Igosipụta Adreesị Zcash
+## Na nkenke
 
-Ọ bụrụ na ị na-amụta gbasara Zcash maka oge mbụ, ị ga-achọpụta ozugbo na e nwere ụdị abụọ nke [Azụmahia](https://zechub.wiki/using-zcash/transactions) ndị nwere ike ime: *Oha* na *nke e chebere echebe*.
-Ọzọkwa, ọ bụrụ na ị nọgidewo na-esochi mmepe ọhụrụ n'ime gburugburu obibi Zcash, ị nwere ike ịmụta gbasara [Adreesị Ejikọtara Ọnụ](https://zips.z.cash/zip-0316), ma ọ bụ UA.
-Mgbe ndị mmadụ nọ n'ọrụ Zcash na-ekwu maka Azụmahia *nke e chebere echebe*, ha pụtara Azụmahia metụtara Adreesị akpa ego ndị e debere koodu maka ụkpụrụ sapling ma ọ bụ orchard. 
-E mere UA ka ha jikọta *ụdị ọ bụla* nke Azụmahia nke e chebere echebe ma ọ bụ Oha n'ime otu Adreesị akpa ego. Nchịkọta a bụ isi ihe maka ime ka UX dị mfe n'ihu. Ebumnuche nduzi a bụ ịgbakwunye nghọta banyere UA site n'ihe atụ a na-ahụ anya doro anya.
+- Prefix na-egosi ụdị Adreesị akpa ego: `t1` bụ nke Oha, `zs` bụ Sapling, `u1` bụkwa nke jikọtara ọnụ.
+- Adreesị jikọtara ọnụ (UA) nwere otu receiver ma ọ bụ karịa. Receiver ndị ọzọ na-eme ka Adreesị akpa ego ahụ dị ogologo, koodu QR ya adịkwa ọtụtụ.
+- Adreesị jikọtara ọnụ ise dị na ibe a yiri ka ha enweghị njikọ, mana ha na-eji ngwakọta dị iche iche nke otu receiver atọ.
+- Ị pụghị ile Adreesị akpa ego `u1` anya mara receiver ndị dị n'ime ya. Ngwanrọ ga-achọpụtarịrị ihe dị na ya.
+- Adreesị Ironwood dị iche adịghị. E-akpa ego na-eziga Kwụọ ụgwọ maka receiver Orchard na pool Ironwood ugbu a, Adreesị akpa ego jikọtara ọnụ ndị e nwere kemgbe ka na-arụ ọrụ.
+- Adreesị ndị a bụ ihe atụ. Ezipụla ZEC na ha.
 
-## Ụdị Adreesị akpa ego Zcash
+## Nkọwa bụ isi
 
-Ugbu a, e nwere ụdị Adreesị akpa ego atọ bụ isi a na-eji ruo taa. Ha gụnyere
+Zcash na-akwado Azụmahia [nke Oha](/using-zcash/transactions), nke e chebere echebe, na nke agwakọtara. Azụmahia e chebere echebe kpamkpam n'ime otu pool na-ezo onye zitere ya, onye natara ya, na ego ole e zigara. Azụmahia metụtara Adreesị akpa ego nke Oha na-ekpughe ụfọdụ ma ọ bụ ozi ndị a niile, ịkwagakwa ego n'etiti pool ndị e chebere echebe na-ekpughe ego ole ahụ.
 
-* Oha
+Adreesị jikọtara ọnụ, nke akọwapụtara na [ZIP 316](https://zips.z.cash/zip-0316), nwere ike ịnwe receiver nke Oha na nke e chebere echebe. Receiver bụ akụkụ nke Adreesị akpa ego na-agwa e-akpa ego otu ọ ga-esi kwụọ gị ụgwọ site na protocol kpọmkwem.
 
-![img1](/content-images/219261771-a9957ec3-2841-4073-9cfd-1db9d6-574fc930f0.webp)
+### Ụdị Adreesị akpa ego atọ bụ isi
 
-* sapling
+#### Nke Oha
 
-![img2](/content-images/219261784-1a617e70-f588-4eed-96bf-f0789d-e10ebfc543.webp)
+![QR code of a transparent address that starts with t1](/content-images/219261771-a9957ec3-2841-4073-9cfd-1db9d6-574fc930f0.webp)
 
-* Adreesị Ejikọtara Ọnụ (Nke Zuru Ezu)
+Ihe odide 35:
 
-![img3](/content-images/219261794-bcc79db6-4dc6-4c6a-867b-3717b8-a3650f8968.webp)
+`t1goiSyw2JinFCmUnfiwwp72LEZzD42TyYu`
 
+#### Sapling
 
-Ihe mbụ ị ga-ahụ bụ na ogologo Adreesị akpa ego nke ụdị ọ bụla dị iche. Ị nwere ike ịhụ nke a anya site n'ọnụọgụ mkpụrụedemede dị n'usoro Adreesị akpa ego *ma ọ bụ* site n'ilele koodu QR metụtara ya. Ka ogologo Adreesị akpa ego na-abawanye, koodu QR na-adịkarị ntakịrị ma tinye data karịa n'ime akụkụ anọ ahụ.
+![QR code of a Sapling address that starts with zs1](/content-images/219261784-1a617e70-f588-4eed-96bf-f0789d-e10ebfc543.webp)
 
-* `t1goiSyw2JinFCmUnfiwwp72LEZzD42TyYu` nwere mkpụrụedemede 35
-* `zs1cpf4prtmnqpg6x2ngcrwelu9a39z9l9lqukq9fwagnaqrknk34a7n3szwxpjuxfjdxkuzykel53` nwere mkpụrụedemede 78
-* `u1ckeydud0996ftppqrnpdsqyeq4e57qcyjr4raht4dc8j3njuyj3gmm9yk7hq9k88cdkqfuqusgpcpjfhwu3plm2vrd32g8du78kzkm5un357r4vkhz4vhxd4yfl8zvszk99cmsc89qv4trd7jzkcs8h6lukzgy25j8cv76p0g603nrrg6yt6cxsh2v8rmkasskd69ylfyphhjyv0cxs` nwere mkpụrụedemede 213
+Ihe odide 78:
 
-Ihe nke abụọ ị ga-ahụ bụ mmalite nke usoro Adreesị akpa ego ọ bụla -- ndị Oha na-amalite na *t*, sapling na *zs*, ma n'ikpeazụ UA na *u1*.
+`zs1cpf4prtmnqpg6x2ngcrwelu9a39z9l9lqukq9fwagnaqrknk34a7n3szwxpjuxfjdxkuzykel53`
 
-Ọ dị mkpa ịmara:
+#### Nke jikọtara ọnụ, nwere receiver atọ niile
 
-#### "Adreesị akpa ego Kwụọ ụhwọ [payment] nke Orchard enweghị ngbanwe koodu nke guzo onwe ya. Kama nke ahụ, anyị na-akọwa "Adreesị ejikọtara ọnụ" nke nwere ike ikpokọta Adreesị akpa ego nke ụdị dị iche iche, gụnyere Orchard. Adreesị ejikọtara ọnụ nwere Akụkụ Mmadụ Pụrụ Ịgụ nke "u" na Mainnet, ya bụ, ha ga-enwe mmalite "u1". "
+![QR code of a unified address with transparent, Sapling, and Orchard receivers](/content-images/219261794-bcc79db6-4dc6-4c6a-867b-3717b8-a3650f8968.webp)
 
-## Ndị nnata Adreesị Ejikọtara Ọnụ
+Ihe odide 213:
 
-Dị ka a tụlere [ebe a](https://medium.com/@hanh425/transaction-privacy-78f80f9f175e), mmadụ nwere ike iwulite UA nwere ndị nnata dị iche iche -- ngwakọta ụfọdụ nke ụdị Adreesị akpa ego Oha, sapling, na orchard.
-Ewezuga UA zuru ezu, ndị a bụ ndị a na-ahụkarị n'ụwa:
+`u1ckeydud0996ftppqrnpdsqyeq4e57qcyjr4raht4dc8j3njuyj3gmm9yk7hq9k88cdkqfuqusgpcpjfhwu3plm2vrd32g8du78kzkm5un357r4vkhz4vhxd4yfl8zvszk99cmsc89qv4trd7jzkcs8h6lukzgy25j8cv76p0g603nrrg6yt6cxsh2v8rmkasskd69ylfyphhjyv0cxs`
 
-* Oha + sapling
+Koodu QR chọrọ ọtụtụ modules (obere akụkụ anọ) iji chekwaa Adreesị akpa ego dị ogologo. Ọ bụrụ na nha mbipụta ya bụ otu, akụkụ anọ nke ọ bụla na-adị obere.
 
-![img4](/content-images/219267475-38ad1419-0aac-4205-b18e-687328-46b8f12f80.webp)
+Orchard na Ironwood enweghị usoro Adreesị akpa ego nke ha. Receiver Orchard na-adị mgbe niile n'ime Adreesị akpa ego jikọtara ọnụ, Kwụọ ụgwọ ezigara ya na-abatakwa na pool Ironwood ugbu a.
 
-* Oha + orchard
+### Otu receiver ndị ahụ n'ime ngwakọta dị iche iche
 
+E-akpa ego nwere ike ịhọrọ receiver ndị ọ ga-etinye. Adreesị anọ dị n'okpuru na-eji receiver ndị dị na Adreesị akpa ego nwere ihe odide 213 nke dị n'elu ọzọ.
 
-![img5](/content-images/219267496-90db21ff-f4e1-4a50-8f2a-1a71d9-7423486eb5.webp)
+#### Nke Oha na Sapling
 
-* sapling + orchard
+![QR code of a unified address with transparent and Sapling receivers](/content-images/219267475-38ad1419-0aac-4205-b18e-687328-46b8f12f80.webp)
 
+Ihe odide 141:
 
-![img6](/content-images/219267520-6b731ec2-e911-4469-acc5-c39d4a-a89ba01b88.webp)
+`u13qutpuktq026dwczvxmnh8mxdacsjx3kg2rrhzgns8zsty53t9y0hqp5d440zc9w7z7zkkjqw8dq0uuc0mkt883464mq8mkys7l4xjnhylh7u3u02ukknurm5yxerqlf500y2atq28e`
 
-* orchard
-  
-![img7](/content-images/219267538-1a748fff-4034-4559-96ac-182723-3d69e23dac.webp)
+#### Nke Oha na Orchard
 
-Ihe mbụ ị ga-ahụ bụ na UA ndị a niile sitere n'otu igodo nzuzo ahụ! Ihe nke abụọ ị ga-ahụ bụ ogologo ụdị UA ọ bụla:
+![QR code of a unified address with transparent and Orchard receivers](/content-images/219267496-90db21ff-f4e1-4a50-8f2a-1a71d9-7423486eb5.webp)
 
-* t+s `u13qutpuktq026dwczvxmnh8mxdacsjx3kg2rrhzgns8zsty53t9y0hqp5d440zc9w7z7zkkjqw8dq0uuc0mkt883464mq8mkys7l4xjnhylh7u3u02ukknurm5yxerqlf500y2atq28e` mkpụrụedemede 141
-* t+o `u1yvwppp7ann6n3pgkysdu0spvr50w4jf4jwgme3c8x8fp4av59rupgvdd3fddc3f2cwrk3ghs5lxt87ggj8cvjuzcrf4jkejwlu9pc83gk2vtx03ucqcc3ed0furcuypqs6d6swu3nws` mkpụrụedemede 141
-* s+o `u1dq8kg78fgpjsc7dn2ynpdzc8xu99wra0jec4jy30rjqk5frsj62qtgqcu9nn0j8g352phlwprshancgxcuhdcclx0wxtvqylhmuegas7ul8hwnwggy727l05pyujuywtnn4nkfznctaelpkcrqcm9cxhkgv3t9jtrvgym7la5varrmzc` mkpụrụedemede 178
-* o   `u1cysntkxwt0h4sahp7rhj7u27pgc2ga7685ekf65g0d5ht5glkfm4zkumhvkd2zg2pdrgv3mrwq2x3vw2yl5u7zef3cr2nqwrzu7v2dsa` mkpụrụedemede 106
+Ihe odide 141:
 
-Ihe nke atọ ị ga-ahụ bụ otú UA ọ bụla si dị ntakịrị iche n'anya! Ike UA bụ *nhọrọ* ha na-enye ndị ọrụ njedebe. Ọ bụrụ na n'ọdịnihu a chọrọ ụkpụrụ ọhụrụ, UA ga-adị njikere ịrụ ọrụ.
+`u1yvwppp7ann6n3pgkysdu0spvr50w4jf4jwgme3c8x8fp4av59rupgvdd3fddc3f2cwrk3ghs5lxt87ggj8cvjuzcrf4jkejwlu9pc83gk2vtx03ucqcc3ed0furcuypqs6d6swu3nws`
 
-## Ebe Mmụta
+#### Sapling na Orchard
 
-https://zcash.github.io/orchard/design/keys.html
+![QR code of a unified address with Sapling and Orchard receivers](/content-images/219267520-6b731ec2-e911-4469-acc5-c39d4a-a89ba01b88.webp)
 
-https://medium.com/@hanh425/transaction-privacy-78f80f9f175e
+Ihe odide 178:
+
+`u1dq8kg78fgpjsc7dn2ynpdzc8xu99wra0jec4jy30rjqk5frsj62qtgqcu9nn0j8g352phlwprshancgxcuhdcclx0wxtvqylhmuegas7ul8hwnwggy727l05pyujuywtnn4nkfznctaelpkcrqcm9cxhkgv3t9jtrvgym7la5varrmzc`
+
+#### Orchard naanị
+
+![QR code of a unified address with only an Orchard receiver](/content-images/219267538-1a748fff-4034-4559-96ac-182723-3d69e23dac.webp)
+
+Ihe odide 106:
+
+`u1cysntkxwt0h4sahp7rhj7u27pgc2ga7685ekf65g0d5ht5glkfm4zkumhvkd2zg2pdrgv3mrwq2x3vw2yl5u7zef3cr2nqwrzu7v2dsa`
+
+### Tulee ha asaa niile
+
+| Ụdị Adreesị akpa ego | Nke Oha | Sapling | Orchard | Ihe odide |
+|---|---|---|---|---|
+| Nke Oha | Ee | Mba | Mba | 35 |
+| Sapling | Mba | Ee | Mba | 78 |
+| Nke jikọtara ọnụ | Ee | Ee | Ee | 213 |
+| Nke jikọtara ọnụ | Ee | Ee | Mba | 141 |
+| Nke jikọtara ọnụ | Ee | Mba | Ee | 141 |
+| Nke jikọtara ọnụ | Mba | Ee | Ee | 178 |
+| Nke jikọtara ọnụ | Mba | Mba | Ee | 106 |
+
+Adreesị abụọ jikọtara ọnụ nwere otu ogologo n'ihi na receiver Sapling na Orchard hà nhata, byte 43 n'otu n'otu. Receiver nke Oha na-ewe byte 20.
+
+Adreesị ndị kwụụrụ onwe ha dakọkwara. Kọwaa Adreesị akpa ego nwere ihe odide 213, ị ga-ahụkwa otu receiver nke Oha na Sapling ahụ nke Adreesị `t1` na `zs1` debere.
+
+### Ebe Kwụọ ụgwọ na-eru kemgbe Ironwood
+
+E-akpa ego onye zitere ya na-eji receiver kacha mma ọ na-akwado: Orchard mbụ, soro Sapling, mesịa nke Oha. Mmelite abụọ e mere na 2026 gbanwere pool ego ahụ na-eru:
+
+| Receiver | Ebe Kwụọ ụgwọ ọhụrụ na-eru |
+|---|---|
+| Orchard | Pool Ironwood, kemgbe NU6.3 na Julaị 28, 2026 ([ZIP 326](https://zips.z.cash/zip-0326)) |
+| Sapling | Pool Sapling, mana naanị ma ọ bụrụ na ego ahụ esirila na ya, kemgbe NU8 na Disemba 17, 2026 ([ZIP 219](https://zips.z.cash/zip-0219)) |
+| Nke Oha | Pool nke Oha, ebe Kwụọ ụgwọ ahụ bụ nke ọha |
+
+[Ironwood](/zcash-tech/ironwood) bụ pool bụ isi e chebere echebe ugbu a. Ọ gbanweghị usoro Adreesị akpa ego ([ZIP 229](https://zips.z.cash/zip-0229)), ya mere ihe atụ ndị dị n'ibe a, ndị e mere tupu mmelite ahụ, ka dị irè.
+
+- **Ọ bụrụ na Adreesị akpa ego jikọtara ọnụ gị nwere receiver Orchard,** ị nwere ike ịga n'ihu na-eji ya. Na-emelite e-akpa ego gị ka ọ bụrụ nke ọhụrụ ka o wee chọta Kwụọ ụgwọ ndị rutere na Ironwood.
+- **Ọ bụrụ na o nwere naanị receiver nke Oha na nke Sapling,** ọ gaghị enwe ike ịnara Kwụọ ụgwọ e chebere echebe sitere na ego Ironwood. Nweta Adreesị akpa ego ọhụrụ nwere receiver Orchard site na e-akpa ego emelitere. ZIP 219 na-adụkwa e-akpa ego ọdụ ka ha ghara itinye receiver Sapling n'ime Adreesị akpa ego jikọtara ọnụ ọhụrụ.
+
+Pool ochie Orchard bụ naanị maka iwepụ ego. Ọ bụrụ na e-akpa ego gị ka na-egosi ego dị na ya, jiri nhọrọ mbugharị ya bugharịa ego ahụ gaa na Ironwood. A na-ahụ ego ole ị bugharịrị.
+
+### Ihe mere Adreesị akpa ego ndị yiri ibe ha ji dị iche nke ukwuu
+
+Tupu e dee Adreesị akpa ego jikọtara ọnụ dịka ederede, ọdịnaya ya na-agafe usoro ịgwakọta akpọrọ F4Jumble. Obere mgbanwe n'ime ọdịnaya ya na-agbanwe eriri ederede ahụ dum. Ọ bụ ya mere ihe atụ ise ahụ na-enweghị ihe ha jikọrọ ọnụ mgbe `u1` gasịrị, n'agbanyeghị na ha nwere receiver ndị jikọrọ ọnụ.
+
+Ịgwakọta ahụ anaghị ezobe ihe ọ bụla. Onye ọ bụla nwere ike ịkọwa Adreesị akpa ego jikọtara ọnụ ma gụọ receiver ndị dị na ya. Ọ bụrụ na i nye mmadụ abụọ Adreesị akpa ego nwere otu receiver, ha nwere ike iji ha tụnyere ma mata na ha abụọ bụ nke gị. Gwa e-akpa ego gị ka o mepụta Adreesị akpa ego ọhụrụ nwere receiver ọhụrụ maka onye ọ bụla.
+
+Maka usoro ịkọwa ya, lee [Nkwado Adreesị Jikọtara Ọnụ (ZIP 316)](/zcash-tech/unified-addresses).
+
+## Ihe a na-ahụ anya / Ntụnyere
+
+Were anya n'uche mgbanaka igodo nwere ihe ruru igodo atọ, e mechiri n'ime igbe anaghị ahụ ihe dị n'ime ya. Ị nwere ike ịkọ site n'ogo igbe ahụ ole igodo dị n'ime ya, mana ị gaghị ahụ nke ha bụ. Igbe abụọ nwere ike ịdị iche kpamkpam ma ka nwee oyiri nke otu igodo.
+
+Igbe ahụ bụ Adreesị akpa ego jikọtara ọnụ, igodo ndị ahụ bụkwa receiver ya.
+
+## Mmejọ ndị a na-emekarị
+
+- **Iji prefix `u1` kpebie Nzuzo.** Adreesị akpa ego ahụ nwere ike ịgụnye receiver nke Oha, Kwụọ ụgwọ ezigara receiver ahụ bụkwa nke ọha.
+- **Iche na eriri ederede dị iche iche pụtara e-akpa ego dị iche iche.** Adreesị akpa ego jikọtara ọnụ ndị na-eyighị ka ha nwere njikọ nwere ike ịnwe otu receiver.
+- **Ịchọ Adreesị akpa ego Ironwood.** Ironwood na-eji receiver Orchard n'ime Adreesị akpa ego jikọtara ọnụ. Adreesị akpa ego `u1` ka na-adị ka ọ dị tupu mmelite ahụ.
+
+## Akụrụngwa
+
+- [ZIP 316: Adreesị Jikọtara Ọnụ na Igodo Nlele Jikọtara Ọnụ](https://zips.z.cash/zip-0316)
+- [ZIP 229: Ụdị Azụmahia Nke 6](https://zips.z.cash/zip-0229), gbasara Ironwood na usoro Adreesị akpa ego
+- [ZIP 326: Nsonaazụ NU6.3 Maka E-akpa Ego](https://zips.z.cash/zip-0326) (Usoro mbipụta)
+- [ZIP 219: Ịkwụsị Ịtinye Uru Ọhụrụ na Pool Uru Chain Sapling](https://zips.z.cash/zip-0219) (Ọkwa usoro mbipụta, na-arụ ọrụ na Mainnet kemgbe NU8)
+- [Orchard ndetu nhazi: Igodo na Adreesị akpa ego](https://zcash.github.io/orchard/design/keys.html)
+- [Nzuzo Azụmahia](https://medium.com/@hanh425/transaction-privacy-78f80f9f175e) nke Hanh Huynh Huu, 2022
+
+## Ibe Ndị Njikọ
+
+- [Adreesị Jikọtara Ọnụ](/using-zcash/unified-addresses): otu esi eji Adreesị akpa ego jikọtara ọnụ kwa ụbọchị.
+- [Adreesị Jikọtara Ọnụ (nka)](/zcash-tech/unified-addresses): otu e si koodu usoro ahụ ma nyochaa ya.
+- [Zcash Adreesị](/zero-to-zero-knowledge/zcash-addresses): mmalite maka ndị mbido banyere ụdị Adreesị akpa ego.
+- [Ironwood](/zcash-tech/ironwood): pool bụ isi e chebere echebe ugbu a na ihe mere e ji kee ya.
+- [Pool Ndị E Chebere Echebe](/using-zcash/shielded-pools): ihe pool nke ọ bụla na-arụ na ọnọdụ ya ugbu a.
+- [Orchard](/zcash-tech/orchard): protocol dị n'azụ receiver Orchard.
