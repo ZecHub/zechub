@@ -36,6 +36,13 @@ ___
 
 ___
 
+### Silent.Exchange
+
+- Website: https://silent.exchange/?s=l-zechub
+- Description: No-account crypto swaps since 2021: ZEC to and from BTC, XMR, USDT and 1,100+ coins and networks. No sign-up, no email. ZEC payouts go to transparent (t1) addresses only. Also on Tor and I2P.
+
+___
+
 ### Stealth EX
 
 <img src="/stealth_ex.png" alt="Stealth EX" width="200" height="100"/>
