@@ -11,12 +11,13 @@
 //   --json <path>       machine-readable result (default link-health.json)
 //   --markdown <path>   dashboard issue body (default link-health.md)
 //   --root <dir>        content root (default site)
-//   --offline           skip network checks; only resolve internal routes
+//   --offline           skip network checks; only resolve internal routes and relative links
 //   --concurrency <n>   parallel external requests (default 12)
 
 import { readFile, writeFile, readdir, stat } from "node:fs/promises";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync, realpathSync, statSync } from "node:fs";
 import { join, dirname, basename, relative, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
 
 // ── args ─────────────────────────────────────────────────────────────────────
 
@@ -36,6 +37,7 @@ if (!Number.isSafeInteger(CONCURRENCY) || CONCURRENCY <= 0) {
 }
 const TIMEOUT_MS = 15000;
 const ALLOWLIST_PATH = "link-health/allowlist.txt";
+const SYNC_STATE_PATH = fileURLToPath(new URL("../translation/sync-state.json", import.meta.url));
 
 // ── the wiki's URL → filename convention ─────────────────────────────────────
 // Mirrors transformUri() in the zechub-wiki app (src/lib/helpers.ts). A route is
@@ -98,6 +100,25 @@ function transformUri(uri) {
 /** Loose comparison used by the app's fallback lookup: case and separators dropped. */
 const normalize = (s) => s.replace(/\.md$/i, "").toLowerCase().replace(/[-_ ]+/g, "");
 
+// Locale prefixes the wiki app routes (src/i18n/routing.ts). The source of truth
+// is the translation manifest, so adding a locale there does not need a change
+// here. The static list only covers extraction/unit tests and a missing file.
+const FALLBACK_LOCALES = ["en", "it", "fr", "es", "de", "pt", "ar", "zh", "hi", "ru", "ja", "ko", "tr", "uk", "sw", "yo", "ig", "ak", "ee", "id", "el", "fa"];
+function loadLocalePrefixes() {
+  const prefixes = new Set(FALLBACK_LOCALES);
+  try {
+    if (typeof readFileSync === "function") {
+      const path = typeof SYNC_STATE_PATH === "string" ? SYNC_STATE_PATH : "translation/sync-state.json";
+      const manifest = JSON.parse(readFileSync(path, "utf8"));
+      for (const locale of Object.keys(manifest)) {
+        if (/^[a-z]{2}$/.test(locale)) prefixes.add(locale);
+      }
+    }
+  } catch { /* fall back to the static list */ }
+  return prefixes;
+}
+const LOCALES = loadLocalePrefixes();
+
 // ── file walking ─────────────────────────────────────────────────────────────
 
 async function walk(dir, out = []) {
@@ -122,6 +143,10 @@ const PATTERNS = [
   // closing the link; one level of balanced parentheses stays in the target, as
   // in CommonMark (https://en.wikipedia.org/wiki/501(c)(3)).
   { re: /!?\[[^\]]*\]\(\s*<?((?:[^()\s>]|\([^()\s>]*\))+)>?[^)]*\)/g, group: 1 },
+  // An image whose alt text contains a credit link: ![caption [author](url)](image).
+  // The normal pattern above finds the inner link; this one also surfaces the
+  // image target so a missing image is still reported.
+  { re: /!\[[^\]]*\[[^\]]*\]\([^)]*\)[^\]]*\]\(\s*<?((?:[^()\s>]|\([^()\s>]*\))+)>?[^)]*\)/g, group: 1 },
   // HTML attributes used by the icon markup in these pages
   { re: /\bsrc\s*=\s*["']([^"']+)["']/gi, group: 1 },
   { re: /\bhref\s*=\s*["']([^"']+)["']/gi, group: 1 },
@@ -167,7 +192,7 @@ function extractLinks(text, file) {
 
 function classify(url) {
   if (/^https?:\/\//i.test(url)) return "external";
-  if (/^(mailto|tel|ftp|ipfs|magnet):/i.test(url)) return "scheme";
+  if (/^[a-z][a-z0-9+.-]*:/i.test(url)) return "scheme";
   if (url.startsWith("#")) return "anchor";
   if (url.startsWith("//")) return "protocol-relative";
   if (url.startsWith("/content-images/") || url.startsWith("/content-banners/")) return "asset";
@@ -239,14 +264,22 @@ async function loadAppRoutes(offline) {
 
 // ── internal route resolution ────────────────────────────────────────────────
 
-function routeExists(route, mdFiles, appRoutes) {
-  // Locale prefixes the wiki app routes (src/i18n/routing.ts). /pt/x renders the
-  // translation of /x, or the English page when there is none, so a localized
-  // route resolves exactly when its English route does.
-  const LOCALES = ["en", "it", "fr", "es", "de", "pt", "ar", "zh", "hi", "ru", "ja", "ko", "tr", "uk", "sw", "yo", "ig", "ak", "ee", "id", "el"];
+function routeExists(route, mdFiles, appRoutes, root = "site") {
+  // The directory the full site route space is rooted at. A --root subset such
+  // as site/Zcash_Tech still resolves /zcash-tech/... against its enclosing
+  // site directory; an absolute root elsewhere resolves the same way.
+  const scanBase = (() => {
+    if (root === "site") return "site";
+    const abs = resolve(root);
+    const parts = abs.split(/[\\/]/);
+    const siteIndex = parts.lastIndexOf("site");
+    return siteIndex >= 0 ? parts.slice(0, siteIndex + 1).join("/") : abs;
+  })();
+  // /pt/x renders the translation of /x, or the English page when there is
+  // none, so a localized route resolves exactly when its English route does.
   let clean = route.split("#")[0].split("?")[0].replace(/\/+$/, "");
   const locale = clean.match(/^\/([a-z]{2})(?=\/|$)/);
-  if (locale && LOCALES.includes(locale[1])) clean = clean.slice(3);
+  if (locale && LOCALES.has(locale[1])) clean = clean.slice(3);
   if (!clean || clean === "/") return { ok: true, how: "site root" };
 
   // Pages rendered by the app itself have no markdown behind them.
@@ -255,22 +288,85 @@ function routeExists(route, mdFiles, appRoutes) {
     return { ok: true, how: "app route" };
   }
 
-  const target = `site${transformUri(clean)}.md`;
+  const target = `${scanBase}${transformUri(clean)}.md`;
   if (existsSync(target)) return { ok: true, how: "exact" };
 
   // The app falls back to a loose match inside the same folder, so a report that
   // ignored this would flag links that actually resolve in production.
   const wanted = normalize(basename(clean));
-  // walk() uses native separators and may start from an absolute --root.
-  // Compare directories in one form without changing filename matching.
-  const folder = dirname(resolve(target));
+  // walk() uses native separators and may start from an absolute --root. On
+  // macOS /var resolves through /private/var, so compare canonical paths
+  // rather than one resolved and one lexical path.
+  const canonical = (path) => {
+    try {
+      return typeof realpathSync === "function" ? realpathSync(path) : resolve(path);
+    } catch {
+      return resolve(path);
+    }
+  };
+  const folder = canonical(dirname(target));
   const sibling = mdFiles.find(
-    (f) => dirname(resolve(f)) === folder && normalize(basename(f)) === wanted,
+    (f) => canonical(dirname(f)) === folder && normalize(basename(f)) === wanted,
   );
   if (sibling) return { ok: true, how: `fuzzy → ${sibling}` };
 
   // Some routes are app pages rather than markdown (for example /wallets).
   return { ok: false, how: `no file at ${target}` };
+}
+
+// A page's app route, derived from its site-relative path. Used as the base
+// when resolving a relative link or image the same way a browser would.
+function siteRouteFor(file, root) {
+  const abs = resolve(file);
+  const parts = abs.split(/[\\/]/);
+  const siteIndex = parts.lastIndexOf("site");
+  const rel = siteIndex >= 0
+    ? parts.slice(siteIndex + 1).join("/")
+    : relative(resolve(root), abs).split(/[\\/]/).join("/");
+  return "/" + rel.replace(/\.md$/i, "").split("/").map((s) => s.toLowerCase().replace(/_/g, "-")).join("/");
+}
+
+function isFile(path) {
+  try {
+    return statSync(path).isFile();
+  } catch {
+    return false;
+  }
+}
+
+const ASSET_EXTENSION = /\.(png|jpe?g|gif|svg|webp|avif|ico|pdf|mp4|webm|mp3)$/i;
+
+function decodePathPart(url) {
+  const pathPart = url.split("#")[0].split("?")[0];
+  try {
+    return decodeURIComponent(pathPart);
+  } catch {
+    return pathPart;
+  }
+}
+
+function checkRelativeLink(url, file, mdFiles, appRoutes, root, assetSet) {
+  const decoded = decodePathPart(url);
+  if (decoded && isFile(resolve(dirname(file), decoded))) return null;
+
+  let resolvedPath;
+  try {
+    resolvedPath = new URL(url, `https://zechub.wiki${siteRouteFor(file, root)}`).pathname;
+  } catch {
+    return { kind: "invalid", detail: "relative URL could not be resolved" };
+  }
+
+  if (ASSET_EXTENSION.test(decoded)) {
+    if (assetSet && assetSet.has(assetKey(resolvedPath))) return null;
+    return { kind: "asset", detail: `relative asset not found: ${resolvedPath}` };
+  }
+
+  let r = routeExists(resolvedPath, mdFiles, appRoutes, root);
+  if (!r.ok && /\.md$/i.test(resolvedPath)) {
+    r = routeExists(resolvedPath.replace(/\.md$/i, ""), mdFiles, appRoutes, root);
+  }
+  if (r.ok) return null;
+  return { kind: "route", detail: `relative link resolves to ${resolvedPath} (${r.how})` };
 }
 
 // ── external checking ────────────────────────────────────────────────────────
@@ -530,7 +626,13 @@ async function main() {
 
     for (const link of found) {
       const kind = classify(link.url);
-      if (kind === "anchor" || kind === "scheme" || kind === "relative" || kind === "repo-file") continue;
+      if (kind === "anchor" || kind === "scheme" || kind === "repo-file") continue;
+
+      if (kind === "relative") {
+        const r = checkRelativeLink(link.url, link.file, mdFiles, appRoutes, ROOT, assetSet);
+        if (r) findings.push({ kind: r.kind, url: link.url, file: link.file, line: link.line, detail: r.detail });
+        continue;
+      }
 
       if (kind === "protocol-relative") {
         findings.push({ kind: "invalid", url: link.url, file: link.file, line: link.line, detail: "protocol-relative URL" });
@@ -538,7 +640,7 @@ async function main() {
       }
 
       if (kind === "route") {
-        const r = routeExists(link.url, mdFiles, appRoutes);
+        const r = routeExists(link.url, mdFiles, appRoutes, ROOT);
         if (!r.ok) findings.push({ kind: "route", url: link.url, file: link.file, line: link.line, detail: r.how });
         continue;
       }

@@ -52,6 +52,8 @@ test("files under the app's public/ root are assets, not routes", () => {
   for (const u of ["/zcash-tech/png-guide", "/wallets", "/using-zcash/a.md"]) {
     assert.notEqual(classify(u), "asset", u);
   }
+  assert.equal(classify("data:image/png;base64,AAAA"), "scheme");
+  assert.equal(classify("bitcoin:bc1qexample"), "scheme");
   // The lookup key matches the file in public/ whatever follows it.
   for (const [u, key] of [["/doc.pdf#p2", "/doc.pdf"], ["/a/b/c.webp?x=1", "/a/b/c.webp"],
     ["/content-images/x.webp?v=2#top", "/content-images/x.webp"], ["/changelly.png", "/changelly.png"]]) {
@@ -66,6 +68,43 @@ test("documentation placeholders are never probed", () => {
   }
   for (const h of ["examples.com", "example.co", "zechub.wiki", "myexample.com", "testnet.z.cash", "localhost.run", "127.example.org.uk", "1270.0.0.1"]) {
     assert.equal(isPlaceholderHost(h), false, h);
+  }
+});
+
+test("relative links and images resolve like the app, and missing ones are reported", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "zechub relative é-"));
+  try {
+    const files = {
+      "site/Guides/Index.md": [
+        "[ok](Target.md)",
+        "[missing](Missing.md)",
+        "![ok](diagram.png)",
+        "![missing](missing.png)",
+        "[route](../../Using_Zcash/Shielded_Pools.md)",
+        "[locale](/fa/using-zcash/shielded-pools)",
+        "![inline](data:image/png;base64,AAAA)",
+      ].join("\n"),
+      "site/Guides/Target.md": "# Target\n",
+      "site/Guides/diagram.png": "not really a png\n",
+      "site/Using_Zcash/Shielded_Pools.md": "# Shielded Pools\n",
+      "deny-fetch.mjs": 'globalThis.fetch = () => { process.exit(97); };\n',
+    };
+    for (const [name, content] of Object.entries(files)) {
+      const path = join(dir, name);
+      await mkdir(dirname(path), { recursive: true });
+      await writeFile(path, content);
+    }
+    const args = ["--import", pathToFileURL(join(dir, "deny-fetch.mjs")).href,
+      fileURLToPath(new URL("./check-links.mjs", import.meta.url)), "--offline",
+      "--json", join(dir, "report.json"), "--markdown", join(dir, "report.md")];
+    const result = spawnSync(process.execPath, args, { cwd: dir, encoding: "utf8", timeout: 15_000 });
+    assert.ifError(result.error);
+    assert.equal(result.status, 0, result.stderr || result.stdout);
+    const report = JSON.parse(await readFile(join(dir, "report.json"), "utf8"));
+    const findings = report.findings.map((f) => `${f.kind}:${f.url}`).sort();
+    assert.deepEqual(findings, ["asset:missing.png", "route:Missing.md"]);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
   }
 });
 
