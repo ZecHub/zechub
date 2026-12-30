@@ -12,6 +12,8 @@
 - Works with **TypeScript and Rust SDKs** for easy integration into AI pipelines and API servers
 - Perfect for **LLM APIs, data marketplaces, MCP tool servers**, and any M2M payment use case
 
+> **The CLI is Testnet only.** The Zimppy CLI 0.5.0 (April 2026, still the newest release on 29 December 2026) creates **Testnet** wallets, and the wallet library in its source code only covers network upgrades up to NU6.1. It can't receive Mainnet ZEC. Testnet has run NU8 since block 4,726,000, and this version can't read the transaction formats in use there. `whoami` and `balance` can fail with `Unknown transaction format`. `wallet send` and `wallet shield` fail too, because nodes reject transactions built for an older upgrade (`transaction uses an incorrect consensus branch id`). With CLI 0.5.0 a refused payment doesn't spend your coins: the balance shows as pending for a while and then comes back. The steps below need a Zimppy update before they work in full.
+
 ---
 
 > **Zimppy** is the Machine Payment Protocol (MPP) payment method for Zcash supporting both shielded and transparent payments. Deposit once on-chain, then make unlimited instant bearer requests with no per-request chain interaction.
@@ -218,6 +220,12 @@ zimppy-core = "0.5"         # Rust verification engine
 zimppy-rs = "0.5"           # Rust SDK (charge, session, axum)
 ```
 
+On 29 December 2026, crates.io only had `zimppy-rs` 0.0.1, so `zimppy-rs = "0.5"` can't be installed from there. Version 0.5.0 is in the [source repository](https://github.com/betterclever/zimppy). It builds inside a clone of that repository, but not as a git dependency, because it needs `orchard` 0.11.0, which was withdrawn from crates.io.
+
+The TypeScript examples below also need `mppx` (`npm install mppx`). The server examples need a wallet named `server` too (`npx zimppy wallet create server`, which also makes it the CLI's active wallet).
+
+> **The TypeScript server examples don't run with `zimppy-ts` 0.5.0** (tested 29 December 2026). With the newest `mppx` (0.24.3) they stop with `has no broadcast function`. With `mppx` 0.4.12, `charge()` fails because no `recipient` is set. The client example starts with either version.
+
 ---
 
 ## Setting Up the Zimppy Wallet
@@ -238,7 +246,7 @@ Generates cryptographic keys and displays your **seed phrase**. Store this secur
 npx zimppy wallet whoami
 ```
 
-Displays your **Unified Address (UA)**, **T-address**, current balance, and active network.
+Displays a shortened **Unified Address (UA)**, your full **T-address**, current balance, and active network. After a `whoami` that worked, the full UA is in `~/.zimppy/config.json`.
 
 ```bash
 npx zimppy wallet balance --all
@@ -248,7 +256,7 @@ Shows a per-account balance breakdown across all ZIP-32 accounts.
 
 ### Step 3 : Fund Your Wallet
 
-Send ZEC to your Unified Address from any Zcash-compatible wallet or exchange. Shielded deposits go directly to your Orchard account.
+The CLI creates a Testnet wallet, which only takes test coins (TAZ) with no value. Mainnet wallets and exchanges can't pay a Testnet address. **Don't fund a wallet made with CLI 0.5.0.** It can't read the transactions Testnet uses now, so a payment to its T-address is likely to stop it syncing with `Unknown transaction format`, and a payment to its Unified Address doesn't show up in the balance. Once Zimppy supports the current network upgrade, you can get TAZ from a [Testnet faucet](/using-zcash/faucets).
 
 ### Step 4 : Send and Shield Funds
 
@@ -259,10 +267,11 @@ npx zimppy wallet send <addr> 42000
 # Move transparent funds into Orchard (shielded)
 npx zimppy wallet shield
 
-# Transfer between your own accounts
+# Transfer between your own accounts (needs a second account, which CLI 0.5.0 has no command to add)
 npx zimppy wallet transfer 0 1 50000
 
-# Switch active wallet identity
+# Create a second wallet (this also switches to it; `use` switches between wallets)
+npx zimppy wallet create work
 npx zimppy wallet use work
 ```
 
@@ -272,7 +281,7 @@ npx zimppy wallet use work
 npx zimppy request <url>
 ```
 
-Automatically handles the full 402 -> pay -> retry flow. Sessions are opened and managed transparently.
+Run `npx zimppy wallet whoami` successfully first, because `request` needs the address it saves. `request` then handles the full 402 -> pay -> retry flow. Sessions are opened and managed transparently.
 
 ---
 
@@ -345,7 +354,7 @@ The client intercepts `402` responses, opens a session automatically, and retrie
 
 ```rust
 use mpp::server::axum::*;
-use zimppy_rs::ZcashChallenger;
+use zimppy_rs::axum::ZcashChallenger;
 
 struct Price;
 
@@ -391,7 +400,7 @@ let resp = client
 | Command | Description |
 |---|---|
 | `npx zimppy wallet create` | Generate keys and display seed phrase |
-| `npx zimppy wallet whoami` | Show address (UA + T-addr), balance, network |
+| `npx zimppy wallet whoami` | Show address (shortened UA + T-addr), balance, network |
 | `npx zimppy wallet balance --all` | Per-account balance breakdown |
 | `npx zimppy wallet send <addr> <zat>` | Send shielded or transparent ZEC |
 | `npx zimppy wallet transfer <from> <to> <zat>` | Cross-account internal transfer |
