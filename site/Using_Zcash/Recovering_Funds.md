@@ -34,7 +34,7 @@ Older shielded ZEC may need to be migrated as part of recovery. The route depend
 
 1. **Is it Sprout?** A seed phrase alone points to a later Sapling/Orchard-era recovery path, not Sprout. A `zc...` address, or a restored wallet reporting a Sprout balance, points to Sprout.
 2. **What recovery material do you have?** Look for `wallet.dat`, the old computer or datadir, a `z_exportwallet` backup, or an exported Sprout spending key. A `zc...` address alone is not enough.
-3. **Argos or the legacy sidecar?** For Sprout, neither works since NU7: keep the keys and stop here. For transparent, Sapling or Orchard funds in a `wallet.dat`, a Zecwallet Lite seed or file, or a standalone Sapling spending key, use [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) 2.1.0 or later. If the funds are in Sapling, don't put this off: as of 30 December 2026, a pause of all Sapling transactions from 12 January 2027 is [proposed](https://forum.zcashcommunity.com/t/60414), not decided.
+3. **Argos or the legacy sidecar?** For Sprout, neither works since NU7: keep the keys and stop here. For transparent or Sapling funds in a `wallet.dat`, a Zecwallet Lite seed or file, or a standalone Sapling spending key, use [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) 2.1.0 or later. If the funds are in Sapling, don't put this off: as of 30 December 2026, a pause of all Sapling transactions from 12 January 2027 is [proposed](https://forum.zcashcommunity.com/t/60414), not decided.
 4. **Do you already have a synchronized, unpruned zcashd datadir?** This matters only for the legacy sidecar route. Copy existing node data only after a clean shutdown; otherwise the field guide covers the snapshot/from-scratch options.
 5. **Where do the funds end up?** **Ironwood.** Sprout crosses through Sapling first because there is no single direct Sprout-to-Ironwood transaction. Do not stop at Sapling.
 
@@ -121,7 +121,7 @@ Unshield All is useful when withdrawing to an exchange that only accepts transpa
 
 [Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) is no longer maintained and its repository is archived. Its seed derivation differs from the layout used by current wallets, so importing the same phrase into a modern wallet can miss funds held at Zecwallet Lite's additional derived addresses. [Argos](https://argos.sovright.com), from Sovright, is a desktop recovery workspace built for this and other legacy recovery cases.
 
-Argos reads Zecwallet Lite seeds and wallet files, zcashd `wallet.dat`, and standalone Sapling extended spending keys, and recovers transparent, Sapling and Orchard funds from them. Since 2.0.0 it no longer scans or spends Sprout: when a wallet file holds Sprout records, Argos identifies them, explains the NU7 restriction, and recovers the other keys. Argos is a recovery tool, not a day-to-day wallet: inspect the source material locally, scan, then sweep into a maintained wallet you control.
+Argos reads Zecwallet Lite seeds and wallet files, zcashd `wallet.dat`, and standalone Sapling extended spending keys. From a Zecwallet Lite seed it recovers transparent, Sapling, Orchard and Ironwood funds. From a zcashd `wallet.dat` it recovers transparent and Sapling funds. It does not scan zcashd's unified accounts (made with `z_getnewaccount`), so restore those from the wallet's seed phrase with [Zkool](#restoring-a-seed-from-a-different-wallet), one **Account Index** at a time. Since 2.0.0 it no longer scans or spends Sprout: when a wallet file holds Sprout records, Argos identifies them, explains the NU7 restriction, and recovers the other keys. Argos is a recovery tool, not a day-to-day wallet: inspect the source material locally, scan, then sweep into a maintained wallet you control.
 
 Least Authority [audited](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf) the tool. Recovery itself is free. An optional donation to Sovright can appear during the sweep.
 
@@ -136,18 +136,19 @@ Least Authority [audited](https://argos.sovright.com/assets/least-authority-argo
 
 ### Seed recovery
 
-1. Open Argos and choose **I have my 24-word seed phrase**. A seed recovery does not need a wallet file.
+1. Open Argos, read and accept its Terms of Service (it won't scan or sweep without them), and choose **I have my seed phrase**. A seed recovery does not need a wallet file.
 2. Paste the phrase and click **Validate seed**. If it says the seed is valid, continue.
 3. Enter a [**birthday block height**](../using-zcash/wallet-birthday-height), or the closest estimate of when the wallet was created. An earlier height is slower but safer than guessing too late.
-4. Under the server controls, use the current-server preset, or enter lightwalletd URLs. Comma-separated URLs are tried in order. Public examples:
+4. Leave the server on **Recommended**, or enter lightwalletd URLs. Comma-separated URLs are tried in order. Public examples:
 
    `https://zec.rocks:443,https://zec-node.cakewallet.com:443,https://na.zec.rocks:443`
 
 5. Paste the destination Unified Address.
-6. Click **start scan**. This can take minutes or days depending on the birthday height. You can quit and reopen the same workspace; the scan resumes.
-7. When the scan finishes, review the balances, fee estimate, and destination, then click **sweep**.
+6. Click **start scan**. This can take minutes or days depending on the birthday height. You can quit and resume later, but you will need the seed again with the same settings, so keep it at hand.
+7. When the scan finishes, click **Review & Sweep**. Check the destination, the fee and the net amount, tick the box, then click **Sweep Funds**.
+8. **If an account holds transparent ZEC, you need a second sweep.** The first one only moves that ZEC into the shielded pool of your old seed, and leaves the account's other shielded funds there too. Wait until it is mined, click **Check transaction status**, then scan and sweep again. You are done when a new scan shows 0 and the full amount, less fees, is in your destination wallet.
 
-Broadcasting a sweep is irreversible. Keep the original wallet file until every relevant pool has been swept and the destination wallet shows the expected funds. Once recovery is complete, retire legacy secrets rather than continuing to use them for new activity.
+Broadcasting a sweep is irreversible. Keep the original seed or wallet file until every relevant pool has been swept and the destination wallet shows the expected funds. Once recovery is complete, retire legacy secrets rather than continuing to use them for new activity.
 
 ### Wallet files and standalone keys
 
@@ -155,7 +156,7 @@ On the welcome screen, **I have a wallet file** covers a Zecwallet Lite file, a 
 
 Argos reads wallet files without modifying them. If the wallet is encrypted, enter the passphrase when asked; it is used in memory and is not written to disk. Review the transparent, Sapling, and Sprout key counts before you start a scan.
 
-Viewing keys are not accepted for a sweep because they cannot authorize spending.
+Viewing keys are not accepted for a sweep because they cannot authorize spending. Argos leaves view-only addresses in a `wallet.dat` out without naming them, so compare its address list with your own and keep the file.
 
 ### Sprout notes
 
