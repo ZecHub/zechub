@@ -8724,11 +8724,11 @@
       "edited": false
     },
     "guides/Visualizing_Zcash_Addresses.md": {
-      "src": "sha256:157b1fa310ca068c6ab7c7ab431e8835ffdca2fe5a54c4815f2745c986f83b70",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src": "sha256:8df8c40f079dc8c2e6ed68ade99e06806d5b214e625fe8b7196378c9f1cafd2e",
+      "src_commit": "c6cd9c6ff9368386c631492a095f5efdcc6eb102",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "claude-opus-5-5",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "guides/Visualizing_the_Zcash_Network.md": {
