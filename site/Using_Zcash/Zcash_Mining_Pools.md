@@ -161,6 +161,17 @@ Each miner sends the pool small pieces of finished work called shares. The pool 
 - Pool Type: Pay Per Last N Shares (PPLNS)
 - Pool Fee: 1%
 
+---
+
+#### [Core Mining Pool (CMPool)](https://cmpool.com/coin/zec/solo)
+
+- Website: [Core Mining Pool (CMPool)](https://cmpool.com/coin/zec/solo)
+- Private Payouts: Unified Addresses (`u1` transparent receiver) and transparent (`t1`/`t3`) direct in block coinbase
+- Pool Type: SOLO (100% block reward minus fee directly in coinbase, Stratum `cmpool.com:3371`)
+- Pool Fee: 1.9%
+
+---
+
 ### [MineZec](https://minezec.org/) 
 <a href="https://minezec.org/">
     <img src="/content-images/Minezec.webp" alt="MineZec Logo" width="200" height="100"/>
