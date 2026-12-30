@@ -34,7 +34,7 @@ Older shielded ZEC may need to be migrated as part of recovery. The route depend
 
 1. **Is it Sprout?** A seed phrase alone points to a later Sapling/Orchard-era recovery path, not Sprout. A `zc...` address, or a restored wallet reporting a Sprout balance, points to Sprout.
 2. **What recovery material do you have?** Look for `wallet.dat`, the old computer or datadir, a `z_exportwallet` backup, or an exported Sprout spending key. A `zc...` address alone is not enough.
-3. **Argos or the legacy sidecar?** For Sprout, neither works since NU7: keep the keys and stop here. For transparent, Sapling or Orchard funds in a `wallet.dat`, a Zecwallet Lite seed or file, or a standalone Sapling spending key, use [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) 2.0.0 or later.
+3. **Argos or the legacy sidecar?** For Sprout, neither works since NU7: keep the keys and stop here. For transparent or Sapling funds in a `wallet.dat`, a Zecwallet Lite seed or file, or a standalone Sapling spending key, use [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) 2.1.0 or later. If the funds are in Sapling, don't put this off: as of 30 December 2026, a pause of all Sapling transactions from 12 January 2027 is [proposed](https://forum.zcashcommunity.com/t/60414), not decided.
 4. **Do you already have a synchronized, unpruned zcashd datadir?** This matters only for the legacy sidecar route. Copy existing node data only after a clean shutdown; otherwise the field guide covers the snapshot/from-scratch options.
 5. **Where do the funds end up?** **Ironwood.** Sprout crosses through Sapling first because there is no single direct Sprout-to-Ironwood transaction. Do not stop at Sapling.
 
@@ -50,7 +50,7 @@ For the complete migration reference, including detailed recovery routes, comman
 >
 > If you think the funds are in **Sprout**, confirm that you still have spending authority before committing time to recovery. A `zc...` address or viewing material alone is not enough to move the funds.
 >
-> **YWallet no longer supports Zcash after Ironwood.** Use **Zkool** for ordinary non-Sprout restores from supported seeds and keys. Use **Argos** 2.0.0 or later for Zecwallet Lite recovery, legacy wallet files, and standalone Sapling spending keys. Sprout funds cannot be moved since NU7 (see the note above); Argos still identifies Sprout records in a wallet file but no longer scans or spends them.
+> **YWallet no longer supports Zcash after Ironwood.** Use **Zkool** for ordinary non-Sprout restores from supported seeds and keys. Use **Argos** 2.1.0 or later for Zecwallet Lite recovery, legacy wallet files, and standalone Sapling spending keys. Sprout funds cannot be moved since NU7 (see the note above); Argos still identifies Sprout records in a wallet file but no longer scans or spends them.
 >
 > Use the table below based on **what you actually have**, not the recovery tool you remember using.
 
@@ -59,7 +59,7 @@ For the complete migration reference, including detailed recovery routes, comman
 | A seed phrase or supported **non-Sprout spending key** from a current or recently maintained wallet, including old YWallet Zcash material | [Zkool](#fund-recovery-with-zkool) |
 | A **viewing key only** | Zkool can import supported viewing keys for read-only access, but a viewing key cannot authorize recovery spending. Find the corresponding seed or spending key. |
 | A 24-word **Zecwallet Lite** seed | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) |
-| A Zecwallet Lite or zcashd `wallet.dat`, or a standalone Sapling spending key | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Use [v2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (November 13, 2026) or later: it is the NU7 release, and the Argos team asks users of 1.6.1 and earlier to upgrade before any new sweep. |
+| A Zecwallet Lite or zcashd `wallet.dat`, or a standalone Sapling spending key | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Use [v2.1.0](https://github.com/sovright/argos/releases/tag/v2.1.0) (December 20, 2026) or later: older versions can't sweep since NU8 activated on December 17, 2026. |
 | Sprout material (a `zc...` balance in a `wallet.dat`, or a Sprout spending key) | No tool can move it since NU7; see the note at the top of this page. Keep it safe. The legacy sidecar route in the [full field guide](/research/zec-pool-migration/view) no longer works on Mainnet. |
 | No working seed or spending key, but a locked device, forgotten password, or failed disk | [Professional recovery](#professional-recovery-when-you-do-not-have-the-seed). Never send a working seed or spending key to someone who contacts you unsolicited. |
 
@@ -74,7 +74,7 @@ Two situations are covered here:
 
 ### 1) Restoring an Account
 
-1. Install Zkool from the [releases page](https://github.com/hhanh00/zkool2/releases) and open it
+1. Install Zkool 6.40.1 or later from the [releases page](https://github.com/hhanh00/zkool2/releases) and open it
 2. On the **Account Manager** (the main page), tap the **+** button to reach the **New Account** screen
 3. Enter an **Account Name** to identify this account
 4. Turn on **Restore Account?**. This reveals the key and birth height fields
@@ -121,7 +121,7 @@ Unshield All is useful when withdrawing to an exchange that only accepts transpa
 
 [Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) is no longer maintained and its repository is archived. Its seed derivation differs from the layout used by current wallets, so importing the same phrase into a modern wallet can miss funds held at Zecwallet Lite's additional derived addresses. [Argos](https://argos.sovright.com), from Sovright, is a desktop recovery workspace built for this and other legacy recovery cases.
 
-Argos reads Zecwallet Lite seeds and wallet files, zcashd `wallet.dat`, and standalone Sapling extended spending keys, and recovers transparent, Sapling and Orchard funds from them. Since 2.0.0 it no longer scans or spends Sprout: when a wallet file holds Sprout records, Argos identifies them, explains the NU7 restriction, and recovers the other keys. Argos is a recovery tool, not a day-to-day wallet: inspect the source material locally, scan, then sweep into a maintained wallet you control.
+Argos reads Zecwallet Lite seeds and wallet files, zcashd `wallet.dat`, and standalone Sapling extended spending keys. From a Zecwallet Lite seed it recovers transparent, Sapling, Orchard and Ironwood funds. From a zcashd `wallet.dat` it recovers Sapling funds, or transparent funds if the file has no Sapling keys. If it has both, [the transparent ZEC stays behind](#wallet-files-and-standalone-keys). It does not find the Orchard and Ironwood funds of zcashd's unified accounts (made with `z_getnewaccount`), so restore those accounts from the wallet's seed phrase with [Zkool](#restoring-a-seed-from-a-different-wallet), one **Account Index** at a time. Since 2.0.0 it no longer scans or spends Sprout: when a wallet file holds Sprout records, Argos identifies them, explains the NU7 restriction, and recovers the other keys. Argos is a recovery tool, not a day-to-day wallet: inspect the source material locally, scan, then sweep into a maintained wallet you control.
 
 Least Authority [audited](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf) the tool. Recovery itself is free. An optional donation to Sovright can appear during the sweep.
 
@@ -130,32 +130,45 @@ Least Authority [audited](https://argos.sovright.com/assets/least-authority-argo
 ### Before you open Argos
 
 1. Download the desktop app from the [official Argos site](https://argos.sovright.com) or the [GitHub releases page](https://github.com/sovright/argos/releases). Verify checksums or signatures when they are published.
-2. Use **Argos 2.0.0 or later**. [2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (November 13, 2026) updates the consensus schedule for NU7, including transaction branch selection, expiry and shielded action limits, and splits large sweeps into batches. Users of 1.6.1 and earlier should upgrade before any new sweep. If a recovery was interrupted on an older build, keep the original wallet and the old recovery data: updating does not make old signed transactions valid. Check the saved transaction status, then run a fresh scan and review the proposal before sweeping again.
+2. Use **Argos 2.1.0 or later**. Versions 2.0.0 and earlier can't sweep since NU8 activated on Mainnet (block 3,685,000, December 17, 2026), because they don't know the new rules. [2.1.0](https://github.com/sovright/argos/releases/tag/v2.1.0) (December 20, 2026) adds NU8. If a recovery was interrupted on an older build, keep the original wallet and the old recovery data: updating does not make old signed transactions valid. Check the saved transaction status, then run a fresh scan and review the proposal before sweeping again.
 3. Work on a machine you trust. Prefer full-disk encryption. Do not screen-share while a seed, passphrase, or spending key is visible.
 4. Have a destination Unified Address ready from a maintained wallet you control, such as [ZODL](https://zodl.com/). Confirm the address in that wallet before you paste it into Argos.
 
 ### Seed recovery
 
-1. Open Argos and choose **I have my 24-word seed phrase**. A seed recovery does not need a wallet file.
+1. Open Argos, read and accept its Terms of Service (it won't scan or sweep without them), and choose **I have my seed phrase**. A seed recovery does not need a wallet file.
 2. Paste the phrase and click **Validate seed**. If it says the seed is valid, continue.
 3. Enter a [**birthday block height**](../using-zcash/wallet-birthday-height), or the closest estimate of when the wallet was created. An earlier height is slower but safer than guessing too late.
-4. Under the server controls, use the current-server preset, or enter lightwalletd URLs. Comma-separated URLs are tried in order. Public examples:
+4. Leave the server on **Recommended**, or enter lightwalletd URLs. Comma-separated URLs are tried in order. Public examples:
 
    `https://zec.rocks:443,https://zec-node.cakewallet.com:443,https://na.zec.rocks:443`
 
 5. Paste the destination Unified Address.
-6. Click **start scan**. This can take minutes or days depending on the birthday height. You can quit and reopen the same workspace; the scan resumes.
-7. When the scan finishes, review the balances, fee estimate, and destination, then click **sweep**.
+6. Click **start scan**. This can take minutes or days depending on the birthday height. You can quit and resume later, but you will need the seed again with the same settings, so keep it at hand.
+7. When the scan finishes, click **Review & Sweep**. Check the destination, the fee and the net amount, tick the box, then click **Sweep Funds**.
+8. **If an account holds transparent ZEC, you need a second sweep.** The first one only moves that ZEC into the shielded pool of your old seed, and leaves the account's other shielded funds there too. Wait until it is mined, click **Check transaction status**, then scan and sweep again. You are done when a new scan shows 0 and the full amount, less fees, is in your destination wallet.
 
-Broadcasting a sweep is irreversible. Keep the original wallet file until every relevant pool has been swept and the destination wallet shows the expected funds. Once recovery is complete, retire legacy secrets rather than continuing to use them for new activity.
+Broadcasting a sweep is irreversible. Keep the original seed or wallet file until every relevant pool has been swept and the destination wallet shows the expected funds. Once recovery is complete, retire legacy secrets rather than continuing to use them for new activity.
 
 ### Wallet files and standalone keys
 
 On the welcome screen, **I have a wallet file** covers a Zecwallet Lite file, a zcashd `wallet.dat`, or standalone Sapling extended spending keys. Standalone Sprout spending keys can no longer be swept (see [Sprout notes](#sprout-notes)).
 
-Argos reads wallet files without modifying them. If the wallet is encrypted, enter the passphrase when asked; it is used in memory and is not written to disk. Review the transparent, Sapling, and Sprout key counts before you start a scan.
+Argos reads wallet files without modifying them. If the wallet is encrypted, enter the passphrase when asked; it is used in memory and is not written to disk. Review the transparent, Sapling, and Sprout key counts before you start a scan. For a file from a zcashd older than 5.0, Argos always warns that it was "only partly recovered", because it can't verify the old HD seed. It still reads every key stored in the file. In our tests with files from zcashd 2.1.2 and 4.4.1 it missed no funds, but compare the amounts with your own records and keep the file.
 
-Viewing keys are not accepted for a sweep because they cannot authorize spending.
+**If the file has Sapling keys, Argos 2.1.0 doesn't sweep its transparent ZEC.** The scan shows the amount, but the sweep leaves it at the old addresses, and a second sweep fails. Nothing is lost as long as you keep the file. After the Sapling sweep, move the rest:
+
+- **Unified accounts:** restoring them in Zkool, as described above, brings their transparent ZEC along.
+- **Other transparent addresses:** move their keys to a new `wallet.dat` without Sapling keys, and sweep that file. This needs zcashd 6.20.0, but not a synced node:
+  1. Create two empty folders, here `/path/to/old` and `/path/to/new`. zcashd no longer starts in a data folder that has reached its end-of-support height (block 3,417,100), so don't use your old one. In both, create a `zcash.conf` with this line: `i-am-aware-zcashd-will-be-replaced-by-zebrad-and-zallet-in-2025=1`. Also create an empty folder for the exported keys, and add its full path to the `zcash.conf` in `/path/to/old`: `exportdir=/path/to/keys`
+  2. Copy your `wallet.dat` into `/path/to/old` and start `zcashd -datadir=/path/to/old -connect=0 -listen=0`. If it stops with ``Assertion `pindexFork != nullptr' failed`` (this happens with a backup from an old node's first run), move your copy out of the folder, start and stop zcashd once, replace the `wallet.dat` it made with your copy, and start again.
+  3. In a second terminal, run `zcash-cli -datadir=/path/to/old z_exportwallet keys`. If the wallet is encrypted, unlock it first with `walletpassphrase`. This writes all keys, including those of change addresses you may not know about, to `/path/to/keys/keys`. Then run `zcash-cli -datadir=/path/to/old stop`.
+  4. Start zcashd the same way with `/path/to/new`. Run `zcash-cli -datadir=/path/to/new importwallet /path/to/keys/keys`, which imports only the transparent keys. Don't create any addresses in this wallet. Stop zcashd again.
+  5. Sweep `/path/to/new/wallet.dat` with Argos.
+
+The exported file holds all keys of the wallet and its recovery phrase, unencrypted. Do this on a computer you trust, and delete the file afterwards. Keep the original `wallet.dat` until the full amount, less fees, is in your destination wallet.
+
+Viewing keys are not accepted for a sweep because they cannot authorize spending. Argos leaves view-only addresses in a `wallet.dat` out without naming them, so compare its address list with your own and keep the file.
 
 ### Sprout notes
 
@@ -169,7 +182,7 @@ Since the Ironwood (NU6.3) upgrade activated on 28 July 2026, the Orchard pool i
 
 If your recovered funds are in Orchard, move them to Ironwood using a **current wallet's built-in migration flow**. Orchard is exit-only after NU6.3.
 
-Zkool 6.37.0 is current as of November 12, 2026 and supports Ironwood. Use 6.35.0 or later: earlier builds don't know NU7's Mainnet activation height (block 3,543,405), so they build transactions for the pre-NU7 rules ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)). Its migration design is privacy-focused but is not the same thing as claiming ZIP 318 conformance. Other current wallets may use ZIP 318-style staged migration. Follow the installed wallet's current migration screen and release notes rather than inventing a manual amount or schedule.
+Zkool 6.42.0 is current as of December 27, 2026 and supports Ironwood. Use [6.40.1](https://github.com/hhanh00/zkool2/releases/tag/zkool-v6.40.1) or later: earlier builds don't know NU8 (block 3,685,000, December 17, 2026), so the network rejects the transactions they build. Its migration design is privacy-focused but is not the same thing as claiming ZIP 318 conformance. Other current wallets may use ZIP 318-style staged migration. Follow the installed wallet's current migration screen and release notes rather than inventing a manual amount or schedule.
 
 A staged migration can use multiple transactions, so the total fee can be higher than a one-shot transfer.
 

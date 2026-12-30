@@ -6,9 +6,11 @@
 
 Most wallet exports are thin. ZODL's tax export, for example, gives you dates, amounts and fees for the previous calendar year, but no transaction IDs, no memos and no addresses. That isn't enough for bookkeeping, for checking a wallet migration, or for working out what happened to a payment.
 
-You don't need your seed phrase to get the full picture. A unified full viewing key (UFVK, starting `uview1`) can see every incoming and outgoing transaction in an account, and two tools can turn that into a file you keep: the Zkool GraphQL server and zingo-cli. This guide collects the approaches from [this forum thread](https://forum.zcashcommunity.com/t/exporting-transaction-history-to-json-csv-from-ufvk-seed/54662) and updates them for current releases.
+You don't need your seed phrase to get the full picture. A unified full viewing key (UFVK, starting `uview1`) can see an account's incoming and outgoing transactions, with the [exceptions below](#what-a-viewing-key-cant-tell-you), and two tools can turn that into a file you keep: the Zkool GraphQL server and zingo-cli. This guide collects the approaches from [this forum thread](https://forum.zcashcommunity.com/t/exporting-transaction-history-to-json-csv-from-ufvk-seed/54662) and updates them for current releases.
 
 Tested in September 2026 with Zkool 6.30.0 and zingo-cli from zingolib 6.0.0. Both predate NU7, so in November 2026 the steps were moved to Zkool 6.37.0 and zingolib 8.0.0. [Zkool 6.35.0](https://github.com/hhanh00/zkool2/pull/1388) is the first Zkool release built with the NU7 Mainnet activation height, and zingolib 8.0.0 is the release that adds NU7 Mainnet support.
+
+NU8 activated on 17 December 2026 at block 3,685,000. Older builds can't read transactions mined since then, because those carry a new consensus branch ID. For Zkool that means 6.40.1 or newer (this guide uses 6.42.0). No stable zingolib release supports NU8 yet, so use Option 1 for now.
 
 ## Before you start
 
@@ -38,7 +40,7 @@ A viewing key can't spend, but it shows your whole history to whoever holds it.
 docker run -d --name zkool-export \
   -p 127.0.0.1:8000:8000 \
   -v zkool-export:/data \
-  hhanh00/zkool-graphql:6.37.0 \
+  hhanh00/zkool-graphql:6.42.0 \
   --db-path /data/zkool.db \
   --bind-address 0.0.0.0 \
   --allow-unauthenticated \
@@ -111,7 +113,7 @@ jq -n --rawfile q history.graphql '{query: $q}' |
     -H 'content-type: application/json' --data-binary @- > history.json
 ```
 
-Every transaction should show a fee above 0, mining rewards aside. If one shows `"fee": "0"` and no memo, its details didn't download. Zkool fetches the full transactions one at a time after the scan, and one failure quietly stops the rest. To list any affected:
+Every transaction should show a fee above 0. If one shows `"fee": "0"` and no memo, its details didn't download, and its `value` and `outputs` are missing too. Zkool fetches the full transactions one at a time after the scan and skips any that fail. Zkool 6.39.0 and older fail on every transaction from block 3,685,000 on. If one of those used a transparent address in your key, the sync stops with an error and the export has no transactions after the account's `height`, so check that first. You can repair an export made with an old version: start 6.42.0 on the same data, sync and export again. To list any affected:
 
 ```bash
 jq -r '.data.transactionsByAccount[] | select(.fee == "0") | .txid' history.json
@@ -134,7 +136,7 @@ jq -r '["txid","height","time_utc","net_zec","fee_zec","memos"],
 | Field | Meaning |
 |---|---|
 | `value` | Net change to the account in ZEC, fee included. Negative for sends. |
-| `fee` | Fee in ZEC. On payments you received, the sender paid it and it isn't in `value`. |
+| `fee` | Fee in ZEC. Zkool works it out at the standard rate, so it can be wrong if the sender paid more, and mining rewards show a fee they didn't pay. On payments you received, the sender paid it and it isn't in `value`. |
 | `time` | Block time in UTC, without a timezone marker |
 | `notes` | What the account received in this transaction, including change. Memos sent to you are here. Transparent entries have no address. |
 | `spends` | The account's own notes that this transaction used up |
@@ -146,7 +148,9 @@ The Zkool app also has Export Transactions, Memos and Notes in the account menu,
 
 ## Option 2: zingo-cli
 
-zingo-cli is Zingo's command-line wallet. There are no prebuilt downloads, so you build it with Rust. Use zingolib 8.0.0 or newer: it's the first release that knows NU7's Mainnet activation height (3,543,405), per its [release notes](https://github.com/zingolabs/zingolib/releases/tag/zingolib_v8.0.0). Builds from older tags such as 6.0.0 don't.
+zingo-cli is Zingo's command-line wallet. There are no prebuilt downloads, so you build it with Rust. Use zingolib 8.0.0: it's the first release that knows NU7's Mainnet activation height (3,543,405), per its [release notes](https://github.com/zingolabs/zingolib/releases/tag/zingolib_v8.0.0). Builds from older tags such as 6.0.0 don't.
+
+**Not usable since NU8.** zingolib 8.0.0 can't read transactions from block 3,685,000 on. A sync stops with an error as soon as it has to read one, whether it's yours or one waiting in the mempool. NU8 support is in [9.0.0-rc.0](https://github.com/zingolabs/zingolib/releases/tag/zingolib_v9.0.0-rc.0), a pre-release that names the program `zingolib-cli`, so the commands below don't match it. Until 9.0.0 is out, use Option 1.
 
 The build uses [cargo-make](https://github.com/sagiegurari/cargo-make) (`cargo install cargo-make`). On Ubuntu you also need `sudo apt install build-essential gcc libsqlite3-dev`.
 
@@ -196,7 +200,7 @@ A few things to know about the output:
 - `transactions` and `value_transfers` print plain text that looks a bit like JSON but isn't.
 - Amounts are in zatoshis (100,000,000 to 1 ZEC) and always positive. `kind` tells you the direction. For sends, `value` is what went to other people, without the fee.
 - The fee shows as "not available" when a transaction spends transparent funds that weren't yours. Only text memos are shown.
-- If the sync fails, the error goes to the terminal, not the file. Since zingolib 8.0.0 (zingo-cli 0.5.0) a failed command also exits with a non-zero code, but check the terminal before trusting `transactions.txt`.
+- If the sync fails, the error goes to the terminal, not the file. Don't rely on the exit code: with zingolib 8.0.0 a failed `--waitsync` still exits with 0 and leaves `transactions.txt` empty. Check the terminal before trusting the file.
 
 dismad's [zingoHelper](https://github.com/dismad/zingoHelper) has an `exportToJSON.sh` script that converts `transactions` to JSON. It was written before zingo-cli 6, is set up for testnet, marks some outgoing Sapling and transparent entries as placeholders, and needs GNU tools, so it won't run on stock macOS. Treat its output as a starting point and check the totals.
 
@@ -204,6 +208,7 @@ dismad's [zingoHelper](https://github.com/dismad/zingoHelper) has an `exportToJS
 
 - **Prices.** Neither tool records a ZEC price at the time of each transaction. Add fiat values yourself.
 - **Transparent history, if the key doesn't include it.** The transparent part of a UFVK is optional under [ZIP 316](https://zips.z.cash/zip-0316). With zingo-cli, `$Z --offline parse_viewkey uview1...` shows which pools a key covers.
+- **Payments to post-quantum addresses.** NU8 added these transparent addresses. A `uview1` key can't include them ([ZIP 316](https://zips.z.cash/zip-0316)), and Zkool 6.42.0 only finds them for accounts that have a seed.
 - **Who paid you.** Shielded payments don't carry the sender's address. Unless the sender put one in the memo, it isn't anywhere.
 - **Some outgoing details.** Destination address, amount and memo for shielded sends are recovered by decrypting with the key. A wallet can build a transaction so that isn't possible, though most don't.
 
