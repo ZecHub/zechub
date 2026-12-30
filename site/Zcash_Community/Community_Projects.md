@@ -267,7 +267,7 @@ A privacy-focused authentication system that uses shielded Zcash transactions as
 ### Ztreamer
 Heavily optimized open-source Zcash indexer and lightwallet-protocol (CompactTxStreamer) implementation backed by an embedded Zakura node. Runs node + indexer + wallet server in one process (ztreamerd); supports gRPC and Zakura v2 P2P. Fast historical indexing and low-latency serving for light wallets.  
 [Visit](https://github.com/zcashlabs/ztreamer)  
-[Crate](https://crates.io/crates/ztreamer-indexer)
+[Crate](https://crates.io/crates/ztreamer-index)
 
 ### Ziggurat
 Network test suite for zcashd and Zebra developers. Includes a Zcash crawler.  
