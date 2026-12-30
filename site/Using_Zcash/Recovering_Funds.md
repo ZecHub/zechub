@@ -154,19 +154,19 @@ Broadcasting a sweep is irreversible. Keep the original seed or wallet file unti
 
 On the welcome screen, **I have a wallet file** covers a Zecwallet Lite file, a zcashd `wallet.dat`, or standalone Sapling extended spending keys. Standalone Sprout spending keys can no longer be swept (see [Sprout notes](#sprout-notes)).
 
-Argos reads wallet files without modifying them. If the wallet is encrypted, enter the passphrase when asked; it is used in memory and is not written to disk. Review the transparent, Sapling, and Sprout key counts before you start a scan.
+Argos reads wallet files without modifying them. If the wallet is encrypted, enter the passphrase when asked; it is used in memory and is not written to disk. Review the transparent, Sapling, and Sprout key counts before you start a scan. For a file from a zcashd older than 5.0, Argos always warns that it was "only partly recovered", because it can't verify the old HD seed. It still reads every key stored in the file. In our tests with files from zcashd 2.1.2 and 4.4.1 it missed no funds, but compare the amounts with your own records and keep the file.
 
 **If the file has Sapling keys, Argos 2.1.0 doesn't sweep its transparent ZEC.** The scan shows the amount, but the sweep leaves it at the old addresses, and a second sweep fails. Nothing is lost as long as you keep the file. After the Sapling sweep, move the rest:
 
 - **Unified accounts:** restoring them in Zkool, as described above, brings their transparent ZEC along.
 - **Other transparent addresses:** move their keys to a new `wallet.dat` without Sapling keys, and sweep that file. This needs zcashd 6.20.0, but not a synced node:
-  1. Create two empty folders, here `/path/to/old` and `/path/to/new`. zcashd no longer starts in a data folder that has reached its end-of-support height (block 3,417,100), so don't use your old one. In both, create a `zcash.conf` with this line: `i-am-aware-zcashd-will-be-replaced-by-zebrad-and-zallet-in-2025=1`
-  2. Copy your `wallet.dat` into `/path/to/old` and start `zcashd -datadir=/path/to/old -connect=0 -listen=0`.
-  3. In a second terminal, run `zcash-cli -datadir=/path/to/old dumpprivkey "ADDRESS"` for each transparent address that still holds ZEC. If the wallet is encrypted, unlock it first with `walletpassphrase`. Then run `zcash-cli -datadir=/path/to/old stop`.
-  4. Start zcashd the same way with `/path/to/new`. Import each key with `zcash-cli -datadir=/path/to/new importprivkey "KEY" "" false`. Don't create any addresses in this wallet. Stop zcashd again.
+  1. Create two empty folders, here `/path/to/old` and `/path/to/new`. zcashd no longer starts in a data folder that has reached its end-of-support height (block 3,417,100), so don't use your old one. In both, create a `zcash.conf` with this line: `i-am-aware-zcashd-will-be-replaced-by-zebrad-and-zallet-in-2025=1`. Also create an empty folder for the exported keys, and add its full path to the `zcash.conf` in `/path/to/old`: `exportdir=/path/to/keys`
+  2. Copy your `wallet.dat` into `/path/to/old` and start `zcashd -datadir=/path/to/old -connect=0 -listen=0`. If it stops with ``Assertion `pindexFork != nullptr' failed`` (this happens with a backup from an old node's first run), move your copy out of the folder, start and stop zcashd once, replace the `wallet.dat` it made with your copy, and start again.
+  3. In a second terminal, run `zcash-cli -datadir=/path/to/old z_exportwallet keys`. If the wallet is encrypted, unlock it first with `walletpassphrase`. This writes all keys, including those of change addresses you may not know about, to `/path/to/keys/keys`. Then run `zcash-cli -datadir=/path/to/old stop`.
+  4. Start zcashd the same way with `/path/to/new`. Run `zcash-cli -datadir=/path/to/new importwallet /path/to/keys/keys`, which imports only the transparent keys. Don't create any addresses in this wallet. Stop zcashd again.
   5. Sweep `/path/to/new/wallet.dat` with Argos.
 
-Whoever has one of these keys can spend its ZEC. The commands stay in your terminal history, so do this on a computer you trust. Keep the original `wallet.dat` until the full amount, less fees, is in your destination wallet.
+The exported file holds all keys of the wallet and its recovery phrase, unencrypted. Do this on a computer you trust, and delete the file afterwards. Keep the original `wallet.dat` until the full amount, less fees, is in your destination wallet.
 
 Viewing keys are not accepted for a sweep because they cannot authorize spending. Argos leaves view-only addresses in a `wallet.dat` out without naming them, so compare its address list with your own and keep the file.
 
