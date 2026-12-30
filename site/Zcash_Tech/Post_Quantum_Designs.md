@@ -35,7 +35,7 @@ The book also examines commitment schemes suitable for constructions such as Rag
 Zcash’s post-quantum transition is staged:
 
 1. **Already live** — Ironwood (NU6.3) introduced quantum-recoverable notes (ZIP 2005). These give holders of notes in the Ironwood pool a recovery path if elliptic-curve assumptions become unsafe. This is recoverability, not full post-quantum security.
-2. **Soon** — Bonsai provides post-quantum (hash-based) signatures for transparent addresses, targeted for NU8.
+2. **Live since NU8** — Bonsai provides post-quantum (hash-based) signatures for transparent addresses. It activated with NU8 at block 3,685,000 (December 17, 2026).
 3. **Longer-term** — Full post-quantum shielded constructions (proofs, signatures, and commitments that resist quantum adversaries). The designs documented at Post-Quantum Zcash address this stage.
 
 Related efforts include Project Tachyon (scaling with post-quantum privacy as a side effect) and Epoch (high-assurance post-quantum cryptography research at Shielded Labs).

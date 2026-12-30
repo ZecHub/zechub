@@ -6,15 +6,15 @@
 
 ## TL;DR
 
-- **Bonsai** is a new signature scheme proposed for Zcash **transparent** addresses, the public side of Zcash that works like Bitcoin.
+- **Bonsai** is a new signature scheme for Zcash **transparent** addresses, the public side of Zcash that works like Bitcoin.
 - It is built only from SHA-2 hash functions. Researchers know no quantum method that breaks a good hash quickly.
 - On a Ledger Nano S Plus it signs in about 24 seconds, and each signature takes 7,812 bytes.
-- The Zakura team published it on December 3, 2026, with the goal of shipping it within weeks. No activation date is set yet.
+- The Zakura team published it on December 3, 2026. It went live on Mainnet with NU8 at block 3,685,000 on December 17, 2026.
 - Shielded ZEC has its own plan: the Ironwood pool creates notes that can move into a future post-quantum protocol.
 
 ---
 
-![Infographic: on the left, a padlock and a quantum computer show that spending from a transparent address reveals the public key; in the center, a bonsai tree built from hash nodes reads "One-Way Hash Blender, built on SHA-2 hashes"; on the right, Bonsai signatures are 7,812 bytes against 16,224 for SLH-DSA SHA2-192s, sign in about 24 seconds against about 11 minutes on a Ledger Nano S Plus, and allow 2.9 million signatures per key, or 462 million for high-volume users; the bottom strip says Bonsai covers transparent t-addresses, shielded ZEC follows the Ironwood path, and the status is proposed on December 3, 2026 by Zakura with no activation date yet](/content-images/bonsai-explained.webp)
+![Infographic: on the left, a padlock and a quantum computer show that spending from a transparent address reveals the public key; in the center, a bonsai tree built from hash nodes reads "One-Way Hash Blender, built on SHA-2 hashes"; on the right, Bonsai signatures are 7,812 bytes against 16,224 for SLH-DSA SHA2-192s, sign in about 24 seconds against about 11 minutes on a Ledger Nano S Plus, and allow 2.9 million signatures per key, or 462 million for high-volume users; the bottom strip says Bonsai covers transparent t-addresses, shielded ZEC follows the Ironwood path, and the status reads live since NU8, at Mainnet block 3,685,000 on December 17, 2026, designed by Zakura, with a note to move transparent ZEC to a Bonsai address once your wallet supports it](/content-images/bonsai-explained.webp)
 
 ## Who is this for
 
@@ -71,7 +71,7 @@ The [Ironwood](/zcash-tech/ironwood) upgrade activated on July 28, 2026. New fun
 
 ## Why now
 
-Bonsai was published one day after the U.S. National Security Agency urged a faster move to post-quantum cryptography. Zakura plans to ship it within weeks, so transparent users get a quantum-safe option long before a large quantum computer exists.
+Bonsai was published one day after the U.S. National Security Agency urged a faster move to post-quantum cryptography. It shipped two weeks later with NU8, so transparent users have a quantum-safe option long before a large quantum computer exists.
 
 <br/>
 
@@ -79,7 +79,7 @@ Bonsai was published one day after the U.S. National Security Agency urged a fas
 
 - **"Bonsai makes all of Zcash post-quantum."** It covers transparent addresses. Shielded ZEC has its own plan through Ironwood.
 - **"Quantum computers can steal ZEC today."** No machine that can do this exists yet. Bonsai is preparation.
-- **"Bonsai is already live."** It was proposed on December 3, 2026. Watch for an activation date and for wallet support.
+- **"My transparent ZEC became quantum-safe when NU8 activated."** Existing coins do not change by themselves. Once your wallet supports Bonsai, move them to a new Bonsai address.
 - **"This is the Bonsai paper from Commonware."** A 2026 research paper called "Bonsai: Scalable Private Payments" shares the name and describes a different system.
 - **"A signature budget means weak keys."** The budget is part of the design. Every signature under it keeps 160-bit security.
 
@@ -89,7 +89,7 @@ Bonsai was published one day after the U.S. National Security Agency urged a fas
 
 1. Keep long-term savings [shielded](/using-zcash/shielded-pools). New funds in the Ironwood pool already use the quantum-recoverable format.
 2. If you use transparent addresses, pick a wallet that sends your change to a fresh address after each spend. An address that has never spent keeps its public key hidden.
-3. When Bonsai activates, update your wallet and your hardware wallet firmware, and follow the wallet's upgrade steps.
+3. Bonsai is live since NU8 (block 3,685,000, December 17, 2026). Update your wallet and your hardware wallet firmware, and follow the wallet's upgrade steps.
 
 <br/>
 
