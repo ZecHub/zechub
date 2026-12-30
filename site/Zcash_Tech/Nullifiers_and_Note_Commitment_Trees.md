@@ -70,7 +70,7 @@ To spend a note, a wallet needs its **Merkle path** (or witness): the 32 neighbo
 
 * **NU6.3** added the [Ironwood](/zcash-tech/ironwood) pool with its own tree, anchor and nullifier set. Orchard notes can still be spent, so the Orchard records keep growing.
 * **[NU7](/zcash-tech/nu7)** (6 November 2026) ended version 4 transactions. Sprout notes can't be spent without them ([ZIP 2003](https://zips.z.cash/zip-2003)), so the Sprout tree and nullifier set no longer change.
-* **[NU8](/zcash-tech/nu8)** (17 December 2026) stopped new value entering Sapling ([ZIP 219](https://zips.z.cash/zip-0219)). Existing Sapling notes can still be spent, including to new Sapling notes.
+* **[NU8](/zcash-tech/nu8)** (17 December 2026) stopped new value entering Sapling ([ZIP 219](https://zips.z.cash/zip-0219)). NU8 still lets existing Sapling notes be spent, including to new Sapling notes. A separate [proposal](https://forum.zcashcommunity.com/t/60414), not decided as of 30 December 2026, would pause all Sapling transactions from 12 January 2027.
 
 ## Sources
 
