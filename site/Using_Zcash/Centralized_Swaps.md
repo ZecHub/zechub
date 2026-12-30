@@ -159,3 +159,12 @@ ___
 
 - Website: https://zcashswap.app/
 - Description: Swap 600+ coins on 60+ networks, such as BTC, ETH, SOL, USDT, USDC and XMR, to ZEC or from ZEC, with No KYC and no account. Send from any wallet to a one-time deposit address; ZEC arrives at your own transparent (t1) address, usually in 1 to 20 minutes. AI agents can run the same swaps through its MCP server.
+
+___
+
+### AceChange
+
+<img src="/content-images/acechange.webp" alt="AceChange" width="200" height="100"/>
+
+- Website: https://www.acechange.io/
+- Description: Anonymous crypto swaps with no KYC, no account and no ID. Swap ZEC to and from BTC, XMR, ETH, USDT and other coins, 1,900+ in total. To receive ZEC, enter a transparent (t1) address; the fee is already included in the rate you see. ZEC can also be sent in the optional "More anonymous" mode: one exchange route and no refund address.
