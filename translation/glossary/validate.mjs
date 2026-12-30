@@ -20,7 +20,7 @@
 // REQUESTED but cannot be resolved is fatal, never a silent skip, in the same
 // way as scripts/check-protected-terms.mjs.
 import { execFileSync } from "node:child_process";
-import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, realpathSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -34,6 +34,7 @@ import {
 const root = fileURLToPath(new URL("../../", import.meta.url));
 const dir = join(root, "translation/glossary");
 const NOT_LOCALES = new Set(["terms.en.json", "schema.json", "review-instructions.json"]);
+const MAX_GIT_OUTPUT = 64 * 1024 * 1024;
 
 function die(message) {
   console.error(`error: ${message}`);
@@ -41,7 +42,12 @@ function die(message) {
 }
 
 function git(args) {
-  return execFileSync("git", args, { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+  return execFileSync("git", args, {
+    cwd: root,
+    encoding: "utf8",
+    maxBuffer: MAX_GIT_OUTPUT,
+    stdio: ["ignore", "pipe", "pipe"],
+  });
 }
 
 function resolveBase() {
@@ -49,17 +55,27 @@ function resolveBase() {
   if (i < 0) return null;
   const ref = process.argv[i + 1];
   if (!ref || ref.startsWith("--")) die("--base requires a ref. Omit --base to skip the version check.");
+  let baseSha;
   try {
-    return git(["rev-parse", "--verify", "--quiet", `${ref}^{commit}`]).trim();
+    baseSha = git(["rev-parse", "--verify", "--quiet", `${ref}^{commit}`]).trim();
   } catch {
     die(`base ref "${ref}" could not be resolved; refusing to skip the version check (shallow clone? run CI with fetch-depth: 0).`);
+  }
+  // Compare against the merge-base rather than the base tip, so commits that
+  // landed on the base branch after this branch was cut do not look like
+  // version regressions here.
+  try {
+    return git(["merge-base", baseSha, "HEAD"]).trim() || baseSha;
+  } catch {
+    return baseSha; // unrelated history — compare against the base commit itself
   }
 }
 
 export function siteDirectories() {
   try {
-    const out = git(["ls-tree", "-r", "-d", "--name-only", "HEAD", "site"]);
-    return out.split("\n").filter(Boolean).map((p) => p.replace(/^site\//, "")).filter((p) => p !== "site");
+    // -z prevents git from C-quoting non-ASCII folder names when core.quotePath is enabled.
+    const out = git(["ls-tree", "-r", "-d", "-z", "--name-only", "HEAD", "site"]);
+    return out.split("\0").filter(Boolean).map((p) => p.replace(/^site\//, "")).filter((p) => p !== "site");
   } catch {
     const dirs = [];
     const walk = (abs, rel) => {
@@ -83,7 +99,46 @@ function readJson(path) {
   }
 }
 
-const isMain = process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1];
+// Probe existence with ls-tree rather than inferring absence from a failed
+// `git show` or `JSON.parse`: an unreadable blob or corrupt base file must fail
+// closed instead of silently treating an existing glossary as newly added.
+function readBaseGlossary(baseSha, file) {
+  const rel = `translation/glossary/${file}`;
+  let listed;
+  try {
+    listed = git(["ls-tree", "-z", "--name-only", baseSha, "--", rel]);
+  } catch (e) {
+    die(`could not check whether ${rel} exists at base ${baseSha.slice(0, 9)}: ${e.message}`);
+  }
+  if (listed.replace(/\0+$/, "").length === 0) return null; // new in this change
+
+  let raw;
+  try {
+    raw = git(["show", `${baseSha}:${rel}`]);
+  } catch (e) {
+    die(`${rel} exists at base ${baseSha.slice(0, 9)} but could not be read: ${e.message}`);
+  }
+  let parsed;
+  try {
+    parsed = JSON.parse(raw);
+  } catch (e) {
+    die(`${rel} at base ${baseSha.slice(0, 9)} is not valid JSON: ${e.message}`);
+  }
+  if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+    die(`${rel} at base ${baseSha.slice(0, 9)} is not a JSON object — refusing to skip rule 7.`);
+  }
+  return parsed;
+}
+
+// Compare real paths so invoking through a symlinked/junctioned checkout does
+// not skip the CLI and exit 0 silently.
+const isMain = (() => {
+  try {
+    return !!process.argv[1] && realpathSync(fileURLToPath(import.meta.url)) === realpathSync(process.argv[1]);
+  } catch {
+    return false;
+  }
+})();
 if (isMain) {
   const baseSha = resolveBase();
   const termsEn = readJson(join(dir, "terms.en.json"));
@@ -99,12 +154,7 @@ if (isMain) {
     const glossary = readJson(join(dir, file));
     problems.push(...validateLocale(glossary, { termsEn, preserveVerbatim, siteDirs, fileLocale: loc }));
     if (baseSha) {
-      let base = null;
-      try {
-        base = JSON.parse(git(["show", `${baseSha}:translation/glossary/${file}`]));
-      } catch {
-        base = null; // new in this change
-      }
+      const base = readBaseGlossary(baseSha, file);
       problems.push(...checkVersionBump(base, glossary));
     }
     const n = Object.keys(glossary.terms ?? {}).length;
