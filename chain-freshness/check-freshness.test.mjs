@@ -55,6 +55,22 @@ test("on an upgrade's own page, a sentence needs no name", () => {
   assert.equal(pageUpgradeOf("site/Zcash_Tech/Blossom.md", ACTIVE), null);
 });
 
+test("the upgrade must be named in the sentence or the one before it", () => {
+  // Named in the sentence just before: still a finding.
+  assert.deepEqual(
+    tiers("Use Zebra 8.0.0-rc.0 to follow the NU8 Testnet. Mainnet activation is expected shortly after."),
+    ["NU8:stale"],
+  );
+  // Named several sentences back, on one long line: about something else.
+  assert.deepEqual(
+    tiers(
+      "Step one: a bonsai lock (NU8, transparent ZEC). A note says Ironwood alone is not enough. " +
+        "Step two: planned encryption. Step three: a new shielded pool, Tachyon, not yet activated.",
+    ),
+    [],
+  );
+});
+
 test("the upgrade must be the subject of the phrase", () => {
   // ZSAs are what is not live here; NU7 is named after the phrase.
   assert.deepEqual(tiers("- **Status:** not live on mainnet and not part of Network Upgrade 7 (NU7)."), []);
