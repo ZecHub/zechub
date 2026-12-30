@@ -1,64 +1,64 @@
-# Zero to Zero Knowledge: Hash ƒe dɔwɔna
+# Zero to Zero Knowledge: Hash Ƒe Dɔwɔna
 
-**Ŋutinya ƒoƒo:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
+**Series:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Ŋutinya ƒoƒo sia ɖe nɔnɔme sue siwo wɔa dɔ le ɣaɣla-hehenɔnɔ ƒe mɔzɔzɔwo te ŋu. Ɖoɖo 1 nye hash ƒe dɔwɔna, kɔklɔe aɖe le nyatakakawo ƒe ŋutinyawo me, si gaɖoɖowo ƒe ɖoɖonu (blockchain) zãna be woatsɔ gaɖoɖowo ade ɖe wo nɔewo ŋu, awɔ adzɔgbeɖeɖe ɖe nyatakakawo ŋu eye woakpɔ taƒowo. Ŋutinya siwo kplɔe ɖo le ŋutinya ƒoƒo sia me zãa nɔnɔme siwo míeɖe eme le afisia.
+Series sia ɖe ɣaɣla-nɔnɔ ƒe ɖoɖoawo ƒe gɔmedzedze dzi. Ɖoɖo 1 nye hash ƒe dɔwɔna, cryptography ƒe dɔwɔnu vevi si blockchain wɔna za tsɔa gaɖoɖowo ƒuƒoƒewo ƒo ɖe ɖoɖo me, ɖea adzɔgbeɖeɖe na nyawo eye wòtsɔa kpewo do. Nyatakakawo siwo le series sia me va yi la wɔa dɔ le nɔnɔme siwo wogblɔ le afisia la dzi.
 
 ## Nu si hash ƒe dɔwɔna wɔna
 
-Hash ƒe dɔwɔna xɔa nu si woɖo ɖe eme si ƒe didime bubu o, eye wòtsɔa nu si ƒe didime ɖoɖo ma ko le eme.
+Hash ƒe dɔwɔna xɔa nu si me kpɔkpɔ bɔbɔe o, eye wòtsɔa eƒe ɖoɖo si me kpɔkpɔ ɖo la na.
 
-| Nyateƒe | Gɔmeɖeɖe |
+| Nyagbe | Gɔmeɖeɖe |
 |---|---|
-| Nyagblɔɖi | Nu si woɖo ɖe eme be woaɖo hash |
-| Hash ƒe dɔwɔna | Mɔ si zãa nu si woɖo ɖe eme |
-| Hash ƒe asixɔxɔ (digest) | Nu si ƒe didime ɖoɖo ma ko le eme |
+| Nyagbe | Nu si wole hash wɔm na |
+| Hash ƒe dɔwɔna | Ɗoɖo si wɔa dɔ le nu si wòxɔ la dzi |
+| Hash ƒe nɔnɔme (digest) | Ɖoɖo si me kpɔkpɔ ɖo |
 
-Trɔ nu si woɖo ɖe eme la ƒe nukunu ɖeka ko, eye nu si le eme la atrɔ bliboa. Àte ŋu akpɔ esia le [hash dɔwɔnu si le internet dzi](https://cryptii.com/pipes/hash-function): Ŋlɔ nu biabia aɖe ɖe eme, eye tsɔ dɔwɔna vovovowo ƒe nu siwo wɔna la sɔ ɖe ɖevi.
+Trɔ akpa ɖeka ko le nu si wòxɔ la me, eye ɖoɖo la trɔ bliboa. Àte ŋu aɖo go esia kple [hash dɔwɔnu si le internet dzi](https://cryptii.com/pipes/hash-function): ŋlɔ nyagbe aɖe ɖe eme eye lé ɖoɖo siwo wòwɔ kple algorithms vovovowo ƒe ɖoɖowo ɖe ɖe.
 
-## Nɔnɔme siwo le hash ƒe dɔwɔna nyatakaka ŋutinunya me
+## Cryptographic hash ƒe dɔwɔna ƒe nɔnɔme
 
 | Nɔnɔme | Gɔmeɖeɖe |
 |---|---|
-| Dɔwɔna kple ɖoɖo ɖeka | Nu siwo woɖo ɖe eme ɖeka la ɖea nu siwo wɔna ɖeka pɛ le ɣe sia ɣi |
-| Ŋgɔgbe-nu si woɖo ɖe eme (mɔ ɖeka) ƒe ŋuʋuʋu | Ne wòkpɔ hash ƒe asixɔxɔ la, menyo be nàte ŋu akpɔ nu si woɖo ɖe eme si wɔe o |
-| Ŋgɔgbe-nu si woɖo ɖe eme eve ƒe ŋuʋuʋu | Ne wòkpɔ nu si woɖo ɖe eme ɖeka la, menyo be nàte ŋu akpɔ nu si woɖo ɖe eme bubu si kple eya hash ɖeka o |
-| Ɖeɖefia ƒe ŋuʋuʋu | Menyo be nàte ŋu akpɔ nu siwo woɖo ɖe eme eve siwo vovo, eye woƒe hash ɖeka o |
+| Ɖoɖoɖoɖo | Nu si wòxɔ la nyo ko la, ɖoɖo la nye ɖeka |
+| Pre-image resistant (one-way) | Ne wòkpɔ hash ƒe nɔnɔme la, menyo be nàdi nu si wɔe la o |
+| Second pre-image resistant | Ne wòkpɔ nu ɖeka la, menyo be nàdi nu bubu si kple eƒe hash sɔ la o |
+| Collision resistant | Menyo be nàdi nu eve siwo gbɔna vovo, gake woƒe hash sɔ la o |
 
-Woɖoa hash ƒe dɔwɔna siwo le nyateƒe me ɖe nɔnɔme siawo ŋu. Ne dɔwɔna aɖe bu nɔnɔme siawo dometɔ ɖeka le dɔwɔwɔ me la, mele be woazãe na dedienɔnɔ o.
+Wotsɔ nɔnɔme siawo léa hash ƒe dɔwɔna nyateƒeawo ɖe asi. Ne dɔwɔna la bu nɔnɔme ɖeka le eƒe dɔwɔwɔ me la, ele be womaŋlɔe na dedie o.
 
-## Hash ƒe dɔwɔna siwo le dɔwɔwɔ me
+## Hash ƒe dɔwɔna siwo wosaa zã
 
-| Dɔwɔna | Ŋuti nyawo |
+| Dɔwɔna | Nyatakaka |
 |---|---|
-| SHA-256 (SHA-2 ƒomevi) | Bitcoin zãe; wozãa e le afi geɖe |
-| SHA-3 (Keccak) | NIST ƒe se yeyetɔ, woɖɔe le mɔ bubu si me wòvɔ̃ tso SHA-2 ŋu |
-| BLAKE2b | Ɖiɖi, eye dedie. Zcash zãe, le kpɔɖeŋu me le [ZIP 32](https://zips.z.cash/zip-0032) taƒoŋkɔwo ƒe ŋuɖoɖo kple [ZIP 244](https://zips.z.cash/zip-0244) gaɖoɖowo ƒe ŋkɔ siwo ɖea wo yome. Kpɔ [blake2.net](https://www.blake2.net) |
-| MD5 | **Wògbegblẽ.** Ɖeɖefia siwo ate ŋu awɔ le mɔ xɔasi me li, eya ta mele be woazãe na dedienɔnɔ o. Wòli ɖe ko be woazãe na checksum bɔbɔe si menye dedienɔnɔ o |
+| SHA-256 (SHA-2 family) | Bitcoin zãa; wowɔ dɔ le eŋu le teƒe geɖewo |
+| SHA-3 (Keccak) | NIST ƒe se yeye si wodo ɖe dɔ me, si wòwɔ vovo tso SHA-2 ŋu |
+| BLAKE2b | Ɖoɖo bɔbɔe eye dedie. Zcash zãa, abe [ZIP 32](https://zips.z.cash/zip-0032) kpe ƒe wɔwɔ kple [ZIP 244](https://zips.z.cash/zip-0244) gaɖoɖowo ƒe dzesiwo ene. Kpɔ [blake2.net](https://www.blake2.net) |
+| MD5 | **Wòbu.** Collision siwo nàte ŋu awɔ le nuwuwu me li, eyata ele be maŋazãe na dedie o. Wòganye checksum bɔbɔe si me dedienɔnɔ menɔ o la ko |
 
-## Afisiwo hash ƒe dɔwɔna zãna
+## Teƒe siwo hash ƒe dɔwɔna zãna
 
-### Nu siwo me ŋuʋuʋu wɔwɔ
+### Ɖoɖo nyateƒe me kpɔkpɔ
 
-Checksum na wò ate ŋu aɖo kpe edzi be woɖe faɛl aɖe me o alo wogblẽe o. Ne èɖea gakotoku ƒe software la ɖe ɖeɖe me la, ne ètsɔa hash si wogblɔ la sɔ kple faɛl si nèle si ƒe hash la, èkpɔa ɖeɖefia be woƒe hash ɖeka loo alo o.
+Checksum na wòate ŋu akpɔe be woɖe file la asi le eŋu alo wògbã o. Ne èɖe wallet software ɖa la, ne èlé hash si wogblɔ la kple hash si le wò file la me ɖe ɖe la, èkpɔa be wo sɔ alo womɛ sɔ o.
 
 ### Merkle ƒuƒowo
 
-Merkle (hash) ƒuƒoƒe ɖea data gaɖoɖowo ƒe hash ɖe aƒoƒo ɖe sia ɖe ŋu, eye wòɖea viwo ƒe hash ɖe mɔ sia mɔ ŋu. Eƒe ta nye adzɔgbeɖeɖe kpuie na data bliboa: woate ŋu aɖe fia be aƒoƒo ɖeka nye etɔe kple hash ƒe mɔ kpuie. Merkle ƒuƒowo na habɔbɔviwo le kɔkɔnu dzi ate ŋu akpɔ ɖe edzi be data siwo woxɔna la meʋã o.
+Merkle (hash) ƒuƒo la dzraa ɖoɖo ƒuƒo ƒe akpa ɖe ɖe ƒe hash ɖe ƒuƒo ƒe ƒe, eye dzraa ŋgɔgbe ɖe ɖe ƒe hash ɖe eƒe viwo ƒe ƒe. Agbagba la nye adzɔgbeɖeɖe kpui na nu blibo la: wòate ŋu aɖe ɖase le akpa ɖe ɖe la ƒe ƒuƒo me kple hash ƒe mɔ kpui. Merkle ƒuƒowo na dzɔlawo le mɔ dzi ate ŋu akpɔe be nyatakaka siwo woxɔ la trɔ o.
 
-### Zcash didienu ƒe adzɔgbeɖeɖe ƒuƒoƒe
+### Zcash didienu adzɔgbeɖeɖe ƒuƒo
 
-Ɖoƒe siwo le ɣaɣla la dea woƒe didienuwo ƒe adzɔgbeɖeɖewo ɖe Merkle ƒuƒoƒe me. Ame si le nu ŋu la ɖea fia, kple zero-knowledge ɖaseɖigbalɛ, be eƒe didienu nye aƒoƒo aɖe le ƒuƒoƒea me, gake meɖea fia o be eya kae. Woda ƒuƒoƒea tso hash siwo woɖɔ be woadze ŋu le ɖaseɖigbalɛwo me: Pedersen hash le Sapling me eye Sinsemilla le Orchard me. Ɖeɖeɣaɣla la tso adzɔgbeɖeɖewo kple ɖaseɖigbalɛ la me; ƒuƒoƒe lae ɖo ɖaseɖigbalɛa ƒe kpɔkpɔ ƒe anyigba.
+Ɖoɖo ɣaɣla siwo le gaƒuƒoƒowo me la ɖoa woƒe didienu adzɔgbeɖeɖewo ɖe Merkle ƒuƒo me. Nu si ƒoa ga la ɖea ɖase, kple zero-knowledge ɖaseɖigbalɛ, be eƒe didienu nye ƒuƒo la ƒe akpa ɖeka, gake wòfia akpa si wònye la me o. Wotu ƒuƒo la tso hash siwo wɔe be woate ŋu akpɔe bɔbɔe le ɖaseɖigbalɛwo me: Pedersen hashes le Sapling me kple Sinsemilla le Orchard me. Ɖoɖo ɣaɣla tso adzɔgbeɖeɖewo kple ɖaseɖigbalɛ la me; ƒuƒo lae nye nu si wotsɔa léa ɖaseɖigbalɛ la ɖe eme.
 
-### Gaɖoɖowo ƒuƒoƒe ƒe hash
+### Gaɖoɖowo ƒe hashwo
 
-Le Bitcoin ƒe ɖoɖonuwo me la, gaɖoɖowo ƒuƒe sia ƒe taŋlɔɖi me hash si nye gaɖoɖo si do ŋgɔ la, Merkle gaɖoɖowo ƒuƒoƒe ƒe gaɖoɖowo ƒe ta, ɣeyiɣi ƒe ŋɔŋlɔɖi, dɔmeɖoɖo ƒe taŋɔŋlɔɖi kple nonce le. Wotsɔ double SHA-256 ɖea taŋlɔɖia hash. Ne woatrɔ gaɖoɖo si do ŋgɔ aɖeke la, hash siwo le eŋgɔ la katã atrɔ, esiae wɔna be ɖoɖonua mele be woatrɔ o le dɔwɔwɔ me.
+Bitcoin ƒe ɖoɖonuwo me la, gaɖoɖo ƒe header ɖe ɖe me la, hash si tso gaɖoɖo si do ŋgɔ, Merkle gaɖoɖowo ƒe gaɖoɖowo ƒuƒo la ƒe agbagba, ɣeyiɣi ƒe dzesi, be ɖoɖo wɔwɔ ƒe nɔnɔme kple nonce li. Wotsɔ double SHA-256 wɔa hash na header la. Ne wòtrɔ gaɖoɖo si do ŋgɔ aɖe la, hash siwo katã le eƒe megbe la katã trɔa, si wòna ɖoɖonu la ɖe asi be wòatrɔ o le dɔwɔwɔ me.
 
 ### Dɔwɔwɔ ƒe ɖaseɖigbalɛ: Equihash
 
-Zcash nukuku zãa Equihash, dɔwɔwɔ ƒe ɖaseɖigbalɛ si yi xɔxɔ ŋu eye wòwɔ ɖe birthday ƒe biabia si wodo ɖe eme la dzi. Kpɔ [Equihash: Dɔwɔwɔ ƒe ɖaseɖigbalɛ si tsi tre ɖe Birthday ƒe Biabia si Wodo ɖe Eme Ŋu](https://eprint.iacr.org/2015/946).
+Zcash ƒe nukuku zãa Equihash, dɔwɔwɔ-ƒe-ɖaseɖigbalɛ algorithm si me dziƒoɖoɖo zãna, si wotu ɖe generalized birthday problem dzi. Kpɔ [Equihash](/zcash-tech/equihash) be nàse nu si puzzle la wɔna kple ale si Zcash zãa la gɔme. Kpɔ [Equihash: Dɔwɔwɔ-ƒe-ɖaseɖigbalɛ si wotsɔ generalized birthday problem wɔ](https://eprint.iacr.org/2015/946).
 
-## Nu bubu si wòate ŋu axlẽ
+## Nuxlɔ̃ame bubuwo
 
 - [Hash ƒe dɔwɔna (Wikipedia)](https://en.wikipedia.org/wiki/Hash_function)
-- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): Ŋutinya ƒoƒo bliboa
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): series blibo la
