@@ -4,7 +4,7 @@
 
 # Guía del usuario de Ledger ZEC blindado [Shielded]
 
-> Conserva, recibe y envía ZEC privados [private] (blindados [shielded]) con tu Ledger hardware wallet en Ledger Wallet Desktop.
+> Conserva, recibe y envía ZEC privado (blindado) con tu billetera de hardware Ledger en Ledger Wallet Desktop.
 
 ## Resumen [TL;DR]
 
@@ -17,7 +17,7 @@
 
 ## Explicación fundamental [Core Explanation]
 
-Zcash tiene dos tipos de saldo. El saldo transparente [transparent] ZEC (direcciones t1) funciona como Bitcoin: los montos y las direcciones son públicos. El saldo blindado [shielded] ZEC se encuentra en un pool blindado, donde el remitente, el destinatario y el monto están cifrados on-chain.
+Zcash tiene dos tipos de saldo. El saldo ZEC transparente (direcciones t1) funciona como Bitcoin: los importes y las direcciones son públicos. El saldo ZEC blindado se encuentra en un pool blindado, donde el remitente, el destinatario y el importe están cifrados on-chain.
 
 Ledger mantiene tus claves de gasto [spending keys] en el dispositivo de hardware. Para mostrar un saldo privado [private balance], Ledger Wallet Desktop necesita una Full Viewing Key unificada (UFVK). El dispositivo la exporta una vez y la aplicación de escritorio la utiliza para escanear la blockchain en busca de tus notas blindadas [shielded notes]. Una clave de visualización [viewing key] puede ver tu historial blindado, pero no puede gastar, así que trátala como información privada.
 
@@ -49,7 +49,7 @@ El 23 de septiembre de 2026, Ledger añadió ZEC blindado nativo a Ledger Wallet
 - Con la aplicación Zcash abierta en tu Ledger, Ledger Wallet encuentra tu cuenta. Márcala en **Selecciona las cuentas que quieres añadir** y haz clic en **Confirmar**.
 - La página de la cuenta muestra **Saldo disponible**, **Saldo transparente** y **Saldo privado**, además de un botón **Activar blindado**.
 
-![Zcash account in Ledger Wallet Desktop showing the desktop-only notice, transparent and private balances, and the Enable shielded button](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-01-account-desktop-only.png)
+![Cuenta de Zcash en Ledger Wallet Desktop mostrando el aviso de solo escritorio, los saldos transparente y privado, y el botón Enable shielded](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-01-account-desktop-only.png)
 
 **3. Activa el saldo privado**
 - Haz clic en **Activar blindado**. La ventana **Activar saldo privado de Zcash** tiene cuatro pasos: Fecha de inicio, UFVK, Dispositivo y Confirmación.
@@ -58,16 +58,16 @@ El 23 de septiembre de 2026, Ledger añadió ZEC blindado nativo a Ledger Wallet
 - Cuando veas **UFVK importado correctamente**, haz clic en **Iniciar sincronización**. Cuando termine la sincronización, el botón cambia a **Actualizar saldo** con una hora de «Última sincronización».
 - La clave de visualización [viewing key] permanece en tu computadora. Puede encontrar tus fondos blindados, pero no puede gastarlos.
 
-![Enable Zcash private balance window showing UFVK successfully imported and the Start sync button](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-02-ufvk-imported.png)
+![Ventana Enable Zcash private balance mostrando la UFVK importada correctamente y el botón Start sync](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-02-ufvk-imported.png)
 
 **4. Recibe ZEC y verifica ambas direcciones [addresses] en tu Ledger**
 - Haz clic en **Recibir** y elige tu cuenta Zcash. Ledger Wallet muestra una **Dirección para Zcash 1** (transparente, comienza con t1) y una **Dirección privada para Zcash 1** (comienza con u1). Las direcciones anteriores siguen siendo válidas.
 - Tu Ledger muestra «Verificar direcciones de Zcash», la **Dirección privada** en dos páginas y luego la **Dirección pública**. Compara cada carácter con la pantalla antes de compartir cualquiera de las direcciones y, a continuación, confirma en el dispositivo.
 - Prefiere la dirección privada; usa la transparente solo cuando el remitente no admita otra alternativa.
 
-![Ledger Wallet Receive window showing the transparent address and the private address for Zcash 1](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-03-receive-addresses.png)
+![Ventana de recepción de Ledger Wallet mostrando la dirección transparente y la dirección privada de Zcash 1](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-03-receive-addresses.png)
 
-![Ledger device screens: Verify Zcash addresses, Private address in two pages, then Public Address](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-04-device-verify-addresses.png)
+![Pantallas del dispositivo Ledger: Verify Zcash addresses, dirección privada en dos páginas y luego Public Address](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-04-device-verify-addresses.png)
 
 **5. Mueve ZEC transparente a tu saldo privado**
 - Haz clic en **Enviar**. En **Transferencia propia**, elige **Enviar al saldo privado**.
@@ -76,20 +76,20 @@ El 23 de septiembre de 2026, Ledger añadió ZEC blindado nativo a Ledger Wallet
 - Ledger Wallet muestra **Transacción enviada**. En los detalles de la transacción, el tipo indica **Privada (Ironwood)**.
 - Ledger Wallet señala que una transferencia propia vincula tus fondos blindados con tu dirección pública. Recibir directamente en tu dirección privada evita esa vinculación.
 
-![Send ZEC window in Ledger Wallet with the Self transfer option Send to private balance](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-05-send-to-private-balance.png)
+![Ventana Send ZEC en Ledger Wallet con la opción Self transfer: Send to private balance](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-05-send-to-private-balance.png)
 
-![Ledger device review screens for moving ZEC from the transparent balance to the private address, ending with Sign transaction and Transaction signed](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-06-device-review-shielding.png)
+![Pantallas de revisión del dispositivo Ledger para mover ZEC del saldo transparente a la dirección privada, terminando con Sign transaction y Transaction signed](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-06-device-review-shielding.png)
 
 - Después de que se confirme la transacción, el saldo transparente disminuye y el saldo privado aumenta. Los nuevos fondos blindados aparecen como «en maduración» hasta que tengan suficientes confirmaciones para gastarse.
 
-![Zcash account after shielding: transparent balance reduced, private balance increased and shown as maturing](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-07-balances-after-shielding.png)
+![Cuenta de Zcash tras blindar: saldo transparente reducido, saldo privado aumentado y mostrado como en maduración](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-07-balances-after-shielding.png)
 
 **6. Envía ZEC desde tu saldo privado**
 - Una vez que el saldo privado pueda gastarse, haz clic en **Enviar** y configura **Transferir desde** como **Saldo privado**.
 - Pega la dirección del destinatario e introduce la cantidad. Puedes añadir un **Memo (opcional)** cifrado [encrypted] de hasta 512 bytes, que solo el destinatario puede leer.
 - Revisa el destinatario, la cantidad y la tarifa en tu Ledger y, a continuación, pulsa ambos botones en **Firmar transacción**.
 
-![Sent transaction from the private balance in Ledger Wallet transaction details](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-08-private-send.png)
+![Transacción enviada desde el saldo privado en los detalles de transacción de Ledger Wallet](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-08-private-send.png)
 
 ## Información útil
 
