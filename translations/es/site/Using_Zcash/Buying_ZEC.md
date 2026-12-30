@@ -18,12 +18,12 @@
 
 <div className="hidden md:block">
 
-| Way | What it is | Where to look |
+| Vía | Qué es | Dónde mirar |
 | --- | --- | --- |
-| Custodial exchange | You make an account, buy ZEC and withdraw it. The exchange holds your coins until you do | 0 |
-| Non-custodial swap | You swap another coin for ZEC without making an account, and the ZEC goes to your own wallet | 1 |
-| Centralized swap service | A service that converts one coin to another for a fee | 2 |
-| Mining | Earn ZEC by running mining hardware. This is usually out of reach for most people | 3 |
+| Exchange custodial | Creas una cuenta, compras ZEC y lo retiras. El exchange guarda tus monedas hasta que lo haces | 0 |
+| Swap no custodial | Cambias otra moneda por ZEC sin crear una cuenta, y el ZEC va a tu propia billetera | 1 |
+| Servicio de swap centralizado | Un servicio que convierte una moneda en otra a cambio de una comisión | 2 |
+| Minería | Gana ZEC ejecutando hardware de minería. Suele estar fuera del alcance de la mayoría | 3 |
 
 </div>
 
@@ -31,9 +31,9 @@
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Custodial exchange**
+**Exchange custodial**
 
-You make an account, buy ZEC and withdraw it. The exchange holds your coins until you do.
+Creas una cuenta, compras ZEC y lo retiras. El exchange guarda tus monedas hasta que lo haces.
 
 4
 
@@ -41,9 +41,9 @@ You make an account, buy ZEC and withdraw it. The exchange holds your coins unti
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Non-custodial swap**
+**Swap no custodial**
 
-You swap another coin for ZEC without making an account, and the ZEC goes to your own wallet.
+Cambias otra moneda por ZEC sin crear una cuenta, y el ZEC va a tu propia billetera.
 
 5
 
@@ -51,9 +51,9 @@ You swap another coin for ZEC without making an account, and the ZEC goes to you
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Centralized swap service**
+**Servicio de swap centralizado**
 
-A service that converts one coin to another for a fee.
+Un servicio que convierte una moneda en otra a cambio de una comisión.
 
 6
 
@@ -61,9 +61,9 @@ A service that converts one coin to another for a fee.
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Mining**
+**Minería**
 
-Earn ZEC by running mining hardware. This is usually out of reach for most people.
+Gana ZEC ejecutando hardware de minería. Suele estar fuera del alcance de la mayoría.
 
 7
 
