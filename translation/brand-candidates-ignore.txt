@@ -429,3 +429,7 @@ Zcash payments
 # (Venezuela), the location of a ZEC-accepting merchant on Top_10_Places.
 # City name, not a product. Left unprotected by decision on 2026-12-20.
 Antonio
+
+# A reference to a numbered part of a law ("Article 79"), not a name:
+# translations should use their own language's word for it.
+Article
