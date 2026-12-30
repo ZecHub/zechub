@@ -24,7 +24,7 @@ Anyone with a leaf hash can verify the full path from leaf to root to on-chain a
 - Conformance kit with 29 API checks and 14 protocol checks
 - FROST 2-of-3 threshold signing design for multi-party anchor broadcasting
 - ZIP draft PR #1243 under review
-- 4 mainnet anchors with 14 leaves as of March 2026
+- 4 mainnet anchors with 14 leaves as of March 2026 (see the live API below for current counts)
 
 ## Architecture
 
@@ -44,5 +44,5 @@ Each operator runs their own ZAP1 instance with their own keys, Merkle tree, and
 - Memo decoder: [crates.io/crates/zcash-memo-decode](https://crates.io/crates/zcash-memo-decode)
 - Protocol spec: [ONCHAIN_PROTOCOL.md](https://github.com/Frontier-Compute/zap1/blob/main/ONCHAIN_PROTOCOL.md)
 - ZIP draft: [PR #1243](https://github.com/zcash/zips/pull/1243)
-- Live API: [pay.frontiercompute.io/protocol/info](https://pay.frontiercompute.io/protocol/info)
+- Live API: [api.frontiercompute.cash/protocol/info](https://api.frontiercompute.cash/protocol/info) ([stats](https://api.frontiercompute.cash/stats), [anchor status](https://api.frontiercompute.cash/anchor/status))
 - Operator guide: [OPERATOR_GUIDE.md](https://github.com/Frontier-Compute/zap1/blob/main/OPERATOR_GUIDE.md)
