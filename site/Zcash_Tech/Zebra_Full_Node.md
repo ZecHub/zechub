@@ -74,6 +74,15 @@ target/release/zebrad start
 
 Installation guide: [zebra.zfnd.org/user/install.html](https://zebra.zfnd.org/user/install.html)
 
+### Upgrading for NU8 (Zebra 8)
+
+NU8 activated on Mainnet at block 3,685,000 on 17 December 2026. Only [Zebra 8.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0) and later follow the chain past that height; 7.x releases and the 8.0.0 release candidates can't. The current release is [Zebra 8.0.1](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1). Building it needs Rust 1.91 or newer (`rustup update`).
+
+- **From 7.x:** stop `zebrad` and anything that reads its state directly (such as Zaino or Zallet), and back up `state/v29` outside the cache directory. Zebra 8 moves the state to the v30 format on first start without a resync, and the move is one-way: 7.x can't read it afterwards.
+- **From 6.x:** a full resync.
+- **Miners:** a Sapling-only `mining.miner_address` stops Zebra 8 from starting. Use a transparent address or a Unified Address with an Orchard receiver.
+- **Next deadline:** Zebra 8.0.x warns from block 3,752,931 (around 5 January 2027) and stops at block 3,777,123 (around 12 January 2027). Install the next release before then.
+
 ## Optional Configurations & Features
 
 ### Initializing Configuration File
@@ -147,6 +156,7 @@ Zebra's test suite may take over an hour to complete depending on your machine s
 - Expecting wallet RPCs from `zebrad`. Keys and balances live in [Zallet](https://github.com/zcash/zallet), a separate program.
 - Running `zebrad` alone and expecting light wallets to connect. That path needs an indexer, either lightwalletd or [Zaino](/zcash-tech/zaino).
 - Treating an unexpected resync as a fault. A database version change triggers one by design.
+- Ignoring the end-of-support warning. Each Zebra release stops at a fixed block height (8.0.x at block 3,777,123), so a node left unattended stops following the chain.
 
 ## Related Pages
 
