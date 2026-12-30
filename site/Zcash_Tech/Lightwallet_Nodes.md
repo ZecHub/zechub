@@ -96,9 +96,9 @@ All of these implement (or aim to implement) the same gRPC service defined in th
 | Server | Status (Dec 2026) | Backend | Notes |
 |:--|:--|:--|:--|
 | **lightwalletd** | Production | JSON-RPC → Zebra / Zakura | Original Go implementation. v0.7.0 (December 2026) adds NU8 support (PQ transparent addresses, ZIP 248 v7 parsing). Default port `:9067`. |
-| **Zaino** (`zainod`) | Production-capable | JSON-RPC or same-host Zebra state | Rust indexer from the Zingo team. Recent releases around 0.11.0. NU7 support available on the `feat/nu7` branch. TLS enforced by default. Drop-in lightwalletd replacement. |
+| **Zaino** (`zainod`) | Production-capable | JSON-RPC or same-host Zebra state | Rust indexer started by the Zingo team, maintained by Umbriel Systems since November 2026. 0.12.0 (December 2026) adds NU8. TLS enforced by default. Drop-in lightwalletd replacement. |
 | **ztreamer** | Production (fastz.cash) | Embedded or remote Zakura | High-performance Rust indexer from Zcash Labs. v0.2+ adds remote mode (sync from snapshot, peer, or remote Zakura) and P2P CompactTxStreamer. Powers the regional [fastz.cash](https://fastz.cash) network. |
-| **zingod** | Production | Validators + local indexes | Zingo Labs indexer. High throughput, NU7-ready. Public endpoint `zec.global`. Same protocol as lightwalletd. |
+| **zingod** | Production | Validators + local indexes | Zingo Labs indexer. High throughput, NU8 since 1.3.0. Public endpoint `zec.global`. Same protocol as lightwalletd. |
 | **Zinder** | Early / alpha | Own index + adapter | Zcash Foundation self-hosted indexer. Speaks CompactTxStreamer via a compatibility adapter (and has its own richer WalletQuery API). Reads from Zebra or Zakura. Public TLS endpoints available. |
 | **zero-indexer** | Specialized production | Shim in front of an existing light-wallet server | Shielded Labs attested front-end. Batches and shuffles pool-boundary (turnstile) transactions (Orchard and Sapling migrations) so the operator cannot easily link an IP to a revealed amount. Drop-in server address for wallets that support it. |
 | **zebrad native** | Experimental | In-process | CompactTxStreamer inside Zebra itself (merged mid-2026). Plaintext only, no TLS. Suitable for loopback / development; not for public exposure. |
@@ -108,11 +108,13 @@ All of these implement (or aim to implement) the same gRPC service defined in th
 
 ### Zaino, the Rust indexer
 
-[Zaino](/zcash-tech/zaino) is an indexer written in Rust by the Zingo team, built to replace lightwalletd as part of the zcashd deprecation work. It serves light clients, full clients, and block explorers, reading chain data held by a Zebra or Zakura full validator.
+[Zaino](/zcash-tech/zaino) is an indexer written in Rust, started by the Zingo team and maintained by Umbriel Systems since November 2026, built to replace lightwalletd as part of the zcashd deprecation work. It serves light clients, full clients, and block explorers, reading chain data held by a Zebra or Zakura full validator.
 
-It is under active development. Recent releases (around 0.11.0) improve concurrency and add features such as `GetStandardFee`. NU7 support is available on the `feat/nu7` branch. It aims to stay backward compatible with lightwalletd where possible, so wallets can point at it without being rewritten. TLS is enforced by default unless explicitly disabled.
+It is under active development: the latest release is 0.12.0 (16 December 2026), which adds NU8 and lightwallet-protocol v0.7.0; 0.11 stops at the block before NU8. It aims to stay backward compatible with lightwalletd where possible, so wallets can point at it without being rewritten. TLS is enforced by default unless explicitly disabled.
 
 Zaino has its own page with architecture diagrams, so this page only covers its role as a light wallet server.
+
+In November 2026 Zaino's development split. Its lead developer now maintains Zaino at [Umbriel Systems](https://github.com/umbriel-sys/zaino), and Zingo Labs released [Zingod](/zcash-tech/zingod) as its own replacement for Zaino 0.10. Zingod serves the same lightwalletd-compatible gRPC service and can fail over between several Zebra or Zakura validators.
 
 ### ztreamer and fastz.cash
 
@@ -128,7 +130,7 @@ ztreamer is open source and can be run independently (embedded Zakura node or re
 
 ### zingod
 
-[zingod](https://zingolabs.org/zingod/) is a production indexer from Zingo Labs. It follows one or more trusted validators (Zebra or Zakura), builds its own indexes, and serves the standard CompactTxStreamer gRPC service. It is high-throughput and NU7-ready. The public endpoint is `zec.global` (status at [status.zec.global](https://status.zec.global)).
+[Zingod](/zcash-tech/zingod) is a production indexer from Zingo Labs. It follows one or more trusted validators (Zebra or Zakura), builds its own indexes, and serves the standard CompactTxStreamer gRPC service. It is high-throughput and supports NU8 since 1.3.0 (16 December 2026). The public endpoint is `zec.global` (status at [status.zec.global](https://status.zec.global)).
 
 ### Zinder
 
@@ -163,9 +165,9 @@ It is most relevant if you are migrating funds across pools and want extra prote
 The strongest option is to be your own operator, which removes the trust question entirely. The main open-source servers are:
 
 - [lightwalletd](https://github.com/zcash/lightwalletd) (Go)
-- [Zaino](https://github.com/zingolabs/zaino) (Rust)
+- [Zaino](https://github.com/umbriel-sys/zaino) (Rust, Umbriel Systems)
 - [ztreamer](https://github.com/zcashlabs/ztreamer) (Rust)
-- [zingod](https://zingolabs.org/zingod/) (Zingo Labs)
+- [Zingod](/zcash-tech/zingod) (Rust, Zingo Labs)
 - [Zinder](/zcash-tech/zinder) (Zcash Foundation, alpha)
 - [zero-indexer](https://github.com/ShieldedLabs/zero-indexer) (Shielded Labs, specialized front-end)
 
@@ -252,6 +254,7 @@ Light wallets give you the shielded pool without the disk space, which is a good
 - [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http) — how ZODL's private connection hides your IP address from its servers, and how it compares with Tor.
 - [What a Block Explorer Can See](/zcash-tech/what-a-block-explorer-can-see) — what is visible on-chain, as opposed to at the server.
 - [Zaino](/zcash-tech/zaino) — architecture diagrams and the wider role of the Rust indexer.
+- [Zingod](/zcash-tech/zingod) — Zingo Labs' own indexer (its replacement for Zaino 0.10), with several-validator failover and index snapshots.
 - [Zinder](/zcash-tech/zinder) — the Zcash Foundation's alpha indexer, which serves light wallets through a lightwalletd-compatible adapter.
 - [Zebra Full Node](/zcash-tech/zebra-full-node) — the validator a light wallet server reads from.
 - [Zakura Node](/zcash-tech/zakura-node) — alternative full node (forked from Zebra, with pruning and snapshots).
