@@ -183,7 +183,7 @@ Reproducible images can be built with [StageX](https://codeberg.org/stagex/stage
 
 Keep `wallet.dat` for good, even after your balances look right.
 
-> **Sapling funds can be missing from your balance.** In v0.1.0-beta.5, funds on Sapling addresses made with `z_getnewaddress`, or imported with `z_importkey` or `z_importviewingkey`, show in no balance after the migration, and the migration doesn't report it ([zallet#838](https://github.com/zcash/zallet/issues/838)). The fix is on the main branch but, as of 26 December 2026, not in a release. Spending those funds from Zallet is not supported yet ([zallet#582](https://github.com/zcash/zallet/issues/582)).
+> **Sapling funds can be missing from your balance.** In v0.1.0-beta.5, funds on Sapling addresses made with `z_getnewaddress`, or imported with `z_importkey` or `z_importviewingkey`, show in no balance after the migration, and the migration doesn't report it ([zallet#838](https://github.com/zcash/zallet/issues/838)). Beta.5 can't spend those funds either. Both are fixed on the main branch but, as of 30 December 2026, not in a release. There, Zallet shows the balances, and `z_sendmany` can send the funds of addresses from `z_getnewaddress` and `z_importkey` ([zallet#1071](https://github.com/zcash/zallet/pull/1071)). Addresses from `z_importviewingkey` stay view-only.
 
 Let `zebrad` sync to the chain tip first and keep it running. While Zallet is in beta, both migration commands refuse to run without the long flag.
 
