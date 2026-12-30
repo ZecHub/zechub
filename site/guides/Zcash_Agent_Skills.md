@@ -55,7 +55,7 @@ cp -r skills/* /path/to/your-project/.agents/skills/
 
 For an agent that reads a URL instead, point it at [`https://zcashlabs.github.io/zcash-skills/SKILL.md`](https://zcashlabs.github.io/zcash-skills/SKILL.md). That root file routes to the individual skills; it is an entry point, not a skill on its own. The same skill set is browsable at [zcashlabs.github.io/zcash-skills](https://zcashlabs.github.io/zcash-skills/).
 
-To try the skills against a real stack, run [Thus Spoke Zakura](https://github.com/zcashlabs/thus-spoke-zakura), the disposable Regtest environment (node, light wallet server, dashboard, faucet and development wallet) that several skills are written around. ZecHub's [Thus Spoke Zakura on Akash](/guides/thus-spoke-zakura-akash) guide shows one way to host it.
+To try the skills against a real stack, run [Thus Spoke Zakura](https://github.com/zcashlabs/thus-spoke-zakura), the disposable Regtest environment (node, light wallet server, dashboard, faucet and development wallet) that several skills are written around. ZecHub's [local guide](/guides/thus-spoke-zakura-local) installs it with one command, without Docker, and [Thus Spoke Zakura on Akash](/guides/thus-spoke-zakura-akash) shows one way to host it. Release 0.5.1 (15 December 2026) runs NU7 but not NU8, so you can't try what `zcash-nu8-bonsai` covers on it yet.
 
 ## How the facts are kept current
 
