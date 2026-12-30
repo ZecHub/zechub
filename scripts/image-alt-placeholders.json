@@ -6,7 +6,9 @@
     "alt text"
   ],
   "patterns": [
-    "^img\\s*\\d+$",
+    "^(?:img|image)(?:\\s*\\d+)?(?:\\.(?:png|jpe?g|webp|gif|svg))?$",
+    "^screenshot_\\d{4}-\\d{2}-\\d{2}_\\d{2}-\\d{2}-\\d{2}$",
+    "^\\d+$",
     "^https?://\\S+$"
   ]
 }

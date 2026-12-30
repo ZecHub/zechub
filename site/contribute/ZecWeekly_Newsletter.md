@@ -18,7 +18,7 @@ Before you start writing:
 - Wait to be assigned.
 - Newsletter editions sit in the XS band of the [bounty amounts policy](https://bounties.zechub.wiki/docs/bounty-amounts). The ZEC figure on the live bounty is the amount, not any older heading in the contributing guides.
 
-![ss](/content-images/149a802c-b64f-4969-ad89-e83ffecf568e-d5d8387145.webp)
+![Example Indonesian translation bounty for Zcash Shielded News Vol. 24 with a closed application form.](/content-images/149a802c-b64f-4969-ad89-e83ffecf568e-d5d8387145.webp)
 
 
 

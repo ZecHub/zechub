@@ -54,7 +54,7 @@ note2: We are choosing Zkool here, but ANY wallet that has export functionality 
 
 https://github.com/hhanh00/zkool2
 
-<img width="1496" height="646" alt="1" src="/content-images/125adfe8-6be3-4798-8ee8-b96bba9fb9ac-d7ff97c6f8.webp" />
+<img width="1496" height="646" alt="Account List shows two accounts at the same block height, each with its own balance." src="/content-images/125adfe8-6be3-4798-8ee8-b96bba9fb9ac-d7ff97c6f8.webp" />
 
 
 
@@ -63,7 +63,7 @@ https://github.com/hhanh00/zkool2
 
 Go to the top right menu and select "Export Transactions"
 
-<img width="1398" height="718" alt="2" src="/content-images/4287ceb6-669b-4ef0-ba24-3f7e2d9860b6-6fd3ed5a03.webp" />
+<img width="1398" height="718" alt="On the Transactions tab, the upper-right menu lists Export Transactions below Fetch Tx Prices." src="/content-images/4287ceb6-669b-4ef0-ba24-3f7e2d9860b6-6fd3ed5a03.webp" />
 
 
 #### Step 3
@@ -77,7 +77,7 @@ Some example prompts that can get you started:
 
 "How can I use "bash/rust/python/ ... etc." to transform CSV files"
 
-<img width="1098" height="480" alt="3" src="/content-images/6503f4be-6fbc-473f-919c-8914e09181bc-27520b5960.webp" />
+<img width="1098" height="480" alt="The chat prompt begins “How can I transform data using …”" src="/content-images/6503f4be-6fbc-473f-919c-8914e09181bc-27520b5960.webp" />
 
 note: You still need to understand the basics but running these workshops are how you understand the FLOW of the process.
 
@@ -97,7 +97,7 @@ Open in libreOffice or any CSV viewer for use!
 
 
 
-<img width="2132" height="942" alt="4" src="/content-images/1097030d-c0f4-44c4-b15c-f86706a77bdc-6c81ca3df0.webp" />
+<img width="2132" height="942" alt="The cleaned CSV has columns for transaction ID, block, time, fee, amount, price, category ID and category." src="/content-images/1097030d-c0f4-44c4-b15c-f86706a77bdc-6c81ca3df0.webp" />
 
 
 
