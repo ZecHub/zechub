@@ -158,7 +158,7 @@ Why doesn't Orchard need a trusted setup? Groth16, which Sapling uses, needs a s
 
 Is Orchard the same thing as Halo 2? No. Orchard is the shielded protocol: notes, keys, addresses and the rules for spending them. Halo 2 is the proving system Orchard uses to show that a transaction follows those rules.
 
-Did Orchard replace Sapling? Not completely. Sapling is a separate pool that still works and still accepts funds. ZIP 224 asked wallets to move their users' funds into Orchard; since NU6.3 that role belongs to Ironwood.
+Did Orchard replace Sapling? Not completely. Sapling is a separate pool whose funds can still be spent, but since [NU8](../zcash-tech/nu8) no new value can enter it either ([ZIP 219](https://zips.z.cash/zip-0219)). ZIP 224 asked wallets to move their users' funds into Orchard; since NU6.3 that role belongs to Ironwood.
 
 ## Test your understanding
 

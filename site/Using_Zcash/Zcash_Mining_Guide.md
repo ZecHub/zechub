@@ -251,7 +251,9 @@ A miner address is required ([Book: Miner address](https://zebra.zfnd.org/user/m
 miner_address = "YOUR_ADDRESS"
 ```
 
-Zebra accepts a transparent P2PKH or P2SH address, a Sapling address, or a Unified Address. For a Unified Address with more than one receiver, the Book says Zebra pays a single receiver, "preferring Orchard, then Sapling, then transparent".
+Use a transparent P2PKH or P2SH address, or a Unified Address with an Orchard or transparent receiver. For a Unified Address with more than one receiver, Zebra pays a single one. It prefers Orchard, and that reward goes into the Ironwood pool.
+
+**Don't use a Sapling address.** Since NU8, block rewards can't be paid to Sapling ([ZIP 219](https://zips.z.cash/zip-0219)). Zebra skips the Sapling receiver of a Unified Address and [refuses to start](https://zebra.zfnd.org/user/mining.html#sapling-payouts) if `miner_address` has only a Sapling receiver.
 
 Two optional keys go in the same `[mining]` section:
 

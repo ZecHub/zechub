@@ -8,7 +8,7 @@
 
 ## TL;DR
 
-- Use a **shielded (z) address**
+- Use a **shielded unified address** (starts with `u1`)
 - Never share a transparent (t) address publicly
 - Encourage donors to send from shielded wallets
 - Avoid linking your identity to transactions
@@ -60,13 +60,15 @@ This allows you to receive funds **without exposing your financial graph**.
 ## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Step-by-Step Guide
 
 ### Step 1: Create a Shielded Address
-Open your wallet and generate a **z-address**.
-This usually starts with: `zs...`
+Open your wallet and copy your **unified address**.
+This starts with: `u1...`
+
+Don't publish an older `zs...` address. Since [NU8](/zcash-tech/nu8) activated on 17 December 2026, it can only be paid from funds already in the Sapling pool ([ZIP 219](https://zips.z.cash/zip-0219)), so most donors can't send to it.
 
 
 ### Step 2: Share Only Your Shielded Address
 
-- Publish your z-address on:
+- Publish your unified address on:
   - Website
   - Social media
   - Donation pages

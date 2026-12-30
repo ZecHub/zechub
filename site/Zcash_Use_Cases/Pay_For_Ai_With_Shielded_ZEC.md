@@ -124,8 +124,8 @@ This is the part most guides skip.
 |---|---|---|
 | Browsing and prompting | Nothing. No account, no email | Nothing |
 | A deposit address is issued | Nothing | Nothing |
-| You pay **from Sapling** | The deposit address you used | Nothing. Shielded to shielded |
-| You pay **from Ironwood** | Same | **The amount and the block height** |
+| You pay **from Ironwood** | The deposit address you used | Nothing about the amount. The payment stays inside Ironwood |
+| You pay **from Sapling or Orchard** | Same | **The amount and the block height**, because the payment crosses into Ironwood |
 | You pay **from a transparent address** | Same | The amount and your t-address |
 | Any of the above | Your IP, unless you use Tor or a VPN | Not applicable |
 
@@ -133,11 +133,14 @@ This is the part most guides skip.
 
 NanoGPT's deposit address is a unified address. Decoding one issued in August 2026 shows exactly two receivers: **Sapling** and **Orchard**.
 
-Since the [Ironwood](/zcash-tech/ironwood) upgrade activated on 28 July 2026, Orchard is spend-only and no new value can enter it. That leaves **Sapling as the only receiver a payment can actually land in**.
+Two upgrades decide where a payment to that address lands:
 
-So if your ZEC is already in Sapling, the payment is Sapling to Sapling and nothing about it is public. But if you have migrated to Ironwood, paying moves value across a pool boundary, and [the turnstile](/zcash-tech/the-turnstile) publishes the amount and the height even though sender and receiver stay hidden.
+- **Orchard receiver:** since [Ironwood](/zcash-tech/ironwood) activated on 28 July 2026, wallets deliver a payment to an Orchard receiver into the Ironwood pool. [ZIP 316](https://zips.z.cash/zip-0316) tells wallets to prefer this receiver over Sapling.
+- **Sapling receiver:** since [NU8](/zcash-tech/nu8) activated on 17 December 2026, no new value can enter Sapling ([ZIP 219](https://zips.z.cash/zip-0219)). Only funds already in Sapling can pay it.
 
-The screens look identical either way. Keeping a small Sapling balance for payments is the simplest fix.
+So if your ZEC is in Ironwood, the payment stays in Ironwood and the amount is not public. If your ZEC is still in Sapling or Orchard, paying moves value across a pool boundary, and [the turnstile](/zcash-tech/the-turnstile) publishes the amount and the height even though sender and receiver stay hidden.
+
+The screens look identical either way. Move older funds to Ironwood with your wallet's migration tool well before you pay, so the amount that crosses is not the amount you spend. Don't keep a Sapling balance for payments: you can no longer top it up.
 
 <br/>
 

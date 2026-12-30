@@ -6,6 +6,8 @@
 
 > Sapling went live on Zcash mainnet at block 419,200 (October 29, 2018, 02:15 UTC).
 
+> **Status since NU8:** the Sapling pool is exit-only. From block 3,685,000 (December 17, 2026) no new value can enter it. Funds already there can still be spent, sent to other Sapling addresses or moved to another pool ([ZIP 219](https://zips.z.cash/zip-0219)).
+
 What you'll take away: Sapling made private Zcash payments fast and light enough to run on a phone or a hardware wallet.
 
 Sapling was the second major Zcash network upgrade, activating on Zcash's second anniversary. It was a consensus hard fork that rebuilt how shielded (private) transactions are put together. The deployment is defined by ZIP 205, the new transaction signature rules by ZIP 243, and both build on ZIP 200, the network upgrade mechanism. The full details live in the Zcash Protocol Specification. Electric Coin Company built the upgrade and shipped the first version that supported it, zcashd 2.0.0, in August 2018. On chain, the network identifies the Sapling rules by its consensus branch id.
@@ -19,6 +21,7 @@ Why this matters. Before Sapling, making a truly private payment meant waiting m
 - The result: proof construction dropped from minutes and gigabytes of memory to a few seconds and about 40 MB — light enough for phones and hardware wallets.
 - New features: diversified addresses (many unlinkable payment addresses from one key), viewing keys for audit-only access, and decoupled proving from signing.
 - Its parameters came from a two-phase multi-party ceremony (Powers of Tau + Sapling MPC); security holds if even one participant was honest.
+- Since [NU8](../zcash-tech/nu8) the pool only empties: value can leave Sapling but not enter it. New shielded ZEC goes to [Ironwood](../zcash-tech/ironwood).
 
 ## Visual analogy
 
@@ -75,7 +78,9 @@ Did Sapling change how much ZEC I own? No. Sapling changed how shielded transact
 
 Is my ZEC still private after Sapling? Yes, and more usable. Sapling kept the strong privacy of shielded transactions and made them fast and cheap enough to actually use. Shielded funds stay hidden the same way.
 
-Do I have to do anything? No action is required from you as a holder. Sapling was a network upgrade that wallet and node software adopted. Modern wallets already support Sapling addresses.
+Do I have to do anything? Not for the 2018 upgrade: wallet and node software adopted it for you. If you still hold ZEC in Sapling, see the next question.
+
+Can I still use the Sapling pool? You can spend what you have there, but you can't add to it. Since NU8, a payment to a `zs` address has to be funded from Sapling itself, and block rewards can no longer be paid to Sapling. ZIP 219 also asks wallets to stop putting Sapling receivers in new unified addresses and to offer a migration to Ironwood. Moving out shows the amount on chain, so let your wallet split the migration instead of sending one recognizable sum. No date has been set for switching off Sapling spending.
 
 What is the difference between Sprout and Sapling? Sprout was the first shielded protocol and used one slow, memory-heavy proving circuit. Sapling replaced it with faster Spend and Output circuits, added viewing keys and diversified addresses, and made shielded transactions light enough for phones and hardware wallets.
 
@@ -96,6 +101,7 @@ Under Sprout, building a shielded transaction took minutes and used gigabytes of
 
 - [ZIP 205: Deployment of the Sapling Network Upgrade](https://zips.z.cash/zip-0205)
 - [ZIP 243: Transaction Signature Validation for Sapling](https://zips.z.cash/zip-0243)
+- [ZIP 219: Disabling Addition of New Value to the Sapling Chain Value Pool](https://zips.z.cash/zip-0219)
 - [Zcash Sapling upgrade page](https://z.cash/upgrade/sapling/)
 - [Electric Coin Company: Sapling announcement](https://electriccoin.co/blog/sapling/)
 - [Electric Coin Company: Announcing the Sapling MPC](https://electriccoin.co/blog/sapling-mpc/)
