@@ -146,7 +146,7 @@ The crawler will begin communicating with the network (default every 20 secs) an
 Information from the Crawler can be displayed by using curl to query the node (this requires jq for displaying that info). 
 The Crawler RPC address in this example is set to '127.0.0.1:54321'
 
-If the log shows `no connections after seed dial` and `num_known_nodes` stays at 0, none of the seeds answered. Many `Connection reset by peer` lines are normal: in testing, more than half of the seed nodes reset the connection, with and without a VPN. Let the crawler keep running. If it finds few nodes, try again without a VPN: in testing, crawls without one found more nodes.
+If the log shows `no connections after seed dial` and `num_known_nodes` stays at 0, none of the seeds answered. Many `Connection reset by peer` lines are normal: in testing, more than half of the seed nodes reset the connection, with and without a VPN. Let the crawler keep running. If it finds few nodes, let it run longer or try again without a VPN.
 
 
 >  In another Terminal, Run the command
@@ -198,7 +198,7 @@ Copy and paste the 'latest.json' file into the 'crunchy/testdata/' folder.
 cargo run --release -- -i testdata/latest.json -o testdata/state.json -g testdata/geoip-cache.json -f Zcash
 ```
 
-If Crunchy stops with `There are more than one massive island in the network`, it writes no 'state.json': too few of the nodes found so far are connected to each other. Let the crawler run longer, save 'latest.json' again and repeat the command. In testing, one crawl failed this way for its first 6 minutes and worked after 7.
+If Crunchy stops with `There are more than one massive island in the network`, it writes no 'state.json': the nodes that have answered so far form two or more separate groups. Let the crawler run longer, save 'latest.json' again and repeat the command. In testing, this happened only with files saved in the first 7 minutes of a crawl; the file from a 50-minute crawl worked.
 
 When it succeeds, this will create a Zcash node filtered 'state.json' file in the 'crunchy/testdata/' folder to be used with P2P-Viz.
 
