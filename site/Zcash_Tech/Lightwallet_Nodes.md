@@ -253,6 +253,7 @@ Light wallets give you the shielded pool without the disk space, which is a good
 - [What a Block Explorer Can See](/zcash-tech/what-a-block-explorer-can-see) — what is visible on-chain, as opposed to at the server.
 - [Zaino](/zcash-tech/zaino) — architecture diagrams and the wider role of the Rust indexer.
 - [Zinder](/zcash-tech/zinder) — the Zcash Foundation's alpha indexer, which serves light wallets through a lightwalletd-compatible adapter.
+- [zero-indexer](/zcash-tech/zero-indexer) — Shielded Labs' attested front end that keeps Orchard-to-Ironwood migrations off the server a wallet connects to.
 - [Zebra Full Node](/zcash-tech/zebra-full-node) — the validator a light wallet server reads from.
 - [Zakura Node](/zcash-tech/zakura-node) — alternative full node (forked from Zebra, with pruning and snapshots).
 - [Zcash Wallet Syncing](/zcash-tech/zcash-wallet-syncing) — how the compact blocks a server sends are processed by your wallet.
