@@ -7,10 +7,10 @@
 
 ## En resumen
 
-- Puedes ayudar seleccionando enlaces para el boletín, verificando datos y editando la wiki, creando videos, diseñando gráficos, traduciendo páginas y reportando errores.
+- Puedes ayudar seleccionando enlaces para el boletín, verificando datos y editando la wiki, creando vídeos, diseñando gráficos, traduciendo páginas y reportando errores.
 - Las tareas abiertas y el trabajo remunerado están en [Recompensas de ZEC](https://bounties.zechub.wiki/), donde también puedes sugerir recompensas.
-- Los montos de las recompensas no son fijos en ZEC. Se rigen por [política sobre los importes de las recompensas](https://bounties.zechub.wiki/docs/bounty-amounts).
-- Una solicitud de incorporación de cambios fusionada no equivale a una recompensa aprobada o pagada.
+- Los importes de las recompensas no son fijos en ZEC. Se rigen por la [política de importes de recompensas](https://bounties.zechub.wiki/docs/bounty-amounts).
+- Un pull request fusionado no equivale a una recompensa aprobada ni pagada.
 - Para recibir el pago, completa el formulario de declaración de colaboradores al final de esta página.
 
 Si formas parte de la comunidad Zcash y quieres ayudar a construir ZecHub, hay varias maneras de empezar.
@@ -19,14 +19,14 @@ Si formas parte de la comunidad Zcash y quieres ayudar a construir ZecHub, hay v
 
 <div className="hidden md:block">
 
-| Way to help | What it involves | Where to start |
+| Forma de ayudar | En qué consiste | Por dónde empezar |
 | --- | --- | --- |
-| **Curate newsletter links** | Collect the week's Zcash news for the newsletter | Add links on the newsletter's GitHub page. See the 2 |
-| **Fact-check and edit the wiki** | Check pages against their sources, suggest edits and propose new pages | Open an issue or a pull request on 3. Follow the 4 |
-| **Make video content** | Zcash explainer videos, wallet guides and tutorials, and third-party application demos | Browse the 5 for the current style, then see the 6 |
-| **Design** | Posters, graphics and animations for the Zcash and privacy ecosystem | Share ideas on 7 |
-| **Translate** | Translate existing wiki pages into your language | See the 8 |
-| **Report bugs** | Report a problem on the wiki or in the content | Open an issue in 9 or 10 |
+| **Seleccionar enlaces para el boletín** | Recopila las noticias de Zcash de la semana para el boletín | Añade enlaces en la página de GitHub del boletín. Consulta 2 |
+| **Verificar datos y editar la wiki** | Contrasta las páginas con sus fuentes, sugiere ediciones y propón páginas nuevas | Abre un issue o un pull request en 3. Sigue la 4 |
+| **Crear contenido en vídeo** | Vídeos explicativos de Zcash, guías y tutoriales de billeteras y demostraciones de aplicaciones de terceros | Explora 5 para ver el estilo actual y luego consulta 6 |
+| **Diseño** | Pósters, gráficos y animaciones para el ecosistema Zcash y de privacidad | Comparte ideas en 7 |
+| **Traducir** | Traduce páginas existentes de la wiki a tu idioma | Consulta la 8 |
+| **Reportar errores** | Reporta un problema en la wiki o en el contenido | Abre un issue en 9 o 10 |
 
 </div>
 
@@ -34,61 +34,61 @@ Si formas parte de la comunidad Zcash y quieres ayudar a construir ZecHub, hay v
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Curate newsletter links**
+**Seleccionar enlaces para el boletín**
 
-Collect the week's Zcash news for the newsletter.
+Recopila las noticias de Zcash de la semana para el boletín.
 
-Add links on the newsletter's GitHub page. See the 11.
-
-</div>
-
-<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
-
-**Fact-check and edit the wiki**
-
-Check pages against their sources, suggest edits and propose new pages.
-
-Open an issue or a pull request on 12. Follow the 13.
+Añade enlaces en la página de GitHub del boletín. Consulta 11.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Make video content**
+**Verificar datos y editar la wiki**
 
-Zcash explainer videos, wallet guides and tutorials, and third-party application demos.
+Contrasta las páginas con sus fuentes, sugiere ediciones y propón páginas nuevas.
 
-Browse the 14 for the current style, then see the 15.
-
-</div>
-
-<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
-
-**Design**
-
-Posters, graphics and animations for the Zcash and privacy ecosystem.
-
-Share ideas on 16.
+Abre un issue o un pull request en 12. Sigue la 13.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Translate**
+**Crear contenido en vídeo**
 
-Translate existing wiki pages into your language.
+Vídeos explicativos de Zcash, guías y tutoriales de billeteras y demostraciones de aplicaciones de terceros.
 
-See the 17.
+Explora 14 para ver el estilo actual y luego consulta 15.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Report bugs**
+**Diseño**
 
-Report a problem on the wiki or in the content.
+Pósters, gráficos y animaciones para el ecosistema Zcash y de privacidad.
 
-Open an issue in 18 or 19.
+Comparte ideas en 16.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Traducir**
+
+Traduce páginas existentes de la wiki a tu idioma.
+
+Consulta la 17.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Reportar errores**
+
+Reporta un problema en la wiki o en el contenido.
+
+Abre un issue en 18 o 19.
 
 </div>
 
@@ -100,7 +100,7 @@ Open an issue in 18 or 19.
 
 Publicamos tareas abiertas en [Recompensas de ZEC](https://bounties.zechub.wiki/). El tablero muestra qué tareas están abiertas, y tú mismo puedes sugerir una recompensa.
 
-Los montos no son fijos en ZEC. [política de montos de recompensas](https://bounties.zechub.wiki/docs/bounty-amounts) es la fuente de referencia: elige un intervalo en USD para la categoría de trabajo, convierte el monto al precio spot e ingresa en el tablero la cantidad en ZEC. El proceso para colaboradores y los tipos de trabajo se describen en [Guía para contribuir](/contribute/contributing-guide).
+Los importes no son fijos en ZEC. La [política de importes de recompensas](https://bounties.zechub.wiki/docs/bounty-amounts) es la referencia: elige un rango en USD para la categoría de trabajo, convierte el importe al precio spot e introduce en el tablero la cantidad en ZEC. El proceso para colaboradores y los tipos de trabajo se describen en [Guía para contribuir](/contribute/contributing-guide).
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -121,11 +121,11 @@ Dónde buscar trabajo:
 - [Incidencias de GitHub de ZecHub](https://github.com/ZecHub/zechub/issues)
 - [Incidencias de GitHub de ZecHub-Wiki](https://github.com/ZecHub/zechub-wiki/issues)
 
-Una solicitud de incorporación de cambios fusionada no equivale a una recompensa aprobada o pagada.
+Un pull request fusionado no equivale a una recompensa aprobada ni pagada.
 
 ## Recibe el pago
 
-Para realizar los pagos, ZecHub exige que cada colaborador complete un formulario de declaración con su **nombre** y una **dirección protegida**. El formulario acepta una dirección de Zcash, Namada, Penumbra o Ycash.
+Para realizar los pagos, ZecHub exige que cada colaborador complete un formulario de declaración con su **nombre** y una **dirección blindada**. El formulario acepta una dirección de Zcash, Namada, Penumbra o Ycash.
 
 <div className="my-6 w-full overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-700">
   <iframe
@@ -140,7 +140,7 @@ Para realizar los pagos, ZecHub exige que cada colaborador complete un formulari
 
 ## Páginas relacionadas
 
-- [Guía para contribuir](/contribute/contributing-guide): el proceso completo, desde elegir una tarea hasta abrir una solicitud de incorporación de cambios
+- [Guía para contribuir](/contribute/contributing-guide): el proceso completo, desde elegir una tarea hasta abrir un pull request
 - [Guía de estilo](/contribute/style-guide): cómo escribir para ZecHub
 - [DAO de ZecHub](/contribute/zechub-dao): cómo se toman las decisiones de financiación
 - [Boletín de ZecWeekly](/contribute/zecweekly-newsletter): cómo contribuir al boletín
