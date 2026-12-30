@@ -9,12 +9,12 @@
 ## TL;DR
 
 - **What is proposed:** a temporary pause on every Sapling transaction from January 12, 2027, until quantum recovery is live.
-- **Is it decided?** No. Two advisory polls close on January 5, 2027, and miners have to adopt the change.
+- **Is it decided?** No. Coinholders, the community panel and miners are being polled until around January 5, 2027. The polls are advisory, and miners still have to adopt the change.
 - **What to do:** update your wallet and move Sapling ZEC to Ironwood. ZODL, Zkool, Cake Wallet, Vizor and Nozy can do it.
 - **Who should not wait:** anyone with keys exported from zcashd, or keys that do not come from a seed phrase they still have.
 - **What it reveals:** the amount leaving Sapling is public. Where it lands inside Ironwood is not.
 
-_Last checked: December 28, 2026._
+_Last checked: December 29, 2026._
 
 ## Do you hold Sapling ZEC?
 
@@ -36,7 +36,7 @@ On December 22, 2026, ten Zcash organizations [proposed](https://forum.zcashcomm
 
 | Question | Answer |
 | --- | --- |
-| Is it final? | No. The Zcash Community Advisory Panel and coinholder polls are [advisory](https://zfnd.org/the-sapling-pause-poll) and close on January 5, 2027. Miners also have to adopt the change. |
+| Is it final? | No. The Zcash Community Advisory Panel and coinholder polls are [advisory](https://zfnd.org/the-sapling-pause-poll) and close on January 5, 2027. A [miner poll](https://crypto.news/zcash-miner-poll-sees-all-45-early-votes-back-sapling-withdrawal-pause/) opened on December 28 and only measures support. For the pause to happen, miners have to adopt the change. |
 | What if I miss the date? | If the pause goes ahead, you could not spend Sapling ZEC until the pool reopens. No reopening date is set. |
 | Will recovery cover me? | Funds from standard software wallets with a seed phrase are expected to be recoverable. Some keys exported from zcashd, for example with `z_exportkey`, may not be. |
 
@@ -44,9 +44,9 @@ On December 22, 2026, ten Zcash organizations [proposed](https://forum.zcashcomm
 
 | Wallet | Sapling to Ironwood | How |
 | --- | --- | --- |
-| [ZODL](https://zodl.com) 3.24 or later (iPhone and Android) | Yes, in one transfer | Let it sync, then follow the offer on the Home screen. Software wallets only. |
-| [Zkool](https://github.com/hhanh00/zkool2/releases) 6.40.1 or later | Yes, in smaller amounts | Open Note Migration. Choose Sapling as the source and Ironwood as the destination. |
-| [Cake Wallet](https://cakewallet.com) 6.7.0 or later | Automatic | Keep the app updated and synced. There is no button to press. |
+| [ZODL](https://zodl.com) 3.24 or later (iPhone and Android) | Yes, in one transfer | Let it sync, then follow the offer on the Home screen. It appears only if you have at least 0.01 ZEC in Sapling. Software wallets only. |
+| [Zkool](https://github.com/hhanh00/zkool2/releases) 6.40.1 or later | Yes, in smaller amounts or all at once | Open Note Migration. Choose Sapling as the source and Ironwood as the destination. For less than 0.01 ZEC, use One Shot. It moves everything in one transaction, so the full amount is public. |
+| [Cake Wallet](https://cakewallet.com) 6.7.0 or later | Automatic | Open the app and keep it open until your funds have moved. There is no button to press. |
 | [Vizor](https://vizor.cash/) 0.0.73 or later | Yes, in one step | Follow the banner on the Home screen. Not for Keystone or Ledger accounts. |
 | [Nozy](https://www.nozywallet.com/) desktop beta.13 | Yes, one note at a time | Open the Sapling tab, press Shield Sapling and repeat until it is empty. It needs a Zebra node, so it suits advanced users. |
 | Zingo | Not yet | Zingo PC 3.1.2 and Zingo mobile 3.1.1 move Orchard funds only. |
