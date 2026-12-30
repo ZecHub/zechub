@@ -121,7 +121,7 @@ Unshield All is useful when withdrawing to an exchange that only accepts transpa
 
 [Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) is no longer maintained and its repository is archived. Its seed derivation differs from the layout used by current wallets, so importing the same phrase into a modern wallet can miss funds held at Zecwallet Lite's additional derived addresses. [Argos](https://argos.sovright.com), from Sovright, is a desktop recovery workspace built for this and other legacy recovery cases.
 
-Argos reads Zecwallet Lite seeds and wallet files, zcashd `wallet.dat`, and standalone Sapling extended spending keys. From a Zecwallet Lite seed it recovers transparent, Sapling, Orchard and Ironwood funds. From a zcashd `wallet.dat` it recovers transparent and Sapling funds. It does not scan zcashd's unified accounts (made with `z_getnewaccount`), so restore those from the wallet's seed phrase with [Zkool](#restoring-a-seed-from-a-different-wallet), one **Account Index** at a time. Since 2.0.0 it no longer scans or spends Sprout: when a wallet file holds Sprout records, Argos identifies them, explains the NU7 restriction, and recovers the other keys. Argos is a recovery tool, not a day-to-day wallet: inspect the source material locally, scan, then sweep into a maintained wallet you control.
+Argos reads Zecwallet Lite seeds and wallet files, zcashd `wallet.dat`, and standalone Sapling extended spending keys. From a Zecwallet Lite seed it recovers transparent, Sapling, Orchard and Ironwood funds. From a zcashd `wallet.dat` it recovers Sapling funds, or transparent funds if the file has no Sapling keys. If it has both, [the transparent ZEC stays behind](#wallet-files-and-standalone-keys). It does not find the Orchard and Ironwood funds of zcashd's unified accounts (made with `z_getnewaccount`), so restore those accounts from the wallet's seed phrase with [Zkool](#restoring-a-seed-from-a-different-wallet), one **Account Index** at a time. Since 2.0.0 it no longer scans or spends Sprout: when a wallet file holds Sprout records, Argos identifies them, explains the NU7 restriction, and recovers the other keys. Argos is a recovery tool, not a day-to-day wallet: inspect the source material locally, scan, then sweep into a maintained wallet you control.
 
 Least Authority [audited](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf) the tool. Recovery itself is free. An optional donation to Sovright can appear during the sweep.
 
@@ -155,6 +155,18 @@ Broadcasting a sweep is irreversible. Keep the original seed or wallet file unti
 On the welcome screen, **I have a wallet file** covers a Zecwallet Lite file, a zcashd `wallet.dat`, or standalone Sapling extended spending keys. Standalone Sprout spending keys can no longer be swept (see [Sprout notes](#sprout-notes)).
 
 Argos reads wallet files without modifying them. If the wallet is encrypted, enter the passphrase when asked; it is used in memory and is not written to disk. Review the transparent, Sapling, and Sprout key counts before you start a scan.
+
+**If the file has Sapling keys, Argos 2.1.0 doesn't sweep its transparent ZEC.** The scan shows the amount, but the sweep leaves it at the old addresses, and a second sweep fails. Nothing is lost as long as you keep the file. After the Sapling sweep, move the rest:
+
+- **Unified accounts:** restoring them in Zkool, as described above, brings their transparent ZEC along.
+- **Other transparent addresses:** move their keys to a new `wallet.dat` without Sapling keys, and sweep that file. This needs zcashd 6.20.0, but not a synced node:
+  1. Create two empty folders, here `/path/to/old` and `/path/to/new`. zcashd no longer starts in a data folder that has reached its end-of-support height (block 3,417,100), so don't use your old one. In both, create a `zcash.conf` with this line: `i-am-aware-zcashd-will-be-replaced-by-zebrad-and-zallet-in-2025=1`
+  2. Copy your `wallet.dat` into `/path/to/old` and start `zcashd -datadir=/path/to/old -connect=0 -listen=0`.
+  3. In a second terminal, run `zcash-cli -datadir=/path/to/old dumpprivkey "ADDRESS"` for each transparent address that still holds ZEC. If the wallet is encrypted, unlock it first with `walletpassphrase`. Then run `zcash-cli -datadir=/path/to/old stop`.
+  4. Start zcashd the same way with `/path/to/new`. Import each key with `zcash-cli -datadir=/path/to/new importprivkey "KEY" "" false`. Don't create any addresses in this wallet. Stop zcashd again.
+  5. Sweep `/path/to/new/wallet.dat` with Argos.
+
+Whoever has one of these keys can spend its ZEC. The commands stay in your terminal history, so do this on a computer you trust. Keep the original `wallet.dat` until the full amount, less fees, is in your destination wallet.
 
 Viewing keys are not accepted for a sweep because they cannot authorize spending. Argos leaves view-only addresses in a `wallet.dat` out without naming them, so compare its address list with your own and keep the file.
 

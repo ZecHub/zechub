@@ -79,7 +79,7 @@ If the deadline is close, moving in time matters more than splitting perfectly.
 
 Start here first if this is you, because recovery may not cover these keys.
 
-- **zcashd `wallet.dat`, Zecwallet Lite, or a single Sapling key:** use [Argos](https://argos.sovright.com/) 2.1.0 or later. It scans the file or key and sends what it finds to an address you choose. Use a fresh Unified Address from an updated wallet
+- **zcashd `wallet.dat`, Zecwallet Lite, or a single Sapling key:** use [Argos](https://argos.sovright.com/) 2.1.0 or later. It scans the file or key and sends the Sapling funds to an address you choose. Use a fresh Unified Address from an updated wallet. If a `wallet.dat` holds transparent ZEC as well, that stays at its old addresses: see [Wallet files and standalone keys](/using-zcash/recovering-funds#wallet-files-and-standalone-keys)
 - **A seed phrase from an older wallet:** restore it in Zkool, then use Note Migration
 
 Follow the full steps in [Recovering Funds](/using-zcash/recovering-funds).
