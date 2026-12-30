@@ -58,7 +58,7 @@ Real ZEC enters only at the end. Shielded Labs has [set aside 500 ZEC](https://s
 
 ## Before you start
 
-- **A computer you can leave running.** Version 14 had builds for Windows, macOS, Ubuntu and Arch Linux. Versions 17 to 23 have builds for Windows, macOS and Ubuntu. The version 23 file for macOS runs only on Apple silicon Macs (M1 or later). The version 23 file for Ubuntu starts on Ubuntu 24.04, but not on 22.04. This guide was run on Windows, on a PC with an Intel Core i5-8350U processor.
+- **A computer you can leave running.** Version 14 had builds for Windows, macOS, Ubuntu and Arch Linux. Versions 17 to 23 have builds for Windows, macOS and Ubuntu. The version 23 file for macOS runs only on Macs with an M1 chip or later, not on Intel Macs. The version 23 file for Ubuntu starts on Ubuntu 24.04, but not on 22.04. This guide was run on Windows, on a PC with an Intel Core i5-8350U processor.
 - **A Staking Day.** Check when the next one opens before you plan anything. [Staker Space's dashboard](https://crosslink.staker.space/) counts down to it.
 - **Nothing else.** No ZEC, no account and no sign-up.
 
@@ -126,7 +126,7 @@ chmod +x zebra-crosslink_v23_ubuntu
 ./zebra-crosslink_v23_ubuntu
 ```
 
-On macOS, run the same two commands in Terminal, with `zebra-crosslink_v23_macos` as the file name. If macOS refuses to open the file, Apple explains how to [allow it in Privacy & Security](https://support.apple.com/en-us/102445).
+On macOS, run the same two commands in Terminal, with `zebra-crosslink_v23_macos` as the file name. If macOS refuses to open the file, the macOS help explains how to [allow it in Privacy & Security](https://support.apple.com/en-us/102445).
 
 A window titled "Zcash Crosslink Visualizer" opens. In version 23, a first start shows **Set up your wallet**. Press **Generate new wallet**, or paste the 24-word seed phrase of a Crosslink test wallet you already have and press **Restore wallet**. Never use the phrase of a wallet that holds real ZEC. The button stays grey until the 24 words form a valid phrase. A restored wallet shows a zero balance until the app has synced and scanned the chain from the first block. Once it is set up, the wallet is on the left, with **Your Wallet** and **Faucet Wallet** tabs, the chain is drawn in the middle, and finalizers are listed on the right. The terminal keeps printing the node's log. Leave both open while you use the network.
 
