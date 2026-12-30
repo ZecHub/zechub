@@ -2,122 +2,64 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Graphene OS
 
-## TL;DR
+# GrapheneOS
 
-- **GrapheneOS** nye mobile operating system si menye hɔhɔ̃ ƒe dɔwɔƒe tɔ o, eye wotu le open-source dzi, si ɣe ɖe ɣaɣla [privacy] kple dedienyenye ŋu, eye wòate ŋu wɔ dɔ bliboa kple Android apps siwo wozãna gbe sia gbe
-- Eƒe ŋusẽ veviwoe nye: app sandbox si wowɔ wòsesẽ, code si dedie le memory me kple mɔnu siwo wɔnɔa nu vɔ̃ ƒe zãzã ŋu, verified boot si hardware dea alɔ ɖo, mɔɖoɖowo siwo woate ŋu mama ɖe nyuie, kple USB-C port ƒe dedienyenye ne wowɔ device la ƒe xɔtutu
-- Installation va to **WebUSB installer** si nye dɔwɔnu si nyo na amehawo geɖe, alo to **command-line flow** la me na amesiwo nya mɔ̃wu
-- Na Zcash ƒe zazãla, eƒe anyiɖoƒe sesẽ na mobile self-custody; tsɔe kple ɣaɣla gakotoku [wallet] si wowɔa dɔ ɖe edzi kple OPSEC ƒe nɔnɔme nyuiwo
+GrapheneOS nye mɔ̃ŋuɖoɖo ƒe ɖoɖo si nye dɔwɔƒe si mekpɔ ga o, eye eƒe kɔda le ɖe sia ɖe ŋu. Eƒoa dɔna le Android apps si wò zãna gbe sia gbe me, gake wò ɖoɖo ɖe nu siwo amewo si dze agbagba be woahe la ŋu: app sandbox, nu siwo tsia agbagba ɖe dɔdzikpɔkpɔ ƒe vodadawo nu, kple mɔɖeɖe ƒe ɖoɖo, evɔ megblẽa fonoa zãzã me sesẽ o. Ne wònye Zcash zãla la, ekpeɖe ŋusẽ na wò be nàkpɔ wò ga ŋutɔ dzi le mɔ̃ŋuɖoɖo me: tsɔe wɔ dɔ kple gakotoku ɣaɣla [shielded wallet] si wowɔa ŋgɔ, eye nàwɔ dɔwɔwɔ ƒe nyatakakawo nyuie.
 
-GrapheneOS nye dɔwɔƒe si menye hɔhɔ̃ ƒe tɔ o, eye wotu le open-source dzi, si ɖe eɖokuiŋu be yeana ɣaɣla kple dedienyenye nasẽ ɖe mobile devicewo ŋu, hafi wòagblɔa ɖekawɔwɔ kple Android apps. Operating system sia ɖe ŋku vevie ɖe ɣaɣla kple dedienyenye ƒe mɔnuwo ƒe ɖoɖo yi edzi, eye vevie tso sandboxing, mɔnu siwo wɔnɔa nu vɔ̃ ƒe zãzã ŋu, kple mɔɖoɖo ƒe nɔnɔme nyuitɔ wɔwɔ me. Wodzii le 2014 me le ŋkɔ **CopperheadOS** te, eye tso ɣeyiɣi ma me va se egbe la, wòtrɔ zu wò digital ɣaɣla kple dedienyenye ƒe dzikpɔla sesẽ.
+> **Fono siwo wòate ŋu azã.** GrapheneOS ɖoa dɔ ko le Google Pixel fono siwo ate ŋu azã dzi. Motorola ɖe nya fia be wòawɔ dɔ kple GrapheneOS Foundation le MWC 2026 ([Android Authority](https://www.androidauthority.com/grapheneos-motorola-partnership-announced-3645710)), gake fono aɖeke meɖo ŋkɔe haɖe o. Ɣe sia ƒe ŋgɔ na wò aƒle fono la, kpɔ [ɖoɖo ƒe axa si nye official install page](https://grapheneos.org/install/web) me be nàkpɔ fono siwo wòate ŋu azã fifia.
 
-GrapheneOS ƒe taɖodzinu vevitɔe nye be yeaɖe dedienyenye ƒe mɔɖoɖowo, abe app sandbox ene, ɖo anyi sesẽ wu, ke wòmagaɖe nu vɔ̃ aɖe va user experience la dzi o. 
+## Nu si wò xɔ
 
-GrapheneOS ate ŋu atsɔ toggles vovovo ava na feature aɖewo, abe Network permissions, Sensors permissions, alo mɔxexe siwo wɔa dɔ ne wowɔ device la ƒe xɔtutu (si me nuwo abe USB peripherals, camera ƒe mɔxexe, kple quick tiles le). Kpe ɖe eŋu la, ɣaɣla kple dedienyenye ƒe feature siwo hia nu dzadzra geɖe na userwo la, woɖo wo nyuie be wòanɔ bɔbɔe na zazãla, eye woƒe user interface ƒe nyonyo vovovo le wo katã si.
+- **App sandbox si wòwɔ ŋusẽ.** Apps ƒe asiwɔwɔ le wo dome sesẽ wu le Android ƒe ɖoɖo si wòɖo ɖi la me, eye esia ɖea nu si app si wowɔ nu vɔ̃ le ate ŋu awɔ la ɖeɖe.
+- **Nu siwo tsia agbagba ɖe dɔdzikpɔkpɔ ƒe vodadawo nu.** Memɔ̃ɖeɖe si wɔa mɔ̃ ƒe dedienɔnɔ ŋusẽ kple ƒoƒo ƒe dedienɔnɔ ɖoa mɔ na nuvɔ̃gblẽ ƒe akpa geɖewo.
+- **Boot si wowɔ kpɔtɔ.** Kpeɖeŋu siwo do tso hardware me ɖea mɔ na fono la be wòakpɔe ɖa be womewɔ nu vɔ̃ ɖe mɔ̃ŋuɖoɖo ƒe ɖoɖo la ŋu o.
+- **Mɔɖeɖe siwo me nya geɖe le.** Wòe ɖoa ɖoɖo be app ɖe sia ɖe ate ŋu akpɔ nu ka, eya ta wòate ŋu aɖo ɖoɖo na Network kple Sensors le app ɖe sia ɖe me, eye ɖoɖowo ƒuƒopé [dashboard] si le ɣaɣla [privacy] ŋu ɖea fia nu siwo apps zã la.
+- **USB ƒe akpa si wòna kɔdzi me.** Wòna USB ƒe akpa la kɔ dzi ne fono la ɖe ɖi, eye esia nɔa mɔ na mɔ siwo wowɔna tsɔa de forensic kple kɔdzi ƒe dɔwɔwɔ me.
+- **ɣaɣlaŋlɔŋlɔ [encryption] le esime me.** Wotsɔ ɣaɣlaŋlɔŋlɔ wɔ fono ƒe nu siwo wòle eme tso asi gbãtɔ me.
+- **Dedienɔnɔ ƒe nyatakakawo siwo wòna kaba.** Wotsɔ nu siwo trɔna le ɣeyiɣi me la ɖoa ɖe eme, eye wòanɔ dedienɔnɔ ƒe nu siwo wòna ɖoɖo yeye la gbɔ.
+- **Browser si wòwɔ ŋusẽ kple apps fewu siwo woda ɖe eme.** Browser si wòle esime, Vanadium, wowɔe be wòanɔ dedienɔnɔ me eye wòatsi tracking nu, eye ɖoɖo la ƒe software fewu wòna dɔdzikpɔkpɔ ƒe akpa siwo amewo ate ŋu ade eme la susɔ.
 
-## **GrapheneOS ƒe Nɔnɔmewo**
+## Ɖo GrapheneOS
 
-**Dedienyenye Ƒe Ɖoɖo Sesẽ** GrapheneOS me dedienyenye ƒe nyonyo geɖe le, abe programming languages siwo dedie le memory me kple compiler-based dedienyenye ƒe featurewo ene, be woaɖe vodadawo siwo dzɔna zi geɖe dzi.
+Zã ɖoɖo ƒe kpekpeɖeŋu siwo wòda ɖe eme, eye zã nu bubu aɖeke o. Mɔ siwo wòate ŋu azã eve li:
 
-**Sandboxing** Eɖea app sandboxing ɖo anyi sesẽ be wòama appwo ɖe wo nɔewo gbɔ, eye wòana mɔ siwo dzi attackwo ate ŋu ava la nasẽ o.
+| Mɔ | Ame siwo wòle nyuie na | Kpekpeɖeŋu |
+| --- | --- | --- |
+| WebUSB installer | Ame geɖe; wòzã browser si wòate ŋu azã | [Internet dzi ƒe ɖoɖo ƒe kpekpeɖeŋu](https://grapheneos.org/install/web) |
+| Command line | Dɔwɔnu zãlawo siwo dze ŋgɔ be yewo kpɔ ɖoɖo blibo | [CLI ƒe ɖoɖo ƒe kpekpeɖeŋu](https://grapheneos.org/install/cli) |
 
-**Verified Boot** GrapheneOS zãna keys siwo hardware dea alɔ ɖo kple boot ƒe mɔnu si woate ŋu akpɔ ɖe edzi be operating system la ƒe nɔnɔme le blibo.
+Mɔ eve siawo katã hiã Pixel si wòate ŋu azã, USB cable (A alo C), kple mɔ̃ŋuɖoɖo dzi nɔnɔƒe si gbɔna le computer me. Mɔ̃ŋuɖoɖo kple browser siwo wòate ŋu azã ƒe ŋkɔwo trɔna le release yeye ɖe sia ɖe me, eya ta xle nu siwo wòhiã le ɖoɖo ƒe axa siwo wowɔ ɖe eme la dzi ([internet dzi](https://grapheneos.org/install/web#prerequisites), [CLI](https://grapheneos.org/install/cli#prerequisites)), eye mègaɖo ŋu ɖe nu si woɖo ɖe afi sia ŋu o. Womeɖo aɖaŋu be nàzã command-line mɔ la o, negbe ne èse eme nyuie.
 
-**Mɔɖoɖo Siwo Nyo Wu** Enaa mɔ si nyo wu na app permissions ƒe dzikpɔkpɔ, eye eƒe mɔ le userwo si be woaɖo nuwo ɖe nyuie eye woakpɔ data kawɔe appwo ate ŋu akpɔ la dzi.
+## Dɔwɔwɔ ƒe nyawo
 
-**Ɣaɣla Ɖoɖowo Ƒuƒopé [dashboard]** Userwo ate ŋu akpɔ eye woakpɔ appwo ƒe nɔnɔme dzi to ɣaɣla ɖoɖowo ƒuƒopé dzi, si naa wòle waziã tso data ƒe zãzã ŋu.
+**Mɔ̃ŋuɖoɖo la**
 
-**Dedienyenye Ƒe Nyɔŋlɔɖiwo Siwo Le Eme** GrapheneOS naa dedienyenye ƒe nyɔŋlɔɖiwo le ɣeyiɣi nyuitɔ me, ale be userwo nakpɔ mɔxexe yeyetɔ si wɔnɔa vodadawo ŋu.
+- Ɖo OS la ƒe nyatakakawo yeye dzi, eye tsɔ PIN alo password si sesẽ eye wòkpɔa ŋgɔ na wò ɖe eme.
+- Zã screen si wòna fono la kɔ dzi, eye mègaɖe fono la ɖi le kɔ dzi o.
+- Wɔ backup ɣeyiɣiwo me, ne fono la bu alo gbã la.
+- Mègana fono la root alo ɖe bootloader la ɖa wu nu si installer la bia o; esia ɖea ŋusẽ le dedienɔnɔ ƒe nu siwo do ŋgɔ la nu.
 
-**Ɣaɣlaŋlɔŋlɔ Sesẽ [encryption]** Etsɔa disk bliboa ƒe ɣaɣlaŋlɔŋlɔ wɔa dɔ le gɔmedzedze me, eye eɖea data siwo le device la dzi ɣa.
+**Apps kple accountwo**
 
-**Browser Ƒe Dedienyenye Si Nyo Wu** Browser si wotsɔ de eme le gɔmedzedze me la, woɖoe be dedienyenye nanɔ eme wu, si me tracking ƒe mɔxexe hã le.
+- Na app ɖe sia ɖe mɔɖeɖe si wòhiã ko, eye kpɔ wo me ɣeyiɣiwo me.
+- Ɖe apps ɖe dɔ le nɔnɔƒe siwo wòate ŋu akpɔ be nuteƒe le wo ŋu, eye ɖe asi le esiwo mèga zãna alo mègaɖoa ŋu o la ŋu.
+- Ɖo two-factor authentication ɖe wò online accountwo dzi; [hardware security key](/privacy-tools/2fa-hardware-devices) nye mɔ si sesẽ wu.
+- Kpɔ ɖoɖo siwo wòle esime la me, eye trɔ wo be woasɔ ɖe wò ɣaɣla [privacy] ƒe didiwo nu.
 
-**Apps Ɖevi Siwo Woɖe ɖe Eme Xoxo** GrapheneOS va kple apps ɖevi siwo woɖe ɖe eme xoxo, eye esia ɖea dedienyenye kple ɣaɣla ƒe afɔku siwo ate ŋu ava la dzi.
+**Network kple nɔƒe**
 
-**USB Hostile Port Ƒe Mɔxexe** Enaa mɔxexe tso mɔxexe si me ame aɖe atsɔ USB ports awɔ mɔ aɖe ava device la gbɔ ne wowɔe ƒe xɔtutu.
+- Wɔ dziku le public Wi-Fi zãzã me, eye zã VPN ne èhiã.
+- Tsia nɔƒe ƒe mɔɖeɖe me na app ɖe sia ɖe.
+- Bu link kple attachment siwo womebia o la be woate ŋu awɔ phishing.
 
-**Anti-Malware Ƒe Mɔxexewo** GrapheneOS me featurewo le siwo kpɔa malware siwo wanya xoxo la eye wogbɔna wo ŋu.
+**Hame**
 
-**Woɖe Ŋku Ɖe Ɣaɣla Ŋu** Woɖo OS la be wòaɖe ŋku vevie ɖe user ƒe ɣaɣla ŋu, eye wòana data ƒe xɔxɔ kple fiamafi nasẽ ɖe edzi.
+- GrapheneOS team kple forum nye nɔƒe nyuie wu be nàkpɔ nu yeye kple dedienɔnɔ ƒe aɖaŋu: [de asi le team la gbɔ](https://grapheneos.org/contact).
 
-**Open Source** E nye open-source ƒe dɔwɔƒe, si naa nuwo le waziã eye hamea ƒe amewo ate ŋu akpe ɖe eŋu be dedienyenye nadze edzi.
+## Axa siwo kpe ɖe esia ŋu
 
-**Dedienyenye Ƒe Se Siwo Woate Ŋu Atrɔ** Userwo ate ŋu atrɔ dedienyenye ƒe se vovovowo be wòaɖo woƒe dzidzɔnuwo nu.
-
-**Ɖekawɔwɔ** GrapheneOS ɖoe be yeawɔ dɔ ɖekae kple Android apps, ale be userwo nanɔ woƒe apps siwo wòlɔ̃ la zãm, eye woakpɔ dedienyenye kple ɣaɣla ƒe feature siwo nyo wu ƒe vi.
-
-## **GrapheneOS Ƒe Installation**
-
-Abe ale si woƒo nu tsoe le nɔnɔme nyuitɔ ƒe akpa me ene la, woɖe eŋu be wòazã official installation guide si woɖo. Mɔ eve le GrapheneOS ƒe installation me: ɖeka nye be wòazã [WebUSB-based installer](https://grapheneos.org/install/web), alo wòazã [command-line installation guide](https://grapheneos.org/install/cli)
-
-**Web USB-Based Installation** Be nàɖo GrapheneOS to Web installer ƒe mɔnu me la, zi geɖe wòahiã nu kple agbalẽ siawo:
-
-- Memory bliboa 2GB kple storage ƒe teƒe bliboa 32GB.
-- USB Cable (A alo C)
-- Zã host operating system si wodea alɔ kple browser si ƒe WebUSB ƒe taage naa dɔ. Kpɔ [official WebUSB ƒe hiãhiãwo ](https://grapheneos.org/install/web#prerequisites) le fifia be nànya version siwo wodea alɔ kple browser ƒe package ƒe dɔxɔsewo; system xoxowo siwo ƒe agbe nu va yi la, womedea alɔ kple dziƒo o.
-- Web installer la hã ate ŋu adu du tso Android mɔ̃ si wodea alɔ, ChromeOS alo GrapheneOS dzi. Di browser sia tɔ ƒe nɔnɔmetatawo yome le guide officiel la me, eye mègabu be Chromium ƒe package ɖe sia ɖe ƒe WebUSB taage le o.
-
-Kpɔ installation Guide la to link si le ete la dzi, eye nàto installation ƒe mɔnu la me
-
-[GrapheneOS Web Installer Guide](https://grapheneos.org/install/web#prerequisites)
-
-**Command Line Ƒe Installation** Womedea ŋku command line ƒe installation ŋu na user siwo menya mɔ̃wu o, eye dɔwɔnu kple nu siwo le ete la hiã na Command Line ƒe Installation;
-
-- Ele be memory bliboa 2GB kple storage ƒe teƒe bliboa 32GB nanɔ asiwò
-- USB Cable (A alo C)
-- Zã host operating system siwo [wodea alɔ le command-line ƒe nuƒoƒo siwo hiã fifia me](https://grapheneos.org/install/cli#prerequisites), eye nàdze ɖe mɔfiame ma yome akpɔ dɔwɔnu siwo hiã la.
-- Android, ChromeOS kple GrapheneOS hosts la nàzã web installer; womede wo ƒe ŋkɔ o be wodea alɔ wo abe command-line ƒe installation hosts ene.
-
-Kpɔ installation Guide la to link si le ete la dzi, eye nàto installation ƒe mɔnu la me 
-
-[Command Line Installation](https://grapheneos.org/install/cli#prerequisites)
-
-## **Nɔnɔme Nyuitɔwo**
-
-**Na OS La Nanɔ Yeyee** Ɖe GrapheneOS yeyee ɣesiaɣi be nàkpɔ dedienyenye ƒe patches kple nyonyo yeyewo.
-
-**Zã Nyagbegbe Sesẽwo** Ɖo nyagbegbe sesẽ siwo to vovo na device ƒe ɣaɣlaŋlɔŋlɔ kple app ƒe gege me be nàxe mɔ na mɔkpɔmɔkpɔ si me mɔɖeɖe mele o.
-
-**App Ƒe Mɔɖoɖowo** Kpɔ app ƒe mɔɖoɖowo dzi nyuie eye nàkpɔ wo, eye nàna nu si hiã be app siawo wɔ dɔ ko.
-
-**Backup Ɣesiaɣi** Wɔ backup na wò data ɣesiaɣi ne device la bu alo data la gbã.
-
-**Ɣaɣla Storage** Ne wometsɔ ɣaɣlaŋlɔŋlɔ wɔe le gɔmedzedze me o la, wɔ ɣaɣlaŋlɔŋlɔ na wò device ƒe storage be nàxɔ wò data ɖe asi ne device la bu alo wofi.
-
-**Xɔtutu Screen Si Dedie** Zã xɔtutu screen si dedie, abe PIN, nyagbegbe, alo biometric authentication ene, be nàxe mɔ na mɔkpɔmɔkpɔ si me mɔɖeɖe mele o.
-
-**Tɔ Bootloader La Gbegbe Le Installation Megbe** Installation ƒe mɔnu si nye official la bia be wòa[vɔ bootloader la ƒe ɣeyiɣi vi aɖe ko](https://grapheneos.org/install/web#unlocking-the-bootloader) be wòaflash GrapheneOS, eye emegbe wòa[tɔe gagbɔŋutɔ hafi wòazãe](https://grapheneos.org/install/web#locking-the-bootloader) be verified boot bliboa nadzɔ. Vɔvɔ kple tɔtɔ siawo fũa zãlawo ƒe data katã, eyata wɔ backup gbã eye nàwɔ official ƒe afɔwo le wo ƒe ɖoɖo nu. Mègawɔ root na operating system si woɖoe o.
-
-**Ɖe App Ƒe Dzɔƒewo Ɖe Edzi** Ɖe appwo kple woƒe dzɔƒewo ƒe nyateƒe ɖe edzi be nàxe mɔ na software vɔ̃ ƒe installation.
-
-**Ɖo Browser Si Ɖe Ŋku Ɖe Ɣaɣla Ŋu** Bu browser si ɖe ŋku ɖe ɣaɣla ŋu, abe Brave browser, Firefox alo Bromite ene, zã be nàwɔ browsing dedie.
-
-**Kpɔ Apps Dzi Ɣesiaɣi** Kpɔ apps dzi le ɣeyiɣi vovovo me, eye nàɖe apps siwo mèzã alo mèka ɖe wo ŋu o la ɖa be attack surface la nasẽ ɖe edzi.
-
-**Ɖe Two-Factor Authentication (2FA) Dzi** Ɖe 2FA dzi na wò online accounts be dedienyenye ƒe akpa bubu nasɔ.
-
-**Nàwɔ Kpɔkplɔ Na Public Wi-Fi** Wòanɔ kplɔm ne èle gege ɖe public Wi-Fi networkwo ŋu, elabena woƒe dedienyenye ate ŋu nasẽ o. Zã VPN ne ehiã.
-
-**Nàwɔ Kpɔkplɔ Kple Location Data** Ɖe location tracking ƒe mɔxexe ɖe appwo ŋu, eye bu location spoofing dɔwɔnu [tools] aɖe zã ne ɣaɣla le wò nu vevie.
-
-**Nàwɔ Kpɔkplɔ Kple Link Kple Attachment Si Mènya O** Nàwɔ kplɔm kple link kple email attachment siwo mèbia o, elabena woate ŋu anye phishing ƒe agbagba alo malware.
-
-**Kpɔ Default Settings Dzi** Kpɔ default settings dzi nyuie eye nàtrɔ wo be woawɔ ɖeka kple wò ɣaɣla ƒe dzidzɔnuwo.
-
-**Hamea Ƒe Kpekpeɖeŋu** Wɔ ɖeka kple GrapheneOS ƒe hamea kple forums be nàkpɔ aɖaŋu, nyɔŋlɔɖiwo, kple dedienyenye ƒe aɖaŋu. Àte ŋu aka ɖe team la ŋu eye nànɔ nyɔŋlɔɖiwo kpɔm to [afi](https://grapheneos.org/contact) dzi be nàkpɔ contacts bubuwo.
-
-**Zã Official Installation Ƒe Mɔnu** GrapheneOS naa installation ƒe mɔnu eve si woɖea alɔ na wo oficiale. Userwo ate ŋu atia WebUSB-based installer la, si nyo na amehawo geɖe, alo woate ŋu ato command-line installation guide la me, si woɖo na amesiwo le mɔ̃wu ƒe nyanya me wu.
-
-## **Nuƒoƒo Ƒe Ɖoɖo**
-
-Le nyateƒe me la, GrapheneOS ƒe nu vevitɔe nye be wòana mobile operating system bubu si ɖea ŋku vevie ɖe eƒe userwo ƒe ɣaɣla kple dedienyenye ŋu, eye wòana wo nakpɔ ŋusẽ geɖe le woƒe digital agbe dzi, esi wònɔ apps siwo woɖo ɖe wo ŋu la kple ɖekawɔwɔ me. E nye dɔwɔƒe si ɖo eɖokui be yeatsɔ standard dzidzɔ aɖe aɖo mobile device ƒe dedienyenye kple ɣaɣla me le ɣeyiɣi sia si nyawo siawo le vevie ŋutɔ me.
-
-## Ɖepewo Siwo Kplɔe ɖo
-
-- [Secure Messengers](Secure_Messengers.md) — nyaɖoɖo ɣaɣla le device si woɖo anyi sesẽ dzi
-- [PGP Encryption](PGP_Encryption.md) — email kple file ƒe maxɔmaxɔ si woɣla
-- [VPN and DVPN](VPN_and_DVPN.md) — network-layer ɣaɣla le mobile dzi
-- [Web Browsers](Web_Browsers.md) — mobile browser ƒe tiatia kple eƒe ɖoɖo sesẽ
+- [Ame ƒe nya siwo wòɣa ɖo](/privacy-tools/secure-messengers): nya ɣaɣla ƒe ɖoɖo le mɔ̃ŋuɖoɖo si wòwɔ ŋusẽ dzi
+- [PGP ƒe ɣaɣlaŋlɔŋlɔ](/privacy-tools/pgp-encryption): email kple faɛl ƒe gatrɔƒe ɣaɣla
+- [VPN kple DVPN](/privacy-tools/vpn-and-dvpn): mobile dzi network ƒe akpa me ɣaɣla
+- [Browserwo](/privacy-tools/web-browsers): tia mobile browser eye nàwɔe be wòanɔ dedienɔnɔ me

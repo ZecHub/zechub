@@ -1,119 +1,69 @@
-# Zero to Zero Knowledge: Transparent vs Shielded İşlemler ve Unified Address
+# Zero to Zero Knowledge: Şeffaf ve Korumalı İşlemler ile Birleşik Adresler
 
-**Seri:** Zero to Zero Knowledge
+**Seri:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Zcash hakkında ilk kez bilgi ediniyorsanız, kullanılabilen iki tür işlem olduğunu göreceksiniz: **Transparent** ve **Shielded**.  
+Zcash iki tür işlem sunar: şeffaf ve korumalı işlemler. Ayrıca adresleri birleştiren Birleşik Adres adlı bir yöntem vardır. Bu sayfada aralarındaki fark, Birleşik Adresin nasıl oluşturulduğu ve cüzdanda nelere dikkat etmeniz gerektiği açıklanır.
 
-Bugün bunları öğrenecek ve #Zcash ekosistemindeki yeni özelliklerden biri olan **Unified Address** konusunu ele alacağız.
+## Şeffaf ve korumalı işlemler
 
----
+| | Şeffaf | Korumalı |
+|---|---|---|
+| Adresler | t-adresleri (Base58Check) | Korumalı bir havuzun adresleri (Sapling, Orchard ve sonraki havuzlar) |
+| Herkese açık olanlar | Bitcoin'de olduğu gibi gönderen, alıcı ve tutar | İşlemin geçerli olduğuna dair kanıt dışında hiçbir şey |
+| Gizlilik nasıl sağlanır | Sağlanmaz | Sıfır bilgi kanıtları |
 
-## Transparent vs Shielded İşlemler
+“Korumalı işlem”, adresleri korumalı bir havuza ait olan her türlü işlem anlamına gelir. Havuzlar arasında değer aktarımı, tutarı dışarıdan gözlemleyen birine gösterebilir. Bu nedenle havuz bakiyeleri takip edilir (bkz. [Turnike](/zcash-tech/the-turnstile)).
 
-- **Transparent İşlemler** **t-addresses** kullanır (Base58 kodlu). Her şey herkese açık şekilde görünür - tıpkı Bitcoin gibi.  
-- **Shielded İşlemler** **Sapling** veya **Orchard** havuzları için kodlanmış adresleri kullanır. Bunlar, sıfır bilgi ispatları kullanarak göndereni, alıcıyı ve miktarı gizler.
+## Adres türleri
 
-**Shielded Transaction**, Sapling/Orchard havuzları için kodlanmış adresler içeren her türlü işlemi ifade eder.
+| Tür | Kodlama | Notlar |
+|---|---|---|
+| Şeffaf | Base58Check | Bitcoin'deki gibi herkese açık |
+| Sapling | Bech32 | Korumalı |
+| Birleşik Adres (UA) | Bech32m | Birden fazla alıcıyı tek adreste birleştirir |
 
-![Transparent vs Shielded intro](/content-images/FpmW00HWIAIZpQD-a244cfd85d.webp)
+Her tür bir öncekinden daha uzundur; bu nedenle QR kodları da büyür.
 
-**Unified Addresses (UA'lar)**, shielded veya transparent işlemleri tek bir adres altında **birleştirmek** için tasarlanmıştır.
+## Birleşik Adres nasıl çalışır?
 
----
+UA, sahibinin desteklediği her havuz için bir alıcı içeren tek bir adrestir. Gönderenin cüzdanı kullanabileceği en uygun alıcıyı seçer; böylece gönderenin bir havuz seçmesi gerekmez.
 
-## Zcash'teki Adres Türleri
+Teknik ayrıntılarda (ZIP 316):
 
-Kullanımda olan 3 adres türü vardır:
+- Her alıcı **tür kodu**, **uzunluk** ve **adres verisi** olarak kodlanır.
+- Tür kodları şunlardır: `0x00` şeffaf (P2PKH), `0x01` şeffaf (P2SH), `0x02` Sapling, `0x03` Orchard.
+- Alıcılar birleştirilir ve ardından Bech32m ile kodlanır.
+- Bir UA en az bir korumalı alıcı içermelidir; böylece gizlilik her zaman kullanılabilir. Sprout adresleri UA'nın parçası olamaz.
 
-1. **(T) Transparent** – Base58  
-2. **(Z) Sapling** – Bech32  
-3. **(UA) Unified Address** – Bech32m  
+Tam belirtim: [ZIP 316: Birleşik Adresler](https://zips.z.cash/zip-0316). Ayrıca bkz. [Birleşik adresler](/zcash-tech/unified-addresses).
 
-Karakter sayısı (ve dolayısıyla QR kod boyutu) her türde artar.
+## Birleşik Adresler neden önemlidir?
 
-![Address types comparison](/content-images/FpmXe5bXsAEFeLY-704048927f.webp)
+- **Borsalar ve satıcılar için daha kolay.** Tek bir adres, her havuz için ayrı akışlar gerektirmeden korumalı yatırımları güvenle kabul edebilir.
+- **Geleceğe hazır.** Mevcut cüzdanları bozmadan veya kullanıcıların hâlihazırda kullandığı adresleri geçersiz kılmadan yeni havuzlar yeni alıcılar olarak eklenebilir.
+- **Varsayılan olarak korumalı.** Her UA korumalı bir alıcı içerdiğinden, UA kullanmak değeri korumalı havuzlara aktarır.
 
-![QR code size comparison](/content-images/FpmXmDwXoAIWxov-dfc8346ffc.webp)
+## Orchard ve Eylemler
 
----
+Orchard havuzu **Eylemleri** kullanıma sundu. Bir Eylem, Sapling tarafından ayrı Harcama ve Çıktı olarak ele alınanları tek bir değer taahhüdünde birleştirir. Bunun iki faydası vardır:
 
-## Unified Address Nasıl Çalışır
+- Bir işlemdeki tüm Eylemler **tek bir bağlantı noktasını** paylaşır; bu da üstveri sızıntısını azaltır.
+- Birleştirilmiş yapı, Halo 2 kanıt sisteminin optimize edilmesini sağlar.
 
-Adresler ve anahtarlar bir bayt dizisi olarak kodlanır (**Raw Encoding**).  
-Bir **Receiver Encoding**, belirli bir protokol kullanarak bir varlığı transfer etmek için gerekli tüm bilgileri içerir.
+Daira-Emma Hopwood, [Zcash](https://www.youtube.com/watch?v=f6UToqiIdeY) Güvenliğini Açıklamak başlıklı yazıda bağlantı noktası konumlarını açıklar (Zcon3).
 
-Bir Unified Address'in raw encoding'i, alıcıların encoding'lerinin (typecode, length, addr) birleşimidir:
+NU6.3 ağ yükseltmesinden bu yana Orchard havuzuna yeni girişler kapatılmıştır ve cüzdanlar fonları Ironwood havuzuna taşıyabilir. Her havuzun durumu için bkz. [Korumalı havuzlar](/using-zcash/shielded-pools).
 
-- UA: `0x03`  
-- Sapling: `0x02`  
-- Transparent: `0x01`  
+## Değer dengesi ve gizlilik
 
-**Önemli**: Her UA içinde **en az bir shielded ödeme adresi** bulunmalıdır. (Sprout adresleri, Canopy yükseltmesinden sonra artık desteklenmiyor.)
+Havuzlar arasındaki işlemler gibi bazı durumlarda tutar, dışarıdan gözlemleyen birine görünebilir. Her havuzda, homomorfik kriptografik taahhütlerden oluşturulan bir değer dengesi bulunur. Bu denge, havuzdaki toplam değeri kanıtlar ve sahteciliği önler. Bkz. [ZIP 209: Aralık Dışı Zincir Değer Havuzu Bakiyelerini Yasaklama](https://zips.z.cash/zip-0209).
 
-![UA encoding structure](/content-images/FpmYW1ZXgAAvALT-70903e29c6.webp)
+## Cüzdan seçimi
 
-Tam spesifikasyon: **[ZIP-316: Unified Addresses](https://zips.z.cash/zip-0316)**
+İşlemi göndermeden önce nelerin açığa çıkacağını gösteren ve güncel tutulan bir cüzdanı tercih edin. [Cüzdanlar](/wallets) sayfasındaki cüzdan karşılaştırmasında hangi cüzdanların güncel tutulduğu ve en yeni havuzları desteklediği listelenir. Artık güncel tutulmayan cüzdanlar ağ yükseltmelerini izleyemez ve yeni fonlar için kullanılmamalıdır.
 
----
+## Daha fazla okuma
 
-## Unified Address'in Faydaları
-
-- **Borsalar için daha kolay** - Artık shielded yatırma/çekme işlemlerini daha güvenli şekilde destekleyebilirler.  
-- **Geleceğe dayanıklı** - Yeni shielded havuzlar, cüzdanları bozmadan eklenebilir.  
-- **Varsayılan olarak Shielded** - Her UA en az bir shielded adres içerir, bu nedenle gizlilik her zaman kullanılabilir.
-
-Bu, daha fazla ZEC'in shielded havuza taşınmasına şimdiden yardımcı olan temel bir değişimdir.
-
----
-
-## Orchard İşlemleri ve Actions
-
-Orchard, **Actions** adı verilen yeni bir kavramı tanıttı:
-
-- Bir işlemdeki tüm Actions için **tek bir anchor** kullanarak metadata sızıntısını azaltırlar.  
-- (V4) Spend + Output alanlarını tek bir değer taahhüdünde birleştirirler.  
-- Bu, Halo2 ispat sisteminde performans optimizasyonlarını mümkün kılar.
-
-Daira, Anchor konumlarını açıklıyor (zcon3):
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/f6UToqiIdeY"
-    title="Zcon3"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
----
-
-## Value Balance ve Gizlilik
-
-Bazı durumlarda (ör. havuzlar arası işlemler) miktarlar dışarıdan bir gözlemci tarafından görülebilir. Ancak `valueBalanceSapling` ve `valueBalanceOrchard`, shielded havuzlardaki toplam ZEC'i kanıtlamak ve sahteciliği önlemek için **homomorphic commitments** kullanır.
-
-Daha fazlasını okuyun: [ZIP 209: Menzil Dışı Zincir Değer Havuzu Bakiyelerini Yasaklama](https://zips.z.cash/zip-0209)
-
----
-
-## Gelecekteki İyileştirmeler
-
-ECC ekibi, `zcashd` içinde (`z_sendmany` yerine geçecek) yeni RPC yöntemleri üzerinde çalışıyor; bunlar, kullanıcıların önerilen bir işlemi gizlilik özelliklerine göre önizlemesine ve kabul/reddetmesine olanak tanıyacak.
-
----
-
-## Tavsiye
-
-Bu ileti dizisi, başlangıçta gönder tuşuna basmadan önce gösterdiği işlem planı nedeniyle **YWallet**'a yönlendiriyordu. YWallet artık bakımı yapılmıyor ve Ironwood için güncellenmeyecek; dolayısıyla artık zinciri takip edemiyor. Bunun yerine [Cüzdanlar](https://zechub.wiki/wallets) sayfasından bakımı yapılan bir cüzdan seçin ve işleminiz gönderilmeden önce neleri açığa çıkaracağını size bildiren bir cüzdanı tercih edin.
-
-İşlem gizliliği üzerine harika makale: https://medium.com/@hanh.huynh/
-
----
-
-**ZecHub (@ZecHub) tarafından hazırlanan orijinal flood**  
-https://x.com/ZecHub/status/1628498645627666432
-
----
-
-*Bu sayfa, ZecHub wiki için orijinal Zero to Zero Knowledge flood'undan derlenmiştir.*
+- [Birleşik adresler](/zcash-tech/unified-addresses)
+- [Korumalı havuzlar](/using-zcash/shielded-pools)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): serinin tamamı

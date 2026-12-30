@@ -1,84 +1,58 @@
-# Guía del constructor para el hackatón de ZecHub
+# guía para desarrolladores de hackathons de ZecHub
 
-## En resumen
+Una breve guía práctica para crear algo que la gente use. Está escrita para quienes se inician en el desarrollo y participan en un hackathon de ZecHub o Zcash, desarrolladores de otros ecosistemas que son nuevos en Zcash y cualquiera que quiera convertir un proyecto de hackathon en algo duradero.
 
-- Conoce por qué estás construyendo antes de escribir código; la utilidad supera a la complejidad
-- Mantenlo simple; una idea pequeña bien ejecutada supera a una idea grande que queda sin terminar
-- Aprende pronto la pila de infraestructura de Zcash; es la parte más empinada de la subida
-- Si tu aplicación mueve fondos, debe funcionar en mainnet; constrúyela en testnet y luego demuéstrala en mainnet
-- La documentación y una demostración clara pueden importar más que el producto en sí
-- Ganar es una línea de salida; construye tu reputación y abre puertas en la comunidad
+## Antes de empezar a crear
 
-<br/>
+### Empieza por el porqué
 
-## Para quién es esto
+Antes de abrir el editor, ten claro qué problema estás resolviendo y por qué debería importarle a alguien. Una prueba sencilla es preguntarte: si lo que estás creando no existiera, ¿alguien lo echaría de menos? Crea algo que tú mismo usarías. La privacidad es la razón de ser de Zcash, así que entiende por qué es importante para las personas para las que estás creando y deja que eso dé forma a todo el proyecto.
 
-- Constructores primerizos que participan en un hackatón de ZecHub o Zcash
-- Desarrolladores [developers] de otros ecosistemas que son nuevos en Zcash
-- Cualquier persona que quiera convertir un proyecto de hackatón en algo duradero
+### Aprende primero la infraestructura
 
-<br/>
+La sorpresa más común para quienes desarrollan en otras cadenas es la curva de aprendizaje de la infraestructura de Zcash, no la programación. Dedica tiempo a entender cómo encajan las distintas partes antes de diseñar tu app. Empieza por la infraestructura básica, a menudo llamada Z al cubo: zebrad, un servidor ligero y una cartera. Después, familiarízate con las herramientas para desarrolladores:
 
-## Empieza por el porqué
+1. Lee la página para desarrolladores de la wiki en [zechub.wiki/desarrolladores](https://zechub.wiki/developers); es el primer lugar recomendado para empezar
+2. Explora zingolib y zingo-cli, cuyas llamadas cubren la mayoría de las necesidades de un proyecto en las distintas categorías
+3. Consulta librustzcash y la cartera de referencia ZODL para encontrar componentes básicos de bajo nivel
+4. Para un proyecto de FROST, usa frostd de Zcash Foundation y frost-core de crates.io, y apóyate en la IA para ayudarte con las definiciones, aunque usar FROST de forma segura requiere un esfuerzo y un tiempo considerables
 
-Antes de abrir tu editor, conoce qué problema estás resolviendo y por qué le importaría a alguien. Una buena prueba es simple: si aquello que estás construyendo no existiera, ¿alguien lo echaría de menos? Construye algo que usarías tú mismo. La privacidad [privacy] es la razón por la que existe Zcash, así que comprende por qué la privacidad importa a las personas para quienes estás construyendo y deja que eso dé forma a todo el proyecto.
+### Entiende qué significa la red principal
 
-<br/>
+Varias categorías requieren que tu app interactúe con la red principal de Zcash. En la práctica, esto significa que tu proyecto, o alguien que lo use —incluido un agente de IA—, envía o recibe fondos reales en la red principal, o que crea y mejora las herramientas que lo hacen posible. Si tu app realiza transacciones, debes demostrarlas en la red principal en tu entrega.
 
-## Aprende primero la pila
+Desarrolla en la red de pruebas mientras trabajas. La actividad en la red principal cuesta ZEC reales y solo será más cara con el tiempo, así que la red de pruebas es el lugar recomendado para iterar. Pásate a la red principal para la demostración final. Ten en cuenta un detalle al diseñar el flujo: cuando los fondos llegan a una dirección blindada, la cartera debe buscarlos y encontrarlos antes de que se puedan gastar, y ese escaneo tarda un poco. Incorpora esa breve espera en tu app en lugar de dar por sentado que los fondos recibidos están listos para usarse de inmediato.
 
-La sorpresa más común para los constructores de otras redes [chains] es la curva de aprendizaje de la infraestructura de Zcash, no la programación. Date tiempo para comprender cómo encajan las piezas antes de diseñar tu aplicación. Empieza con la pila central, a menudo llamada Z a la tercera: zebrad, un servidor ligero y una billetera [wallet]. Luego familiarízate con las herramientas de desarrollador:
+## Mientras desarrollas
 
-1. Lee la página para desarrolladores en la wiki en [zechub.wiki/developers](https://zechub.wiki/developers); es la primera parada recomendada
-2. Explora zingolib y zingo-cli, cuyas llamadas cubren la mayor parte de lo que un proyecto necesita en las distintas categorías
-3. Examina librustzcash y la billetera de referencia ZODL para componentes básicos de nivel inferior
-4. Para un proyecto de FROST, usa frostd de Zcash Foundation y frost-core de crates.io, y apóyate en la IA para obtener ayuda con las definiciones, aunque usar FROST de forma segura todavía requiere un esfuerzo y tiempo reales
+### Mantén la sencillez
 
-<br/>
+Una idea sencilla y bien ejecutada ha superado a una compleja muchas veces. Los jueces han visto cómo un concepto básico se imponía a un proyecto técnicamente más ambicioso en el mismo evento, porque resolvía un problema real y era fácil de entender. Abarca menos de lo que crees que puedes terminar. Pasar por alto detalles, abarcar demasiado y saltarse la investigación son errores que les cuestan premios a los participantes. Haz que tu proyecto sea fácil de entender y de ejecutar, desde el concepto principal hasta el primer comando.
 
-## Comprende qué significa mainnet
+### Elige una categoría menos concurrida
 
-Varias categorías requieren que tu aplicación interactúe con la mainnet de Zcash. En la práctica, esto significa que tu proyecto, o alguien que lo usa, incluido un agente de IA, envía o recibe fondos reales en mainnet, o que construye y mejora las herramientas que lo hacen posible. Si tu aplicación realiza transacciones [transactions], debes demostrarlas en mainnet en tu envío.
+Si quieres competir con menos participantes, las categorías más difíciles suelen tener menos proyectos simplemente porque menos personas se animan a intentarlas. La categoría de Contabilidad es una buena opción para principiantes que quieran evitar el trabajo con transacciones en cadena. FROST es potente y está infrautilizado, y constituye una base sólida para un proyecto. La comunidad no prescribe qué crear, así que es una decisión inteligente basarse en una herramienta capaz que el ecosistema ya tenga, en vez de empezar de cero.
 
-Construye en testnet mientras desarrollas. La actividad en mainnet cuesta ZEC reales y solo se volverá más cara con el tiempo, así que testnet es el lugar recomendado para iterar. Cambia a mainnet para la prueba final. Ten un detalle en mente al diseñar tu flujo: cuando los fondos llegan a una dirección blindada [shielded address], tu billetera tiene que escanearlos y encontrarlos antes de que puedan gastarse, y ese escaneo toma un poco de tiempo. Incorpora esa breve espera a tu aplicación en lugar de asumir que los fondos entrantes están listos para usar de inmediato.
+### Gana en los primeros 30 segundos
 
-<br/>
+Los revisores se forman una impresión rápidamente, así que la presentación, el tema y los elementos visuales tienen un peso importante, al igual que la originalidad de la solución. La documentación y una demostración clara no son cuestiones secundarias. Comunicar tu idea a veces es más importante que la idea misma, porque si nadie entiende lo que has creado, no puede tener éxito. La evaluación suele equilibrar la profundidad técnica, la experiencia de usuario, la originalidad y la utilidad práctica; una documentación sólida mejora todos estos aspectos.
 
-## Mantenlo simple
+## Después del hackathon
 
-Una idea simple y bien ejecutada ha superado muchas veces a una compleja. Los jueces han visto ganar un concepto básico frente a un proyecto técnicamente más ambicioso en el mismo evento, porque resolvía un problema real y era fácil de entender. Asume menos de lo que crees poder terminar. Pasar por alto detalles, definir un alcance demasiado grande y omitir la investigación son los errores que les cuestan premios a los constructores. Haz que tu proyecto sea fácil de entender y de ejecutar, desde el concepto central hasta el primer comando.
+Ganar no es el final del camino. Ganar fortalece tu portafolio y tu reputación, abre puertas en la comunidad y puede facilitar la obtención de financiación mediante propuestas.
 
-<br/>
-
-## Gana los primeros 30 segundos
-
-Los revisores se forman rápidamente una impresión fuerte, por lo que la presentación, el tema y los elementos visuales tienen un peso real, junto con lo novedosa que sea tu solución. La documentación y una demostración clara no son ideas secundarias. Comunicar tu idea a veces es más importante que la idea misma, porque si nadie entiende lo que construiste, no puede tener éxito. La evaluación suele equilibrar profundidad técnica, experiencia de usuario, originalidad y utilidad práctica, y una documentación sólida eleva todas ellas.
-
-<br/>
-
-## Observa las categorías más difíciles y con menos participantes
-
-Si quieres una competencia menos concurrida, las categorías más difíciles suelen tener menos inscripciones simplemente porque menos personas las intentan. La categoría de Contabilidad es una buena opción para principiantes que quieren evitar el trabajo con transacciones on-chain. FROST es potente y poco utilizado, y constituye una base sólida para un proyecto. La comunidad no prescribe qué construir, así que construir sobre una herramienta capaz que el ecosistema ya tiene, en vez de empezar desde cero, es una decisión inteligente.
-
-<br/>
-
-## Después del hackatón
-
-Ganar no es el final del camino. Ganar construye tu portafolio y reputación, abre puertas en la comunidad y puede conducir a financiación mediante propuestas.
-
-1. Lleva un proyecto sólido más lejos como una propuesta para el DAO de ZecHub o Zcash Community Grants, con una hoja de ruta, hitos y una justificación presupuestaria
-2. Mantente activo en la comunidad en el foro, Discord y X
-3. Únete a las reuniones de I+D de Arborist, publica ideas y pide comentarios
-4. Sigue construyendo aunque no ganes y mantente atento al próximo hackatón
-
-<br/>
+1. Lleva más lejos un proyecto sólido presentándolo como propuesta a la DAO ZecHub o a Zcash Community Grants, con una hoja de ruta, hitos y una justificación del presupuesto
+2. Mantente activo en la comunidad, en el foro, Discord y X
+3. Participa en las reuniones de I+D de Arborist, publica ideas y pide comentarios
+4. Sigue creando aunque no ganes y estate atento al próximo hackathon
 
 ## Páginas relacionadas
 
-- [Recursos para desarrolladores](https://zechub.wiki/developers) - la primera parada para los constructores de Zcash
-- [Zebra Nodo completo](https://zechub.wiki/zcash-tech/zebra-full-node) - el nodo en la base de la pila
-- [FROST](https://zechub.wiki/zcash-tech/frost) - firmas de umbral para proyectos avanzados
+- [Recursos para desarrolladores](/developers): el primer lugar al que acudir para quienes desarrollan con Zcash
+- [Nodo completo de Zebra](/zcash-tech/zebra-full-node): el nodo que sirve de base a la infraestructura
+- [FROST](/zcash-tech/frost): firmas de umbral para proyectos avanzados
 
-<br/>
 
-<small>Esta guía se elaboró a partir de las perspectivas de los colaboradores principales de ZecHub squirrel, Dismad y Tron.</small>
+<small>Esta guía se elaboró a partir de las aportaciones de los colaboradores principales de ZecHub squirrel, Dismad y Tron.</small>
+
+<small>Esta guía se elaboró a partir de las aportaciones de los colaboradores principales de ZecHub squirrel, Dismad y Tron.</small>

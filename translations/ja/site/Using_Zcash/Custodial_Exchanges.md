@@ -2,9 +2,9 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# <img src="/content-images/image-2024-02-03-173258092-a5440e5ee2.webp" alt="Alt Text" width="50"/>   カストディアル取引所（Custodial Exchanges）
+# <img src="/content-images/image-2024-02-03-173258092-a5440e5ee2.webp" alt="Alt Text" width="50"/>   カストディアル（Custodial）取引所（Exchanges）
 
-Ironwood は、2026年7月のネットワークアップグレード（network upgrade）で導入されたシールドされたプール（shielded pool）です。公開型（transparent）のtアドレスのみを扱う取引所はこれに関与しないため、該当なしと記載されています。取引所がシールドされたアドレスを扱っていても、どのプールを使用しているかを公表していない場合は、推測せずにその旨を記載しています。
+Ironwoodは、2026年7月のネットワークアップグレード（network upgrade）で導入されたシールドされた（shielded）プール（pool）です。公開型（transparent）のt-アドレス（t-addresses）のみを扱う取引所は、このプールに一切関与しないため、該当なしと記載しています。取引所がシールドされたアドレスを扱っているものの、どのプールを使用しているかを明示していない場合は、推測せずにその旨を記載しています。
 
 ---
 
@@ -16,9 +16,9 @@ Ironwood は、2026年7月のネットワークアップグレード（network u
 
 - ウェブサイト: [AltQuick](https://altquick.com/market/zcash-bitcoin/)
 - ペア: ZEC/BTC
-- 対応: 公開型（Transparent）
-- 入金時間: 約30分（24承認）
-- Ironwood: 該当しません。公開型アドレスのみです
+- 対応: 公開型
+- 入金時間: 約10分（24承認）
+- Ironwood: 該当なし、公開型アドレスのみ
 ___
 
 ### [Backpack](https://backpack.exchange)
@@ -29,9 +29,9 @@ ___
 
 - ウェブサイト: [Backpack](https://backpack.exchange)
 - ペア: ZEC/USDC | ZEC-PERP
-- 対応: 入金と出金が有効です。アドレスの種類（Address types）は明記されていません
-- 入金時間: 明記されていません
-- Ironwood: 明記されていません
+- 対応: 入金および出金に対応。アドレスの種類は記載なし
+- 入金時間: 記載なし
+- Ironwood: 記載なし
 ___
 
 ### [Binance](https://binance.com)
@@ -42,8 +42,8 @@ ___
 
 - ウェブサイト: [Binance](https://binance.com)
 - ペア: ALL/ZEC
-- 対応: 公開型（TEX Address Deposit）
-- 入金時間: 20分
+- 対応: 公開型（TEXアドレスへの入金）
+- 入金時間: 10分
 - Ironwood: 該当なし、公開型アドレスのみ
 ___
 
@@ -55,9 +55,9 @@ ___
 
 - ウェブサイト: [BitcoinVN](https://bitcoinvn.io)
 - ペア: BTC/ZEC, ETH/ZEC, USDT/ZEC, XMR/ZEC, LTC/ZEC, DASH/ZEC
-- 対応: 公開型 | シールドされた（zアドレスへの入金・出金）
-- 入金時間: 即時（ノンカストディアル・スワップ）
-- Ironwood: 明記されていません
+- 対応: 公開型 | シールドされた（z-アドレスへの入金・出金）
+- 入金時間: 即時（非カストディアルのスワップ）
+- Ironwood: 記載なし
 ___
 
 ### [Bitfinex](https://bitfinex.com)
@@ -69,7 +69,7 @@ ___
 - ウェブサイト: [Bitfinex](https://bitfinex.com)
 - ペア: ALL/ZEC
 - 対応: 公開型
-- 入金時間: 25分 
+- 入金時間: 9分
 - Ironwood: 該当なし、公開型アドレスのみ
 ___
 
@@ -82,7 +82,7 @@ ___
 - ウェブサイト: [Coinbase](https://coinbase.com)
 - ペア: ALL/ZEC
 - 対応: 公開型
-- 入金時間: 150分
+- 入金時間: 26分
 - Ironwood: 該当なし、公開型アドレスのみ
 ___
 
@@ -94,9 +94,9 @@ ___
 
 - ウェブサイト: [Gemini](https://gemini.com)
 - ペア: ALL/ZEC
-- 対応: 公開型 | シールドされたおよび統合型出金、2025年11月以降のOrchard
-- 入金時間: 50分 
-- Ironwood: シールドされた出金に対応、プールは明記されていません
+- 対応: 公開型 | Gemini発行の統合アドレス（Unified Address）へのシールドされた入金（2026年11月以降） | シールドされた出金および統合出金
+- 入金時間: 10分
+- Ironwood: シールドされた入金および出金に対応
 ___
 
 ### [HTX](https://www.htx.com)
@@ -105,13 +105,12 @@ ___
     <img src="/content-images/huobi-global-logo-82DAA48E43-seeklogo.co-bc59e6f286.webp" alt="Huobi Logo" width="200" height="100"/>
 </a>
 
-- ウェブサイト: [HTX](https://www.htx.com)（以前はHuobi）
+- ウェブサイト: [HTX](https://www.htx.com)（旧称Huobi）
 - ペア: ALL/ZEC
 - 対応: 公開型
-- 状態: ZEC 入金と出金は現在停止中です（HTXの公開API、2026年11月時点）。現物取引は引き続き掲載されています
-- 入金時間: 35分 
+- ステータス: ZECの入金および出金は現在停止中（HTXの公開APIによる、2026年11月）。スポット取引は引き続き掲載されています
+- 入金時間: 12分
 - Ironwood: 該当なし、公開型アドレスのみ
-
 ___
 
 ### [Kraken](https://kraken.com)
@@ -123,7 +122,7 @@ ___
 - ウェブサイト: [Kraken](https://kraken.com)
 - ペア: ALL/ZEC
 - 対応: 公開型
-- 入金時間: 60分
+- 入金時間: 21分
 - Ironwood: 該当なし、公開型アドレスのみ
 ___
 
@@ -136,11 +135,11 @@ ___
 - ウェブサイト: [KuCoin](https://kucoin.com)
 - ペア: ALL/ZEC
 - 対応: 公開型
-- 入金時間: 20分 
+- 入金時間: 7分
 - Ironwood: 該当なし、公開型アドレスのみ
 ___
 
-## [OKX（旧称 OKEx）](https://www.okx.com)
+## [OKX（旧称OKEx）](https://www.okx.com)
 
 <a href="https://www.okx.com">
     <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Official_logo_of_OKEx.png" alt="OKX logo (shown under its former OKEx branding)" width="200" height="100"/>
@@ -149,7 +148,7 @@ ___
 - ウェブサイト: [OKX](https://www.okx.com)
 - ペア: ALL/ZEC
 - 対応: 公開型
-- 入金時間: 25分 
+- 入金時間: 9分
 - Ironwood: 該当なし、公開型アドレスのみ
 ___
 
@@ -161,7 +160,7 @@ ___
 
 - ウェブサイト: [Robinhood](https://robinhood.com)
 - ペア: USD/ZEC | EUR/ZEC
-- 対応: 公開型tアドレスへの出金のみ。ZECへの入金には対応していません
+- 対応: 公開型t-アドレスへの出金のみ。ZECの入金には対応していません
 - 入金時間: 入金には対応していません
 - Ironwood: 該当なし、公開型アドレスのみ
 ___

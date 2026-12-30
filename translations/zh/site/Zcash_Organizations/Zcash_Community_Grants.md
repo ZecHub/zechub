@@ -1,96 +1,68 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Zcash_Community_Grants.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+# Zcash Community Grants
 
-# <img src="/content-images/ZCG-Circle-Logo-10-f41b8229ca.webp" alt="Alt Text" width="50"/>  Zcash Community Grants
+**Zcash Community Grants (ZCG)** 为独立团队提供资金，支持他们持续开展开发和其他有益于 Zcash 生态系统的工作。由 5 人组成的委员会负责审查申请，并决定资助哪些项目。ZCG 独立于 Electric Coin Company（现为 [ZODL](/zcash-organizations/zodl)），也独立于 [Zcash Foundation](/zcash-organizations/zcash-foundation)。
 
-## 使命宣言
+<OrgLinks items='[{"label": "Website", "href": "https://zcashcommunitygrants.org/"}, {"label": "Committee", "href": "https://zcashcommunitygrants.org/committee/"}, {"label": "Funded projects", "href": "https://docs.google.com/spreadsheets/d/1FQ28rDCyRW0TiNxrm3rgD8ai2KGUsXAjPieQmI1kKKg/edit?gid=135980745#gid=135980745"}]' />
 
-Zcash Community Grants 计划为进入 Zcash 生态系统的独立团队提供资金，以便为 Zcash 生态系统的公共利益开展重要的持续开发（或其他工作）。
+## 概览
 
-## 人员和团队
+| | |
+|---|---|
+| **决策方** | 由 5 名成员组成的委员会 |
+| **选出方式** | 由 Zcash Foundation 发起的 ZCAP 投票 |
+| **资金来源** | 根据 [ZIP 1016](https://zips.z.cash/zip-1016)，获得区块 [block] 补贴的 8%，直至 Zcash 第 3 次减半 [halving] |
+| **资金托管方** | [Financial Privacy Foundation](/zcash-organizations/financial-privacy-foundation)，负责支付拨款和里程碑款项 |
+| **申请方式** | 提交 GitHub issue，并在 Zcash 社区论坛发帖 |
 
-Zcash Community Grants 由一个委员会管理，目前由 5 人组成。该社区负责审查并批准希望基于 Zcash 协议进行构建的第三方团队提交的拨款（grant）申请。有关 [Team](https://zcashcommunitygrants.org/committee/) 的更多信息
+## 运作方式
 
-近期获 ZCG 批准的项目包括由 QEDIT 团队主导的 Zcash 屏蔽（shielded）资产（ZSA）。通过 Zcash 将 DeFi 引入 ZEC，并通过一项新的支付（payment）协议为 Zcash 主网增加额外功能。
+- **资金来源。** 这笔 8% 的资金流始于 NU6.1（ZIP 1016）的资金模型；此前的 [ZIP 1015](https://zips.z.cash/zip-1015) 资金流已到期。资金将持续发放至第 3 次减半。按照当前的区块间隔，届时区块高度为 4,406,400，预计在 2028 年 11 月前后。此后，除非有新的 ZIP 取代现有机制，否则这笔拨款将终止。
+- **托管。** FPF 以受限基金的形式接收并管理资金。委员会的资助决策无需获得 FPF 董事会批准，但如果某项决策会违反开曼群岛法律或 FPF 的报告义务，FPF 可以否决该决策。
+- **委员会。** 成员通过 ZCAP 选出，这是 Zcash Foundation 的投票机制。论坛上曾讨论过通过持币人投票选出部分席位的提案，但尚未通过。
+- **透明度。** ZCG 和 FPF 会发布仪表板 [dashboard]、会议纪要和报告。请参阅[已获资助项目列表](https://docs.google.com/spreadsheets/d/1FQ28rDCyRW0TiNxrm3rgD8ai2KGUsXAjPieQmI1kKKg/edit?gid=135980745#gid=135980745)，了解哪些项目已获批准。
 
-Zcash Media 的短纪录片以 Edward Snowden、Zooko 和 Deirdre Connolly 等知名 Zcash 用户为主角，旨在制作可被广泛分享的相关、有趣且具有教育意义的视频。
+## 资金争议
 
-Ledger 的硬件钱包集成可全面支持 Sapling 屏蔽交易（transaction），使 Zcash 能够被私密且安全地存储。此项工作由 Zondax 团队完成。
+2026 年 10 月，ZCG 的自动拨款机制未来走向成为公开讨论的话题。
 
-由 ZGo 开展的一套面向实体商店的简易一键式屏蔽支付及销售点系统 SDK。
+- **10 月 26 日。** Zcash 联合创始人 Sean Bowe 提交了一份提案草案，建议终止 ZCG 自动获得的 8% 份额，并在剩余拨款期限内将这笔资金转入[Network Sustainability Mechanism](https://shieldedlabs.net/nsm/)，同时不增加 ZEC 的供应量。ZCG 将保留现有资产，继续审批拨款并履行尚未完成的 commitment。占 12% 的持币人控制基金不会改变。该草案不属于 NU7 升级的一部分，要生效还需要未来进行一次网络升级 [network upgrade]。
+- **金库规模。** Bowe 表示 ZCG 持有的资金"超过 1.25 亿美元"。他的草案列出 91,452.98 枚 ZEC，以及约 880 万美元的美元计价资产；尚未支付的拨款负债 [grant] 为 240 万美元。ZEC 的美元价值会随价格变动。
+- **ZCG 自身的提案。** 10 月 29 日前后，ZCG 提出将其约 91,500 枚 ZEC 中的约 36,200 枚转入 NSM，并减少其在减半前仍可获得的拨款份额。受到批评后，ZCG 表示已决定不再推进该提案。
+- **其他想法。** Sean Bowe 和 Zooko 也提出了一项折中方案：终止 ZCG 的 8% 份额，将资金存入锁定基金，以供未来开发和法律辩护之用，并由 ZCG 向矿工 [miner] 储备金提供 50,000 枚 ZEC。
 
-全球大使计划帮助 Zcash 在国际范围内及世界各地的线下社区活动中获得更广泛的代表性。
+Zcash 没有链上 [on-chain] 投票机制来决定此事。资金流的变更须通过 ZIP 流程进行，持币人投票和社区意见仅作为咨询参考。请参阅[资金与治理 [governance] 概览](/zcash-community/zcash-governance)和[屏蔽持币人投票](/zcash-tech/shielded-coinholder-voting)。由于这场争论仍在持续，请查看论坛和 ZIPs 仓库，了解当前进展。
 
-还有更多项目已由 Zcash 拨款委员会审查，请查看已提交项目的 [完整更新列表](https://docs.google.com/spreadsheets/d/1FQ28rDCyRW0TiNxrm3rgD8ai2KGUsXAjPieQmI1kKKg/edit?gid=135980745#gid=135980745)。
-
-## 组织结构
-
-Zcash Community Grants 是独立于 Electric Coin Company 和 Zcash Foundation 的组织。
-
-## 资金
-
-根据 NU6.1 制定、由 [ZIP 1016](https://zips.z.cash/zip-1016) 确立的资金模式，Zcash Community Grants 获得区块（block）补贴的 8%。该资金流在较早的 [ZIP 1015](https://zips.z.cash/zip-1015) 资金流到期后开始，并将在当前区块间隔下 Zcash 的第 3 次减半（halving）、即区块 4,406,400 时结束。ZCG 使用这些资金支持 Zcash 生态系统中的独立团队。
-
-## 资源
-
-[Zcash 开发和治理（governance）](https://z.cash/zcash-development-and-governance/)
-
-
-
-
-## 如何通过 ZCG 提交拨款申请（GitHub + 社区论坛）
+## 如何申请
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/ItEwc1lzvzc"
-    title="如何通过 ZCG 提交拨款申请"
+    title="How to Submit a Grant Application via ZCG"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
+1. **准备提案。** 提供标题和申请人详情、问题及解决方案、带有时间表和里程碑的交付内容、预算和资金申请，以及相关经验和风险。
+2. **在 GitHub 上提交。** 在 Zcash Community Grants 仓库中新建 issue，并使用拨款申请模板。GitHub issue 是申请的正式记录。
+3. **在论坛发帖。** 在 Zcash Community Grants 分类下新建帖子，标题与 issue 相同，并附上简短摘要和 issue 链接。
+4. **参与审核。** 关注 issue 和帖子，并回答委员会及社区提出的问题。
+5. **结果。** 获批的提案将进入拨款和报告阶段。未获批的提案可以修改后再次提交。
 
-### 第 1 步：准备你的提案
-创建一份清晰的提案，包括：
-- 项目标题和申请人详情
-- 问题陈述和拟议解决方案
-- 交付成果、时间表和里程碑
-- 预算和资金请求
-- 相关经验和风险
+## 相关页面
 
----
+- [Financial Privacy Foundation](/zcash-organizations/financial-privacy-foundation)：托管并支付 ZCG 的资金
+- [持币人主导的追溯性拨款](/zcash-organizations/coinholder-directed-retroactive-grants)：独立的 12% 基金，由 ZEC 持有者决定如何分配
+- [资金与治理概览](/zcash-community/zcash-governance)：谁为 Zcash 提供资金并负责治理
+- [开发基金](/start-here/development-fund)：区块奖励如何为开发提供资金
+- [Shielded Labs](/zcash-organizations/shielded-labs)：致力于开发网络可持续性机制
 
-### 第 2 步：在 GitHub 上提交
-1. 前往 **Zcash Community Grants GitHub 代码库**
-2. 打开 **Issues** 标签页并点击 **New Issue**
-3. 选择合适的 **拨款申请模板**
-4. 填写所有必填字段并提交
+## 来源
 
-GitHub issue 是**官方申请记录**。
-
----
-
-### 第 3 步：创建社区论坛帖子
-1. 前往 **Zcash 社区论坛**
-2. 在 **Zcash Community Grants** 分类中创建新主题
-3. 使用与 GitHub issue 相同的标题
-4. 添加简短摘要，并包含**GitHub issue 的链接**
-
----
-
-### 第 4 步：参与审查
-- 关注 GitHub issue 和论坛主题
-- 回应 ZCG 委员会及社区提出的问题和反馈
-
----
-
-### 第 5 步：结果
-- 获批提案将进入资金发放和报告阶段
-- 未获批准的提案**可以**修改后重新提交
-
----
-
-**注意：**GitHub 是正式记录来源；论坛用于公开讨论。
+- [ZIP 1016](https://zips.z.cash/zip-1016) 和 [ZIP 1015](https://zips.z.cash/zip-1015)
+- [ZCG 和治理](https://forum.zcashcommunity.com/t/zcg-and-governance/53562)，Zcash 社区论坛
+- [Zcash 联合创始人提议终止拨款补贴](https://theblock.co/news/ecosystems/2026-10-27-zcash-co-founder-proposes-ending-grants-subsidy-citing-125-million-treasury-431847)，《The Block》，2026 年 10 月 27 日
+- [Zcash 拨款委员会提出 4600 万美元提案](https://cointelegraph.com/news/zcash-grants-46m-proposal-governance-backlash)，Cointelegraph，2026 年 10 月 30 日
+- [Zcash 拨款委员会撤回放弃 98,000 枚 ZEC](https://www.bankless.com/read/news/zcash-grants-committee-backs-down-on-plan-to-give-up-98-000-zec.md) 的计划，Bankless，2026 年 11 月 4 日

@@ -1,136 +1,135 @@
 # Zcash 資金調達とガバナンスの概要
 
-Zcashのオンチェーン資金調達モデル、ブロック報酬の仕組み、および主要組織の役割
+Zcashのオンチェーン資金調達モデル、ブロック報酬の仕組み、主要組織の役割
 
 ## 1. Zcashのブロック報酬の仕組み
 
-ZcashはProof-of-Workの暗号資産です。マイニングされたすべてのブロックでは、ネットワークアップグレードによって定められた固定のプロトコルルールに従い、**ブロック補助金**（新規に作成されるZEC）とトランザクション手数料が分配されます。
+Zcashはプルーフ・オブ・ワーク（Proof-of-Work）暗号資産です。マイニングされた各ブロックでは、ネットワークアップグレードで定められた固定のプロトコルルールに従って、**ブロック補助金**（新たに生成されるZEC）とトランザクション手数料が分配されます。
 
-- **現在のモデル（NU6.1 / 2025年11月24日以降）**  
-  分配は次のとおりです。
+### 現行モデル（NU8、2026年12月17日、ブロック3,685,000から）
 
-| 受取者                         | 割合       | 資金用途 / 状況                                                |
-|--------------------------------|------------|-------------------------------------------------------------|
-| マイナー                       | 80%        | マイナーへの直接ブロック報酬                                  |
-| Zcash Community Grants（ZCG）   | 8%         | コミュニティ助成金（およそ2028年まで継続）                    |
-| コインホルダー管理基金（Coinholder-Controlled Fund） | 12%        | 旧Lockboxの資金を原資とし、コインホルダーが助成金について投票します（[ZIP 1016](https://zips.z.cash/zip-1016)） |
+各ブロックで新たに生成されるZECは、次のように分配されます。
 
-- **NU6以前の歴史的な開発資金（2020年-2024年11月）**  
-  すべてのブロック補助金の20%は、開発組織へ直接配分されていました。
+| 受取先 | 割合 | 資金の用途 |
+|--|--|--|
+| マイナー | 80% | マイナーへの直接的なブロック報酬 |
+| 将来の開発・法的防衛基金ロックボックス | 8% | 将来の開発と法的防衛のために蓄積されます。分配の仕組みはまだ定められていません（[ZIP 1018](https://zips.z.cash/zip-1018)）。 |
+| コイン保有者管理基金 | 12% | ZIP 1016のルールに基づくエコシステム助成金。3回目の半減期まで継続します。 |
 
-  - 7% -> Electric Coin Company（ECC）/ Bootstrapプロジェクト  
-  - 5% -> Zcash Foundation（ZF）  
-  - 8% -> Zcash Community Grants（ZCG）
+**NU6以前（2020年から2024年11月まで）：** 各ブロック補助金の20%が開発組織に分配されていました。
 
-この20%の「開発資金」は、[ZIP 1015](https://zips.z.cash/zip-1015)（NU6、2024年11月）を通じて、8%のZCG + 12%のLockboxモデルに置き換えられました。2024年11月から2025年11月までの間、12%分は繰延開発資金ロックボックス（Deferred Dev Fund Lockbox）に蓄積され、使用する手段はありませんでした。
+- 7% → Electric Coin Company（ECC） / Bootstrapプロジェクト
+- 5% → Zcash Foundation（ZF）
+- 8% → メジャー助成金（現在のZcash Community Grants）
 
-### 現行モデル：ZIP 1016 - コミュニティおよびコイン保有者の資金調達モデル
-ZIP 1016（2025年2月作成）は、2025年11月24日にブロック3,146,400で[NU6.1](/zcash-tech/nu6-1)によってメインネット上で有効化されました（[ZIP 255](https://zips.z.cash/zip-0255)）。この提案では以下を行います。
-- ZCGへの8%の配分を継続します。
-- 12%のLockboxを「Coinholder-Controlled Fund」（既存のLockbox資金 + 継続する12%のブロック補助金を原資とする）へ転換しました。
-- 第3回半減期まで有効です（NU7によってブロックタイミングが変更された場合、ZIPによりその時期が変動する可能性があります）。
-- ZECコイン保有者が助成金に投票できるようにします（単純過半数、最低420,000 ZECの投票が必要）。
-- Key-Holder Organizations（現在はZFおよびShielded Labsを含み、助成金の文脈ではBootstrap/ECCも参照されています）に対し、法的合意およびコイン保有者の決定に拘束されるマルチシグを通じて支出を管理するよう求めます。
-- Lockboxの利用に関するZIP 1015のすべての要件（エコシステム助成金への資金提供）を維持します。
+### 資金調達モデルの変遷
 
-このモデルは、12%の配分に関して、組織管理型のガバナンス（Governance）からコイン保有者による直接ガバナンスへと移行するものです。ZIPプロセスや商標ルールは変更しません。
+- **NU6（2024年11月、[ZIP 1015](https://zips.z.cash/zip-1015)）：** 従来の基金を終了し、8%のZCG配分と、12%の繰延ロックボックス配分を創設しました。
+- **NU6.1（2025年11月、[ZIP 1016](https://zips.z.cash/zip-1016)）：** 12%の配分をコイン保有者管理基金に変更し、ロックボックスの残高を初期資金として割り当てました。
+- **NU7（2026年11月、[ZIP 214](https://zips.z.cash/zip-0214) rev 3）：** 25秒ブロックに対応するため、両方の終了ブロック高を6,132,390に変更し、ZCGアドレス一覧を更新しました（[ZIP 2008](https://zips.z.cash/zip-2008)）。
+- **NU8（2026年12月17日、ブロック3,685,000、[ZIP 1018](https://zips.z.cash/zip-1018)）：** ZCGの8%配分を終了しました。このブロック高から3回目の半減期まで、同じ8%が将来の開発・法的防衛基金ロックボックスに蓄積されます。また、ZCGから50,000ZECを一度だけ移動し、ネットワーク持続性メカニズムに充てることを定めています。
 
-## 2. 中核組織とその資金源
+12%のコイン保有者管理基金は、ZIP 1016に基づき、ブロック6,132,390まで継続します。新しいロックボックスの分配方法はまだ定められていません。ZIP 1018の現状は[zips.z.cash](https://zips.z.cash)をご覧ください。
 
-**Electric Coin Company（ECC）/ Bootstrapプロジェクト**  
-- Zcashの当初の創設者です（2016年）。  
-- 2024年11月まで、歴史的に開発資金の約7%を受け取っていました。  
-- 2026年1月、コアエンジニアリングおよびプロダクトチームはガバナンスをめぐる対立によりBootstrap/ECCを辞任し、Zcash Open Development Lab（ZODL）を設立しました。  
-- ECC/Bootstrapはもはやプロトコルから直接資金を受け取っておらず、主要開発チームも雇用していません。寄付、スポンサーシップ、および独自のトレジャリーに依存しています。  
-- 歴史的に重要な存在ですが、現在は積極的なプロトコル開発組織ではありません。  
--> 詳細プロフィール：[Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company)
+## 2. 主要組織と資金源
 
-**Zcash Open Development Lab（ZODL）**  
-- Bootstrap/ECCを離れた後、元のZcashプロトコルデベロッパー（コアECCエンジニアリングおよびプロダクトチーム）によって2026年1月に設立されました。  
-- a16z CryptoおよびCoinbase Venturesを含む主要投資家から、2,500万ドル超のシード資金を調達しました。  
-- Zcashプロトコルの当初の発明者およびデベロッパーから成るチームは、コアプロトコル開発、ZIPへの貢献、およびZashiからリブランドされたZodlモバイルウォレットを含むプライバシー重視のツールを継続しています。  
-- オンチェーンの直接的なプロトコル資金調達はなく、Zcashのプライバシーインフラの発展に注力するVC支援の独立ラボとして運営されています。  
--> 詳細プロフィール：[ZODL](https://zechub.wiki/zcash-organizations/ZODL)  
--> 公式サイト：[zodl.com](https://zodl.com/)
-  
+**Electric Coin Company（ECC） / Bootstrapプロジェクト**  
+![ECC](/content-images/image-2024-02-03-164918723-f59419848a.webp)  
+- Zcashの創設者（2016年）です。  
+- 2024年11月まで、開発基金の約7%を歴史的に受け取っていました。  
+- 2026年1月、コアチームが辞任し、ZODLを設立しました。ECC/Bootstrapは現在、プロトコル資金を受け取っておらず、主要な開発チームも雇用していません。  
+-> [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company)
+
+**Zcashオープン開発ラボ（ZODL）**  
+![ZODL](/content-images/198608b2-9059-4cb7-aeb8-9354971376fd-d67c2d46f5.webp)  
+- 2026年1月、旧ECCのエンジニアリングチームとプロダクトチームが設立しました。  
+- a16z CryptoやCoinbase Venturesなどの投資家から2,500万ドル超を調達しました。  
+- コアプロトコルの開発を継続し、Zodlウォレット（旧Zashi）を保守しています。オンチェーンのプロトコル資金は直接受け取っていません。  
+-> [ZODL](https://zechub.wiki/zcash-organizations/zodl) · [zodl.com](https://zodl.com/)
+
 **Zcash Foundation（ZF）**  
-- インフラ、ノードソフトウェア、研究、エコシステムの健全性に注力する独立した501(c)(3)非営利組織です。  
-- 歴史的に開発資金の5%を受け取っていました。  
-- NU6後はプロトコルからの直接資金を受け取っていません。寄付および助成金に依存しています。  
-- ECCから2019年に寄贈されたZcash商標を保有し、ガバナンスにおいて中心的な役割を果たしています。  
-- Zcash Community Advisory Panel（ZCAP）を運営し、コミュニティ投票の促進を支援しています。  
-- ZIP 1016の下でKey-Holder Organizationとして機能します。  
--> 詳細プロフィール：[Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation)  
--> 公式サイト：[zfnd.org](https://zfnd.org/)
+![ZF](/content-images/image-2024-02-03-165803028-2532c6c3ac.webp)  
+- 独立した501(c)(3)非営利団体です。Zebraを保守し、ZCAPを運営しています。  
+- 歴史的に開発基金の5%を受け取っていました。NU6以降、プロトコルから直接資金を受け取っていません。  
+- ZIP 1016に基づく鍵保有組織として活動しています。  
+-> [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation) · [zfnd.org](https://zfnd.org/)
 
 **Zcash Community Grants（ZCG）**  
-- Zcash Community Grantsプログラムは、Zcashエコシステムの公共善のために、重要な継続的開発やその他の活動を行う独立チームおよびプロジェクトに資金を提供しています。  
-- 助成金は、コミュニティ選出の委員会によって決定されます。  
-- Financial Privacy Foundationを通じて管理され、ブロック報酬の全8%を引き続き受け取ります（NU6後）。  
-- 助成金は、コミュニティに開かれた透明性の高い申請および投票プロセスを通じて授与されます。  
--> 詳細プロフィール：[Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants)  
--> 公式サイト：[zcashcommunitygrants.org/](https://zcashcommunitygrants.org/)
+- 独立したチームやプロジェクトに資金を提供する、コミュニティ選出の委員会です。  
+- NU8（2026年12月17日）まで、ブロック補助金の8%配分を受け取っていました。NU8以降、その配分は終了します。同じ8%はZIP 1018に基づき、将来の開発・法的防衛基金ロックボックスに蓄積されます。  
+-> [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants)
 
-**Financial Privacy Foundation（FPF）**  
-- ケイマン諸島で法人化された非営利組織です。  
-- プロトコルから8%のブロック補助金配分を直接受け取り（ZIP 1015に基づく）、Zcash Community Grantsプログラムに関するすべての法務、財務、および運営管理を担います。  
-- 支出、契約、コンプライアンスを含むZCGの運営に対し、包括的な組織構造および管理支援を提供します。  
-- ZCGはFPFの傘下で、自律的なコミュニティ選出組織として運営されています。  
--> 詳細プロフィール：[Financial Privacy Foundation](https://zechub.wiki/zcash-organizations/financial-privacy-foundation)  
--> 公式サイト：[financialprivacyfoundation.org/](https://www.financialprivacyfoundation.org/)
+Financial Privacy Foundation（FPF）  
+- ZCGの8%配分を管理していたケイマン諸島の非営利団体です。  
+- NU8以降、このプロトコル配分を受け取っていません。  
+-> [Financial Privacy Foundation](https://zechub.wiki/zcash-organizations/financial-privacy-foundation)
 
 **Shielded Labs**  
-- スイスを拠点とする、寄付で資金を賄う独立したZcash支援組織です。  
-- Development Fundまたはブロック報酬から直接的・間接的を問わず資金を受け取ったことがない、Zcashエコシステム初の組織です。  
-- ZEC保有者に利益をもたらす取り組みに注力し、Zcashの方向性を形成するうえで保有者の声を優先しています。  
-- Coinholder-Controlled Fundの管理に関して、ZIP 1016のKey-Holder Organizationとして機能します。  
-- プロトコル開発、ZIPプロセス、およびガバナンス（ZIP編集者の代表）に貢献しています。  
--> 詳細プロフィール：[Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs)  
--> 公式サイト：[shieldedlabs.net](https://shieldedlabs.net/)
+- スイスに拠点を置く、寄付で運営される独立組織です。開発基金やブロック報酬から資金を受け取ったことはありません。  
+- ZIP 1016に基づく鍵保有組織として活動しています。  
+-> [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs) · [shieldedlabs.net](https://shieldedlabs.net/)
+
+**Valar Group**  
+![Valar Group](/content-images/valar-group.webp)  
+- Dev Ojhaが率いる独立したエンジニアリンググループです。  
+- 注力分野は、プライベートなコイン保有者ガバナンス（シールド投票）、フルノードソフトウェア（Zakura、Project Tachyonと共同で主導）、PIR、プロトコルのスケーリングです。  
+- Ironwoodのアーキテクチャと形式検証に大きく貢献しています。開発基金から直接資金を受け取っていません。  
+-> [Valar Group](https://zechub.wiki/zcash-organizations/valar-group)
+
+Project Tachyon  
+![Project Tachyon](/content-images/project-tachyon.webp)  
+- Sean Boweが率いるスケーリングと暗号技術の取り組みです。  
+- 高スループットと、耐量子プライバシーへの道筋を目指し、オブリビアス同期と再設計されたシールドプロトコルを提案しています。Valar GroupとともにZakuraを共同で主導しています。  
+- まだリリースされた機能ではなく、NU7の一部でもありません。開発基金から直接資金を受け取っていません。  
+-> [Project Tachyon](https://zechub.wiki/zcash-tech/project-tachyon) · [tachyon.z.cash](https://tachyon.z.cash/)
 
 ## 3. ガバナンス - 意思決定の仕組み
 
-Zcashのガバナンスは、「オンチェーンのプロトコルルール」と「オフチェーンの社会的コンセンサス」を組み合わせたものです。
+Zcashのガバナンスは、「オンチェーンのプロトコルルール」と「オフチェーンの社会的コンセンサス」を組み合わせています。
 
-1. **ZIPプロセス（Zcash Improvement Proposals）**  
+1. **ZIPプロセス（Zcash改善提案）**  
    - 誰でもZIPを提出できます。  
-   - フォーラム、Discord、GitHubで公開討議が行われます。  
-   - 現在のZIP編集者は、Jack Grigg、Daira-Emma Hopwood、Kris Nuttycombe（個人の立場）、AryaとMarek（Zcash Foundation）、Mark HendersonとSam H. Smith（Shielded Labs）、Sean BoweとTal Derei（Project Tachyon）、およびDev Ojha（Valar Group）です。
-   - ZIPが承認されても、次回のネットワークアップグレードへの組み込みが自動的に予定されるわけではありません。コンセンサス（Consensus）に関わるZIPには展開計画と実装が必要であり、そのルールは指定されたネットワークアップグレードのブロック高で有効化されます。
+   - フォーラム、Discord、GitHubで公開討論が行われます。  
+   - 現在のZIP編集者は、Jack Grigg、Daira-Emma Hopwood、Kris Nuttycombe（個人としての資格）、AryaとMarek（Zcash Foundation）、Mark HendersonとSam H. Smith（Shielded Labs）、Sean BoweとTal Derei（Project Tachyon）、Dev Ojha（Valar Group）です。  
+   - ZIPの承認によって、次のネットワークアップグレードへの組み込みが自動的に予定されるわけではありません。コンセンサスZIPには、展開計画と実装が必要です。そのルールは、指定されたネットワークアップグレードのブロック高で有効になります。
 
-2. **商標契約（2019年-2024年）**  
-   - ECCは2019年にZcash商標をZFへ寄贈しました。  
-   - この契約では当初、新しいコンセンサスプロトコルを作成するネットワークアップグレードについて、ECCとZFの双方の合意が必要でした。  
-   - 2024年4月、ECCは終了の意向を発表し、2024年8月に正式な終了通知が発行されました。  
-   - 2025年時点で、ZFはZcash商標の唯一の管理者であり、エコシステムの分散化を反映した新たな寛容な商標ポリシーを採用しています。商標はもはやガバナンスの拒否メカニズムとして機能していません。
+2. **商標契約（2019-2024）**  
+   - ECCは2019年にZcashの商標をZFに寄贈しました。  
+   - 当初の契約では、新しいコンセンサスプロトコルを導入するネットワークアップグレードに、ECCとZF双方の合意が必要でした。  
+   - 2024年4月、ECCは契約終了の意向を発表し、2024年8月に正式な終了通知を発行しました。  
+   - 2025年時点で、Zcashの商標を管理するのはZFのみです。エコシステムの分散化を反映した、新しい許容的な商標ポリシーを採用しました。この商標は、ガバナンス上の拒否権としては機能しなくなりました。
 
-3. **Zcash Community Advisory Panel（ZCAP）**  
-   - エコシステムの専門家から成るボランティアグループです。  
-   - 重要な意思決定について、拘束力のないコミュニティ投票に利用されます。
+3. **Zcashコミュニティ諮問パネル（ZCAP）**  
+   - エコシステムの専門家によるボランティアグループです。  
+   - 主要な決定について、拘束力のないコミュニティ投票に利用されます。
 
-4. **オンチェーン承認**  
-   - ネットワークアップグレードは、あらかじめ決められたブロック高でアクティベートされます。互換性のあるソフトウェアを実行しているノードは、そのブロック高から新しいコンセンサスルールを適用します。アップグレードしないノードは、アップグレード前のコンセンサスブランチをたどり続ける可能性があり、その結果チェーン分岐が発生するおそれがあります。
+4. **オンチェーンでの批准**  
+   - ネットワークアップグレードは、あらかじめ定められたブロック高で有効になります。互換性のあるソフトウェアを実行するノードは、そのブロック高から新しいコンセンサスルールを適用します。アップグレードしないノードは、アップグレード前のコンセンサス分岐に従い続ける場合があり、チェーン分岐につながる可能性があります。
 
-5. **LockboxとZIP 1016**  
-   - 12%のLockbox資金は、2024年11月から2025年11月までプロトコル内で蓄積されました。  
-   - NU6.1により、これらの資金はCoinholder-Controlled Fundへ転換されました。このファンドは、コイン保有者による投票と、Key-Holder Organizations（現在はZFおよびShielded Labsが記載されています）によるマルチシグ管理によって運営されます。
+### コイン保有者管理基金と新しいロックボックス
 
-## 4. クイックリファレンス表 - 資金調達の変遷
+- 各ブロックで新たに生成されるZECの12%は、[ZIP 1016](https://zips.z.cash/zip-1016)に基づき、引き続きコイン保有者管理基金に分配されます。旧繰延ロックボックスを初期資金として割り当てられ、3回目の半減期（ブロック6,132,390）まで運用されます。
+- NU8（ブロック3,685,000）から、旧8%のZCG配分は将来の開発・法的防衛基金ロックボックスに蓄積されます（[ZIP 1018](https://zips.z.cash/zip-1018)）。このロックボックスの分配の仕組みはまだ定められていません。
+- 現行ルールについては、zips.z.cashのZIP文書が正式な根拠となります。
 
-| 期間             | マイナー | ECC/Bootstrap | ZF   | ZCG  | Lockbox | 注記                                       |
-|------------------|--------|---------------|------|------|---------|--------------------------------------------|
-| 2020年 - 2024年11月 | 80%    | 7%            | 5%   | 8%   | -       | 従来の開発資金                              |
-| 2024年11月 - 2025年11月 | 80% | 0%            | 0%   | 8%   | 12%     | NU6モデル + ZCG拡張                  |
-| 2025年11月 - 現在（ZIP 1016） | 80% | 0%   | 0%   | 8%   | 12%（Coinholder-Controlled） | NU6.1。第3回半減期まで。コイン保有者による投票 |
+### 資金調達の変遷：早見表
+
+| 期間 | マイナー | ECC/Bootstrap | ZF | ZCG / ロックボックス | コイン保有者基金 | 備考 |
+|--|--|--|--|--|--|--|
+| 2020年 – 2024年11月 | 80% | 7% | 5% | 8%（メジャー助成金） | - | 従来の開発基金（ZIP 1014） |
+| 2024年11月 – 2025年11月 | 80% | 0% | 0% | 8%（ZCG） | 12%（繰延ロックボックス） | NU6、ZIP 1015 |
+| 2025年11月 – 2026年12月17日 | 80% | 0% | 0% | 8%（ZCG） | 12%（コイン保有者管理基金） | NU6.1、ZIP 1016。NU7により終了ブロック高を6,132,390に変更。 |
+| 2026年12月17日 – 3回目の半減期 | 80% | 0% | 0% | 8%（将来の開発・法的防衛基金ロックボックス） | 12%（コイン保有者管理基金） | NU8、ZIP 1018。ZCG配分は終了し、8%が新しいロックボックスに入ります。 |
 
 ## 5. 関連リソース
 
-- 公式の資金調達解説 -> [z.cashのネットワーク資金調達セクション](https://z.cash/network/?funding=#funding)  
-- ZIP 1015（NU6の資金調達変更） -> [zips.z.cash/zip-1015](https://zips.z.cash/zip-1015)  
-- ZIP 1016（コイン保有者モデル、NU6.1から稼働中） -> [zips.z.cash/zip-1016](https://zips.z.cash/zip-1016)  
-- Zcash Improvement Proposals -> [zips.z.cash](https://zips.z.cash)  
+- 公式の資金調達解説 -> [Zcash NU6.1資金調達モデル](https://z.cash/upgrade/nu6-1/)
+- ZIP 1015（NU6資金調達の変更） -> [zips.z.cash/zip-1015](https://zips.z.cash/zip-1015)
+- ZIP 1016（NU6.1から実施されているコイン保有者モデル） -> [zips.z.cash/zip-1016](https://zips.z.cash/zip-1016)
+- ZIP 1018（NU8資金調達の変更） -> [zips.z.cash/zip-1018](https://zips.z.cash/zip-1018)
+- Zcash改善提案 -> [zips.z.cash](https://zips.z.cash)
 - Zcash Community Grantsポータル -> [zcashcommunitygrants.org](https://zcashcommunitygrants.org)
 
-## 6. Lockboxダッシュボード
+## 6. ロックボックスのダッシュボード
 
-ZecHubダッシュボードでは、LockboxおよびCoinholders fundにある現在のZEC額を[こちら](https://zechub.wiki/dashboard?tab=lockbox)で確認できます。
+ZecHubダッシュボードで、ロックボックスとコイン保有者基金にあるZECの現在の総額を[こちら](https://zechub.wiki/dashboard?tab=lockbox)で確認できます。

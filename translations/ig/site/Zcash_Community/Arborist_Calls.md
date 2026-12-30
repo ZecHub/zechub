@@ -1,58 +1,44 @@
 <a href="https://github.com/Zechub/zechub/edit/main/site/Zcash_Community/Arborist_Calls.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Ibe"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Arborist Calls
 
-Zcash Arborist Calls bụ ọgbakọ mmepe usorooru [protocol] na-eme ugboro ugboro, nke lekwasịrị anya n'ịhazi network upgrade, ọrụ mmejuputa consensus node, ihe ndabere e-akpa ego [wallet] na akụrụngwa [infrastructure], na nchọpụta usorooru.
+Arborist Calls bụ nzukọ mmepe usoro iwu [protocol] a na-eme ugboro ugboro, nke Zcash Foundation na-akwado. Ha na-elekwasị anya n'ime atụmatụ network upgrade, ọrụ mmejuputa node consensus, ndabere e-akpa ego [wallet] na akụrụngwa, yana nyocha usoro iwu. Onye ọ bụla nwere ike iso mkparịta ụka ahụ, a na-edekọkwa oku ọ bụla.
 
-Ọ bụ Arborist Calls na-elekọta ibe gọọmentị nke Zcash Foundation:
+<LinkButton href="/arborist-calls" label="Search the call archive" emphasis="strong" />
 
-**[https://zfnd.org/arborist-calls/](https://zfnd.org/arborist-calls/)****
+<OrgLinks items='[{"label":"Foundation page","href":"https://zfnd.org/arborist-calls/"},{"label":"Meeting notes","href":"https://github.com/ZcashCommunityGrants/arboretum-notes"},{"label":"YouTube playlist","href":"https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"},{"label":"Zcash R&D Discord","href":"https://discord.gg/xpzPR53xtU"},{"label":"Community forum","href":"https://forum.zcashcommunity.com/"}]' />
 
-<p>
-  <a
-    href="/arborist-calls"
-    className="inline-flex items-center rounded-lg bg-yellow-400 px-4 py-2 font-semibold text-black hover:bg-yellow-300"
-  >
-    Chọọ n'ebe nchekwa ọkpụkpọ
-  </a>
-</p>
+## Ihe a na-atụle n’oku ndị a
 
-## Otu Esi Eso
+- Atụmatụ network upgrade na nhazi mbugharị ya
+- Nsogbu mmejuputa node consensus
+- Ndabere akụrụngwa e-akpa ego, SDK na lightwallet
+- Nnyocha usoro iwu na atụmatụ ndị e nyefere n'ihu ọha
 
-Ọkpụkpọ ndị a na-agbanwe n'etiti oge abụọ a na-eme ugboro ugboro, ka ndị na-enye aka nọ na mpaghara dị iche iche nwee ike isonye. Jiri ibe gọọmentị Zcash Foundation maka faịlụ kalenda na njikọ Zoom dị ugbu a:
+## Ndekọ
 
-- Oge **15:00 UTC**
+<VideoCarousel list="PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G" label="Recordings from the Zcash Foundation channel" compact="true" />
 
-Ibe Foundation bụ isi mmalite eziokwu maka njikọ ndebanye aha, faịlụ kalenda, na ohere ịbanye n'ọgbakọ n'ihi na njikọ ọgbakọ nwere ike ịgbanwe.
+## Otu esi esonye
 
-## Notes, Atụmatụ Ọgbakọ, na Ndekọ
+Oku ndị a na-agbanwe n’etiti oge abụọ a na-eme ugboro ugboro ka ndị ntinye aka nọ na mpaghara dị iche iche nwee ike isonye. Otu n’ime oge ndị ahụ bụ **15:00 UTC**. Ibe [Zcash Foundation nke Arborist Calls](https://zfnd.org/arborist-calls/) bụ ebe a ga-enweta ozi ziri ezi gbasara faịlụ kalenda, ndebanye aha na njikọ nzukọ, n’ihi na njikọ ndị ahụ nwere ike ịgbanwe.
 
-- Atụmatụ ọgbakọ na minutes zuru ezu: [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes)
-- Ebe nchekwa a pụrụ ịchọ na wiki a: [Arborist Calls ebe nchekwa](/arborist-calls)
-- Ndekọ ndị na-adịbeghị anya: [Zcash ndepụta ọkpụkpọ Arborist Call](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G)
-- Mkparịta ụka R&D nke Zcash: [Zcash R&D Discord](https://discord.gg/xpzPR53xtU)
-- Mkparịta ụka ogologo: [Zcash Community Forum](https://forum.zcashcommunity.com/)
+## Notes na usoro ihe omume
 
-## Onye Kwesịrị Iso
+- [ndetu arborist](https://github.com/ZcashCommunityGrants/arboretum-notes): usoro ihe omume zuru ezu na ndekọ nzukọ
+- [Arborist Calls ebe nchekwa](/arborist-calls): ndepụta a pụrụ ịchọ nke oku niile dị na wiki a, tinyere ndetu ha
+- [Zcash Ndepụta ọkpụkpọ oku Arborist](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G): ndekọ dị na YouTube
 
-Arborist Calls bara uru maka:
+## Ndị kwesịrị ịga
 
-- Ndị injinia usorooru na ndị nchọpụta
-- Ndị mmepe node, e-akpa ego, SDK, na akụrụngwa lightwallet
-- Ndị natara ikike ndị ọrụ ha metụtara consensus, network upgrade, ma ọ bụ ihe ndabere usorooru
-- Ndị otu obodo chọrọ ịgbaso mkpebi teknụzụ a na-eme n'ihu ọha
+- Ndị injinia na ndị nyocha usoro iwu
+- Ndị mmepe [developer] akụrụngwa node, e-akpa ego, SDK na lightwallet
+- Ndị natara ikike [grant] ndị ọrụ ha metụtara consensus, network upgrade ma ọ bụ ndabere usoro iwu
+- Ndị otu obodo chọrọ iso mkpebi teknụzụ a na-eme n'ihu ọha
 
-## Ndepụta Ọkpụkpọ
+## Soro mkparịta ụka ahụ
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=lFFtNRmUsdmSQ1qM&list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"
-    title="Zcash Ndepụta Ọkpụkpọ Arborist Call"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+- [Zcash R&D Discord](https://discord.gg/xpzPR53xtU)
+- [Zcash Community Forum](https://forum.zcashcommunity.com/) maka mkparịta ụka sara mbara

@@ -9,7 +9,7 @@
 > **Público:** principiantes que han leído los artículos 0 al 5. Aquí es donde todo se conecta.
 > **Con qué te quedarás:** un modelo mental completo y correcto de una transacción blindada Zcash, con cada concepto de la serie en su lugar adecuado y cada ciclo del artículo 0 cerrado.
 
-Comenzamos, en [Artículo 0](article-0-shielded-transaction.md), con una paradoja y una historia sobre sobres sellados en un tablero público. Después dedicamos cinco artículos a construir las piezas: campos finitos, curvas elípticas, compromisos [commitments], árboles de Merkle y pruebas zero-knowledge [zero-knowledge proofs]. Ahora las unimos y observamos cómo funciona un pago privado real, de principio a fin.
+Comenzamos, en [Artículo 0](../article-0/article-0-shielded-transaction), con una paradoja y una historia sobre sobres sellados en un tablero público. Después dedicamos cinco artículos a construir las piezas: campos finitos, curvas elípticas, compromisos, árboles de Merkle y pruebas zero-knowledge. Ahora las unimos y observamos cómo funciona un pago privado real, de principio a fin.
 
 ---
 

@@ -4,116 +4,154 @@
 
 # Sapling
 
-> Sapling ilianza kutumika kwenye mainnet ya Zcash katika block 419,200 (Oktoba 29, 2018, 02:15 UTC).
+Sapling ilianza kufanya kazi kwenye mainnet ya Zcash katika block ya 419,200 (Oktoba 29, 2018, 02:15 UTC).
 
-Mtakachojifunza: Sapling ilifanya malipo ya Zcash ya faragha [private] kuwa ya haraka na mepesi vya kutosha kutekelezwa kwenye simu au hardware wallet.
+> **Rekodi ya kihistoria.** Ukurasa huu unaeleza Sapling jinsi ilivyokuwa ilipoanza kutumika Oktoba 29, 2018. Maboresho ya baadaye ya mtandao huenda yalibadilisha sheria hizi. Kwa hali ya sasa, angalia [Maboresho ya Mtandao](/start-here/network-upgrades).
 
-Sapling ilikuwa uboreshaji wa pili mkubwa wa mtandao [network upgrade] wa Zcash, uliowashwa katika maadhimisho ya pili ya Zcash. Ilikuwa hard fork ya makubaliano [consensus] iliyojenga upya jinsi miamala ya faragha [shielded] inavyoundwa. Utekelezaji umefafanuliwa na ZIP 205, kanuni mpya za sahihi za muamala [transaction signature] na ZIP 243, na zote zinajengwa juu ya ZIP 200, utaratibu wa uboreshaji wa mtandao. Maelezo kamili yapo katika Uainishaji wa Itifaki wa Zcash. Electric Coin Company ilijenga uboreshaji huu na kutoa toleo la kwanza lililounga mkono uboreshaji huo, zcashd 2.0.0, mnamo Agosti 2018. On-chain, mtandao hutambua kanuni za Sapling kwa kitambulisho chake cha tawi la makubaliano.
+Sapling ulikuwa uboreshaji mkuu wa pili wa mtandao wa Zcash, ulioanza kutumika katika maadhimisho ya miaka 2 ya Zcash. Ulikuwa hard fork ya makubaliano iliyobuni upya jinsi miamala ya faragha inavyoundwa. Utekelezaji wake umefafanuliwa katika ZIP 205, sheria mpya za sahihi za miamala katika ZIP 243, na zote mbili zimejengwa juu ya ZIP 200, utaratibu wa uboreshaji wa mtandao. Maelezo kamili yanapatikana katika Zcash Maelezo ya Itifaki. Electric Coin Company ilitengeneza uboreshaji huo na kutoa toleo la kwanza lililounga mkono, zcashd 2.0.0, mnamo Agosti 2018. Kwenye mnyororo, mtandao hutambua sheria za Sapling kwa kutumia kitambulisho cha tawi la makubaliano.
 
-Kwa nini hili ni muhimu. Kabla ya Sapling, kufanya malipo ya faragha ya kweli kulimaanisha kusubiri dakika huku kompyuta yako ikitumia gigabaiti za kumbukumbu kuunda thibitisho [proof]. Hilo lilikuwa polepole sana na zito sana kwa watu wengi, hivyo watumiaji wengi, masoko ya kubadilishana sarafu, na maduka waliepuka miamala ya faragha na kutuma ZEC waziwazi badala yake. Sapling ilipunguza kazi hiyo hadi sekunde chache na takribani megabaiti 40 za kumbukumbu. Mabadiliko hayo pekee ndiyo yaliyofanya matumizi ya ZEC ya faragha yawe ya vitendo katika maisha ya kila siku, kwenye simu za kawaida na hardware wallet.
+## Kwa muhtasari
 
-## Kwa ufupi
+| | |
+|---|---|
+| **Ilianza kutumika** | Block ya 419,200 ya mainnet, Oktoba 29, 2018, 02:15 UTC |
+| **Pia huitwa** | Uboreshaji wa Mtandao wa 2, uboreshaji wa pili wa mtandao wa Zcash |
+| **Uliotekelezwa kupitia** | [ZIP 205](https://zips.z.cash/zip-0205), pamoja na [ZIP 243](https://zips.z.cash/zip-0243) kwa sahihi za miamala; ulitolewa katika zcashd 2.0.0 (Agosti 2018) |
+| **Kitambulisho cha tawi la makubaliano** | 76b809bb |
+| **Mabadiliko makuu** | Saketi za Spend na Output, anwani mseto, funguo za kutazama, utoaji wa thibitisho kutenganishwa na utiaji sahihi |
+| **Gharama kwa muamala wa faragha** | Sekunde chache na takriban MB 40 za kumbukumbu, kulingana na Electric Coin Company |
+| **Usanidi unaoaminika** | Sherehe ya awamu mbili ya washiriki wengi (Powers of Tau, kisha MPC ya Sapling) |
 
-- Sapling ilikuwa uboreshaji wa pili mkubwa wa mtandao wa Zcash, uliowashwa kwenye block 419,200 (Oktoba 29, 2018, 02:15 UTC) — maadhimisho ya pili ya Zcash.
-- Ilijenga upya miamala ya faragha [shielded transactions] kwa kutumia circuit mbili zilizoundwa mahususi (Spend na Output), ikibadilisha circuit moja ya polepole ya JoinSplit ya Sprout (ZIP 205, ZIP 243).
-- Matokeo: Uundaji wa thibitisho [proof construction] ulipungua kutoka dakika na gigabaiti za kumbukumbu hadi sekunde chache na takribani MB 40 — uzito unaofaa kwa simu na hardware wallets.
-- Vipengele vipya: Anwani mseto [diversified addresses] (anwani nyingi za malipo zisizoweza kuhusishwa kutoka kwa ufunguo mmoja), funguo za kutazama [viewing keys] kwa ufikiaji wa ukaguzi pekee, na kutenganishwa kwa uthibitishaji na kutiwa sahihi.
-- Vigezo vyake vilitokana na sherehe ya pande nyingi ya awamu mbili (Powers of Tau + Sapling MPC); usalama unadumu iwapo hata mshiriki mmoja alikuwa mwaminifu.
+## Kwa nini ni muhimu
 
-## Mlinganisho wa kielelezo
+Kabla ya Sapling, kufanya malipo ya faragha kweli kulimaanisha kusubiri dakika kadhaa huku kompyuta yako ikitumia gigabaiti za kumbukumbu kujenga thibitisho. Hilo lilikuwa polepole mno na lilihitaji rasilimali nyingi mno kwa watu wengi, kwa hiyo watumiaji wengi, masoko ya kubadilishana sarafu na maduka hawakutumia miamala ya faragha, na badala yake walituma ZEC waziwazi. Sapling ilipunguza kazi hiyo hadi sekunde chache na takriban megabaiti 40 za kumbukumbu. Mabadiliko hayo pekee ndiyo yaliyofanya ZEC za faragha zitumike kwa vitendo katika maisha ya kila siku, kwenye simu za kawaida na hardware wallets.
 
-Sprout alikuwa mjumbe binafsi aliyebeba kila barua kote nchini kwa mikono — kwa faragha kamili [private], lakini polepole na kwa kuchosha. Sapling ilimgeuza mjumbe huyo kuwa mwendesha baiskeli mwenye mkoba mwepesi: bado kwa faragha, lakini mwenye kasi ya kutosha kwa uwasilishaji wa kila siku. Na funguo mpya za kutazama [viewing keys] ni kama kumpa mkaguzi dirisha wazi la kuangalia daftari la kumbukumbu la mjumbe bila kamwe kukabidhi funguo za mizigo.
+## Mfano wa kufananisha
 
-## Nini kilibadilika
+Sprout alikuwa mjumbe wa siri aliyebeba kila barua kwa miguu kuvuka nchi nzima — faragha kabisa, lakini polepole na yenye kuchosha. Sapling alimfanya mjumbe huyo huyo awe mwendesha baiskeli mwenye mkoba mwepesi: bado ni wa faragha, lakini sasa ana kasi ya kutosha kwa usafirishaji wa kila siku. Na funguo mpya za kutazama ni kama kumpa mkaguzi dirisha wazi la kuona daftari la kumbukumbu la mjumbe bila kumpa kamwe funguo za shehena.
 
-Kiini cha Sapling ni njia ya haraka zaidi ya kuunda thibitisho la maarifa sifuri [zero-knowledge proof] linalodumisha faragha ya muamala wa faragha. Muundo wa awali wa Sprout ulitumia circuit moja ya kuthibitisha (circuit ya JoinSplit) iliyokuwa polepole na kutumia kumbukumbu nyingi. Sapling iliibadilisha kwa circuit mbili zilizoundwa mahususi, circuit ya Spend na circuit ya Output, zilizoelezwa katika Uainishaji wa Itifaki wa Zcash. Matokeo yake ni kupungua kubwa kwa gharama. Kwa kila Electric Coin Company, muamala wa faragha unaweza kuundwa kwa sekunde chache tu kwa kutumia takribani megabaiti 40 za kumbukumbu. Kigezo cha kabla ya Sapling cha Sprout kilikuwa kizito zaidi, kikihitaji dakika na gigabaiti kadhaa za kumbukumbu (takwimu hizi za upande wa Sprout ni kigezo kinachonukuliwa sana cha makadirio).
+
+## Yaliyobadilika
+
+Kiini cha Sapling ni njia ya haraka zaidi ya kujenga thibitisho la maarifa sifuri linaloweka muamala wa faragha kuwa wa siri. Muundo wa awali wa Sprout ulitumia saketi moja ya kutoa thibitisho (saketi ya JoinSplit), ambayo ilikuwa polepole na ilitumia kumbukumbu nyingi. Sapling iliibadilisha kwa saketi mbili zilizoundwa kwa kazi mahususi, saketi ya Spend na saketi ya Output, zilizoelezwa katika Zcash Maelezo ya Itifaki. Matokeo yake ni kupungua kwa kiasi kikubwa kwa gharama. Kulingana na Electric Coin Company, muamala wa faragha unaweza kutengenezwa kwa sekunde chache tu na kwa kutumia takriban megabaiti 40 za kumbukumbu. Kiwango cha msingi cha Sprout kabla ya Sapling kilihitaji rasilimali nyingi zaidi, takriban dakika kadhaa na gigabaiti kadhaa za kumbukumbu (takwimu za upande wa Sprout ni za kukadiria, na ukurasa huu hautoi chanzo halisi cha takwimu hizo).
 
 ![Sprout versus Sapling shielded transaction cost](/content-images/sapling-before-after-a045b0b48f.webp)
 
 ## Funguo mpya
 
-Sapling pia ilianzisha seti mpya ya anwani za faragha na funguo. Ufunguo mmoja unaweza kutoa anwani nyingi tofauti, ambazo ni anwani tofauti za malipo ambazo mtazamaji wa nje hawezi kuzihusisha na nyingine. Sapling pia iliongeza funguo za kutazama [viewing keys]: ufunguo kamili au wa kutazama unaoingia humwezesha mtu kushiriki uwezo wa kuona maelezo ya miamala ya pochi bila kukabidhi uwezo wa kutumia pesa zake. Hilo ni muhimu kwa ukaguzi, uhasibu, au kuthibitisha tu kwamba malipo yalifanywa.
+Sapling pia ilianzisha seti mpya ya anwani na funguo za faragha. Ufunguo mmoja unaweza kuzalisha anwani nyingi mseto, ambazo ni anwani tofauti za malipo ambazo mtazamaji wa nje hawezi kuzihusisha. Sapling pia iliongeza funguo za kutazama: ufunguo kamili au ufunguo wa kutazama unaoingia hukuwezesha kushiriki uwezo wa kuona maelezo ya miamala ya pochi bila kumpa mtu uwezo wa kutumia pesa zake. Hili ni muhimu kwa ukaguzi, uhasibu au kuthibitisha tu kwamba malipo yalifanyika.
 
-Mabadiliko yanayohusiana ni kwamba Sapling ilitenganisha kazi ya kuunda thibitisho na kazi ya kusaini muamala. Kifaa kinachounda thibitisho la maarifa sifuri hakihitaji tena kuwa kifaa kinachoshikilia mamlaka ya kutumia pesa. Utenganishaji huu ndio unaoruhusu hardware wallet kuweka ufunguo wako wa kutumia pesa [spending key] kando huku kifaa tofauti kikifanya kazi nzito zaidi ya kuthibitisha.
+Mabadiliko mengine yanayohusiana ni kwamba Sapling ilitenganisha kazi ya kujenga thibitisho na kazi ya kutia sahihi muamala. Kifaa kinachounda thibitisho la maarifa sifuri hakihitaji tena kuwa kifaa chenye mamlaka ya kutumia pesa. Utenganisho huu ndio unaowezesha hardware wallet kuhifadhi ufunguo wako wa kutumia pesa ukiwa umetengwa, huku kifaa kingine kikifanya kazi nzito zaidi ya kutoa thibitisho.
 
 ![Proving device hands the proof to a separate signing device](/content-images/sapling-decoupled-spend-6fceca13a2.webp)
 
 ## Usanidi unaoaminika
 
-Circuit za Sapling zinategemea seti ya vigezo vya umma ambavyo vilipaswa kuzalishwa kwa uangalifu. Ikiwa mhusika mmoja angevitoa peke yake na kuhifadhi data ya siri iliyosalia (“taka zenye sumu”), mhusika huyo angeweza kughushi mathibitisho. Ili kuepuka hili, vigezo vilitokana na sherehe ya awamu mbili yenye wahusika wengi. Awamu ya 1, iitwayo Powers of Tau, haikutegemea circuit yoyote, ikimaanisha haikufungamanishwa na circuit mahususi za Sapling. Awamu ya 2, Sapling MPC, ilihusu circuit mahususi. Kila awamu hubaki salama mradi angalau mshiriki mmoja alikuwa mwaminifu na kuharibu taka zake zenye sumu, hivyo sherehe hushindwa tu ikiwa kila mshiriki atashirikiana kwa siri.
+Saketi za Sapling zinategemea seti ya vigezo vya umma ambavyo vilihitaji kuzalishwa kwa uangalifu. Ikiwa mhusika mmoja angevizalisha peke yake na kuhifadhi data ya siri iliyobaki (“taka zenye sumu”), mhusika huyo angeweza kughushi mathibitisho. Ili kuzuia hili, vigezo hivyo vilitokana na sherehe ya awamu mbili iliyohusisha washiriki wengi. Awamu ya 1, iliyoitwa Powers of Tau, haikuhusishwa na saketi yoyote mahususi, yaani, haikufungamana na saketi mahususi za Sapling. Awamu ya 2, MPC ya Sapling, ilihusishwa na saketi mahususi. Kila awamu hubaki salama mradi tu angalau mshiriki mmoja alikuwa mwaminifu na akaharibu taka zake zenye sumu; kwa hiyo, sherehe hushindwa tu ikiwa kila mshiriki atashirikiana na wengine kufanya udanganyifu.
 
-## Jinsi ilivyowashwa
+## Jinsi ilivyoanza kutumika
 
-Sapling ilifuata Overwinter, uboreshaji wa Juni 2018 uliotayarisha utaratibu wa uboreshaji wa mtandao. Electric Coin Company iliweka urefu wa uanzishaji wa mainnet katika zcashd 2.0.0, iliyotolewa mnamo Agosti 2018, na mtandao ulibadilika hadi kanuni za Sapling wakati block 419,200 ilipochimbwa. On-chain, wakati huo huwekwa alama na kitambulisho cha tawi la makubaliano cha Sapling.
+Sapling ilifuata Overwinter, uboreshaji wa Juni 2018 uliotayarisha utaratibu wa uboreshaji wa mtandao. Electric Coin Company iliweka urefu wa block ya kuanza kutumika kwenye mainnet katika zcashd 2.0.0, iliyotolewa Agosti 2018, na mtandao ukabadilisha sheria na kufuata za Sapling wakati block ya 419,200 ilipochimbwa. Kwenye mnyororo, wakati huo unaashiriwa na kitambulisho cha tawi la makubaliano la Sapling.
 
 ![Timeline from Zcash launch to Sapling activation](/content-images/sapling-timeline-6cad184c30.webp)
 
 ## Makosa ya Kawaida
 
-- **Kudhani kwamba malipo ya faragha [shielded payments] yangeweza kutumika daima.** Kabla ya Sapling, utengenezaji wa mathibitisho ulichukua dakika na gigabaiti za kumbukumbu, hivyo watumiaji wengi, masoko ya kubadilishana sarafu, na maduka waliepuka miamala ya faragha kabisa.
-- **Kuzichukulia anwani za Sapling kuwa sawa na za Sprout.** Sapling ilianzisha aina zake za anwani na funguo (pamoja na anwani mseto na funguo za kutazama [viewing keys]); funguo za Sprout hazioani na anwani za Sapling.
-- **Kuamini kwamba usanidi unaoaminika [trusted setup] ulikuwa “siri ya kampuni moja”.** Ulikuwa hafla ya wahusika wengi: ni iwapo kila mshiriki angefanya njama ndipo mathibitisho yangeweza kughushiwa.
-- **Kudhani kwamba Sapling ilibadilisha utoaji au salio.** Ilibadilisha jinsi miamala ya faragha inavyojengwa — hakuna kiasi cha ZEC kilichoathirika.
-- **Kudhani kwamba utengenezaji wa uthibitisho [proving] na utiaji sahihi [signing] lazima ufanyike kwenye kifaa kimoja.** Utenganishaji wa Sapling ndio unaoruhusu hardware wallets kuweka funguo za kutumia pesa [spending keys] katika hali ya kutengwa huku kifaa kingine kikiunda mathibitisho.
+- **Kudhani kwamba malipo ya faragha yaliweza kutumika kila wakati.** Kabla ya Sapling, ujenzi wa thibitisho ulichukua dakika kadhaa na gigabaiti za kumbukumbu, kwa hiyo watumiaji wengi, masoko ya kubadilishana sarafu na maduka hawakutumia kabisa miamala ya faragha.
+- **Kuzichukulia anwani za Sapling kuwa sawa na za Sprout.** Sapling ilianzisha aina zake za anwani na funguo (pamoja na anwani mseto na funguo za kutazama); funguo za Sprout haziwezi kutumika pamoja na anwani za Sapling.
+- **Kuamini kwamba usanidi unaoaminika ulikuwa “siri ya kampuni moja”.** Ulikuwa sherehe ya washiriki wengi: mathibitisho yangeweza kughushiwa tu ikiwa kila mshiriki angeshirikiana na wengine kufanya udanganyifu.
+- **Kudhani kwamba Sapling ilibadilisha utoaji wa sarafu au salio.** Ilibadilisha jinsi miamala ya faragha inavyoundwa — hakuna kiasi cha ZEC kilichoathiriwa.
+- **Kudhani kwamba utoaji wa thibitisho na utiaji sahihi lazima ufanyike kwenye kifaa kimoja.** Utenganisho wa Sapling ndio hasa unaowezesha hardware wallets kuweka funguo za kutumia pesa zikiwa zimetengwa huku kifaa kingine kikijenga mathibitisho.
 
-## Faharasa
+
+## Yaliyofuata
+
+Maboresho mawili ya baadaye yalibadilisha mabwawa ya faragha yanayozunguka Sapling:
+
+- **Canopy (Novemba 18, 2020)** ilizuia thamani mpya kuingia kwenye bwawa la zamani la Sprout. Angalia [Canopy](/zcash-tech/canopy).
+- **NU5 (Mei 31, 2022)** iliongeza bwawa la Orchard, ambalo halihitaji usanidi unaoaminika, na Anwani Zilizounganishwa zinazoweza kuwa na vipokezi vya Sapling na Orchard pamoja. Angalia [NU5](/zcash-tech/nu5).
+
+Ukurasa wa [Halo](/zcash-tech/halo) unaeleza mfumo wa thibitisho ulio nyuma ya Orchard.
+
+## Kamusi
 
 | Neno | Maana kwa lugha rahisi |
 |---|---|
-| Shielded transaction | Muamala wa Zcash wa faragha unaoficha mtumaji, mpokeaji, na kiasi. |
-| Sprout | Itifaki ya awali ya faragha ambayo Zcash ilizindua nayo, polepole na nzito zaidi kuliko Sapling. |
-| Spend and Output circuits | Circuit mbili mpya za kuthibitisha za Sapling zilizobadilisha circuit moja ya JoinSplit ya Sprout. |
-| Diversified address | Moja kati ya anwani nyingi za malipo zisizoweza kuhusishwa [unlinkable] unazoweza kutoa kutoka kwenye ufunguo mmoja. |
-| Viewing Key | Ufunguo unaomruhusu mtu kuona miamala ya pochi bila kuwa na uwezo wa kutumia pesa kutoka humo. |
-| Consensus branch id | Msimbo mfupi unaouambia mtandao kanuni za uboreshaji gani ambazo muamala unafuata. |
+| Muamala wa faragha | Muamala wa Zcash wa faragha unaoficha mtumaji, mpokeaji na kiasi. |
+| Sprout | Itifaki ya awali ya faragha ambayo Zcash ilizinduliwa nayo; ilikuwa polepole na ilihitaji rasilimali nyingi zaidi kuliko Sapling. |
+| Saketi za Spend na Output | Saketi mbili mpya za kutoa Sapling zilizochukua nafasi ya saketi moja ya JoinSplit ya Sprout. |
+| Anwani mseto | Mojawapo ya anwani nyingi za malipo zisizoweza kuhusishwa ambazo unaweza kuzalisha kutoka kwa ufunguo mmoja. |
+| Viewing Key | Ufunguo unaomwezesha mtu kuona miamala ya pochi bila kutumia pesa kutoka humo. |
+| Kitambulisho cha tawi la makubaliano | Msimbo mfupi unaoiambia mtandao ni sheria za uboreshaji upi ambazo muamala unafuata. |
 
-## Maswali yanayoulizwa mara kwa mara
+## Maswali ya Kawaida
 
-Je, Sapling ilibadilisha kiasi cha ZEC ninachomiliki? Hapana. Sapling ilibadilisha jinsi miamala ya faragha inavyoundwa, si kiasi cha ZEC ambacho mtu yeyote anamiliki au ugavi wa jumla. Salio lako halikuathiriwa.
+<FaqItem q="Je, Sapling ilibadilisha kiasi cha ZEC ninachomiliki?">
 
-Je, ZEC yangu bado ni ya faragha baada ya Sapling? Ndiyo, na inatumika zaidi. Sapling ilidumisha faragha imara ya miamala ya faragha na kuifanya iwe ya haraka na nafuu vya kutosha kutumika kwa kweli. Fedha za faragha hubaki zimefichwa kwa njia ileile.
+Hapana. Sapling ilibadilisha jinsi miamala ya faragha inavyoundwa, si kiasi cha ZEC ambacho mtu yeyote anamiliki wala jumla ya sarafu zilizopo. Salio lako halikuathiriwa.
 
-Je, ninapaswa kufanya chochote? Hapana, hakuna hatua inayohitajika kutoka kwako kama mmiliki. Sapling ilikuwa uboreshaji wa mtandao ambao programu za pochi na node zilitumia. Pochi za kisasa tayari zinaunga mkono anwani za Sapling.
+</FaqItem>
 
-Tofauti kati ya Sprout na Sapling ni ipi? Sprout ilikuwa itifaki ya kwanza ya faragha na ilitumia circuit moja ya kuthibitisha iliyokuwa polepole na kutumia kumbukumbu nyingi. Sapling iliibadilisha kwa circuit za Spend na Output za haraka zaidi, ikaongeza funguo za kutazama na anwani tofauti, na kufanya miamala ya faragha iwe myepesi vya kutosha kwa simu na hardware wallet.
+<FaqItem q="Je, ZEC yangu bado ni ya faragha baada ya Sapling?">
 
-Kwa nini vyanzo vingine vinasema Oktoba 28 na vingine Oktoba 29? Urefu wa uanzishaji uliwekwa mapema kulenga Oktoba 28, 2018. Block iliyosababisha mabadiliko hayo kwa kweli, block 419,200, ilichimbwa katika saa za mapema za Oktoba 29 UTC. Katika maeneo mengi ya saa za mahali hapo, bado ilikuwa Oktoba 28. Ni block ileile na wakati uleule kwa vyovyote vile.
+Ndiyo, na sasa inatumika kwa urahisi zaidi. Sapling ilihifadhi faragha imara ya miamala ya faragha na kuifanya iwe ya haraka na nafuu kiasi cha kutumika kweli. Pesa za faragha zinaendelea kufichwa kama awali.
 
-Ufunguo wa kutazama ni nini? Ufunguo wa kutazama hukuruhusu kushiriki ruhusa ya kusoma pochi ya faragha. Mtu mwenye ufunguo kamili au wa kutazama unaoingia anaweza kuona maelezo ya miamala ya pochi lakini hawezi kutumia fedha zake. Tazama [Funguo za Kutazama](../zcash-tech/viewing-keys) kwa maelezo zaidi.
+</FaqItem>
 
-## Jaribu uelewa wako
+<FaqItem q="Je, ninahitaji kufanya chochote?">
 
-Chini ya Sprout, kwa nini watu wengi waliepuka miamala ya faragha, na Sapling iliwezaje kurekebisha hali hiyo?
+Huhitaji kuchukua hatua yoyote ukiwa mmiliki. Sapling ulikuwa uboreshaji wa mtandao uliopitishwa na programu za pochi na node. Pochi za kisasa tayari zinaunga mkono anwani za Sapling.
 
-<details>
-<summary>Jibu</summary>
-Chini ya Sprout, kuunda muamala wa faragha kulichukua dakika na kutumia gigabaiti za kumbukumbu, hivyo kulikuwa polepole na zito sana kwa watumiaji wengi, masoko ya kubadilishana sarafu, na maduka. Sapling ilianzisha circuit za Spend na Output za haraka zaidi zilizopunguza kazi hadi sekunde chache na takribani megabaiti 40, na kufanya miamala ya faragha iwe ya vitendo kwenye simu za kila siku na hardware wallet.
-</details>
+</FaqItem>
 
-### Rasilimali
+<FaqItem q="Kuna tofauti gani kati ya Sprout na Sapling?">
 
-- [ZIP 205: Utekelezaji wa Uboreshaji wa Mtandao wa Sapling](https://zips.z.cash/zip-0205)
-- [ZIP 243: Uthibitishaji wa Sahihi za Muamala kwa Sapling](https://zips.z.cash/zip-0243)
-- [Ukurasa wa uboreshaji wa Sapling wa Zcash](https://z.cash/upgrade/sapling/)
-- [Electric Coin Company: Tangazo la Sapling](https://electriccoin.co/blog/sapling/)
-- [Electric Coin Company: Kutangaza MPC ya Sapling](https://electriccoin.co/blog/sapling-mpc/)
+Sprout ulikuwa itifaki ya kwanza ya faragha na ulitumia saketi moja ya kutoa thibitisho iliyokuwa polepole na kutumia kumbukumbu nyingi. Sapling iliubadilisha kwa saketi za Spend na Output za kasi zaidi, ikaongeza funguo za kutazama na anwani mseto, na kufanya miamala ya faragha iwe nyepesi kiasi cha kutumika kwenye simu na hardware wallets.
 
-### Tazama pia
+</FaqItem>
 
-- [Mabwawa ya Faragha](../using-zcash/shielded-pools)
-- [Funguo za Kutazama](../zcash-tech/viewing-keys)
-- [zk-SNARKs](../zcash-tech/zk-snarks)
-- [Maboresho ya Mtandao wa Zcash](../start-here/network-upgrades)
-- [Pochi](../using-zcash/wallets)
-- [Electric Coin Company](../zcash-organizations/electric-coin-company)
+<FaqItem q="Kwa nini baadhi ya vyanzo vinasema Oktoba 28 na vingine Oktoba 29?">
 
----
+Urefu wa block ya kuanza kutumika uliwekwa mapema ili kulenga Oktoba 28, 2018. Block iliyosababisha mabadiliko hayo, block ya 419,200, ilichimbwa katika saa za alfajiri za Oktoba 29 kwa saa za UTC. Katika maeneo mengi ya saa za ndani, wakati huo bado ulikuwa Oktoba 28. Kwa vyovyote vile, ni block ileile na wakati uleule.
+
+</FaqItem>
+
+<FaqItem q="Ufunguo wa kutazama ni nini?">
+
+Ufunguo wa kutazama hukuwezesha kushiriki ufikiaji wa kusoma wa pochi ya faragha. Mtu aliye na ufunguo kamili au ufunguo wa kutazama unaoingia anaweza kuona maelezo ya miamala ya pochi lakini hawezi kutumia pesa zake. Angalia [Funguo za kutazama](/zcash-tech/viewing-keys) ili kupata maelezo zaidi.
+
+</FaqItem>
+
+## Jipime
+
+**Chini ya Sprout, kwa nini watu wengi waliepuka miamala ya faragha, na Sapling ilitatua tatizo hilo vipi?**
+
+Chini ya Sprout, kujenga muamala wa faragha kulichukua dakika kadhaa na kutumia gigabaiti za kumbukumbu, kwa hiyo kulikuwa polepole na kulihitaji rasilimali nyingi mno kwa watumiaji wengi, masoko ya kubadilishana sarafu na maduka. Sapling ilianzisha saketi za Spend na Output za kasi zaidi zilizopunguza kazi hiyo hadi sekunde chache na takriban megabaiti 40, na kufanya miamala ya faragha iweze kutumika kwenye simu za kawaida na hardware wallets.
+
+## Rasilimali
+
+- - [ZIP 205: Utekelezaji wa Sapling Uboreshaji wa Mtandao](https://zips.z.cash/zip-0205)
+- - [ZIP 243: Uthibitishaji wa Sahihi za Miamala kwa Sapling](https://zips.z.cash/zip-0243)
+- - Ukurasa wa uboreshaji wa [Zcash Sapling](https://z.cash/upgrade/sapling/)
+- - [Electric Coin Company: Tangazo la Sapling](https://electriccoin.co/blog/sapling/)
+- - [Electric Coin Company: Tunatangaza MPC ya Sapling](https://electriccoin.co/blog/sapling-mpc/)
+
+## Tazama pia
+
+- - [Mabwawa ya Faragha](/using-zcash/shielded-pools)
+- - [Funguo za kutazama](/zcash-tech/viewing-keys)
+- - [zk-SNARKs](/zcash-tech/zk-snarks)
+- - [Zcash Maboresho ya Mtandao](/start-here/network-upgrades)
+- - [Pochi](/using-zcash/wallets)
+- - [Electric Coin Company](/zcash-organizations/electric-coin-company)
 
 ## Kurasa Zinazohusiana
 
-- [Viewing Keys](./Viewing_Keys.md) — kipengele cha kushiriki ukaguzi kilichoanzishwa na Sapling
-- [Sprout](./Sprout.md) — itifaki asili ya faragha [shielded] iliyobadilishwa na Sapling
-- [Blossom](./Blossom.md) — uboreshaji unaofuata katika mfululizo (muda wa block, si kriptografia)
-- [zk_SNARKS](./zk_SNARKS.md) — teknolojia ya maarifa sifuri [zero-knowledge] inayotumika nyuma ya mizunguko
+- [Funguo za kutazama](./Viewing_Keys.md) — kipengele cha kushiriki ukaguzi kilichoanzishwa na Sapling
+- [Sprout](./Sprout.md) — itifaki ya awali ya faragha iliyobadilishwa na Sapling
+- [Blossom](./Blossom.md) — uboreshaji uliofuata katika mfululizo huu (muda wa block, si usimbaji fiche)
+- [zk_SNARKS](./zk_SNARKS.md) — teknolojia ya maarifa sifuri iliyo nyuma ya saketi hizo
 
-Mfululizo: [Faharasa ya Maboresho ya Mtandao](../start-here/network-upgrades) · Iliyotangulia: [Overwinter](../zcash-tech/overwinter) · Inayofuata: [Blossom](../zcash-tech/blossom)
+---
+
+Mfululizo: [Faharasa ya Maboresho ya Mtandao](/start-here/network-upgrades) · Iliyotangulia: [Overwinter](/zcash-tech/overwinter) · Inayofuata: [Blossom](/zcash-tech/blossom)

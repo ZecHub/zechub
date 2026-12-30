@@ -4,116 +4,170 @@
 
 # NU6
 
-> NU6 lọ si igbesi aye lori Zcash mainnet ni bulọọki 2,726,400 (November 23, 2024 UTC).
+NU6 bẹ̀rẹ̀ iṣẹ́ lórí mainnet Zcash ní Búlọ́ọ̀kù 2,726,400 (November 23, 2024 UTC).
 
-Ohun tí ẹ óo mú lọ: bí Zcash ṣe ń bá ìdàgbàsókè rẹ̀ nìṣó lẹ́yìn ìdádúró, ìdí tó fi ya àpamọ́ kan sílẹ̀ èyí tí kò tíì mọ bóun yóò ti ná an àti bí o ṣe sọ iye owó ZEC di ohun téèyàn lè fojú díwọ̀n.
+> **Àkọsílẹ̀ ìtàn.** Ojú-ewé yìí ṣàlàyé NU6 gẹ́gẹ́ bí ó ti rí nígbà tí ó bẹ̀rẹ̀ iṣẹ́ ní November 23, 2024. Àwọn Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì tó wá lẹ́yìn náà lè ti yí àwọn òfin wọ̀nyí padà. Fún ipò lọ́wọ́lọ́wọ́, wo [Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](/start-here/network-upgrades).
 
-NU6 jẹ Zcash kan. [àtúnṣe síra ẹ̀rọ](../start-here/network-upgrades), tí a gbé kalẹ̀ nípasẹ̀: [ZIP 253](https://zips.z.cash/zip-0253), ti o ṣiṣẹ lori mainnet ni Oṣu kọkanla ọdun 2024 ni bulọọki 2,726,400. O jẹ owo ati awọn ohun elo iṣowo. [ìfún-ni owó fún àdàgbàsókè](../start-here/development-fund) upgrade: it kept a share of the block subsidy going to development past the November 2024 halving, set up an in-protocol reserve for future community-decided use, and tightened how new ZEC is counted. NU6 was endorsed by both the Electric Coin Company and the Zcash Foundation.
+NU6 jẹ́ Zcash [Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì (network upgrade)](../start-here/network-upgrades), tí [ZIP 253](https://zips.z.cash/zip-0253) gbé kalẹ̀, tó bẹ̀rẹ̀ iṣẹ́ lórí mainnet ní November 2024 ní Búlọ́ọ̀kù 2,726,400. Ó jẹ́ Ìmúdójúìwọ̀n owó àti [ìnáwó ìdàgbàsókè](../start-here/development-fund): ó mú kí apá kan nínú ẹ̀bùn Búlọ́ọ̀kù tẹ̀síwájú sí ìdàgbàsókè lẹ́yìn halving ti November 2024, ó dá àpamọ́ inú ìlànà sílẹ̀ fún lílo ọjọ́ iwájú tí àwùjọ yóò pinnu, ó sì mú bí a ṣe ń ka ZEC tuntun le sí i. NU6 ni Electric Coin Company àti Zcash Foundation fọwọ́ sí.
 
-Why this matters. Zcash's [Ìpèsè fún Àjọṣe](../zcash-tech/canopy) a ti ṣeto lati pari ni ayika Oṣu kọkanla ọdun 2024, idaji keji ninu itan rẹ. NU6 tọju owo yẹn, ṣugbọn dipo fifun gbogbo owó si awọn olugba to wa titilai, o ṣe ipamọ ipin kan laarin ilana naa ki agbegbe le pinnu nigbamii kini lati ṣe pẹlu rẹ. O tun pa iho iṣiro idakẹjẹ didan, nitorinaa iye apapọ ZEC ti yoo lailai waye bayi le ṣee sọ asọtẹlẹ gangan.
+## Ní ṣókí
+
+| | |
+|---|---|
+| **Bẹ̀rẹ̀ iṣẹ́** | Mainnet Búlọ́ọ̀kù 2,726,400, November 23, 2024 (UTC) |
+| **Ẹni tó gbé e kalẹ̀** | [ZIP 253](https://zips.z.cash/zip-0253) |
+| **Ìdámọ̀ ẹ̀ka Ìfohùnṣọ̀kan** | c8e71055 |
+| **Ìnáwó ìdàgbàsókè** | 20% ti ẹ̀bùn Búlọ́ọ̀kù, pín sí 8% fún Zcash Community Grants àti 12% fún Àpótí Títìpa Owó Ìdàgbàsókè Tí A Sún Sílẹ̀ ([ZIP 1015](https://zips.z.cash/zip-1015), [ZIP 2001](https://zips.z.cash/zip-2001)) |
+| **Ìṣírò ìpèsè owó** | Coinbase gbọ́dọ̀ dọ́gba pátápátá, kí a má bàa sun ZEC nípa kíkà díẹ̀ sí i nínú ohun tí a béèrè ([ZIP 236](https://zips.z.cash/zip-0236)) |
+| **Àwọn tó fọwọ́ sí i** | Electric Coin Company àti Zcash Foundation |
+| **Ohun tó rọ́pò ó** | Àwòṣe NU6.1 (ZIP 1016), ní November 24, 2025 |
+
+## Ìdí tí ó fi ṣe pàtàkì
+
+Zcash's [Ìnáwó Ìdàgbàsókè](../zcash-tech/canopy) ni a ṣètò pé yóò parí ní àkókò halving ti November 2024, èyí tó jẹ́ èkejì nínú ìtàn rẹ̀. NU6 mú kí ìnáwó náà tẹ̀síwájú, ṣùgbọ́n dípò fífi gbogbo owó ránṣẹ́ sí àwọn olùgbà tí a ti yàn tẹ́lẹ̀, ó fi apá kan pamọ́ sínú ìlànà kí àwùjọ lè pinnu ní ọjọ́ iwájú ohun tí yóò fi ṣe. Ó tún ti àlàfo ìṣírò kan tí kò hàn gbangba pa, kí a lè sọ iye gbogbo ZEC tó máa wà láé ní pàtó báyìí.
+
+## Àpẹẹrẹ àwòrán inú ọkàn
+
+Rò ó pé NU6 dà bí ìdílé kan tó ti ń san owó ìrànwọ́ tó dúró ṣinṣin fún àwọn tó ń kọ́ ilé rẹ̀, tó sì mọ̀ pé ọjọ́ tí wọ́n máa dá owó náà dúró ti ń bọ̀. Dípò dídá owó náà dúró, NU6 pín owó ìrànwọ́ náà sí méjì: apá kan ń bá a lọ sí ìgbìmọ̀ Owó ìtìlẹ́yìn àwùjọ, apá kejì sì lọ sínú àpótí ààbò ìdílé kan tí a kò tíì kéde ìṣọ̀kan tó máa ṣàkóso rẹ̀. Àpótí ààbò náà ń tọ́jú owó náà sí ẹ̀gbẹ́ títí tí ìdílé yóò fi fohùn ṣọ̀kan ní ọjọ́ iwájú lórí àwọn òfin ṣíṣí i — ìfohùnṣọ̀kan yẹn ni NU6.1.
+
 
 ## Àwọn ohun tí NU6 yí padà
 
-NU6 tẹsiwaju lati fi 20% ti owo-ifunni apapọ ranṣẹ si eto idagbasoke lẹhin idaji oṣu kọkanla ọdun 2024, ofin kan ti a ṣalaye ninu [ZIP 1015 Àwọn ojúewé wọ̀nyí jápọ̀:](https://zips.z.cash/zip-1015)Ó pín ìdá ogún nínú ọgọ́rùn-ún náà sí méjì.
+NU6 tẹ̀síwájú láti fi 20% ti ẹ̀bùn Búlọ́ọ̀kù ránṣẹ́ sí ìnáwó ìdàgbàsókè lẹ́yìn halving ti November 2024, èyí jẹ́ òfin tí a ṣàlàyé nínú [ZIP 1015](https://zips.z.cash/zip-1015). Ó pín 20% náà sí ọ̀nà méjì.
 
-1. 8% ti owó ìtìlẹyìn àpapọ̀ lọ sí Zcash Community Grants (ZCG), èyí tí ó ń fi owó ṣe iṣẹ́ fún àti láti ọwọ́ àwùjọ.
-2. 12% lọ sínú àpótí tuntun tí wọ́n fi ṣe ààbò, èyí táwọn aráàlú máa lò lọ́jọ́ iwájú.
+1. 8% ti ẹ̀bùn Búlọ́ọ̀kù lọ sí Zcash Community Grants (ZCG), èyí tó ń ná owó lórí iṣẹ́ tí àwùjọ ń ṣe àti fún àwùjọ.
+2. 12% lọ sínú àpótí títìpa tuntun kan tó wà nínú ìlànà, tí a fi pamọ́ fún lílo ọjọ́ iwájú tí àwùjọ yóò pinnu.
 
-Awọn iyokù ti awọn block iranlowo, pẹlu owo-owo idunadura, lọ si miners ti o ni aabo nẹtiwọki. NU6 tun imudojuiwọn awọn tẹlẹ igbeowosile-akoko ati dev-igbeyin ofin (ZIP 207 ati ZIP 214) lati baamu yi titun be.
+Ìyókù ẹ̀bùn Búlọ́ọ̀kù, pẹ̀lú Owó Nẹ́tíwọ́ọ̀kì ìṣípò owó, lọ sí àwọn miner tó ń dáàbò bo Nẹ́tíwọ́ọ̀kì. NU6 tún ṣe àtúnṣe sí àwọn òfin ìṣàn ìnáwó àti ìnáwó ìdàgbàsókè tó ti wà tẹ́lẹ̀ (ZIP 207 àti ZIP 214) kí wọ́n bá ìṣètò tuntun yìí mu.
 
 ![NU6 development-fund split: 20 percent of the block subsidy goes to development, with 8 percent to Zcash Community Grants and 12 percent into the Deferred Dev Fund Lockbox](/content-images/nu6-dev-fund-split-08bc73e317.webp)
 
-## Àpótí tí a fi ààyè dì ni ilé ìfowópamọ́ náà.
+## Àpótí títìpa tí a sún síwájú
 
-12% ipin ni titun ero ninu NU6. dipo ti a n san si kan olugba adirẹsi, wipe iye ti wa ni idogo taara sinu ohun in-protocol pool pe awọn Deferred Dev Fund Lockbox, ṣalaye ni [ZIP 2001](https://zips.z.cash/zip-2001).
+Apá 12% ni èrò tuntun nínú NU6. Dípò kí a san iye náà sí Àdírẹ́sì Kírípítò olùgbà, a fi í sí Púùlù inú ìlànà kan tí à ń pè ní Àpótí Títìpa Owó Ìdàgbàsókè Tí A Sún Sílẹ̀, èyí tí a ṣàlàyé nínú [ZIP 2001](https://zips.z.cash/zip-2001).
 
-1. Àpótí ìsọ́nà jẹ́ irú ìṣúná owó tuntun (DEFERRED_POOL), níbi tí iye èrè-ìdìpò lọ sínú ìlànà náà, kì í ṣe sí ènìyàn tàbí àjọ.
-2. Nẹtiwọọki naa tọpinpin rẹ bi idaduro apapọ iye ti ẹwọn tirẹ, ni ọna kanna o ṣe atẹle awọn iwontunwonsi ti awọn adagun-odo.
-3. NU6 dá ààtò ìdìbò náà ní àmọ̀dunjú ṣùgbọ́n ó fi ìbéèrè tó le sílẹ̀: ta ló ń darí owó wọ̀nyìí, báwo ni wọn ṣe tú u jáde?
+1. Àpótí títìpa náà jẹ́ irú ìṣàn ìnáwó tuntun (DEFERRED_POOL), níbi tí iye èrè Búlọ́ọ̀kù ti ń lọ sínú ìlànà fúnra rẹ̀, kì í ṣe sí ẹnì kan tàbí àjọ kan.
+2. Nẹ́tíwọ́ọ̀kì ń tọ́pa rẹ̀ gẹ́gẹ́ bí ìwọ̀ntúnwọ̀nsì Púùlù iye chain tirẹ̀, bákan náà bí ó ṣe ń tọ́pa ìwọ̀ntúnwọ̀nsì àwọn Púùlù Tí a dáàbò bò.
+3. NU6 mọ̀ọ́mọ̀ dá àpótí títìpa náà sílẹ̀, ṣùgbọ́n ó fi ìbéèrè líle sílẹ̀ láìdáhùn: ta ni yóò ṣàkóso àwọn owó wọ̀nyí, báwo ni a ó sì ṣe tú wọn sílẹ̀?
 
-A dáhùn ìbéèrè yẹn nígbà tó yá nípa fífi àwọn ìsọfúnni yìí ránṣẹ́ sí wa. [NU6.1](../zcash-tech/nu6-1), ti o ṣeto iṣakoso: o tẹsiwaju ṣiṣan-ipinlẹ 8% si Awọn ẹbun Agbegbe Zcash ati itọsọna 12% ni iyipo owo-owo ti oludari oniwun nipasẹ awọn irugbin.
+[NU6.1](../zcash-tech/nu6-1) ló dáhùn ìbéèrè yẹn, ó sì ṣètò Ìṣàkóso: ó tẹ̀síwájú pẹ̀lú ìṣàn 8% ti ẹ̀bùn Búlọ́ọ̀kù sí Zcash Community Grants, ó sì darí ìṣàn 12% sínú owó ìnáwó tí àwọn tó ni owó ẹyọ ń ṣàkóso, tí àpótí títìpa náà sì pèsè owó ìbẹ̀rẹ̀ fún un.
 
-## Bá A Ṣe Lè Máa Ṣètò Ìṣirò Wa Lọ́nà Tó Bójú Mu
+## Ṣíṣe ìṣírò náà dọ́gba
 
-NU6 tun pari a iṣiro aafo ni bi titun ZEC ti wa ni da, mọ ninu awọn ofin. [ZIP 236](https://zips.z.cash/zip-0236). Awọn iṣowo Coinbase jẹ awọn iṣiro pataki ti o san owo ZEC tuntun ati idiyele fun bulọọki kọọkan.
+NU6 tún ti àlàfo ìṣírò kan nípa bí a ṣe ń dá ZEC tuntun sílẹ̀ pa; a ṣàlàyé èyí nínú [ZIP 236](https://zips.z.cash/zip-0236). Àwọn ìṣípò owó coinbase Coinbase ni àwọn ìṣípò owó pàtàkì tó ń san ZEC tuntun àti Owó Nẹ́tíwọ́ọ̀kì Búlọ́ọ̀kù kọ̀ọ̀kan.
 
-1. Ṣaaju ki o to NU6, iṣowo ti owo-owo kan ko ni lati beere diẹ sii ju eyiti o jẹ. Oluwakiri le sọ kere si ifunni kikun, eyi ti o sun ZEC yẹn lailewu.
-2. Lẹhin NU6, iṣowo owo-owo gbọdọ ṣe iwontunwonsi deede: iye iṣelọpọ lapapọ yẹ ki o dọgba si ifunni iwakusa pẹlu awọn idiyele, ko ju tabi kere.
-3. Nítorí pé àwọn tó ń wa kùsà kò lè máa sọ pé iye tí wọ́n gbà ti dín kù, kí wọ́n sì wá fi iná sun ZEC láìmọ̀ọ́mọ̀, a tún lè mọ bí gbogbo owó náà ṣe pọ̀ tó.
+1. Kí NU6 tó dé, ìṣípò owó coinbase kan kàn ní láti má béèrè ohun tó pọ̀ ju ohun tí ó yẹ kí ó gba lọ. Miner kan lè béèrè ohun tó kéré ju gbogbo ẹ̀bùn lọ, èyí tó máa ń sun ZEC náà láìsí ariwo.
+2. Lẹ́yìn NU6, ìṣípò owó coinbase gbọ́dọ̀ dọ́gba pátápátá: iye gbogbo ohun tí a san jáde gbọ́dọ̀ dọ́gba pẹ̀lú ẹ̀bùn miner àti Owó Nẹ́tíwọ́ọ̀kì, kò gbọ́dọ̀ pọ̀ tàbí kéré sí i.
+3. Níwọ̀n bí àwọn miner kò ti lè béèrè ohun tó kéré sí i mọ́ kí wọ́n sì sun ZEC láìròtẹ́lẹ̀, a lè sọ iye gbogbo ZEC tó máa wà láé ní pàtó báyìí.
 
 ![Coinbase balancing before and after NU6: before, coinbase could under-claim and burn ZEC so supply was not exactly predictable. After, coinbase must balance exactly so issuance is exactly predictable](/content-images/nu6-coinbase-balance-0fa2394799.webp)
 
-## Bí ìtìlẹyìn ṣe ń wáyé
+## Bí ìnáwó ṣe ń yí padà
 
-NU6 jẹ orí kan nínú ìtàn tó gùn nípa bí Zcash ṣe ń sanwó fún ara rẹ̀.
+NU6 jẹ́ orí kan nínú ìtàn gígùn nípa bí Zcash ṣe ń náwó fún ara rẹ̀.
 
-1. Canopy (2020) pari ẹbun awọn oludasile atilẹba ati ṣẹda Ẹgbẹ ti Awọn Oluṣowo. [ìsopọ̀ fún àdàgbàsílẹ̀](../start-here/development-fund).
-2. NU6 (November 2024) ṣe atunṣe owo-owo naa lẹhin idaji keji ati ṣeto apoti idaduro Deferred Dev, fifi ipin kan ti iṣedede silẹ fun awọn ẹbun ipinnu agbegbe ni ọjọ iwaju.
-3. NU6.1 (2025) answered the question NU6 left open, who controls the reserved funds, by continuing 8% of the block subsidy to Zcash Community Grants and directing 12% into a coin-holder-controlled fund seeded by the lockbox.
+1. Canopy (2020) parí ẹ̀bùn àwọn olùdásílẹ̀ àkọ́kọ́, ó sì dá [owó ìnáwó ìdàgbàsókè](../start-here/development-fund) sílẹ̀.
+2. NU6 (November 2024) tún ṣètò ìnáwó náà lẹ́yìn halving kejì, ó sì dá Àpótí Títìpa Owó Ìdàgbàsókè Tí A Sún Sílẹ̀ sílẹ̀, ó ń tọ́jú apá kan nínú ìpèsè owó fún àwọn Owó ìtìlẹ́yìn ọjọ́ iwájú tí àwùjọ yóò pinnu.
+3. NU6.1 (2025) dáhùn ìbéèrè tí NU6 fi sílẹ̀ láìdáhùn, ìyẹn ta ni yóò ṣàkóso àwọn owó tí a fi pamọ́, nípa títẹ̀síwájú pẹ̀lú 8% ti ẹ̀bùn Búlọ́ọ̀kù sí Zcash Community Grants àti dídarí 12% sínú owó ìnáwó tí àwọn tó ni owó ẹyọ ń ṣàkóso, tí àpótí títìpa náà sì pèsè owó ìbẹ̀rẹ̀ fún un.
 
 ![How Zcash funding evolved: Canopy created the development fund, NU6 set up the lockbox, and NU6.1 set the rules for who controls it](/content-images/nu6-funding-timeline-2427db58c0.webp)
 
-## Àkójọ àwọn ọ̀rọ̀
+## Àwọn Àṣìṣe Tó Wọpọ̀
 
-| Àkókò ìgba | Ìtumọ̀ Gẹ̀ẹ́sì lásán |
+- **Ríronú pé NU6 yí ìlànà owó padà.** Ìṣètò ìtújáde owó àti àkókò halving kò yí padà; NU6 yí ẹni tó ń gba apá kan nínú ẹ̀bùn náà padà, kì í ṣe iye ZEC tuntun tí a ń tú jáde.
+- **Dàrúdàpọ̀ àpótí títìpa náà mọ́ Àpò Owó Foundation kan.** Àpótí Títìpa Owó Ìdàgbàsókè Tí A Sún Sílẹ̀ jẹ́ Púùlù iye chain tí Ìfohùnṣọ̀kan ń tọ́pa, kì í ṣe Àdírẹ́sì Kírípítò tí ẹnikẹ́ni lè ná owó inú rẹ̀.
+- **Ríronú pé NU6.1 àti NU6 jẹ́ Ìmúdójúìwọ̀n kan náà.** NU6 dá àpamọ́ náà sílẹ̀; NU6.1 pinnu ẹni tó máa ṣàkóso rẹ̀ — 8% fún ZCG àti 12% fún owó ìnáwó tí àwọn tó ni owó ẹyọ ń ṣàkóso.
+- **Gbígbàgbọ́ pé òfin ìdọ́gba iye náà (ZIP 236) yí owó ẹyọ àwọn olùlò padà.** Ó fi àwọn ìṣípò owó coinbase — ìsanwó ìtújáde owó fún Búlọ́ọ̀kù kọ̀ọ̀kan — sí ààlà, kì í ṣe ìwọ̀ntúnwọ̀nsì tó ti wà tẹ́lẹ̀ tàbí àwọn ìṣípò owó lásán.
+- **Rírò pé apá 20% fún ìdàgbàsókè jẹ́ tuntun.** Ìnáwó ìdàgbàsókè 20% ti wà láti ìgbà Canopy; NU6 mú kí ó tẹ̀síwájú lẹ́yìn halving, ó sì pín in sí 8% ZCG / 12% àpótí títìpa.
+
+
+## Ipò ìnáwó lónìí
+
+Pínyà NU6 ni àwòṣe [NU6.1](/zcash-tech/nu6-1) rọ́pò ([ZIP 1016](https://zips.z.cash/zip-1016)): 8% ti ẹ̀bùn Búlọ́ọ̀kù sí Zcash Community Grants àti 12% sí owó ìnáwó tí àwọn tó ni owó ẹyọ ń ṣàkóso, tí àpótí títìpa náà sì pèsè owó ìbẹ̀rẹ̀ fún un. Gẹ́gẹ́ bí ojú-ewé NU6.1 ti sọ, àwọn òfin wọ̀nyí yóò wà títí dé halving Zcash kẹta.
+
+Àwòṣe náà ṣì wà lábẹ́ àríyànjiyàn. Ní October 2026, àbá àkọ́kọ́ kan ZIP dábàá pé kí a darí ìṣàn 8% Zcash Community Grants sí Ẹ̀rọ Ìdúróṣinṣin Nẹ́tíwọ́ọ̀kì (ZIP 237). Ní October 27, 2026, wọ́n ṣì ń jíròrò rẹ̀, kò sì tíì sí ìpinnu kankan ([Unchained](https://unchainedcrypto.com/zcash-developers-split-over-where-grants-programs-8-block-share-should-go/)).
+
+## Àlàyé àwọn ọ̀rọ̀
+
+| Ọ̀rọ̀ | Ìtumọ̀ Gẹ̀ẹ́sì Rọrùn |
 |---|---|
-| Block subsidy | ZEC tuntun tí a ṣẹ̀dá pẹ̀lú gbogbo búlọ́ọ̀kù tí a ń wa jáde |
-| Coinbase transaction | Iṣowo pataki ti o san owo iranlọwọ ati awọn idiyele bulọọki kan |
-| Deferred Dev Fund Lockbox | Ipamọ inu ilana ti o ni ipin ti ipinfunni fun lilo ti agbegbe pinnu ni ojo iwaju |
-| Zcash Community Grants (ZCG) | Ìgbìmọ̀ kan tí ó ń ṣe owó fún iṣẹ́ tí àwùjọ Zcash ń ṣe àti fún wọn |
-| Consensus branch id | Àwọn nódù ìdámọ̀ máa ń lo láti sọ àwọn òfin ìdàgbàsókè tí bulọọki kan tẹ̀lé |
-| Network upgrade (NU) | Àyípadà tí a ṣètò sí àwọn òfin ìfohùnṣọ̀kan Zcash's, tí a mú ṣiṣẹ́ ní gíga bulọ́ọ̀kì tí a ṣètò |
+| Owó ìtìlẹ́yìn Búlọ́ọ̀kù (block subsidy) | Owó tuntun ZEC tí a dá pẹ̀lú gbogbo Búlọ́ọ̀kù (block) tí a ṣe nípasẹ̀ mining |
+| Coinbase Ìṣípò Owó (transaction) | Ìṣípò Owó pàtàkì tí ó ń san owó ìtìlẹ́yìn Búlọ́ọ̀kù àti Owó Nẹ́tíwọ́ọ̀kì (fee) jáde |
+| Àpótí Títì fún Owó Ìtìlẹ́yìn Ìdàgbàsókè Sọ́fítíwè Tí A Sún Sílẹ̀ (Deferred Dev Fund Lockbox) | Ìpamọ́ inú ìlànà tó di ìpín kan nínú owó tí a gbé jáde mú fún lílò ọjọ́ iwájú tí àwùjọ bá pinnu |
+| Zcash Community Grants (ZCG) | Ìgbìmọ̀ kan tó ń pèsè Owó ìtìlẹ́yìn fún iṣẹ́ tí àwọn ọmọ àwùjọ Zcash ń ṣe àti fún àwùjọ náà |
+| ID ẹ̀ka Ìfohùnṣọ̀kan (consensus branch id) | Ìdámọ̀ràn tí àwọn nódù (node) ń lò láti mọ àwọn òfin ìmúdójúìwọ̀n wo ni Búlọ́ọ̀kù ń tẹ̀lé |
+| Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì (network upgrade) (NU) | Ìyípadà tí a ṣètò papọ̀ sí àwọn òfin Ìfohùnṣọ̀kan ti Zcash, tí a mú ṣiṣẹ́ ní gíga Búlọ́ọ̀kù pàtó kan |
 
 ## Àwọn ìbéèrè tí a sábà máa ń béèrè
 
-Ṣé NU6 yí ZEC mi padà tàbí ìpamọ́ra mi? Àìní, NÚ 6 jẹ nípa bí a ṣe ń fi owó ṣètọrẹ fún àtúnṣe àti bó o ti n ka àwọn ìwé tí ó jáde, kìí se nípasẹ̀ ìṣòwò rẹ tabi àṣírí. Owó-iní rẹ ati awọn iṣẹ́ ìdánilójú kò ni ipa kankan lórí wọn.
+<FaqItem q="Does NU6 change my ZEC or my privacy?">
 
-Nibo ni owo naa ti wa? Lati inu ẹbun bulọọki, ZEC tuntun ti a funni bi awọn bulọọgi ṣe n ṣa jade. 20% ipin kan ni o tọka si idagbasoke dipo gbogbo rẹ lọ si awọn oniwakiri.
+Rárá. NU6 dá lórí bí a ṣe ń pèsè owó fún ìdàgbàsókè àti bí a ṣe ń ka ìtújáde owó, kì í ṣe nípa àwọn ìṣípò owó rẹ tàbí Àṣírí rẹ. Kò ní ipa lórí owó rẹ tàbí àwọn ìṣípò owó Tí a dáàbò bò.
 
-Kini idi ti apoti-iṣilọ? O ṣe ipamọ ipin kan ninu awọn idasilẹ laarin ilana naa ki agbegbe le pinnu nigbamii bi o ṣe le lo. NU6 fi ẹtọ silẹ, ati pe NU6.1 ṣeto awọn ofin fun ẹniti o ṣakoso rẹ.
+</FaqItem>
 
-ṣé òfin ìsókè pàtó yí owó mi padà? rárá. ó kàn ń béèrè fún ìdásílẹ̀ àpò-ìṣirò ti ẹyọ kọ̀ọ̀kan láti san ohun tí wọ́n jẹ ní gbèsè gangan ni o kan ètò ìṣírò àwọn ìtẹ̀jáde tuntun, kì í ṣe iye tó wà tẹ́lẹ̀. kò sí ìdí kankan fún kíkópa nínú àdéhùn náà bí ẹni pé a fi òǹkà sílẹ̀ tàbí ká sọ wípé wọn bára mu pẹ̀lú ìlànà yìí.
+<FaqItem q="Where does the funding come from?">
 
-Kini imọ-ẹrọ ṣe apejuwe NU6? A ti gbejade NU6 nipasẹ ZIP 253, eyiti o ṣeto ifilọlẹ mainnet rẹ ni bulọọki 2,726,400 ati id ẹka igbọkanle rẹ. Awọn ayipada igbẹkẹle funrararẹ wa lati ZIP 236, ZIP 1015, ati ZIP 2001, pẹlu ZIP 207 ati Zip 214 imudojuiwọn lati baamu.
+Ó wá láti inú ẹ̀bùn Búlọ́ọ̀kù, ìyẹn ZEC tuntun tí a ń tú jáde bí a ṣe ń ṣe mining àwọn Búlọ́ọ̀kù. A máa ń darí apá 20% sí ìdàgbàsókè dípò kí gbogbo rẹ̀ lọ sí àwọn miner.
 
-Bawo ni NU6 ṣe yatọ si NU6.1?NU6 ṣatunṣe owo ati ṣẹda apoti titiipa.NU6.1 pinnu ẹniti o nṣakoso awọn owo ti apo-iwọle naa ati bi ipin ipamọ yoo ṣe pinpin.
+</FaqItem>
 
-## Wádìí òye rẹ wò
+<FaqItem q="What is the lockbox for?">
 
-NU6 dá Lockbox Àkànlò Ìdánilójú sílẹ̀ ṣùgbọ́n kò sọ ẹni tó ń darí rẹ. Kí ló dé tí àtúnṣe yóò fi ṣe ìpamọ́ kan, kí ó sì fọwọ́ rọra mú ìṣàkóso rẹ̀ fún ọjọ́ iwájú?
+Ó ń tọ́jú apá kan nínú ìtújáde owó sínú ìlànà kí àwùjọ lè pinnu ní ọjọ́ iwájú bí yóò ṣe lò ó. NU6 ya àpamọ́ náà sọ́tọ̀, NU6.1 sì ṣètò àwọn òfin tó sọ ẹni tó máa ṣàkóso rẹ̀.
 
-<details>
-<summary>Answer</summary>
+</FaqItem>
 
-Creating the reserve locked in that a share of issuance would be set aside inside the protocol instead of paid to fixed recipients. Deciding who controls those funds and how they are released is a harder governance question. NU6 deliberately left that open, and NU6.1 answered it: 8% of the block subsidy continues to Zcash Community Grants, and 12% goes to a coin-holder-controlled fund seeded by the lockbox.
-</details>
+<FaqItem q="Does the exact-balance rule change my coins?">
 
-### Àwọn Owó-ìṣúnná owó
+Rárá. Ó kàn béèrè pé kí ìṣípò owó coinbase Búlọ́ọ̀kù kọ̀ọ̀kan san iye tó yẹ kí ó san pátápátá. Ó ní ipa lórí ìṣírò ìtújáde owó tuntun, kì í ṣe ìwọ̀ntúnwọ̀nsì tó ti wà tẹ́lẹ̀.
 
-[ZIP 253: Ṣíṣiṣẹ́ Àtúnṣe sí Nẹtiwọọki NU6](https://zips.z.cash/zip-0253)
+</FaqItem>
 
-[ZIP 236: Àwọn ìdìpò̀ náà gbọ́dọ̀ wà ní ìwọ̀ntúnwọ̀nsì.](https://zips.z.cash/zip-0236)
+<FaqItem q="What technically defines NU6?">
 
-[ZIP 1015: Ìpín owó-ìtìlẹyìn ìdìpọ̀ fún ètò tí kò ṣe tààrà sí àtúntò.](https://zips.z.cash/zip-1015)
+NU6 jẹ́ èyí tí ZIP 253 gbé kalẹ̀; ó ṣètò pé yóò bẹ̀rẹ̀ iṣẹ́ lórí mainnet ní Búlọ́ọ̀kù 2,726,400, ó sì ṣètò ìdámọ̀ ẹ̀ka Ìfohùnṣọ̀kan rẹ̀. Àwọn ìyípadà Ìfohùnṣọ̀kan fúnra wọn wá láti ọ̀dọ̀ ZIP 236, ZIP 1015, àti ZIP 2001, a sì ṣe àtúnṣe sí ZIP 207 àti ZIP 214 kí wọ́n bá a mu.
 
-[ZIP 2001: Àwọn Ìṣàn Owó-ìpamọ́ tí a fi ààbò ṣe](https://zips.z.cash/zip-2001)
+</FaqItem>
 
-[Àtúnṣe sípín 6 (NU6) ti Nẹtiwọọki:](https://z.cash/upgrade/nu6/)
+<FaqItem q="How is NU6 different from NU6.1?">
 
-### Ẹ tún wo:
+NU6 tún ṣètò ìnáwó, ó sì dá àpótí títìpa náà sílẹ̀. NU6.1 pinnu ẹni tó máa ṣàkóso àwọn owó inú àpótí títìpa náà àti bí a ó ṣe pín apá tí a fi pamọ́.
 
-[Àwọn Àtúnṣe sí Ìpínlẹ̀ Zcash](../start-here/network-upgrades)
+</FaqItem>
 
-[Ìpèsè fún Àjọṣe](../start-here/development-fund)
+## Ṣàyẹ̀wò òye rẹ
 
-[Ìṣèlú owó Zcash](../start-here/zcash-monetary-policy)
+**NU6 dá Àpótí Títìpa Owó Ìdàgbàsókè Tí A Sún Sílẹ̀ sílẹ̀, ṣùgbọ́n kò sọ ẹni tó máa ṣàkóso rẹ̀. Kí nìdí tí Ìmúdójúìwọ̀n kan fi lè dá àpamọ́ sílẹ̀, kí ó sì mọ̀ọ́mọ̀ fi Ìṣàkóso rẹ̀ sílẹ̀ fún ìgbà tó bá yá?**
 
-[NU6.1](../zcash-tech/nu6-1)
+Ṣíṣẹ̀dá àpamọ́ náà mú kí apá kan nínú ìtújáde owó wà ní ìpamọ́ sínú ìlànà, dípò kí a san án fún àwọn olùgbà tí a ti yàn tẹ́lẹ̀. Ṣíṣe ìpinnu lórí ẹni tó máa ṣàkóso àwọn owó wọ̀nyẹn àti bí a ó ṣe tú wọn sílẹ̀ jẹ́ ìbéèrè Ìṣàkóso tó nira jù. NU6 mọ̀ọ́mọ̀ fi ọ̀ràn náà sílẹ̀ láìdáhùn, NU6.1 sì dáhùn rẹ̀: 8% ti ẹ̀bùn Búlọ́ọ̀kù ń bá a lọ sí Zcash Community Grants, 12% sì lọ sí owó ìnáwó tí àwọn tó ni owó ẹyọ ń ṣàkóso, tí àpótí títìpa náà sì pèsè owó ìbẹ̀rẹ̀ fún un.
 
-[NU6.2](../zcash-tech/nu6-2)
+## Àwọn ohun èlò ìtọ́kasí
 
-[Kí ni ZEC àti Zcash?](../start-here/what-is-zec-and-zcash)
+- [ZIP 253: Ìgbékalẹ̀ Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì NU6](https://zips.z.cash/zip-0253)
+- [ZIP 236: Ó yẹ kí ìwọ̀ntúnwọ̀nsì àwọn Búlọ́ọ̀kù dọ́gba pátápátá](https://zips.z.cash/zip-0236)
+- [ZIP 1015: Pí pín Ẹ̀bùn Búlọ́ọ̀kù fún Ìnáwó Ìdàgbàsókè Tí Kì Í Ṣe Taara](https://zips.z.cash/zip-1015)
+- [ZIP 2001: Àwọn Ìṣàn Ìnáwó Àpótí Títìpa](https://zips.z.cash/zip-2001)
+- [Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì 6 (NU6)](https://z.cash/upgrade/nu6/)
+
+## Wo àwọn mìíràn pẹ̀lú
+
+- [Zcash Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](../start-here/network-upgrades)
+- [Ìnáwó Ìdàgbàsókè](../start-here/development-fund)
+- [Zcash Ìlànà Owó](../start-here/zcash-monetary-policy)
+- [NU6.1](../zcash-tech/nu6-1)
+- [NU6.2](../zcash-tech/nu6-2)
+- [Kí ni ZEC àti Zcash](../start-here/what-is-zec-and-zcash)
+
+## Àwọn Ojú-ewé Tó Jọra
+
+| Ojú-ewé | Ìdí tí ó fi jọra |
+|---|---|
+| [Canopy](./Canopy.md) | dá ìnáwó ìdàgbàsókè tí NU6 tún ṣètò sílẹ̀ |
+| [NU6.1](./NU6_1.md) | pinnu ẹni tó máa ṣàkóso àwọn owó inú àpótí títìpa |
+| [NU6.2](./NU6_2.md) | Ìmúdójúìwọ̀n àtúnṣe pajawiri Orchard nínú ètò kan náà |
+| [Ìnáwó Ìdàgbàsókè](../start-here/development-fund) | ìtàn ìnáwó tó wà lẹ́yìn apá 20% náà |
 
 ---
 
-Àtòjọ: [Atọka Awọn igbesoke Nẹtiwọki](../start-here/network-upgrades) · Àwọn tó ṣáájú: [NU5](../zcash-tech/nu5) · Àtúnṣe: [NU6.1](../zcash-tech/nu6-1)
+Ètò: Àtòjọ Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì [](../start-here/network-upgrades) · Ti ṣáájú: [NU5](../zcash-tech/nu5) · Tó kàn: [NU6.1](../zcash-tech/nu6-1)

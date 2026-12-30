@@ -62,6 +62,10 @@ Community engagement and rewards platform designed for Zcash communities, Web3 p
 Community-focused grants dashboard designed to simplify how Zcash grants are discovered, tracked, and reviewed. It brings grant applications, milestones, budgets, discussions, and analytics into one place by pulling live data from the Zcash Community Grants GitHub repository. The platform aims to provide a clearer and more user-friendly experience for applicants, committee members, and community reviewers.  
 [Visit](https://zgrantshub.com/)
 
+### ZEC Guide
+Free, plain-English beginner guide to Zcash: what ZEC is, wallets, buying, shielding, and address types. Independent and unofficial. Not affiliated with ECC or the Zcash Foundation.  
+[Visit](https://zec.guide/)
+
 ---
 
 ## Wallets and Payment Tools
@@ -130,6 +134,10 @@ Multi-chain, open-source, self-custodial wallet that supports sending, receiving
 Live non-custodial tipping platform where every tip arrives as shielded ZEC. Supports cross-chain on-ramps via NEAR Intents.  
 [Visit](https://tipz.cash/)
 
+### Zecfund
+Private fundraising platform built with the Zcash Türkiye team. Organizers raise ZEC for themselves or a project, donors give from any shielded wallet, and an optional incoming viewing key lets anyone verify the donations on-chain. Donations go straight to the organizer, Zecfund charges no fee, and every fundraiser is reviewed by hand.  
+[Visit](https://zecfund.me/)
+
 ### CYZE
 A collaborative wallet and coordination platform that allows multiple team members to manage shielded Zcash funds together. It uses FROST threshold signatures, enabling groups to authorize Orchard transactions collectively without giving a single participant complete control over the wallet.  
 [Visit](https://github.com/JustShieldMe/Cyze)
@@ -137,6 +145,11 @@ A collaborative wallet and coordination platform that allows multiple team membe
 ### Pendrake Watch
 A watch-only desktop wallet designed for individuals and organizations that need to monitor shielded funds without having the ability to spend them. It supports transaction and balance monitoring, Orchard and Sapling notes, memo viewing, historical fiat valuation, transaction notifications, wallet encryption, and privacy-focused screen-sharing features.  
 [Visit](https://github.com/auzum197/pendrake-watch)
+
+### Konclave
+Collective Zcash treasury built on FROST. The vault your group opens together — the key is born split across your members and never assembled. Every payment needs your quorum's signatures. Private outside, transparent inside. Local-first, no telemetry, real ZEC on mainnet, open source.  
+[Visit](https://www.konclave.xyz)
+
 
 ---
 
@@ -166,7 +179,7 @@ Browser-based Zcash Unified Address parser for inspecting Unified Addresses.
 Global map of businesses and locations that accept Zcash.  
 [Visit](https://zecmap.com/)
 
-### ZECping
+### zecping
 Tool to check gRPC response times of Zcash lightwalletd nodes.  
 [Visit](https://github.com/zecrocks/zecping)
 
@@ -199,6 +212,22 @@ A privacy-focused static website that aggregates Zcash news, statistics, and edu
 A retro-style desktop interface that combines various Zcash ecosystem tools and information into one application. It includes a blockchain explorer, mempool viewer, network statistics, historical charts, shielded pool information, mining tools, a Unified Address decoder, calculator, games, terminal, and other utilities.  
 [Visit](https://www.zec-os.com/)
 
+### NU7 readiness board
+Which Zcash wallets, libraries, bridges and swaps can send after NU7, with public evidence for each row. Free, keyless and read-only, by Cryppit.  
+[Visit](https://cryppit.github.io/nu7-readiness/)
+
+### Shield Receipt
+Paste a ZEC withdrawal's transaction ID and the address you gave to see whether it was paid to the transparent part or landed shielded, and in which pool. Free, keyless and read-only, by Cryppit.  
+[Visit](https://cryppit.github.io/shield-receipt/)
+
+### Where's My ZEC
+Paste a Zcash transaction ID or address to see where the ZEC went: THORChain swaps and refunds, deposits into the NEAR Omni bridge, and which exchanges and wallets can send to an address. Free, keyless and read-only, by Cryppit.  
+[Visit](https://cryppit.github.io/wheres-my-zec/)
+
+### Zcash Refund Helper
+Find a ZEC or BTC deposit in the NEAR Omni bridge from its transaction hash, and get the bridge's own refund steps. Free, keyless and read-only; it never signs anything. By Cryppit.  
+[Visit](https://cryppit.github.io/zec-refund-helper/)
+
 ---
 
 ## Identity, Names, and User Experience
@@ -214,10 +243,6 @@ Privacy-first messenger that connects ZEC chats to real-world payments.
 ### Zentat
 Browser extension that converts fiat currency prices to ZEC in real time as you browse the web.  
 [Visit](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
-
-### Shielded Wall
-Anonymous confession platform powered by Zcash privacy.  
-[Visit](https://web.archive.org/web/20260823052743/https://shieldedwall.org/)
 
 ### Ztrash
 Disposable email inbox paid for with shielded ZEC.  
@@ -263,6 +288,19 @@ Threshold signature scheme (FROST) work being advanced for broader adoption in t
 ### MonteZcret Benchmark
 Open-source performance-testing project that evaluates different methods of synchronizing Zcash blockchain data.  
 [Visit](https://github.com/openkoder/benchmarks_zcash/)
+
+### AppliedZcash
+Patterns for Zcash developers to build apps from shielded notes, memos, and keys with live demos.  
+[Visit](https://appliedzcash.com/)
+
+### RoZec
+Open-source (Apache-2.0) tools for quantum-safe K-of-N custody on Zcash Testnet: ZIP 48 Revision 1 threshold wallets, ZIP 273 post-quantum transparent spends, K-of-N split-key backups with backup drills, and a verification kit that checks the published ZIP test vectors. Every Testnet spend is published with a link. Testnet only and not audited.  
+[Visit](https://jacknrose.co.uk/rozec)  
+[Forum](https://forum.zcashcommunity.com/t/chlohen-pq-quantum-safe-key-backup-and-k-of-n-approval-alongside-bonsai/60057)
+
+### zcash-tex-vectors
+ZIP 320 TEX address test vectors, with valid and invalid inputs for Mainnet, Testnet and Regtest, a reference codec and an integrator checklist. MIT licence, by Cryppit.  
+[Visit](https://github.com/cryppit/zcash-tex-vectors)
 
 ---
 

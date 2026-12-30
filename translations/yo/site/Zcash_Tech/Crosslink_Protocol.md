@@ -1,138 +1,100 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Crosslink_Protocol.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Ṣàtúnṣe Ojú-ewé"/>
 </a>
 
-# Àdéhùn Ìsopọ̀-ọmọlépọ̀ (Crosslink Protocol)
+# Crosslink Protocol
 
-## TL;DR
+Crosslink jẹ́ àwòrán ìmọ̀ràn fún ìpele tó kàn ti Ìfohùnṣọ̀kan Zcash: àdàpọ̀ Proof-of-Work (PoW) àti Proof-of-Stake (PoS). Àwọn miner ń bá a lọ láti ṣe àwọn Búlọ́ọ̀kù, ẹgbẹ́ àwọn olùfọwọ́sí tí wọ́n fi owó sí staking sì ń fi ìpele kejì kún un tó ń mú kí àwọn Búlọ́ọ̀kù di ìkẹyìn. Shielded Labs ló ń ṣe é.
 
-* Àmúlò Crosslink jẹ àbá tí a ṣe fún ìpele Proof-of-Work/Proof- of Stake (PoW/PoS) ti Zcash. Ó so PoW pọ̀ pẹlú ìlànà Byzantine Fault Tolerance (BFT), èyí tó ń mú kí ìdánilójú pé ó di òpin báwọn ìgbà tí PoW tàbí PoS wà nípamọ́ láìséwu.
-* Hybrid PoS ṣafihan awọn notaries ti o ṣe idaniloju awọn bulọọki da lori ZEC  ni ibẹrẹ iduro, nigbamii yan da lori zEC.
-* Crosslink ni ifọkansi lati pese awọn iwe-iṣowo meji: ** iforukọsilẹ ti o pari (LOG_fin)** fun aabo yiyi pada, ati pe ** ile-iṣẹ idaduro kekere (LO G ba) ** eyiti o faagun rẹ nipasẹ ko ju * L* bulọọki lọ.
-* A **Awọn ipo aabo** activates ti o ba awọn pari ledger falls sile nipa diẹ ẹ sii ju *L* bulọọki: PoW tesiwaju, ṣugbọn ọrọ-aje ise pauses titi oro ni won yanju.
-* Ni akoko, awọn olutọtọ PoS yoo gba ipin ti n dagba sii ninu ẹsan, dinku owo-ori awọn oniwakiri PoW; ilana naa ṣafihan awọn ayipada laiyara.
-* Àkọsílẹ̀ náà ni Shielded Labs ń ṣe, pẹlú ìwé ìrìnnà fún dídípò Crosslink 2* sínú alágbàṣe Zebra ti Zcash.
+> **Ipò:** Crosslink jẹ́ àbá. Kò ṣiṣẹ́ lórí mainnet Zcash, yóò sì ní láti kọ́kọ́ gba ìlànà Ìṣàkóso boṣewa Zcash kọjá. Ó ń ṣiṣẹ́ lónìí lórí Shielded Labs' Feature Net, Nẹ́tíwọ́ọ̀kì ìdánwò gbogbogbòò kan.
 
-## Àlàyé Ìpilẹ̀ṣẹ̀
+## Ní ṣókí
 
-### Ìfilọ: Zcash Hybrid PoS ati awọn Crosslink Protocol
+| | |
+|---|---|
+| **Kí ni ó jẹ́** | Àwòrán PoW/PoS àdàpọ̀ tó so PoW pọ̀ mọ́ ìlànà Byzantine Fault Tolerance (BFT) |
+| **Ìdánilójú pàtàkì** | Ìkẹyìn tí a fìdí rẹ̀ múlẹ̀, níwọ̀n ìgbà tí PoW tàbí PoS ṣì ní ààbò |
+| **Àkọsílẹ̀ méjì** | Àkọsílẹ̀ tí a ti fìdí rẹ̀ múlẹ̀ (`LOG_fin`) àti àkọsílẹ̀ tó ní ìdádúró kékeré (`LOG_ba`) |
+| **Ìgbésẹ̀ ààbò** | Safety Mode dá ìgbòkègbodò ọrọ̀-ajé dúró bí ìkẹyìn bá sún sẹ́yìn jù |
+| **Pípín ẹ̀bùn (àbá lọ́wọ́lọ́wọ́)** | 40% fún àwọn miner / 40% fún PoS (36% fún àwọn tó ń ṣe staking, 4% fún àwọn finalizer) / 20% fún Dev Fund |
+| **Ta ló ń kọ́ ọ** | Shielded Labs, pẹ̀lú àwọn alábàáṣiṣẹ́ bíi ZODL |
+| **Ibi tí ó ti ń ṣiṣẹ́** | Crosslink Feature Net (Nẹ́tíwọ́ọ̀kì ìdánwò) |
 
-The Crosslink Protocol is a landmark development in Zcash evolution, steering it towards a **Hybrid Proof-of-Stake (PoS)** and **Proof-of-Work (PoW)** model. Traditional PoW, while reliable for ensuring network security, faces criticism for energy consumption and centralization risks associated with industrial mining. Crosslink introduces a hybrid system, merging the proven robustness of PoW with the efficiency and governance advantages of PoS.
+## Ìdí tí a fi yan àwòrán àdàpọ̀
+
+- **Ìgbẹ́kẹ̀lé díẹ̀ sí ohun èlò mining.** Staking ń jẹ́ kí àwọn tó ní owó púpọ̀ sí i lè ṣèrànwọ́ láti dáàbò bo Nẹ́tíwọ́ọ̀kì, dípò àwọn olùṣiṣẹ́ ASIC àkànṣe nìkan.
+- **Ààbò tó lágbára sí i.** Àwọn olùfọwọ́sí tó ti fi owó sí staking ń fi ààbò kún un lọ́wọ́ ṣíṣe àtúnṣètò chain àti ìkọlù 51%.
+- **Lílo agbára tó dín kù.** Apá kan ti ààbò ń yí láti ìṣirò sí owó tí a fi sí staking.
+- **Ọ̀nà ìyípadà díẹ̀díẹ̀.** Àdàpọ̀ jẹ́ ìgbésẹ̀ àkọ́kọ́ sí PoS mímọ́. Ó jẹ́ kí mining àti staking ṣiṣẹ́ pọ̀, ó sì ń dín ewu kù bí owó àwọn olùfọwọ́sí àti ìgbẹ́kẹ̀lé ṣe ń pọ̀ sí i. Ethereum ti lo ọ̀nà tó jọ èyí ní iṣẹ́ gidi.
 
 ![image](/content-images/a2ffb19d-e570-4723-b669-a66e14fc6b71-a727c958de.webp)
 
-This transition aligns with global trends in blockchain innovation, where projects are shifting to environmentally sustainable and decentralized mechanisms. Crosslinks' dual consensus model ensures Zcash maintains its strong cryptographic privacy guarantees while evolving to meet contemporary challenges.
+## Bí ó ṣe ń ṣiṣẹ́
 
-Àbá Proof-of-Stake (PoS) jẹ́ àdàkọ ti a ṣe láti da ẹ̀rí iṣẹ́ pọ̀ pẹ̀lú PoS, tí ó ní ìlépa lati yanjú àwọn àìlera bí 51% ìjà nígbàtí o ń tọ́jú ìdásílẹ̀ àti dín ìlò agbára kù. Hybrid PoS ṣafihan awọn notaries tó fọwọsi bulọọki dá lórí ZEC tí wọ́n fi okùn sí i. Ẹrọ yìí ni wọn ṣe fún títún ètò aabo pápá ati fífi ìdíwòdìgbà mú ọ̀nà mu, èyí sì n pèsè ọ̀kan mìíràn díẹ̀ lọ́lára ju ìlànà PoW lásán lọ.
+Crosslink fún Zcash ní ojú ìwòye méjì lórí chain kan náà:
 
-### Kí nìdí Hybrid PoS/PoW bi akọkọ igbeyewo?
-
-* O ṣe ilọsiwaju si PoS mimọ.
-* O mu ki iwakusa ati awọn ọran lilo staking ni akoko kanna ati agbelebu ilolupo eda abemi.
-* Ó ń dín àwọn ìṣòro ààbò tó ṣeé ṣe pẹ̀lú ìlànà PoS kù títí tí yóò fi ní ìfọkànbalẹ̀ àti ìdánilójú.
-* Ọ̀nà tí wọ́n gbà ń ṣe é ni Ethereum in Production fi hàn.
-
-### Kí ni Crosslink jẹ́?
-
-The Crosslink protocol is a proposed design for Zcash's hybrid Proof-of-Work/Proof-of-Stake (PoW/PoS) stage. It integrates PoW with a Byzantine Fault Tolerance (BFT) protocol, enabling assured finality as long as either PoW or PoS remains secure. The design aims to strengthen network security and decentralization by incorporating staked validation while maintaining miner participation. A key feature of the proposal, called Crosslink 2, simplifies the architecture by unifying BFT proposers and miners. This streamlined approach minimizes structural changes and allows the use of a "dummy" BFT layer, making it easier to prototype and deploy while maintaining high-security standards.
-
-The implementation plan includes a roadmap with estimated engineering costs for integrating Crosslink 2* into Zcash's Zebra client. This phased deployment focuses on balancing stakeholder incentives, reducing disruption, and aligning with Zcash goals for scalability, usability, and decentralization. Growing confidence in the protocol's robust security properties further solidifies its potential as a key step in Zcash evolution. By addressing energy efficiency and enhancing consensus mechanisms, Crosslink offers a forward-looking solution to evolving blockchain challenges. For more details, refer to the [Àkójọ GitHub](https://github.com/ShieldedLabs/zebra-crosslink) àti àwọn [Àjọ Ìgbìmọ̀ Zcash Forum](https://forum.zcashcommunity.com).
-
-### Àwọn Àfojúsùn àti Ìlépa Crosslink
-
-A ṣe apẹrẹ Ilana Crosslink lati koju awọn ibi-afẹde iṣakoso pupọ pataki fun ọjọ iwaju Zcash:
-
-1. **Ipa-ipinlẹ**:
-   * Nípa fífi PoS kún, Zcash dín ìgbẹ́kẹ̀lé lórí ohun èlò tí a ṣe fún PoW (ASICs) kù, èyí tó sábà máa ń kó agbára ìṣọ́wó lọ sókè láàárín àwọn oníṣẹ́-òṣìṣẹ́ ńláńlá díẹ̀.
-   * PoS gba ikopa lati agbegbe ti o gbooro, nibiti awọn oniwun owo ṣe idogo dukia wọn lati ni aabo nẹtiwọọki naa, ṣiṣe idaniloju ifọkanbalẹ pinpin diẹ sii.
-   * Nípa fífi ìfọwọ́sílẹ̀ tí ó nípìn-ín nínú ṣe, àgbékalẹ̀ náà rí i dájú pé àwọn olùkópa ètò ọrọ̀ ajé ń kó ipa tó lágbára nínú àdéhùn, èyí sì dín bí wọ́n ti gbẹkẹle iṣẹ́ iwakusa kù.
-2. **Ìdarí tí ó dára sí i**:
-   * Coinholders gain voting rights through staking, enabling them to influence decisions about network upgrades, funding allocations, and ecosystem priorities. This democratic mechanism aligns the protocol's evolution with community interests.
-3. **Ìlówó tó ń mú kí agbára lò**:
-   * Transitioning partially to PoS significantly lowers energy demands, aligning Zcash with global sustainability initiatives. PoS is inherently less resource-intensive compared to the computationally heavy PoW. Hybrid systems aim to lower energy use compared to PoW-only systems while maintaining high security.
-4. **Awọn eto-ọrọ ati Idagbasoke Iṣowo**:
-   * Ajọpọ PoW ati PoS ṣe iyatọ awọn iwuri eto-ọrọ fun awọn olukopa nẹtiwọọki, ni idaniloju aabo to lagbara laisi igbẹkẹle pupọ lori ilana kan.
-   * Staking tun ṣe afihan awoṣe ere ti o ni asọtẹlẹ fun awọn olukopa, ṣiṣẹda imọran ifamọra fun awọn oludokoowo igba pipẹ.
-5. **Ilọsiwaju Aabo**: Crosslink ni ifọkansi lati mu agbara ti nẹtiwọọki pọ si lodi si awọn ikolu atunse ẹwọn nipa sisopọ PoS lẹgbẹẹ PoW.
-
-## Ìran / Àfiwé
-
-![image](/content-images/b34afda4-fe33-448f-b0dd-279fd6cef1f5-73f58cdcc6.webp)
-
-Think of a parcel service that issues two different documents for the same delivery. The first is a tracking scan: it appears quickly, tells you where the parcel most likely is, and is occasionally corrected. The second is a signed delivery receipt: it arrives later, but once it exists nobody disputes it.
-
-Ìwé tí kò ní ìjáfara tó pọ̀ jù ni ìwé àyèwò ìṣẹ̀lẹ̀, èyí tá a fi ń mọ ibi téèyàn ti ṣe nǹkan àti àkọsílẹ̀ náà. Àwọn méjèèjì ló sì ṣàpèjúwe àwọn ohun kan náà; ìyàtọ̀ wà nínú bí wọ́n ṣe tètè fara hàn àtàwọn ọ̀nà táwọn èèyàn gbà gba ẹ̀rí wọn.
-
-Ọ̀nà Ààbò ni ohun tí ilé ìpamọ́ máa ń ṣe nígbàtí àwọn àkáǹtì tó fọwọ́ sí bá dáwọ́ dídé dúró bí àwárí sì ti ń pọ̀. Àwọn páálí ṣì ń rìn káàkiri inú ilé náà  ṣùgbọ́n ọ́fíìsì ò san owó fún wón nítorí wípé wọ́n fi ojúwòrán yà á sókè títí dìgbà táwọn aláṣẹ yóò dé.
-
-## Wọlé Lọ Jìnnà
-
-### Ààbò àti Ìlépa Iṣẹ́-ìṣe ti Crosslink
-
-Àgbékalẹ̀ Crosslink ní láti pèsè oríṣi ìwé àkọsílẹ̀ méjì fún Zcash: àgbékalẹ̀ tí ó parí (LOG_fin) àti èyí tó pẹ́ díẹ̀ jù lọ (LO G ba). A ṣe é kí á wà láàyè, kó sì dáàbò bò wá.
-
-Igbimọ-iṣowo ti o kere ju n fa ifunni ipari nipasẹ ko si diẹ sii ju awọn bulọọki * L *. O ṣe idaniloju aabo atunṣe labẹ ilana blockchain nikan ati ṣetọju idaduro ati ailewu kii buru julọ ju awoṣe Zcash tẹlẹ lọ. Ni apẹrẹ Crosslink 2* ti a sọ di mimọ, iwe ifowopamọ idadoro kekere jẹ simplifies idagbasoke ati gbigba nipa ṣiṣẹ bi pq kan PoW okun .
+- **Àkọsílẹ̀ tí a ti fìdí rẹ̀ múlẹ̀ (`LOG_fin`).** Ní kété tí Búlọ́ọ̀kù bá wọ inú rẹ̀, a kò ní yí i padà, níwọ̀n ìgbà tí ìlànà BFT tàbí chain PoW bá ṣì ní ààbò. Ó ń bá a lọ láàyè kódà nígbà tí Nẹ́tíwọ́ọ̀kì pín sí apá ọ̀tọ̀ọ̀tọ̀, pẹ̀lú ìdádúró tó ju ìlọ́po méjì ti blockchain Zcash lọ fún ìmúdájú tó dọ́gba.
+- **Àkọsílẹ̀ tó ní ìdádúró kékeré (`LOG_ba`).** Ojú ìwòye yíyára. Kò ju àwọn Búlọ́ọ̀kù *L* lọ ni ó fi ń gùn ju àkọsílẹ̀ tí a ti fìdí rẹ̀ múlẹ̀ lọ, ààbò àti ìdádúró rẹ̀ kò sì burú ju ti Zcash lọ lónìí. Nínú àwòrán Crosslink 2* tí a mú rọrùn, ó jẹ́ chain PoW.
 
 ![image](/content-images/fd039664-4852-4fb0-8c88-0615f1ed116e-41459b81dc.webp)
 
-### Àyè Ìmúṣẹ àti Ọ̀nà Aàbò (Limited Availability and Safety Mode)
+**Àwọn finalizer.** Àwọn olùfọwọ́sí tí a ń pè ní finalizer ń fọwọ́ sí àwọn Búlọ́ọ̀kù ní ìbámu pẹ̀lú ZEC tí a fi sí staking. Àwọn tó ń ṣe staking ń fi owó lé finalizer lọ́wọ́, àwọn finalizer tó ní owó staking jù lọ sì ń dìbò láti fìdí àwọn Búlọ́ọ̀kù múlẹ̀. Àwọn ìwé àtijọ́ ń pè wọ́n ní notary. Àwọn ìpele àkọ́kọ́ máa ń lo àkójọpọ̀ tí a ti pinnu tẹ́lẹ̀, àwọn ìpele tó tẹ̀ lé e yóò sì yan wọn nípasẹ̀ owó staking.
 
-Crosslink ṣe àgbéyẹ̀wò àwọn ewu tó jẹ mọ́ ìwé àkọsílẹ̀ tí ó ní ìmúrasílẹ̀ díẹ̀, èyí sì ń dáàbò bo ètò náà. Èyí ni kò jé kí àìṣe bára mu wáyé bí irú ti ìṣirò òǹkà orí kọǹpútà tàbí ìdánilójú nípa ìdáhùn ìgbàdígbà láti ọwọ́ àwọn olùfúnni-níṣẹ́. Àṣà Ìdáàbòbò máa n ṣiṣẹ nígbàtí iwe àkọsílé parí bá fi ẹyọ *L* ju iye kan lọ sílẹ̀. Ní àkókò yìí, blockchain yóò tẹsiwaju pẹlú iṣẹ PoW (ìdásílẹ̀ ààbò), ṣùgbọ́n ìgbésè ọròjà á dúró títí aáwọ̀ yíi yoo fi yanjú. Ẹ̀rọ yìí wà fún gbígba ara rẹ padà kúrò nínú ipò pàtó bíi lílo ogun ńlá lákòókò tí wọ́n ń ṣètìlẹyìn sí ìlànà atúnpadà sẹ́yìn lórí ìbáwí ìjọba.
+**Crosslink 2.** Àwòrán rọrùn yìí so àwọn olùdábàá BFT pọ̀ mọ́ àwọn miner. Èyí túmọ̀ sí pé ìyípadà sí ìṣètò kò pọ̀, ó sì jẹ́ kí ó ṣeé ṣe láti lo ìpele BFT “dummy”, èyí tó mú kí ṣíṣe àpẹẹrẹ àti gbígbé e sí iṣẹ́ rọrùn.
 
-### Àwọn Àlàyé Ìmọ̀ Iṣé́ àti Bí Wọ́n Ṣe Ń Ṣiṣẹ́ Lára Rèé
+### Safety Mode
 
-Àdéhùn Crosslink ni a ti n ṣe idagbasoke ati gbe jade nipasẹ Shielded Labs ni ifowosowopo pẹlu awọn alabaṣepọ eto-aye pataki bi Zodl. Imuse ilana naa pẹlu:
+Bí àkọsílẹ̀ tí a ti fìdí rẹ̀ múlẹ̀ bá sẹ́yìn àkọsílẹ̀ tó ní ìdádúró kékeré ní àwọn Búlọ́ọ̀kù tó ju *L* lọ, Crosslink yóò wọ **Safety Mode**. Ṣíṣe àwọn Búlọ́ọ̀kù PoW yóò tẹ̀ síwájú, nítorí náà ààbò ìpìlẹ̀ dúró, ṣùgbọ́n ìgbòkègbodò ọrọ̀-ajé yóò dúró títí ìkẹyìn yóò fi bá a mu. Èyí ń ṣọ́ra fún àkọsílẹ̀ yíyára láti sáré jìnnà sí ohun tí a ti fìdí rẹ̀ múlẹ̀, ó sì ń ṣètìlẹ́yìn fún ìmúpadàbọ̀ láti inú àwọn ìṣẹ̀lẹ̀ àrà ọ̀tọ̀ bí ìkọlù ńlá.
 
-* Ṣiṣeto awọn ilana idaduro ailewu fun awọn olukopa PoS.
-* Ṣiṣatunṣe eto ẹsan lati ṣe iwontunwonsi awọn idilọwọ laarin awọn oniwakiri ati awọn ti o ni ipa.
-* Rii daju pe o ni ibamu si ẹhin ati iriri olumulo ti ko ni idiwọ lakoko iyipada.
-* Eto Notary: Ilana naa ṣafikun awọn notari ti o fọwọsi lori bulọọki. Ni akọkọ, a lo awọn notaries static, iyipada si eto onigbọwọ nibiti wọn yan awọn notarii daadaa ZEC.
-* Àlàyé Ìṣiṣẹ́: Ifilọlẹ̀ Crosslink gba àtúnṣe sí ìlànà ìfohùnmọ̀sọ̀rọ Zcash, títí kan yíyan ètò pínpín ìpín àti títún àwọn òfin àdéhùn nẹtiwọki ṣe láti ṣètìléyìn fún àmúlùmálà èrò orí.
-* Ifilọlẹ ni ipele: A yoo ṣe ilana naa ni awọn ipo lati rii daju iduroṣinṣin nẹtiwọki ati adaṣe agbegbe. Awọn ipele akọkọ fojusi lori imuse imọ-ẹrọ, atẹle nipasẹ iṣọpọ ijọba fun yiyan awọn notaries.
+## Àpẹẹrẹ ìfiwéra
 
-O le ṣawari awọn alaye imọ-ẹrọ ati tọpinpin ilọsiwaju rẹ nipasẹ Awọn ọna kika Iṣakoso. [ìpamọ́ zebra-crosslink lórí GitHub](https://github.com/ShieldedLabs/zebra-crosslink) àti pé, [Ìwé Àwọn Ẹranko Zebra-Crosslink Book](https://shieldedlabs.github.io/zebra-crosslink/).
+![image](/content-images/b34afda4-fe33-448f-b0dd-279fd6cef1f5-73f58cdcc6.webp)
 
-## Àwọn Ohun Tó Lè Yọrí sí Lóòótọ́
+Iṣẹ́ ìfiránṣẹ́ ẹrù ń fúnni ní ìwé méjì fún ìfiránṣẹ́ kan. **Àyẹ̀wò ìtọ́pinpin** máa ń hàn kíákíá, a sì máa ń tún un ṣe lẹ́ẹ̀kọ̀ọ̀kan. **Ìwé ẹ̀rí ìfiránṣẹ́ tí a fọwọ́ sí** máa ń dé lẹ́yìn náà, ṣùgbọ́n nígbà tí ó bá ti wà, kò sí ẹni tó ń jiyàn rẹ̀. Àkọsílẹ̀ tó ní ìdádúró kékeré ni àyẹ̀wò náà, àkọsílẹ̀ tí a ti fìdí rẹ̀ múlẹ̀ sì ni ìwé ẹ̀rí náà. Safety Mode ni ibi ìkójọ tí ó kọ̀ láti san owó ní ìbámu pẹ̀lú àyẹ̀wò nìkan nígbà tí àwọn ìwé ẹ̀rí tí a fọwọ́ sí kò tún dé.
 
-### Ipa lori Owó-ìdókòwò Àwọn Olùgbèrú PoW
+## Ipò Crosslink
 
-Crosslink mọ ipa ipilẹ ti awọn oniwakiri PoW ni idagbasoke Zcash lakoko igbaradi fun iyipada laiyara:
+Crosslink ṣì jẹ́ àbá. Shielded Labs' [Crosslink FAQ](https://shieldedlabs.net/crosslink-faq/) sọ pé yóò “ní láti gba ìlànà Ìṣàkóso boṣewa Zcash kọjá” kí ó tó lè ṣiṣẹ́ lórí mainnet.
 
-* **Iye owo ẹsan ti o dinku**:
-  * Ni akoko, awọn olutọtọ PoS yoo gba ipin ti o pọ si ninu ẹsan, dinku owo-ori ti awọn oniṣẹ miners. Iyipada yii ṣe afihan ipa idinku ti PoW ni awoṣe idapọmọra.
-* Ìyípadà Òdodo:
-  * Àkọsílẹ̀ náà ṣafihan àwọn àyípadà ní pẹrẹu, tí ó ń rí i dájú pé àwọn tó n wa owó lókè-òkun ni àkókò to láti ṣe ìmúṣẹ tàbí kí wọ́n ṣàwárí ipa tuntun nínú ètò ìṣètò Zcash, bí yípò sí dídínwó tabi fífi kún iṣẹ́ mìíràn ti ẹ̀rọ.
-* **Ipa Awọn Ewu Iṣọkan**:
-  * PoS staking pools ti wa ni a še lati se idiwọ ifojusi agbara, ipese kere awọn ẹrọ orin kan anfani lati kopa lori dogba. yi gbogbo-ni ona counteres lọwọlọwọ ifọkansi ri ninu ASIC orisun iwakusa.
-* PoW miners will experience reduced revenue as part of the block reward is reallocated to PoS validators. This reallocation ensures a balanced incentive system, rewarding both miners and stakers for securing the network.
-* A ti gbero iyipada ni igbesẹ lati dinku ipa ọrọ-aje lori awọn oniṣẹ iwakusa lakoko igbega ikopa awọn oniduro.
+Ohun tó wà lónìí ni **Feature Net**: Nẹ́tíwọ́ọ̀kì ìdánwò tí Shielded Labs ń ṣiṣẹ́, pẹ̀lú owó ìdánwò tirẹ̀, cTAZ, níbi tí ẹnikẹ́ni ti lè ṣe mining, staking àti ṣiṣẹ́ gẹ́gẹ́ bí finalizer. [Version 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14), tí a tú síta ní ọjọ́ 1 Oṣù Kẹ̀wá 2026, bẹ̀rẹ̀ gẹ́gẹ́ bí proof-of-work lásán, ó sì tan Crosslink sí iṣẹ́ ní ìpele: staking bẹ̀rẹ̀ láti Búlọ́ọ̀kù 20,736, àkójọ àkọ́kọ́ àwọn finalizer ni a mú ní Búlọ́ọ̀kù 34,560, ìkẹyìn BFT sì bẹ̀rẹ̀ láti Búlọ́ọ̀kù 36,288. Àwọn ìtújáde tó tẹ̀ lé e ń ṣe Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì kan náà: [version 15](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15) ní gíga PoW 55,296, [version 17](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v17) (5 Oṣù Kọkànlá 2026) ní gíga 165,000, àti [version 18](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18) (17 Oṣù Kọkànlá 2026) ní Búlọ́ọ̀kù 189,000. Àwọn ẹ̀dà [19](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v19) (24 Oṣù Kọkànlá), [20](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v20) (2 Oṣù Kejìlá), [21](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v21) (8 Oṣù Kejìlá) àti [22](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v22) (17 Oṣù Kejìlá 2026) tẹ̀ lé e lórí Nẹ́tíwọ́ọ̀kì kan náà láìsí àwọn gíga Ìmúdójúìwọ̀n tuntun, ọ̀kọ̀ọ̀kan sì lè bá àwọn nódù ẹ̀dà tó ṣáájú rẹ̀ sọ̀rọ̀. Ẹ̀dà 22 ń ṣe Ìmúdójúìwọ̀n ibi ìpamọ́ dátà nódù ní ìgbà àkọ́kọ́ tó bẹ̀rẹ̀, nítorí náà ṣe àfọ̀mọ́ra dátà kí o tó ṣe àtúnṣe. Ó dúró ní Búlọ́ọ̀kù 342,376, ní nǹkan bí ọjọ́ 7 Oṣù Kìíní 2027. Láti [version 16](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v16) bẹ̀rẹ̀, ẹ̀dà kọ̀ọ̀kan máa ń dá iṣẹ́ dúró ní ọ̀sẹ̀ méjì lẹ́yìn tí wọ́n bá tú u síta, nítorí náà máa lo [ẹ̀dà tuntun jùlọ](https://github.com/ShieldedLabs/crosslink_monolith/releases/latest) ní gbogbo ìgbà.
 
-Ọna ìfọwọ́sowọ́pọ̀ méjì yìí ń fún ìgbésẹ̀ Zcash ní agbára sí àṣírí, àtidúróṣinṣin àti dídásílẹ̀-sípò, tí ó sì fi í ṣe olórí tó máa wojú ọjọ́ iwájú nínú ẹ̀ka blockchain.
+Àwọn nǹkan díẹ̀ lórí ojú-ewé yìí ti yí padà láti ìgbà tí a kọ ọ́:
 
-## Àwọn Àṣìṣe Tó Máa Ń Ṣẹlẹ̀ Lóde Òní
+- **Ipa tí a pè ní notary níbí ni a ń pè ní finalizer** nínú sọ́fítíwẹ̀ Shielded Labs àti àwọn àkọsílẹ̀ ìtújáde rẹ̀. Àwọn tó ń ṣe staking ń fi owó lé finalizer lọ́wọ́, àwọn finalizer tó ní owó staking jù lọ sì ń dìbò láti fìdí àwọn Búlọ́ọ̀kù múlẹ̀.
+- **Kóòdù ti kó lọ sí ibòmíràn.** A ti fòpin sí ibi ìpamọ́ zebra-crosslink ní ọjọ́ 12 Oṣù Kọkànlá 2026. Àwọn ìtújáde Feature Net ti wá láti [crosslink_monolith](https://github.com/ShieldedLabs/crosslink_monolith/releases), a sì ṣàlàyé àwòrán náà nínú ìwé [Crosslink book](https://shieldedlabs.github.io/crosslink_book/).
+- **Staking ń lo Ironwood Púùlù.** [Crosslink FAQ](https://shieldedlabs.net/crosslink-faq/) ṣì sọ pé àwọn tó ní owó ń ṣe staking láti Orchard, ṣùgbọ́n Orchard ti jẹ́ fún lílo owó jáde nìkan láti ìgbà tí [Ironwood](/zcash-tech/ironwood) ti ṣiṣẹ́, Shielded Labs sì ti fìdí rẹ̀ múlẹ̀ pé staking ti ń wá láti Ironwood báyìí. Àwọn tó ń ṣe staking ń ṣí ìwọ̀n owó staking wọn payá nìkan, tí a yí sí agbára 10 tó sún mọ́ ọn jùlọ.
+- **A ti pinnu pípín ẹ̀bùn nínú àbá lọ́wọ́lọ́wọ́,** a kò sì ní fi í sí iṣẹ́ ní ìpele bí àkókò ṣe ń lọ: 40% fún àwọn miner, 40% fún ẹ̀bùn proof-of-stake (pín 90/10 láàárín àwọn tó ń ṣe staking àti àwọn finalizer, ìyẹn 36% àti 4%), àti 20% fún Dev Fund. A kì í dá owó tuntun sílẹ̀.
+- **A kò tíì pinnu àkókò ìkẹyìn.** Nǹkan bí Búlọ́ọ̀kù 10 jẹ́ àpẹẹrẹ tó bójú mu, ṣùgbọ́n Shielded Labs kò tíì pinnu nọ́ńbà kan. A kọ́ Crosslink gẹ́gẹ́ bí ẹ̀rọ ààbò ní àkọ́kọ́; ìkẹyìn tó yára sí i dára, ṣùgbọ́n kò ṣe pàtàkì tó bẹ́ẹ̀.
+- **Àwọn olùlò ló ń bójú tó àwọn finalizer tó ń hùwà àìtọ́.** Àwòrán náà gbẹ́kẹ̀ lé slashing tí àwọn olùlò mú ṣiṣẹ́: àwọn olùlò lè ṣètò hard fork tó jó gbogbo owó tí a fi lé finalizer tó ń hùwà àìtọ́ lọ́wọ́, kí àwọn tó ń ṣe staking sì pín ojúṣe fún finalizer tí wọ́n yàn. Shielded Labs ti ṣe àkọsílẹ̀ ẹ̀yà kan nínú sọ́fítíwẹ̀ rẹ̀ láti mú kí ìṣètò yẹn rọrùn.
 
-**Kìkà Crosslink gẹ́gẹ́ bí ìlànà ìfọwọ̀sí tó ń ṣiṣẹ́**. Ojúewé yìí ṣàpèjúwe àbá tí a dá sílẹ̀ pẹlú ètò ìdásílẹ̀ ní ìgbésẹ̀-gbesẹ̀ kan. Ṣíṣe é nílò àwọn ayipada sí òfin ìfọkansi Zcash, èyí ni ohun ti ìwé ìrìnnà àti iṣẹ́ isọdọkan Zebra wà fún.
+A ṣàyẹ̀wò àwọn kókó wọ̀nyí pẹ̀lú Shielded Labs ní Oṣù Kejìlá 2026, a sì tún ṣàlàyé wọn nínú [àlàyé lórí forum tí Shielded Labs](https://forum.zcashcommunity.com/t/no-take-backs-crosslink/60102) ṣàyẹ̀wò.
 
-** Ifá pé PoS yípò ìwakùsà**. Crosslink jẹ́ àdàkọ: Ìṣẹ̀dá àwọn ẹyọ PoW ńlọ pẹlú ìdánimọ tí ó wà nídìí rẹ̀. Kódà nínú Àṣètò Aàbò, blockchain tẹsiwaju iṣẹ́ PoW nígbàtí ìgbòkègbodò ọrọ̀ ajé bá dáwọ́ dúró.
+Láti dán an wò, tẹ̀lé ìtọ́sọ́nà [Crosslink Feature Net](/guides/crosslink-feature-net). Láti wo Nẹ́tíwọ́ọ̀kì láìṣiṣẹ́ ohunkóhun, ṣí tábù Crosslink lórí Àwọn Irinṣẹ́ [ZecHub](https://zechub.wiki/tools?tool=crosslink).
 
-**Tíṣe "ìparẹ̀" gẹ́gẹ́ bí ìmúdájú tó yá jù**. Àkọsílẹ̀ tí a ṣe parí ni wọ́n dá fún àkókò dídákẹ́ jẹ́ nǹkan bíi méjì ti àtẹ Zcash tòní láti fi mú ìdánilójú àwọn ẹyọ-àdìpò kan náà ṣẹ. Ohun tí ó ńfi kún un ni ètò ìdápadà, kì í ṣe iyara  ìwé àkọọ́lẹ̀ pẹpẹ -titi o dín kù ní ojú ìwòye yíyára kánkán.
+## Ohun tó túmọ̀ sí fún àwọn miner
 
-**Ṣíṣipò àwọn ìwé àkọsílẹ̀ méjì**. LOG_ba kìí ṣe àlàfo ọ̀tọ̀: ó ń mú kí iwe-ìwé tí a ti parí pọ̀ sí *L* ìdìpọ̀, àti nínú ètò Crosslink 2*, ó ṣiṣẹ́ bí ẹyọ PoW kan.
+Ní ìbámu pẹ̀lú àbá lọ́wọ́lọ́wọ́, àwọn miner yóò gba 40% ẹ̀bùn Búlọ́ọ̀kù kọ̀ọ̀kan, 40% míì yóò lọ sí ẹ̀bùn proof-of-stake (36% fún àwọn tó ń ṣe staking, 4% fún àwọn finalizer), 20% sì yóò lọ sí Dev Fund. Ẹ̀bùn wá láti inú ìpèsè owó tó ti wà tẹ́lẹ̀, nítorí náà ààlà mílíọ̀nù 21 kò yí padà. Àwọn miner yóò máa bá a lọ láti ṣe àwọn Búlọ́ọ̀kù. Ẹnikẹ́ni, títí kan àwọn miner, tún lè ṣe staking ZEC tàbí ṣiṣẹ́ gẹ́gẹ́ bí finalizer. PoW fúnra rẹ̀ kò parẹ́: kódà ní Safety Mode, mining ń bá a lọ.
 
-## Àwọn ojúewé tó ní í ṣe pẹ̀lú rẹ̀
+## Àṣìṣe tí ó wọ́pọ̀
 
-- [Zebra Ìkànnì Pípéye](/zcash-tech/zebra-full-node)  oníbàárà tí a ń gbèrò láti kó Crosslink 2* jọ.
-- [Àwọn Ìkànnì Pípéye](/zcash-tech/full-nodes)  bi awọn nodu ṣe jẹrisi ofin ifọkanbalẹ loni, ṣaaju eyikeyi iyipada igbẹkẹle idapọmọra.
-- [Àwọn Àtúnṣe sí Ìpínlẹ̀ Nẹ́tàkì](/start-here/network-upgrades)  bí àwọn àyípadà ìlànà ìfohùnṣòótọ́ ṣe dé sí ẹ̀ka Zcash.
-- [Ìṣèlú owó Zcash](/start-here/zcash-monetary-policy)  ìmúra èrè àdìpò tí Crosslink yóò pín.
+- **Rí i bí ohun tó ti ṣiṣẹ́.** Ó jẹ́ àbá pẹ̀lú Nẹ́tíwọ́ọ̀kì ìdánwò, kì í ṣe òfin mainnet.
+- **Rírò pé PoS rọ́pò mining.** Àdàpọ̀ ni. Ṣíṣe àwọn Búlọ́ọ̀kù PoW ń bá ìmúdájú tí a fi staking ṣe lọ lẹ́gbẹ̀ẹ́ ara wọn.
+- **Kíkà ìkẹyìn sí ìmúdájú tó yára.** Ìkẹyìn ń fi ààbò kún un lọ́wọ́ yíyí padà, kì í mú kí ó yára. Àkọsílẹ̀ tó ní ìdádúró kékeré ni ojú ìwòye yíyára.
+- **Dídà àwọn àkọsílẹ̀ méjèèjì pọ̀.** `LOG_ba` kì í ṣe chain ọ̀tọ̀: ó ń fi àwọn Búlọ́ọ̀kù *L* tó pọ̀ jù lọ kún àkọsílẹ̀ tí a ti fìdí rẹ̀ múlẹ̀.
 
-## Àwọn Owó Àfikún
+## Àwọn ojú-ewé tó jọmọ́
 
-- Àwọn ìlàlóye láti ọ̀dọ́: [Àjọ Ìgbìmọ̀ Zcash - Àwọn ìjíròrò lórí Crosslink](https://forum.zcashcommunity.com)
-- Àwọn àtúnṣe tí ó wà nípamọ́: [Electric Coin Company Blog](https://electriccoin.co)
-- Ìfojúsọ́nà sí ìmúgbòòrò: [Ìdí tí PoS Àdàpọ̀ ṣe pàtàkì fún Zcash](https://forum.zcashcommunity.com)
+- [Crosslink Feature Net](/guides/crosslink-feature-net): fi app kọ̀ǹpútà sí ẹ̀rọ, ṣe staking sí finalizer, kí o sì ṣàyẹ̀wò ipò rẹ.
+- [Zebra Full Node](/zcash-tech/zebra-full-node): oníbàárà tí a gbèrò láti so Crosslink 2* pọ̀ mọ́.
+- [Àwọn Full Node](/zcash-tech/full-nodes): bí àwọn nódù ṣe ń fìdí àwọn òfin Ìfohùnṣọ̀kan múlẹ̀ lónìí.
+- [Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](/start-here/network-upgrades): bí àwọn ìyípadà sí òfin Ìfohùnṣọ̀kan ṣe dé ọ̀dọ̀ Nẹ́tíwọ́ọ̀kì.
+- [Zcash Ìlànà Owó](/start-here/zcash-monetary-policy): ìṣètò ẹ̀bùn Búlọ́ọ̀kù tí Crosslink yóò tún pín.
 
-  Àlàyé:
+## Àwọn orísun
+
+- [Crosslink: Incentivized Feature Net (Zcash Community Forum)](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210)
+- [Crosslink ní Shielded Labs](https://shieldedlabs.net/crosslink/) àti àwọn ìtújáde [Feature Net](https://github.com/ShieldedLabs/crosslink_monolith/releases)
+- [Ìwé Crosslink](https://shieldedlabs.github.io/crosslink_book/)
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
      <iframe

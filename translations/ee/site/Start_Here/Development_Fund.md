@@ -1,65 +1,67 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Development_Fund.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+# Zcash Ŋɔŋlɔ Ƒe Gadzraɖoƒe
 
-# Zcash ƒe Ŋgɔyiyi Gadzraɖoƒe
+## TL;DR
 
-## Kpuie ko (TL;DR)
+- Zcash ƒoa ga ɖe eɖokui ƒe ŋɔŋlɔ ta tso gaɖoɖowo ƒuƒoƒe ƒe fetuwo me, eye eya ta eƒe ŋɔŋlɔlawo mele bɔbɔe be woade asi na wo o
+- Tso NU8 (2026 ƒe December 17) dzi, gaɖoɖowo ƒuƒoƒe ƒe fetu sia fetu ƒe 8% yina Ŋɔŋlɔ Ƒe Ŋgɔyiyi kple Se Ƒe Ŋutifafa Gadzraɖoƒe me, eye 12% yina gadzraɖoƒe si gaɖoɖowo ƒe aɖeviwo dzua. Nukulaawo xɔ esi susɔ
+- Gadzraɖoƒea trɔ kple mɔ̃ sia mɔ̃ ƒe sewo trɔtrɔ: etsɔƒe ƒe fetu le gɔmedzedzea me, Ŋɔŋlɔ Ƒe Gadzraɖoƒe tso 2020, lockbox tso 2024, gaɖoɖowo ƒe aɖeviwo ƒe dziɖuɖu tso 2025 ƒe November, eye ZCG ƒe nudzɔdzɔa wu le NU8
+- Gaɖoɖowo ƒe aɖeviwo doa gbe ɖe ale si woawɔ 12% gadzraɖoƒea ŋu. 8% lockbox la mele nudzɔdzɔ ƒe sewo si o haɖe
+- Ɛdi be nàxɔ ga? Ɖe nutsotso ɖe Zcash Community Grants ŋu na dɔ yeye (tso gadzraɖoƒe si susɔ me), alo na gaɖoɖowo ƒe aɖeviwo ƒe retroactive ga ƒe kpekpeɖeŋu na dɔ si wòwɔ xoxo
 
-- Zcash xea fe na eƒe ŋutɔ ƒe ŋgɔyiyi tso gaɖoɖowo ƒuƒoƒe ƒe fetuwo me, eya ta eƒe tulawo mekpɔa ŋu ɖe gadolala siwo tso gotagome la ŋu o
-- Egbea la, gaɖoɖowo ƒuƒoƒe ƒe fetu ɖesiaɖe ƒe 8% yina na Zcash Community Grants, eye 12% yina na gadzraɖoƒe si ga tɔwo (coin holders) kpɔa dzi. Nukulawo (miners) xɔa susɔea
-- Gakpekpeɖeŋu sia trɔ le fetu ƒe afãmama (halving) ɖesiaɖe me: gɔmeɖolawo ƒe fetu (founders' reward) le gɔmedzedzea me, Ŋgɔyiyi Gadzraɖoƒe (Development Fund) tso 2020, gadaka si wotu (lockbox) tso 2024, eye ga tɔwo ƒe dzikpɔkpɔ tso November 2025
-- Ga tɔwo daa akɔ tso ale si woazã 12% gadzraɖoƒea ŋu. Zcash Community Grants ŋutɔ tsoa nya me le eƒe ga ƒe kpekpeɖeŋuwo (grants) ŋu
-- Èdi gakpekpeɖeŋua? Bia tso Zcash Community Grants si na dɔ yeye, alo tso ga tɔwo ƒe ga ƒe kpekpeɖeŋu siwo wona ɖe dɔ siwo wowu enu xoxo ta (retroactive grants) si na dɔ si nèwɔ xoxo
+## Ame kae sia nye
 
-## Ame kawo ŋuti wòle
+- Zcash ƒe dɔyɔyɔ yeye siwo di be yewoaŋu ame kae ƒoa ga ɖe Zcash ŋu
+- Dɔwɔlawo, nuŋɔŋlɔlawo kple nu gbagblɔlawo siwo le ga di
+- Gaɖoɖowo ƒe aɖevi siwo di be yease nu si ŋu yedo gbe ɖo
 
-- Zcash zãla yeye siwo di be yewoanya ame si xea fe na Zcash
-- Tulawo, ŋlɔlawo kple gɔmeɖeɖelawo siwo le gakpekpeɖeŋu dim
-- Ga tɔ siwo di be yewoase nusi ŋu yewodaa akɔ le gɔme
+## Nu ka ta esia vevie
 
-## Nusita esia le vevie
-
-Dɔwɔƒe aɖeke mele Zcash tɔ o. Ke hã ele be ame aɖe naxe fe na gakotokuwo (wallets), ɣaɣla dzesi ŋɔŋlɔ (node) ƒe kɔmpiutadɔwɔnuwo, numekuku kple nufiafia. Le esi teƒe be Zcash naƒo ga tso gadolalawo gbɔ la, eɖea gaɖoɖowo ƒuƒoƒe ƒe fetu yeye ɖesiaɖe ƒe akpa aɖe ɖe vovo na ŋgɔyiyi. Esia nana ame siwo le Zcash tum la ƒe susu nɔa eƒe zãlawo kple eƒe ɣaɣla (privacy) ƒe taɖodzinu dzi.
+Zcash meblaa kplɔ̃ɖoƒe aɖeke si ƒe tɔe wò nye o. Gakpeɖeŋu la, ame aɖe ele be wòagaxɔ ga na gakotokuwo, ɣaɣla dzesi ŋɔŋlɔ ƒe software, dɔwɔwɔ kple nufiafia. Esi wole ga biam tso bɔbɔeɖoɖoƒeawo gbɔ la, Zcash ɖea gaɖoɖowo ƒuƒoƒe yeye sia ƒe akpa aɖe ɖe ɖeɖe ŋɔŋlɔ ta. Esia na ame siwo le Zcash wɔm la ɖoa ŋu ɖe eƒe nuwɔlaawo kple eƒe ɣaɣla ƒe dɔdziɖuɖu ŋu.
 
 ## Ale si wòtrɔ
 
-| Ɣeyiɣi | Nusi dzɔ | Ale si womaa gaɖoɖowo ƒuƒoƒe ƒe fetu ɖesiaɖe |
+| Ɣeyiɣi | Nu si dzɔ | Gaɖoɖowo ƒuƒoƒe sia ƒe ma |
 |---|---|---|
-| 2016 va ɖo 2020 | **Gɔmeɖolawo ƒe fetu.** Wòxe fe na Zcash ƒe gɔmeɖolawo, gadola gbãtɔwo, dɔwɔlawo kple Zcash Foundation, va se ɖe fetu ƒe afãmama gbãtɔ | 20% na gɔmeɖolawo ƒe fetu |
-| Nov 2020 va ɖo Nov 2024 | **Ŋgɔyiyi Gadzraɖoƒe**, si [Canopy](/zcash-tech/canopy) wɔ ([ZIP 1014](https://zips.z.cash/zip-1014)) | 7% Electric Coin Company, 5% Zcash Foundation, 8% Ga ƒe Kpekpeɖeŋu Gãwo (emegbe Zcash Community Grants) |
-| Nov 2024 va ɖo Nov 2025 | **Gadaka si wotu**, si [NU6](/zcash-tech/nu6) wɔ ([ZIP 1015](https://zips.z.cash/zip-1015)) | 8% Zcash Community Grants, 12% yi Ŋgɔyiyi Gadzraɖoƒe si Wotsɔ Ðo Ðe Megbe ƒe Gadaka si Wotu me, eye wodzra ɖo va se ɖe esime nutoa me tɔwo tso nya me le ale si woazãe ŋu |
-| Nov 2025 va ɖo fifia | **Ga tɔwo ƒe dzikpɔkpɔ**, si [NU6.1](/zcash-tech/nu6-1) ɖo anyi ([ZIP 1016](https://zips.z.cash/zip-1016)) | 8% Zcash Community Grants, 12% na Gadzraɖoƒe si Ga Tɔwo Kpɔa Dzi, si wodze egɔme kple gadaka si wotu me ga |
+| 2016 va 2020 | **Founders' reward.** Etsɔ ga na Zcash ƒe gɔmedzedze lawo, bɔbɔeɖoɖoŋgɔ ƒe ameawo, dɔwɔlawo kple Zcash Foundation, va se ɖe fetu ƒe afãmama gbãtɔ | 20% yina founders' reward me |
+| Nov 2020 va Nov 2024 | **Ŋɔŋlɔ Ƒe Gadzraɖoƒe**, si [Canopy](/zcash-tech/canopy) wɔ ([ZIP 1014](https://zips.z.cash/zip-1014)) | 7% Electric Coin Company, 5% Zcash Foundation, 8% Major Grants (emegbe Zcash Community Grants) |
+| Nov 2024 va Nov 2025 | **Lockbox**, si [NU6](/zcash-tech/nu6) wɔ ([ZIP 1015](https://zips.z.cash/zip-1015)) | 8% Zcash Community Grants, 12% yina Deferred Dev Fund Lockbox me, woɖo ɖe afi ma va se ɖe ɣeyiɣi si dukɔ la di ale si wɔawɔe |
+| Nov 2025 va Dec 2026 | **Gaɖoɖowo ƒe aɖeviwo ƒe dziɖuɖu**, si [NU6.1](/zcash-tech/nu6-1) ɖoɖo ([ZIP 1016](https://zips.z.cash/zip-1016)) | 8% Zcash Community Grants, 12% yina Coinholder-Controlled Fund me, eye lockbox la na eƒe gɔmedzedze |
+| Dec 2026 va fetu ƒe afãmama etɔ̃lia | **NU8**, si wowɔ dɔ tso gaɖoɖo ƒe 3,685,000 dzi le 2026 ƒe December 17 ([ZIP 1018](https://zips.z.cash/zip-1018)) | 8% yina Ŋɔŋlɔ Ƒe Ŋgɔyiyi kple Se Ƒe Ŋutifafa Gadzraɖoƒe me, 12% yina Coinholder-Controlled Fund me |
 
-Le ɣeyiɣi ɖesiaɖe me la, nukulawo xɔa 80% susɔea.
+Ɣeyiɣi sia ɣeyiɣi sia, nukulaawo xɔa 80% si susɔ.
 
-## Ale si wòwɔa dɔe egbea
+## Ale si wòzãna fifia
 
-Tso esime NU6.1 dze dɔwɔwɔ gɔme le November 24, 2025 dzi la, gakpekpeɖeŋu ƒe mɔ eve doa go tso gaɖoɖowo ƒuƒoƒe ƒe fetu ɖesiaɖe me:
+Tso ŋkekea si NU8 wòwɔ dɔ le 2026 ƒe December 17 dzi (gaɖoɖo ƒe 3,685,000) la, ga ƒe nudzɔdzɔ eve tso gaɖoɖowo ƒuƒoƒe ƒe fetu sia fetu me:
 
-- **8% na [Zcash Community Grants](/zcash-organizations/zcash-community-grants)** (ZCG). Dziɖuha aɖe si le ɖokuisi naa ga na dɔ yeye le Zcash ƒe ƒuƒoƒo me: gakotokuwo, dɔwɔnuwo (tools), numekuku, nufiafia kple kpekpewo.
-- **12% na Gadzraɖoƒe si Ga Tɔwo Kpɔa Dzi.** Edze egɔme kple ga siwo wodzra ɖo ɖe gadaka si wotu me. Ga tɔwo daa akɔ tso alesi be woaxe ga ƒe kpekpeɖeŋuwo tso eme alo woagblee wòanɔ anyi. Safuitɔ Habɔbɔwo (Key-Holder Organizations) lé gaa ɖe asi, eye se bla wo be woazãe ɖe ale si ga tɔwo tso nya me ko nu ([ZIP 1016](https://zips.z.cash/zip-1016)).
+- **8% yina Ŋɔŋlɔ Ƒe Ŋgɔyiyi kple Se Ƒe Ŋutifafa Gadzraɖoƒe me** ([ZIP 1018](https://zips.z.cash/zip-1018)). Esia nye lockbox yeye, si le vovo tso Deferred Dev Fund Lockbox xoxo la ŋu. 8% si nɔna yina Zcash Community Grants gbɔ la, fifia yina afi sia va se ɖe fetu ƒe afãmama etɔ̃lia (gaɖoɖo ƒe 6,132,390). Gbegbɔgblɔ ɖi ƒe se aɖeke mebiaa be woatsɔ ga aɖeke le eŋu o; ZIP si ava le etsɔ me la ele be wòade ga si woadzudzɔ ƒe mɔ ɖe eme. ZIP 1018 biaa hã be ZCG Committee la wòatsɔ 50,000 ZEC le mɔ̃a me ayi Network Sustainability Mechanism me le ŋkeke 30 me tso dɔwɔwɔ ƒe gɔmedzedzea.
+- **12% yina Coinholder-Controlled Fund me.** Eƒe ɖoɖo medrɔ tso NU6.1 o. Eƒe gɔmedzedzea nye ga siwo ɖo ɖe lockbox xoxo la me. Gaɖoɖowo ƒe aɖeviwo do gbe ɖe be woatsɔ ga ƒe kpekpeɖeŋu na dɔwɔlawo tso eme alo wòatsɔe ɖe afii. Key-Holder Organizations lawo le gaawo si, eye se la ɖea asi na wo be woazãe ɖe ale si gaɖoɖowo ƒe aɖeviwo lɔ ɖe la ko nu ([ZIP 1016](https://zips.z.cash/zip-1016)).
 
-Ɖoɖo sia anɔ dɔ wɔm va se ɖe Zcash ƒe fetu ƒe afãmama etɔ̃lia. ZIP 1016 ɖe mɔ be ŋkekea ate ŋu atrɔ, elabena NU7 trɔa gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣiɖoɖo. Emegbe nutoa me tɔwo atso nya me be yewoalé ɖe eŋu, atrɔe alo awu enu.
+Zcash Community Grants zãna eƒe gadzraɖoƒe si susɔ la hã, gake mexɔa gaɖoɖowo ƒuƒoƒe yeye ƒe akpa aɖeke fifia o.
 
-## Ame si tsoa nya me
+Mɔ̃ sia zãna va se ɖe Zcash ƒe fetu ƒe afãmama etɔ̃lia. Esi megbe la, dukɔ la doa gbe ɖe be yealé eŋu, atrɔe alo wòawu enu.
 
-- **Zcash Community Grants** dzraa biabiawo me kpɔna eye wodaa akɔ le ga ƒe kpekpeɖeŋu ɖesiaɖe ŋu.
-- **Ga tɔwo** tsɔa woƒe ZEC daa akɔ le 12% gadzraɖoƒea ƒe susuɖoɖowo ŋu. Womebua woƒe gawo ɖe ga me hafi daa akɔ o.
-- **Tɔtrɔ le gakpekpeɖeŋua ŋutɔ me** hiã ZIP yeye kple mɔ̃ ƒe sewo trɔtrɔ (network upgrade), le nutoa me tɔwo ƒe nyaƒoƒo le [Zcash Nutoa me tɔwo ƒe Nyaƒoƒoƒe](https://forum.zcashcommunity.com) megbe.
+## Ame ka tae dzua
 
-Be nàkpɔ nuwo katã ƒe nɔnɔme la, kpɔ [Zcash ƒe Dziɖuɖu](/zcash-community/zcash-governance) kple [Ale si wowɔ ɖoɖo ɖe Zcash ŋu](/start-here/how-zcash-is-organized).
+- **Zcash Community Grants** kpɔa nutsotsowo, eye wòdoa gbe ɖe ga ƒe kpekpeɖeŋu sia kpekpeɖeŋu ŋu (woaɖoa ga tso gadzraɖoƒe si le wòsi me, menye gaɖoɖowo ƒuƒoƒe yeye me o).
+- **Gaɖoɖowo ƒe aɖeviwo** doa gbe kple woƒe ZEC ɖe 12% gadzraɖoƒe ƒe nyaŋuɖoɖowo ŋu. Mele be woalɔ woƒe ga ɖe gbedodoɖa ta o.
+- **Ŋɔŋlɔ Ƒe Ŋgɔyiyi kple Se Ƒe Ŋutifafa Gadzraɖoƒe** la mele nudzɔdzɔ ƒe sewo si o haɖe. ZIP si ava le etsɔ me la wɔa se siawo.
+- **Trɔtrɔ siwo wɔa gadzraɖoƒe la ŋu** biaa ZIP yeye kple mɔ̃ ƒe sewo trɔtrɔ, le dukɔ ƒe nyaƒoƒo megbe le [Zcash Community Forum](https://forum.zcashcommunity.com).
 
-## Ale si nàxɔ gakpekpeɖeŋu
+Nya gã la ta la, kpɔ [Zcash Dziɖuɖu](/zcash-community/zcash-governance) kple [Ale si wɔɖo Zcash ƒe Ŋuɖoɖoa](/start-here/how-zcash-is-organized).
 
-- **Dɔ yeye si nèdi be yeawɔ:** bia tso [Zcash Community Grants](/zcash-organizations/zcash-community-grants) gbɔ.
-- **Dɔ si nèwu enu xoxo:** bia tso [Ga Tɔwo ƒe Ga ƒe Kpekpeɖeŋu siwo Wona ɖe Dɔ si Wowɔ Xoxo Ta](/zcash-organizations/coinholder-directed-retroactive-grants) gbɔ, siwo wowɔna le ɣleti etɔ̃ ɖesiaɖe me.
-- **Kpekpeɖeŋu suewo na wiki sia:** ZecHub naa nunana kpekpeɖeŋunalawo le ZEC me. Kpɔ [Kpe asi ɖe ZecHub tutu ŋu](/contribute/help-build-zechub).
+## Ale si nàxɔ ga ƒe kpekpeɖeŋu
 
-## Srɔ̃ nu geɖe wu
+- **Dɔ yeye si wòdi be nàwɔ:** ɖe nutsotso ɖe [Zcash Community Grants](/zcash-organizations/zcash-community-grants) ŋu (tso gadzraɖoƒe si susɔ me).
+- **Dɔ si wòwu enu xoxo:** ɖe nutsotso ɖe [Gaɖoɖowo ƒe Aɖeviwo ƒe Retroactive Ga ƒe Kpekpeɖeŋu](/zcash-organizations/coinholder-directed-retroactive-grants) ŋu, siwo wɔa ɣleti etɔ̃ ƒe ɣeyiɣi sia ɣeyiɣi.
+- **Wiki sia ƒe dɔwɔwɔ tsitsitɔwo:** ZecHub na dɔwɔlaawo ga ƒe nutsotso le ZEC. Kpɔ [Kpekpe ɖe ŋu nàwɔ ZecHub](/contribute/help-build-zechub).
 
-- [Canopy](/zcash-tech/canopy): ale si Ŋgɔyiyi Gadzraɖoƒea dze egɔme
-- [NU6](/zcash-tech/nu6): Ŋgɔyiyi Gadzraɖoƒe si Wotsɔ Ðo Ðe Megbe ƒe Gadaka si Wotu
-- [NU6.1](/zcash-tech/nu6-1): ɖoɖo si li fifia kple ga tɔwo ƒe dzikpɔkpɔ
-- [Zcash ƒe Gaŋuɖoɖo](/start-here/zcash-monetary-policy): gaɖoɖowo ƒuƒoƒe ƒe fetuwo kple fetu ƒe afãmamawo
-- [ZIP 1016](https://zips.z.cash/zip-1016): sewo na gakpekpeɖeŋu ƒe ɖoɖo si li fifia
+## Nufiafia geɖe
+
+- [Canopy](/zcash-tech/canopy): ale si Ŋɔŋlɔ Ƒe Gadzraɖoƒe dze gɔme
+- [NU6](/zcash-tech/nu6): Deferred Dev Fund Lockbox
+- [NU6.1](/zcash-tech/nu6-1): gaɖoɖowo ƒe aɖeviwo ƒe dziɖuɖu ɖe 12% gadzraɖoƒe ŋu
+- [NU8](/zcash-tech/nu8): Ŋɔŋlɔ Ƒe Ŋgɔyiyi kple Se Ƒe Ŋutifafa Gadzraɖoƒe
+- [Zcash Ga Ƒe Se](/start-here/zcash-monetary-policy): gaɖoɖowo ƒuƒoƒe ƒe fetuwo kple fetu ƒe afãmama
+- [ZIP 1016](https://zips.z.cash/zip-1016): se siwo ɖo Coinholder-Controlled Fund ŋu
+- [ZIP 1018](https://zips.z.cash/zip-1018): Ŋɔŋlɔ Ƒe Ŋgɔyiyi kple Se Ƒe Ŋutifafa Gadzraɖoƒe

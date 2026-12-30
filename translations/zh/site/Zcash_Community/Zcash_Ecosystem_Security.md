@@ -14,7 +14,7 @@ Zcash生态系统安全负责人的职位通过一项ZCG拨款 [grant]设立，�
 
 ## ZCG安全与漏洞披露倡议
 
-[ZCG安全与漏洞披露倡议](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545)为协调披露Zcash生态系统中的安全漏洞提供了框架。
+[ZCG安全与漏洞披露倡议](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545)于2026年5月26日结束，其漏洞悬赏计划也随之结束。结束前提交的报告仍适用原条款。负责任的披露流程仍然开放，欢迎通过适当的私密渠道提交善意的漏洞报告。详情请参阅[ZCG的结束公告](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855)。
 
 ## 最新安全更新（2026）
 

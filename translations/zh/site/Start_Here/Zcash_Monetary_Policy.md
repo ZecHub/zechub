@@ -2,14 +2,83 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="编辑页面"/>
 </a>
 
-# Zcash 基础知识
+# Zcash 货币政策
 
-## Zcash 的经济模型 [economics] 是什么？
+## 简要说明
 
-Zcash 的货币基础与 Bitcoin 的固定供应量相同，为 2100 万 ZEC 货币单位。平均每 25 秒（NU7 于 2026 年 11 月 6 日激活前为 75 秒），一个新的 [区块](https://zcash.readthedocs.io/en/latest/rtd_pages/glossary.html#:~:text=Block,mempool%20in%20an%20unconfirmed%20state.) 会被挖出并加入 Zcash blockchain，奖励 0.52083333 ZEC 随之进入流通。在 NU7 之前，每个区块的奖励为 1.5625 ZEC；[ZIP 218](https://zips.z.cash/zip-0218) 将其与出块时间一同缩减为原来的三分之一，因此每天新增的 ZEC 数量没有变化。自 NU7 起，0.52083333 ZEC 按照 [ZIP 1015](https://zips.z.cash/zip-1015) 分配：80% 给矿工（0.41666668 ZEC，另加交易手续费），8% 给 Zcash Community Grants（0.04166666 ZEC），12% 给 lockbox（0.06249999 ZEC）。
+* Zcash的供应量固定为 2100 万枚ZEC，与 Bitcoin 的上限相同。
+* 自NU7于 2026 年 11 月 6 日激活以来，每约 25 秒产生一个新区块，并生成 0.52083333 枚ZEC。
+* 这相当于每天新增约 1,800 枚ZEC，与NU7之前的每日数量相同。
+* 自NU8起（2026 年 12 月 17 日的区块 3,685,000），每个区块奖励按以下比例分配：80% 给矿工，8% 给未来开发与法律辩护基金锁箱，12% 给延期开发基金锁箱。
+* 区块奖励约每 4 年减半一次。下一次减半预计在 2028 年 11 月下旬左右。
 
-区块奖励的金额大约每 4 年减半 [halvening]，直到全部 2100 万 ZEC 进入流通。Zcash 的通胀 [inflation] 几乎完全模仿 Bitcoin 的通胀机制。需要注意的是，随着新币被创建，通胀会下降；并且在每次减半时，通胀率都会显著降低。
+## 核心说明
 
-## 资源
+### Zcash的经济机制是什么？
 
-[Zcash 的经济模型是什么？](https://z.cash/support/faq/#:~:text=Zcash's%20monetary%20base%20is%20the,3.125%20ZEC%20comes%20into%20circulation.)
+Zcash的货币基础与 Bitcoin 相同，固定供应量为 2100 万个ZEC货币单位。平均每 25 秒（NU7于 2026 年 11 月 6 日激活之前为 75 秒），会挖出一个新区块[block](https://zcash.readthedocs.io/en/latest/rtd_pages/glossary.html#:~:text=Block,mempool%20in%20an%20unconfirmed%20state.)并将其加入Zcash blockchain，同时有 0.52083333 枚ZEC区块奖励进入流通。在NU7之前，每个区块的奖励为 1.5625 枚ZEC；[ZIP 218](https://zips.z.cash/zip-0218)将区块时间和奖励都缩短至原来的三分之一，因此每天新增的ZEC数量没有变化。
+
+自NU8在 2026 年 12 月 17 日的区块 3,685,000 激活以来，每个区块的 0.52083333 枚ZEC按以下比例分配：80% 给矿工（0.41666668 枚ZEC，另加交易手续费），8% 给未来开发与法律辩护基金锁箱（0.04166666 枚ZEC），12% 给延期开发基金锁箱（0.06249999 枚ZEC）。Zcash Community Grants的 8% 分配已于NU8结束（[ZIP 1018](https://zips.z.cash/zip-1018)）。12% 的延期锁箱分配保持不变。
+
+区块奖励约每 4 年减半一次，直到全部 2100 万枚ZEC进入流通。Zcash的通胀走势几乎完全仿照 Bitcoin。请注意，随着新币不断生成，通胀率会下降；每次减半时，通胀率都会大幅降低。
+
+## 视觉化 / 类比
+
+想象一个硬币分发器，放在一座密封金库前。金库总共存放 2100 万枚ZEC，没有人能再往里面添加哪怕一枚硬币。
+
+每 25 秒，分发器会掉出一小把新币，共 0.52083333 枚ZEC。找到该区块的矿工拿走其中的 80%。8% 进入未来开发与法律辩护基金锁箱。最后的 12% 进入延期开发基金锁箱。
+
+大约每 4 年，这一小把新币就会缩减到原来的一半。这就是减半。
+
+NU7让每次发放的间隔缩短为原来的三分之一，同时每次发放的数量也缩减为原来的三分之一。每天新增的硬币数量保持不变。
+
+## 深入探讨
+
+### 各个时期每天新增的ZEC数量
+
+减半会削减每个区块的奖励。更快的出块速度（2019 年的Blossom、2026 年的NU7）也会降低每个区块的奖励，并同步缩短区块时间，因此每天新增的数量保持不变。
+
+| 时期 | 区块时间 | 每个区块的奖励 | 每天新增的ZEC数量 |
+|:--|:--|:--|:--|
+| 启动时期，2016 年至 2019 年 | 150 秒 | 12.5 枚ZEC | 7,200 |
+| [Blossom](/zcash-tech/blossom)，2019 年 12 月至 2020 年 11 月 | 75 秒 | 6.25 枚ZEC | 7,200 |
+| 第一次减半（[Canopy](/zcash-tech/canopy)），2020 年 11 月至 2024 年 11 月 | 75 秒 | 3.125 枚ZEC | 3,600 |
+| 第二次减半（[NU6](/zcash-tech/nu6)），2024 年 11 月至 2026 年 11 月 | 75 秒 | 1.5625 枚ZEC | 1,800 |
+| [NU7](/zcash-tech/nu7)，2026 年 11 月至 2028 年下半年 | 25 秒 | 0.52083333 枚ZEC | 1,800 |
+| 第三次减半，预计于 2028 年 11 月下旬 | 25 秒 | 当前奖励的一半 | 约 900 |
+
+每天的数量是每个区块的奖励乘以一天内的区块数（86,400 秒除以区块时间）得出的。实际区块时间略有波动，因此每天的实际发行量也会略微偏离这些数字。
+
+自NU8起，8% 的份额不再分配给Zcash Community Grants。这笔份额会累积在未来开发与法律辩护基金锁箱中，直到第三次减半。12% 的延期锁箱分配保持不变。
+
+### 下一次减半的时间
+
+NU7使出块频率提高到原来的 3 倍，因此下一次减半对应的区块高度也发生了变化。下一次减半定于区块 6,132,390，预计在 2028 年 11 月下旬左右（[ZIP 259](https://zips.z.cash/zip-0259)）。较早的文章中写的是区块 4,406,400。在NU7之前，这个数字是正确的。
+
+### 手续费与网络可持续性机制
+
+自NU7起，每个区块中 60% 的交易手续费会从流通中移除，并存入公开储备。从区块 8,939,664 起（预计在 2031 年 2 月左右），每个区块都会从该储备中拨出固定份额给矿工，作为常规区块奖励的补充。2100 万枚的上限不会改变。[网络可持续性机制](/zcash-tech/network-sustainability-mechanism)页面说明了其运作方式。
+
+## 相关页面
+
+- [NU7](/zcash-tech/nu7)：带来 25 秒区块和当前区块奖励的网络升级。
+- [NU8](/zcash-tech/nu8)：将原先的ZCG 8% 份额改为分配给未来开发与法律辩护基金锁箱的网络升级。
+- [网络可持续性机制](/zcash-tech/network-sustainability-mechanism)：了解每个区块 60% 的手续费去向，以及这些手续费何时返还。
+- [开发基金](/start-here/development-fund)：区块奖励中开发份额的历史。
+- [网络升级](/start-here/network-upgrades)：所有Zcash升级及其日期和区块高度。
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants)：截至NU8，接收 8% 份额的组织。
+- [Zcash矿池](/using-zcash/zcash-mining-pools)：大多数矿工在这里获得自己应得的区块奖励。
+
+### 资源
+
+[Zcash的经济机制是什么？](https://z.cash/support/faq/#:~:text=Zcash's%20monetary%20base%20is%20the,3.125%20ZEC%20comes%20into%20circulation.)
+
+[ZIP 218：25 秒区块目标间隔](https://zips.z.cash/zip-0218)
+
+[ZIP 259：NU7网络升级](https://zips.z.cash/zip-0259)的部署
+
+[ZIP 1015](https://zips.z.cash/zip-1015)
+
+[ZIP 1018：未来开发与法律辩护基金锁箱](https://zips.z.cash/zip-1018)
+
+**最后更新：**2026 年 12 月

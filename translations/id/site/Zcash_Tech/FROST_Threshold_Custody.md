@@ -2,157 +2,215 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# FROST & Threshold Custody untuk ZEC Terlindungi
+# FROST & Kustodi Threshold untuk ZEC Terlindungi
 
-> Untuk detail kriptografi lengkap dari protokol FROST, lihat halaman teknis [FROST](FROST.md).
+FROST Kustodi threshold terus menjadi topik dalam percakapan Zcash, tetapi konsepnya tidak selalu dijelaskan dengan bahasa yang sederhana. Halaman ini membahas artinya, kapan Anda benar-benar membutuhkannya, kompromi yang perlu dipertimbangkan, dan alat apa saja yang mendukungnya saat ini. Untuk mengetahui kriptografi yang mendasarinya, lihat halaman teknis [FROST](/zcash-tech/frost).
 
-Kustodial threshold dari FROST sering muncul dalam percakapan Zcash — ini merupakan track utama pada ZecHub Hackathon 2026 — tetapi konsepnya tidak selalu dijelaskan dengan bahasa yang sederhana. Halaman ini membahas apa artinya, kapan Anda benar-benar membutuhkannya, trade-off yang ada, dan alat mana yang mendukungnya saat ini.
+## Kapan sebaiknya Anda menggunakan kustodi threshold?
 
----
+Kustodi threshold sesuai digunakan ketika **kehilangan satu kunci atau satu orang tidak boleh berarti kehilangan dana**.
 
-## Ringkasan (TL;DR)
+| Situasi | Alasan kustodi threshold membantu |
+|-----------|----------------------------|
+| **Treasury DAO atau tim** | Tidak ada satu admin pun yang dapat menguras dana secara sepihak; diperlukan konsensus |
+| **Exchange atau kustodian** | Risiko kunci tersebar di antara zona keamanan atau karyawan |
+| **Penyimpanan dingin pribadi (dengan keluarga tepercaya)** | Skema 2-dari-3 antara Anda dan dua anggota keluarga — jika Anda meninggal atau kehilangan akses, dana tidak hilang |
+| **Escrow** | Pembeli, penjual, dan arbiter masing-masing memegang satu bagian; dana dicairkan ketika dua pihak setuju |
+| **Pencairan hibah bernilai tinggi** | Gaya ZCG: beberapa penanda tangan independen harus menyetujui sebelum dana dibayarkan |
+| **Manajemen kunci developer** | Mencegah ancaman orang dalam — tidak ada satu engineer pun yang dapat menguras dana protokol |
 
-- **FROST** memungkinkan sekelompok pemegang kunci untuk secara kolektif mengontrol sebuah alamat Zcash terlindungi tanpa ada satu orang pun yang memegang private key secara penuh.
-- Ambang batas **t-of-n** berarti: t orang harus menandatangani bersama untuk membelanjakan dana; jumlah t-1 atau kurang tidak dapat memindahkan dana tersebut sendirian.
-- Transaksi terlihat seperti transaksi terlindungi lainnya — tidak ada jejak on-chain yang mengungkapkan bahwa penandatanganan ambang batas telah digunakan.
-- Ini secara fundamental berbeda dari multisig transparan (yang bersifat publik di on-chain dan telah lama didukung oleh Zcash) — FROST bekerja di dalam pool terlindungi.
-- Ini berguna untuk DAO, exchange, layanan kustodial, tabungan bersama, dan treasury tim — di mana pun titik kegagalan kunci tunggal tidak dapat diterima.
-
----
+Anda mungkin **tidak** memerlukan kustodi threshold untuk dompet pribadi yang Anda kendalikan sendiri, jumlah dana yang kecil, atau situasi ketika tambahan beban koordinasi lebih besar daripada pengurangan risikonya.
 
 ## Apa itu FROST dalam bahasa sederhana?
 
-Bayangkan tiga mitra bisnis masing-masing memegang satu bagian dari sebuah kunci. Untuk melakukan pengeluaran dari dompet bersama mereka, dua dari tiga orang tersebut harus setuju dan menandatangani bersama. Transaksi yang dihasilkan akan terlihat identik dengan pengiriman individu biasa — tidak ada pengamat yang dapat mengetahui dari blockchain bahwa ada banyak orang yang terlibat.
+Bayangkan tiga mitra bisnis masing-masing memegang satu bagian kunci. Untuk membelanjakan dana dari dompet bersama mereka, dua dari tiga orang harus menyetujui dan menandatangani bersama. Transaksi yang dihasilkan tampak sama persis seperti pengiriman biasa oleh satu orang — tidak ada pengamat yang dapat mengetahui dari blockchain bahwa beberapa orang terlibat.
 
-FROST (**Flexible Round-Optimized Schnorr Threshold Signatures**) adalah protokol kriptografi yang memungkinkan hal ini terjadi untuk Zcash terlindungi. Protokol ini dibuat oleh Chelsea Komlo (University of Waterloo / Zcash Foundation) dan Ian Goldberg.
+FROST (**Tanda Tangan Threshold Schnorr yang Dioptimalkan untuk Putaran Fleksibel**) adalah protokol kriptografi yang memungkinkan hal ini dilakukan untuk Zcash terlindungi. Protokol ini dibuat oleh Chelsea Komlo (University of Waterloo / Zcash Foundation) dan Ian Goldberg.
 
 Properti utamanya:
 
-- **Threshold**: hanya t-dari-n penandatangan yang perlu berpartisipasi (misalnya 2-dari-3, 3-dari-5)
-- **Shielded**: bekerja di dalam pool privasi Orchard — jumlah, pengirim, dan penerima tetap privat
-- **Indistinguishable**: tanda tangan akhir terlihat seperti Zcash transaksi terlindungi lainnya
-- **Non-custodial**: tidak ada satu pihak pun yang pernah memegang kunci lengkap — bahkan koordinator sekalipun
+- **Threshold**: Hanya t-dari-n penanda tangan yang perlu berpartisipasi (misalnya 2-dari-3, 3-dari-5)
+- **Terlindungi**: Berfungsi di dalam pool privasi Orchard — jumlah, pengirim, dan penerima tetap privat
+- **Tidak dapat dibedakan**: Tanda tangan akhir tampak seperti transaksi terlindungi Zcash lainnya
+- **Nonkustodial**: Tidak ada satu pihak pun yang memegang kunci lengkap — bahkan koordinator sekalipun
 
----
+## Perbedaannya dengan multisig transparan
 
-## Kapan Anda harus menggunakan threshold custody?
+Zcash telah lama mendukung multisig transparan — beberapa kunci diperlukan untuk membelanjakan dana dari alamat t. Namun, multisig transparan memiliki biaya privasi yang signifikan: **struktur multisig, semua kunci publik, dan semua penanda tangan terlihat di blockchain**.
 
-Kustodial threshold masuk akal ketika **kehilangan satu kunci atau satu orang tidak boleh berarti kehilangan dana tersebut**.
+FROST mengatasi masalah ini dengan beroperasi di dalam pool terlindungi:
 
-| Situasi | Mengapa threshold custody membantu |
-|-----------|----------------------------|
-| **DAO atau treasury tim** | Tidak ada satu admin pun yang dapat menguras dana secara sepihak; memerlukan konsensus |
-| **Exchange atau kustodian** | Mendistribusikan risiko kunci ke berbagai zona keamanan atau karyawan |
-| **Penyimpanan dingin pribadi (dengan keluarga terpercaya)** | 2-dari-3 antara Anda + dua anggota keluarga — jika meninggal atau kehilangan akses, dana tidak akan hilang |
-| **Escrow** | Pembeli, penjual, dan arbiter masing-masing memegang satu bagian; dana dilepaskan ketika dua pihak setuju |
-| **Pencairan hibah bernilai tinggi** | Gaya ZCG: memerlukan beberapa penandatangan independen sebelum melakukan pembayaran |
-| **Manajemen kunci developer** | Mencegah ancaman orang dalam — tidak ada satu engineer pun yang dapat menguras dana protokol |
+<div className="hidden md:block">
 
-Anda mungkin **tidak** memerlukan kustodial threshold untuk dompet pribadi yang Anda kendalikan sendiri, jumlah kecil, atau situasi di mana beban koordinasi tambahan lebih besar daripada pengurangan risiko.
-
----
-
-## Bagaimana perbedaannya dengan multisig transparan?
-
-Zcash telah lama mendukung multisig transparan — beberapa kunci diperlukan untuk membelanjakan dari alamat t. Namun, multisig transparan memiliki biaya privasi yang signifikan: **struktur multisig, semua kunci publik, dan semua penandatangan terlihat di blockchain**.
-
-FROST mengatasi hal ini dengan beroperasi di dalam pool terlindungi:
-
-| | Multisig transparan | FROST threshold (terlindungi) |
+| | Multisig transparan | Threshold FROST (terlindungi) |
 |--|---------------------|--------------------------|
 | Pool | Transparan (publik) | Orchard (terlindungi) |
-| Penandatangan terlihat on-chain | Ya — semua kunci publik terekspos | Tidak — tidak dapat dibedakan dari pengeluaran penandatangan tunggal |
+| Penanda tangan terlihat secara on-chain | Ya — semua kunci publik terekspos | Tidak — tidak dapat dibedakan dari pembelanjaan dengan satu penanda tangan |
 | Jumlah terlihat | Ya | Tidak |
-| Koordinasi diperlukan | Skrip on-chain | Putaran komunikasi off-chain |
+| Koordinasi yang diperlukan | Skrip on-chain | Putaran komunikasi off-chain |
 | Privasi | Tidak ada | Privasi terlindungi penuh |
 
----
+</div>
 
-## Trade-off dan batasan
+<div className="md:hidden my-4 space-y-3">
 
-FROST sangat kuat, tetapi disertai dengan konsekuensi nyata yang harus Anda pahami sebelum menggunakannya:
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-### Overhead koordinasi
-Penandatangan harus online secara bersamaan (atau hampir bersamaan) untuk menyelesaikan satu putaran penandatanganan. Jika t penandatangan Anda tersebar di berbagai zona waktu atau memiliki koneksi yang tidak stabil, proses pengeluaran memerlukan koordinasi yang tidak dibutuhkan oleh dompet solo.
+**Pool**
 
-### Tidak ada penandatanganan jika kuorum tidak tersedia
-Jika pemegang kunci yang cukup tidak dapat diakses (sakit, bepergian, tidak responsif), dana untuk sementara tidak dapat dibelanjakan. Pilih ambang batas dan jumlah pembagi Anda dengan hati-hati — 2-dari-3 lebih tangguh daripada 2-dari-2.
+Multisig transparan: Transparan (publik)
 
-### Upacara pembuatan kunci
-Menyiapkan FROST memerlukan upacara distributed key generation (DKG) di mana seluruh n partisipan berada dalam jaringan secara bersamaan. Ini adalah peristiwa satu kali, tetapi harus dilakukan dengan hati-hati — jika partisipan terkompromi selama DKG, keamanan akan terancam.
+Threshold FROST (terlindungi): Orchard (terlindungi)
 
-### Tooling masih dalam tahap pematangan
-FROST untuk Zcash terlindungi relatif baru. Standar IETF (draft-irtf-cfrg-frost) sudah matang, tetapi integrasi dompet masih terbatas. Harapkan adanya beberapa kekurangan dibandingkan dengan dompet single-key standar.
+</div>
 
-### Kompleksitas pemulihan
-Kehilangan sebuah shard bukanlah akhir dari segalanya (itulah tujuan dari ambang batas), tetapi rencana pemulihan harus didokumentasikan sebelumnya. Siapa yang memegang cadangan? Apa yang terjadi jika dua shard hilang secara bersamaan?
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
----
+**Penanda tangan terlihat secara on-chain**
 
-## Siapa yang sedang membangun dengan FROST di Zcash?
+Multisig transparan: Ya — semua kunci publik terekspos
 
-### Zcash Foundation — frost.zfnd.org
-Zcash Foundation telah merilis implementasi FROST yang berfungsi dan sebuah situs demo. Ini adalah implementasi referensi yang digunakan untuk pengujian dan pengembangan.
+Threshold FROST (terlindungi): Tidak — tidak dapat dibedakan dari pembelanjaan dengan satu penanda tangan
 
-### Demo Ywallet FROST
-Ywallet memiliki integrasi demo FROST awal, yang dijelaskan dalam panduan [Demo Ywallet FROST di ](/guides/Ywallet_FROST_Demo). Ywallet tidak lagi dikelola dan tidak akan diperbarui untuk Ironwood, jadi bacalah panduan tersebut sebagai latar belakang alih-alih sesuatu untuk dijalankan saat ini. Zkool, dari developer yang sama, adalah penerus yang dikelola dan mencantumkan FROST multisig di antara fitur-fiturnya.
+</div>
 
-### ZecHub Hackathon 2026 — Proyek Jalur FROST
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-Jalur FROST adalah yang paling kompetitif pada ZecHub Hackathon 2026. Proyek-proyek yang patut diperhatikan:
+**Jumlah terlihat**
 
-- **ZecVault** — escrow terlindungi 2-dari-3 yang diselesaikan di mainnet (ambang batas FROST)
-- **Steward** — kustodial threshold untuk Zcash terlindungi dengan UX yang berfokus pada pemulihan
+Multisig transparan: Ya
 
-### Coinbase
-Coinbase membangun implementasi FROST produksi untuk sistem penandatanganan threshold mereka (untuk Bitcoin), dengan modifikasi yang menghapus tahap preprocessing dan mendistribusikan peran aggregator di antara semua partisipan. Pengalaman mereka memvalidasi model keamanan FROST pada skala produksi.
+Threshold FROST (terlindungi): Tidak
 
----
+</div>
 
-## Bagaimana sesi penandatanganan bekerja (disederhanakan)
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-1. **Setup (sekali saja):** Semua $n$ partisipan menjalankan upacara distributed key generation (DKG). Setiap pihak mendapatkan shard privat; sebuah kunci publik bersama diturunkan. Tidak ada pihak yang mengetahui kunci privat secara penuh.
+**Koordinasi yang diperlukan**
 
-2. **Koordinator penanda tangan:** Saat pengeluaran diperlukan, seorang koordinator (yang dapat berupa salah satu penanda tangan) mengumpulkan komitmen dari t partisipan yang bersedia menandatangani.
+Multisig transparan: Skrip on-chain
 
-3. **Ronde 1:** Setiap penanda tangan yang berpartisipasi menghasilkan sebuah nonce dan menyiarkan sebuah komitmen (publik, tidak sensitif).
+Threshold FROST (terlindungi): Putaran komunikasi off-chain
 
-4. **Putaran 2:** Setiap penanda tangan yang berpartisipasi menghitung tanda tangan parsial mereka menggunakan shard privat mereka dan menyiarkannya.
+</div>
 
-5. **Agregasi:** Koordinator menggabungkan $t$ tanda tangan parsial menjadi satu tanda tangan Schnorr akhir — yang tidak dapat dibedakan secara on-chain dari tanda tangan satu pihak.
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-6. **Broadcast:** Transaksi ini disiarkan ke jaringan Zcash seperti biasa.
+**Privasi**
 
-Jika ada penanda tangan yang mengirimkan tanda tangan parsial yang buruk, protokol akan mengidentifikasi mereka dan membatalkan proses (mereka akan dikecualikan dari sesi mendatang). Koordinasi terjadi di luar rantai (off-chain) — blockchain hanya melihat transaksi akhir.
+Multisig transparan: Tidak ada
 
----
+Threshold FROST (terlindungi): Privasi terlindungi penuh
 
-## Memilih parameter ambang batas Anda
+</div>
 
-| Setup | Ketahanan | Risiko |
+</div>
+
+## Cara kerja sesi penandatanganan
+
+1. **Penyiapan (satu kali):** Semua n peserta menjalankan upacara pembuatan kunci terdistribusi (DKG). Masing-masing memperoleh pecahan privat; kunci publik bersama diturunkan. Tidak ada pihak yang mengetahui kunci privat lengkap.
+
+2. **Koordinasi penanda tangan:** Saat transaksi perlu dilakukan, seorang koordinator (yang dapat menjadi salah satu penanda tangan) mengumpulkan komitmen dari t peserta yang bersedia menandatangani.
+
+3. **Putaran 1:** Setiap penanda tangan yang berpartisipasi menghasilkan nonce dan menyiarkan komitmen (bersifat publik dan tidak sensitif).
+
+4. **Putaran 2:** Setiap penanda tangan yang berpartisipasi menghitung tanda tangan parsial menggunakan pecahan privatnya dan menyiarkannya.
+
+5. **Agregasi:** Koordinator menggabungkan t tanda tangan parsial menjadi satu tanda tangan akhir Schnorr — tidak dapat dibedakan secara on-chain dari tanda tangan satu pihak.
+
+6. **Penyiaran:** Transaksi disiarkan ke jaringan Zcash seperti biasa.
+
+Jika ada penanda tangan yang mengirim tanda tangan parsial yang tidak valid, protokol akan mengidentifikasinya dan membatalkan proses (penanda tangan tersebut dikecualikan dari sesi berikutnya). Koordinasi berlangsung secara off-chain — blockchain hanya melihat transaksi akhir.
+
+## Memilih threshold Anda
+
+| Konfigurasi | Ketahanan | Risiko |
 |-------|-----------|------|
-| 1-of-1 | Tidak ada ketahanan — single point of failure | Kehilangan key = kehilangan permanen |
-| 2-of-2 | Harus memiliki kedua penandatangan — tidak ada fault tolerance | Satu tidak tersedia = dana membeku |
-| 2-of-3 | Satu shard dapat hilang atau tidak tersedia | Margin keamanan lebih rendah daripada 3-of-5 |
-| 3-of-5 | Dua shard dapat hilang; keamanan kuat | Overhead koordinasi lebih tinggi |
-| 3-of-7 | Kelas institusi; menoleransi dua kegagalan | Biaya koordinasi tinggi |
+| 1-dari-1 | Tidak ada ketahanan — satu titik kegagalan | Kunci hilang = kehilangan permanen |
+| 2-dari-2 | Kedua penanda tangan harus tersedia — tidak ada toleransi kesalahan | Satu orang tidak tersedia = dana membeku |
+| 2-dari-3 | Satu pecahan dapat hilang atau tidak tersedia | Tingkat keamanan lebih rendah daripada 3-dari-5 |
+| 3-dari-5 | Dua pecahan dapat hilang; keamanan kuat | Beban koordinasi lebih besar |
+| 3-dari-7 | Tingkat institusional; menoleransi dua kegagalan | Biaya koordinasi tinggi |
 
-Titik awal praktis bagi kebanyakan tim: **2-dari-3** (tangguh, koordinasi minimal) atau **3-dari-5** (institusional, keamanan lebih tinggi).
+Titik awal praktis bagi sebagian besar tim: **2-dari-3** (tangguh, koordinasi minimal) atau **3-dari-5** (tingkat institusional, keamanan lebih tinggi).
 
----
+## Kompromi dan keterbatasan
 
-## Halaman Terkait
+- **Beban koordinasi.** Penanda tangan harus online secara bersamaan (atau hampir bersamaan) untuk menyelesaikan putaran penandatanganan. Jika t penanda tangan Anda tersebar di berbagai zona waktu atau memiliki koneksi yang tidak andal, pembelanjaan memerlukan koordinasi yang tidak diperlukan oleh dompet perorangan.
+- **Tidak dapat menandatangani jika kuorum tidak tersedia.** Jika cukup banyak pemegang kunci tidak tersedia (sakit, bepergian, tidak merespons), dana untuk sementara tidak dapat dibelanjakan. Pilih threshold dan jumlah pecahan dengan cermat — 2-dari-3 lebih tangguh daripada 2-dari-2.
+- **Upacara pembuatan kunci.** Menyiapkan FROST memerlukan upacara pembuatan kunci terdistribusi (DKG) yang mengharuskan semua n peserta online bersama-sama. Ini hanya dilakukan sekali, tetapi harus dilakukan dengan hati-hati — jika peserta disusupi selama DKG, keamanan akan terganggu.
+- **Alat masih terus berkembang.** FROST untuk Zcash terlindungi relatif baru. FROST adalah standar yang telah diterbitkan ([RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html), Juni 2024), tetapi integrasi dompet masih terbatas. Dibandingkan dengan dompet berkunci tunggal standar, mungkin masih ada beberapa kekurangan.
+- **Kerumitan pemulihan.** Kehilangan satu pecahan bukan akhir segalanya (itulah tujuan penggunaan threshold), tetapi rencana pemulihan harus didokumentasikan terlebih dahulu. Siapa yang menyimpan cadangan? Apa yang terjadi jika dua pecahan hilang secara bersamaan?
 
-- [FROST — Pendalaman Teknis](FROST.md) — detail kriptografis dari protokol (DKG, ronde penandatanganan, security proofs)
-- [Demo Panduan Ywallet FROST](/guides/Ywallet_FROST_Demo) — latar belakang, Ywallet tidak lagi dikelola
-- [Viewing Keys](Viewing_Keys.md) — akses baca-saja ke alamat terlindungi (komplementer terhadap threshold custody)
-- [Zcash Aset Terlindungi](Zcash_Shielded_Assets.md) — FROST juga merupakan infrastruktur kunci untuk penerbitan ZSA
+## Siapa yang menggunakan FROST
 
-## Sumber Daya
+<div className="hidden md:block">
 
-- Makalah penelitian [FROST (Komlo & Goldberg, 2020)](https://eprint.iacr.org/2020/852.pdf)
-- Standar draf [ IETF FROST (draft-irtf-cfrg-frost)](https://datatracker.ietf.org/doc/draft-irtf-cfrg-frost/)
-- Implementasi FROST [ Zcash Foundation ](https://frost.zfnd.org)
-- [Chelsea Komlo — Apa itu Threshold Signatures? (Zcon3)](https://youtu.be/cAfTTfblzoU?t=110)
-- [Coinbase — Tanda Tangan Digital Ambang Batas](https://www.coinbase.com/blog/threshold-digital-signatures)
-- [ROAST — Robust Async Schnorr Threshold Signatures (Blockstream)](https://eprint.iacr.org/2022/550.pdf)
+| Proyek | Penjelasan | Kegunaan |
+| --- | --- | --- |
+| **Pustaka [ZF FROST](https://frost.zfnd.org)** | Implementasi Rust dari [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) yang dikelola oleh Zcash Foundation, didokumentasikan dalam Buku ZF FROST. | Implementasi referensi untuk membangun dan menguji |
+| **[Zkool](https://hhanh00.github.io/zkool2)** | Akun terlindungi multisignature yang dibangun di atas FROST, dengan pembuatan kunci terdistribusi dan tanpa koordinator terpusat. Penerus Ywallet yang masih dikelola. Lihat panduan multisig [Zkool](/guides/zkool-multisig). | Mencoba multisig secara langsung dengan dompet |
+| **Demo [Ywallet FROST](/guides/ywallet-frost-demo)** | Integrasi FROST tahap awal. Ywallet tidak lagi dikelola dan tidak akan diperbarui untuk Ironwood. | Hanya sebagai bacaan latar belakang |
+| **Coinbase (di luar Zcash)** | Implementasi FROST produksi untuk sistem penandatanganan threshold mereka, untuk Bitcoin, dengan tahap prapemrosesan dihapus dan peran agregator dibagi di antara semua peserta. | Bukti bahwa model ini berfungsi pada skala produksi |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Pustaka [ZF FROST](https://frost.zfnd.org)**
+
+Implementasi Rust dari [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) yang dikelola oleh Zcash Foundation, didokumentasikan dalam Buku ZF FROST.
+
+*Implementasi referensi untuk membangun dan menguji.*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[Zkool](https://hhanh00.github.io/zkool2)**
+
+Akun terlindungi multisignature yang dibangun di atas FROST, dengan pembuatan kunci terdistribusi dan tanpa koordinator terpusat. Penerus Ywallet yang masih dikelola. Lihat panduan multisig [Zkool](/guides/zkool-multisig).
+
+*Mencoba multisig secara langsung dengan dompet.*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Demo [Ywallet FROST](/guides/ywallet-frost-demo)**
+
+Integrasi FROST tahap awal. Ywallet tidak lagi dikelola dan tidak akan diperbarui untuk Ironwood.
+
+*Hanya sebagai bacaan latar belakang.*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Coinbase (di luar Zcash)**
+
+Implementasi FROST produksi untuk sistem penandatanganan threshold mereka, untuk Bitcoin, dengan tahap prapemrosesan dihapus dan peran agregator dibagi di antara semua peserta.
+
+*Bukti bahwa model ini berfungsi pada skala produksi.*
+
+</div>
+
+</div>
+
+## Halaman terkait
+
+- [FROST, pembahasan teknis mendalam](/zcash-tech/frost): protokol itu sendiri (DKG, putaran penandatanganan, proof keamanan).
+- [Ywallet Panduan Demo FROST](/guides/ywallet-frost-demo): hanya sebagai bacaan latar belakang, Ywallet tidak lagi dikelola.
+- [Viewing Keys](/zcash-tech/viewing-keys): akses hanya-baca ke alamat terlindungi, sebagai pelengkap kustodi threshold.
+- [Zcash Aset Terlindungi ](/zcash-tech/zcash-shielded-assets): FROST juga merupakan infrastruktur kunci untuk penerbitan ZSA.
+
+## Sumber daya
+
+- Makalah riset [FROST (Komlo & Goldberg, 2020)](https://eprint.iacr.org/2020/852.pdf)
+- [RFC 9591: Protokol FROST (IETF, Juni 2024)](https://www.rfc-editor.org/rfc/rfc9591.html)
+- Implementasi [Zcash Foundation FROST](https://frost.zfnd.org)
+- [Chelsea Komlo — Apa itu Tanda Tangan Threshold? (Zcon3)](https://youtu.be/cAfTTfblzoU?t=110)
+- [Coinbase — Tanda Tangan Digital Threshold](https://www.coinbase.com/blog/threshold-digital-signatures)
+- [ROAST — Tanda Tangan Threshold Schnorr Asinkron yang Tangguh (Blockstream)](https://eprint.iacr.org/2022/550.pdf)

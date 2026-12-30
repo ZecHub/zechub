@@ -1,45 +1,134 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Zcash_Resources.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="ページを編集"/>
 </a>
 
-# Zcash リソース（Resources）
+# Zcash リソース
 
-Zcashを理解するのに役立つリソースが数多くあります。
 
-**[Zcash メディア（Media）](https://www.youtube.com/c/ZcashMedia)**
+Zcashについて理解するのに役立つリソースがいくつかあります。
 
-Zcash Mediaは、Zcashに関する教育的なドキュメンタリーを制作する独立組織です。最初の動画「Bitcoinの致命的な欠陥を修正するために作られたZcash（ZEC）とは？」は、Zcashの優れた入門です。
+## コミュニティについて学び、動向を追う
+
+Zcashについて知り、開発や利用に携わる人々の動向を追うための情報です。
+
+<div className="hidden md:block">
+
+| リソース | 内容 |
+| --- | --- |
+| **[Zcash Media](https://www.youtube.com/c/ZcashMedia)** | Zcashに関する教育ドキュメンタリーを制作している独立組織です。最初の動画「ビットコインの致命的な欠陥を解決するために作られた、Zcash（ZEC）とは？」は、Zcashを知るのに最適です。 |
+| **[X（旧Twitter）](https://x.com)** | Zcashコミュニティや、より広い暗号資産業界における事実上の情報交換の場です。Zcashに関する最新情報を把握したり、著名なコミュニティメンバーをフォローしたりするのに最適です。フォローすべき主要アカウントをまとめた[ドキュメント](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05)はこちらです。 |
+| **[Zcash Community](https://www.zcashcommunity.com/)** | コミュニティが運営するサイトで、Zcashエコシステムを支えるコミュニティ運営のプロジェクトを紹介しています。Zcashコミュニティや、通貨としてのさまざまな活用方法を知るのに最適です。 |
+| **[The Zcash Forum](https://forum.zcashcommunity.com/)** | [新規ユーザーガイド](/start-here/new-user-guide)でも紹介されているように、ZcashフォーラムはZcashに関する議論や提案されたアイデアをじっくり話し合うのに最適な場所です。提案は必ずフォーラムに投稿されるため、コミュニティが議論し、意見を交わす機会があります。 |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[Zcash Media](https://www.youtube.com/c/ZcashMedia)**
+
+Zcashに関する教育ドキュメンタリーを制作している独立組織です。最初の動画「ビットコインの致命的な欠陥を解決するために作られた、Zcash（ZEC）とは？」は、Zcashを知るのに最適です。
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
 **[X（旧Twitter）](https://x.com)**
 
-Twitterは、Zcashコミュニティおよびより広範な暗号資産分野における事実上のコミュニケーションハブです。Zcashに関する最新動向を把握し、著名なコミュニティメンバーをフォローするのに最適な場所です。フォローすべき主要アカウントをまとめた[ドキュメント](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05)はこちらです。
+Zcashコミュニティや、より広い暗号資産業界における事実上の情報交換の場です。Zcashに関する最新情報を把握したり、著名なコミュニティメンバーをフォローしたりするのに最適です。フォローすべき主要アカウントをまとめた[ドキュメント](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05)はこちらです。
 
-**[Zcash コミュニティ（Community）](https://www.zcashcommunity.com/)**
+</div>
 
-Zcash Communityは、Zcashエコシステムを支援するコミュニティ運営プロジェクトを紹介する、コミュニティ運営のサイトです。Zcashコミュニティと、通貨としてのさまざまな用途に触れるための優れた手段です。
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**[Zcashフォーラム（Forum）](https://forum.zcashcommunity.com/)**
+**[Zcash Community](https://www.zcashcommunity.com/)**
 
-新規ユーザーガイドで説明したとおり、Zcashフォーラムは、Zcashに関する話題や提案されたアイデアについて、長文で議論するのに最適な場所です。提案は常にフォーラムに掲載されるため、コミュニティは提案されたアイデアについて議論し、意見を交わす機会を得られます。
+コミュニティが運営するサイトで、Zcashエコシステムを支えるコミュニティ運営のプロジェクトを紹介しています。Zcashコミュニティや、通貨としてのさまざまな活用方法を知るのに最適です。
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[The Zcash Forum](https://forum.zcashcommunity.com/)**
+
+[新規ユーザーガイド](/start-here/new-user-guide)でも紹介されているように、ZcashフォーラムはZcashに関する議論や提案されたアイデアをじっくり話し合うのに最適な場所です。提案は必ずフォーラムに投稿されるため、コミュニティが議論し、意見を交わす機会があります。
+
+</div>
+
+</div>
+
+## 公式ウェブサイト
+
+Zcashのコンテンツとドキュメントを提供する主な情報源です。
+
+<div className="hidden md:block">
+
+| リソース | 内容 |
+| --- | --- |
+| **[Z.cash](https://z.cash/)** | Zcashのメインウェブサイトです。幅広いユーザー向けにZcashのコンテンツとドキュメントを提供し、新規ユーザーがZcashに関する技術的な解説をさらに深く学べるようにしています。 |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
 **[Z.cash](https://z.cash/)**
 
-Z.cashはZcashの主要ウェブサイトです。幅広いユーザーに向けてZcashのコンテンツとドキュメントを提供し、新規ユーザーがZcashに関する技術的説明をより深く学べるようにしています。
+Zcashのメインウェブサイトです。幅広いユーザー向けにZcashのコンテンツとドキュメントを提供し、新規ユーザーがZcashに関する技術的な解説をさらに深く学べるようにしています。
+
+</div>
+
+</div>
+
+## コードと技術ドキュメント
+
+開発者や、Zcashの仕組みをさらに深く知りたい方に向けた情報です。
+
+<div className="hidden md:block">
+
+| リソース | 内容 |
+| --- | --- |
+| **[Zcash GitHub](https://github.com/zcash/zcash)** | コーディングのスキルがあり、Zcashの技術的な側面をさらに深く知りたい方におすすめです。Zcash GitHubリポジトリは、zcashdのリポジトリであり、最初のZcashノード実装です。zcashdは2026年7月18日に自動的にサポートを終了し、現在は保守されていません。また、この項目が以前リンクしていたダウンロードページも公開されていません。現在保守されているスタックは、ノード向けの[Zebra](https://github.com/ZcashFoundation/zebra)と、ウォレット向けの[Zallet](https://github.com/zcash/zallet)です。[zcashdからZebraおよびZallet移行ガイド](/guides/migration-guide-zcashd-to-zebrad-zallet)をご覧ください。[Zakura](https://github.com/zakura-core/zakura)は、Zebraからフォークしたフルノードで、別のノードの選択肢であり、zcashd互換モードを備えています。 |
+| **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)** | Zcash Foundationのプロジェクトをホストする別のGitHubリポジトリです。Rustで開発されたZcashノード実装の[zebra](https://github.com/ZcashFoundation/zebra)などが含まれています。 |
+| **[Halo2](https://zcash.github.io/halo2/index.html)** | ゼロ知識証明システムの基礎となる概念です。 |
+| **[Zcash RPCドキュメント](https://zcash.github.io/rpc/)** | zcashdが提供するRPCコマンドの一覧です。現在保守されているウォレットのRPC機能については、[Zalletブック](https://zcash.github.io/zallet/)をご覧ください。 |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
 **[Zcash GitHub](https://github.com/zcash/zcash)**
 
-コーディングの腕に自信があり、Zcashの技術的側面をより深く学びたいですか？Zcash GitHubリポジトリ（Repo）は、最初のZcashノード実装であるzcashdのリポジトリです。zcashdは2026年7月18日に自動サポート終了に達し、現在は保守されていません。また、この項目が以前リンクしていたダウンロードページも提供されていません。保守されているスタックは、ノード用の[Zebra](https://github.com/ZcashFoundation/zebra)と、ウォレット（wallet）用の[Zallet](https://github.com/zcash/zallet)です。[zcashdからZebraおよびZallet移行ガイド](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet)をご覧ください。
+コーディングのスキルがあり、Zcashの技術的な側面をさらに深く知りたい方におすすめです。Zcash GitHubリポジトリは、zcashdのリポジトリであり、最初のZcashノード実装です。zcashdは2026年7月18日に自動的にサポートを終了し、現在は保守されていません。また、この項目が以前リンクしていたダウンロードページも公開されていません。現在保守されているスタックは、ノード向けの[Zebra](https://github.com/ZcashFoundation/zebra)と、ウォレット向けの[Zallet](https://github.com/zcash/zallet)です。[zcashdからZebraおよびZallet移行ガイド](/guides/migration-guide-zcashd-to-zebrad-zallet)をご覧ください。[Zakura](https://github.com/zakura-core/zakura)は、Zebraからフォークしたフルノードで、別のノードの選択肢であり、zcashd互換モードを備えています。
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
 **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)**
 
-GitHubのプロジェクトをホストする別のZcash Foundationリポジトリです。これには、Zcashで書かれた[zebra](https://github.com/ZcashFoundation/zebra)（Rustのノード実装）が含まれます。
+Zcash Foundationのプロジェクトをホストする別のGitHubリポジトリです。Rustで開発されたZcashノード実装の[zebra](https://github.com/ZcashFoundation/zebra)などが含まれています。
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
 **[Halo2](https://zcash.github.io/halo2/index.html)**
 
-ゼロ知識Corrected from 証明 per reviewer request.システムの背後にある概念です。
+ゼロ知識証明システムの基礎となる概念です。
 
-**[Zcash RPCドキュメント（Docs）](https://zcash.github.io/rpc/)**
+</div>
 
-zcashdが公開しているRPCコマンドの一覧です。保守されているウォレットRPCの機能については、[Zallet Book](https://zcash.github.io/zallet/)をご覧ください。
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-_これは未完成のドキュメントです_
+**[Zcash RPCドキュメント](https://zcash.github.io/rpc/)**
+
+zcashdが提供するRPCコマンドの一覧です。現在保守されているウォレットのRPC機能については、[Zalletブック](https://zcash.github.io/zallet/)をご覧ください。
+
+</div>
+
+</div>

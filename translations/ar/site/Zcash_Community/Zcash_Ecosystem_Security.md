@@ -14,7 +14,7 @@
 
 ## مبادرة ZCG للأمن والإفصاح عن الثغرات
 
-توفر [مبادرة ZCG للأمن والإفصاح عن الثغرات](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) إطارًا للإفصاح المنسق عن الثغرات الأمنية في منظومة Zcash بأكملها.
+أُغلقت [مبادرة ZCG للأمن والإفصاح عن الثغرات](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) في 26 مايو 2026، مع برنامج مكافآت الثغرات الخاص بها. وتظل التقارير المقدمة قبل الإغلاق خاضعة للشروط الأصلية. وتظل عملية الإفصاح المسؤول مفتوحة لتلقي تقارير الثغرات المقدمة بحسن نية عبر القنوات الخاصة المناسبة. اطّلع على [إعلان ZCG عن الإغلاق](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855) للتفاصيل.
 
 ## آخر التحديثات الأمنية (2026)
 

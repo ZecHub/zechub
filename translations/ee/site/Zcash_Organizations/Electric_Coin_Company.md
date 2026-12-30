@@ -1,58 +1,68 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Electric_Coin_Company.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+# Electric Coin Company
 
-# <img src="/content-images/image-2024-02-03-164918723-f59419848a.webp" alt="Alt Text" width="50"/>    Electric Coin Company (Ɣetrɔ)
-[Nudzraɖoƒe](https://electriccoin.co) - [GitHub](https://github.com/zodl-inc) - [X/Twitter](https://x.com/ElectricCoinCo)
+**Electric Coin Company (ECC)** ɖe Zcash go le ƒe 2016 me eye wòkplɔ eƒe ŋgɔyiyi le mɔ̃ la ƒe ŋutinya gbogbo me. Eƒe dɔwɔlawo katã ɖe asi le dɔ ŋu le Dzove 2026 me, eye dɔ la yia edzi fifia le [ZODL](/zcash-organizations/zodl).
 
-> **Ku ɖeka ŋu tso GitHub ƒe kadoɖa sia ŋu.** ECC ƒe repositorywo le `zodl-inc`. Eyae nye habɔbɔ ma ke, woɖe eƒe ŋkɔ trɔ esi team la yi ɖe [ZODL](/zcash-organizations/zodl). Ame bubu aɖe ŋlɔ `github.com/Electric-Coin-Company` ƒe ŋkɔ xoxoa ɖe eɖokui me le May 2026, eye mele nu ka aɖeke si wòkɔ kple ECC alo ZODL o, eyata mègaxɔ se na code si woɖe ɖe afima o.
+> **Nɔnɔme.** ECC me kpɔ dɔwɔlawo ƒe ƒuƒoƒo aɖeke o. Eƒe dɔwɔlawo ɖe asi le dɔ ŋu le 7 Dzove 2026, eye ƒuƒoƒo xoxo la yi ɖa woɖo ZODL. Axa sia ŋlɔa nu si ECC tu ɖo kple nu si dzɔ le ema yome. Le gakotoku kple mɔ̃ ƒe sewo ŋuti dɔ siwo wɔm wole fifia ŋu la, kpɔ [ZODL](/zcash-organizations/zodl).
 
-## Dɔwɔwɔ ƒe Nyaɖeɖefia
+<OrgLinks items='[{"label": "Website", "href": "https://electriccoin.co"}, {"label": "X/Twitter", "href": "https://x.com/ElectricCoinCo"}, {"label": "GitHub (now ZODL)", "href": "https://github.com/zodl-inc"}]' />
 
-Dɔwɔwɔ le ECC nye be wòana amegbetɔwo nakpɔ ga ƒe ablɔɖe. Ga ƒe ɣaɣla [financial privacy] le vevie le dɔwɔwɔ sia me, eye wòhiã be woakpɔ amegbetɔ ƒe bubu, dedienyenye, ŋutɔ-ɖokui-ƒe-ŋusẽ, kple lɔlɔ̃ ɖe asi. Ga ƒe ɣaɣla ƒe kpɔkpɔ nanye bɔbɔe abe ale si wònye be nàtu avɔ le wòƒe me ene. Ke esi Web2 do ɖe eme la, ŋusẽ ƒe teƒe ku ɖe afɔ ɖeka dzi ŋutɔ, eye ame siwo le ŋusẽ la wɔ ɖokuinɔƒe le wòƒe me xɔ. Màte ŋu atu avɔ o. Ele be míatu nu yeye aɖe.
-Ga ƒe dɔwɔnu yeye sia, si amegbetɔ sia amegbetɔ ate ŋu akpɔ la, anɔ bɔbɔe na ezazã, anɔ ɣaɣla blibo kple mɔ siwo nana woate ŋu aɖe nya afia, eye eƒe teƒeƒe si tsɔe ɖo anyi anɔ akpa gege kple sesẽ.
+## Taɖodzinu
 
-## Zodl, si woyɔna tsã be Zashi:  [iOS](https://apps.apple.com/us/app/zashi-zcash-wallet/id1672392439) - [Android](https://play.google.com/store/apps/details?id=co.electriccoin.zcash) - [F-Droid](https://f-droid.org/en/packages/co.electriccoin.zcash.foss/)
+ECC ɣlɔ eƒe taɖodzinu be yeana ga ƒe ablɔɖe nasiẽ, eye ganyenye ƒe ɣaɣla le eƒe titina. Egblɔ be ɣaɣla fexexewo dze be woaloloɖe fuwɔ kple ʋuʋu le aƒe me, eye be dɔwɔnu siwo wozãna la dze be wɔwɔ bɔbɔe, woanye ɣaɣla tso gɔmedzedze kple mɔ siwo dzi wòate ŋu aɖe nu, eye mɔ̃ɖaŋu si womama ɖe akpa geɖewo ŋu nɔa eŋu.
 
-Wotu e ɖe Fexexe ɣaɣla tɔwo [Private Payments] ta. Zashi nye ɖokui ƒe asikplɔdzadzra ɣaɣla [shielded] ZEC gakotoku [wallet] na digital gaɖoɖo ɣaɣlaŋlɔŋlɔ [encryption] tɔwo, si ECC wɔ eye wodo goe le 2024 me.
+## Ɣeyiɣi ƒe ɖoɖo
 
-Wotu eya be wòakplɔ xɔ̃wo kple ƒometɔwo ayi Zcash kple digital fexexewo siwo nye ɣaɣla me, kple interface si bɔbɔe na amesiwo mekpe crypto ŋu kpɔ haɖe o be woate ŋu aɖo gakotoku ɖe anyi, akpɔ ZEC, eye woawɔ gaɖoɖo le minuti ʋɛ aɖewo me.
+| Ɣeyiɣi | Nu si dzɔ |
+|---|---|
+| 2016 | Zcash dze egɔme. ECC, si woyɔna ɣemaɣi be Zcash Company, kplɔa eƒe ŋgɔyiyi. |
+| Kele 2018 | Sapling mɔ̃ ƒe sewo trɔtrɔ la dze dɔwɔwɔ gɔme. |
+| Dzodze 2019 | Wotrɔ Zcash Company ƒe ŋkɔ be Electric Coin Company. |
+| 2022 | NU5 va dɔwɔm kple Halo 2 ɖaseɖiɖi ɖoɖo la. |
+| 2024 | ECC ɖe Zashi gakotoku la go. |
+| Dzome 2025 | ECC trɔ eƒe mɔ̃ɖaŋu dɔwɔlawo ƒe ɖoɖo ɖe Zashi gakotoku la ŋu. |
+| 7 Dzove 2026 | ECC dɔwɔlawo katã ɖe asi le dɔ ŋu. |
+| Dzodze 2026 | Wotrɔ Zashi ƒe ŋkɔ be Zodl, le ZODL te. |
 
-Woɖe gakotoku la ƒe ŋkɔ trɔ ɖe **Zodl** me le February 2026 esi team la yi ɖe ZODL. Ezazãtɔ siwo li xoxo hã mele be woawɔ nu aɖeke o, elabena app la trɔ eƒe brand le eƒe update si kplɔe ɖo me; esiae ta store ƒe kadoɖawo siwo le dzi la ʋu Zodl. Azɔ woele eƒe dzadzra wɔm le afima le ECC teƒe, eyata kpɔ [ZODL ƒe axa](/zcash-organizations/zodl) na nyatakaka si le fifia.
+## Nu si ECC tu ɖo
 
-Integrationwo siwo wotu le ECC ƒe ƒeawo me:
-- [Coinbase:](https://electriccoin.co/blog/coinbase-zashi-1-2-release/) crypto ƒe amedzro yeyewo ate ŋu aƒle ZEC tẽ le gakotoku la me, eye woaɖo account ƒe ŋlɔŋlɔ, KYC, kple coinwo ƒe hehenyawo tso gatrɔƒewo [exchanges] me ɖi.
+### Mɔ̃ ƒe sewo
 
-- [Flexa:](https://electriccoin.co/blog/zashi-flexa-integration-is-here-spend-zec-at-thousands-of-retailers/) wɔe be wòbɔbɔ be amewo nàzã ZEC vavã, eye wòna ezazãtɔ yeyewo ate ŋu atsɔe aƒle nu le nudzrɔƒe akpe geɖewo abe Barnes & Noble, GameStop, kple Chipotle ene.
+- **Zcash ŋutɔ.** ECC [ɖe Zcash](https://electriccoin.co/blog/zcash-begins/) go eye wòtsɔ dɔwɔla siwo le dɔwɔƒe ƒe titina la ƒe akpa gã aɖe wɔ dɔ.
+- **Sapling.** [Sapling mɔ̃ ƒe sewo trɔtrɔ](https://electriccoin.co/blog/sapling-activation-complete/) na ɣaɣla gaɖoɖowo sua aɖe wu. ECC gblɔ be ɣeyiɣi si wotsɔa gaɖoɖo tia la dze 90%, eye memɔri la dze 97% ɖe edzi, si na be ɣaɣla gaɖoɖowo va wɔa dɔ le telefon dzi zi gbãtɔ.
+- **NU5 kple Halo 2.** [NU5](https://electriccoin.co/blog/nu5-activates-on-mainnet-eliminating-trusted-setup-and-launching-a-new-era-for-zcash/) ɖe Halo 2 ɖaseɖiɖi ɖoɖo la vɛ, si ɖe mɔ̃ ƒe ɖoɖo xexlẽnuwo ɖa le ɣaɣla gaƒuƒoƒo yeytɔ la me. Enɔa dɔ wɔm le mainnet dzi tso 2022.
+- **zcashd.** Zcash ɣaɣla dzesi ŋɔŋlɔ blibo gbãtɔ, si ECC wɔ eye wòléa ŋku edzi. Woɖe asi le eŋu eye Zebra kple Zallet xɔ eteƒe. Kpɔ [ɣaɣla dzesi ŋɔŋlɔ blibowo](/zcash-tech/full-nodes).
 
-- [Keystone:](https://electriccoin.co/blog/drumroll-please-introducing-zashi-keystone-hardware-wallet-integration-for-shielded-zec/) nye ŋgɔyiyi gã aɖe na Zcash ƒe hadome, si wole wòwɔm tso ƒe geɖewo. Integration sia fia ŋutinya gã aɖe le Zcash ƒe zãzãme, elabena wòna woate ŋu adzra ZEC si nye ɣaɣla ɖe cold storage me.
+### Zashi gakotoku
 
-## Nunyɔnu kple Ŋgɔyiyi
+Zashi nye ɣaɣla gakotoku si ame ŋutɔ léa ŋku edzi, si woɖe go le 2024. Wotsɔe ɖo ale be ame siwo medze crypto ŋuti nunya o ate ŋu aɖo gakotoku ɖo, akpɔ ZEC eye woadze ɣaɣla fexexewo ɖom le aɖabaƒoƒo ʋɛ aɖewo me. Le Dzodze 2026 me la, wotrɔ eƒe ŋkɔ be **Zodl**, eye ZODL léa ŋku edzi fifia. Gakotoku la ƒe fiase ƒe kadodowo ƒoa Zodl ʋu. Kpɔ [ZODL axa](/zcash-organizations/zodl) la le gakotoku si li fifia ŋu.
 
-Team la kplɔ ŋgɔ le ŋgɔyiyi siwo woade dzesi le ɣeyiɣi geɖewo, eye gbãtɔ nye [ƒe Zcash](https://electriccoin.co/blog/zcash-begins/) ƒe dzidzeme abe Zero-Knowledge Proofs ƒe commercial zãzã gbãtɔ le xexeme ene.
+Kpeɖeŋunana siwo wotsɔ kpe ɖe eŋu le ECC ƒe ƒewo me:
 
-Bubu geɖewo kplɔe ɖo, abe [Sapling mɔ̃ ƒe sewo trɔtrɔ network upgrade](https://electriccoin.co/blog/sapling-activation-complete/) ene, si na gaɖoɖo siwo nye ɣaɣla nɔ bɔbɔe wu, eye ɣeyiɣi si hiã be woatu gaɖoɖo dze ɖe 90% me, kple memory ƒe dzidzeme si wu 97%, si na woate ŋu awɔ gaɖoɖo siwo nye ɣaɣla le mobile device dzi zi gbãtɔ.
+- [Coinbase](https://electriccoin.co/blog/coinbase-zashi-1-2-release/): ƒle ZEC le gakotoku la me, ne mèʋu gatrɔƒe ƒe akɔnta eye mèɖe ga le eme o.
+- [Flexa](https://electriccoin.co/blog/zashi-flexa-integration-is-here-spend-zec-at-thousands-of-retailers/): zã ZEC le dzraɖoƒe siwo xɔa Flexa fexexewo la gbɔ.
+- [Keystone](https://electriccoin.co/blog/drumroll-please-introducing-zashi-keystone-hardware-wallet-integration-for-shielded-zec/): ɣaɣla ZEC ƒe faƒoƒo dzraɖoɖo ɖe asikplɔwo dzra mɔ dzi.
 
-Ŋgɔyiyi si le vevie ŋutɔ nye esi vae yi. [Eƒe tutu kple eƒe zãzã](https://electriccoin.co/blog/nu5-activates-on-mainnet-eliminating-trusted-setup-and-launching-a-new-era-for-zcash/) na halo2 ƒe ɖaseɖigbalɛ [proving] system si me mɔ̃ ƒe ɖoɖo xexlẽnuwo [trusted setup] mele o le Network Upgrade 5 me na Zcash. Esia woɖe mɔ̃ ƒe ɖoɖo xexlẽnuwo ɖa eye wòdze ɣeyiɣi yeye aɖe na Zcash. Tso 2022 dzi la, esia le dɔ wɔm le Zcash Mainnet dzi, eye wòna ezazãtɔwo ate ŋu azã teƒeɖoɖo si dedie wu kple si ate ŋu atrɔ bɔbɔe na woƒe fexexe ƒe protocol.
+## Ɖoɖo kple Gakpekpɔ
 
-## Hatuwɔwɔ Kple Ɖekawɔwɔ
+ECC nye dɔwɔƒe si wɔa ga kɔ na ame, si **Bootstrap Project** si nye 501(c)(3) dɔwɔha si meɖoa ga o eye wòdzikpɔa dɔwɔƒe la la tɔ ɖo keŋkeŋ. Bootstrap kple ECC ɖe sia ɖe si dzikpɔlawo ƒe ƒuƒoƒo, eye ECC hã si Dzɔdzɔmeŋutinunya Ŋuti Aɖaŋuɖoƒe.
 
-ECC ƒe team la doa alɔ kple ɖe nu wɔnɛ na Zcash ƒe ecosystem le mɔ geɖewo nu, eye woɖeawo wɔa dɔ kple team siwo le eme kple team siwo le gota zi geɖe be woakpɔ eye woana Zcash ƒe protocol nadze edzi.
+Le Zcash ƒe ŋutinya gbogbo me la, gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe akpa si wotsɔ ɖo ɖe ŋgɔyiyi la gbɔe wotsɔ nanaa ECC. Ale si womaa ga la ɖo, kple ale si wòtrɔ la, woɖe eɖe go le [Ŋgɔyiyi ƒe Gakpo](/start-here/development-fund) kple [Zcash Gakpekpɔ kple Dziɖuɖu Ŋuti Kpɔɖeŋu](/zcash-community/zcash-governance). ECC ɖe eƒe ga ŋuti nuwo go le klayememe nyatakaka siwo le eƒe [blog](https://electriccoin.co/blog/) dzi.
 
-Ɖekawɔwɔwo me le dɔwɔwɔ kple Gemini be woana gaɖoɖo siwo nye ɣaɣla nadze woƒe platform dzi, Flexa be woana Zcash ƒe mobile fexexewo nɔ bɔbɔe le nudzrɔƒewo, asikplɔwo dzra mɔ [hardware wallet] ƒe companywo abe Keystone ene be woana ZEC si nye ɣaɣla ƒe cold storage, Brave na Zcash ƒe support le browser me, kple team bubuwo le Zcash ƒe ecosystem me be woatsɔ nyonyo ava Zcash me.
+## Dzove 2026 ƒe dɔŋuɖeasia
 
-ECC hã nye [PGPforCrypto](https://x.com/pgpforcrypto) ƒe sponsor si de ŋusẽ, si nye ƒoƒo ƒe series si tsɔa professionals, amesiwo lɔ̃a nu, kple experts le cryptocurrency ƒe teƒe me ƒo ƒu be woaɖo ŋubabawo ƒe nya, ama wɔnunya, eye woana hadome ƒe kpɔɖeŋu nadze edzi. PGPforCrypto ƒe kplɔlae nye Board Member kple VP of Strategic Alliances le Electric Coin Co, Paul Brigner.
+Le 7 Dzove 2026 la, ECC ƒe CEO Josh Swihart ɖe gbe le X dzi be dɔwɔƒea ƒe ƒuƒoƒo la katã ɖe asi le dɔ ŋu. Egblɔ be enye dɔŋuɖeasia si nɔnɔme sesẽ wɔ: le eƒe nuƒoƒo me la, trɔtrɔ si Bootstrap ƒe dzikpɔlawo ƒe ame gbogbo wɔ la na be manya wɔ dɔ la kple dzɔdzɔme o. Ƒuƒoƒo la gblɔ be yewoawɔ dɔwɔƒe yeye aɖe be yewoadze edzi awɔ dɔ le Zcash ŋu, eye be mɔ̃ ƒe sewo ŋutɔwo me gblẽ o. Nyatakaka siwo dzɔ ɣemaɣi la le [The Block](https://www.theblock.co/post/384737/zcash-developers-form-new-company).
 
-## Politik kple Seɖoɖo
+Ame siwo kpe ɖe nya sia ŋu la ƒo nu tso nyaʋiʋli la ŋu le mɔ vovovowo nu, eye axa sia mele akpa aɖeke gbɔ o. [Gakpekpɔ kple Dziɖuɖu Ŋuti Kpɔɖeŋu](/zcash-community/zcash-governance) naa kuxi la ƒe gɔmeɖoanyi gã la. Nu si akpa eveawo gblɔ nye be Zcash mɔ̃ la yi edzi wɔa dɔ le mɔ si dze la nu, eye be eƒe mɔ̃ɖaŋu nye nu si womake ɖe go eye dɔwɔƒe ɖeka aɖeke me tɔe o.
 
-ECC ƒe gɔmesese kple ŋgɔkplɔlawo le ɖoɖonu dzi [on-chain] ƒe ɣaɣla kple eƒe nyateƒe na ame ŋutɔ kple dukɔ ƒe dedienyenye ŋu le asixɔxɔ gã na policy makers. Woewɔ dɔ ɖaa be woakplɔ policy ɖe mɔ nyuitɔ dzi to afisi wòate ŋui tso esi woɖo ECC anyi.
+## Axa siwo kpe ɖe eŋu
 
-Amedziƒe ƒe kpɔɖewo me le nuƒoƒo kple Financial Action Task Force (FATF), eye wova ƒoƒo siwo va tsɔ organization la ƒe recommendationwo na cryptocurrency ƒe sector. Le dɔwɔwɔ siawo ta la, Zcash zu ame si New York State Department of Financial Services (NYDFS) xɔ ɖe asi, eye eya koe nye cryptocurrency si kpɔna ɣaɣla si wɔ esia.
+- [ZODL](/zcash-organizations/zodl): dɔwɔha si ƒuƒoƒo xoxo ECC wɔ, kple Zodl gakotoku
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): léa ŋku ɖe Zebra, ɣaɣla dzesi ŋɔŋlɔ si xɔ zcashd teƒe la dzi
+- [Ŋgɔyiyi ƒe Gakpo](/start-here/development-fund): ale si gaɖoɖowo ƒuƒoƒe ƒe fetu nanaa ga ɖe ŋgɔyiyi ŋu
+- [Zcash Gakpekpɔ kple Dziɖuɖu Ŋuti Kpɔɖeŋu](/zcash-community/zcash-governance): ame si nanaa ga na Zcash eye wòdzikpɔa eƒe dɔwo egbea
 
-## Habɔbɔ Ƒe Ɖoɖo
+## Nu siwo tso
 
-Electric Coin Company le Bootstrap Project ƒe asi blibo. Bootstrap Project nye 501(c)(3) si wode asi na amegbetɔwo ƒe kɔkɔe to technology, science ƒe nufiafia, education kple amegbetɔwo ƒe habɔbɔ me. Bootstrap kple Electric Coin Company siaa wɔnɔ directors ƒe board, eye Electric Coin Company hã le Scientific Advisory Group.
-
-## Gakpɔkpɔ
-
-Wòate ŋu akpɔ gakpɔkpɔ, ga ƒe zãzã, kple nyatakaka bubu siwo kɔ kple esia ɖe le Transparency Reports me le woƒe [blog](https://electriccoin.co/blog/).
+- [Zcash Company trɔ eƒe ŋkɔ be Electric Coin Company](https://www.theblock.co/linked/13086/zcash-company-rebrands-to-electric-coin-company), The Block
+- [Zcash mɔ̃ ƒe ɖoɖoŋlɔlawo ɖe asi le dɔ ŋu, woɖo dɔwɔƒe yeye ɖo le dzikpɔlawo ƒe nyaʋiʋli megbe](https://www.theblock.co/post/384737/zcash-developers-form-new-company), The Block
+- [ECC blog](https://electriccoin.co/blog/), ɖe Sapling, NU5 kple Zashi ƒe gbeɖeɖe siwo wotsɔ kadodo wo kple wo le etame la ta

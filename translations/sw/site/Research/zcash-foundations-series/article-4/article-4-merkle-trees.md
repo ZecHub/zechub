@@ -6,10 +6,10 @@
 ### Kufupisha commitment milioni nyingi katika alama moja ndogo ya kipekee
 
 > **Mfululizo:** *Zcash kutoka Kanuni za Msingi* . **Makala ya 4 . Miti ya Merkle**
-> **Hadhira:** wanaoanza. Tunaendeleza kutoka [Makala ya 3 (kuweka hash na commitment)](article-3-hashing-commitments.md). Ikiwa unajua alama ya kipekee na commitment ni nini, uko tayari.
-> **Utachojifunza:** picha sahihi na inayoeleweka ya miti ya Merkle, jinsi ya kuthibitisha uanachama bila kufichua ni kipengee gani unachomaanisha, na hasa jinsi hii inavyokuwa mti wa note commitment wa Zcash.
+> **Hadhira:** wanaoanza. Tunaendeleza kutoka [Makala ya 3 (kuweka hash na commitment)](../article-3/article-3-hashing-commitments). Ikiwa unajua alama ya kipekee na commitment ni nini, uko tayari.
+> **Utachojifunza:** picha sahihi na inayoeleweka ya miti ya Merkle, jinsi ya kuthibitisha uanachama bila kufichua ni kipengee gani unachomaanisha, na hasa jinsi hii inavyokuwa mti wa commitment ya dokezo wa Zcash.
 
-[Makala ya 0](article-0-shielded-transaction.md) ilieleza “ubao wa umma” unaoshikilia kila dokezo lililowahi kuundwa na unaoendelea kukua pekee. Kufikia sasa unaweza kukisia kinachobandikwa humo: **commitment** (Makala ya 3), bahasha zilizofungwa. Lakini ubao halisi ungeshikilia *mamia ya mamilioni* yake. Mtandao unahifadhije hayo, kuyathibitishaje, na kukuruhusu kuthibitisha bahasha yako iko ubaoni bila kuielekeza? Jibu ni mojawapo ya miundo maridadi zaidi katika sayansi ya kompyuta: **mti wa Merkle [Merkle tree].**
+[Makala ya 0](../article-0/article-0-shielded-transaction) ilieleza “ubao wa umma” unaoshikilia kila dokezo [note] lililowahi kuundwa na unaoendelea kukua pekee. Kufikia sasa unaweza kukisia kinachobandikwa humo: **commitments** (Makala ya 3), bahasha zilizofungwa. Lakini ubao halisi ungeshikilia *mamia ya mamilioni* yake. Mtandao unahifadhije hayo, kuyathibitishaje, na kukuruhusu kuthibitisha bahasha yako iko ubaoni bila kuielekeza? Jibu ni mojawapo ya miundo maridadi zaidi katika sayansi ya kompyuta: **mti wa Merkle.**
 
 ---
 

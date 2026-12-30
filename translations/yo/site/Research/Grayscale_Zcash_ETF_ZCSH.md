@@ -10,7 +10,7 @@ Ojú ìwé yìí bẹ̀rẹ̀. Ní ọjọ́ 25 oṣù kẹjọ ọdún 2026, ow
 * Zcash ETF*, àkọ́kọ́ ní Amẹ́ríkà tí ó rí ọjà tí wọ́n ń tà Zcash, ó sì jẹ́
 nísinsìnyí, ọ̀kan lára àwọn olùgbéjà ńlá ti ZEC tí ó wà.
 
-![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](https://raw.githubusercontent.com/ZecHub/zechub/main/assets/ZCSH_ETP_Structure.png)
+![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](/content-images/ZCSH_ETP_Structure.png)
 
 ## Iṣẹ́ kan náà, àwọn ìpele mẹ́ta
 

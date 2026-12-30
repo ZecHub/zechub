@@ -9,7 +9,7 @@
 > **Público:** iniciantes. Usamos todos os artigos anteriores (corpos finitos, curvas, compromissos, árvores de Merkle), mas cada ideia é relembrada quando precisamos dela.
 > **O que você vai levar daqui:** um entendimento intuitivo e correto do que é uma prova de conhecimento zero, das três garantias que ela oferece, de como afirmações arbitrárias são provadas e do que impulsiona o Sapling e o Orchard do Zcash.
 
-Este é o artigo rumo ao qual toda a série vinha subindo. Desde o [Artigo 0](article-0-shielded-transaction.md), repetimos que um pagamento é validado "atrás de uma cortina", comprovado como correto sem revelar nada. Uma prova de conhecimento zero é essa cortina. É a peça que finalmente resolve o paradoxo com que começamos: *como o público pode verificar uma transação que não tem permissão para ver?*
+Este é o artigo rumo ao qual toda a série vinha subindo. Desde o [Artigo 0](../article-0/article-0-shielded-transaction), repetimos que um pagamento é validado "atrás de uma cortina", comprovado como correto sem revelar nada. Uma prova de conhecimento zero é essa cortina. É a peça que finalmente resolve o paradoxo com que começamos: *como o público pode verificar uma transação que não tem permissão para ver?*
 
 ---
 
@@ -18,7 +18,7 @@ Este é o artigo rumo ao qual toda a série vinha subindo. Desde o [Artigo 0](ar
 Relembre a contradição no centro do Zcash:
 
 - Uma blockchain é confiável porque é **publicamente verificável**.
-- Os pagamentos no Zcash são **completamente privados**: valores, remetente e destinatário, tudo oculto.
+- Zcash payments são **completamente privados**: valores, remetente e destinatário, tudo oculto.
 
 Essas duas coisas parecem mutuamente exclusivas. Verificar parece *exigir* olhar. A privacidade *proíbe* olhar. Se você não consegue conciliá-las, não pode ter um dinheiro privado em que todos confiem.
 

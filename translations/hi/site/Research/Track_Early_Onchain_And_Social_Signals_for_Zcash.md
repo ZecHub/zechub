@@ -102,5 +102,5 @@ Zcash के पास अभी Monero जितना बड़ा समु�
 - Shawn; मुख्य मॉडरेटर, Zcash Community Forum. (2025). 
 - X प्लेटफ़ॉर्म सेंटिमेंट विश्लेषण। (2025, जुलाई)। आंतरिक डेटासेट। 
 - Zcash Community Hub. (2025). सामुदायिक अपडेट और जुड़ाव संबंधी आँकड़े। https://z.cash
-- Zcash Foundation. (2025). Zashi 2.0 वॉलेट रिलीज़। https://zcashfoundation.org/blog/
+- Zcash Foundation. (2025). Zashi 2.0 वॉलेट रिलीज़। https://zfnd.org/blog/
 - ZecHub. (2025).  ZecHub डैशबोर्ड चार्ट।

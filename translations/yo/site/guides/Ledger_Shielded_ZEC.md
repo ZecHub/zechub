@@ -1,4 +1,29 @@
+<a href="https://github.com/zechub/zechub/edit/main/site/guides/Ledger_Shielded_ZEC.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+</a>
+
 # Itọsọna Olumulo ZEC ti a fi Ledger ṣe aabo
+
+> Pa mọ́, gba, kí o sì fi ZEC ìkọ̀kọ̀ (Tí a dáàbò bò) ránṣẹ́ pẹ̀lú hardware wallet Ledger rẹ ní Ledger Wallet Desktop.
+
+## Àkótán Kúkúrú
+
+* Láti 23 Oṣù Kẹsàn-án 2026, Ledger Àpò Owó Desktop ti ń ṣe àtìlẹ́yìn fún ZEC tí a dáàbò bò. Àkáǹtì Zcash kan ní ìwọ̀ntúnwọ̀nsì Gbangba àti ìwọ̀ntúnwọ̀nsì àdáni nínú Púùlù Ironwood.
+* Lórí kọ̀ǹpútà nìkan lọ́wọ́lọ́wọ́. A ti kéde pé àtìlẹ́yìn fún fóònù alágbèéká ń bọ̀ láìpẹ́.
+* O nílò Nano S Plus, Nano X, Stax tàbí Flex (kì í ṣe Nano S àtilẹ̀wá), Àpò Owó Desktop Ledger tuntun jù lọ (ó kéré tán 4.25.0) àti àpù Zcash 3.12.0 tàbí tuntun jù lọ. Àwọn ẹ̀dà àtijọ́ kò lè fọwọ́ sí àwọn Ìṣípò Owó Zcash láti ìgbà NU7 (6 Oṣù Kọkànlá-àn 2026), àwọn ẹ̀dà àpù tí ó ṣáájú 3.12.0 kò sì gba ID ẹ̀ka NU8 (NU8 máa ṣiṣẹ́ ní Búlọ́ọ̀kù 3,685,000, 17 Oṣù Kejìlá 2026).
+* Tẹ **Jẹ́ kí a dáàbò bò** lẹ́ẹ̀kan: Ledger rẹ máa kó viewing key jáde kí àpù kọ̀ǹpútà lè rí owó àdáni rẹ. spending key kì í jáde kúrò nínú ẹ̀rọ náà láéláé.
+* Gba owó sí Àdírẹ́sì Kírípítò àdáni (u1...) nígbà tó bá ṣeé ṣe. Gbigbe ZEC láti inú ìwọ̀ntúnwọ̀nsì Gbangba rẹ sí èyí àdáni máa ń ṣiṣẹ́, ṣùgbọ́n ó so àwọn méjèèjì pọ̀.
+* A máa ń ṣàyẹ̀wò gbogbo ìfiránṣẹ́ owó, a sì máa ń fọwọ́ sí i lójú ìbòjú Ledger. Ṣàyẹ̀wò àwọn Àdírẹ́sì Kírípítò níbẹ̀, lẹ́tà kọ̀ọ̀kan.
+
+## Àlàyé Pàtàkì (Core Explanation)
+
+Zcash ní oríṣi ìwọ̀ntúnwọ̀nsì méjì. ZEC Gbangba (Àdírẹ́sì t1) ń ṣiṣẹ́ bí Bitcoin: iye owó àti Àdírẹ́sì Kírípítò jẹ́ ohun tí gbogbo ènìyàn lè rí. ZEC Tí a dáàbò bò wà nínú Púùlù tí a dáàbò bò, níbi tí a ti ṣe Ìṣàmìpamọ́ olùránṣẹ́, olùgbà àti iye owó lórí-chain.
+
+Ledger ń pa spending key rẹ mọ́ sínú ẹ̀rọ hardware. Láti fi ìwọ̀n owó àdáni hàn, Àpò Owó Wallet Desktop nílò Ledger Unified Full Viewing Key (UFVK). Ẹ̀rọ náà máa ń kó ọ jáde lẹ́ẹ̀kan, ètò lórí kọ̀ǹpútà sì máa ń lò ó láti ṣàyẹ̀wò blockchain fún àwọn Ẹyọ-owó Tí a dáàbò bò rẹ. viewing key lè rí ìtàn Ìṣípò Owó Tí a dáàbò bò rẹ, ṣùgbọ́n kò lè ná owó, nítorí náà tọ́jú rẹ̀ gẹ́gẹ́ bí àlàyé àdáni.
+
+Àwọn ìgbésẹ̀ tó wà ní ìsàlẹ̀ yìí ṣàlàyé fífi ohun èlò Zcash sí i, fífi àkọọ́lẹ̀ kún un, ṣíṣe ìwọ̀ntúnwọ̀nsì àṣírí ṣiṣẹ́, gbígba owó, dídáàbò bo ZEC Gbangba àti fífi owó ránṣẹ́ láti inú ìwọ̀ntúnwọ̀nsì àṣírí.
+
+## Àkópọ̀
 
 Ní ọjọ́ 23 oṣù kẹsàn-án ọdún 2026, Ledger fi ZEC tí a fi ààbò ìbílẹ̀ ṣe kún Ledger Wallet Desktop. Àkọọ́lẹ̀ Zcash kan báyìí ní ìwọ́ntúnwọ̀nsì tí ó ṣe kedere àti ìwọ́ntúnwọ̀nsì ìkọ̀kọ̀ nínú adágún Ironwood Zcash's. Àwọn kọ́kọ́rọ́ ìkọ̀kọ̀ rẹ dúró lórí Ledger, gbogbo ìṣòwò ni a sì ń ṣe àtúnyẹ̀wò àti ìfọwọ́sowọ́pọ̀ lórí ẹ̀rọ náà.
 
@@ -7,10 +32,10 @@ Ní ọjọ́ 23 oṣù kẹsàn-án ọdún 2026, Ledger fi ZEC tí a fi ààb�
 ## Ìmúrasílẹ̀
 
 - Ẹ̀rọ Ledger tó ń lo àpù Zcash: Nano S Plus, Nano X, Stax tàbí Flex. A kò ṣe àpù Zcash tó wà lọ́wọ́lọ́wọ́ fún Nano S àtilẹ̀wá.
-- Àpò ìpamọ́ Ledger Desktop 4.21 tàbí lẹ́yìn náà, tí a gbà láti inú rẹ̀ nìkan [ìwé àkọsílẹ̀.com](https://www.ledger.com). Ìwé ìtọ́sọ́nà yìí lo ẹ̀yà 4.24.0.
-- Àpù Zcash tuntun lórí Ledger rẹ (3.9.4 nígbà tí a kọ ìwé ìtọ́ni yìí).
-- Iye kekere ti ZEC lati danwo pẹlu. Gbogbo igbesẹ ni isalẹ ni a ṣe lori mainnet pẹlu 0.001 ZEC. Iṣowo kọọkan jẹ idiyele nẹtiwọọki kekere (0.00015 ZEC ninu idanwo wa).
-- Gbólóhùn ìgbàpadà ọ̀rọ̀ mẹ́rìnlélógún rẹ dúró lórí ìwé. Má ṣe tẹ̀ ẹ́ sínú kọ̀ǹpútà tàbí pín in.
+- Ẹ̀yà tuntun ti Ledger Wallet Desktop, ó kéré tán 4.25.0, tí a gbà láti [ledger.com](https://www.ledger.com) nìkan. Tí a dáàbò bò ZEC dé ní 4.21, ṣùgbọ́n 4.25.0 ni ẹ̀yà àkọ́kọ́ tó ń fọwọ́ sí lábẹ́ ẹ̀ka Ìfohùnṣọ̀kan NU7 pẹ̀lú ID ẹ̀ka (branch ID) [ledger-live#23671](https://github.com/LedgerHQ/ledger-live/pull/23671). NU7 ṣiṣẹ́ ní Búlọ́ọ̀kù 3,543,405 ní ọjọ́ 6 Oṣù Kọkànlá ọdún 2026. 4.33.0 ni ẹ̀yà àkọ́kọ́ tí olùfọwọ́sí Zcash rẹ̀ ([device-signer-kit-zcash 0.12.0](https://github.com/LedgerHQ/device-sdk-ts/blob/main/packages/signer/signer-zcash/CHANGELOG.md)) ní àtìlẹ́yìn ID ẹ̀ka NU8. Ledger kò tíì tẹ ìwọ̀n tó kéré jù fún Desktop jáde fún NU8, nítorí náà ṣe ìmúdójúìwọ̀n sí ẹ̀yà tuntun jù lọ. A ya àwọn àwòrán ojú-ìbòjú inú ìtọ́sọ́nà yìí pẹ̀lú 4.24.0.
+- Àpù Zcash ẹ̀yà 3.12.0 tàbí tuntun jù lọ lórí Ledger rẹ. 3.10.0 ni ẹ̀yà àkọ́kọ́ tó gba ID ẹ̀ka Ìfohùnṣọ̀kan ti NU7, àti 3.12.0 ni àkọ́kọ́ tó gba ti NU8 ([app changelog](https://github.com/LedgerHQ/app-zcash/blob/main/CHANGELOG.md)). A kọ ìtọ́sọ́nà yìí pẹ̀lú ẹ̀yà 3.9.4.
+- Iye díẹ̀ ti ZEC láti fi dán an wò. A ṣe gbogbo ìgbésẹ̀ tó wà ní ìsàlẹ̀ lórí mainnet pẹ̀lú 0.001 ZEC. Ìṣípò Owó kọ̀ọ̀kan ń ná Owó Nẹ́tíwọ́ọ̀kì díẹ̀ (0.00015 ZEC nínú ìdánwò wa).
+- Ọ̀rọ̀ ìgbàpadà rẹ tó ní ọ̀rọ̀ 24 dúró lórí bébà. Má ṣe tẹ̀ ẹ́ sínú kọ̀ǹpútà tàbí pín in.
 
 ## Ìtọ́sọ́nà Ìgbésẹ̀-ní-Ìgbésẹ̀ (Ledger Wallet Desktop)
 
@@ -68,10 +93,10 @@ Ní ọjọ́ 23 oṣù kẹsàn-án ọdún 2026, Ledger fi ZEC tí a fi ààb�
 
 ## Ó dára láti mọ̀
 
-- ZEC ti a daabo bo lori Ledger wa lori tabili fun bayi nikan (a ṣe ayẹwo ni ọjọ 15 Oṣu Kẹwa ọdun 2026).
-- Ìwọ̀n ìpamọ́ Ledger Wallet lo adágún Ironwood.
-- Ledger sọ pé o le pín wíwọlé sí ìtàn ìṣòwò rẹ pẹ̀lú olùdámọ̀ràn owó orí. Ẹnikẹ́ni tó bá ní kọ́kọ́rọ́ ìwòran rẹ le rí ìtàn ààbò rẹ, nítorí náà pín in ní pàtàkí.
-- Àwọn ìbòjú ẹ̀rọ inú ìwé ìtọ́ni yìí ni a fi àwòrán Ledger's Speculos emulator (Nano S Plus) tí ó ń lo Zcash app 3.9.4, tí a so mọ́ Ledger Wallet Desktop 4.24.0 lórí Zcash mainnet yà. Ledger kan tí a fi ṣe àpù kan náà ni ó ń ṣiṣẹ́, ó sì ń fi àwọn ìbòjú kan náà hàn.
+- Tí a dáàbò bò ZEC lórí Ledger wà lórí kọ̀ǹpútà fún báyìí nìkan (a ṣàyẹ̀wò rẹ̀ ní ọjọ́ 15 Oṣù Kẹwàá ọdún 2026).
+- Ìwọ̀ntúnwọ̀nsì ìkọ̀kọ̀ Ledger Wallet ń lo Púùlù Ironwood.
+- Ledger sọ pé o lè pín àǹfààní wíwo ìtàn Ìṣípò Owó rẹ pẹ̀lú olùdámọ̀ràn owó orí. Ẹnikẹ́ni tó bá ní viewing key rẹ lè rí ìtàn Tí a dáàbò bò rẹ, nítorí náà pín in mọ̀ọ́mọ̀.
+- A ya àwòrán àwọn ìbòjú ẹ̀rọ inú ìtọ́sọ́nà yìí pẹ̀lú Speculos emulator ti Ledger (Nano S Plus), tó ń ṣiṣẹ́ pẹ̀lú Zcash app 3.9.4, tí a so mọ́ Ledger Wallet Desktop 4.24.0 lórí mainnet Zcash. Ledger gidi ń ṣiṣẹ́ pẹ̀lú app kan náà, ó sì ń fi àwọn ìbòjú kan náà hàn. Àwọn ẹ̀yà méjèèjì ti wà tẹ́lẹ̀ kí NU7 tó jáde, nítorí náà fi àwọn ẹ̀yà tí a tò sí abẹ́ Preparation sori ẹ̀rọ.
 
 ## Ìrànlọ́wọ́ Àfikún
 

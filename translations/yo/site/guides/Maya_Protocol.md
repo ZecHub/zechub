@@ -1,6 +1,28 @@
+<a href="https://github.com/zechub/zechub/edit/main/site/guides/Maya_Protocol.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+</a>
+
 # Maya Àgbékalè tí a kò dá dúró
 
----
+> Maya Protocol jẹ́ DEX tí ó ń ṣiṣẹ́ káàkiri cross-chain fún swap àbínibí (fún àpẹẹrẹ, ETH tàbí BTC sí ZEC) láìlo àwọn token tí a dì mọ́, àkáǹtì tàbí KYC.
+
+## Àkótán Ojú-ẹsẹ̀ (TL;DR)
+
+* Maya ń ṣe swap àwọn kọ́ìnì abinibi láàárín àwọn blockchain: o fi ohun ìní kan ránṣẹ́, o sì gba òmíràn lórí chain tirẹ̀. Kò sí token tí a dì, kò sí àkáǹtì, kò sì sí KYC.
+* Ó jẹ́ ẹ̀ka àtọmọdọ́mọ ti THORChain, tí a fi SDK Cosmos kọ́, tí àwọn olùṣiṣẹ́ nódù sì ń dáàbò bò, àwọn tó ń fi owó ṣe Bọ́ǹdì (bond) (Proof of Bond).
+* Token ìbílẹ̀ rẹ̀ ni $CACAO. Àwọn olùpèsè omi-ìṣúná ń gba Owó Nẹ́tíwọ́ọ̀kì swap (swap fees), a sì ń dáàbò bò wọ́n lọ́wọ́ Ìpàdánù Àìgbàgbọ́ (Impermanent Loss Protection, ILP) lẹ́yìn ọjọ́ 50.
+* Maya jẹ́ ẹ̀yìn iṣẹ́ (backend): o máa ń lò ó nípasẹ̀ ojú iwájú (frontend) tàbí Àpò Owó bíi THORWallet, CacaoSwap, Asgardex, Ctrl Wallet tàbí KeepKey.
+* Fídíò ìtọ́ni náà ṣàfihàn swap láti ETH sí ZEC lórí LeoDex, ọ̀kan lára àwọn ojú iwájú wọ̀nyí.
+* Maya ń ṣe àtìlẹ́yìn fún ìfìsílẹ̀ ZEC tí a dáàbò bò/ìṣọ̀kan nípasẹ̀ SwapKit (ìjáde iye Gbangba pẹ̀lú Ọ̀rọ̀ Ìfiránṣẹ́ tí a dáàbò bò), èyí tó mú kí àwọn ojú iwájú kan lè fi ZEC ránṣẹ́ tààrà sí Àdírẹ́sì ìṣọ̀kan. Tí èyí tí o lò bá ń san sí Àdírẹ́sì Gbangba (t1), dáàbò bo ó nínú Àpò Owó rẹ lẹ́yìn náà fún Àṣírí.
+* Maya kì í ṣe àṣàyàn kan ṣoṣo fún swap ZEC abinibi: THORChain náà ní Púùlù ZEC abinibi.
+
+## Àlàyé Pàtàkì (Core Explanation)
+
+Pẹpẹ Pàṣípààrọ̀ aláìní Olùṣàkóso Àárín kan di àwọn owó rẹ mú, ó sì nílò ìdánimọ̀ rẹ. Maya dípò bẹ́ẹ̀, ó ń lo Nẹ́tíwọ́ọ̀kì (network) àwọn nódù tó ń ṣàkóso àwọn àpamọ́ (vaults) lórí chain kọ̀ọ̀kan tí ó ṣe àtìlẹ́yìn fún. O fi àwọn owó ránṣẹ́ sí àpamọ́ Maya kan, ó kéré tán ìdámẹ́ta méjì àwọn nódù náà ló fìdí ìfipamọ́ náà múlẹ̀, lẹ́yìn náà ni a fi ohun ìní tó bá a mu ránṣẹ́ láti àpamọ́ mìíràn sí Àdírẹ́sì (address) rẹ lórí chain tí a ń lọ sí.
+
+Àwọn olùṣiṣẹ́ nódù fi Bọ́ǹdì kan sílẹ̀ tí a lè gé kúrò bí wọ́n bá hùwà búburú, èyí sì fún wọn ní ìdí owó láti máa hùwà òtítọ́. Maya ń fi àwọn ẹ̀yà tuntun kún THORChain, bíi àwọn nódù owó olómi àti àgbékalẹ̀ ìpamọ́ tirẹ̀, ó sì tún ń ṣiṣẹ́ gẹ́gẹ́ bí nẹ́tíwọ́ọ̀kì kejì olómìnira lẹ́gbẹ̀ẹ́ rẹ̀.
+
+Àwọn apá tó wà nísàlẹ̀ yìí ṣàlàyé bí Maya ṣe ń ṣiṣẹ́, Proof of Bond, bí ó ṣe yàtọ̀ sí THORChain àti àwọn Àpò Owó wo ló ń ṣe àtìlẹ́yìn fún un.
 
 ## Àwọn ẹ̀kọ́ àkànṣe
 
@@ -29,7 +51,7 @@ Ni ọna yii, awọn olumulo le firanṣẹ iru ami kan lori blockchain kan ki o
 
 ## Kí Ni Ẹ̀rí Ìdè?
 
-Proof of Bond (PoB) jẹ́ ètò ìfọwọ̀kan tí àwọn oníṣẹ́-òpó ní láti ṣe àdéhùn ìdánilójú kan (ní ọ̀nà ti àdàkọ ẹbí nẹtiwọọki náà) kí wọ́n lè kópa nínú àjọṣepọ̀. Idaduro yìí ń ṣiṣẹ́ bí ọ̀nà ìṣúnná owó, ó sì mú un dáni lójú pé àwọn nodes máa hùwà láìlábòsí àti tọpinpin àìlálèébù àwùjọ.2 Bí nódù bá gbìyànjú láti hu ìwà burúkú tàbí kìíṣe iṣẹ́ rẹ̀ dáadáa, a le gé idaduro rè é kúrò, èyí túmọ̀ sí wípé apá ibì kan lára è ni yóò di ohun ìyàtọ̀ fún wọn.3
+Proof of Bond (PoB) jẹ ọ̀nà Ìfohùnṣọ̀kan tí àwọn olùṣiṣẹ́ nódù gbọdọ̀ fi Bọ́ǹdì kan (ní ọ̀pọ̀ ìgbà ní irú token ìbílẹ̀ ti nẹ́tíwọ́ọ̀kì) sílẹ̀ kí wọ́n tó lè kópa nínú nẹ́tíwọ́ọ̀kì náà. Bọ́ǹdì yìí ń ṣiṣẹ́ gẹ́gẹ́ bí ààbò ọrọ̀-ajé, ó sì ń rí i dájú pé àwọn nódù ń hùwà òtítọ́, wọ́n sì ń pa ìdúróṣinṣin nẹ́tíwọ́ọ̀kì náà mọ́. Tí nódù kan bá gbìyànjú láti hùwà búburú tàbí tí kò bá ṣe àwọn ojúṣe rẹ̀, a lè gé apá kan Bọ́ǹdì rẹ̀ kúrò gẹ́gẹ́ bí ìjìyà.
 
 In Maya Protocol, this mechanism helps to produce economic value from the staked resources of node operators, increasing capital efficiency. Similarly, in THORChain, node operators bond RUNE (the native token) to secure the network and ensure cooperation among participants.
 
@@ -43,8 +65,8 @@ Rather than following the Pure Bond Model, Maya is contemplating a shift to a Li
 
 ### Ààbò Ìdánù Tí Kò Dúró Ṣinṣin
 
-Eto ti o daabobo awọn olupese oloomi lati isonu igba diẹ (LPs) wọn le ni iriri nigbati wọn ba pese oloomi, nitori iyipada nigbagbogbo ninu awọn idiyele ti awọn ohun-ini crypto.
-ILP ni 10% ti ipese $ CACAO (10 million $CACA O) ati pe o tun ṣe atunṣe nigbagbogbo nipasẹ 10% awọn owo-owo ilana. ILP di lọwọlọwọ 50 ọjọ lẹhin idogo iṣuna, pẹlu idaabobo to 100%.
+Ètò kan tí ń dáàbò bo àwọn olùpèsè Púùlù (LPs) lọ́wọ́ àdánù ìgbà díẹ̀ tí wọ́n lè ní nígbà tí wọ́n bá ń pèsè Púùlù, nítorí àwọn ìyípadà tó ń ṣẹlẹ̀ nígbà gbogbo nínú iye àwọn dúkìá crypto.
+ILP ní 10% ti ìpèsè $CACAO (10 mílíọ̀nù $CACAO), àwọn owó ìlànà 10% sì ń tún un kún nígbà gbogbo. ILP máa ń ṣiṣẹ́ 50 ọjọ́ lẹ́yìn ìfipamọ́ Púùlù, pẹ̀lú ààlà ìdáàbòbò tó jẹ́ 100%.
 
 Iye akoko ti ILP bo da lori iṣẹ-ṣiṣe ASSET ati $ CACAO. A ṣe iṣeduro kikun lẹhin ọjọ 150 bi ASSETS ba ṣiṣẹ dara julọ, ati lẹhin awọn ọjọ 450 ti o ba jẹ pe $ CCAO nṣiṣẹ daradara. ILP ni a sanwo mejeeji ki o tun pada sipo nigbati idasilẹ pipe ṣugbọn ko ni ipa nipasẹ awọn yiyọ kuro diẹ ninu apakan. Fun afikun, ILP ti wa ni atunbere ṣugbọn kii ṣe isanwo.
 
@@ -58,16 +80,16 @@ At the genesis of Maya Protocol, the available CACAO reserves were only 10% of t
 
 Síbẹ̀síbẹ̀, láìfi ìyàtọ̀ rẹ̀ pè Maya tún ṣiṣẹ́ gẹ́gẹ́ bí àfikún ojútùú sí THORChain, ó ńfúnni ní ìmúpọ̀jù, ìtẹsiwaju àti ìdánilójú, tí yóò sì ṣe àkópọ̀ àwọn nẹtiwọọki tuntun ti kò si nínú ìṣèṣe THORCHAIN tó wà lọ́wọ́lọ́wọ.
 
-Pẹlupẹlu, ibi-afẹde Maya ni lati di * backend * fun awọn iṣẹ miiran lati kọ lori rẹ, pẹlu ireti ti ri ọpọlọpọ awọn titun * frontends*, tabi awọn iṣẹ DEX ti a ṣe sori amayederun Maya.
+Bákan náà, ibi-afẹ́de Maya ni láti di *backend* tí àwọn iṣẹ́ mìíràn lè kọ́ lé lórí, pẹ̀lú ìrètí pé a ó rí ọ̀pọ̀ *frontends* tuntun, tàbí àwọn iṣẹ́ DEX tí a kọ́ lé lórí ètò ìpìlẹ̀ Maya.
 
 ## Àdásílẹ̀ àpò owó Maya Protocol integration
 
 Ṣiṣẹ bi * backend, Maya nilo lati ni atilẹyin nipasẹ awọn UI oriṣiriṣi ati awọn apamọwọ ti yoo lo. 
 Àtòjọ àwọn iṣẹ́ tó ti ń ṣe àtìlẹyìn fún Maya rèé:
 
-[THORWallet DEX (ìyẹn ìwé ìléwọ́)](https://www.thorwallet.org/): Ledger, XDEFI, MetaMask, Keystore: Àwọn ìkànnì tí ó ní àwọn àlàfo tó ṣe pàtàkì jùlọ.
+[THORWallet DEX](https://www.thorwallet.org/): Ledger, XDEFI, MetaMask, Keystore
 
-[El Dorado (ìlú tó wà ní ìlà oòrùn)](https://www.eldorado.market/): XDEFI, Ilé-ìtajà Ìkóhunsókè
+El Dorado: kò sí lórí ayélujára mọ́, orúkọ agbègbè rẹ̀ kò sì yanjú.
 
 [CacaoSwap](https://cacaoswap.app/): Keystore, MetaMask, XDEFI, Keplr, Leap Àwọn ojúewé wọ̀nyí jápọ̀ mọ́:
 

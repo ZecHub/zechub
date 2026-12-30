@@ -4,150 +4,97 @@
 
 # Crosslink 프로토콜
 
-## 핵심 요약
+Crosslink은 Zcash 합의(consensus)의 다음 단계를 위해 제안된 설계로, 작업 증명(Proof-of-Work, PoW)과 지분 증명(Proof-of-Stake, PoS)을 결합한 하이브리드 방식입니다. 채굴자(miners)는 계속 블록(block)을 생성하고, 스테이킹된 검증자 그룹은 블록을 최종 확정하는 두 번째 계층을 추가합니다. 이는 Shielded Labs에서 개발합니다.
 
-* Crosslink 프로토콜은 Zcash의 하이브리드 작업 증명/지분 증명(PoW/PoS) 단계에 제안된 설계입니다. 작업 증명을 비잔틴 장애 허용(BFT) 프로토콜과 통합하여, 작업 증명이나 지분 증명 중 하나가 안전하게 유지되는 한 확실한 최종성을 제공합니다.
-* 하이브리드 지분 증명에서는 스테이킹된 ZEC를 기준으로 블록을 검증하는 공증자가 도입됩니다. 처음에는 정적인 공증자를 사용하고, 이후에는 스테이킹된 ZEC를 기준으로 공증자를 선출합니다.
-* Crosslink은 두 개의 원장을 제공합니다. 롤백 안전성을 위한 **최종화된 원장(LOG_fin)**과, 이를 최대 *L*개 블록만큼 앞서 확장하는 **지연 시간이 더 짧은 원장(LOG_ba)**입니다.
-* 최종화된 원장이 *L*개 블록 넘게 뒤처지면 **안전 모드**가 활성화됩니다. 작업 증명은 계속되지만, 문제가 해결될 때까지 경제 활동은 중단됩니다.
-* 시간이 지남에 따라 지분 증명 검증자가 보상의 더 큰 몫을 받게 되어 작업 증명 채굴자의 수익은 감소합니다. 프로토콜은 변경 사항을 단계적으로 도입합니다.
-* 이 프로토콜은 Shielded Labs에서 개발 중이며, Crosslink 2*를 Zcash의 Zebra 클라이언트에 통합하는 로드맵을 갖추고 있습니다.
-* Crosslink는 Zcash 메인넷에서 활성화되지 않았습니다. 누구나 참여할 수 있는 테스트 네트워크인 Shielded Labs의 Feature Net에서 실행됩니다. 아래의 “Crosslink의 현황”을 참조하세요.
+> **상태:** Crosslink은 제안입니다. Zcash 메인넷에서는 활성화되어 있지 않으며, 먼저 Zcash의 표준 거버넌스(governance) 절차를 거쳐야 합니다. 현재 공개 테스트 네트워크인 Shielded Labs의 Feature Net에서 실행되고 있습니다.
 
-## 핵심 설명
+## 한눈에 보기
 
-### 소개: Zcash 하이브리드 지분 증명과 Crosslink 프로토콜
+| | |
+|---|---|
+| **무엇인가요** | PoW와 비잔틴 장애 허용(Byzantine Fault Tolerance, BFT) 프로토콜을 결합한 하이브리드 PoW/PoS 설계 |
+| **주요 보장** | PoW 또는 PoS 중 하나라도 안전하게 유지되는 한 보장되는 최종성 |
+| **두 원장** | 최종 확정 원장(`LOG_fin`)과 더 낮은 지연 시간의 원장(`LOG_ba`) |
+| **페일세이프** | 최종성이 지나치게 뒤처질 경우 Safety Mode가 경제 활동을 일시 중지 |
+| **보상 배분(현재 제안)** | 채굴자 40% / PoS 40%(스테이커 36%, 파이널라이저 4%) / Dev Fund 20% |
+| **개발 주체** | Shielded Labs 및 ZODL 같은 파트너 |
+| **실행 위치** | Crosslink Feature Net(테스트 네트워크) |
 
-Crosslink 프로토콜은 Zcash의 발전을 이끄는 획기적인 개발로, 이를 **하이브리드 지분 증명(PoS)** 및 **작업 증명(PoW)** 모델로 전환하는 것을 목표로 합니다. 기존 작업 증명은 네트워크 보안을 보장하는 데 신뢰할 수 있지만, 에너지 소비와 산업 규모 채굴에 따른 중앙화 위험 때문에 비판을 받습니다. Crosslink은 작업 증명의 검증된 견고성과 지분 증명의 효율성 및 거버넌스 이점을 결합한 하이브리드 시스템을 도입합니다.
+## 하이브리드 설계가 필요한 이유
+
+- **채굴 하드웨어 의존도 감소.** 스테이킹(staking)을 통해 전문 ASIC 운영자뿐 아니라 더 많은 코인 보유자가 네트워크 보안을 지원할 수 있습니다.
+- **더 강력한 보안.** 스테이킹된 검증자는 체인 재구성과 51% 공격에 대한 보호를 추가합니다.
+- **더 낮은 에너지 사용량.** 보안의 일부가 연산에서 지분으로 이동합니다.
+- **점진적인 경로.** 하이브리드 방식은 순수 PoS로 나아가기 위한 첫 단계입니다. 채굴과 스테이킹이 공존하게 하며, 검증자 지분과 신뢰가 성장하는 동안 위험을 제한합니다. Ethereum은 유사한 방식을 실제 환경에서 운영해 왔습니다.
 
 ![image](/content-images/a2ffb19d-e570-4723-b669-a66e14fc6b71-a727c958de.webp)
 
-이러한 전환은 프로젝트들이 환경적으로 지속 가능하고 탈중앙화된 메커니즘으로 옮겨 가는 블록체인 혁신의 세계적 흐름에 부합합니다. Crosslinks의 이중 합의 모델은 Zcash이 강력한 암호학적 프라이버시 보장을 유지하면서 현대의 과제에 대응해 발전할 수 있도록 합니다.
+## 작동 방식
 
-하이브리드 지분 증명 접근 방식은 기존 작업 증명과 지분 증명을 결합하여, 탈중앙화를 유지하고 에너지 소비를 줄이면서 51% 공격과 같은 취약성을 해결하는 것을 목표로 합니다. 하이브리드 지분 증명에서는 스테이킹된 ZEC를 기준으로 블록을 검증하는 공증자가 도입됩니다. 이 메커니즘은 체인 보안과 체크포인트 검증을 개선하도록 설계되었으며, 순수 작업 증명 시스템보다 견고한 대안을 제공합니다.
+Crosslink은 Zcash에 동일한 체인(chain)을 두 가지 방식으로 볼 수 있게 합니다.
 
-### 첫 번째 테스트로 하이브리드 지분 증명/작업 증명을 선택한 이유
-
-* 순수 지분 증명으로 나아가는 데 도움이 됩니다.
-* 채굴과 스테이킹 사용 사례를 동시에 운영하고 생태계 간 연계를 촉진할 수 있습니다.
-* 검증자의 스테이킹 규모와 신뢰도가 커질 때까지 지분 증명 프로토콜의 잠재적인 보안 문제를 완화합니다.
-* 이 일반적인 접근 방식은 Ethereum이 실제 운영 환경에서 입증했습니다.
-
-### Crosslink이란
-
-Crosslink 프로토콜은 Zcash의 하이브리드 작업 증명/지분 증명(PoW/PoS) 단계에 제안된 설계입니다. 작업 증명을 비잔틴 장애 허용(BFT) 프로토콜과 통합하여, 작업 증명이나 지분 증명 중 하나가 안전하게 유지되는 한 확실한 최종성을 제공합니다. 이 설계는 채굴자의 참여를 유지하면서 스테이킹 기반 검증을 도입해 네트워크 보안과 탈중앙화를 강화하는 것을 목표로 합니다. 제안의 핵심 기능인 Crosslink 2는 BFT 제안자와 채굴자를 통합하여 아키텍처를 단순화합니다. 이 간소화된 접근 방식은 구조 변경을 최소화하고 “더미” BFT 계층을 사용할 수 있게 하므로, 높은 보안 기준을 유지하면서 프로토타입을 제작하고 배포하기가 더 쉽습니다.
-
-구현 계획에는 Crosslink 2*를 Zcash의 Zebra 클라이언트에 통합하는 데 필요한 예상 엔지니어링 비용을 포함한 로드맵이 있습니다. 단계별 배포는 이해관계자 인센티브의 균형을 맞추고, 혼란을 줄이며, 확장성, 사용성, 탈중앙화라는 Zcash의 목표에 부합하도록 하는 데 중점을 둡니다. 프로토콜의 견고한 보안 속성에 대한 신뢰가 커지면서 Zcash의 발전에 중요한 단계가 될 잠재력도 더욱 확고해지고 있습니다. 에너지 효율성을 높이고 합의 메커니즘을 개선함으로써 Crosslink은 진화하는 블록체인의 과제에 대응하는 미래 지향적 솔루션을 제공합니다. 자세한 내용은 [GitHub 저장소](https://github.com/ShieldedLabs/zebra-crosslink)와 [Zcash 커뮤니티 포럼](https://forum.zcashcommunity.com)을 참조하세요.
-
-### Crosslink의 목표와 세부 목표
-
-Crosslink 프로토콜은 Zcash의 미래에 중요한 여러 전략적 목표를 달성하도록 설계되었습니다.
-
-1. **탈중앙화**:
-   * 지분 증명을 도입하면 Zcash은 특수 작업 증명 하드웨어(ASIC)에 대한 의존도를 낮출 수 있습니다. 이러한 하드웨어는 채굴 권한을 소수의 대규모 운영자에게 집중시키는 경우가 많습니다.
-   * 지분 증명을 통해 더 넓은 커뮤니티가 참여할 수 있습니다. 코인 보유자는 자산을 스테이킹하여 네트워크를 보호하고, 합의가 더 분산되도록 합니다.
-   * 스테이킹 기반 검증을 도입하면 경제적 참여자가 합의에서 적극적인 역할을 맡게 되어 채굴에만 의존하지 않게 됩니다.
-2. **거버넌스 강화**:
-   * 코인 보유자는 스테이킹을 통해 투표권을 얻고, 네트워크 업그레이드, 자금 배분, 생태계 우선순위에 관한 결정에 영향을 미칠 수 있습니다. 이 민주적인 메커니즘은 프로토콜의 발전이 커뮤니티의 이익에 부합하도록 합니다.
-3. **에너지 효율성**:
-   * 지분 증명으로 일부 전환하면 에너지 수요가 크게 줄어들어 Zcash이 세계적인 지속 가능성 이니셔티브에 부합하게 됩니다. 지분 증명은 계산량이 많은 작업 증명에 비해 본질적으로 자원 집약도가 낮습니다. 하이브리드 시스템은 높은 보안성을 유지하면서 작업 증명만 사용하는 시스템보다 에너지 사용량을 줄이는 것을 목표로 합니다.
-4. **경제적 보안과 지속 가능성**:
-   * 작업 증명과 지분 증명을 결합하면 네트워크 참여자의 경제적 인센티브가 다양해져 단일 메커니즘에 지나치게 의존하지 않고 견고한 보안을 확보할 수 있습니다.
-   * 스테이킹은 참여자에게 예측 가능한 보상 모델도 제공하므로 장기 투자자에게 매력적인 선택지가 됩니다.
-5. **보안 강화**: Crosslink은 작업 증명과 함께 지분 증명을 통합하여 체인 재구성 공격에 대한 네트워크의 복원력을 강화하는 것을 목표로 합니다.
-
-## 시각 자료 / 비유
-
-![image](/content-images/b34afda4-fe33-448f-b0dd-279fd6cef1f5-73f58cdcc6.webp)
-
-같은 배송 건에 대해 서로 다른 문서 2개를 발급하는 택배 서비스를 떠올려 보세요. 첫 번째는 배송 추적 스캔 기록입니다. 이 기록은 빠르게 나타나고, 택배가 어디쯤 있는지 알려 주며, 가끔 수정되기도 합니다. 두 번째는 서명된 배송 확인증입니다. 이 확인증은 나중에 도착하지만, 발급되고 나면 누구도 이의를 제기하지 않습니다.
-
-지연 시간이 더 짧은 원장은 배송 추적 스캔 기록이고, 최종화된 원장은 서명된 배송 확인증입니다. 둘 다 같은 일련의 사건을 나타내며, 나타나는 속도와 확정성이 다릅니다.
-
-안전 모드는 스캔 기록은 계속 쌓이는데 서명된 확인증이 더 이상 도착하지 않을 때 물류 창고가 취하는 조치와 같습니다. 택배는 여전히 창고를 통과하지만, 서명이 따라잡을 때까지 사무실에서는 스캔 기록만을 근거로 지급하는 일을 중단합니다.
-
-## 자세히 알아보기
-
-### Crosslink의 보안 및 성능 목표
-
-Crosslink 프로토콜은 Zcash에 두 가지 원장, 즉 **최종화된 원장(LOG_fin)**과 **지연 시간이 더 짧은 원장(LOG_ba)**을 제공하는 것을 목표로 합니다. 최종화된 원장은 비잔틴 장애 허용(BFT) 프로토콜이나 블록체인(BC) 프로토콜 중 하나에 대한 합리적인 가정을 바탕으로 롤백 안전성을 보장합니다. 네트워크가 분할된 상황에서도 활성 상태와 보안을 유지하도록 설계되었으며, 같은 수의 블록 확인을 기준으로 현재 Zcash 블록체인보다 지연 시간이 약 2배 조금 넘습니다.
-
-지연 시간이 더 짧은 원장은 최종화된 원장을 최대 *L*개 블록만큼 확장합니다. 블록체인 프로토콜만을 기준으로 롤백 안전성을 보장하며, 기존 Zcash 모델보다 지연 시간과 보안성이 나빠지지 않도록 합니다. 간소화된 Crosslink 2* 설계에서는 지연 시간이 더 짧은 원장이 작업 증명 체인으로 기능하여 개발과 도입을 단순화합니다.
+- **최종 확정 원장(`LOG_fin`).** 블록이 여기에 들어가면 BFT 프로토콜 또는 PoW 체인 중 하나가 안전하게 유지되는 한 되돌아가지 않습니다. 네트워크 분할 상황에서도 계속 작동하며, 동일한 확인 횟수를 기준으로 현재 Zcash 블록체인(blockchain)보다 지연 시간이 약간 2배 이상입니다.
+- **더 낮은 지연 시간의 원장(`LOG_ba`).** 빠른 보기입니다. 최종 확정 원장을 최대 *L*개 블록만큼 확장하며, 보안과 지연 시간은 현재의 Zcash보다 나쁘지 않습니다. 단순화된 Crosslink 2* 설계에서는 PoW 체인입니다.
 
 ![image](/content-images/fd039664-4852-4fb0-8c88-0615f1ed116e-41459b81dc.webp)
 
-### 제한된 가용성과 안전 모드
+**파이널라이저.** 파이널라이저(finalizers)라고 하는 검증자는 스테이킹된 ZEC을 기준으로 블록에 서명합니다. 스테이커는 코인을 파이널라이저에게 위임하며, 가장 많은 지분을 보유한 파이널라이저들이 블록을 최종 확정하기 위해 투표합니다. 이전 문서에서는 이들을 공증인이라고 부릅니다. 초기 단계에서는 고정된 집합을 사용하고, 이후 단계에서는 지분에 따라 선출합니다.
 
-Crosslink에는 지연 시간이 더 짧은 원장이 최종화된 원장보다 크게 앞서 나갈 때 발생하는 위험에 대응하기 위한 **안전 모드**가 포함되어 있습니다. 이 모드는 계정 상태의 불균형이나 서비스 제공자가 임시 해결책을 통해 만든 검증되지 않은 보안 공백 같은 불일치를 방지합니다. 최종화된 원장이 일정한 값인 *L*개 블록보다 더 뒤처지면 안전 모드가 활성화됩니다. 이 상태에서도 블록체인은 작업 증명 작업을 계속하여 기본적인 보안을 보장하지만, 문제가 해결될 때까지 경제 활동은 중단됩니다. 이 메커니즘은 거버넌스에 기반한 롤백 정책을 지원하면서 대규모 공격과 같은 예외적인 상황에서 복구하도록 설계되었습니다.
+**Crosslink 2.** 이 단순화된 설계는 BFT 제안자를 채굴자와 통합합니다. 이는 구조적 변경을 줄이고 “더미” BFT 계층을 허용하므로, 프로토타입 제작과 배포를 더 쉽게 만듭니다.
 
-### 기술 세부 사항 및 배포
+### Safety Mode
 
-Crosslink 프로토콜은 Shielded Labs이 ZODL 등 주요 생태계 파트너와 협력하여 적극적으로 개발하고 배포하고 있습니다. 프로토콜 구현에는 다음 사항이 포함됩니다.
+최종 확정 원장이 더 낮은 지연 시간의 원장보다 *L*개 블록을 초과하여 뒤처지면, Crosslink은 **Safety Mode**로 진입합니다. PoW 블록 생성은 계속되므로 기본 보안은 유지되지만, 최종성이 따라잡을 때까지 경제 활동은 일시 중지됩니다. 이는 빠른 원장이 최종 확정된 상태보다 훨씬 앞서 나가는 것을 막고, 대규모 공격 같은 예외적 사건으로부터의 복구를 지원합니다.
 
-* 지분 증명 참여자를 위한 안전한 스테이킹 메커니즘 구축
-* 채굴자와 스테이커 간 인센티브 균형을 맞추기 위한 보상 구조 변경
-* 전환 중 하위 호환성과 원활한 사용자 경험 보장
-* 공증자 시스템: 프로토콜에는 블록을 승인하는 공증자가 포함됩니다. 처음에는 정적인 공증자를 사용하고, 이후에는 스테이킹된 ZEC를 기준으로 공증자를 선출하는 동적 시스템으로 전환합니다.
-* 활성화 로직: Crosslink의 도입에는 Zcash 합의 규칙의 변경이 필요합니다. 여기에는 스테이크 분배 절차를 정의하고 하이브리드 합의를 지원하도록 네트워크 프로토콜 규칙을 업데이트하는 작업이 포함됩니다.
-* 단계별 배포: 네트워크 안정성과 커뮤니티의 적응을 보장하기 위해 프로토콜을 단계적으로 배포합니다. 초기 단계에서는 기술 구현에 중점을 두고, 이후 공증자 선정을 위한 거버넌스 통합을 진행합니다.
+## 비유
 
-초기 프로토타입과 문서는 2026년 11월 12일에 보관 처리된 [GitHub의 zebra-crosslink 저장소](https://github.com/ShieldedLabs/zebra-crosslink)와 [The zebra-crosslink Book](https://shieldedlabs.github.io/zebra-crosslink/)에서 확인할 수 있습니다. 현재 진행 중인 작업은 다음 섹션에 설명되어 있습니다.
+![image](/content-images/b34afda4-fe33-448f-b0dd-279fd6cef1f5-73f58cdcc6.webp)
 
-### Crosslink의 현황
+택배 서비스가 한 번의 배송에 대해 두 가지 문서를 발급한다고 생각해 보십시오. **추적 스캔**은 빠르게 표시되며 때때로 수정됩니다. **서명된 배송 영수증**은 나중에 도착하지만, 일단 존재하면 아무도 이를 다투지 않습니다. 더 낮은 지연 시간의 원장은 스캔이고, 최종 확정 원장은 영수증입니다. Safety Mode는 서명된 영수증이 더 이상 도착하지 않을 때 물류 센터가 스캔만을 근거로 지급을 거부하는 것과 같습니다.
 
-Crosslink은 아직 제안 단계입니다. Shielded Labs의 [Crosslink FAQ](https://shieldedlabs.net/crosslink-faq/)에는 메인넷에서 활성화하려면 “표준 Zcash 거버넌스 절차를 거쳐야 한다”고 나와 있습니다.
+## Crosslink의 현재 상태
 
-현재 이용할 수 있는 것은 **Feature Net**입니다. Shielded Labs이 운영하는 테스트 네트워크로, 자체 테스트 코인인 cTAZ를 사용하며 누구나 채굴, 스테이킹, 파이널라이저 실행에 참여할 수 있습니다. 2026년 10월 1일에 출시된 [Version 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14)는 일반 작업 증명으로 시작해 Crosslink을 단계적으로 활성화했습니다. 20,736번째 블록부터 스테이킹을 시작하고, 34,560번째 블록에서 첫 파이널라이저 명단을 가져오며, 36,288번째 블록부터 BFT 최종성을 적용했습니다([출처](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/librustzcash/zcash_primitives/src/bft.rs#L546-L555)). 이후 버전은 같은 네트워크를 업그레이드합니다. [version 15](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15)는 작업 증명 높이 55,296에서, [version 17](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v17)은 2026년 11월 5일에 높이 165,000에서, [version 18](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18)은 2026년 11월 17일에 189,000번째 블록에서 업그레이드되었습니다. [version 16](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v16)부터는 각 버전이 출시 2주 후 실행을 중단하므로 항상 [최신 버전](https://github.com/ShieldedLabs/crosslink_monolith/releases/latest)을 실행하세요.
+Crosslink은 여전히 제안 단계입니다. Shielded Labs의 [Crosslink FAQ](https://shieldedlabs.net/crosslink-faq/)에는 메인넷에서 활성화되기 전에 “표준 Zcash 거버넌스 절차를 거쳐야 한다”고 명시되어 있습니다.
 
-이 페이지를 작성한 이후 다음 두 가지 사항이 변경되었습니다.
+현재 존재하는 것은 **Feature Net**입니다. 이는 Shielded Labs에서 운영하는 테스트 네트워크로, 자체 테스트 코인인 cTAZ를 보유하고 있으며 누구나 채굴, 스테이킹, 파이널라이저 운영을 할 수 있습니다. 2026년 10월 1일에 출시된 [Version 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14)는 일반 작업 증명으로 시작하여 Crosslink을 단계적으로 활성화했습니다. 블록 20,736부터 스테이킹을 시작했고, 블록 34,560에서 첫 파이널라이저 명단을 선정했으며, 블록 36,288부터 BFT 최종성을 적용했습니다. 이후 출시 버전은 동일한 네트워크를 업그레이드합니다. PoW 높이 55,296에서 [version 15](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15), 높이 165,000에서 [version 17](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v17)(2026년 11월 5일), 블록 189,000에서 [version 18](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18)(2026년 11월 17일)이 적용되었습니다. [19](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v19)(11월 24일), [20](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v20)(12월 2일), [21](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v21)(12월 8일), [22](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v22)(2026년 12월 17일) 버전도 새 업그레이드 높이 없이 같은 네트워크에 뒤따랐으며, 각각 직전 버전의 노드와 통신할 수 있습니다. Version 22는 처음 시작할 때 노드의 데이터베이스를 업그레이드하므로, 업데이트 전에 백업하십시오. 이는 2027년 1월 7일경 블록 342,376에서 중지됩니다. [version 16](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v16)부터 각 버전은 출시 후 2주가 지나면 실행을 중지하므로, 항상 [latest release](https://github.com/ShieldedLabs/crosslink_monolith/releases/latest)를 실행하십시오.
 
-* **여기서 공증자라고 부르는 역할은 Shielded Labs 소프트웨어와 릴리스 노트에서 파이널라이저라고 부릅니다.** 스테이커는 코인을 파이널라이저에게 위임하고, 스테이크가 가장 많은 파이널라이저들이 블록을 최종화하기 위해 투표합니다.
-* **코드가 이동했습니다.** 위에 언급된 zebra-crosslink 저장소는 2026년 11월 12일에 보관 처리되었으며, 이제 README에서 [Shielded Labs의 Crosslink 페이지](https://shieldedlabs.net/crosslink)를 안내합니다. Feature Net 릴리스는 [crosslink_monolith](https://github.com/ShieldedLabs/crosslink_monolith/releases)에서 제공되며, 설계는 [Crosslink 책](https://shieldedlabs.github.io/crosslink_book/)에 문서화되어 있습니다.
+이 페이지가 작성된 이후 몇 가지 사항이 변경되었습니다.
 
-직접 사용해 보려면 [Crosslink Feature Net](/guides/crosslink-feature-net) 가이드를 따르세요. 아무것도 실행하지 않고 네트워크를 살펴보려면 [ZecHub Tools](https://zechub.wiki/tools?tool=crosslink)에서 Crosslink 탭을 여세요.
+- **여기서 공증인이라 부른 역할은 Shielded Labs의 소프트웨어와 릴리스 노트에서 파이널라이저라고 부릅니다.** 스테이커는 코인을 파이널라이저에게 위임하며, 가장 많은 지분을 보유한 파이널라이저들이 블록을 최종 확정하기 위해 투표합니다.
+- **코드가 이전되었습니다.** zebra-crosslink 리포지터리는 2026년 11월 12일에 폐기되었습니다. Feature Net 릴리스는 [crosslink_monolith](https://github.com/ShieldedLabs/crosslink_monolith/releases)에서 제공되며, 설계는 [Crosslink 책](https://shieldedlabs.github.io/crosslink_book/)에 설명되어 있습니다.
+- **스테이킹은 Ironwood 풀을 사용합니다.** [Crosslink FAQ](https://shieldedlabs.net/crosslink-faq/)에는 여전히 보유자가 Orchard에서 스테이킹한다고 되어 있지만, Orchard은 [Ironwood](/zcash-tech/ironwood)가 활성화된 이후 지출 전용이 되었으며, Shielded Labs은 스테이킹이 이제 Ironwood에서 이루어진다고 확인했습니다. 스테이커는 10의 거듭제곱 단위로 반올림한 지분 규모만 공개합니다.
+- **현재 제안에서는 보상 배분이 고정되어 있으며,** 시간에 따라 단계적으로 도입되지 않습니다. 채굴자에게 40%, 지분 증명 보상에 40%(스테이커와 파이널라이저 간 90/10 분할, 즉 36%와 4%), Dev Fund에 20%가 배정됩니다. 새 코인은 생성되지 않습니다.
+- **최종성 시점은 결정되지 않았습니다.** 10개 블록 정도가 합리적인 예시이지만, Shielded Labs은 특정 수치를 확정하지 않았습니다. Crosslink은 우선 안전장치로 설계되었으며, 더 빠른 최종성은 바람직하지만 부차적입니다.
+- **오작동하는 파이널라이저는 사용자가 처리합니다.** 이 설계는 사용자 활성화 슬래싱에 의존합니다. 사용자는 오작동하는 파이널라이저에게 위임된 모든 지분을 소각하는 하드 포크를 조율할 수 있으므로, 스테이커는 자신이 선택한 파이널라이저에 대한 책임을 함께 집니다. Shielded Labs은 그러한 조율을 쉽게 하는 기능을 소프트웨어에 초안으로 마련했습니다.
 
-## 실제 적용 시 고려 사항
+이 내용은 2026년 12월에 Shielded Labs과 함께 확인했으며, [Shielded Labs](https://forum.zcashcommunity.com/t/no-take-backs-crosslink/60102)가 검토한 포럼 설명 글에도 다루어져 있습니다.
 
-### 작업 증명 채굴자 수익에 미치는 영향
+직접 사용해 보려면 [Crosslink Feature Net](/guides/crosslink-feature-net) 가이드를 따르십시오. 아무것도 실행하지 않고 네트워크를 관찰하려면 Crosslink의 탭을 [ZecHub Tools](https://zechub.wiki/tools?tool=crosslink)에서 여십시오.
 
-Crosslink은 Zcash 초기 개발에서 작업 증명 채굴자가 맡은 근본적인 역할을 인정하면서 점진적인 전환을 준비하고 있습니다.
+## 채굴자에게 의미하는 점
 
-* **블록 보상 감소**:
-  * 시간이 지남에 따라 지분 증명 검증자가 보상의 더 큰 몫을 받게 되어 작업 증명 채굴자의 수익은 감소합니다. 이러한 재분배는 하이브리드 모델에서 작업 증명의 역할이 줄어드는 것을 반영합니다.
-* **공정한 전환**:
-  * 프로토콜은 변경 사항을 단계적으로 도입하여 채굴자가 적응하거나 Zcash 생태계에서 스테이킹으로 전환하거나 다른 네트워크 서비스를 지원하는 등 새로운 역할을 찾아볼 충분한 시간을 보장합니다.
-* **중앙화 위험 완화**:
-  * 지분 증명 스테이킹 풀은 권력 집중을 방지하도록 설계되어 소규모 참여자도 동등한 조건으로 참여할 기회를 제공합니다. 이러한 포용적인 접근 방식은 ASIC 기반 채굴에서 나타나는 현재의 집중 현상에 대응합니다.
-* 블록 보상의 일부가 지분 증명 검증자에게 재분배되므로 작업 증명 채굴자의 수익은 감소합니다. 이러한 재분배는 네트워크 보안에 기여하는 채굴자와 스테이커 모두에게 보상을 제공해 인센티브의 균형을 맞춥니다.
-* 채굴자의 경제적 영향을 완화하면서 이해관계자의 참여를 촉진하기 위해 점진적인 전환을 계획하고 있습니다.
+현재 제안에 따르면, 채굴자는 각 블록 보상의 40%를 받고, 나머지 40%는 지분 증명 보상으로 배정됩니다(스테이커 36%, 파이널라이저 4%). Dev Fund에는 20%가 배정됩니다. 보상은 기존 발행량에서 나오므로 2,100만 개 상한은 변하지 않습니다. 채굴자는 계속 블록을 생성합니다. 채굴자를 포함한 누구나 ZEC을 스테이킹하거나 파이널라이저를 운영할 수도 있습니다. PoW 자체가 사라지는 것은 아닙니다. Safety Mode에서도 채굴은 계속됩니다.
 
-이중 합의 메커니즘은 프라이버시, 지속 가능성, 탈중앙화에 대한 Zcash의 노력을 강화하여 블록체인 분야를 선도하는 미래 지향적인 프로젝트로 자리매김하게 합니다.
+## 흔한 오해
 
-## 흔히 하는 실수
-
-**Crosslink을 현재 활성화된 합의 규칙으로 이해하는 것**. 이 페이지는 단계별 배포 계획이 포함된 제안 설계를 설명합니다. 이를 도입하려면 Zcash 합의 규칙을 변경해야 하며, 이를 위한 것이 로드맵과 Zebra 통합 작업입니다.
-
-**지분 증명이 채굴을 대체한다고 가정하는 것**. Crosslink은 하이브리드 설계입니다. 작업 증명 블록 생성은 스테이킹 기반 검증과 함께 계속됩니다. 안전 모드에서도 블록체인은 작업 증명을 계속 수행하지만 경제 활동은 중단됩니다.
-
-**“최종성”을 더 빠른 확인으로 여기는 것**. 최종화된 원장은 같은 수의 블록 확인을 기준으로 현재 Zcash 블록체인보다 지연 시간이 약 2배 조금 넘도록 설계되었습니다. 최종화된 원장이 제공하는 것은 속도가 아니라 롤백 안전성입니다. 속도는 지연 시간이 더 짧은 원장이 담당합니다.
-
-**두 원장을 혼동하는 것**. LOG_ba는 별도의 체인이 아닙니다. 최종화된 원장을 최대 *L*개 블록만큼 확장하며, Crosslink 2* 설계에서는 작업 증명 체인으로 기능합니다.
+- **활성화된 것으로 여기는 것.** 이는 메인넷 규칙이 아니라 테스트 네트워크를 갖춘 제안입니다.
+- **PoS가 채굴을 대체한다고 가정하는 것.** 이는 하이브리드 방식입니다. PoW 블록 생성은 스테이킹된 검증과 함께 계속됩니다.
+- **최종성을 더 빠른 확인으로 해석하는 것.** 최종성은 속도가 아니라 되돌림 방지 안전성을 추가합니다. 더 낮은 지연 시간의 원장이 빠른 보기입니다.
+- **두 원장을 혼동하는 것.** `LOG_ba`은 별도의 체인이 아닙니다. 최종 확정 원장을 최대 *L*개 블록만큼 확장합니다.
 
 ## 관련 페이지
 
-- [Crosslink Feature Net](/guides/crosslink-feature-net) — Feature Net 데스크톱 앱을 설치하고, 파이널라이저에 스테이크를 위임한 다음 내 상태를 확인하세요.
-- [Zebra 풀 노드](/zcash-tech/zebra-full-node) — Crosslink 2*가 통합될 예정인 클라이언트입니다.
-- [풀 노드](/zcash-tech/full-nodes) — 하이브리드 합의 변경이 이루어지기 전, 현재 노드가 합의 규칙을 검증하는 방식입니다.
-- [네트워크 업그레이드](/start-here/network-upgrades) — 합의 규칙 변경이 Zcash 네트워크에 적용되는 방식입니다.
-- [Zcash 통화 정책](/start-here/zcash-monetary-policy) — Crosslink이 재분배할 블록 보상 구조입니다.
+- [Crosslink Feature Net](/guides/crosslink-feature-net): 데스크톱 앱을 설치하고, 파이널라이저에게 스테이킹하며, 자신의 상태를 확인하십시오.
+- [Zebra 풀 노드](/zcash-tech/zebra-full-node): 클라이언트 Crosslink 2*가 통합될 예정인 대상입니다.
+- [풀 노드](/zcash-tech/full-nodes): 오늘날 노드가 합의 규칙을 검증하는 방식입니다.
+- [네트워크 업그레이드](/start-here/network-upgrades): 합의 규칙 변경이 네트워크에 도달하는 방식입니다.
+- [Zcash 통화 정책](/start-here/zcash-monetary-policy): Crosslink이 재배분할 블록 보상 구조입니다.
 
-## 추가 자료
+## 자료
 
-- 커뮤니티 토론: [Crosslink: 인센티브가 적용된 Feature Net, Zcash 커뮤니티 포럼](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210)
-- 공식 업데이트: [Shielded Labs의 Crosslink](https://shieldedlabs.net/crosslink/) 및 [Feature Net 릴리스](https://github.com/ShieldedLabs/crosslink_monolith/releases)
-- 설계 참고 자료: [The Crosslink 책](https://shieldedlabs.github.io/crosslink_book/)
-
-  참고 자료:
+- [Crosslink: 인센티브가 제공되는 Feature Net(Zcash Community Forum)](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210)
+- [Crosslink: Shielded Labs](https://shieldedlabs.net/crosslink/) 및 [Feature Net 릴리스](https://github.com/ShieldedLabs/crosslink_monolith/releases)
+- [Crosslink 책](https://shieldedlabs.github.io/crosslink_book/)
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
      <iframe

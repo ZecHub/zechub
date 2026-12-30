@@ -1,20 +1,20 @@
-# Akpa zcashd ɖe Akash to Console dzi
+# Ɖo zcashd ɖe Akash dzi to Console me
 
-> **Woɖe eƒe dzi. Mègatsɔ mɔfia sia azɔ akpa ɣaɣla dzesi ŋɔŋlɔ si nèdi be yeazã o.**
+> **Womeyɔ eƒe dɔwɔwɔ o. Mègblɔm ɖe mɔfia sia ŋu be nàɖo ɣaɣla dzesi ŋɔŋlɔ si nèle be nàzã o.**
 >
-> zcashd va ɖo eƒe End-of-Support ƒe tɔtrɔ le July 18, 2026. zcashd ɣaɣla dzesi ŋɔŋlɔ si woakpa egbea la masync kple ɖoɖonu ƒe nuwuwu o, eyata akpaɖeɖe la axɔ ga wò le ƒe sia ƒe ƒe dzi eye masɔ nu aɖeke o.
+> zcashd va se eƒe kpeɖeŋu ƒe nuwuwu le July 18, 2026. zcashd ɣaɣla dzesi ŋɔŋlɔ si woɖo egbe la manɔ ɖoɖonu ƒe nuwuwu dzi o, eye ɖoɖoa ana wòaxe ga ɣleti sia ɣleti, gake wòawɔ naneke o.
 >
-> Kpɔ **Zebra** ɖe ete: [Aleke nàwɔ Zebra le Akash Network dzi](/guides/akash-network-zebra), si ƒe Akash Console ƒe dɔwɔmɔe nye ma ke eye wòhia disk ƒe akpa etɔ̃lia ko. Ne èle akpaɖeɖe si li xoxo dometɔ miaɖe teƒe, kpɔ [zcashd ɖo Zebra kple Zallet ƒe miaɖe teƒe mɔfia](/guides/migration-guide-zcashd-to-zebrad-zallet).
+> Ɖo **Zebra** ɖe teƒe ene: [Aleke nàwɔ Zebra le Akash Network dzi](/guides/akash-network-zebra), si tsɔ Akash Console ƒe dɔwɔwɔ mɔ ma ke va eye wòhiã disk ƒe akpa etɔ̃lia. Ne nèle ɖoɖo si nɔ anyi xoxo tim, kpɔ [zcashd yi Zebra kple Zallet ƒe trɔtrɔ mɔfia](/guides/migration-guide-zcashd-to-zebrad-zallet).
 >
-> Woɖe axa sia ɖe anyi abe zcashd akpaɖeɖe ƒe blema ƒe ŋkɔdzi ene.
+> Wole agbalẽ sia ɖom abe zcashd ƒe ɖoɖo ƒe ŋutinya me nuŋɔŋlɔ ene.
 
-Mɔfia na zcashd Zcash ɣaɣla dzesi ŋɔŋlɔ blibo (Electric Coin Co ƒe dɔwɔwɔ) ƒe akpaɖeɖe kple [Akash Console](https://console.akash.network). Video ƒe mɔfia aɖe le ete. Mɔfia si kpɔ nu me tsɔ wu le ete.
+Mɔfia si na wòaɖo zcashd Zcash ɣaɣla dzesi ŋɔŋlɔ blibo (Electric Coin Co ƒe dɔwɔwɔ) to [Akash Console](https://console.akash.network) me. Video ƒe mɔfia aɖe le afisia le ete. Mɔfia si le tsitsitre wu le afisia le ete.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/SVekeNU6_-g"
-    title="Zcash Full Node setup on Akash Network"
+    title="Zcash Full Node ƒe ɖoɖo le Akash Network dzi"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -22,159 +22,159 @@ Mɔfia na zcashd Zcash ɣaɣla dzesi ŋɔŋlɔ blibo (Electric Coin Co ƒe dɔw�
 </div>
 
 
-## Nu Si Nèle Akpa Dom
+## Nu Si Nèle Ɖom
 
-zcashd ɣaɣla dzesi ŋɔŋlɔ blibo si ana:
+Le ale si woŋlɔe gbã la, mɔfia sia ɖo zcashd ɣaɣla dzesi ŋɔŋlɔ si ana (esiae megawɔ dɔ o, kpɔ numaɖiɖi si le dzogbe):
 
--> Wòasync Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu katã (350GB+ na mainnet, ~ 40GB na testnet)
+-> Wòasɔ Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] blibo (350GB+ na mainnet, ~ 40GB na testnet)
 
--> Wòaxɔ ga abe $15/leɣi ene, le AKT token ƒe asiwo ŋu
+-> Wòaxe ga abe $15 le ɣleti sia ɣleti me, le AKT token ƒe asi me
 
--> Wòaxɔ gaƒoƒo geɖe va se ɖe ŋkeke geɖe ŋu hafi wòasync blibo
+-> Wòatsɔ gaƒoƒo geɖe va se ŋkeke geɖe be wòaɖo blibo
 
--> Wòazã 4 vCPUs, 16GB RAM, 350GB nuɖoƒe (mainnet) alo 2 vCPUs, 8GB RAM, 50GB (testnet)
+-> Wòazã 4 vCPU, 16GB RAM, 350GB nudzraɖoƒe (mainnet) alo 2 vCPU, 8GB RAM, 50GB (testnet)
 
--> Wòatsɔ cryptographic parameters aɖo le zi gbãtɔ si wòawɔ dɔ la (~ 2GB, zi ɖeka ko)
+-> Wòatsɔ ɣaɣlaŋlɔŋlɔ ƒe parameterwo awɔ download le duame gbã ( ~ 2GB, zi ɖeka ko)
 
 **zcashd kple Zebra:**
 
--> zcashd nye Zcash ɣaɣla dzesi ŋɔŋlɔ ƒe dɔwɔwɔ gbãtɔ si Electric Coin Co wɔ, si tɔ le July 18, 2026 me
+-> zcashd nye Zcash ƒe ɣaɣla dzesi ŋɔŋlɔ ƒe dɔwɔwɔ gãtɔ si Electric Coin Co wɔ, eye wotɔ dɔwɔwɔ le July 18, 2026 tso eme
 
--> Zebra, tso Zcash Foundation gbɔ, nye ɣaɣla dzesi ŋɔŋlɔ blibo si woɖe le dɔ me egbea
+-> Zebra, si tso Zcash Foundation gbɔ la, nye ɣaɣla dzesi ŋɔŋlɔ blibo si le zãm egbe
 
--> Zebra ko yɔna ɖoɖonu si li fifia; zcashd ɣaɣla dzesi ŋɔŋlɔ mate ŋu aɖo nuwuwu o
+-> Zebra koe tsɔa ɖoɖonu si le egbea yia; zcashd ɣaɣla dzesi ŋɔŋlɔ mate ŋu ava se nuwuwu o
 
--> Woɖe zcashd ƒe gakotoku teƒe kple [Zallet](/using-zcash/zallet-quick-reference-guide)
+-> zcashd ƒe gakotoku woɖe le [Zallet](/using-zcash/zallet-quick-reference-guide) teƒe
 
--> Zã zcashd ne gakotoku ƒe dɔwɔwɔ alo RPC APIs aɖe le wò hia
+-> Na gakotoku ƒe dɔwɔwɔ, zã [Zallet](/using-zcash/zallet-quick-reference-guide), eye na ɣaɣla dzesi ŋɔŋlɔ ƒe RPC, zã [Zebra](/guides/akash-network-zebra). Mègadɔ zcashd ɣaɣla dzesi ŋɔŋlɔ yeye o
 
 
-### **Nuxɔxlɔ̃ ƒe nu: Port ƒe Map wɔwɔ le Akash**
+### **Vevi: Port ƒe Nɔnɔme le Akash Dzi**
 
-Ne nèɖe port aɖe fia le Akash (kpɔɖeŋu, port 8233 na zcashd P2P), e**meblɔ be wòawɔ bind ɖe port ma tututɛ le provider ƒe public IP dzi o**. Le teƒe ma, provider la atsɔ port kɔkɔe aɖe si le dziƒe (abe 31234 alo 42567 ene) ana eye wòawɔ reverse-proxy na wò container ƒe port 8233.
+Ne nàɖe port aɖe fia le Akash dzi (le kpɔɖeŋu me, port 8233 na zcashd P2P), **womana wòakpɔ ɖe port ma tututu le provider ƒe public IP dzi o**. Le teƒe ma, provider la ana port didi aɖe si wotia fiam (abe 31234 alo 42567 ene) eye wòatsɔ reverse-proxy akplɔe ɖe wò container ƒe port 8233 dzi.
 
-Wole esia wɔm kple ta - providers wɔna akpaɖeɖe geɖe, eye ƒomevi akanɔ wo dome ne ame katã di be yeazã port 8233 tẽ.
+Esia nye nu si woɖo ɖe eŋu - providers wɔa ɖoɖo geɖe, eye woakpe tɔtrɔ me ne ame sia ame wɔ port 8233 ƒe zazã ɖe asi tututu.
 
-**Nu si esia gblɔ na wò:**
+**Nu si esia fia na wòe nye:**
 
 -> Nàɖo port 8233 le SDL me (zcashd ƒe P2P port si woɖo ɖe eŋu)
 
--> Akash ana URI si abe *provider.com:31234* ene na wò
+-> Akash ana URI si le abe *provider.com:31234* ene
 
--> Zcash ɣaɣla dzesi ŋɔŋlɔ bubuwo atsɔ wɔnɔ ɖe wò ŋu le *provider.com:31234*
+-> Zcash ɣaɣla dzesi ŋɔŋlɔ bubuwo akpɔ kadu ɖe wò gbɔ le *provider.com:31234*
 
--> Le wò container me, zcashd gale 8233 ƒoƒo
-
-
-Woɖo esia ɖe eme le eɖokui si. Zã URI si Akash na wò ko.
-
-## Nu Si Woahiã Hafi
-
--> **Keplr Wallet** browser ƒe extension si wòɖo (Chrome/Brave/Firefox)
-
--> **AKT tokens** - Xɔ AKT 50-100 tso gatrɔƒe aɖe gbɔ (Coinbase, Kraken, Osmosis)
-
--> **Minuti 5** be nàtsɔ atsi le Console UI me
+-> Le wò container me la, zcashd gale to 8233 nu
 
 
-## Afɔ 1: Ɖo Wò Gakotoku Ƒo
+Wɔa esia le eɖokui si. Zã URI si Akash na wò ko.
 
--> Yi ɖe [https://console.akash.network](https://console.akash.network)
+## Nu Si Wòahiã
 
--> Zi **"Ɖo Gakotoku Ƒo"** le dzesiƒe si le gome ɖe mia ƒe dzi
+-> **Keplr Wallet** browser ƒe extension si woɖo (Chrome/Brave/Firefox)
 
--> Tia **Keplr** (alo Cosmos gakotoku si nèlɔ̃ wu)
+-> **AKT tokenwo** - Xɔ AKT 50-100 tso gatrɔƒe aɖe (Coinbase, Kraken, Osmosis)
 
--> Ɖe mɔ na connection la ne Keplr do goe
+-> **Minuti 5** be nàtsi to Console UI me
 
 
-Wò AKT ƒe balance ana eɖe fia le gome ɖe mia ƒe dzi. Ne e nye zero la, yi nàtsɔ ga ade wò gakotoku me gbã.
+## Afɔ 1: Ɖe Wò Gakotoku Kplii
 
-## Afɔ 2: Wɔ Akpaɖeɖe
+-> Yi [https://console.akash.network](https://console.akash.network)
 
--> Zi **"Akpa"** button (button blue gã si le axa la ƒe titina)
+-> Zi **"Connect Wallet"** le dziƒo ƒe ɖeasi
 
--> Tia **"Wɔ wò template"** (alo dzo tẽ ɖe SDL ƒe upload me)
+-> Tia **Keplr** (alo wò Cosmos gakotoku si wòlɔ̃)
 
-### Mɔ A: Ɖo SDL Fael Ɖe Eme (Si Woɖo Afi)
+-> Ɖe mɔ na kadodo la ne Keplr dze kpuie
 
-> **Button sia akpa ɣaɣla dzesi ŋɔŋlɔ si tɔ.** Wòaxɔ wò AKT balance ƒe ga na ɣaɣla dzesi ŋɔŋlɔ si mate ŋu async o. Zã [Zebra mɔfia](/guides/akash-network-zebra) ɖe ete.
+
+Wò AKT ƒe balance anɔ dzedze le dziƒo ƒe ɖeasi. Ne eƒe asixɔxɔ nye zero la, yi nàtsɔ ga ade le wò gakotoku me gbã.
+
+## Afɔ 2: Wɔ Ɖoɖo
+
+-> Zi **"Deploy"** ƒe button (button gã azulé, le axa me)
+
+-> Tia **"Build your template"** (alo dze SDL ƒe upload me tɔxɛ)
+
+### Tɔtrɔ A: Ɖo SDL Fael (Wodo ƒo)
+
+> **Button sia ɖoa ɣaɣla dzesi ŋɔŋlɔ si wotɔ dɔwɔwɔ le ete.** Wòaxɔ ga tso wò AKT ƒe balance me na ɣaɣla dzesi ŋɔŋlɔ si mate ŋu awɔ sync o. Zã [Zebra mɔfia](/guides/akash-network-zebra) ɖe teƒe ene.
 
 [![Deploy on Akash](/content-images/deploy-with-akash-btn-74abb88d44.svg)](https://console.akash.network/new-deployment?step=edit-deployment&templateId=akash-network-awesome-akash-zcash-zcashd)
 
-### Mɔ B: Zã SDL ƒe Editor
+### Tɔtrɔ B: Zã SDL ƒe Nuŋlɔƒe
 
-Ne nèdi be yéaɖe SDL la ɖe eme kple asi:
+Ne nèlɔ̃ be yeatu SDL la ɖe asi la:
 
--> Ɖe nu siwo katã le *zcashd-akash.yml* me
+-> Kɔpi *zcashd-akash.yml* ƒe emenyawo
 
--> Ɖe ewo ɖe SDL editor la me
+-> Ɖe eƒe emenyawo ɖe SDL ƒe nuŋlɔƒe me
 
--> Trɔe ale si wòhiã (kpɔ configuration ƒe akpa si le ete)
+-> Trɔe le esi wòhiã (kpɔ configuration ƒe akpa si le ete)
 
--> Zi **"Wɔ Akpaɖeɖe"**
+-> Zi **"Create Deployment"**
 
 
-## Afɔ 3: Kpɔe ɖa Eye Ɖe Mɔ na Deposit
+## Afɔ 3: Le Kpɔkplɔ Me Eye Nàɖe Mɔ Na Deposit
 
 Console la afia na wò:
 
--> **Akpaɖeɖe ƒe deposit**: ~ 5 AKT (nàxɔe atrɔe ne nètu akpaɖeɖe la)
+-> **Ɖoɖo ƒe deposit**: ~ 5 AKT (nàxɔe gbɔ ne nàtu ɖoɖoa)
 
--> **Ga si woabu be wòaxɔ**: Le wò SDL ƒe asiwo ŋu
+-> **Ga si woɖoe be wòaxe**: Ede asi le wò SDL ƒe asiwo ŋu
 
 
-Zi **"Ɖe Mɔ"** eye nàsign gaɖoɖo la le Keplr me.
+Zi **"Approve"** eye nàŋlɔ asi ɖe gaɖoɖoa ŋu le Keplr me.
 
 ## Afɔ 4: Tia Provider Aɖe
 
-Le sekondi 30 vɛ la, nàkpɔ bids tso providers gbɔ. Bid ɖe sia ɖe afia:
+Le sekondi 30 ƒe megbe la, nàkpɔ bidwo tso providers gbɔ. Bid sia bid fia:
 
--> **Ga na gaɖoɖowo ƒuƒoƒe ɖe sia ɖe** (le AKT alo USDC me)
+-> **Ga na gaɖoɖowo ƒuƒoƒe [block] ɖeka** (le AKT alo USDC me)
 
--> **Leɣi ɖeka ƒe ga si woabu**
+-> **Ɣleti sia ɣleti ƒe ga si woɖoe be wòaxe**
 
--> **Provider ƒe nyatakaka** (uptime, region, kple bubuwo)
-
-
-**Mègatia si me xɔa ga o ko.** Kpɔ:
-
--> Uptime % (di be wòanye > 95%)
-
--> Region (si te ɖe wò ŋu wu la ana latency nyo, gake esia mexɔ asi geɖe na blockchain ɣaɣla dzesi ŋɔŋlɔwo o)
-
--> Audited status (dzesi xexlẽ si le gbegbe = woate ŋu axɔe dzi wu)
+-> **Provider ƒe nyawo** (dɔwɔwɔ ƒe gaƒoƒo, nutome, kple bubuwo)
 
 
-Zi **"Xɔ Bid"** le provider si nètia la dzi eye nàsign le Keplr me.
+**Mèti si xor wu ko o.** Kpɔ:
 
-## Afɔ 5: Lala na Akpaɖeɖe
+-> Uptime % (di be wòanɔ > 95%)
+
+-> Nutome (si te ɖe wò ŋu wu la ana latency nyo, ke egbe be blockchain ƒe ɣaɣla dzesi ŋɔŋlɔwo la, menye nu vevi aɖeke o)
+
+-> Audited ƒe nɔnɔme (dzesi xexlẽ si le dzata me = woate ŋu axɔ dzi ƒo wu)
+
+
+Zi **"Accept Bid"** le provider si wòtia ŋu eye nàŋlɔ asi le Keplr me.
+
+## Afɔ 5: Lala Na Ɖoɖoa
 
 Console la awɔ:
 
--> Wòawɔ lease kple provider si nètia
+-> Wòawɔ lease kple provider si wòtia
 
--> Wòaɖo manifest la ɖe eŋu (si gblɔ na provider la nu si wòawɔ)
+-> Wòaɖo manifest la ɖa (esia fia provider la nu si wòle be wòawɔ)
 
 -> Wòadze wò container gɔme
 
 
-Esia axɔ minuti 1-2. Nàkpɔ status ƒe yeyewo le UI me.
+Esia xɔa minuti 1-2. Nàkpɔ nɔnɔme ƒe yeyewɔwɔwo le UI me.
 
-## Afɔ 6: Kpɔ Be Ewɔ Dɔ
+## Afɔ 6: Kpɔe Be Ele Dɔ Wɔm
 
-Ne woɖe akpa la vɔ, nàkpɔ:
+Ne woɖoe vɔ la, nàkpɔ:
 
--> **Services** tab: Efia wò *zcashd* service kple status
+-> **Services** tab: Efia wò *zcashd* service kple eƒe nɔnɔme
 
--> **Logs** tab: Logs siwo tso wò zcashd ɣaɣla dzesi ŋɔŋlɔ gbɔ le yi yi
+-> **Logs** tab: Logwo le mɔm tso wò zcashd ɣaɣla dzesi ŋɔŋlɔ gbɔ
 
--> **Leases** tab: Nyatakaka tso wò akpaɖeɖe ŋu (DSEQ, provider, ga)
+-> **Leases** tab: Nyawo tso wò ɖoɖo ŋu (DSEQ, provider, ga)
 
 
-### Kpɔ Logs
+### Kpɔ Logwo
 
-Zi **Logs** eye ele be nàkpɔ zcashd le gɔmedzedze:
+Zi **Logs** eye ele be nàkpɔ zcashd le dɔ gɔmem:
 
 ```bash
 [zcashd]: ZCASHD_NETWORK=mainnet
@@ -182,38 +182,38 @@ Zi **Logs** eye ele be nàkpɔ zcashd le gɔmedzedze:
 ...
 ```
 
-**Dɔwɔwɔ gbãtɔ aɖo zcash-params (~2GB).** Esia nye dɔ si woawɔ zi ɖeka ko eye wòaxɔ minuti 5-10, le provider ƒe bandwidth ŋu. Gɔmedzedze siwo akpɔe ɖo la adzo tso esia ŋu.
+**Duame gbã la awɔ zcash-params ƒe download (~2GB).** Esia nye dɔ si wòawɔ zi ɖeka ko eye wòaxɔ minuti 5-10 le provider ƒe bandwidth ŋu. Gɔmedzedze siwo ava emegbe la matrɔ awɔ esia o.
 
-Sync la axɔ **gaƒoƒo geɖe va se ɖe ŋkeke geɖe ŋu**, le network la ŋu. Kpɔ be:
+Sync la axɔ **gaƒoƒo geɖe va se ŋkeke geɖe** le network la ŋu. Kpɔ be:
 
--> Gaɖoɖowo ƒuƒoƒe ƒe teƒewo le dzi yina
+-> Gaɖoɖowo ƒuƒoƒe ƒe teƒe dzia dzi
 
--> Peer ƒe connectionwo (ele be peers 10-30 nanɔ)
+-> Kadodo kple peerwo (ele be wòanɔ peer 10-30)
 
--> Vodada siwo megbugbɔ o
+-> Vodadawo megatrɔ dzudzɔ o
 
 
 ## Afɔ 7: Xɔ Wò Ƒe Ɣaɣla Dzesi Ŋɔŋlɔ Ƒe Gaɖoƒe Ƒe Dzesi
 
-Zi **Leases** tab, eye nàzi **URIs**.
+Zi **Leases** tab, eye yi **URIs**.
 
-Nàkpɔ nu si abe esia ene:
+Nàkpɔ nu si le abe esia ene:
 
 ```
 zcashd-8233: provider-hostname.com:31234
 ```
 
-Esia nye wò ɣaɣla dzesi ŋɔŋlɔ ƒe **public P2P endpoint**. Zcash ɣaɣla dzesi ŋɔŋlɔ bubuwo akɔ ɖe wò ŋu le gaɖoƒe ƒe dzesi sia.
+Esia nye wò ɣaɣla dzesi ŋɔŋlɔ ƒe **P2P ƒe nuwuwu si duto ate ŋu akpɔ**. Zcash ɣaɣla dzesi ŋɔŋlɔ bubuwo akpɔ kadu ɖe wò gbɔ le gaɖoƒe ƒe dzesi sia.
 
-**De dzesidzeŋu le port ƒe map wɔwɔ ŋu:** Nèɖo port 8233 le SDL me, gake Akash de eƒe teƒe kple public port bubu (31234 le kpɔɖeŋu sia me). Esia menye vodada o - kpɔ "Port ƒe Map wɔwɔ le Akash" ƒe akpa si le dzime ne esia wɔ nu na wò o. Wò ɣaɣla dzesi ŋɔŋlɔ ate ŋu awɔ dɔ le port ɖe sia ɖe si Akash fia le afi sia, menye 8233 dzɔdzɔe o.
+**Ŋku ɖe port ƒe nɔnɔme ŋu:** Wòɖo port 8233 le SDL me, gake Akash na port bubu si duto ate ŋu akpɔe (31234 le kpɔɖeŋu sia me). Esia menye vodada o - ne esia mekɔ na wò o la, kpɔ "Port ƒe Nɔnɔme le Akash Dzi" ƒe akpa si le dzogbe. Wò ɣaɣla dzesi ŋɔŋlɔ le port sia nu si Akash fia afisia, menye 8233 nyateƒe o.
 
-Ne nèɖe mɔ na RPC (woŋlɔe ɖe anyi le SDL me le gɔmedzedze me), nàkpɔ RPC endpoint la hã le afi sia kple eya ŋutɔ ƒe port si woade eŋu.
+Ne nàɖe mɔ na RPC (woɖe eƒe comment le SDL me le gbɔgbɔme), nàkpɔ RPC ƒe nuwuwu hã afisia kple port si woɖo na eɖokui.
 
-## Ɖoɖowɔwɔ Ƒe Tiaɖewo
+## Ɖoɖo Ƒe Tɔtrɔwo
 
-### Trɔ ɖe Testnet Dzi
+### Trɔ Yi Testnet Dzi
 
-SDL la ƒe default nye Mainnet. Be nàzã Testnet ɖe ete:
+SDL la ƒe nyagblɔɖi nye Mainnet. Be nàzã Testnet ɖe teƒe ene:
 
 -> **Trɔ network le *env* ƒe akpa me:**
 
@@ -240,7 +240,7 @@ SDL la ƒe default nye Mainnet. Be nàzã Testnet ɖe ete:
      proto: tcp
    ```
 
--> **Ne èdi la: Ɖe resources dzi le Testnet ta** le *profiles.compute.zcashd.resources* me:
+-> **Ne wòlɔ̃ la: Ɖe resources ɖe anyi** na Testnet le *profiles.compute.zcashd.resources* me:
 
    ```yaml
    cpu:
@@ -251,19 +251,19 @@ SDL la ƒe default nye Mainnet. Be nàzã Testnet ɖe ete:
      - size: 50Gi  # Down from 150Gi
    ```
 
--> **Ne èdi la: Ɖe asiwo dzi** le *profiles.placement.akash.pricing* me:
+-> **Ne wòlɔ̃ la: Ɖe asi ɖe anyi** le *profiles.placement.akash.pricing* me:
 
    ```yaml
    amount: 5000  # Down from 10000
    ```
 
-> Nudzɔdzɔe be asiwo ƒe ɖeɖe anye provider aɖewo magate ŋu ade bid o. Ɖe asi ɖe value sia ŋu nàkpɔ, alo zã provider endpoint be nàkpɔ ne woade bid. (Kpɔ provider API ƒe nukuŋuti nyatakakawo)
+> Ne nàɖe asiwo ɖe anyi la, wòate ŋu aɖe providers aɖewo le bid wɔwɔ me. Kpɔ asi sia, alo zã provider ƒe endpoint be nàkpɔ be woawɔ bid hã. (Kpɔ provider API ƒe agbalẽwo)
 
-### Ɖe Mɔ na RPC ƒe Mɔkeke
+### Ɖe Mɔ Na RPC Ƒe Kpɔkpɔ
 
-Woɖe mɔ na RPC o le gɔmedzedze me le dedie ta. Be nàɖe mɔ nɛ:
+RPC womeɖe mɔ na e le gbɔgbɔme o, le dedienɔnɔ ta. Be nàɖe mɔ na e:
 
-**Vevi ŋutɔ: Ɖo credentials sesẽ.** zcashd RPC na username/password ƒe yi yi to HTTP (menye HTTPS o) dzi. Mèɖe RPC fia o negbe menye wòse dedie ƒe vevie gɔme o.
+**Vevi ŋutɔ: Ɖo nyagblɔɖi sesĩewo.** zcashd RPC tsɔa username/password yia to HTTP me (menye HTTPS o). Mèɖe RPC fia o ne mèse dedienɔnɔ ƒe nɔnɔmeawo gɔme o.
 
 -> Ɖe comment le *env* ƒe akpa me:
 
@@ -276,7 +276,7 @@ Woɖe mɔ na RPC o le gɔmedzedze me le dedie ta. Be nàɖe mɔ nɛ:
    - "ZCASHD_ALLOWIP=0.0.0.0/0"  # Allow from anywhere (use with caution)
    ```
 
--> Ɖe comment le RPC port la ŋu le *expose* me:
+-> Ɖe comment le RPC ƒe port le *expose* me:
 
    **Na Mainnet:**
 
@@ -298,13 +298,13 @@ Woɖe mɔ na RPC o le gɔmedzedze me le dedie ta. Be nàɖe mɔ nɛ:
      proto: tcp
    ```
 
-**Nuxlɔ̃:** Ne nèɖo *global: true* na RPC, nèle eɖem fia na internet kple basic auth. Esia menyo o. Zã *global: false* eye nàva RPC to Akash ƒe internal network dzi alo nàɖo secure tunnel aɖe.
+**Nuxlɔ̃ɖi**: Ne nàɖo *global: true* na RPC la, nèle eɖem fia na internet kple basic auth. Esia menyo o. Zã *global: false* eye nàkpɔ RPC to Akash ƒe network si le eme me alo nàɖo tunnel dedie aɖe.
 
-**Port ƒe map wɔwɔ ƒe dzesidzeŋu:** Togbɔ be nèɖe RPC fia globally hã, Akash ade port kɔkɔe aɖe si le dziƒe (menye 8232/18232 o) eŋu. Kpɔ URIs le wò akpaɖeɖe me be nàkpɔ public endpoint tututɛ. Na *global: false* (si woɖo afi), RPC endpoint la ate ŋu awɔ dɔ le Akash ƒe akpaɖeɖe network ko me, menye tso public internet dzi o.
+**Port ƒe nɔnɔme ƒe nudzidzɔ**: Ne hã nàɖe RPC fia na duto, Akash aɖo port didi si wòtia fiam na e (menye 8232/18232 o). Kpɔ URIs si le wò ɖoɖo me be nàkpɔ public endpoint nyateƒe. Na *global: false* (si woɖo ƒo), RPC ƒe endpoint ate ŋu akpɔ le Akash ƒe ɖoɖo ƒe network me ko, menye tso public internet dzi o.
 
-### Ɖe Mɔ na Transaction Ƒe Index
+### Ɖe Mɔ Na Transaction Index
 
-Gaɖoɖo ƒe index na wò mɔ be nàbia gaɖoɖo ɖe sia ɖe kple eƒe ID to RPC dzi. Wòazã nuɖoƒe geɖe (~ 20% ƒe dziɖeɖe).
+Transaction index na wòate ŋu abiabia gaɖoɖo sia gaɖoɖo to eƒe ID nu to RPC me. Ezãa nudzraɖoƒe geɖe wu (~ 20% ƒe dziedzi).
 
 Ɖe comment le *env* me:
 
@@ -312,11 +312,11 @@ Gaɖoɖo ƒe index na wò mɔ be nàbia gaɖoɖo ɖe sia ɖe kple eƒe ID to RPC
 - "ZCASHD_TXINDEX=1"
 ```
 
-**Nuxlɔ̃:** Ne nèɖe mɔ na txindex le ɣaɣla dzesi ŋɔŋlɔ si sync vɔ xoxo dzi la, ele be woawɔ index na gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu katã ake, si axɔ gaƒoƒo geɖe.
+**Nuxlɔ̃ɖi**: Ne nàɖe mɔ na txindex le ɣaɣla dzesi ŋɔŋlɔ si woɖo sync vɔ xoxo dzi la, ele be nàwɔ index na gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu blibo, si axɔ gaƒoƒo geɖe.
 
-### Ɖe Mɔ na Insight Explorer
+### Ɖe Mɔ Na Insight Explorer
 
-Insight Explorer na REST API endpoints bubuwo na blockchain ƒe nyatakakawo (wòanɔ nyuie na gaɖoɖowo ƒuƒoƒe ƒe explorers).
+Insight Explorer naa REST API ƒe endpoint bubuwo na blockchain ƒe nyawo (ewɔa dɔ nyuie na block explorerwo).
 
 Ɖe comment le *env* me:
 
@@ -324,11 +324,11 @@ Insight Explorer na REST API endpoints bubuwo na blockchain ƒe nyatakakawo (wò
 - "ZCASHD_INSIGHTEXPLORER=1"
 ```
 
-Esia aɖe mɔ na txindex le eɖokui si eye wòaɖe RPC methods bubuwo kpe ɖe eŋu.
+Esia ɖea mɔ na txindex le eɖokui si me eye wòtsɔa RPC ƒe mɔnu bubuwo kpe ɖe eŋu.
 
-### Ɖe Mɔ na Prometheus Ƒe Metrics
+### Ɖe Mɔ Na Prometheus Ƒe Metrics
 
-Be nàtsɔ metrics akpɔ nu le monitoring ta:
+Be nàxɔ metrics na monitoring:
 
 -> Ɖe comment le *env* me:
 
@@ -337,7 +337,7 @@ Be nàtsɔ metrics akpɔ nu le monitoring ta:
    - "ZCASHD_METRICSIP=0.0.0.0/0"
    ```
 
--> Ɖe comment le metrics ƒe port la ŋu le *expose* me:
+-> Ɖe comment le metrics ƒe port le *expose* me:
 
    ```bash
    - port: 9969
@@ -347,65 +347,65 @@ Be nàtsɔ metrics akpɔ nu le monitoring ta:
      proto: tcp
    ```
    
-Metricswo anɔ http://yourendpoint:9969/metrics le Prometheus format me.
+Metricswo anɔ http://yourendpoint:9969/metrics le Prometheus ƒe format me.
 
 ### Trɔ Resources/Asiwo
 
-Ne bids mele vava o alo nèdi be yèawɔ cost optimization:
+Ne mèkpɔ bid o alo nèlɔ̃ be nàwɔ ga zazã nyuie:
 
-**Na providers siwo ƒe spec menɔ dzi o**, ɖe le *profiles.compute.zcashd.resources* ƒe akpa me:
+**Na providers siwo ƒe ŋusẽ mekɔ o**, ɖe nu siawo ɖe anyi le *profiles.compute.zcashd.resources* ƒe akpa me:
 
--> CPU: *units: 2* (minimum na sync ƒe speed si nyo)
+-> CPU: *units: 2* (nu si le teƒe kekeake na sync ƒe speed nyui)
 
--> Memory: *size: 12Gi* (minimum na stability)
+-> Memory: *size: 12Gi* (nu si le teƒe kekeake na nɔnɔme ƒe sesẽ)
 
--> Storage: *size: 120Gi* (minimum na mainnet)
-
-
-**Be nàhe bids geɖe**, ɖe le *profiles.placement.akash.pricing* me:
-
--> Mainnet: Kpɔ *amount: 15000* uakt/block
-
--> Testnet: Kpɔ *amount: 7500* uakt/block
+-> Storage: *size: 120Gi* (nu si le teƒe kekeake na mainnet)
 
 
-Woɖo SDL ƒe valueswo ɖe dzi kple nukpɔkpɔ. Providers geɖe ade bid si le ete wu.
+**Be nàhe bid geɖe**, dzi asi le *profiles.placement.akash.pricing* me:
 
-## Trɔ Wò Akpaɖeɖe
+-> Mainnet: Ɖe egbe *amount: 15000* uakt/block
 
-Èhia be nàtrɔ configuration le akpaɖeɖe megbe?
+-> Testnet: Ɖe egbe *amount: 7500* uakt/block
 
--> Yi ɖe **My Deployments** le Console me
 
--> Di wò zcashd akpaɖeɖe
+SDL ƒe asisiwa woɖo ɖe dzedze kɔkɔe. Provider geɖewo awɔ bid si le esia te.
 
--> Zi **"Trɔ Akpaɖeɖe"**
+## Trɔ Wò Ɖoɖo
+
+Èhia be nàtrɔ configuration le ɖoɖo vɔ megbe?
+
+-> Yi **My Deployments** le Console me
+
+-> Di wò zcashd ƒe ɖoɖo
+
+-> Zi **"Update Deployment"**
 
 -> Trɔ SDL la
 
--> Zi **"Trɔ"** eye nàɖe mɔ le Keplr me
+-> Zi **"Update"** eye nàɖe mɔ le Keplr me
 
 
-**Dzesidzeŋu:** Trɔtrɔ la adze wò container gɔme ake. Ɣaɣla dzesi ŋɔŋlɔ la agayi edzi tso eƒe state si woɖe ɖo (persistent storage) me, gake bu minuti 1-2 ƒe dɔmadzi.
+**Nudzidzɔ**: Trɔtrɔa agbugbɔ wò container. Ɣaɣla dzesi ŋɔŋlɔ la agayi edzi tso eƒe nɔnɔme si woɖo ɖe anyi (nudzraɖoƒe si gale), gake kpɔ be dɔwɔwɔ mate mɔ na minuti 1-2.
 
-## Kpɔ Dɔwɔwɔ Ŋu
+## Kpɔkplɔ
 
-### To Console Dzi
+### To Console Me
 
--> **Logs tab**: Container ƒe logs siwo le yi yi
+-> **Logs tab**: Container ƒe logwo le mɔm
 
--> **Shell tab**: Xɔ shell le container la me (wònye nu nyui na debugging)
+-> **Shell tab**: Xɔ shell le container la me (ewɔa dɔ nyuie na vodada ƒe didi)
 
--> **Events tab**: Kubernetes ƒe events (eŋuti menye naɖeke o ne nu aɖeke mesi vɔ o)
+-> **Events tab**: Kubernetes ƒe eventwo (woƒe akpa gã menye nu vevi o, negbe nu aɖe gblẽ o)
 
 
-### To RPC Dzi (Ne Woɖe Mɔ Nɛ)
+### To RPC Me (Ne Woɖe Mɔ Na E)
 
-Ne nèɖe mɔ na RPC, àte ŋu abia wò ɣaɣla dzesi ŋɔŋlɔ la abe zcashd ɣaɣla dzesi ŋɔŋlɔ blibo siwo katã ene (elabena enye ema!)
+Ne nàɖe mɔ na RPC la, àte ŋu abiabia wò ɣaɣla dzesi ŋɔŋlɔ abe zcashd ɣaɣla dzesi ŋɔŋlɔ blibo ene (eliae!)
 
 ### zcash-cli Ƒe Mɔ Bubu
 
-Ne wòle shell ƒe mɔkeke to Console dzi, àte ŋu azã *zcash-cli* tẽ:
+Ne wòkpɔ shell to Console me la, àte ŋu azã *zcash-cli* tɔxɛ:
 
 ```bash
 # From the Shell tab in Console
@@ -414,113 +414,113 @@ zcash-cli getpeerinfo
 zcash-cli getinfo
 ```
 
-## Tu Wò Akpaɖeɖe
+## Tu Wò Ɖoɖo
 
-Ne wowɔ vɔ alo nèdi be nàtsi gaƒeƒe:
+Ne èwu nu wɔwɔ alo nèlɔ̃ be yeageƒe ga ƒe xexlẽ:
 
--> Yi ɖe **My Deployments**
+-> Yi **My Deployments**
 
--> Di wò zcashd akpaɖeɖe
+-> Di wò zcashd ƒe ɖoɖo
 
--> Zi **"Tu Akpaɖeɖe"**
+-> Zi **"Close Deployment"**
 
--> Ɖo kpe ɖe eŋu eye nàsign le Keplr me
-
-
-Woatrɔ wò 5 AKT deposit na wò. Ele be provider la na **Persistent storage** la nanɔ, gake mèkɔ ɖe edzi o - kpɔe abe cloud provider bubu ɖe sia ɖe ene.
-
-## Kpekpeɖeŋu Na Kuxiwo
-
-### "Ga mesɔ o" ƒe vodada
-
-AKT geɖe le wò hia. Ɖe ga ɖe wò Keplr gakotoku me.
-
-### Bids mele ɖe fia o
-
-Eya alo:
-
--> Wò asiwo le ete akpa (ɖe *amount* le SDL me dzi)
-
--> Wò resources ƒe hiãhiãwo le dzi akpa na providers siwo li (ɖe CPU/memory/storage dzi)
-
--> Lala akpa aɖe (ɣeaɣi aɖewo wòxɔa sekondi 60-90 hafi bids ana eɖe fia)
+-> Ɖe asi eye nàŋlɔ asi le Keplr me
 
 
-### Akpaɖeɖe la tsi le "pending"
+Woatsɔ wò AKT 5 ƒe deposit afia gbɔ na wò. **Nudzraɖoƒe si gale** ele be provider la nakpɔa ɖe eŋu, gake mètsɔ wò dzi ɖo edzi o - kpɔe abe cloud provider bubu sia bubu ene.
 
-Ɖewohĩ provider la le kuxi me. Tu akpaɖeɖe la eye nàkpɔ provider bubu aɖe.
+## Kpekpeɖeŋu Na Vodadawo
 
-### zcashd logs fia "Peers aɖeke meɖo ƒo o"
+### "Insufficient funds" ƒe vodada
 
-Tso End-of-Support ƒe tɔtrɔ le July 18, 2026 me la, esia nye nɔnɔ siwoɖo be wòanɔ tegbee, menye gɔmedzedze ƒe mememenu o, eye lala alo akpaɖeɖe yeye aɖeke mate ŋu awɔe nyuie o. Kpɔ [Zebra](/guides/akash-network-zebra) ɖe ete.
+Èhia AKT geɖe. Ɖe ga le wò Keplr gakotoku me.
 
-### "Memory do vɔ" ƒe vodadawo le logs me
+### Bid aɖeke menɔ dzem o
 
-Nèdi be yeanɔ cheap le RAM ŋu. Tu akpaɖeɖe la eye nàkpɔe ake kple memory 12Gi le esi woatsɔe ko (16Gi woɖo afi).
+Alo:
 
-### Sync le xɔm ɣeyiɣi didi ŋutɔ
+-> Wò asiwo mekɔ o (dzi *amount* le SDL me)
+
+-> Wò resource ƒe hiahiãwo dzi akpa na providers siwo li (ɖe CPU/memory/storage ɖe anyi)
+
+-> Lala ɣeyiɣi didi (ɣeaɣi aɖe wòxɔa sekondi 60-90 be bidwo nava dzem)
+
+
+### Ɖoɖo la tsi le "pending" me
+
+Provider la ate ŋu anɔ kuxi aɖe me. Tu ɖoɖoa eye nàte provider bubu.
+
+### zcashd ƒe logwo fia "No peers connected"
+
+Tso kpeɖeŋu ƒe nuwuwu si va le July 18, 2026 megbe la, esia nye nɔnɔme mavɔ le esi woele be wòanɔ me, menye dɔgɔmedze ƒe megbe megbe o, eye lalala alo ɖoɖo gbagbe aɖeke mate ŋu awɔe nyuie o. Ɖo [Zebra](/guides/akash-network-zebra) ɖe teƒe ene.
+
+### "Out of memory" ƒe vodadawo le logwo me
+
+Èɖe RAM ƒe asi ɖe anyi akpa. Tu ɖoɖoa eye nàɖoe gbagbe kple memory 12Gi tɔxɛ (woɖo 16Gi ƒo).
+
+### Sync la xɔa ɣeyiɣi didi ŋutɔ
 
 Ɖe "ɣeyiɣi didi ŋutɔ" gɔme:
 
--> **Gaƒoƒo geɖe**: Esia menye vodada o
+-> **Gaƒoƒo geɖe**: Esia menye kuxi o
 
--> **Ŋkeke geɖe**: Esia hã menye vodada o na mainnet tso gɔmedzedze
+-> **Ŋkeke geɖe**: Esia hã menye kuxi o na mainnet tso gɔmedzedze
 
--> **Kwasiɖa geɖe**: Nu aɖe mesɔ o, kpɔ logs na vodadawo
+-> **Kwasiɖa geɖe**: Nu aɖe gblẽ, kpɔ logwo na vodadawo
 
 
-### "Vodada le zcash-params xɔxɔ me"
+### "Error fetching zcash-params"
 
-Ɖewohĩ provider la ƒe network le kuxi me alo eƒe bandwidth mele dzi o. Zi geɖe, esia wɔa eɖokui nyuie. Ne wòle edzi na minuti 30 wu la, kpɔ be nàkpɔe ake le provider bubu aɖe gbɔ.
+Provider la ate ŋu anɔ network ƒe kuxi me alo eƒe bandwidth le blewu. Esia wɔa ɖokui nyuie zi geɖe. Ne eƒe yayra yi edzi wu minuti 30 la, wɔ ɖoɖo gbagbe le provider bubu gbɔ.
 
-### RPC ƒe authentication ƒe vodadawo
+### RPC ƒe authentication ƒe kuxiwo
 
--> Kpɔ be woɖo `ZCASHD_RPCUSER` kple `ZCASHD_RPCPASSWORD` ɖe eme nyuie
+-> Kpɔ be `ZCASHD_RPCUSER` kple `ZCASHD_RPCPASSWORD` woɖoe nyuie
 
--> Kpɔ be nèzã port si sɔ (8232 na mainnet, 18232 na testnet)
+-> Kpɔ be nèle port si sɔm (8232 na mainnet, 18232 na testnet)
 
--> Ɖo ŋku edzi be Akash wɔa map na ports - zã URI si le wò akpaɖeɖe me, menye 8232 tẽ o
+-> Ŋku meɖe be Akash ɖoa portwo le teƒe bubu - zã URI si tso wò ɖoɖo me, menye 8232 tututu o
 
 
 ## Ga Ƒe Kpɔkpɔ
 
-Kpɔ wò gaƒeƒe ŋu le Console me:
+Kpɔ wò ga zazã le Console me:
 
--> **My Deployments** -> Wò akpaɖeɖe -> Efia "Leɣi ƒe ga" ƒe estimate
+-> **My Deployments** -> Wò ɖoɖo -> Efia "Cost per month" ƒe estimate
 
--> Wò Keplr gakotoku ƒe balance aɖe le yi yi ɣeaɣi me
-
-
-Ne wò balance va le ete la, Akash atu wò akpaɖeɖe le eɖokui si. **Ɖe ga ɖe wò gakotoku me zi geɖe** alo wɔ alerts.
-
-### Aleke Nàɖe Ga Dzi
-
--> **Zã Testnet** na testing si menye production ƒe ta o (wòxɔ ga do 50% le ete)
-
--> **Ɖe CPU/memory dzi** ne sync ƒe speed le wò hia o
-
--> **Tia providers siwo xɔa ga do** (menye ɣeaɣi sia ɣeaɣi nu nyui o - uptime le vevie)
-
--> **Zã USDC le AKT teƒe** ne AKT ƒe asi le trɔtrɔ geɖe (wòhia SDL ƒe pricing ƒe trɔtrɔ)
-
--> **Tu txindex** ne mehia wò o (esĩa ~ 20% ƒe nuɖoƒe)
+-> Wò Keplr gakotoku ƒe balance aɖe anyi le ɣeyiɣi me
 
 
-### Nuŋkuɖeɖe Bubuwo
+Ne wò balance gbɔna ɖe anyi la, Akash atutu wò ɖoɖo le eɖokui si. **Ɖe ga le wò gakotoku me ɣeaɣi ɣeaɣi** alo ɖo alertwo.
+
+### Ga Ƒe Ɖeanyi
+
+-> **Zã Testnet** na dodokpɔ si menye production o (wò ga xexlẽ le ete 50%)
+
+-> **Ɖe CPU/memory ɖe anyi** ne mèhia sync ƒe speed kpata o
+
+-> **Tia providers siwo ƒe asi le ete** (menye nyateƒe be esia nye nu nyui ɣesiaɣi o - uptime le vevi)
+
+-> **Zã USDC ɖe AKT teƒe** ne AKT ƒe asi le trɔtrɔ gege (ehia SDL ƒe pricing trɔtrɔ)
+
+-> **Mèɖe mɔ na txindex o** ne mèhiae o (exɔa nudzraɖoƒe ~ 20%)
+
+
+### Nu Bubu Siwo Ate Ŋu Akpe Ɖe Wò Ŋu
 
 **Akash Console**: [https://console.akash.network](https://console.akash.network)
 
-**Akash ƒe Nukuŋuti Nyatakakawo**: [https://akash.network/docs/](https://akash.network/docs/)
+**Akash Docs**: [https://akash.network/docs/](https://akash.network/docs/)
 
-**Zcash ƒe Explorers**: [https://zechub.wiki/guides/blockchain-explorers](https://zechub.wiki/guides/blockchain-explorers)
+**Zcash Explorers**: [https://zechub.wiki/guides/blockchain-explorers](https://zechub.wiki/guides/blockchain-explorers)
 
 **Akash Discord**: [https://discord.akash.network](https://discord.akash.network) (na provider ƒe kuxiwo)
 
-## Nuŋkɔŋkɔ Ƒe Dzesidzeŋuwo
+## Nu Mamlɛtɔwo
 
-- **Persistent storage le vevie.** Mègato *persistent: true* ŋu o alo nàzã *beta2* class o. Zã *beta3*.
-- **Sync ƒe gɔmedzedze le blewu.** Miɖe asi. Esia menye vodada o na blockchain ɣaɣla dzesi ŋɔŋlɔwo.
-- **Na wò gakotoku nanɔ kple ga.** Akpaɖeɖewo atu le eɖokui si ne AKT do vɔ.
-- **Backups mewɔa eɖokui si o.** Ne data la le vevie na wò la, bu be wòate ŋu abu eye nàɖo ɖe eŋu.
-- **RPC ƒe dedie le vevie ŋutɔ.** Mèɖe RPC fia na internet meɖe dedie ƒe mɔnyuiwo o.
-- **Woɖoa zcash-params ɖe cache me.** Dɔwɔwɔ gbãtɔ aɖo cryptographic parameters ~2GB. Esia menye vodada o eye wòdzɔa zi ɖeka ko.
+- **Nudzraɖoƒe si gale le vevi.** Mègbe *persistent: true* o alo mèzã *beta2* class o. Zã *beta3*.
+- **Sync gɔmedzedze le blewu.** Ɖo wò dzi ɖi. Esia menye kuxi o na blockchain ƒe ɣaɣla dzesi ŋɔŋlɔwo.
+- **Na wò gakotoku nanɔ ga me.** Ɖoɖowo tutu le eɖokui si ne AKT yi vɔ na wò.
+- **Backupwo menye automatic o.** Ne nyawo la le vevi na wò la, bu be woate ŋu abu wo ƒe vɔe eye nàɖo ɖe eŋu.
+- **RPC ƒe dedienɔnɔ le vevi ŋutɔ.** Mèɖe RPC fia na internet o ne dedienɔnɔ ƒe mɔnu nyuiwo mele o.
+- **zcash-params woɖoa cache me.** Duame gbã la wɔa ɣaɣlaŋlɔŋlɔ ƒe parameter ~2GB ƒe download. Esia menye kuxi o eye wòwɔa zi ɖeka ko.

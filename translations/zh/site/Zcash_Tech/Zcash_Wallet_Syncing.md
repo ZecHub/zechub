@@ -1,95 +1,135 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Zcash_Wallet_Syncing.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="编辑页面"/>
 </a>
 
-# Zcash 钱包 [Wallet] 同步
+# Zcash 钱包同步
 
-## TL;DR
+> 同步是钱包查找自身屏蔽资金的方式。同步很慢，因为 Zcash 不能让服务器代为查找，因此每个钱包都必须自行完成一部分工作。
 
-* 由于屏蔽 [shielded] Zcash 交易 [transactions] 会隐藏其详细信息，服务器无法像查询 Bitcoin 或 Ethereum 等透明 [transparent] 货币那样，直接查找钱包的余额。
-* 轻钱包会从专用服务器（lightwalletd）下载小型"紧凑区块 [compact blocks]"，并使用自己的私钥自行解密相关数据。
-* 解密和处理这些区块需要时间，因此钱包会使用更快的同步方法，让你能更早使用资金。
-* 值得注意的方法包括：Warp Sync（YWallet）、先支付后同步 [Spend-before-sync]（Zcash Mobile Wallet SDK V2）、Blaze Sync（Zecwallet）以及提议中的 DAGSync。
-* 这些方法通常以额外的内存或处理能力换取更快的同步速度。
+## 简要说明
 
-## 核心说明 [Core Explanation]
+- 服务器无法像查询 Bitcoin 那样查找屏蔽余额，因为屏蔽交易会隐藏详细信息。
+- 轻钱包会从 lightwalletd 之类的服务器下载小型紧凑区块，并在本地使用自己的密钥解密相关数据。
+- 解密和处理这些区块需要时间，因此钱包会采用更快的策略，让你能尽早进行支付。
+- 这些策略大多以占用更多内存或处理能力来换取速度。
 
-### Zcash 同步的工作原理
+## 为什么同步很难
 
-Zcash 使用零知识 [zero-knowledge] 证明 [proofs] 来保护交易详细信息，使其不被未经授权的各方获取。这种隐私 [privacy] 使轻钱包的同步更加困难，因为它们不会在本地存储完整 blockchain，而是依赖服务器提供必要的信息。对于 Bitcoin 或 Ethereum，服务器可以索引 blockchain 并快速返回账户数据。但对于 Zcash，服务器无法看到交易详细信息。那么，轻钱包如何在不自行下载和解密整个 blockchain 的情况下同步其余额和历史记录？
+Zcash 使用零知识证明向外部人士隐藏交易详情。可以把链想象成一个装满上锁盒子的巨大邮件室。使用透明币时，办事员可以读取标签，告诉你哪些盒子属于你。使用 Zcash 时，标签是隐藏的，因此钱包必须拿着你的密钥，悄悄地逐个尝试这些盒子。
 
-Zcash 通过结合多种方法解决了这个问题。它设有专用服务器 lightwalletd，该服务器从全节点 [full node] 筛选数据，并仅保留识别交易所需的数据。这些数据称为紧凑区块，且比原始区块小得多。轻钱包首先从 lightwalletd 服务器下载这些紧凑区块，然后使用私钥解密它们。
+轻钱包不会存储完整的 blockchain。它依赖服务器，但服务器看不到交易详情，因此无法回答"我的余额是多少？"。Zcash 通过拆分工作来处理这个问题：
 
-即使只是解密和处理这些紧凑区块，也可能需要大量时间，尤其是在每个区块中包含许多交易时。因此，钱包会使用不同方法加快同步速度，让你能够尽快使用资金。
+1. **紧凑区块。** lightwalletd 之类的服务器从全节点获取数据，只保留钱包识别自身交易所需的内容。这些紧凑区块比完整区块小得多。
+2. **本地解密。** 钱包下载紧凑区块，并尝试用自己的密钥解密每个屏蔽输出。能解密的就是钱包收到的支付。这种方法称为试解密。
+3. **本地记账。** 要花费一个 note，钱包还会保存一个 witness，也就是证明该 note 位于 commitment 树中的证明。保持 witness 为最新状态也是同步工作的一部分。
 
-## 视觉化 / 类比
+<div className="my-5 mx-auto" style={{ maxWidth: 640 }}><img src="/content-images/wallet-sync-merkle-tree.svg" alt="Merkle树：8 笔交易分别进行哈希，然后两两组合并进行哈希，最终得到单个根哈希" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
-将 blockchain 想象成一间装满上锁箱子的巨大收发室。对于透明货币，收发室职员可以读取标签，并立刻告诉你哪些箱子属于你。对于 Zcash，标签被隐藏了——因此你的钱包必须带着密钥，悄悄自行检查箱子，以找出它能够打开的箱子。以下同步方法是更快检查这些箱子的不同策略。
+即使是紧凑区块，处理起来也需要时间，尤其是区块包含很多交易时。下文介绍的每种方法都能以不同方式缩短等待时间。服务器端内容请参阅 [轻钱包节点](/zcash-tech/lightwallet-nodes)。
 
-## 深入探讨 [Deep Dive]
+## 各种方法一览
 
-### Warp Sync
+| 方法 | 核心思路 | 应用位置 | 状态 |
+|---|---|---|---|
+| 非线性扫描和同步前花费 | 优先扫描最可能包含可花费 note 的区段 | Zcash Android SDK（不稳定功能）、Zingo 的 [Pepper 同步](/zcash-tech/pepper-sync) | Pepper 同步功能已发布；README 中提到 SDK 功能仍在开发中 |
+| Slipstream | 并行获取区块、使用稀疏 commitment 树和写后持久化 | 由 Znewco 发布，该公司是 Zodl 的开发方（AGPL-3.0） | 已发布，基准数据由项目自行报告 |
+| Warp Sync | 重新实现试解密、降低 witness 更新成本，并在服务器端过滤垃圾交易 | Ywallet，以及 Zkool（"Warp Sync 2"） | Ywallet 已停止维护；Zkool 的说法来自其自身 |
+| Blaze Sync | 从最新区块开始向前扫描，并行运行同步阶段 | Zecwallet | 历史方案：维护者于 2022 年退居幕后 |
+| DAGSync | 从已知 note 沿着支出链，追踪到当前未花费的 note | Jack Grigg (str4d) 于 2022 年 7 月提出的方案 | 提案；尚未确认是否已上线 |
+| 匿名检索 | 只获取自己的数据，同时隐藏查询内容 | [PIR](/zcash-tech/private-information-retrieval)、[Tachyon](/zcash-tech/project-tachyon)、OMR | 研究中 |
 
-Warp sync 是 YWallet 的一项功能，它会跳过解密和处理每个紧凑区块的中间步骤，直接跳至最终结果。
+## 同步前花费和非线性扫描
 
-为此，它使用数学和密码学，在不经历每一步的情况下计算最终结果。
+同步前花费让你打开钱包后不必等待完整同步，就能很快花费资金。它通过非线性顺序扫描区块来实现这一点。钱包不会从最旧区块开始，按顺序处理整条链，而是扫描多个区段，通常会在旧区块仍在下载时优先查找近期交易。如果找到近期未花费的 note，就能立即花费。代价是多占用一些内存和处理能力。
 
-Warp sync 每秒可以处理数千个区块，远快于通常的同步方法。这意味着即使账户中有数十万笔交易和收到的 note，YWallet 用户也能享受快速流畅的性能。
+Zcash Android SDK README 在不稳定功能中列出了"同步前花费"算法，说明其紧凑区块处理器会以非线性顺序处理来自 lightwalletd 服务器的区块，并指出此功能仍在开发中。同一份 README 还包含停止支持通知，称 4.0.0 版是该 SDK 的最终版本，因此请确认你的钱包使用的是哪个 SDK。
 
-除了这种跳过步骤的技术外，YWallet 还可以同时处理多个区块，将负载分配到可用硬件上，使过程更快。
+Zingo 的 [Pepper 同步](/zcash-tech/pepper-sync) 是这一思路的已发布实现。它的 crate 会为区块区段设置优先级，并优先扫描最高优先级的区段，而且可以暂停和恢复。
 
-在 [Warp Sync](https://ywallet.app/warp/) 上阅读更多内容
+## Slipstream
 
-> 此处将 Warp sync 描述为一种同步技术。Ywallet 本身已不再维护，也不会针对 Ironwood 更新，因此它不是如今应安装的钱包。
+Slipstream 是一个用于 Zcash 轻钱包的开源同步引擎，使用 Rust 编写，由 Znewco, Inc.（Zcash 开发实验室）在 GitHub 上的 zodl-inc 组织维护。它将密码学和钱包逻辑交由未经修改的 librustzcash crates 处理，并负责协调工作：并行获取区块、使用稀疏 commitment 树、写后持久化、跟随链尖端，以及 Tor 传输策略。README 称，它生成的钱包数据库与参考实现路径生成的数据库相同。
 
-### 先支付后同步
+README 收录了一个钱包在 4 台设备上的基准数据。在搭载 M4 芯片的 MacBook Pro 上，同步用时约 20 秒，而参考 SDK 用时 22 分 30 秒；在 2016 年款 iPad 上，同步用时 4 分 43 秒，而参考 SDK 用时 1 小时 4 分钟。这些数据来自项目自身测量，并非独立测试，而且会因钱包和设备而异。该项目采用 AGPL-3.0-only 许可证，也提供商业许可证。
 
-先支付后同步是 Zcash Mobile Wallet SDK V2 中的一项新功能，允许用户在打开钱包后立即支付资金，无需等待完整的钱包同步。该功能可加快发现钱包可支付余额的速度，并改善用户体验。
+另外，ZecHub 在 2026 年 6 月 25 日发布的新闻简报中称，Zodl 3.6.0 版可以从当前链尖端同步新钱包，并跳过不必要的扫描。
 
-先支付后同步通过使用紧凑区块同步算法来实现，该算法以非线性顺序处理来自 lightwalletd 服务器的区块。这意味着钱包无需等待一个区块完全处理后再继续，而是可以使用稍多的内存和处理能力来扫描 blockchain 的不同部分。通常，它会扫描不同范围，在下载和处理较旧区块的同时查找较新的交易。如果发现最近且未支付的 note，它将立即可用。
+## Warp Sync
 
-<a href="">
-    <img src="/content-images/363d08df-b7b7-461b-a386-251d9ad702ca-a857cd8385.webp" alt="" width="140" height="150"/>
-</a>
+Warp 是 Ywallet 开发者 Hanh 编写的同步引擎。Hanh 于 2024 年 9 月 6 日在 Zcash 社区论坛宣布该引擎开启早期体验，目的是替换 Ywallet 中的同步引擎。根据相关帖子，Warp 重新实现了试解密；在更新 witness 时，不再发送和哈希垃圾 note commitment；还使用服务器端垃圾交易过滤器，丢弃输出数量超过 32 个的交易。它还会把较大的区块区段拆分成更小的部分。
 
-### Blaze Sync
+作者在自己的测试中使用本地服务器，在 Mac Air M1 上从 Sapling 激活开始同步一个钱包，用时约 5 分钟；没有启用垃圾交易过滤器时则用时 1 小时 26 分。论坛上一名用户报告称，使用远程服务器时，在一台 Intel i7 上用时约 8 分钟。在该测试中，过滤器还错误地丢弃了 7 笔交易，这说明了过滤所带来的取舍。这些数据来自开发者和用户，并非独立基准测试。请参阅 [论坛帖子](https://forum.zcashcommunity.com/t/warp-the-next-engine-for-ywallet/48722) 和 [Warp Sync](https://ywallet.app/warp/)。
 
-Blaze sync 由 Zecwallet 团队开发，是一种适用于轻钱包的同步算法。它从最高、最新的区块开始，向后扫描 blockchain。
+> Ywallet 已停止维护，也不会为 Ironwood 更新，因此现在不应安装这个钱包。它的后继项目是 Zkool，该项目称自己是 Ywallet 的后继者，并表示使用"Warp Sync 2"进行同步。速度说法来自开发者自身。
 
-这使钱包能够先找到已支付的 note，再找到收到的 note，同时无需等待完整同步过程结束，即可提供之前未支付的 note。
+## Blaze Sync
 
-此外，它通过将同步组件彼此解耦——下载区块、执行试探性解密以及更新见证——并行处理它们，来使用乱序同步 [Out-of-Order Sync]。这会占用更多内存和 CPU 资源，但可将同步速度提高 5 倍。
+Blaze Sync 由 Zecwallet 团队开发，从最新区块开始，反向扫描 blockchain。这样钱包就能先找到已花费的 note，再找到收到的 note，并在完整同步结束前让未花费的 note 可以使用。它还将同步阶段（下载区块、试解密和更新 witness）拆开并行运行，以占用更多内存和 CPU 换取速度。这是一个历史方案：2022 年 5 月，Zecwallet 的维护者宣布退居幕后，并表示如果没有新团队接手，钱包将在随后 6 个月内停止维护（[论坛帖子](https://forum.zcashcommunity.com/t/future-of-zecwallet/41681)）。2022 年 6 月，社区在 zingolabs 组织下推出了一个分支。
 
-### DAGSync
+## DAGSync
 
-DAGSync 是一种提议中的同步算法，旨在通过加快同步来改善 Zcash 屏蔽钱包的用户体验。
+DAGSync 是 Jack Grigg (str4d) 于 2022 年 7 月 20 日提出的钱包同步算法。钱包的交易构成有向无环图（DAG）：资金从源交易流经支出，最终形成未花费的 note。DAGSync 不再按顺序扫描整条链，而是从已知 note 沿着支出链追踪到钱包当前的未花费 note，并使用定向解密。其目标是尽早给出可花费余额的下限，之后再确定完整余额。发布该方案时，帖子称 ECC 核心团队正在 Zcash Rust crates 中实现此算法。帖子没有说明是否已上线，本页面也无法确认。请参阅 [原始帖子](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/)。
 
-它使用 [有向无环图 Directed Acyclic Graph (DAG)](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/) 来表示 Zcash 钱包中 note、见证和 nullifier 之间的依赖关系。
+<div className="my-5 mx-auto" style={{ maxWidth: 380 }}><img src="/content-images/wallet-sync-dag.svg" alt="由 5 个节点组成的有向无环图，节点标记为 a 到 e，箭头只向前指向，绝不会返回某个节点" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
-DAG 是一种由节点 [nodes] 和边组成的数据结构，其中每条边都有一个方向，用于表示两个节点之间的关系。DAG 没有环，这意味着无法从一个节点出发，沿着边返回同一节点。
+## 25 秒区块会拖慢同步吗？
 
-<a href="">
-    <img src="/content-images/eee7e08d-5c98-4c88-a48e-12f7a92a195f-316493530f.webp" alt="" width="110" height="230"/>
-</a>
+NU7 将目标区块时间从 75 秒缩短到 25 秒，因此钱包看到的区块数量增加到 3 倍。一项针对 25 秒提案发布的社区基准测试，在 iPhone 17 模拟器上使用 Zodl 的 Swift SDK（v0.18.1-beta），并以包含真实主网交易的模拟 lightwalletd 测量扫描时间。在 Orchard 操作数量相同的情况下，区块数量增加到 3 倍使扫描时间增加了约 18 毫秒（约 2%），作者据此认为扫描成本取决于操作数量，而非区块数量。作者是该提案的共同撰写者，测试使用模拟器而非真实设备，而且没有测量下载时间，因此应将其视为有限的测试结果（[HackMD](https://hackmd.io/@FK8-oLpkSJ6U-VQEemQY7A/HkqDYuy2bg)）。
 
-## 实际影响 [Practical Implications]
+## 除了加快扫描之外
 
-有趣的是，所有这些机制都旨在解决 Zcash Security 在其关于 [可扩展私密消息传递 Scalable Private Messaging](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/) 的文章中提出的问题，以及它与私密支付系统之间的关系。有些机制甚至会进一步从服务器下载所有备忘录 [memo] 数据，但地址专属的数据除外，以少量额外资源为代价提升隐私。
+加快扫描速度仍意味着钱包需要处理大量数据。两项工作尝试避免这种情况。
 
-此外，Zcash Foundation 一直在研究其他替代方案，以改善轻钱包的性能。[遗忘消息检索 Oblivious Message Retrieval (OMR)](https://zfnd.org/oblivious-message-retrieval/) 就是一个例子，基金会一直在研究这一构造，"以确定它是否能为近期影响 Zcash 钱包用户的性能问题提供潜在解决方案。"
+- **匿名检索。** Zcash Foundation 研究了 [匿名消息检索（OMR）](https://zfnd.org/oblivious-message-retrieval/)，以了解它能否解决影响钱包用户的近期性能问题。[隐私信息检索](/zcash-tech/private-information-retrieval)允许钱包获取某个项目，同时不让服务器知道它查询的是哪一项。
+- **将支付详情移到链下。** [项目 Tachyon](/zcash-tech/project-tachyon) 提议停止使用 blockchain 传递支付密钥，这样钱包就完全不必进行试解密。该方案尚未上线。
 
-## 常见错误 [Common Mistakes]
+Zcash Security 关于 [可扩展的私密消息传递](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/)的帖子也阐述了同一问题。有些钱包还会下载所有备忘录数据，只排除属于某个地址的数据，以额外的资源消耗换取更好的隐私。
 
-**假设 lightwalletd 服务器知道你的余额。** 服务器只会提供紧凑区块；你的钱包会使用自己的密钥在本地解密并解释它们。
+## 常见误解
 
-**过早停止同步。** 有些方法会在完整同步完成前提供最近可支付的资金，但较早的历史记录和 note 可能仍在处理中。
+- **以为服务器知道你的余额。** 服务器只负责发送紧凑区块。钱包会使用你自己的密钥在本地解密和解析区块。
+- **过早停止同步。** 有些方法会在同步完成前让近期可花费的资金可以使用，但较早的历史记录和 note 可能仍在处理中。
+- **拿 Zcash 的同步速度和透明链的同步速度比较。** 速度较慢可能是保护隐私所需的代价。钱包会自行完成本该由公开币种的服务器读取你的公开账户后代为完成的工作。
 
-**将 Zcash 同步直接与透明链同步进行比较。** 较慢的路径可能是保护隐私的代价，而非缺陷——钱包正在执行原本由公开货币服务器通过公开读取你的账户来完成的工作。
+## 常见问题
 
+<FaqItem q="为什么我的钱包同步要花这么长时间？">
 
-## 相关页面 [Related Pages]
+钱包必须自行尝试解密屏蔽输出，所需工作量取决于链的规模，而不是你收到多少笔支付。如果钱包有一段时间没有打开，就需要补上更多数据。
 
-- [轻钱包节点 Lightwallet Nodes](/zcash-tech/lightwallet-nodes) — 轻钱包所依赖的 lightwalletd 基础设施。
-- [Viewing Key](/zcash-tech/viewing-keys) — 钱包用来检测和解密自身 note 的密钥。
-- [Pepper Sync](/zcash-tech/pepper-sync) — 另一种 Zcash 钱包同步方法。
-- [FROST](/zcash-tech/frost) — 屏蔽 ZEC 的分布式签名授权。
+</FaqItem>
+
+<FaqItem q="同步时服务器会知道我的余额吗？">
+
+不会。服务器会发送紧凑区块，但看不到哪些输出能由你的密钥解密。轻钱包服务器仍可观察到的信息，请参阅 [轻钱包节点](/zcash-tech/lightwallet-nodes)页面。
+
+</FaqItem>
+
+<FaqItem q="同步完成前可以花费资金吗？">
+
+对于使用非线性扫描的钱包，可以，但只能花费钱包已经找到的 note。较早的历史记录可能仍在加载。
+
+</FaqItem>
+
+<FaqItem q="同步速度会变快吗？">
+
+有多个团队正在努力改进同步速度，一些团队也会发布基准数据，但这些数据由项目自身提供。匿名检索和 Tachyon 等完全避免扫描的方法仍处于研究或提案阶段，尚未上线。
+
+</FaqItem>
+
+## 相关页面
+
+- [轻钱包节点](/zcash-tech/lightwallet-nodes) - 轻钱包所依赖的 lightwalletd 基础设施
+- [查看密钥](/zcash-tech/viewing-keys) - 钱包用于检测和解密自身 note 的密钥
+- [Pepper 同步](/zcash-tech/pepper-sync) - Zingo 的同步引擎，支持非线性扫描
+- [隐私信息检索](/zcash-tech/private-information-retrieval) - 获取数据时不透露查询内容
+- [项目 Tachyon](/zcash-tech/project-tachyon) - 一项取消试解密的提案
+- [钱包起始区块高度](/using-zcash/wallet-birthday-height) - 恢复钱包时开始扫描的区块
+- [FROST](/zcash-tech/frost) - 用于屏蔽 ZEC 的分布式签名权限
+
+## 资源
+
+- [Slipstream：GitHub](https://github.com/zodl-inc/slipstream)
+- [DAGSync：面向图结构的 Zcash 钱包](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/)
+- [匿名消息检索](https://zfnd.org/oblivious-message-retrieval/)
+- [可扩展的私密货币需要可扩展的私密消息传递](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/)

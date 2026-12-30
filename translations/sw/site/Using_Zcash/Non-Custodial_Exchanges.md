@@ -94,7 +94,8 @@ Masharti hubadilika, kwa hiyo soma matoleo ya sasa kabla ya kubadilisha kiasi ki
 - **Anza na programu unayotumia.** Hicho ndicho kituo chako kikuu cha mawasiliano. Masharti ya API ya 1Click yanasema Intents Technology haina uhusiano wa moja kwa moja na watumiaji wa programu zilizojengwa juu yake.
 - **NEAR Intents:** masharti na sera ya faragha katika near.com/terms na near.com/privacy, pamoja na [masharti ya API ya 1Click](https://docs.near-intents.org/security-compliance/terms-of-service) na [hatari na uzingatiaji](https://docs.near-intents.org/security-compliance/risk-and-compliance).
 - **Ufuatiliaji na msaada:** tafuta kubadilisha kwenye [NEAR Intents Kivinjari](https://explorer.near-intents.org) au uliza katika [NEAR Intents Telegram](https://t.me/near_intents).
-- **Marejesho:** kubadilisha kilichoshindikana kinaweza kutumwa tena kwenye anwani ya kurejeshewa fedha uliyotoa, lakini masharti ya near.com yanasema kurejeshewa fedha hakuhakikishwi. Masharti ya 1Click pia yanasema maombi ya kurejesha kwa makosa ya watumiaji yaliyo chini ya USD 300 hayazingatiwi.
+- **THORChain miamala ya kubadilisha na amana za daraja la Omni:** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) hupokea kitambulisho cha muamala au anwani ya Zcash na kuonyesha kilichotokea. Ni huduma ya bure, isiyohitaji funguo na ya kusoma pekee.
+- **Marejesho:** kubadilisha kulikoshindikana kunaweza kutumwa tena kwenye anwani ya kurejeshewa fedha uliyotoa, lakini masharti ya near.com yanasema kurejeshewa fedha hakuhakikishwi. Masharti ya 1Click pia yanasema maombi ya kurejesha kwa makosa ya watumiaji yaliyo chini ya USD 300 hayazingatiwi.
 
 Sasa, hebu tuchunguze machache ya masoko yasiyohifadhiwa na mtu mwingine yanayofikika ambayo hurahisisha biashara ya Zcash. Kutumia majukwaa haya kutakupa njia rahisi ya kupata sarafu zaidi za Zcash.
 
@@ -115,13 +116,13 @@ Kama ilivyo kwa uamuzi wowote wa kifedha, wafanyabiashara wanapaswa kutathmini k
 
 ## Kurasa Zinazohusiana
 
-- [Soko la kubadilishana sarafu lililogatuliwa](/using-zcash/dex) [DEX]: masoko ya kubadilishana sarafu yasiyohifadhiwa na mtu mwingine yanayounga mkono ZEC.
-- [Kubadilisha kwa kati](/using-zcash/centralized-swaps) [Centralized Swaps]: huduma za kubadilisha papo hapo zinazofanya kazi bila akaunti ya soko la kubadilishana sarafu.
-- [Masoko ya kubadilishana sarafu yanayohifadhiwa na mtu mwingine](/using-zcash/custodial-exchanges) [Custodial Exchanges]: masoko ya kubadilishana sarafu yanayoshikilia fedha zako katika akaunti.
-- [Mabwawa ya faragha](/using-zcash/shielded-pools) [Shielded Pools]: ambamo ZEC yako huwa ya faragha baada ya kubadilisha.
-- [Anwani zilizounganishwa](/using-zcash/unified-addresses) [Unified Addresses]: anwani ya `u1` ambayo pochi nyingi hukupa ili upokee ZEC.
+- [Masoko ya kubadilishana sarafu yaliyogatuliwa](/using-zcash/dex): masoko ya kubadilishana sarafu yasiyohifadhiwa na mtu mwingine yanayounga mkono ZEC.
+- [Kubadilisha sarafu kupitia huduma za kati](/using-zcash/centralized-swaps): huduma za kubadilisha papo hapo zinazofanya kazi bila akaunti ya soko la kubadilishana sarafu.
+- [Masoko ya kubadilishana sarafu yanayohifadhiwa na mtu mwingine](/using-zcash/custodial-exchanges): masoko ya kubadilishana sarafu yanayohifadhi fedha zako katika akaunti.
+- [Mabwawa ya Faragha](/using-zcash/shielded-pools): ambamo ZEC yako huwa ya faragha baada ya kubadilisha.
+- [Anwani zilizounganishwa](/using-zcash/unified-addresses): anwani ya `u1` ambayo pochi nyingi hukupa ili upokee ZEC.
 - [Solana ZEC hadi Anwani ya Faragha](/using-zcash/solana-zec-to-shielded): kuhamisha ZEC kutoka Solana hadi kwenye anwani ya faragha.
 - [Kutumia ZEC kwa Faragha](/guides/using-zec-privately): cha kufanya na ZEC yako inapowasili.
-- [Nani Anaweza Kuona Malipo Yako ya Zcash](/start-here/who-can-see-your-zcash-payment): kinachobaki kuonekana kwa kila upande wa malipo.
+- [Nani Anaweza Kuona Zcash Payment Yako](/start-here/who-can-see-your-zcash-payment): kinachobaki kuonekana kwa kila upande wa malipo.
 
 **Ilisasishwa mara ya mwisho:** Oktoba 2026

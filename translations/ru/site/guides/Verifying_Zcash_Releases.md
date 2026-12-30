@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/guides/Verifying_Zcash_Releases.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 # Проверка релизов Zcash
@@ -18,7 +18,7 @@
 
 ## Почему для Zcash это особенно важно
 
-Подменённый бинарный файл кошелька может украсть spending key или viewing key. В отличие от скомпрометированного пароля, такая потеря необратима: нет ни отката, ни чарджбэка, ни службы поддержки. Shielded-транзакции защищают то, что происходит *в блокчейне* — но вообще никак не защищают, если используемое вами ПО было подменено ещё до того, как дошло до вас.
+Подменённый бинарный файл кошелька может украсть ключ расходования или ключ просмотра. В отличие от скомпрометированного пароля, такая потеря необратима: нет ни отката, ни чарджбэка, ни службы поддержки. Защищённые транзакции защищают то, что происходит *в блокчейне* — но вообще никак не защищают, если используемое вами ПО было подменено ещё до того, как дошло до вас.
 
 Это один из немногих путей атаки, при котором гарантии приватности самого протокола просто не имеют значения. Проверка — это тот слой, который закрывает этот риск.
 
@@ -176,13 +176,13 @@ Subject Alternative Name — это идентичность. Там указа�
 
 | Поле | Значение для v6.3.0 |
 |---|---|
-| OIDC issuer | `https://token.actions.githubusercontent.com` |
-| Source repository | `https://github.com/ZcashFoundation/zebra` |
-| Build commit | `f5c5277fe41eba9c74f37098738f93f35dd70d60` |
-| Ref | `refs/tags/v6.3.0` |
-| Runner environment | `github-hosted` |
-| Workflow run | `.../actions/runs/31424510487/attempts/1` |
-| Repository visibility | `public` |
+| Издатель OIDC (OIDC issuer) | `https://token.actions.githubusercontent.com` |
+| Репозиторий исходного кода (Source repository) | `https://github.com/ZcashFoundation/zebra` |
+| Коммит сборки (Build commit) | `f5c5277fe41eba9c74f37098738f93f35dd70d60` |
+| Ссылка на ревизию (Ref) | `refs/tags/v6.3.0` |
+| Среда исполнителя (Runner environment) | `github-hosted` |
+| Запуск рабочего процесса (Workflow run) | `.../actions/runs/31424510487/attempts/1` |
+| Видимость репозитория (Repository visibility) | `public` |
 
 Каждое из этих значений можно проверить. Хеш коммита должен соответствовать тегу в репозитории; запуск workflow должен существовать и быть публичным.
 
@@ -219,9 +219,9 @@ local  digest : 3eb5de0634f637e793d0411b6c7108802a36e1219f9151803ecc6108fd0f59f6
 
 | Поле | Значение |
 |---|---|
-| Rekor log index | `2412071838` |
-| Entry type | `hashedrekord v0.0.1` |
-| Integrated at | 2026-08-10 19:43:09 UTC |
+| Индекс записи в журнале Rekor (Rekor log index) | `2412071838` |
+| Тип записи (Entry type) | `hashedrekord v0.0.1` |
+| Время добавления (Integrated at) | 2026-08-10 19:43:09 UTC |
 
 Именно это делает обнаружимым скрытое злоупотребление ключом. Подпись, которая никогда не появлялась в журнале или появилась в неправдоподобное время, — это сигнал, на который стоит реагировать. Сравните время интеграции с объявлением о релизе.
 
@@ -237,7 +237,7 @@ Zallet публикует другой набор артефактов:
 |---|---|
 | `zallet-<version>-<platform>.tar.gz` | архив с бинарным файлом |
 | `.tar.gz.asc` | отделённая GPG-подпись |
-| `.tar.gz.intoto.jsonl` | SLSA attestation происхождения |
+| `.tar.gz.intoto.jsonl` | Подтверждение происхождения по стандарту SLSA |
 | `.tar.gz.provenance.json` | метаданные происхождения |
 | `.tar.gz.sbom.spdx` | программная ведомость материалов |
 
@@ -334,7 +334,7 @@ GnuPG разделяет два вопроса:
 |---|---|---|
 | Отпечаток | `B1C9 095E AA18 48DB B54D 9DDA 1D05 FDC6 6B37 2CFE` | `0338 34DD 49DE CF9D BB99 34BC 6C93 CA8E 58E2 6AB1` |
 | UID | Zcash Master Signing Key (ECC) `<sysadmin@z.cash>` | Zcash Open Development Lab (ZODL) `<sysadmin@zodl.com>` |
-| Тип | RSA 3072-bit, created 2023-06-19 | RSA 4096-bit, created 2026-03-23, expires 2028-03-22 |
+| Тип | RSA, 3072 бита, создан 2023-06-19 | RSA, 4096 бит, создан 2026-03-23, срок действия до 2028-03-22 |
 | Опубликован по адресу | `https://apt.z.cash/zcash.asc` | `https://apt.z.cash/zodl.asc` |
 
 Опубликованная хронология: новый ключ сгенерирован 2026-03-23, объявлен 2026-03-27, используется эксклюзивно с 2026-04-23, отзыв старого ключа ECC запланирован на 2026-06-23.
@@ -426,12 +426,12 @@ sha256sum zebrad-6.3.0-x86_64-unknown-linux-gnu.tar.gz tampered.tar.gz
 
 ## Часть 4 — Справочная таблица
 
-| Project | Releases published at | Method | Where the key comes from |
+| Проект | Где опубликованы выпуски | Способ проверки | Источник ключа |
 |---|---|---|---|
-| **Zebra** | `github.com/ZcashFoundation/zebra/releases` | `SHA256SUMS` + Sigstore bundle | Ключ не нужен — идентичность CI через GitHub OIDC |
-| **Zallet** | `github.com/zcash/zallet/releases` | Detached GPG `.asc`, SLSA provenance, SBOM | `apt.z.cash/zodl.asc` — основной `0338 34DD…58E2 6AB1`, подписывающий подключ `1FE9 9324…23F0 617F` |
-| **zcashd** | *retired* | — | Остановлен на блоке 3,417,100 2026-07-18. Не устанавливайте. |
-| **Zodl** (ранее Zashi) | App Store / Google Play; `zodl-inc` на GitHub | Store signing; standalone Android binaries GPG-signed | Ключ ZODL согласно заявлению о переходе |
+| **Zebra** | `github.com/ZcashFoundation/zebra/releases` | Файл контрольных сумм и комплект Sigstore (`SHA256SUMS` + Sigstore bundle) | Ключ не нужен — идентичность CI через GitHub OIDC |
+| **Zallet** | `github.com/zcash/zallet/releases` | Отделённая GPG-подпись, сведения о происхождении SLSA и перечень компонентов (Detached GPG `.asc`, SLSA provenance, SBOM) | `apt.z.cash/zodl.asc` — основной `0338 34DD…58E2 6AB1`, подписывающий подключ `1FE9 9324…23F0 617F` |
+| **zcashd** | *выведен из эксплуатации* | — | Остановлен на блоке 3,417,100 2026-07-18. Не устанавливайте. |
+| **Zodl** (ранее Zashi) | App Store / Google Play; `zodl-inc` на GitHub | Подпись магазина; отдельные бинарные файлы Android подписаны GPG (Store signing; standalone Android binaries GPG-signed) | Ключ ZODL согласно заявлению о переходе |
 
 > **Примечание по названию:** в 2026 году Zashi был переименован в **Zodl** — сначала в App Store, затем в Google Play. Более старые руководства, где упоминается «Zashi», описывают ту же линейку кошельков.
 

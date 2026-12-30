@@ -1,140 +1,75 @@
-# <img src="/content-images/journalist-host-profession-interview-svg-2eb63ae5c9.svg" width="24" height="24" alt="Journalist icon"/> Configurazione della privacy per giornalisti con Zcash
+# Configurare la privacy dei giornalisti con Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Principiante - 7 min
-</span>
+<span>Intermedio - 8 min</span>
 
-## TL;DR
+Invia e ricevi pagamenti per lavori sensibili senza lasciare una traccia pubblica di chi ha pagato chi, quando e quanto. Questa guida è rivolta a giornalisti, investigatori, attivisti e chiunque altro possa esporre una fonte o un progetto tramite i propri pagamenti.
 
-- Usa indirizzi schermati per tutte le transazioni
-- Non esporre mai pubblicamente l'identità del portafoglio
-- Proteggi le fonti evitando pagamenti tracciabili
-- Usa i memo con attenzione per una comunicazione sicura
+> Zcash schermato nasconde i dettagli dei pagamenti sulla blockchain. Non nasconde chi sei sulla rete, ciò che un exchange sa di te o ciò che si trova sul tuo dispositivo. Leggi le limitazioni riportate sotto prima di farci affidamento.
 
-<br/>
+## Perché le criptovalute trasparenti sono rischiose per lavori sensibili
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> A chi è rivolto?
+Su una blockchain trasparente, chiunque venga a conoscenza di uno dei tuoi indirizzi può seguire il denaro: chi ti ha pagato, chi hai pagato, quando e quanto. Per un giornalista, questo può indirizzare un avversario verso una fonte, un collaboratore freelance o un cliente. Zcash payments schermato cifra il mittente, il destinatario e l'importo, perciò chi osserva la blockchain non può conoscere nessuno di questi dettagli.
 
-- Giornalisti
-- Investigatori
-- Attivisti
-- Individui ad alto rischio che gestiscono pagamenti sensibili
+## Cosa non protegge la schermatura
 
+- **La tua posizione sulla rete.** Il tuo wallet si connette a un server per sincronizzarsi, che può vedere il tuo indirizzo IP. Valuta di instradare il tuo wallet tramite Tor o una VPN affidabile.
+- **Il tuo account sull'exchange.** Un exchange che verifica la tua identità sa quando prelevi o depositi ZEC e per quale importo.
+- **Il tuo dispositivo.** Chiunque abbia accesso al tuo telefono o computer sbloccato, o alla tua frase di recupero, può vedere il tuo wallet.
+- **Ciò che dici fuori dalla blockchain.** Parlare di un pagamento o confermarlo pubblicamente ti collega a quel pagamento.
 
-<br/>
+## Cosa ti serve
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Il problema
+- Un wallet che supporti Zcash schermato. Consulta [Elenco dei portafogli](/wallets).
+- Un canale di comunicazione sicuro al di fuori della blockchain, ad esempio un'app di messaggistica con crittografia end-to-end.
+- Un dispositivo protetto con un codice di accesso robusto e una copia di backup crittografata della tua frase di recupero.
 
-I giornalisti affrontano:
-- Sorveglianza
-- Rischi di esposizione delle fonti
-- Tracciamento finanziario da parte di avversari
+## Come configurare
 
-Usare cripto trasparenti può rivelare:
-- Chi ti ha pagato
-- Chi hai pagato
-- Quando e quanto
+### Passaggio 1: Usa un wallet dedicato
 
-<br/>
+Tieni un wallet da usare solo per i lavori sensibili. Non usarlo per le spese personali e non trasferire fondi tra questo wallet e wallet associati al tuo nome.
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Perché Zcash?
+### Passaggio 2: Effettua transazioni solo verso indirizzi schermati
 
+Usa un indirizzo unificato con un ricevitore schermato e invia da schermato a schermato. Una transazione trasparente da una delle due parti rende pubblico l'importo sulla blockchain.
 
-Zcash offre:
-- Forte privacy finanziaria
-- Protezione per le transazioni sensibili
-- Rischio ridotto di collegare i giornalisti alle fonti
+### Passaggio 3: Paga le fonti con attenzione
 
-<br/>
+- Invia fondi dal tuo saldo schermato all'indirizzo schermato della fonte.
+- Usa un nuovo indirizzo per ogni persona, così un pagamento non può essere collegato a un altro.
+- Evita orari e importi regolari che potrebbero essere riconosciuti in seguito.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Cosa ti serve
+### Passaggio 4: Mantieni neutri i memo
 
-- Un portafoglio di Zcash con supporto schermato
-- Un canale di comunicazione sicuro (al di fuori della blockchain)
-- Disciplina operativa
+I memo sono crittografati, ma chiunque abbia il wallet del destinatario o la chiave di visualizzazione può leggerli. Non inserire mai nomi, luoghi o dettagli sensibili in un memo. Se ti serve, usa un riferimento neutro.
 
-<br/>
+### Passaggio 5: Adotta buone pratiche di sicurezza operativa
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Guida passo passo
+- Non associare la tua identità al wallet: nessun nome, email o alias collegato all'indirizzo.
+- Non confermare né discutere i pagamenti in pubblico.
+- Concorda i dettagli dei pagamenti tramite il tuo canale sicuro, non tramite la blockchain.
+- Fai una copia di backup offline della tua frase di recupero e tienila lontana dai tuoi dispositivi.
 
+## Errori comuni da evitare
 
-### Passo 1: crea un portafoglio dedicato
+- **Usare indirizzi trasparenti.** Gli importi e la cronologia diventano pubblici.
+- **Riutilizzare un unico indirizzo per più fonti.** Collega quei pagamenti tra loro.
+- **Inserire dati sensibili nei memo.** Chiunque abbia accesso al wallet può leggerli.
+- **Collegare il wallet alla tua identità pubblica.** Un singolo post pubblico può compromettere la tua privacy.
+- **Ricaricare il wallet direttamente da un exchange verificato.** L'exchange può vedere dove sono finiti i fondi.
 
-- Usa un portafoglio solo per il lavoro sensibile
-- Non mescolare con le transazioni personali
+## Correlati
 
-### Passo 2: usa solo indirizzi schermati
+- [Chi può vedere il tuo pagamento in Zcash](/start-here/who-can-see-your-zcash-payment)
+- [Invia denaro senza collegare l’identità](/zcash-use-cases/send-money-without-linking-identity)
+- [Portafogli](/wallets)
 
-- Effettua sempre transazioni usando indirizzi-z
-- Evita completamente le transazioni trasparenti
+## Progresso
 
+**Passaggio 8 di 8**
 
-### Passo 3: proteggi i pagamenti alle fonti
+Hai completato il percorso consigliato e sai come usare Zcash in privato in situazioni reali.
 
-Se paghi delle fonti:
-- Usa transazioni schermate (z → z)
-- Evita schemi temporali prevedibili
-- Non riutilizzare gli indirizzi
+## Passaggio successivo
 
-
-### Passo 4: fai attenzione con i memo
-
-- NON includere informazioni sensibili nei memo
-- Usa riferimenti neutri o in codice se necessario
-
-
-### Passo 5: mantieni la sicurezza operativa
-
-- Evita di collegare il portafoglio alla tua identità
-- Non confermare pubblicamente le transazioni
-- Usa canali separati per la comunicazione
-
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Errori comuni da evitare
-
-- Usare indirizzi trasparenti  
-- Riutilizzare gli indirizzi tra le fonti  
-- Includere dati sensibili nei memo  
-- Collegare il portafoglio a un'identità pubblica  
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Risultato
-
-Puoi:
-- Proteggere le tue fonti
-- Ridurre i rischi di sorveglianza
-- Mantenere la privacy finanziaria nel lavoro sensibile
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Correlati
-
-- [Chi può vedere il tuo pagamento Zcash](/start-here/who-can-see-your-zcash-payment)
-- [Invia denaro senza collegare l'identità](/zcash-use-cases/send-money-without-linking-identity)
-
- <br/>
-
-## <img src="/content-images/celebration-spark-svgrepo-com-bc98dec7c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="celebration icon"/> Completamento
-
-**Passo 6 di 6 — Completato**
-
-Hai raggiunto il livello più avanzato di utilizzo di Zcash.
-
-Ora comprendi:
-- Le transazioni private
-- La protezione dell'identità
-- La sicurezza operativa
-
-<br/> 
-
-## E adesso?
-
-- [Vai alla home page](/)
-- [Esplora i percorsi per sviluppatori](/developers)
-- [Contribuisci a ZecHub](/contribute/help-build-zechub)
-
-<br/> 
+- [Esplora tutti i casi d’uso](/zcash-use-cases/about)

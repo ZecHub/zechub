@@ -1,56 +1,58 @@
 [![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Secure_Messengers.md)
 
-# Wajumbe Salama
+# Programu Salama za Kutumiana Ujumbe
 
-## Usimbaji fiche kutoka mwisho hadi mwisho
+Programu salama ya kutumiana ujumbe huhakikisha kuwa maudhui ya mazungumzo yanasomeka tu na watu wanaoshiriki mazungumzo hayo. Ukurasa huu unaeleza manufaa ya usimbaji fiche kutoka mwanzo hadi mwisho (E2EE), mipaka yake, na njia nne za kutumiana ujumbe kwa faragha, ikiwemo kutuma jumbe zilizosimbwa kwa kutumia Zcash yenyewe.
 
-Kwa kuzingatia wajumbe salama, usimbaji fiche kutoka mwisho hadi mwisho [end-to-end encryption] ni mbinu ya usalama inayolinda mazungumzo. Jumbe zinaposafiri kutoka kifaa kimoja hadi kingine, hakuna mtu—ikiwa ni pamoja na programu ya mawasiliano unayotumia kutuma ujumbe na wahusika wengine—anayeweza kusoma jumbe husika. Aidha, watoa huduma wengi mashuhuri na wabunifu wa ujumbe kama Facebook, WhatsApp, na Zoom tayari wanatumia teknolojia ya usimbaji fiche kutoka mwisho hadi mwisho. 
+## Usimbaji fiche kutoka mwanzo hadi mwisho hufanya nini
 
-## Kwa nini E2EE ni muhimu?
+Kwa E2EE, jumbe husimbwa fiche kwenye kifaa cha mtumaji na kufumbuliwa tu kwenye kifaa cha mpokeaji. Mtoa huduma wa programu na mtu yeyote anayefuatilia mtandao wanaweza kusafirisha ujumbe, lakini hawawezi kuusoma.
 
-Kwa manufaa makubwa zaidi, teknolojia ya usimbaji fiche kutoka mwisho hadi mwisho ina jukumu muhimu katika hali zinazohitaji usalama wa data, zikiwemo sekta za fedha, mawasiliano, na huduma za afya. Huiruhusu mashirika kutii kwa urahisi kanuni na sheria za faragha ya data na usalama.
+- **Faragha.** Mpokeaji aliyekusudiwa pekee ndiye anayeweza kusoma maudhui, hata kampuni inayoendesha huduma haiwezi.
+- **Usalama.** Data iliyonaswa hubaki haisomeki inapokuwa safarini na kwenye seva za mtoa huduma, isipokuwa mtu awe na funguo.
+- **Udhibiti.** Unaamua ni nani anayehifadhi jumbe, faili na funguo zako.
 
-**Faragha ya Data**: Kwa usimbaji fiche kutoka mwisho hadi mwisho, ni mpokeaji aliyekusudiwa wa ujumbe au data pekee anayeweza kuifikia na kuifumbua. Hii inamaanisha kuwa hata mtoa huduma wa ujumbe, kama Facebook na WhatsApp, hawezi kusoma maudhui yake. Kiwango hiki cha juu cha faragha ya data ni muhimu kwa watumiaji na mashirika yasiyotaka taarifa nyeti kufichuliwa, iwe ni miamala ya kifedha, mawasiliano ya biashara, au mazungumzo ya faragha yanayohitaji kulindwa dhidi ya ufikiaji usioidhinishwa.
+> **Fahamu mipaka yake.** E2EE hulinda maudhui, si kila kitu kinachohusiana nayo. Kulingana na programu, mtoa huduma bado anaweza kuona nani anawasiliana na nani, wakati gani na kutoka wapi. Pia hailindi simu ambayo tayari imevamiwa, wala jumbe zilizohifadhiwa kwenye nakala rudufu isiyolindwa. Chagua programu kulingana na inachoficha, wala si kwa sababu tu inaitwa “iliyosimbwa fiche”.
 
-**Usalama wa Data**: Kiwango hiki imara cha teknolojia huruhusu data kulindwa dhidi ya uvujaji unaoweza kutokea, hata inapokuwa inasafirishwa au imehifadhiwa.
-Data inapopitia seva au intaneti, hukabiliwa na mambo mengi yanayoifanya iwe rahisi kunaswa kupitia ufikiaji usioidhinishwa, kama vile wavamizi wa mifumo. Kwa teknolojia ya usimbaji fiche kutoka mwisho hadi mwisho, data inayotumwa inaweza kunaswa lakini hubaki isiyosomeka mradi mtumaji au mpokeaji hana ufunguo wa usimbaji fiche. Hili linaweza kupunguza kiwango cha uvujaji wa data huku likihakikisha kuwa mawasiliano ya watu binafsi na mashirika yanabaki salama.
+## Ulinganisho wa chaguo
 
-**Imani na Udhibiti wa Mtumiaji**: Kwa usimbaji fiche kutoka mwisho hadi mwisho, watu binafsi na mashirika wanawezeshwa kuwasiliana kwa uhuru kwa sababu wanajua kuwa jumbe, faili, na taarifa nyingine nyeti zinalindwa dhidi ya ufikiaji usioidhinishwa. Vilevile, teknolojia hii husaidia kulinda watu binafsi na mashirika dhidi ya uingiliaji na ufuatiliaji wa serikali.
+| Chaguo | Akaunti inahitajika | Linafaa kwa nini | Mambo muhimu ya kujua |
+| --- | --- | --- | --- |
+| Zcash jumbe zilizosimbwa fiche | Pochi ya Zcash | Madokezo mafupi ya faragha yanayotumwa pamoja na malipo ya faragha | Baiti 512 kwa kila muamala, ada ndogo, na uwasilishaji huchukua angalau block moja |
+| Signal | Nambari ya simu ili kujisajili | Mazungumzo na simu za faragha za kila siku | Bure; majina ya watumiaji hukuwezesha kuepuka kushiriki nambari yako na watu unaowasiliana nao |
+| Bison Relay | Hakuna | Kutumiana ujumbe bila akaunti na kwa metadata chache | Kila ujumbe unaotumwa na kupokewa hulipiwa kivyake kupitia Mtandao wa Lightning wa Decred |
+| Session | Hakuna (hakuna simu wala barua pepe) | Mazungumzo yenye metadata chache na uelekezaji wa onion | Matatizo ya ufadhili mwaka 2026; tazama dokezo hapa chini |
 
-### Baadhi ya Wajumbe Salama Maarufu
+## Jumbe zilizosimbwa fiche za Zcash
 
-**Zcash Jumbe Zilizosimbwa Fiche**
-
-Zcash Pochi (wallets) zinazotumia jumbe za faragha (shielded memos) huwaruhusu watumiaji kuambatisha jumbe zilizosimbwa fiche kwenye malipo ya faragha. Kila tokeo la faragha (shielded output) lina sehemu yake ya ujumbe ya baiti 512; hiki si kiwango kimoja cha baiti 512 kwa muamala mzima. Tazama [Jumbe](/using-zcash/memos) kwa muundo wa maandishi na pochi zinazoziunga mkono. Ada za miamala hulipwa kwa ZEC, na [ZIP 317](https://zips.z.cash/zip-0317) inafafanua ada ya kawaida inayotegemea ugumu wa muamala. Gharama kwa dola za Marekani pia hubadilika kulingana na kiwango cha ubadilishaji cha ZEC, kwa hivyo ada iliyo chini ya senti 1 ya Marekani haihakikishwi. Kagua makadirio ya ada yanayotolewa na pochi kabla ya kutuma. Kufika kwa ujumbe kunategemea usambazaji wa muamala kwenye mtandao, sera ya uthibitisho na usawazishaji wa pochi ya mpokeaji; si gumzo la papo hapo.
-
-Ijaribu: https://z.cash/wallets 
+Pochi za kompyuta na simu za Zcash zinaweza kutuma ujumbe uliosimbwa fiche pamoja na muamala wa faragha. Ujumbe unaweza kuwa na hadi baiti 512, na ada ni chini ya senti moja ya Marekani. Kwa sababu ya jinsi miamala ya faragha inavyotambuliwa na jinsi blocks zinavyozalishwa mara kwa mara, ujumbe unaweza kuchukua dakika moja au zaidi kufika.
 
 ![Zcash Encrypted Memos](/content-images/Zcash-1177103374-7bca37eb4d.webp)
 
-**Programu ya Signal**
+Pata pochi kwenye [z.cash/wallets](https://z.cash/wallets).
+
+## Signal
+
+Signal ni programu ya bure na rahisi kutumia ya kutumiana ujumbe yenye usimbaji fiche kutoka mwanzo hadi mwisho. Haihitaji uzoefu wa awali, na ni chaguo zuri la msingi kwa watu wengi wanaotaka mazungumzo na simu za faragha.
 
 ![Signal App](/content-images/signal-app-logo-scaled-454032876-81b24a0421.webp)
 
-Mjumbe binafsi wa Signal ni programu salama ya ujumbe yenye faragha ya data ya kiwango cha juu. Programu ya mjumbe binafsi wa Signal ni ya bure na rahisi kutumia; watumiaji hawahitaji uzoefu wowote wa awali. Programu ya Signal ina teknolojia ya usimbaji fiche kutoka mwisho hadi mwisho inayohakikisha mawasiliano yako ni ya faragha kabisa. Mtu yeyote anayetaka kutuma jumbe binafsi kwa usalama anapaswa kuzingatia kutumia programu ya mjumbe binafsi wa Signal kwa sababu itapunguza kwa kiasi kikubwa hatari zako za usalama wa mtandao na alama yako ya data.
+[Pakua Signal](https://signal.org/download/)
 
-Ijaribu: [https://signal.org/download/](https://signal.org/download/)
+## Bison Relay
 
-**BisonRelay**
+Bison Relay ilizinduliwa mwaka 2022 na haihitaji akaunti. Kila ujumbe unaotumwa na kupokewa hulipiwa kivyake kupitia Mtandao wa Lightning wa Decred. Lengo ni kuondoa akaunti, kupunguza metadata kadiri iwezekanavyo na kufanya iwe vigumu zaidi kutumia udhibiti wa maudhui.
 
 ![Bison Relay](/content-images/ogimg-v1-1000556235-9390372d1e.webp)
 
-Programu ya Bison Relay ilizinduliwa mwaka 2022. Bison Relay haitegemei watumiaji kuwa na akaunti—jambo la kushangaza sana! Hapa, kila ujumbe unaotumwa na kupokelewa hulipiwa kivyake kupitia Decred Lightning Network. Kusudi pekee la programu hii ni kuondoa kabisa hitaji la akaunti huku ikipunguza metadata. Kwa upande mwingine, Bison Relay ilisimamisha namna ambavyo udhibiti wa maudhui kwa kawaida hutekelezwa. 
+[Pakua Bison Relay](https://bisonrelay.org/download)
 
-Ijaribu: [https://bisonrelay.org/download](https://bisonrelay.org/download)
+## Session
 
-**Programu ya Session**
+Session ni programu ya kutumiana ujumbe yenye usimbaji fiche kutoka mwanzo hadi mwisho, iliyoundwa ili kupunguza metadata nyeti. Unaweza kufungua akaunti bila nambari ya simu au anwani ya barua pepe, na jumbe husafiri kupitia mtandao unaotumia uelekezaji wa onion. Hivyo, hakuna seva kuu inayoweza kuona anwani yako ya IP pamoja na jumbe zako.
 
 ![Session App](/content-images/logo-black-9e799f2b06.webp)
 
-Ikiwa bado hujui programu ya Session ni nini, usiwe na wasiwasi! Huu hapa muhtasari: Session ni miongoni mwa wajumbe wanaoshindania kutoa usimbaji fiche kutoka mwisho hadi mwisho. Programu hii ilijengwa ili kupunguza metadata nyeti. Programu ya Session ilibuniwa kwa watu wanaotaka faragha kamili na uhuru dhidi ya aina yoyote ya ufuatiliaji. Katika programu ya Session, watumiaji wanaweza kufungua akaunti bila namba za simu au anwani za barua pepe, jambo linalomaanisha kuwa hawajulikani kabisa. Watumiaji wanaweza kutuma jumbe kwa usalama kupitia mtandao wao bila kuacha alama yoyote, hivyo hakuna chochote cha kuvuja.
+> **Hali.** Mnamo Aprili 2026, Session Technology Foundation ilisema kuwa wafanyakazi wake waliolipwa waliacha kufanya kazi na kwamba michango ingegharimia huduma muhimu pekee hadi tarehe 8 Julai 2026, na kuwaacha watu wa kujitolea waendelee kudumisha programu ([It's FOSS](https://itsfoss.com/news/session-call-for-donations/)). Mnamo Oktoba 2026, ilichapisha vipimo vya Protocol v2, vinavyoongeza usiri wa mawasiliano ya awali na usimbaji fiche unaostahimili kompyuta za quantum, lakini v2 ilikuwa bado haijatolewa kikamilifu ([CyberInsider](https://cyberinsider.com/session-implements-quantum-resistant-encryption-in-protocol-v2/)). Kagua hali ya sasa ya mradi kabla ya kuutegemea.
 
-Ijaribu: [https://getsession.org](https://getsession.org)
-
-## Muhtasari
-
-Usimbaji fiche kutoka mwisho hadi mwisho ni muhimu kwa sababu unakuza ulinzi imara wa faragha, huimarisha usalama wa data kwa kiwango cha juu, na huwawezesha watumiaji kuwa na udhibiti kamili wa taarifa zao wenyewe zinaposafiri kupitia mitandao na vifaa, hivyo kushughulikia masuala muhimu katika enzi ya kidijitali.
+[Pata Session](https://getsession.org)

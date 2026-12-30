@@ -1,25 +1,30 @@
 <a href="https://github.com/Zechub/zechub/edit/main/site/Zcash_Community/Zcash_Media.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="पेज संपादित करें"/>
 </a>
 
-# Zcash Media
+# Zcash मीडिया
 
-“इस सहयोगात्मक प्रयास में हमारी भूमिका वर्तमान और भविष्य के Zcash उपयोगकर्ताओं (Zcashers) को शिक्षित करना, प्रेरित करना और उत्साहित करना है, ताकि समर्थकों का ऐसा आधार तैयार हो सके जो सबसे बड़े प्रोजेक्ट की बराबरी करे और उनसे भी आगे निकल जाए।”
+Zcash मीडिया, Zcash के बारे में एक स्वतंत्र शैक्षिक वीडियो चैनल है। यह वृत्तचित्र-शैली के वीडियो और व्याख्यात्मक वीडियो प्रकाशित करता है, जो नए लोगों, संशयवादियों और पहले से इसका उपयोग करने वाले लोगों को Zcash, उसके इतिहास और उसकी तकनीक से परिचित कराते हैं।
 
+## चैनल के बारे में
 
-## पृष्ठभूमि
+- **इसे कौन बनाता है।** Zcash मीडिया की शुरुआत 37 LAINES, एक फ़िल्म निर्माण टीम ने की थी। यह Zcash Foundation और Electric Coin Company के चैनलों से अलग है।
+- **इसे वित्तपोषण कैसे मिला।** पहली प्रस्तुतियों का खर्च [Zcash Community Grants](/zcash-organizations/zcash-community-grants) ने उठाया: अप्रैल 2022 में मंज़ूर किए गए 2 ग्रांट, जिनकी कुल राशि US$420,000 थी।
+- **इसे कहाँ देखें।** YouTube पर, और पहली रिलीज़ के लिए Odysee पर।
 
-सार्वजनिक हित के लिए [37 LAINES](https://www.37laines.com/) द्वारा निर्मित, Zcash Media के शैक्षिक वीडियो पूरी तरह Zcash और क्रिप्टो पर केंद्रित हैं। इसे [Zcash Community Grants](https://x.com/ZcashCommGrants) कार्यक्रम द्वारा वित्तपोषित किया जाता है, और यह Zcash इकोसिस्टम (ecosystem) में एक महत्वपूर्ण भागीदार बन गया है।
+## इसमें क्या शामिल है
 
-## वीडियो
+- पैसे का इतिहास, क्रिप्टोकरेंसी (cryptocurrency) की शुरुआत और निजी डिजिटल पैसे का महत्व।
+- 2016 का ट्रस्टेड सेटअप (trusted setup) समारोह और पावर्स ऑफ टाउ।
+- Halo और NU5 नेटवर्क अपग्रेड (network upgrade)। तकनीकी जानकारी के लिए, [NU5](/zcash-tech/nu5) और [Halo](/zcash-tech/halo) देखें।
+- क्रिप्टोकरेंसी की दुनिया की जानी-मानी हस्तियों के साक्षात्कार।
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=e8-nsKxIHdk9YGY2&amp;list=PLCBF_Zq-SbAL19zav5LPfNzXNPNP9IOeb"
-    title="Zcash Media Playlist"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+## देखें
+
+<iframe src="https://www.youtube.com/embed/videoseries?list=PLCBF_Zq-SbAL19zav5LPfNzXNPNP9IOeb" title="Zcash Media playlist"></iframe>
+
+## स्रोत
+
+- [Zcash मीडिया YouTube चैनल](https://forum.zcashcommunity.com/t/zcash-media-youtube-channel/40984): Zcash कम्युनिटी फ़ोरम पर प्रस्ताव
+- [Zcash Community Grants शैक्षिक Zcash सामग्री के लिए ग्रांट मंज़ूर करता है](https://rss.globenewswire.com/news-release/2022/04/25/2428313/0/en/Zcash-Community-Grants-Committee-Approves-Two-Grants-Totalling-420-000-for-the-Production-and-Distribution-of-Educational-Zcash-Content.html)
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants)

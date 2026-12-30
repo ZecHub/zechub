@@ -16,7 +16,7 @@ Faili katika IPFS hutambulishwa kwa kutumia *utambuzi kwa maudhui [content-addre
 
 IPFS huhifadhi maudhui kama block zinazotambuliwa kwa CID. Kuongeza faili huihifadhi kwenye node yako; haiinakili kiotomatiki kwenda kwenye node nyingine. Hakikisha nakala inayofikika iko mtandaoni, au panga ubandikaji wa mbali (remote pinning), ili wasomaji wengine waweze kuipata. Tazama [IPFS udumifu](https://docs.ipfs.tech/concepts/persistence/).
 
-Soma [Utangulizi wa IPFS](https://blog.infura.io/post/an-introduction-to-ipfs)
+Soma [Utangulizi wa IPFS](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs)
 
 
 
@@ -24,7 +24,7 @@ Soma [Utangulizi wa IPFS](https://blog.infura.io/post/an-introduction-to-ipfs)
 
 Kwa mfano huu tunaunda tovuti rahisi. 
 
-[Mfano wa Tovuti](https://squirrel.surf)
+[Tovuti ya Mfano](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **Hatua ya 1:** Ikiwa hujafahamu usanifu wa wavuti, andika maudhui makuu ya tovuti yako yakijumuisha Kichwa, Sehemu Kuu ya maandishi, pamoja na viungo vya kurasa/tovuti nyingine na vijachini.
@@ -88,7 +88,7 @@ Kwa upande wetu CID = "QmW2UEfap1vrRRvS5H9wed8qmsx4WsvXBk3GPGVVfWx3r3"
 
 ## IPNS 
 
-Mfumo wa Kutaja wa Kati ya Sayari (IPNS) hukuruhusu kusasisha CID za IPFS zinazohusishwa na tovuti yako na bado kutumia kiungo thabiti. Hutolewa kama ufunguo. 
+Mfumo wa Kutaja wa InterPlanetary (IPNS) hukuruhusu kusasisha CID za IPFS zinazohusishwa na tovuti yako na bado kutumia kiungo tuli. Hutolewa kama ufunguo.
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 
@@ -126,4 +126,4 @@ Hongera! Umesanidi tovuti inayostahimili udhibiti.
 
 [Nyaraka za IPNS](https://docs.ipfs.tech/concepts/ipns/)
 
-[Nyaraka za kiungo cha DNS](https://dnslink.io/#introduction)
+[DNS link Docs](https://dnslink.io/#introduction)

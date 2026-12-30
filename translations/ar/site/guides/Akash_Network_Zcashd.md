@@ -24,7 +24,7 @@
 
 ## ما الذي ستنشره
 
-عقدة zcashd كاملة ستقوم بما يلي:
+كما كُتب في الأصل، نشر هذا الدليل عقدة zcashd كانت ستقوم بما يلي (لم يعد هذا يعمل، راجع التنبيه في الأعلى):
 
 -> مزامنة سلسلة الكتل (blockchain) الخاصة بـ Zcash كاملةً (أكثر من 350GB للشبكة الرئيسية mainnet، ونحو 40GB لشبكة الاختبار testnet)
 
@@ -46,7 +46,7 @@
 
 -> استُبدلت محفظة (wallet) zcashd بـ [Zallet](/using-zcash/zallet-quick-reference-guide)
 
--> استخدم zcashd إذا كنت تحتاج إلى وظائف المحفظة أو إلى واجهات RPC APIs معينة
+-> لاستخدام وظائف المحفظة (wallet)، استخدم [Zallet](/using-zcash/zallet-quick-reference-guide)، ولاستخدام RPC العقدة (node)، استخدم [Zebra](/guides/akash-network-zebra). لا تنشر عقدة zcashd جديدة
 
 
 ### **مهم: تعيين المنافذ على Akash**

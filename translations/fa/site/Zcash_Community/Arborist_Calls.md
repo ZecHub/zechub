@@ -4,55 +4,41 @@
 
 # Arborist Calls
 
-Zcash Arborist Calls جلسات دوره‌ای توسعه‌ی پروتکل هستند که بر برنامه‌ریزی ارتقای شبکه، کار پیاده‌سازی نود اجماع، وابستگی‌های کیف‌پول و زیرساخت، و پژوهش‌های پروتکل تمرکز دارند.
+Arborist Calls جلسات تکرارشوندهٔ توسعهٔ پروتکل هستند که Zcash Foundation آن‌ها را میزبانی می‌کند. تمرکز این جلسات بر برنامه‌ریزی ارتقای شبکه، کارهای پیاده‌سازی نودهای اجماع، وابستگی‌های کیف‌پول و زیرساخت، و پژوهش‌های پروتکل است. همه می‌توانند بحث‌ها را دنبال کنند و از هر تماس ضبط تهیه می‌شود.
 
-صفحه‌ی رسمی Arborist Calls توسط Zcash Foundation نگهداری می‌شود:
+<LinkButton href="/arborist-calls" label="جست‌وجو در بایگانی تماس‌ها" emphasis="strong" />
 
-**[https://zfnd.org/arborist-calls/](https://zfnd.org/arborist-calls/)**
+<OrgLinks items='[{"label":"Foundation page","href":"https://zfnd.org/arborist-calls/"},{"label":"Meeting notes","href":"https://github.com/ZcashCommunityGrants/arboretum-notes"},{"label":"YouTube playlist","href":"https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"},{"label":"Zcash R&D Discord","href":"https://discord.gg/xpzPR53xtU"},{"label":"Community forum","href":"https://forum.zcashcommunity.com/"}]' />
 
-<p>
-  <a
-    href="/arborist-calls"
-    className="inline-flex items-center rounded-lg bg-yellow-400 px-4 py-2 font-semibold text-black hover:bg-yellow-300"
-  >
-    جست‌وجو در آرشیو جلسات
-  </a>
-</p>
+## موضوعات تماس‌ها
 
-## نحوه‌ی شرکت
+- برنامه‌ریزی ارتقای شبکه و تدارکات استقرار
+- مسائل پیاده‌سازی نودهای اجماع
+- وابستگی‌های زیرساخت کیف‌پول، SDK و lightwallet
+- پژوهش‌های پروتکل و پیشنهادهای مطرح‌شده
 
-این جلسات به‌صورت متناوب در دو بازه‌ی زمانی ثابت برگزار می‌شوند تا مشارکت‌کنندگان در مناطق مختلف بتوانند شرکت کنند. برای دریافت فایل‌های تقویم فعلی و لینک‌های Zoom از صفحه‌ی رسمی Zcash Foundation استفاده کنید:
+## ضبط‌ها
 
-- بازه‌ی زمانی **15:00 UTC**
+<VideoCarousel list="PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G" label="ضبط‌های کانال Zcash Foundation" compact="true" />
 
-صفحه‌ی Foundation مرجع معتبر لینک‌های ثبت‌نام، فایل‌های تقویم و دسترسی به جلسات است، زیرا لینک‌های جلسات ممکن است تغییر کنند.
+## نحوهٔ پیوستن
 
-## یادداشت‌ها، دستور جلسات و ضبط‌ها
+این تماس‌ها به‌نوبت در دو زمان ثابت برگزار می‌شوند تا مشارکت‌کنندگان مناطق مختلف بتوانند در آن‌ها شرکت کنند. یکی از این زمان‌ها **15:00 UTC** است. صفحهٔ Arborist Calls [Zcash Foundation](https://zfnd.org/arborist-calls/) مرجع اصلی فایل‌های تقویم، ثبت‌نام و پیوندهای جلسه است، چون ممکن است این پیوندها تغییر کنند.
 
-- دستور جلسات و صورت‌جلسه‌های کامل: [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes)
-- آرشیو قابل جست‌وجو در این ویکی: [آرشیو Arborist Calls](/arborist-calls)
-- ضبط‌های اخیر: [پلی‌لیست Arborist Call در Zcash](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G)
-- گفت‌وگوی تحقیق و توسعه‌ی Zcash: [Zcash R&D Discord](https://discord.gg/xpzPR53xtU)
-- گفت‌وگوهای مفصل: [فروم کامیونیتی Zcash](https://forum.zcashcommunity.com/)
+## یادداشت‌ها و دستورجلسه‌ها
+
+- [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes): دستورجلسه‌ها و صورت‌جلسه‌های کامل
+- بایگانی [Arborist Calls](/arborist-calls): فهرست قابل جست‌وجوی همهٔ تماس‌های این ویکی، همراه با یادداشت‌های آن‌ها
+- فهرست پخش Arborist Call [Zcash](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G): ضبط‌ها در YouTube
 
 ## چه کسانی باید شرکت کنند
-
-Arborist Calls برای این افراد مفید هستند:
 
 - مهندسان و پژوهشگران پروتکل
 - توسعه‌دهندگان زیرساخت نود، کیف‌پول، SDK و lightwallet
 - دریافت‌کنندگان گرنت که کارشان با اجماع، ارتقای شبکه یا وابستگی‌های پروتکل مرتبط است
-- اعضای کامیونیتی که می‌خواهند روند تصمیم‌گیری فنی را به‌صورت عمومی دنبال کنند
+- اعضای کامیونیتی که می‌خواهند تصمیم‌گیری‌های فنی را به‌صورت عمومی دنبال کنند
 
-## پلی‌لیست
+## به بحث بپیوندید
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=lFFtNRmUsdmSQ1qM&list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"
-    title="Zcash Arborist Call Playlist"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+- [Zcash R&D Discord](https://discord.gg/xpzPR53xtU)
+- [Zcash انجمن کامیونیتی](https://forum.zcashcommunity.com/) برای بحث‌های مفصل‌تر

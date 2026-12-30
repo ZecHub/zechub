@@ -96,12 +96,12 @@ Zcash mungkin belum dapat membanggakan komunitas sebesar Monero atau basis merch
 # Referensi
 - Blockchair. (2025). Data transaksi terlindungi Zcash. https://blockchair.com/zcash/charts/shielded-supply
 - Coin Metrics. (2025). Metrik data jaringan Zcash. https://coinmetrics.io/
-- Cointelegraph. (2024). Dash bukan lagi koin privasi di bawah regulasi yang terus berkembang. https://cointelegraph.com/news/dash-no-longer-privacy-coin
+- Cointelegraph. (2024). Dash bukan lagi koin privasi di tengah regulasi yang terus berkembang. https://cointelegraph.com/news/dash-no-longer-privacy-coin
 - Electric Coin Company. (2025). Catatan rilis Zcash 6.2.0. https://electriccoin.co/blog/
-- Messari. (2025). Dashboard Messari ZEC. https://messari.io/asset/zcash
+- Messari. (2025). Messari ZEC dashboard. https://messari.io/asset/zcash
 - Shawn; Moderator Utama Zcash Forum Komunitas. (2025). 
 - Analisis Sentimen Platform X. (2025, Juli). Dataset internal. 
-- Hub Komunitas Zcash. (2025). Pembaruan komunitas dan statistik keterlibatan. https://z.cash
-- Zcash Foundation. (2025). Rilis dompet Zashi 2.0. https://zcashfoundation.org/blog/
+- Zcash Hub Komunitas. (2025). Pembaruan komunitas dan statistik keterlibatan. https://z.cash
+- Zcash Foundation. (2025). Rilis dompet Zashi 2.0. https://zfnd.org/blog/
 - ZecHub. (2025). Bagan dashboard ZecHub.
 

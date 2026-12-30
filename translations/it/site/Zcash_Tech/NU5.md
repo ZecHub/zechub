@@ -4,150 +4,172 @@
 
 # NU5
 
-> NU5 è stato attivato sulla mainnet di Zcash al blocco 1.687.104 (31 maggio 2022 UTC).
+NU5 è stato attivato sulla mainnet di Zcash al blocco 1,687,104 (31 maggio 2022 UTC).
 
-Cosa imparerai: come NU5 ha dato a Zcash una nuova pool schermata che non richiede alcun trusted setup, più un unico tipo di indirizzo valido per tutte le pool.
+> **Nota storica.** Questa pagina descrive NU5 così com’era al momento della sua attivazione, il 31 maggio 2022. Gli aggiornamenti di rete successivi potrebbero aver modificato queste regole. Per lo stato attuale, consulta [Aggiornamenti della rete](/start-here/network-upgrades).
 
-NU5 (Aggiornamento di rete 5) è il sesto Zcash [aggiornamento di rete](../start-here/network-upgrades), distribuito da [ZIP 252](https://zips.z.cash/zip-0252). Si tratta di un aggiornamento crittografico di grande rilievo. Ha introdotto il protocollo di pagamenti schermati Orchard, costruito sul sistema di prova Halo 2, insieme agli indirizzi unificati e a un nuovo formato di transazione versione 5. NU5 è stato distribuito con la release zcashd v5.0.0 di Electric Coin Company.
+NU5 (Network Upgrade 5) è il sesto Zcash [aggiornamento di rete](../start-here/network-upgrades), distribuito da [ZIP 252](https://zips.z.cash/zip-0252). È un importante aggiornamento crittografico. Ha introdotto il protocollo di pagamento schermato Orchard, basato sul sistema di dimostrazione Halo 2, insieme agli indirizzi unificati e a un nuovo formato di transazione versione 5. NU5 è stato incluso nella release v5.0.0 di Electric Coin Company zcashd. zcashd è stato successivamente dismesso; vedi [Nodi completi](/zcash-tech/full-nodes).
 
-Perché è importante. Una pool schermata è affidabile quanto il setup che l'ha creata. Le prime due pool schermate di Zcash, Sprout e Sapling, hanno richiesto ciascuna una cerimonia di trusted setup una tantum per generare i propri parametri segreti. Se quei parametri fossero stati conservati anziché distrutti, qualcuno avrebbe potuto stampare ZEC contraffatti senza che nessuno se ne accorgesse. La pool Orchard di NU5 chiude questa preoccupazione usando il sistema di prova Halo 2, che non richiede una simile cerimonia.
+## In breve
 
-## Il trusted setup
+| | |
+|---|---|
+| **Attivato** | Blocco 1,687,104 della mainnet, 31 maggio 2022 (UTC) |
+| **Chiamato anche** | Network Upgrade 5, sesto aggiornamento di rete di Zcash |
+| **Distribuito da** | [ZIP 252](https://zips.z.cash/zip-0252), incluso in zcashd 5.0.0 |
+| **ID del ramo di consenso** | c2d6d0b4 |
+| **Modifiche principali** | Pool Orchard basato su Halo 2 ([ZIP 224](https://zips.z.cash/zip-0224)), indirizzi unificati ([ZIP 316](https://zips.z.cash/zip-0316)), transazioni versione 5 ([ZIP 225](https://zips.z.cash/zip-0225)) |
+| **Configurazione fidata** | Nessuna per Orchard |
+| **Da Ironwood** | Orchard è utilizzabile solo per spendere (NU6.3, 28 luglio 2026) |
 
-Orchard è il protocollo schermato introdotto da NU5, definito in [ZIP 224](https://zips.z.cash/zip-0224). È costruito sul sistema di prova Halo 2, che usa una tecnica chiamata aritmetizzazione PLONKish sul ciclo di curve di Pallas e Vesta. Il vantaggio pratico è semplice: Halo 2 non richiede né un trusted setup né uno structured reference string, quindi non esiste alcun parametro segreto che possa mai essere usato impropriamente.
+## Perché è importante
 
-Sprout e Sapling dipendevano entrambe da un trusted setup. Un gruppo di persone ha condotto una cerimonia per costruire i parametri di ogni pool, e tutti dovevano fidarsi che almeno uno di loro avesse distrutto il proprio pezzo del segreto. Orchard elimina questa assunzione. Le pool più vecchie esistono ancora dopo NU5, quindi la garanzia di assenza di setup si applica ai fondi che detieni nella pool Orchard.
+Un pool schermato è affidabile solo quanto la configurazione che lo ha creato. I primi due pool schermati di Zcash, Sprout e Sapling, avevano entrambi bisogno di una cerimonia di configurazione fidata una tantum per generare i rispettivi parametri segreti. Se quei parametri fossero stati conservati anziché distrutti, qualcuno avrebbe potuto coniare ZEC contraffatti senza che nessuno se ne accorgesse. Il pool Orchard di NU5 elimina questo rischio utilizzando il sistema di dimostrazione Halo 2, che non richiede una simile cerimonia.
 
-![Prima di NU5, Sprout e Sapling richiedevano una cerimonia di trusted setup. Dopo NU5, il pool Orchard usa il sistema Halo 2 e non richiede alcun trusted setup](/content-images/nu5-trusted-setup-5447dbe3f2.webp)
+## La configurazione fidata
 
-## Cosa ha cambiato NU5
+[Orchard](../zcash-tech/orchard) è il protocollo schermato introdotto da NU5, definito in [ZIP 224](https://zips.z.cash/zip-0224). È basato sul sistema di dimostrazione Halo 2, che utilizza una tecnica chiamata aritmetizzazione PLONKish sul ciclo di curve Pallas e Vesta. Il vantaggio pratico è semplice: Halo 2 non richiede né una configurazione fidata né una stringa di riferimento strutturata, quindi non esiste alcun parametro segreto che possa essere usato in modo improprio.
 
-NU5 raggruppa diversi cambiamenti di consenso, tutti attivati insieme al blocco 1.687.104.
+Sia Sprout che Sapling dipendevano da una configurazione fidata. Un gruppo di persone ha svolto una cerimonia per creare i parametri di ciascun pool, e tutti dovevano fidarsi del fatto che almeno una di loro avesse distrutto la propria parte del segreto. Orchard elimina questo presupposto. I pool più vecchi esistono ancora dopo NU5, quindi la garanzia dell’assenza di configurazione fidata si applica ai fondi detenuti nel pool Orchard.
 
-1. Ha aggiunto la pool schermata Orchard (ZIP 224), il protocollo basato su Halo 2 descritto sopra.
-2. Ha aggiunto il formato di transazione versione 5 (ZIP 225), un layout ristrutturato con regioni separate per i dati trasparenti, Sapling e i nuovi dati Orchard. I campi Sprout sono stati rimossi, e il vecchio formato versione 4 è rimasto valido dopo l'attivazione.
-3. Ha introdotto gli indirizzi unificati e le chiavi di visualizzazione unificate (ZIP 316), trattate nella sezione successiva.
-4. Ha adottato la non-malleabilità dell'identificatore di transazione (ZIP 244), un nuovo modo di calcolare l'id di una transazione che separa ciò che fa una transazione dalle prove e dalle firme che la autorizzano.
-5. Ha adottato le codifiche canoniche dei punti di Jubjub (ZIP 216) per eliminare le codifiche non standard e rendere più rigorose le regole su ciò che conta come transazione valida.
-6. Ha abilitato il relay delle transazioni versione 5 attraverso la rete peer-to-peer (ZIP 239).
+![Prima di NU5, Sprout e Sapling richiedevano una cerimonia di configurazione fidata. Dopo NU5, il pool Orchard utilizza il sistema Halo 2 e non richiede una configurazione fidata.](/content-images/nu5-trusted-setup-5447dbe3f2.webp)
+## Cosa è cambiato con NU5
 
-NU5 ha anche aggiornato diverse ZIP esistenti (32, 203, 209, 212, 213, 221 e 401) perché tenessero conto della nuova pool Orchard.
+NU5 raggruppa diverse modifiche al consenso, tutte attivate insieme al blocco 1,687,104.
+
+1. Ha aggiunto il pool schermato Orchard (ZIP 224), il protocollo basato su Halo 2 descritto sopra.
+2. Ha aggiunto il formato di transazione versione 5 (ZIP 225), una struttura riorganizzata con sezioni separate per i dati trasparenti, Sapling e i nuovi dati Orchard. I campi Sprout sono stati rimossi e il precedente formato versione 4 è rimasto valido dopo l'attivazione.
+3. Ha introdotto gli Indirizzi unificati e le chiavi di visualizzazione unificate (ZIP 316), trattati nella sezione successiva.
+4. Ha adottato la non malleabilità dell'identificatore della transazione (ZIP 244), un nuovo metodo per calcolare l'ID di una transazione che separa ciò che fa una transazione dalle prove e dalle firme che la autorizzano.
+5. Ha adottato codifiche canoniche dei punti Jubjub (ZIP 216) per eliminare le codifiche non standard e rendere più rigorose le regole su ciò che costituisce una transazione valida.
+6. Ha abilitato l'inoltro delle transazioni versione 5 sulla rete peer-to-peer (ZIP 239).
+
+NU5 ha inoltre aggiornato diversi ZIP esistenti (32, 203, 209, 212, 213, 221 e 401) affinché tenessero conto del nuovo pool Orchard.
 
 ## Indirizzi unificati
 
-Prima di NU5, ogni pool aveva il proprio tipo di indirizzo, e chi inviava doveva sapere quale tipo volevi. Gli indirizzi unificati, definiti in [ZIP 316](https://zips.z.cash/zip-0316), cambiano questa situazione. Un singolo indirizzo unificato può raggruppare receiver per più di una pool, così il portafoglio di chi invia sceglie semplicemente la migliore tra quelle che supporta.
+Prima di NU5, ogni pool aveva un proprio tipo di indirizzo e il mittente doveva sapere quale tipo volevi. Gli Indirizzi unificati, definiti in [ZIP 316](https://zips.z.cash/zip-0316), cambiano questa situazione. Un singolo Indirizzo unificato può raggruppare destinatari per più di un pool, così il wallet del mittente sceglie semplicemente quello migliore tra quelli supportati.
 
-![Un indirizzo unificato raggruppa i receiver per più pool: un receiver trasparente, un receiver Sapling e un nuovo receiver Orchard](/content-images/nu5-unified-address-6e2c84f66e.webp)
+![Un indirizzo unificato raggruppa destinatari per diversi pool: un destinatario trasparente, un destinatario Sapling e un nuovo destinatario Orchard](/content-images/nu5-unified-address-6e2c84f66e.webp)
 
-Le chiavi di visualizzazione unificate funzionano allo stesso modo per la visualizzazione. Danno una visibilità di sola lettura su tutte le pool coperte da un indirizzo. Per approfondire, vedi la pagina [Chiavi di visualizzazione](../zcash-tech/viewing-keys).
+Le chiavi di visualizzazione unificate funzionano allo stesso modo per la visualizzazione. Offrono accesso in sola lettura ai pool coperti da un indirizzo. Per saperne di più, consulta la pagina [Chiavi di visualizzazione](../zcash-tech/viewing-keys).
 
-## Dove si colloca NU5
+## Il ruolo di NU5
 
-NU5 è venuto dopo i precedenti aggiornamenti di Zcash: Overwinter, Sapling, Blossom, Heartwood e Canopy. Si è attivato sulla mainnet il 31 maggio 2022. Il ciclo di curve di Orchard è stato scelto perché supporta la ricorsione, che è una base per i futuri lavori di scalabilità. NU5 è il diretto predecessore della serie di aggiornamenti NU6 e NU6.x, che si sono basati sulla pool Orchard e l'hanno in seguito corretta.
+NU5 è arrivato dopo i precedenti aggiornamenti di Zcash: Overwinter, Sapling, Blossom, Heartwood e Canopy. È stato attivato sulla mainnet il 31 maggio 2022. Il ciclo di curve di Orchard è stato scelto perché supporta la ricorsione, che costituisce la base per i successivi interventi di scalabilità. NU5 è il predecessore diretto della linea di aggiornamenti NU6 e NU6.x, che si è basata sul pool Orchard e in seguito lo ha corretto.
 
-## TL;DR
+## Spiegazione di base
 
-- NU5 si è attivato sulla mainnet al blocco 1.687.104 (31 maggio 2022 UTC) — il più grande aggiornamento crittografico di Zcash da Sapling in poi, distribuito da ZIP 252.
-- Ha lanciato la pool schermata Orchard, la prima pool Zcash costruita su Halo 2 — un sistema di prova che non richiede alcun trusted setup.
-- Ha introdotto gli indirizzi unificati e le chiavi di visualizzazione unificate (ZIP 316): una singola stringa di indirizzo che può raggruppare receiver per diverse pool.
-- Ha spostato le transazioni al formato versione 5 (ZIP 225) e ha reso gli id delle transazioni non malleabili (ZIP 244).
-- Orchard gira sul ciclo di curve Pallas/Vesta, che supporta le prove ricorsive — una base per i futuri lavori di scalabilità e per la serie NU6.x.
+Il problema della configurazione fidata: Sprout (2016) e Sapling (2018) richiedevano ciascuno una cerimonia da svolgere una sola volta per generare parametri segreti, e la sicurezza dipendeva dal fatto che almeno un partecipante distruggesse la propria parte. Se ogni partecipante ne avesse conservato segretamente una copia, sarebbe stato possibile contraffare ZEC. Orchard elimina del tutto questa ipotesi: Halo 2 non usa né una configurazione fidata né una stringa di riferimento strutturata, quindi non esiste alcun segreto che possa essere usato impropriamente.
 
-## Spiegazione essenziale
-
-Il problema del trusted setup: Sprout (2016) e Sapling (2018) hanno richiesto ciascuno una cerimonia una tantum per generare i parametri segreti, e la sicurezza si basava sul fatto che almeno un partecipante distruggesse il proprio frammento. Se ogni partecipante avesse tenuto segretamente una copia, sarebbero stati possibili ZEC contraffatti. Orchard elimina del tutto questa assunzione: Halo 2 non usa né un trusted setup né uno structured reference string, quindi non esiste alcun segreto che possa mai essere usato impropriamente.
-
-NU5 ha raggruppato diversi cambiamenti di consenso, attivati insieme: la pool Orchard (ZIP 224), il formato di transazione versione 5 (ZIP 225), gli indirizzi unificati (ZIP 316), la non-malleabilità dell'id di transazione (ZIP 244), le codifiche canoniche dei punti di Jubjub (ZIP 216) e il relay peer-to-peer delle transazioni v5 (ZIP 239). Ha anche aggiornato le ZIP 32, 203, 209, 212, 213, 221 e 401 per tenere conto della nuova pool.
-
+NU5 ha raggruppato diverse modifiche al consenso, attivate insieme: il pool Orchard (ZIP 224), il formato di transazione versione 5 (ZIP 225), gli Indirizzi unificati (ZIP 316), la non malleabilità dell'ID della transazione (ZIP 244), le codifiche canoniche dei punti Jubjub (ZIP 216) e l'inoltro peer-to-peer delle transazioni v5 (ZIP 239). Ha inoltre aggiornato i ZIP 32, 203, 209, 212, 213, 221 e 401 affinché tenessero conto del nuovo pool.
 ## Analogia visiva
 
-Le pool più vecchie sono come casseforti la cui combinazione è stata generata in una cerimonia di gruppo una tantum — tu ti fidi che ogni partecipante abbia distrutto la propria copia. Orchard è una cassaforte la cui serratura si riverifica a ogni uso: non c'è cerimonia, non c'è segreto principale, niente che possa essere stato conservato. Gli indirizzi unificati sono un biglietto da visita che elenca ogni ingresso — trasparente, Sapling, Orchard — e il visitatore sceglie la porta che può davvero aprire.
+I pool più vecchi sono come casseforti la cui combinazione è stata generata durante una cerimonia collettiva una tantum: ti fidi del fatto che ogni partecipante abbia distrutto la propria copia. Orchard è una cassaforte la cui serratura viene verificata nuovamente a ogni utilizzo: non c’è alcuna cerimonia, nessun segreto principale, nulla che si sarebbe potuto conservare. Gli indirizzi unificati sono biglietti da visita che elencano tutti gli ingressi — trasparente, Sapling, Orchard — e il visitatore sceglie la porta che può effettivamente aprire.
 
-## Analisi approfondita
+## Approfondimento
 
-Halo 2 usa l'aritmetizzazione PLONKish sul ciclo di curve Pallas e Vesta — due curve pairing-friendly che si completano a vicenda, e questo è ciò che rende possibile la ricorsione: prove che verificano altre prove. Questa ricorsione è la base su cui si costruiscono i futuri lavori di scalabilità di Zcash. Il layout di transazione v5 separa le regioni trasparente, Sapling e Orchard, ed elimina i campi Sprout; il vecchio formato versione 4 è rimasto valido dopo l'attivazione. ZIP 244 ricalcola l'id della transazione a partire da ciò che fa la transazione, non dalle prove e dalle firme che la autorizzano, chiudendo i vettori di malleabilità.
+Halo 2 usa un’aritmetizzazione in stile PLONK sulle curve Pallas e Vesta, un ciclo di due curve adatte al pairing che si completano a vicenda e rendono possibile la ricorsione: dimostrazioni che verificano altre dimostrazioni. Questa ricorsione è il fondamento su cui si basa il successivo lavoro di scalabilità di Zcash. Il layout delle transazioni v5 separa le sezioni trasparente, Sapling e Orchard ed elimina i campi Sprout; il vecchio formato della versione 4 è rimasto valido dopo l’attivazione. ZIP 244 ricalcola l’ID della transazione in base a ciò che fa una transazione, non alle dimostrazioni e alle firme che la autorizzano, chiudendo i vettori di attacco alla malleabilità.
 
 ## Errori comuni
 
-- **Credere che NU5 abbia rimosso il trusted setup per ogni pool.** Solo Orchard è senza cerimonia; i parametri di Sapling esistono ancora, quindi la garanzia di assenza di setup si applica ai fondi detenuti in Orchard.
-- **Pensare che i vecchi indirizzi o i vecchi portafogli abbiano smesso di funzionare.** NU5 ha aggiunto opzioni; i tipi di indirizzo specifici per pool e il formato di transazione v4 sono rimasti validi.
-- **Confondere Orchard con Halo 2.** Orchard è il protocollo/la pool schermata; Halo 2 è il sistema di prova su cui gira.
-- **Trattare gli indirizzi unificati come l'unico tipo di indirizzo.** Sono un formato aggiuntivo che puoi adottare quando il tuo portafoglio li supporta.
-- **Credere che NU5 abbia cambiato l'emissione o la privacy esistente.** Ha aggiunto una pool e dei formati; gli ZEC esistenti e la loro privacy non sono stati toccati.
+- **Pensare che NU5 abbia eliminato la configurazione fidata per ogni pool.** Solo Orchard è privo di cerimonia; i parametri di Sapling esistono ancora, quindi la garanzia di assenza di configurazione si applica ai fondi detenuti in Orchard.
+- **Supporre che i vecchi indirizzi o portafogli abbiano smesso di funzionare.** NU5 ha aggiunto opzioni; i tipi di indirizzo specifici per pool e il formato delle transazioni v4 sono rimasti validi.
+- **Confondere Orchard con Halo 2.** Orchard è il protocollo/pool schermato; Halo 2 è il sistema di dimostrazione su cui gira.
+- **Considerare gli indirizzi unificati come l’unico tipo di indirizzo.** Sono un formato aggiuntivo che puoi adottare quando il tuo portafoglio lo supporta.
+- **Credere che NU5 abbia modificato l’emissione o la privacy esistente.** Ha aggiunto un pool e dei formati; ZEC esistente e la sua privacy sono rimasti invariati.
 
 
+## Cosa è successo in seguito a Orchard
+
+Orchard è rimasto in funzione per quattro anni prima che venisse alla luce un difetto. Alla fine di maggio 2026, il ricercatore Taylor Hornby ha scoperto un bug di soundness nel circuito Orchard: mancava un vincolo in un gadget (CVE-2026-54496), sin da NU5. Non ci sono prove che sia mai stato sfruttato.
+
+1. **2 giugno 2026:** un soft fork di emergenza ha sospeso le transazioni Orchard.
+2. **3 giugno 2026:** [NU6.2](/zcash-tech/nu6-2) ha corretto il circuito e riabilitato Orchard.
+3. **28 luglio 2026:** [Ironwood (NU6.3)](/zcash-tech/ironwood) ha aggiunto un nuovo pool schermato. Orchard è diventato utilizzabile solo per la spesa: il valore può uscirne, ma non può entrarvi nuovo valore.
+
+Gli indirizzi unificati continuano a funzionare, perché Ironwood usa la stessa struttura del destinatario di Orchard. La pagina [Halo](/zcash-tech/halo) tratta il bug più nel dettaglio.
 ## Glossario
 
 | Termine | Significato in parole semplici |
 |---|---|
-| Network upgrade (NU) | Un cambiamento coordinato alle regole di consenso di Zcash, attivato a un'altezza di blocco fissata |
-| Orchard | La pool schermata introdotta da NU5, costruita sul sistema di prova Halo 2 |
-| Halo 2 | Il sistema di prova alla base di Orchard, che non richiede un trusted setup |
-| Trusted setup | Una cerimonia una tantum che genera i parametri segreti di una pool e di cui ci si deve fidare perché li distrugga |
-| Unified Address | Un singolo indirizzo che può raggruppare receiver di più di una pool (ZIP 316) |
-| Consensus branch id | Un identificatore che indica a quale insieme di regole appartiene una transazione |
+| Aggiornamento di rete (NU) | Una modifica coordinata alle regole di consenso di Zcash, attivata a una determinata altezza del blocco |
+| Orchard | Il pool schermato introdotto da NU5, basato sul sistema di dimostrazione Halo 2 |
+| Halo 2 | Il sistema di dimostrazione alla base di Orchard, che non richiede una configurazione fidata |
+| Configurazione fidata | Una cerimonia una tantum che genera i parametri segreti di un pool e della cui distruzione ci si deve fidare |
+| Indirizzo unificato | Un singolo indirizzo che può includere destinatari per più di un pool (ZIP 316) |
+| ID del ramo di consenso | Un identificatore che indica a quale insieme di regole appartiene una transazione |
 
-## FAQ
+## Domande frequenti
 
-NU5 cambia il mio ZEC o la mia privacy? No. NU5 ha aggiunto una nuova pool schermata e un nuovo formato di indirizzo. Il tuo ZEC esistente non è influenzato, e la tua privacy non viene ridotta. Spostare fondi in Orchard ti dà una pool che non richiede un trusted setup.
+<FaqItem q="Does NU5 change my ZEC or my privacy?">
 
-Che cos'è Orchard? Orchard è il protocollo schermato di Zcash introdotto da NU5. Gira sul sistema di prova Halo 2, quindi non richiede una cerimonia di trusted setup.
+No. NU5 ha aggiunto un nuovo pool schermato e un nuovo formato di indirizzo. Il tuo ZEC esistente non è interessato e la tua privacy non viene ridotta. All'epoca, spostare fondi in Orchard ti permetteva di usare un pool che non richiede una configurazione fidata. Orchard non accetta più nuovi fondi da Ironwood (NU6.3), quindi i nuovi fondi schermati vengono inviati al pool Ironwood.
 
-Devo fare qualcosa? No. Un portafoglio supportato gestisce NU5 per te. Puoi continuare a usare i vecchi indirizzi, e puoi iniziare a usare gli indirizzi unificati quando il tuo portafoglio li offre.
+</FaqItem>
 
-Che cos'è un indirizzo unificato? Un singolo indirizzo che può contenere receiver di più di una pool. Il portafoglio di chi invia sceglie la pool che supporta, così non devi distribuire un indirizzo diverso per ogni tipo.
+<FaqItem q="What is Orchard?">
 
-NU5 rimuove il trusted setup dai miei fondi più vecchi? Non retroattivamente. Orchard non richiede un trusted setup, ma i parametri precedenti della pool Sapling esistono ancora dopo NU5. La garanzia di assenza di setup si applica ai fondi detenuti nella pool Orchard.
+Orchard è il protocollo schermato di Zcash introdotto da NU5. Si basa sul sistema di dimostrazione Halo 2, quindi non richiede una cerimonia di configurazione fidata.
 
-Il vecchio formato di transazione ha smesso di funzionare? No. NU5 ha aggiunto il formato versione 5, e il vecchio formato versione 4 è rimasto valido dopo l'attivazione.
+</FaqItem>
 
-## Metti alla prova le tue conoscenze
+<FaqItem q="Do I have to do anything?">
 
-Sprout e Sapling richiedevano entrambe una cerimonia di trusted setup. Cosa ha cambiato a riguardo la pool Orchard di NU5, e perché è importante?
+No. Un wallet supportato gestisce NU5 per te. Puoi continuare a usare gli indirizzi più vecchi e iniziare a usare gli indirizzi unificati quando il tuo wallet li offre.
 
-<details>
-<summary>Risposta</summary>
+</FaqItem>
 
-Orchard è costruito sul sistema di prova Halo 2, che non richiede né un trusted setup né uno structured reference string. Questo elimina il rischio che parametri segreti residui possano mai essere usati per contraffare ZEC. La garanzia si applica ai fondi detenuti nella pool Orchard. I vecchi parametri Sapling esistono ancora dopo NU5.
-</details>
+<FaqItem q="What is a Unified Address?">
 
-### Risorse
+Un singolo indirizzo che può contenere destinatari per più di un pool. Il wallet del mittente sceglie il pool supportato, quindi non devi fornire un indirizzo diverso per ogni tipo.
 
-[ZIP 252: Distribuzione dell'aggiornamento di rete NU5](https://zips.z.cash/zip-0252)
+</FaqItem>
 
-[ZIP 224: Protocollo schermato Orchard](https://zips.z.cash/zip-0224)
+<FaqItem q="Does NU5 remove the trusted setup from my older funds?">
 
-[ZIP 225: Formato di transazione versione 5](https://zips.z.cash/zip-0225)
+Non retroattivamente. Orchard non richiede una configurazione fidata, ma i parametri precedenti del pool Sapling esistono ancora dopo NU5. La garanzia di assenza di configurazione fidata si applica ai fondi detenuti nel pool Orchard.
 
-[ZIP 316: Indirizzi unificati e chiavi di visualizzazione unificate](https://zips.z.cash/zip-0316)
+</FaqItem>
 
-[Aggiornamento di rete 5](https://z.cash/upgrade/nu5/)
+<FaqItem q="Did the old transaction format stop working?">
 
-[Electric Coin Company: release di zcashd 5.0.0](https://electriccoin.co/blog/new-release-5-0-0/)
+All'epoca, no. NU5 ha aggiunto il formato versione 5 e il precedente formato versione 4 è rimasto valido dopo l'attivazione. NU7 ha reso non valide le transazioni versione 4 al momento della sua attivazione, il 6 novembre 2026 ([ZIP 259](https://zips.z.cash/zip-0259), che distribuisce ZIP 2003).
 
-### Vedi anche
+</FaqItem>
 
-[Zcash Aggiornamenti di rete](../start-here/network-upgrades)
+## Verifica la comprensione
 
-[Pool schermate](../using-zcash/shielded-pools)
+**Sprout e Sapling richiedevano entrambi una cerimonia di configurazione fidata. Cosa ha cambiato il pool di NU5 Orchard a questo riguardo e perché è importante?**
 
-[Halo](../zcash-tech/halo)
+Orchard si basa sul sistema di dimostrazione Halo 2, che non richiede né una configurazione fidata né una stringa di riferimento strutturata. Questo elimina il rischio che eventuali parametri segreti residui possano mai essere usati per contraffare ZEC. La garanzia si applica ai fondi detenuti nel pool Orchard. I parametri precedenti di Sapling esistono ancora dopo NU5.
+## Risorse
 
-[zk-SNARKs](../zcash-tech/zk-snarks)
+- [ZIP 252: Implementazione dell'aggiornamento della rete NU5](https://zips.z.cash/zip-0252)
+- [ZIP 224: Protocollo schermato Orchard](https://zips.z.cash/zip-0224)
+- [ZIP 225: Formato delle transazioni versione 5](https://zips.z.cash/zip-0225)
+- [ZIP 316: Indirizzi unificati e chiavi di visualizzazione unificate](https://zips.z.cash/zip-0316)
+- [Aggiornamento di rete 5](https://z.cash/upgrade/nu5/)
+- [Electric Coin Company: rilascio di zcashd 5.0.0](https://electriccoin.co/blog/new-release-5-0-0/)
 
-[Chiavi di visualizzazione](../zcash-tech/viewing-keys)
+## Vedi anche
 
-[NU6.1](../zcash-tech/nu6-1)
-
----
+- [Aggiornamenti della rete Zcash](../start-here/network-upgrades)
+- [Pool schermati](../using-zcash/shielded-pools)
+- [Halo](../zcash-tech/halo)
+- [zk-SNARKs](../zcash-tech/zk-snarks)
+- [Chiavi di visualizzazione](../zcash-tech/viewing-keys)
+- [NU6.1](../zcash-tech/nu6-1)
 
 ## Pagine correlate
 
-- [Halo](./Halo.md) — il sistema di prova senza trusted setup alla base di Orchard
-- [Indirizzi unificati](./Unified_Addresses.md) — approfondimento sull'indirizzamento di ZIP 316
-- [Sapling](./Sapling.md) — la precedente pool schermata, ancora legata alla sua cerimonia
-- [NU6](./NU6.md) — l'aggiornamento successivo, costruito sulla pool Orchard
+- [Orchard](./Orchard.md) — come funziona il protocollo schermato introdotto da NU5
+- [Halo](./Halo.md) — il sistema di dimostrazione senza configurazione fidata alla base di Orchard
+- [Indirizzi unificati](./Unified_Addresses.md) — approfondimento sull'indirizzamento 316 di ZIP
+- [Sapling](./Sapling.md) — il pool schermato precedente, ancora legato alla sua cerimonia
+- [NU6](./NU6.md) — il prossimo aggiornamento, basato sul pool Orchard
 - [zk_SNARKS](./zk_SNARKS.md) — la tecnologia a conoscenza zero sottostante
 
+---
 
 Serie: [Indice degli aggiornamenti di rete](../start-here/network-upgrades) · Precedente: [Canopy](../zcash-tech/canopy) · Successivo: [NU6](../zcash-tech/nu6)

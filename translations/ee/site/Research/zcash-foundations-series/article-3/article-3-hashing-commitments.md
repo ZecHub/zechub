@@ -6,10 +6,10 @@
 ### Ale si nàte ŋu aɖo nya vevi ɣa le ame katã ƒe ŋkume eye màte ŋu aɖagblɔa
 
 > **Ƒometɔwo:** *Zcash Tso Gɔmedzedze ƒe Nunya Me* . **Agbalẽ 3 . Hashing kple Adzɔgbeɖeɖe**
-> **Ame siwo wòŋlɔ na:** Ame yeyeawo. Míetso [Agbalẽ 1 (finite fields)](article-1-finite-fields.md) kple [Agbalẽ 2 (elliptic curves)](article-2-elliptic-curves.md) dzi, gake gɔmesese la tsɔa eɖokui ko tsi.
+> **Ame siwo wòŋlɔ na:** Ame yeyeawo. Míetso [Agbalẽ 1 (finite fields)](../article-1/article-1-finite-fields) kple [Agbalẽ 2 (elliptic curves)](../article-2/article-2-elliptic-curves) dzi, gake gɔmesese la tsɔa eɖokui ko tsi.
 > **Nu si nàkpɔ le egbe megbe:** Hash ƒe dɔwɔnuwo ƒe gɔmesese nyui, nu si "ɣaɣla" kple "kadodo" gɔme nye vavã, kple ale si Zcash wɔa didienu ƒe adzɔgbeɖeɖewo siwo dea teƒe fexexe siawo katã.
 
-Le [Agbalẽ 0](article-0-shielded-transaction.md) me la, míɖe "akpa ƒe gɔmeɖeɖe si wotsɔ ƒo tso" nu: nu si nàte ŋu aɖe ɖe kpekpeƒe ƒe kplɔdzi be akpa li, eye wòɣe nu si le eme ɣla, eye màte ŋu aɖe tɔe ɖo teƒe le megbe o. Mído ŋugbe be míatsɔe afia ale si nu sia ate ŋu ava eme. Agbalẽ sia nye esia. Míahiã nu eve: **hash ƒe dɔwɔnuwo** kple **adzɔgbeɖeɖewo**.
+Le [Agbalẽ 0](../article-0/article-0-shielded-transaction) me la, míɖe "akpa ƒe gɔmeɖeɖe si wotsɔ ƒo tso" nu: nu si nàte ŋu aɖe ɖe kpekpeƒe ƒe kplɔdzi be akpa li, eye wòɣe nu si le eme ɣla, eye màte ŋu aɖe tɔe ɖo teƒe le megbe o. Mído ŋugbe be míatsɔe afia ale si nu sia ate ŋu ava eme. Agbalẽ sia nye esia. Míahiã nu eve: **hash ƒe dɔwɔnuwo** kple **adzɔgbeɖeɖewo**.
 
 ---
 

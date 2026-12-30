@@ -1,6 +1,6 @@
 {
   "locale": "ru",
-  "version": 2,
+  "version": 3,
   "meta": {
     "language_name": "Russian",
     "native_name": "Русский",
@@ -39,6 +39,106 @@
     ]
   },
   "terms": {
+    "wallet": {
+      "target": "кошелёк",
+      "forms": [
+        "кошелёк"
+      ],
+      "context": "Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Standard Russian cryptocurrency term; the wallet manages keys, not physical coins.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "shielded": {
+      "target": "защищённый",
+      "forms": [
+        "защищённый",
+        "защищённая",
+        "защищённое",
+        "защищённые",
+        "защищённого",
+        "защищённой",
+        "защищённых",
+        "защищённым",
+        "защищёнными",
+        "защищённую",
+        "защищённом",
+        "защищённому"
+      ],
+      "context": "Zcash shielded transactions, addresses, pools and assets; encrypted is зашифрованный. The author explicitly selected this convention; independent native and technical review remains pending.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "User selected «защищённый» for consistency across Zcash addresses, transactions, pools and assets; encrypted remains «зашифрованный». «Экранированный» is a contextual alternative, not a universally wrong term.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "transaction": {
+      "target": "транзакция",
+      "forms": [
+        "транзакция"
+      ],
+      "context": "Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Standard Russian blockchain term; do not replace it with payment where a transaction also has non-payment effects.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "privacy": {
+      "target": "приватность",
+      "forms": [
+        "приватность"
+      ],
+      "context": "Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Consistent umbrella term for financial privacy; «конфиденциальность» remains valid when the sentence specifically concerns confidential information.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "pool": {
+      "target": "пул",
+      "forms": [
+        "пул"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Established Russian borrowing; distinguish shielded value pools from mining pools in context.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "proof": {
+      "target": "доказательство",
+      "forms": [
+        "доказательство"
+      ],
+      "context": "Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Standard cryptographic term; expand to «доказательство с нулевым разглашением» only when that property is actually stated.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
     "node": {
       "target": "узел",
       "forms": [
@@ -65,6 +165,3823 @@
       ],
       "reviewed_at": "2026-10-10",
       "source": "prompt_head_ru.txt"
+    },
+    "transparent": {
+      "target": "прозрачный",
+      "forms": [
+        "прозрачный"
+      ],
+      "context": "Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Established Zcash contrast with shielded; it describes public transaction data, not physical transparency.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "exchange": {
+      "target": "биржа",
+      "forms": [
+        "биржа"
+      ],
+      "context": "Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "This row means a cryptocurrency trading venue. «Обменный пункт» describes a narrower exchange service and is not the general equivalent.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "memo": {
+      "target": "мемо",
+      "forms": [
+        "мемо"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Use the established field name in Cyrillic for technical prose; the explanatory menu label can be «Сообщения (memo)». Preserve the exact memo identifier in code.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "viewing-key": {
+      "target": "ключ просмотра",
+      "forms": [
+        "ключ просмотра"
+      ],
+      "context": "Translate generic lowercase viewing key as ключ просмотра. Preserve protected capitalised Viewing Key / Viewing Keys and add a Russian explanation; this draft does not change the global protected-name policy.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Translate the generic lowercase concept. The protected spellings Viewing Key, Full Viewing Key and Incoming Viewing Key require a maintainer policy decision; do not globally reject them.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "fee": {
+      "target": "комиссия",
+      "forms": [
+        "комиссия"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Standard Russian term for a transaction fee.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "swap": {
+      "target": "своп",
+      "forms": [
+        "своп"
+      ],
+      "context": "Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Established specialist term; a plain-language action label may say «обмен», while the financial operation is a «своп».",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "custodial": {
+      "target": "кастодиальный",
+      "forms": [
+        "кастодиальный"
+      ],
+      "context": "Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Established crypto term; explain third-party control of keys for beginners. Negated compounds need separate grammatical forms.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "zero-knowledge": {
+      "target": "с нулевым разглашением",
+      "forms": [
+        "с нулевым разглашением",
+        "нулевое разглашение",
+        "нулевого разглашения"
+      ],
+      "inflection": "Use с нулевым разглашением in доказательство с нулевым разглашением; use нулевое разглашение as a standalone concept, inflecting as required.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Use the established cryptographic construction, for example «доказательство с нулевым разглашением». Standalone headings may require «нулевое разглашение».",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "network-upgrade": {
+      "target": "обновление сети",
+      "forms": [
+        "обновление сети"
+      ],
+      "context": "Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Natural established Zcash term; preserve NU identifiers exactly and distinguish an upgrade from a routine wallet update.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "mining": {
+      "target": "майнинг",
+      "forms": [
+        "майнинг"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Established Russian cryptocurrency term; preserve mining software names and code.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "miner": {
+      "target": "майнер",
+      "forms": [
+        "майнер"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Established term for a mining participant or machine; clarify the intended sense where necessary.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "full-node": {
+      "target": "полный узел",
+      "forms": [
+        "полный узел"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Standard technical term for a node that independently validates the blockchain.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "turnstile": {
+      "target": "турникет",
+      "forms": [
+        "турникет"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Acceptable established Zcash metaphor; introduce the mechanism as «турникет (turnstile)» with a value-pool accounting explanation.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "spending-key": {
+      "target": "ключ расходования",
+      "forms": [
+        "ключ расходования"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "This is the secret authority to spend funds; it is distinct from a viewing key. Preserve spending-key identifiers in code.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "seed-phrase": {
+      "target": "сид-фраза",
+      "forms": [
+        "сид-фраза"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Common Russian wallet term; introduce as «фраза восстановления (сид-фраза)» for beginners. Preserve example words and never request a real recovery phrase.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "light-client": {
+      "target": "лёгкий клиент",
+      "forms": [
+        "лёгкий клиент"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Standard technical term; lighter data requirements do not automatically mean no verification or absolute trust in a server.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "token": {
+      "target": "токен",
+      "forms": [
+        "токен"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Established Russian term; preserve ticker symbols and token names.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "chain": {
+      "target": "цепочка",
+      "forms": [
+        "цепочка"
+      ],
+      "context": "Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Acceptable in established blockchain context; introduce it as «цепочка блоков» where the standalone word would be unclear.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "cross-chain": {
+      "target": "межблокчейновый",
+      "forms": [
+        "межблокчейновый"
+      ],
+      "context": "Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Explicitly refers to interactions between blockchains. «Межсетевой» can be confused with ordinary network infrastructure; «кроссчейн» remains an acceptable specialist alternative.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "faucet": {
+      "target": "кран",
+      "forms": [
+        "кран"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Established cryptocurrency term for a service distributing small amounts of coins; explain testnet versus mainnet coins when relevant.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "developer": {
+      "target": "разработчик",
+      "forms": [
+        "разработчик"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "This means a software developer. «Застройщик» is a real-estate developer and is the wrong sense here.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "dashboard": {
+      "target": "панель статистики",
+      "forms": [
+        "панель статистики"
+      ],
+      "context": "Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The ZecHub dashboard presents network figures and charts; «панель управления» misleadingly suggests administrative controls. Short navigation label: «Статистика».",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "visualizer": {
+      "target": "визуализатор",
+      "forms": [
+        "визуализатор"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Names the tool. «Визуализация» names the process or its output, and «иллюстратор» is a different role.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "use-case": {
+      "target": "сценарий использования",
+      "forms": [
+        "сценарий использования"
+      ],
+      "context": "Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Natural established term for a practical application; not a software execution case.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "brand": {
+      "target": "бренд",
+      "forms": [
+        "бренд"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Correct for the brand identity; do not substitute the narrower legal term «товарный знак».",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "treasury": {
+      "target": "казна",
+      "forms": [
+        "казна"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The stated meaning is the community funds themselves. «Казначейство» is appropriate for the institution or management function, not as a mandatory replacement for the money.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "top-up": {
+      "target": "пополнение",
+      "forms": [
+        "пополнение"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Correct for adding prepaid mobile or account credit; qualify «баланса» or «мобильного счёта» when the object is not otherwise evident.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "tools": {
+      "target": "инструменты",
+      "forms": [
+        "инструменты"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Natural term for software tools and services in this context.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "newsletter": {
+      "target": "дайджест",
+      "forms": [
+        "дайджест"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Suitable for the ZecHub news digest. «Рассылка» is appropriate only when specifically discussing email distribution or subscribing.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "address": {
+      "target": "адрес",
+      "forms": [
+        "адрес"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The cryptocurrency destination identifier, not a postal address. Preserve address strings verbatim.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "block": {
+      "target": "блок",
+      "forms": [
+        "блок"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Standard blockchain term. The verb meaning prevent or stop is a separate sense.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "blockchain": {
+      "target": "блокчейн",
+      "forms": [
+        "блокчейн"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Established Cyrillic borrowing; leaving this common term in English makes Russian prose unnecessarily uneven.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "signature": {
+      "target": "подпись",
+      "forms": [
+        "подпись"
+      ],
+      "context": "Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Correct cryptographic term; use «цифровая подпись» at first mention if the context does not make it clear.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "commitment": {
+      "target": "коммитмент",
+      "forms": [
+        "коммитмент"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Acceptable specialist borrowing for a cryptographic commitment; explain its binding and hiding properties rather than translating it as a personal promise.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "nullifier": {
+      "target": "nullifier",
+      "keep_english": true,
+      "forms": [
+        "nullifier"
+      ],
+      "context": "Protocol nullifier: a unique spent-note marker preventing double spending. Explain in Russian on first use.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Retain the protocol identifier and explain it as a marker preventing repeated spending of a note. A literal everyday translation would obscure its cryptographic role.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "note": {
+      "target": "note",
+      "keep_english": true,
+      "forms": [
+        "note"
+      ],
+      "context": "Protocol note: a shielded record of value. Introduce as note (защищённая запись о сумме). Translate ordinary written notes normally; memo is a separate message field.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Retain the protocol object name and explain it on first use as a shielded record of value. Do not confuse it with memo messages or ordinary notes.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "trusted-setup": {
+      "target": "доверенная настройка",
+      "forms": [
+        "доверенная настройка"
+      ],
+      "context": "Proof-system parameter ceremony where applicable (Sprout/Sapling); do not imply Halo 2 requires a trusted setup.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Established cryptographic rendering; explain the setup ceremony at first use. Do not imply that Halo 2 requires such a ceremony.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "consensus": {
+      "target": "консенсус",
+      "forms": [
+        "консенсус"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Standard distributed-systems term for agreement on valid chain state.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "governance": {
+      "target": "управление",
+      "forms": [
+        "управление"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Means community and protocol decision-making, not the government of a country.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "grant": {
+      "target": "грант",
+      "forms": [
+        "грант"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Established term for project or contributor funding; preserve the programme name Zcash Community Grants.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "halving": {
+      "target": "халвинг",
+      "forms": [
+        "халвинг"
+      ],
+      "context": "The scheduled block subsidy halves; transaction fees are separate from that subsidy.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Established term; more precisely it halves scheduled block subsidy, not transaction fees.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "staking": {
+      "target": "стейкинг",
+      "forms": [
+        "стейкинг"
+      ],
+      "context": "When discussing Zcash, this terminology describes proposed Crosslink / its feature net unless the source explicitly states otherwise; do not imply activated mainnet proof of stake.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Established Russian term. Apply it to the relevant PoS system or Crosslink proposal; its presence does not mean Zcash mainnet currently offers staking.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "finalizer": {
+      "target": "финализатор",
+      "forms": [
+        "финализатор"
+      ],
+      "context": "When discussing Zcash, this terminology describes proposed Crosslink / its feature net unless the source explicitly states otherwise; do not imply activated mainnet proof of stake.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Precise transliteration of the Crosslink role; this is not a sports finalist. State the proposal or test-network context when describing operation.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "bond": {
+      "target": "заблокированный стейк",
+      "forms": [
+        "заблокированный стейк"
+      ],
+      "context": "When discussing Zcash, this terminology describes proposed Crosslink / its feature net unless the source explicitly states otherwise; do not imply activated mainnet proof of stake.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "In the stated Crosslink context this is committed stake, not a debt security. Actions such as bonding and unbonding need their own verbal forms.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "encryption": {
+      "target": "шифрование",
+      "forms": [
+        "шифрование"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Standard cryptographic term; zero-knowledge proofs and encryption have different roles.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "decentralized": {
+      "target": "децентрализованный",
+      "forms": [
+        "децентрализованный"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Correct technical adjective; grammatical endings must agree with the Russian noun.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "on-chain": {
+      "target": "ончейн",
+      "forms": [
+        "ончейн"
+      ],
+      "context": "Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Common Russian crypto borrowing; «в блокчейне» can be used in explanatory prose. Off-chain requires its own opposite form.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "bridge": {
+      "target": "мост",
+      "forms": [
+        "мост"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Established cryptocurrency term for a service connecting different blockchains.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "payment": {
+      "target": "платёж",
+      "forms": [
+        "платёж"
+      ],
+      "context": "Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Standard Russian term for paying or transferring value; use «ё» consistently.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "smart-contract": {
+      "target": "смарт-контракт",
+      "forms": [
+        "смарт-контракт"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Established Russian cryptocurrency term; preserve names and code, and do not imply arbitrary smart contracts exist on Zcash merely because the wiki explains them.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "unlinkable": {
+      "target": "несвязываемый",
+      "forms": [
+        "несвязываемый"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Acceptable specialist adjective; plain prose can explain «невозможно связать друг с другом» within the stated threat model, without claiming all metadata is hidden.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "permissionless": {
+      "target": "не требующий разрешения",
+      "forms": [
+        "не требующий разрешения"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Means participation does not require an approving intermediary; «без разрешения» can wrongly suggest unauthorised or illicit conduct.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "scaling": {
+      "target": "масштабирование",
+      "forms": [
+        "масштабирование"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Correct technical term for increasing capacity; not image resizing in this context.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "selective-disclosure": {
+      "target": "выборочное раскрытие информации",
+      "forms": [
+        "выборочное раскрытие информации"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Adds the object so the term is understandable out of context; the scope of revealed data depends on the mechanism and viewing-key type.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    },
+    "hardware-wallet": {
+      "target": "аппаратный кошелёк",
+      "forms": [
+        "аппаратный кошелёк"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Standard Russian term for a dedicated device that manages private keys and signs transactions.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/glossary-review-ru.md"
+    }
+  },
+  "phrases": {
+    "Accept Payments": {
+      "target": "Приём платежей",
+      "forms": [
+        "Приём платежей"
+      ],
+      "context": "UI labels: navigation.usingZcash.useCasesSubmenu.acceptPayments, menuLabels.Accept Payments Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "This is a guide section for merchants accepting payments; use one noun-phrase label in both menus.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Addresses & assets": {
+      "target": "Адреса и активы",
+      "forms": [
+        "Адреса и активы"
+      ],
+      "context": "UI labels: menuLabels.Addresses & assets",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Akash Network": {
+      "target": "Akash Network",
+      "forms": [
+        "Akash Network"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.akashNetwork",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Retain the product/program label or established acronym in English; this historical name-only row does not require translation.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Akash Network Zcashd": {
+      "target": "zcashd в сети Akash",
+      "forms": [
+        "zcashd в сети Akash"
+      ],
+      "context": "UI labels: menuLabels.Akash Network Zcashd",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "This is deployment of the zcashd daemon on Akash, not a single product name.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "All languages": {
+      "target": "Все языки",
+      "forms": [
+        "Все языки"
+      ],
+      "context": "UI labels: common.languageAll",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "All Visualizers": {
+      "target": "Все визуализаторы",
+      "forms": [
+        "Все визуализаторы"
+      ],
+      "context": "UI labels: menuLabels.All Visualizers",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "These are tools for displaying data; use the agreed visualizer terminology.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Avalanche RedBridge": {
+      "target": "Avalanche RedBridge",
+      "forms": [
+        "Avalanche RedBridge"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.avalancheRedbridge, menuLabels.Avalanche RedBridge",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Retain the product/program label or established acronym in English; this historical name-only row does not require translation.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Block Explorers": {
+      "target": "Обозреватели блоков",
+      "forms": [
+        "Обозреватели блоков"
+      ],
+      "context": "UI labels: navigation.usingZcash.blockExplorers, menuLabels.Block Explorers",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Blockchain Explorers": {
+      "target": "Обозреватели блокчейна",
+      "forms": [
+        "Обозреватели блокчейна"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.blockchainExplorers, menuLabels.Blockchain Explorers",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Bounties": {
+      "target": "Задания за вознаграждение",
+      "forms": [
+        "Задания за вознаграждение"
+      ],
+      "context": "UI labels: frontend.drawer.Bounties",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "This programme pays for community contributions; the plain Russian label does not imply only bug bounties.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Brand": {
+      "target": "Бренд",
+      "forms": [
+        "Бренд"
+      ],
+      "context": "UI labels: navigation.organizations.brand, menuLabels.Brand",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Brave Wallet Guide": {
+      "target": "Руководство по Brave Wallet",
+      "forms": [
+        "Руководство по Brave Wallet"
+      ],
+      "context": "UI labels: menuLabels.Brave Wallet Guide Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Browse all articles": {
+      "target": "Все статьи",
+      "forms": [
+        "Все статьи"
+      ],
+      "context": "UI labels: menuLabels.Browse all articles",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Browse all Ecosystem": {
+      "target": "Вся экосистема",
+      "forms": [
+        "Вся экосистема"
+      ],
+      "context": "UI labels: menuLabels.Browse all Ecosystem",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Browse all Guides": {
+      "target": "Все руководства",
+      "forms": [
+        "Все руководства"
+      ],
+      "context": "UI labels: menuLabels.Browse all Guides",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Browse all Learn Zcash": {
+      "target": "Все материалы о Zcash",
+      "forms": [
+        "Все материалы о Zcash"
+      ],
+      "context": "UI labels: menuLabels.Browse all Learn Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Browse all Use Zcash": {
+      "target": "Всё об использовании Zcash",
+      "forms": [
+        "Всё об использовании Zcash"
+      ],
+      "context": "UI labels: menuLabels.Browse all Use Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "BTCPayServer Plugin": {
+      "target": "Плагин для BTCPay Server",
+      "forms": [
+        "Плагин для BTCPay Server"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.btcPayServerPlugin",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Use the official product spelling BTCPay Server and make the plugin relationship explicit.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "BTCPayServer Zcash Plugin": {
+      "target": "Плагин Zcash для BTCPay Server",
+      "forms": [
+        "Плагин Zcash для BTCPay Server"
+      ],
+      "context": "UI labels: menuLabels.BTCPayServer Zcash Plugin",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Use the canonical BTCPay Server product name with its space.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Builders": {
+      "target": "Разработчики",
+      "forms": [
+        "Разработчики"
+      ],
+      "context": "UI labels: frontend.drawer.Builders",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Buying ZEC": {
+      "target": "Покупка ZEC",
+      "forms": [
+        "Покупка ZEC"
+      ],
+      "context": "UI labels: navigation.usingZcash.buyingZec, menuLabels.Buying ZEC",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Calls and events": {
+      "target": "Встречи и мероприятия",
+      "forms": [
+        "Встречи и мероприятия"
+      ],
+      "context": "UI labels: frontend.readingNextGroup.Calls and events, menuLabels.Calls and events",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Chain State Explorer": {
+      "target": "Обозреватель состояния блокчейна",
+      "forms": [
+        "Обозреватель состояния блокчейна"
+      ],
+      "context": "UI labels: menuLabels.Chain State Explorer Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The tool exposes chain state; this is a generic function label rather than a protected brand.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Close": {
+      "target": "Закрыть",
+      "forms": [
+        "Закрыть"
+      ],
+      "context": "UI labels: common.close",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Close menu": {
+      "target": "Закрыть меню",
+      "forms": [
+        "Закрыть меню"
+      ],
+      "context": "UI labels: frontend.accessible.Close menu",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "CoinHolder Directed Retroactive Grants": {
+      "target": "Ретроактивные гранты по решению держателей ZEC",
+      "forms": [
+        "Ретроактивные гранты по решению держателей ZEC"
+      ],
+      "context": "UI labels: navigation.organizations.coinholderDirectedRetroactiveGrants, menuLabels.CoinHolder Directed Retroactive Grants",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Coinholders are ZEC holders who decide grant awards; CoinHolder is not the name of an organization. Coinholders decide the allocation; CoinHolder is not an organization or a product directing the grants.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Community": {
+      "target": "Сообщество",
+      "forms": [
+        "Сообщество"
+      ],
+      "context": "UI labels: navigation.community, menuLabels.Community",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Community Blogs": {
+      "target": "Блоги сообщества",
+      "forms": [
+        "Блоги сообщества"
+      ],
+      "context": "UI labels: navigation.zcashCommunity.communityBlogs, menuLabels.Community Blogs",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Community Building": {
+      "target": "Развитие сообщества",
+      "forms": [
+        "Развитие сообщества"
+      ],
+      "context": "UI labels: menuLabels.Community Building",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Community building means developing and supporting the community, not construction.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Community Forum": {
+      "target": "Форум сообщества",
+      "forms": [
+        "Форум сообщества"
+      ],
+      "context": "UI labels: navigation.zcashCommunity.communityForum, menuLabels.Community Forum",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Community Links": {
+      "target": "Ссылки сообщества",
+      "forms": [
+        "Ссылки сообщества"
+      ],
+      "context": "UI labels: navigation.zcashCommunity.communityLinks, menuLabels.Community Links",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Community Projects": {
+      "target": "Проекты сообщества",
+      "forms": [
+        "Проекты сообщества"
+      ],
+      "context": "UI labels: navigation.zcashCommunity.communityProjects, menuLabels.Community Projects",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Consensus": {
+      "target": "Консенсус",
+      "forms": [
+        "Консенсус"
+      ],
+      "context": "UI labels: menuLabels.Consensus",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Continue reading": {
+      "target": "Продолжить чтение",
+      "forms": [
+        "Продолжить чтение"
+      ],
+      "context": "UI labels: sideMenu.continueReading.heading",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Contribute": {
+      "target": "Внести вклад",
+      "forms": [
+        "Внести вклад"
+      ],
+      "context": "UI labels: navigation.contribute, menuLabels.Contribute, exploreMenu.Contribute",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Crosslink Protocol": {
+      "target": "Протокол Crosslink",
+      "forms": [
+        "Протокол Crosslink"
+      ],
+      "context": "UI labels: menuLabels.Crosslink Protocol",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Translate the generic noun and retain Crosslink as the protocol name.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Cryptography": {
+      "target": "Криптография",
+      "forms": [
+        "Криптография"
+      ],
+      "context": "UI labels: menuLabels.Cryptography",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Custodial Exchanges": {
+      "target": "Кастодиальные биржи",
+      "forms": [
+        "Кастодиальные биржи"
+      ],
+      "context": "UI labels: menuLabels.Custodial Exchanges Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Custodial means the exchange controls the keys while holding customer funds.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Cypherpunk Zero NFT": {
+      "target": "Cypherpunk Zero NFT",
+      "forms": [
+        "Cypherpunk Zero NFT"
+      ],
+      "context": "UI labels: navigation.zcashCommunity.cypherpunkZeroNFT, menuLabels.Cypherpunk Zero NFT",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Retain the product/program label or established acronym in English; this historical name-only row does not require translation.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "DAO": {
+      "target": "DAO",
+      "forms": [
+        "DAO"
+      ],
+      "context": "UI labels: navigation.dao, menuLabels.DAO",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Retain the product/program label or established acronym in English; this historical name-only row does not require translation.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Dashboard": {
+      "target": "Статистика",
+      "forms": [
+        "Статистика"
+      ],
+      "context": "UI labels: navigation.dashboard, frontend.drawer.Dashboard",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "This is an analytics dashboard showing ecosystem and network data, not an administration console. This navigation item opens public metrics, not an administration panel.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Data": {
+      "target": "Данные",
+      "forms": [
+        "Данные"
+      ],
+      "context": "UI labels: menuLabels.Data",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "This is a generic section label, not a protected name.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "DeFi & swaps": {
+      "target": "DeFi и обмены",
+      "forms": [
+        "DeFi и обмены"
+      ],
+      "context": "UI labels: menuLabels.DeFi & swaps Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Deploy on Akash": {
+      "target": "Развёртывание на Akash",
+      "forms": [
+        "Развёртывание на Akash"
+      ],
+      "context": "UI labels: frontend.readingNextGroup.Deploy on Akash, menuLabels.Deploy on Akash",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Developer tools": {
+      "target": "Инструменты разработчика",
+      "forms": [
+        "Инструменты разработчика"
+      ],
+      "context": "UI labels: menuLabels.Developer tools, frontend.readingNextGroup.Developer tools",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Developers": {
+      "target": "Разработчики",
+      "forms": [
+        "Разработчики"
+      ],
+      "context": "UI labels: navigation.developers, menuLabels.Developers",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Donate": {
+      "target": "Пожертвовать",
+      "forms": [
+        "Пожертвовать"
+      ],
+      "context": "UI labels: navigation.donate",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Donations": {
+      "target": "Пожертвования",
+      "forms": [
+        "Пожертвования"
+      ],
+      "context": "UI labels: navigation.usingZcash.useCasesSubmenu.donations, menuLabels.Donations",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Ecosystem": {
+      "target": "Экосистема",
+      "forms": [
+        "Экосистема"
+      ],
+      "context": "UI labels: navigation.zcashCommunity.label, menuLabels.Ecosystem",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Ecosystem Dashboard": {
+      "target": "Статистика экосистемы",
+      "forms": [
+        "Статистика экосистемы"
+      ],
+      "context": "UI labels: menuLabels.Ecosystem Dashboard Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The page displays ecosystem metrics rather than administrative controls; align with Dashboard as Статистика.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Exchanges": {
+      "target": "Биржи",
+      "forms": [
+        "Биржи"
+      ],
+      "context": "UI labels: navigation.usingZcash.exchanges, menuLabels.Exchanges",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Explore": {
+      "target": "Все разделы",
+      "forms": [
+        "Все разделы"
+      ],
+      "context": "UI labels: navigation.explore, sideMenu.explore, frontend.drawer.Explore",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The link opens the /explore directory of wiki sections, not a research exercise. This opens the section catalogue; use the same label as the Explore navigation entry. This opens the section catalogue; align the label with the desktop and side navigation.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Explore the network": {
+      "target": "Исследовать сеть",
+      "forms": [
+        "Исследовать сеть"
+      ],
+      "context": "UI labels: frontend.readingNextGroup.Explore the network, menuLabels.Explore the network",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Extras": {
+      "target": "Дополнительно",
+      "forms": [
+        "Дополнительно"
+      ],
+      "context": "UI labels: menuLabels.Extras",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "FAQ": {
+      "target": "Частые вопросы",
+      "forms": [
+        "Частые вопросы"
+      ],
+      "context": "UI labels: menuLabels.FAQ",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Use a short Russian label for a frequently asked questions page.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Faucets": {
+      "target": "Краны",
+      "forms": [
+        "Краны"
+      ],
+      "context": "UI labels: navigation.usingZcash.faucets, menuLabels.Faucets",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "For Forks & Maintainers": {
+      "target": "Для авторов форков и сопровождающих",
+      "forms": [
+        "Для авторов форков и сопровождающих"
+      ],
+      "context": "UI labels: exploreMenu.For Forks & Maintainers",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The section is addressed to people creating or maintaining repository forks, not to the forks themselves.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Fork zechub": {
+      "target": "Форк zechub",
+      "forms": [
+        "Форк zechub"
+      ],
+      "context": "UI labels: exploreMenu.Fork zechub",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The link opens the upstream GitHub repository where a fork can be created; retaining «Форк» avoids implying the click itself creates one.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Fork zechub-wiki": {
+      "target": "Форк zechub-wiki",
+      "forms": [
+        "Форк zechub-wiki"
+      ],
+      "context": "UI labels: exploreMenu.Fork zechub-wiki",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The link opens the upstream GitHub repository where a fork can be created; retaining «Форк» avoids implying the click itself creates one.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Free2z Live": {
+      "target": "Прямые трансляции на Free2Z",
+      "forms": [
+        "Прямые трансляции на Free2Z"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.free2zLive, menuLabels.Free2z Live",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The linked guide covers livestreaming on Free2Z. Live is a descriptive feature label, not a separately protected brand; use canonical Free2Z spelling.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Free2Z Livestreaming": {
+      "target": "Прямые трансляции на Free2Z",
+      "forms": [
+        "Прямые трансляции на Free2Z"
+      ],
+      "context": "UI labels: menuLabels.Free2Z Livestreaming",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Free2Z is the platform used for livestreaming; the Russian phrase needs a natural word order and preposition.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Freelance Privacy": {
+      "target": "Приватность для фрилансеров",
+      "forms": [
+        "Приватность для фрилансеров"
+      ],
+      "context": "UI labels: navigation.usingZcash.useCasesSubmenu.freelancePrivacy, menuLabels.Freelance Privacy",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Use privacy terminology consistently across menu entries; the original wording is a valid contextual alternative. The guide explains protecting freelancers' financial privacy; translate the remaining English and align the privacy term.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "FROST Threshold Signatures": {
+      "target": "Пороговые подписи FROST",
+      "forms": [
+        "Пороговые подписи FROST"
+      ],
+      "context": "UI labels: menuLabels.FROST Threshold Signatures Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Threshold signatures are cryptographic signatures requiring a threshold of participants; preserve FROST.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Full Explore": {
+      "target": "Все разделы",
+      "forms": [
+        "Все разделы"
+      ],
+      "context": "UI labels: exploreMenu.Full Explore",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The link opens the /explore directory of wiki sections, not a research exercise.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Full Nodes": {
+      "target": "Полные узлы",
+      "forms": [
+        "Полные узлы"
+      ],
+      "context": "UI labels: menuLabels.Full Nodes",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Use the established node terminology, consistent with the glossary.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Get started": {
+      "target": "Начать",
+      "forms": [
+        "Начать"
+      ],
+      "context": "UI labels: menuLabels.Get started",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Getting started": {
+      "target": "Начало работы",
+      "forms": [
+        "Начало работы"
+      ],
+      "context": "UI labels: menuLabels.Getting started",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Glossary & FAQ's": {
+      "target": "Глоссарий и частые вопросы",
+      "forms": [
+        "Глоссарий и частые вопросы"
+      ],
+      "context": "UI labels: menuLabels.Glossary & FAQ's",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Translate FAQs naturally, remove the stray English apostrophe, and keep the menu label concise.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Glossary & FAQs": {
+      "target": "Глоссарий и частые вопросы",
+      "forms": [
+        "Глоссарий и частые вопросы"
+      ],
+      "context": "UI labels: exploreMenu.Glossary & FAQs",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Use the same concise label as the equivalent menu entry; the original full Russian rendering is also correct.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Go deeper": {
+      "target": "Узнать больше",
+      "forms": [
+        "Узнать больше"
+      ],
+      "context": "UI labels: menuLabels.Go deeper",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Governance": {
+      "target": "Управление",
+      "forms": [
+        "Управление"
+      ],
+      "context": "UI labels: navigation.governance, menuLabels.Governance",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Governance means community decision-making and funding, not a national government.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Governance and security": {
+      "target": "Управление и безопасность",
+      "forms": [
+        "Управление и безопасность"
+      ],
+      "context": "UI labels: frontend.readingNextGroup.Governance and security, menuLabels.Governance and security",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Guides": {
+      "target": "Руководства",
+      "forms": [
+        "Руководства"
+      ],
+      "context": "UI labels: navigation.guides, menuLabels.Guides, exploreMenu.Guides",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Hardened Zebrad": {
+      "target": "Усиление защиты zebrad",
+      "forms": [
+        "Усиление защиты zebrad"
+      ],
+      "context": "UI labels: menuLabels.Hardened Zebrad",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The guide hardens node deployment with permissions and sandboxing; this is not a different shielded protocol or product.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Hash Function": {
+      "target": "Хеш-функция",
+      "forms": [
+        "Хеш-функция"
+      ],
+      "context": "UI labels: menuLabels.Hash Function",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Use the established Russian cryptography term.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "How to Participate": {
+      "target": "Как участвовать",
+      "forms": [
+        "Как участвовать"
+      ],
+      "context": "UI labels: menuLabels.How to Participate",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "How Zcash Is Organized": {
+      "target": "Как организована экосистема Zcash",
+      "forms": [
+        "Как организована экосистема Zcash"
+      ],
+      "context": "UI labels: menuLabels.How Zcash Is Organized",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The article describes organizations and responsibilities, not the mechanics of the protocol.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "How Zcash works": {
+      "target": "Как работает Zcash",
+      "forms": [
+        "Как работает Zcash"
+      ],
+      "context": "UI labels: menuLabels.How Zcash works",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Journalist Privacy": {
+      "target": "Приватность для журналистов",
+      "forms": [
+        "Приватность для журналистов"
+      ],
+      "context": "UI labels: navigation.usingZcash.useCasesSubmenu.journalistPrivacy, menuLabels.Journalist Privacy",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Align privacy terminology with the glossary and other entries; this particular source row is semantically acceptable. Journalist means a person working in journalism, not a journal, log or magazine.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Keeping Records": {
+      "target": "Учёт операций",
+      "forms": [
+        "Учёт операций"
+      ],
+      "context": "UI labels: navigation.usingZcash.useCasesSubmenu.keepingRecords, menuLabels.Keeping Records",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The article is about financial records, invoices, income and spending, rather than generic note-taking.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Language": {
+      "target": "Язык",
+      "forms": [
+        "Язык"
+      ],
+      "context": "UI labels: common.language",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Learn Zcash": {
+      "target": "Изучить Zcash",
+      "forms": [
+        "Изучить Zcash"
+      ],
+      "context": "UI labels: menuLabels.Learn Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Live data": {
+      "target": "Данные в реальном времени",
+      "forms": [
+        "Данные в реальном времени"
+      ],
+      "context": "UI labels: menuLabels.Live data",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Media": {
+      "target": "Медиа",
+      "forms": [
+        "Медиа"
+      ],
+      "context": "UI labels: frontend.readingNextGroup.Media, menuLabels.Media",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Media & events": {
+      "target": "Медиа и мероприятия",
+      "forms": [
+        "Медиа и мероприятия"
+      ],
+      "context": "UI labels: menuLabels.Media & events",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Memos": {
+      "target": "Сообщения (memo)",
+      "forms": [
+        "Сообщения (memo)"
+      ],
+      "context": "UI labels: navigation.usingZcash.memos, menuLabels.Memos",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Use an explanatory reader-facing label for memo messages attached to shielded outputs; the underlying memo field can also contain non-text data.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Migration Guide Zcashd To Zebrad Zallet": {
+      "target": "Переход с zcashd на zebrad и Zallet",
+      "forms": [
+        "Переход с zcashd на zebrad и Zallet"
+      ],
+      "context": "UI labels: menuLabels.Migration Guide Zcashd To Zebrad Zallet",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The migration replaces one application with a node and a wallet; name both destinations and use canonical daemon casing.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Mining": {
+      "target": "Майнинг",
+      "forms": [
+        "Майнинг"
+      ],
+      "context": "UI labels: frontend.readingNextGroup.Mining, menuLabels.Mining",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Use the established Russian cryptocurrency term.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Mobile Top Ups": {
+      "target": "Пополнение телефона",
+      "forms": [
+        "Пополнение телефона"
+      ],
+      "context": "UI labels: navigation.usingZcash.mobileTopUps, menuLabels.Mobile Top Ups",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The page covers topping up a prepaid mobile balance; this is a natural concise Russian label.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Monetary Policy": {
+      "target": "Денежная политика",
+      "forms": [
+        "Денежная политика"
+      ],
+      "context": "UI labels: menuLabels.Monetary Policy",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "This concerns currency issuance and supply rules, not a payment policy.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "More": {
+      "target": "Ещё",
+      "forms": [
+        "Ещё"
+      ],
+      "context": "UI labels: navigation.more, menuLabels.More",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "More orgs": {
+      "target": "Другие организации",
+      "forms": [
+        "Другие организации"
+      ],
+      "context": "UI labels: menuLabels.More orgs",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "My First Zcash Workbook": {
+      "target": "Рабочая тетрадь My First Zcash",
+      "forms": [
+        "Рабочая тетрадь My First Zcash"
+      ],
+      "context": "UI labels: menuLabels.My First Zcash Workbook",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "My First Zcash is the workbook title, not a claim that this is the reader's first workbook.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Navigation": {
+      "target": "Навигация",
+      "forms": [
+        "Навигация"
+      ],
+      "context": "UI labels: sideMenu.navigation",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Network": {
+      "target": "Сеть",
+      "forms": [
+        "Сеть"
+      ],
+      "context": "UI labels: menuLabels.Network Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Network & Infrastructure": {
+      "target": "Сеть и инфраструктура",
+      "forms": [
+        "Сеть и инфраструктура"
+      ],
+      "context": "UI labels: menuLabels.Network & Infrastructure",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Network Upgrades": {
+      "target": "Обновления сети",
+      "forms": [
+        "Обновления сети"
+      ],
+      "context": "UI labels: menuLabels.Network Upgrades",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "New User Guide": {
+      "target": "Руководство для новых пользователей",
+      "forms": [
+        "Руководство для новых пользователей"
+      ],
+      "context": "UI labels: menuLabels.New User Guide",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Newsletter": {
+      "target": "Дайджест",
+      "forms": [
+        "Дайджест"
+      ],
+      "context": "UI labels: navigation.newsletter, menuLabels.Newsletter",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The link opens the ZecHub news digest on Substack; use one concise label in all menus.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Next": {
+      "target": "Далее",
+      "forms": [
+        "Далее"
+      ],
+      "context": "UI labels: sideMenu.continueReading.next",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Next step": {
+      "target": "Следующий шаг",
+      "forms": [
+        "Следующий шаг"
+      ],
+      "context": "UI labels: sideMenu.continueReading.nextStep",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "No language found": {
+      "target": "Язык не найден",
+      "forms": [
+        "Язык не найден"
+      ],
+      "context": "UI labels: common.languageNone",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Nym Mixnet Wallet Setup": {
+      "target": "Настройка кошелька для микснета Nym",
+      "forms": [
+        "Настройка кошелька для микснета Nym"
+      ],
+      "context": "UI labels: menuLabels.Nym Mixnet Wallet Setup Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The guide configures Zcash wallet traffic through the Nym mixnet; it does not set up a Nym-token wallet.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Nym VPN": {
+      "target": "Nym VPN",
+      "forms": [
+        "Nym VPN"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.nymVpn, menuLabels.Nym VPN",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Retain the product/program label or established acronym in English; this historical name-only row does not require translation.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Open menu": {
+      "target": "Открыть меню",
+      "forms": [
+        "Открыть меню"
+      ],
+      "context": "UI labels: frontend.accessible.Open menu",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Organizations": {
+      "target": "Организации",
+      "forms": [
+        "Организации"
+      ],
+      "context": "UI labels: navigation.organizations.label, menuLabels.Organizations",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Organizations & governance": {
+      "target": "Организации и управление",
+      "forms": [
+        "Организации и управление"
+      ],
+      "context": "UI labels: menuLabels.Organizations & governance",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Overview": {
+      "target": "Обзор",
+      "forms": [
+        "Обзор"
+      ],
+      "context": "UI labels: navigation.overview, frontend.series.Overview",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Pages": {
+      "target": "Страницы",
+      "forms": [
+        "Страницы"
+      ],
+      "context": "UI labels: frontend.drawer.Pages",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Pay and get paid": {
+      "target": "Платить и принимать платежи",
+      "forms": [
+        "Платить и принимать платежи"
+      ],
+      "context": "UI labels: frontend.readingNextGroup.Pay and get paid, menuLabels.Pay and get paid",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The receiving side is accepting payments; this is the natural paired Russian action label.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Pay for AI": {
+      "target": "Оплата ИИ-сервисов",
+      "forms": [
+        "Оплата ИИ-сервисов"
+      ],
+      "context": "UI labels: menuLabels.Pay for AI",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The destination is about paying for AI services with ZEC, not buying artificial intelligence itself.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Payment Processors": {
+      "target": "Платёжные сервисы",
+      "forms": [
+        "Платёжные сервисы"
+      ],
+      "context": "UI labels: navigation.usingZcash.paymentProcessors, menuLabels.Payment Processors",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "These services help merchants accept payments; the plain Russian label avoids a hardware-like calque.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Payment Request URIs": {
+      "target": "URI запросов на оплату",
+      "forms": [
+        "URI запросов на оплату"
+      ],
+      "context": "UI labels: navigation.usingZcash.paymentRequestUris, menuLabels.Payment Request URIs Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Payments & creators": {
+      "target": "Платежи и авторы",
+      "forms": [
+        "Платежи и авторы"
+      ],
+      "context": "UI labels: menuLabels.Payments & creators Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Payments and DeFi": {
+      "target": "Платежи и DeFi",
+      "forms": [
+        "Платежи и DeFi"
+      ],
+      "context": "UI labels: frontend.readingNextGroup.Payments and DeFi, menuLabels.Payments and DeFi Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Places to Spend ZEC": {
+      "target": "Где потратить ZEC",
+      "forms": [
+        "Где потратить ZEC"
+      ],
+      "context": "UI labels: menuLabels.Places to Spend ZEC",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Podcast": {
+      "target": "Подкаст",
+      "forms": [
+        "Подкаст"
+      ],
+      "context": "UI labels: menuLabels.Podcast",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Post-Quantum Security": {
+      "target": "Постквантовая безопасность",
+      "forms": [
+        "Постквантовая безопасность"
+      ],
+      "context": "UI labels: menuLabels.Post-Quantum Security",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Use the established Russian term for security against quantum adversaries.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Preferences": {
+      "target": "Настройки",
+      "forms": [
+        "Настройки"
+      ],
+      "context": "UI labels: navigation.preferences",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Previous": {
+      "target": "Назад",
+      "forms": [
+        "Назад"
+      ],
+      "context": "UI labels: sideMenu.continueReading.previous",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Privacy": {
+      "target": "Приватность",
+      "forms": [
+        "Приватность"
+      ],
+      "context": "UI labels: frontend.readingNextGroup.Privacy, menuLabels.Privacy",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Translate the generic concept consistently with the Zcash glossary.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Privacy & networks": {
+      "target": "Приватность и сети",
+      "forms": [
+        "Приватность и сети"
+      ],
+      "context": "UI labels: menuLabels.Privacy & networks",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Use the same privacy term as the corresponding section and glossary.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Privacy Tools": {
+      "target": "Инструменты приватности",
+      "forms": [
+        "Инструменты приватности"
+      ],
+      "context": "UI labels: menuLabels.Privacy Tools, exploreMenu.Privacy Tools Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Use the same privacy terminology as the rest of the Russian Zcash interface.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Private Community Treasury": {
+      "target": "Приватная казна сообщества",
+      "forms": [
+        "Приватная казна сообщества"
+      ],
+      "context": "UI labels: navigation.usingZcash.useCasesSubmenu.privateCommunityTreasury, menuLabels.Private Community Treasury",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Treasury means shared community funds, while private refers to financial privacy, not private ownership.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Project Tachyon": {
+      "target": "Проект Tachyon",
+      "forms": [
+        "Проект Tachyon"
+      ],
+      "context": "UI labels: menuLabels.Project Tachyon",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Translate the generic project label while retaining Tachyon.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Protocol": {
+      "target": "Протокол",
+      "forms": [
+        "Протокол"
+      ],
+      "context": "UI labels: menuLabels.Protocol",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Protocol Parameters": {
+      "target": "Параметры протокола",
+      "forms": [
+        "Параметры протокола"
+      ],
+      "context": "UI labels: menuLabels.Protocol Parameters",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Translate the ordinary technical label.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Raspberry Pi Zcashd Node": {
+      "target": "Узел zcashd на Raspberry Pi",
+      "forms": [
+        "Узел zcashd на Raspberry Pi"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.raspberryPiZcashdNode, menuLabels.Raspberry Pi Zcashd Node",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "zcashd is the node software and Raspberry Pi is the computer it runs on; preserve the executable spelling. Keep the daemon name in its canonical lowercase spelling; Raspberry Pi is the host device.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Raspberry Pi Zebra Node": {
+      "target": "Узел Zebra на Raspberry Pi",
+      "forms": [
+        "Узел Zebra на Raspberry Pi"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.raspberryPiZebraNode, menuLabels.Raspberry Pi Zebra Node",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Zebra is the node software running on Raspberry Pi, not part of the computer's name.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Raspberry pi5 Zebra Lightwalletd Zingo": {
+      "target": "Zebra, lightwalletd и Zingo на Raspberry Pi 5",
+      "forms": [
+        "Zebra, lightwalletd и Zingo на Raspberry Pi 5"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.raspberryPi5ZebraLightwalletdZingo",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Name the software running on the Raspberry Pi and preserve lightwalletd's canonical lowercase spelling.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Recovering Funds": {
+      "target": "Восстановление доступа к средствам",
+      "forms": [
+        "Восстановление доступа к средствам"
+      ],
+      "context": "UI labels: navigation.usingZcash.recoveringFunds, menuLabels.Recovering Funds",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The guide covers wallet/key recovery and access to funds, not a refund or reversal of a payment.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Reference": {
+      "target": "Справочник",
+      "forms": [
+        "Справочник"
+      ],
+      "context": "UI labels: menuLabels.Reference",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Research": {
+      "target": "Исследования",
+      "forms": [
+        "Исследования"
+      ],
+      "context": "UI labels: menuLabels.Research, exploreMenu.Research",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Run a node": {
+      "target": "Запустить узел",
+      "forms": [
+        "Запустить узел"
+      ],
+      "context": "UI labels: menuLabels.Run a node, frontend.readingNextGroup.Run a node",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Use узел consistently with the glossary and other node labels.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Search": {
+      "target": "Поиск",
+      "forms": [
+        "Поиск"
+      ],
+      "context": "UI labels: common.search",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Search languages": {
+      "target": "Поиск языков",
+      "forms": [
+        "Поиск языков"
+      ],
+      "context": "UI labels: common.languageSearch",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Sections": {
+      "target": "Разделы",
+      "forms": [
+        "Разделы"
+      ],
+      "context": "UI labels: frontend.accessible.Sections",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Send Money Privately": {
+      "target": "Приватные переводы",
+      "forms": [
+        "Приватные переводы"
+      ],
+      "context": "UI labels: navigation.usingZcash.useCasesSubmenu.sendMoneyPrivately, menuLabels.Send Money Privately",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "A concise section title for sending money while protecting financial privacy.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Shielded Assets (ZSAs)": {
+      "target": "Защищённые активы (ZSA)",
+      "forms": [
+        "Защищённые активы (ZSA)"
+      ],
+      "context": "UI labels: menuLabels.Shielded Assets (ZSAs)",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Translate the asset type consistently with shielded pools; do not carry the English plural suffix into the Russian acronym.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Shielded Pools": {
+      "target": "Защищённые пулы",
+      "forms": [
+        "Защищённые пулы"
+      ],
+      "context": "UI labels: navigation.usingZcash.shieldedPools, menuLabels.Shielded Pools",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Shielded refers specifically to Zcash transaction privacy, not to a guarantee of general wallet or investment security. Translate the generic privacy-pool term consistently with the navigation label; names such as Orchard stay English.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Shop": {
+      "target": "Магазин",
+      "forms": [
+        "Магазин"
+      ],
+      "context": "UI labels: navigation.shop",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Sitemap": {
+      "target": "Карта сайта",
+      "forms": [
+        "Карта сайта"
+      ],
+      "context": "UI labels: menuLabels.Sitemap",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Spend & pay": {
+      "target": "Покупки и платежи",
+      "forms": [
+        "Покупки и платежи"
+      ],
+      "context": "UI labels: menuLabels.Spend & pay",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Spend Zcash": {
+      "target": "Потратить Zcash",
+      "forms": [
+        "Потратить Zcash"
+      ],
+      "context": "UI labels: menuLabels.Spend Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Start Here": {
+      "target": "Начните здесь",
+      "forms": [
+        "Начните здесь"
+      ],
+      "context": "UI labels: navigation.usingZcash.useCasesSubmenu.startHere, menuLabels.Start Here, exploreMenu.Start Here",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Start here": {
+      "target": "Начните здесь",
+      "forms": [
+        "Начните здесь"
+      ],
+      "context": "UI labels: menuLabels.Start here",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Store": {
+      "target": "Магазин",
+      "forms": [
+        "Магазин"
+      ],
+      "context": "UI labels: menuLabels.Store",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Suggested": {
+      "target": "Рекомендуемые",
+      "forms": [
+        "Рекомендуемые"
+      ],
+      "context": "UI labels: common.languageSuggested",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Swaps and exchanges": {
+      "target": "Обмены и биржи",
+      "forms": [
+        "Обмены и биржи"
+      ],
+      "context": "UI labels: frontend.readingNextGroup.Swaps and exchanges, menuLabels.Swaps and exchanges Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Testnet": {
+      "target": "Тестовая сеть",
+      "forms": [
+        "Тестовая сеть"
+      ],
+      "context": "UI labels: menuLabels.Testnet, navigation.usingZcash.testnet",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "A generic network environment, not a product or protected proper name. Added during the 2026-12-03 ordinary-term pass; independent approval remains pending.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Toggle theme": {
+      "target": "Сменить тему",
+      "forms": [
+        "Сменить тему"
+      ],
+      "context": "UI labels: frontend.accessible.Toggle theme",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Tools": {
+      "target": "Инструменты",
+      "forms": [
+        "Инструменты"
+      ],
+      "context": "UI labels: navigation.usingZcash.tools, menuLabels.Tools, frontend.readingNextGroup.Tools",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Transactions": {
+      "target": "Транзакции",
+      "forms": [
+        "Транзакции"
+      ],
+      "context": "UI labels: navigation.usingZcash.transactions, menuLabels.Transactions",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Transparent Exchange Addresses": {
+      "target": "Прозрачные адреса бирж",
+      "forms": [
+        "Прозрачные адреса бирж"
+      ],
+      "context": "UI labels: navigation.usingZcash.transparentExchangeAddresses, menuLabels.Transparent Exchange Addresses Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "These are public transparent-chain addresses used by exchanges, not addresses verified or endorsed by ZecHub.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Tutorials": {
+      "target": "Учебные материалы",
+      "forms": [
+        "Учебные материалы"
+      ],
+      "context": "UI labels: navigation.tutorials, menuLabels.Tutorials, exploreMenu.Tutorials",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Match the other Tutorials labels and distinguish this section from Guides (Руководства).",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Understand": {
+      "target": "Разобраться",
+      "forms": [
+        "Разобраться"
+      ],
+      "context": "UI labels: menuLabels.Understand, frontend.readingNextGroup.Understand",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Understand Zcash": {
+      "target": "Понять Zcash",
+      "forms": [
+        "Понять Zcash"
+      ],
+      "context": "UI labels: frontend.readingNextGroup.Understand Zcash, menuLabels.Understand Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Unified Addresses": {
+      "target": "Унифицированные адреса",
+      "forms": [
+        "Унифицированные адреса"
+      ],
+      "context": "UI labels: menuLabels.Unified Addresses",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Use the Zcash address-type terminology; unified is not the same as a shared address.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Upgrade & verify": {
+      "target": "Обновление и проверка",
+      "forms": [
+        "Обновление и проверка"
+      ],
+      "context": "UI labels: menuLabels.Upgrade & verify",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Use Cases": {
+      "target": "Сценарии использования",
+      "forms": [
+        "Сценарии использования"
+      ],
+      "context": "UI labels: navigation.usingZcash.useCases, menuLabels.Use Cases",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Use Zcash": {
+      "target": "Использование Zcash",
+      "forms": [
+        "Использование Zcash"
+      ],
+      "context": "UI labels: navigation.usingZcash.label, menuLabels.Use Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "This names a section of practical usage guides and matches the corresponding submenu label. This is a section heading, so use the same noun phrase as the corresponding category.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Using Zcash": {
+      "target": "Использование Zcash",
+      "forms": [
+        "Использование Zcash"
+      ],
+      "context": "UI labels: menuLabels.Using Zcash, exploreMenu.Using Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Using ZEC in DeFi": {
+      "target": "Использование ZEC в DeFi",
+      "forms": [
+        "Использование ZEC в DeFi"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.usingZecInDefi, menuLabels.Using ZEC in DeFi",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Using ZEC Privately": {
+      "target": "Приватное использование ZEC",
+      "forms": [
+        "Приватное использование ZEC"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.usingZecPrivately, menuLabels.Using ZEC Privately",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Value Pools": {
+      "target": "Пулы средств",
+      "forms": [
+        "Пулы средств"
+      ],
+      "context": "UI labels: menuLabels.Value Pools",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "These are Zcash accounting pools, including transparent and shielded value, not liquidity or mining pools.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Verifying Zcash Releases": {
+      "target": "Проверка релизов Zcash",
+      "forms": [
+        "Проверка релизов Zcash"
+      ],
+      "context": "UI labels: menuLabels.Verifying Zcash Releases",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Viewing Key Transaction Export": {
+      "target": "Экспорт истории транзакций с ключом просмотра (Viewing Key)",
+      "forms": [
+        "Экспорт истории транзакций с ключом просмотра (Viewing Key)"
+      ],
+      "context": "UI labels: menuLabels.Viewing Key Transaction Export Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The key is used to read and export history; it is not a kind of transaction. Retain the currently protected English term in parentheses.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Viewing Keys": {
+      "target": "Ключи просмотра (Viewing Keys)",
+      "forms": [
+        "Ключи просмотра (Viewing Keys)"
+      ],
+      "context": "UI labels: menuLabels.Viewing Keys",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "These keys allow inspection without spending; retain the currently protected English term in parentheses.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Visual Identity": {
+      "target": "Фирменный стиль",
+      "forms": [
+        "Фирменный стиль"
+      ],
+      "context": "UI labels: menuLabels.Visual Identity",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "This section contains visual branding assets and guidelines; this is the natural Russian design term.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Visualize": {
+      "target": "Визуализации",
+      "forms": [
+        "Визуализации"
+      ],
+      "context": "UI labels: menuLabels.Visualize",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Visualizer": {
+      "target": "Визуализатор",
+      "forms": [
+        "Визуализатор"
+      ],
+      "context": "UI labels: navigation.visualizer, menuLabels.Visualizer, frontend.drawer.Visualizer",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "This is a data-visualization tool, not an illustrator or an illustration app.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Visualizing the Zcash Network": {
+      "target": "Визуализация сети Zcash",
+      "forms": [
+        "Визуализация сети Zcash"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.visualizingZcashNetwork, menuLabels.Visualizing the Zcash Network",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Visualizing Zcash Addresses": {
+      "target": "Визуализация адресов Zcash",
+      "forms": [
+        "Визуализация адресов Zcash"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.visualizingZcashAddresses, menuLabels.Visualizing Zcash Addresses",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Wallets": {
+      "target": "Кошельки",
+      "forms": [
+        "Кошельки"
+      ],
+      "context": "UI labels: navigation.wallets, navigation.usingZcash.wallets, menuLabels.Wallets",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Wallets & signing": {
+      "target": "Кошельки и подписание транзакций",
+      "forms": [
+        "Кошельки и подписание транзакций"
+      ],
+      "context": "UI labels: menuLabels.Wallets & signing Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Signing is an action performed with wallets; specify what is signed instead of using an isolated signature noun.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Wallets and hardware": {
+      "target": "Программные и аппаратные кошельки",
+      "forms": [
+        "Программные и аппаратные кошельки"
+      ],
+      "context": "UI labels: frontend.readingNextGroup.Wallets and hardware, menuLabels.Wallets and hardware Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The reading group covers wallet apps together with Keystone and Ledger hardware wallets, not general computing equipment.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Who Can See Your Payment?": {
+      "target": "Кто может видеть ваш платёж?",
+      "forms": [
+        "Кто может видеть ваш платёж?"
+      ],
+      "context": "UI labels: menuLabels.Who Can See Your Payment?",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Retain the beginner-facing word payment and the question form, as requested by the reviewer.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Ywallet FROST Demo": {
+      "target": "Демонстрация FROST в YWallet",
+      "forms": [
+        "Демонстрация FROST в YWallet"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.ywalletFrostDemo, menuLabels.Ywallet FROST Demo",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "This demonstrates FROST in the YWallet application; keep the protocol name and normalize the product capitalization.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zakura Node": {
+      "target": "Узел Zakura",
+      "forms": [
+        "Узел Zakura"
+      ],
+      "context": "UI labels: menuLabels.Zakura Node",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Translate the generic noun node while retaining the implementation name.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zakura on Akash": {
+      "target": "Zakura в сети Akash",
+      "forms": [
+        "Zakura в сети Akash"
+      ],
+      "context": "UI labels: menuLabels.Zakura on Akash",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "This describes deployment on Akash; retain both product names.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zallet Quick Reference Guide": {
+      "target": "Краткий справочник по Zallet",
+      "forms": [
+        "Краткий справочник по Zallet"
+      ],
+      "context": "UI labels: menuLabels.Zallet Quick Reference Guide",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Translate the document type while retaining the product name Zallet.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zcash Basics": {
+      "target": "Основы Zcash",
+      "forms": [
+        "Основы Zcash"
+      ],
+      "context": "UI labels: menuLabels.Zcash Basics",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Translate the beginner topic label as requested by the reviewer.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zcash Community": {
+      "target": "Сообщество Zcash",
+      "forms": [
+        "Сообщество Zcash"
+      ],
+      "context": "UI labels: menuLabels.Zcash Community, exploreMenu.Zcash Community",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zcash Ecosystem Security": {
+      "target": "Безопасность экосистемы Zcash",
+      "forms": [
+        "Безопасность экосистемы Zcash"
+      ],
+      "context": "UI labels: navigation.zcashCommunity.ecosystemSecurity, menuLabels.Zcash Ecosystem Security",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zcash Evolution": {
+      "target": "Развитие Zcash",
+      "forms": [
+        "Развитие Zcash"
+      ],
+      "context": "UI labels: menuLabels.Zcash Evolution",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Translate the evolution of the project and protocol naturally.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zcash Governance": {
+      "target": "Управление Zcash",
+      "forms": [
+        "Управление Zcash"
+      ],
+      "context": "UI labels: menuLabels.Zcash Governance",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zcash Improvement Proposals": {
+      "target": "Предложения по улучшению Zcash",
+      "forms": [
+        "Предложения по улучшению Zcash"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.zcashImprovementProposals, menuLabels.Zcash Improvement Proposals",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Translate the generic process name consistently with the page label; preserve Zcash and explain ZIP in the article.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zcash Keys": {
+      "target": "Ключи Zcash",
+      "forms": [
+        "Ключи Zcash"
+      ],
+      "context": "UI labels: menuLabels.Zcash Keys",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zcash Library": {
+      "target": "Справочник Zcash",
+      "forms": [
+        "Справочник Zcash"
+      ],
+      "context": "UI labels: menuLabels.Zcash Library",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The linked page is an alphabetical glossary of terms and resources, not a software library.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zcash Media": {
+      "target": "Медиа Zcash",
+      "forms": [
+        "Медиа Zcash"
+      ],
+      "context": "UI labels: navigation.zcashCommunity.zcashMedia, menuLabels.Zcash Media",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zcash Organizations": {
+      "target": "Организации Zcash",
+      "forms": [
+        "Организации Zcash"
+      ],
+      "context": "UI labels: menuLabels.Zcash Organizations, exploreMenu.Zcash Organizations",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zcash Podcasts": {
+      "target": "Подкасты Zcash",
+      "forms": [
+        "Подкасты Zcash"
+      ],
+      "context": "UI labels: navigation.zcashCommunity.zcashPodcasts, menuLabels.Zcash Podcasts",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zcash Tech": {
+      "target": "Технологии Zcash",
+      "forms": [
+        "Технологии Zcash"
+      ],
+      "context": "UI labels: menuLabels.Zcash Tech, exploreMenu.Zcash Tech",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zcash Use Cases": {
+      "target": "Сценарии использования Zcash",
+      "forms": [
+        "Сценарии использования Zcash"
+      ],
+      "context": "UI labels: menuLabels.Zcash Use Cases Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zcon Archive": {
+      "target": "Архив Zcon",
+      "forms": [
+        "Архив Zcon"
+      ],
+      "context": "UI labels: navigation.zcashCommunity.zconArchive, menuLabels.Zcon Archive",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zcon Vozes Archive": {
+      "target": "Архив Zcon Vozes",
+      "forms": [
+        "Архив Zcon Vozes"
+      ],
+      "context": "UI labels: menuLabels.Zcon Vozes Archive",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zebra + Zallet on Raspberry Pi 4": {
+      "target": "Zebra и Zallet на Raspberry Pi 4",
+      "forms": [
+        "Zebra и Zallet на Raspberry Pi 4"
+      ],
+      "context": "UI labels: menuLabels.Raspberry Pi 4 Full Node, menuLabels.Zebra + Zallet on Raspberry Pi 4",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The current English display explicitly names Zebra and Zallet; the old Russian label omits both applications. The updated English title explicitly covers both Zebra and Zallet; the old generic node label omits the wallet.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zebra on Akash": {
+      "target": "Zebra в сети Akash",
+      "forms": [
+        "Zebra в сети Akash"
+      ],
+      "context": "UI labels: menuLabels.Akash Network Zebra",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The guide runs a Zebra node on Akash; the original proposal is an untranslated word sequence.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zebra on Raspberry Pi 4": {
+      "target": "Узел Zebra на Raspberry Pi 4",
+      "forms": [
+        "Узел Zebra на Raspberry Pi 4"
+      ],
+      "context": "UI labels: menuLabels.Raspberry pi 4 Zebra Node",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zebra stack on Raspberry Pi 5": {
+      "target": "Zebra, lightwalletd и Zingo на Raspberry Pi 5",
+      "forms": [
+        "Zebra, lightwalletd и Zingo на Raspberry Pi 5"
+      ],
+      "context": "UI labels: menuLabels.Raspberry pi5 Zebra Lightwalletd Zingo",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The stack consists of these named programs running on Raspberry Pi 5; match the legacy navigation label and preserve the product names.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "ZecHub and resources": {
+      "target": "ZecHub и ресурсы",
+      "forms": [
+        "ZecHub и ресурсы"
+      ],
+      "context": "UI labels: frontend.readingNextGroup.ZecHub and resources, menuLabels.ZecHub and resources",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zenith Installation": {
+      "target": "Установка Zenith",
+      "forms": [
+        "Установка Zenith"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.zenithInstallation, menuLabels.Zenith Installation",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zero Knowledge vs Decoy Systems": {
+      "target": "Доказательства с нулевым разглашением и системы с выходами-приманками",
+      "forms": [
+        "Доказательства с нулевым разглашением и системы с выходами-приманками"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.zeroKnowledgeVsDecoys, menuLabels.Zero Knowledge vs Decoy Systems",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The article compares zero-knowledge proofs with decoy-based transaction privacy. Decoys are real unrelated outputs included to obscure which output is actually spent; they are not fabricated money or deceptive systems. This compares privacy mechanisms. Ring decoys are real unrelated outputs used to hide the spent output, not fake funds or invalid coins. The author selected this Russian title on 2026-12-03; it describes decoys as outputs, not fabricated money.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zero-Knowledge vs Decoys": {
+      "target": "Доказательства с нулевым разглашением и системы с выходами-приманками",
+      "forms": [
+        "Доказательства с нулевым разглашением и системы с выходами-приманками"
+      ],
+      "context": "UI labels: menuLabels.Zero-Knowledge vs Decoys",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The article compares zero-knowledge proofs with decoy-based transaction privacy. Decoys are real unrelated outputs included to obscure which output is actually spent; they are not fabricated money or deceptive systems. The author selected this Russian title on 2026-12-03; it describes decoys as outputs, not fabricated money.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zgo Payment Processor": {
+      "target": "Платёжный сервис ZGo",
+      "forms": [
+        "Платёжный сервис ZGo"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.zgoPaymentProcessor, menuLabels.Zgo Payment Processor",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The guide concerns accepting payments through ZGo; use its canonical capitalization and the shared payment-service term.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zingolib and Zaino Tutorial": {
+      "target": "Руководство по Zingolib и Zaino",
+      "forms": [
+        "Руководство по Zingolib и Zaino"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.zingolibAndZainoTutorial, menuLabels.Zingolib and Zaino Tutorial",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "This is a practical tutorial, not a textbook; match the corresponding page label.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "ZIPs & Grants": {
+      "target": "ZIP и гранты",
+      "forms": [
+        "ZIP и гранты"
+      ],
+      "context": "UI labels: menuLabels.ZIPs & Grants",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "zk-SNARK Proofs": {
+      "target": "Доказательства zk-SNARK",
+      "forms": [
+        "Доказательства zk-SNARK"
+      ],
+      "context": "UI labels: menuLabels.zk-SNARK Proofs Deliberate split confirmed during the ru import review (PR #2938): the phrase title uses the natural Russian inflection/plural or product-name form, distinct from the bare running-text term.",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Translate the generic noun proof and preserve the cryptographic scheme name.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
+    },
+    "Zkool Multisig": {
+      "target": "Мультиподпись в Zkool",
+      "forms": [
+        "Мультиподпись в Zkool"
+      ],
+      "context": "UI labels: navigation.guidesSubmenu.zkoolMultisig, menuLabels.Zkool Multisig",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The guide explains multisignature operation inside the Zkool wallet; translate the generic feature.",
+      "reviewed_by": [
+        "ruzcash (kit ru-2026-12-02, maintainer-confirmed)"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "test-fixtures/menus-review-ru.md"
     }
   },
   "changelog": [
@@ -83,6 +4000,286 @@
       "terms": [],
       "phrases": [],
       "summary": "Gate only (not sent to the model): abbreviations written with a full stop, so the sentence-boundary gate stops reading them as sentence ends (e.g. \"см. …\")."
+    },
+    {
+      "version": 3,
+      "date": "2026-12-03",
+      "summary": "Imported ruzcash ru menu/glossary review (PR #2938, kit ru-2026-12-02): approved 61 terms and 208 menu phrases; status promoted from draft with maintainer confirmation; deliberate inflection contexts added.",
+      "terms": [
+        "address",
+        "block",
+        "blockchain",
+        "bond",
+        "brand",
+        "bridge",
+        "chain",
+        "commitment",
+        "consensus",
+        "cross-chain",
+        "custodial",
+        "dashboard",
+        "decentralized",
+        "developer",
+        "encryption",
+        "exchange",
+        "faucet",
+        "fee",
+        "finalizer",
+        "full-node",
+        "governance",
+        "grant",
+        "halving",
+        "hardware-wallet",
+        "light-client",
+        "memo",
+        "miner",
+        "mining",
+        "network-upgrade",
+        "newsletter",
+        "node",
+        "note",
+        "nullifier",
+        "on-chain",
+        "payment",
+        "permissionless",
+        "pool",
+        "privacy",
+        "proof",
+        "scaling",
+        "seed-phrase",
+        "selective-disclosure",
+        "shielded",
+        "signature",
+        "smart-contract",
+        "spending-key",
+        "staking",
+        "swap",
+        "token",
+        "tools",
+        "top-up",
+        "transaction",
+        "transparent",
+        "treasury",
+        "trusted-setup",
+        "turnstile",
+        "unlinkable",
+        "use-case",
+        "viewing-key",
+        "visualizer",
+        "wallet",
+        "zero-knowledge"
+      ],
+      "phrases": [
+        "Accept Payments",
+        "Addresses & assets",
+        "Akash Network",
+        "Akash Network Zcashd",
+        "All Visualizers",
+        "All languages",
+        "Avalanche RedBridge",
+        "BTCPayServer Plugin",
+        "BTCPayServer Zcash Plugin",
+        "Block Explorers",
+        "Blockchain Explorers",
+        "Bounties",
+        "Brand",
+        "Brave Wallet Guide",
+        "Browse all Ecosystem",
+        "Browse all Guides",
+        "Browse all Learn Zcash",
+        "Browse all Use Zcash",
+        "Browse all articles",
+        "Builders",
+        "Buying ZEC",
+        "Calls and events",
+        "Chain State Explorer",
+        "Close",
+        "Close menu",
+        "CoinHolder Directed Retroactive Grants",
+        "Community",
+        "Community Blogs",
+        "Community Building",
+        "Community Forum",
+        "Community Links",
+        "Community Projects",
+        "Consensus",
+        "Continue reading",
+        "Contribute",
+        "Crosslink Protocol",
+        "Cryptography",
+        "Custodial Exchanges",
+        "Cypherpunk Zero NFT",
+        "DAO",
+        "Dashboard",
+        "Data",
+        "DeFi & swaps",
+        "Deploy on Akash",
+        "Developer tools",
+        "Developers",
+        "Donate",
+        "Donations",
+        "Ecosystem",
+        "Ecosystem Dashboard",
+        "Exchanges",
+        "Explore",
+        "Explore the network",
+        "Extras",
+        "FAQ",
+        "FROST Threshold Signatures",
+        "Faucets",
+        "For Forks & Maintainers",
+        "Fork zechub",
+        "Fork zechub-wiki",
+        "Free2Z Livestreaming",
+        "Free2z Live",
+        "Freelance Privacy",
+        "Full Explore",
+        "Full Nodes",
+        "Get started",
+        "Getting started",
+        "Glossary & FAQ's",
+        "Glossary & FAQs",
+        "Go deeper",
+        "Governance",
+        "Governance and security",
+        "Guides",
+        "Hardened Zebrad",
+        "Hash Function",
+        "How Zcash Is Organized",
+        "How Zcash works",
+        "How to Participate",
+        "Journalist Privacy",
+        "Keeping Records",
+        "Language",
+        "Learn Zcash",
+        "Live data",
+        "Media",
+        "Media & events",
+        "Memos",
+        "Migration Guide Zcashd To Zebrad Zallet",
+        "Mining",
+        "Mobile Top Ups",
+        "Monetary Policy",
+        "More",
+        "More orgs",
+        "My First Zcash Workbook",
+        "Navigation",
+        "Network",
+        "Network & Infrastructure",
+        "Network Upgrades",
+        "New User Guide",
+        "Newsletter",
+        "Next",
+        "Next step",
+        "No language found",
+        "Nym Mixnet Wallet Setup",
+        "Nym VPN",
+        "Open menu",
+        "Organizations",
+        "Organizations & governance",
+        "Overview",
+        "Pages",
+        "Pay and get paid",
+        "Pay for AI",
+        "Payment Processors",
+        "Payment Request URIs",
+        "Payments & creators",
+        "Payments and DeFi",
+        "Places to Spend ZEC",
+        "Podcast",
+        "Post-Quantum Security",
+        "Preferences",
+        "Previous",
+        "Privacy",
+        "Privacy & networks",
+        "Privacy Tools",
+        "Private Community Treasury",
+        "Project Tachyon",
+        "Protocol",
+        "Protocol Parameters",
+        "Raspberry Pi Zcashd Node",
+        "Raspberry Pi Zebra Node",
+        "Raspberry pi5 Zebra Lightwalletd Zingo",
+        "Recovering Funds",
+        "Reference",
+        "Research",
+        "Run a node",
+        "Search",
+        "Search languages",
+        "Sections",
+        "Send Money Privately",
+        "Shielded Assets (ZSAs)",
+        "Shielded Pools",
+        "Shop",
+        "Sitemap",
+        "Spend & pay",
+        "Spend Zcash",
+        "Start Here",
+        "Start here",
+        "Store",
+        "Suggested",
+        "Swaps and exchanges",
+        "Testnet",
+        "Toggle theme",
+        "Tools",
+        "Transactions",
+        "Transparent Exchange Addresses",
+        "Tutorials",
+        "Understand",
+        "Understand Zcash",
+        "Unified Addresses",
+        "Upgrade & verify",
+        "Use Cases",
+        "Use Zcash",
+        "Using ZEC Privately",
+        "Using ZEC in DeFi",
+        "Using Zcash",
+        "Value Pools",
+        "Verifying Zcash Releases",
+        "Viewing Key Transaction Export",
+        "Viewing Keys",
+        "Visual Identity",
+        "Visualize",
+        "Visualizer",
+        "Visualizing Zcash Addresses",
+        "Visualizing the Zcash Network",
+        "Wallets",
+        "Wallets & signing",
+        "Wallets and hardware",
+        "Who Can See Your Payment?",
+        "Ywallet FROST Demo",
+        "ZIPs & Grants",
+        "Zakura Node",
+        "Zakura on Akash",
+        "Zallet Quick Reference Guide",
+        "Zcash Basics",
+        "Zcash Community",
+        "Zcash Ecosystem Security",
+        "Zcash Evolution",
+        "Zcash Governance",
+        "Zcash Improvement Proposals",
+        "Zcash Keys",
+        "Zcash Library",
+        "Zcash Media",
+        "Zcash Organizations",
+        "Zcash Podcasts",
+        "Zcash Tech",
+        "Zcash Use Cases",
+        "Zcon Archive",
+        "Zcon Vozes Archive",
+        "Zebra + Zallet on Raspberry Pi 4",
+        "Zebra on Akash",
+        "Zebra on Raspberry Pi 4",
+        "Zebra stack on Raspberry Pi 5",
+        "ZecHub and resources",
+        "Zenith Installation",
+        "Zero Knowledge vs Decoy Systems",
+        "Zero-Knowledge vs Decoys",
+        "Zgo Payment Processor",
+        "Zingolib and Zaino Tutorial",
+        "Zkool Multisig",
+        "zk-SNARK Proofs"
+      ]
     }
   ]
 }

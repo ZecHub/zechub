@@ -9,7 +9,7 @@
 > **Audiens:** pendatang baru yang telah membaca Artikel 0 hingga 5. Di sinilah semuanya terhubung.
 > **Apa yang akan Anda dapatkan:** model mental yang lengkap dan benar tentang transaksi Zcash yang terlindungi, dengan setiap konsep dari seri ini berada di tempat yang tepat, dan setiap alur dari Artikel 0 tertutup sepenuhnya.
 
-Kita telah memulai, dalam [Artikel 0](article-0-shielded-transaction.md), dengan sebuah paradoks dan sebuah cerita tentang amplop tertutup di papan pengumuman publik. Kemudian kita menghabiskan lima artikel untuk membangun bagian-bagiannya: finite fields, elliptic curves, commitments, Merkle trees, dan zero-knowledge proofs. Sekarang kita menyatukan semuanya dan menyaksikan cara kerja pembayaran privat yang nyata, dari awal hingga akhir.
+Kita telah memulai, dalam [Artikel 0](../article-0/article-0-shielded-transaction), dengan sebuah paradoks dan cerita tentang amplop tertutup di papan pengumuman publik. Kemudian kita menghabiskan lima artikel untuk membangun bagian-bagiannya: finite fields, elliptic curves, commitments, Merkle trees, dan zero-knowledge proofs. Sekarang kita menyatukan semuanya dan menyaksikan cara kerja pembayaran privat yang nyata, dari awal hingga akhir.
 
 ---
 

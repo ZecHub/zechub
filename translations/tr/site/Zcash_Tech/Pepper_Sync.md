@@ -1,154 +1,95 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Pepper_Sync.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Zingo 2.0 - Pepper Sync
 
-## Kısaca
+Pepper Sync, Zingo Labs tarafından geliştirilen ve pepper-sync Rust paketi olarak yayımlanan Zingo cüzdanının eşzamanlama motorudur (synchronization engine). Korumalı bakiyelerinizi ve işlemlerinizi blokları tarayarak bulur, ancak Zincir’i baştan sona okumaz. Öncelik sırasına göre tarama yapar; böylece harcama açısından önemli olanlar önce işlenir.
 
-* Pepper Sync, Zingo Labs tarafından geliştirilen açık kaynaklı Zcash cüzdanı Zingo! 2.0 ile sunulan senkronizasyon motorudur.
-* Zinciri büyük sıralı parçalar halinde taramak yerine doğrusal olmayan senkronizasyon kullanır; böylece bakiyeniz ve işlemleriniz çok daha erken görünür.
-* İlerleme sürekli kaydedilir. Bağlantı koparsa veya uygulama kapanırsa, senkronizasyon baştan başlamak yerine durduğu yerden devam eder.
-* Senkronizasyon tamamlanmadan önce harcama yapabilirsiniz.
-* Shielded işlemler tüm süreç boyunca gizli kalır.
+<FaqGlance items='[{"label":"Tarama","text":"Doğrusal olmayan: Blok aralıklarına öncelik atanır ve en yüksek öncelikli aralık önce işlenir"},{"label":"Eşzamanlama tamamlanmadan harcama","text":"Evet, daha önce taranmış note'lar için"},{"label":"Duraklatma ve sürdürme","text":"Evet. Eşzamanlama duraklatılabilir, sürdürülebilir veya durdurulabilir"},{"label":"Paket","text":"docs.rs üzerinde pepper-sync, MIT lisansı","href":"https://docs.rs/pepper-sync"}]' />
 
-## Temel Açıklama
+> **Kısaca:** Pepper Sync önce önemli blokları tarar, daha önce bulduğu note'ları harcamanıza olanak tanır ve duraklatılıp sürdürülebilir. Paket belgelerinde hız değerleri verilmediği gibi bu sayfada da verilmemiştir. Son doğrulama: Kasım 2026.
 
-Zingo 2.0, Zcash topluluğu için geliştirilmiş hafif, açık kaynaklı Zingo! cüzdanının Pepper Sync'i tanıtan sürümüdür. Pepper Sync, cüzdanların blokzincire nasıl bağlandığını tamamen yeniden ele alan büyük bir yükseltmedir. Daha sonraki sürümlerde de Pepper Sync korunuyor: mevcut mobil sürüm olan [Zingo 3.0](https://github.com/zingolabs/zingo-mobile/releases/tag/zingo-3.0.0-324) (31 Ekim 2026), NU7 desteği ve yerleşik takaslar ekliyor.
+## Nasıl çalışır?
 
-Geçmişte senkronizasyon acı verecek kadar yavaş, hataya açık ve kaynak yoğun hissettirebiliyordu; hatta bazen kullanıcıları her şeye sıfırdan başlamaya zorluyordu. Pepper Sync bunu tamamen değiştiriyor. Senkronizasyonu daha hızlı, daha akıcı, daha güvenilir ve cihazınız için daha az yorucu hale getirirken shielded işlemlerin gizliliğini de tamamen koruyor.
+Bir cüzdanın, adreslerine yapılan ödemeleri bulmak için her bloğu kontrol etmesi gerekir. Pepper Sync bunu paket belgelerinde açıklanan 6 adımda yapar:
 
-İster Zcash'i ilk kez deneyen yepyeni bir kullanıcı olun, ister birden fazla shielded cüzdan yöneten uzun süreli bir topluluk üyesi olun, Pepper Sync bu deneyimi çok daha pratik ve keyifli hale getiriyor.
+1. **Aralıkları belirleyin.** Cüzdan, blok aralıklarını takip eder. Son yüksekliğinin bir fazlasından Zincir yüksekliğine kadar uzanan tek bir aralıkla başlar ve ilerledikçe aralıkları böler ve birleştirir.
+2. **Yeniden düzenlemeleri kontrol edin.** Motor, son taranan yükseklikten sonraki ilk 10 bloğu yeniden doğrular. Süreklilik bozulursa önceki blokları kontrol eder ve artık Zincir’de bulunmayan cüzdan verilerini kaldırır.
+3. **Önceliğe göre seçim yapın.** Aralıklar şu sırayla önceliklendirilir: Zincir ucu, doğrulama, bulunan note, geçmiş ve taranmış. En yüksek öncelikli aralık her zaman ilk olarak taranır.
+4. **Verileri alın ve şifrelerini çözün.** Bir yükleyici, bellek kullanımını sabit tutan bir çıktı bütçesiyle sınırlandırılmış gruplar hâlinde kompakt blokları akış olarak aktarır. İşçi iş parçacıkları note'ların şifrelerini deneme yoluyla çözer ve işlemleri paralel olarak oluşturur.
+5. **Parçalara göre tarayın.** Sunucudan alınan alt ağaç verileri cüzdanın note ağaçlarını başlatır. Tarama, parça (shard) temelinde düzenlenir; böylece şifresi çözülen çıktılar daha erken harcanabilir hâle gelebilir.
+6. **Harcamaları tespit edin.** Nullifier ve outpoint (çıktı referansı) eşlemeleri, note'larınızın ne zaman harcandığını gösterir. Bir harcama bulunduğunda, çevresindeki bloklar bulunan note önceliğine yükseltilir.
 
-### Pepper Sync'in temel özellikleri
+<div className="my-5 mx-auto max-w-[420px]"><img src="/content-images/9b612cbd-f24d-4472-9b87-0f2c908bb368-eb34a722a2.webp" alt="Simplified flow of Pepper Sync" className="h-auto w-full rounded-lg border border-slate-200 dark:border-slate-700" /></div>
 
-Pepper Sync çeşitli iyileştirmeler sunar:
+<details>
+<summary>Ayrıntılı akışı göster</summary>
 
-- Çok Daha Hızlı Senkronizasyon - Cüzdanınız saatler içinde değil, dakikalar içinde hazır olur.
-- Akıllı Güncellemeler - Veriler daha küçük parçalar halinde işlenir, tam yeniden taramalardan kaçınılır.
-- Kesintilere Dayanıklı - Bağlantınız koparsa senkronizasyon kaldığı yerden devam eder.
-- Hafif ve Verimli - Telefonlar, dizüstüler ve daha düşük güçlü diğer cihazlar için optimize edilmiştir.
-- Daha Net Geri Bildirim - Gerçek zamanlı ilerleme güncellemeleri kafa karışıklığını azaltır.
-- Gizliliği Koruyan - Shielded işlemler süreç boyunca gizli kalır.
+<div className="my-5 mx-auto max-w-[420px]"><img src="/content-images/119c13ec-76be-42bd-b558-762d09275a1b-8ba7a18302.webp" alt="Detailed flow of Pepper Sync" className="h-auto w-full rounded-lg border border-slate-200 dark:border-slate-700" /></div>
 
-### Öncesine göre daha iyi olan ne
+</details>
 
-Zingo'nun eski sürümleri uzun senkronizasyon süreleri, belirsiz hata yönetimi ve yüksek kaynak kullanımı nedeniyle kullanıcıları sık sık hayal kırıklığına uğratıyordu. Pepper Sync bu yaygın sorunları çözüyor:
+Daha eski, doğrusal eşzamanlama; hakkında herhangi bir şey söyleyebilmeniz için önce uzun bir kitabı ilk sayfasından itibaren okumaya benzer. Pepper Sync hangi sayfaların okunduğunu takip eder, harcayabileceklerinizi belirleyen bölümleri önce okur ve son sayfaya gelmeden bunlara göre hareket etmenizi sağlar.
 
-| Özellik            | Önceki Zingo Sürümleri                | Pepper Sync ile Zingo 2.0                  |
-| ------------------ | ------------------------------------- | ------------------------------------------ |
-| Senkronizasyon Hızı| Daha yavaş, özellikle ilk kurulumda   | İlk ve sürekli senkronizasyon çok daha hızlı |
-| Hata Yönetimi      | Ara sıra takılmalar ve belirsiz hatalar | Otomatik toparlanma ile gelişmiş kararlılık |
-| Kullanıcı Deneyimi | Senkronizasyon yeni başlayanlara "kapalı kutu" gibi geliyordu | Daha net durum ve güncellemelerle şeffaf |
-| Cihaz Performansı  | Yüksek CPU/bellek kullanımı           | Sorunsuz kaynak kullanımı için optimize edilmiş |
+## Ayarlar
 
-Kısacası: senkronizasyon artık daha hızlı, daha güvenilir ve daha anlaşılır.
+- **Performans seviyesi.** Düşük, Medium, Yüksek veya En Yüksek. Bu ayar, aynı anda kaç çıktının yükleneceğini ve nullifier eşlemesinin ne kadar büyüyebileceğini belirler. Düşük ve Medium seviyelerinde eşleme yalnızca Zincir ucunu tutar.
+- **Şeffaf adres keşfi.** Boşluk sınırı ve adres kapsamları (harici, dahili ve geri ödeme veya geçici), motorun şeffaf adresleri ne kadar ileriye kadar arayacağını belirler.
 
-## Görsel / Analoji
+## Gizlilik
 
-Eski bir cüzdan senkronizasyonunu, onun hakkında bir şey söylemenize izin verilmeden önce çok uzun bir kitabı ilk sayfadan başlayarak yüksek sesle okumaya benzetin. Yarıda durursanız, yine ilk sayfadan başlarsınız. Pepper Sync aynı kitabı okur, ama bir ayraç kullanır, önce sizin için önemli bölümleri okur ve son sayfayı bitirmeden önce hikâye hakkında konuşmanıza izin verir.
+Deneme yoluyla şifre çözme cihazınızda gerçekleşir; böylece anahtarlarınız sizde kalır. Eşzamanlama yine de bir hafif cüzdan sunucusuyla iletişim kurar. Sunucu, korumalı tutarları veya memo'ları okuyamasa da IP adresinizi ve etkinliğinizin zamanlamasını görebilir. [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) bu konuyu ve etkisini nasıl azaltabileceğinizi açıklar.
 
-Ayraç burada en önemli kısımdır. Önceki tüm sürümler kesintiye uğrayan bir senkronizasyonu boşa gitmiş emek olarak görüyordu; Pepper Sync ise bunu bir duraklama olarak görüyor.
+## Sık sorulan sorular
 
-### Görsel rehberler
+<FaqItem q="Eşzamanlama tamamlanmadan harcama yapabilir miyim?">
 
-- Ayrıntılı Akış - Tüm süreci gösterir. ![Ayrıntılı Akış](/content-images/119c13ec-76be-42bd-b558-762d09275a1b-8ba7a18302.webp)
+Evet, daha önce taranmış note'lar için. Henüz taranmayı bekleyen aralıklardaki bakiyeler şimdilik kullanılamaz.
 
-- Basitleştirilmiş Akış - Günlük kullanıcılar için hızlı görünüm. ![Basitleştirilmiş Akış](/content-images/9b612cbd-f24d-4472-9b87-0f2c908bb368-eb34a722a2.webp)
+</FaqItem>
 
-## Derinlemesine İnceleme
+<FaqItem q="Uygulamayı kapatırsam veya bağlantım kesilirse ne olur?">
 
-### Pepper Sync nasıl çalışır (basit görünüm)
+Eşzamanlama en baştan başlamaz. Motor duraklatılıp sürdürülebilir ve cüzdan taradığı blok aralıklarını takip eder.
 
-Pepper Sync, blokzinciri devasa ve hantal parçalar halinde yeniden taramak yerine küçük, yönetilebilir adımlarla çalışır ve bunu yaparken yerinizi her zaman kaydeder.
+</FaqItem>
 
-1. Bağlan - Cüzdan ağla bağlantı kurar.
-2. Blokları Al - Veriler kademeli olarak indirilir.
-3. Doğrula - İşlemler doğrulanır.
-4. Shielded Notları İşle - Gizlilik her zaman korunur.
-5. Bakiyeleri Güncelle - Cüzdan güvenli şekilde yenilenir.
-6. İlerlemeyi Kaydet - Sorunsuz şekilde durur ve devam eder.
-7. Bitir - Cüzdan işlem yapmaya hazırdır.
+<FaqItem q="İlk eşzamanlama ne kadar sürer?">
 
-## Pratik Sonuçlar
+Bu süre cihazınıza, bağlantınıza, sunucuya ve cüzdanın ne kadar eski olduğuna bağlıdır. Paket belgelerinde aktarım hızı değerleri verilmemiştir ve bu sayfada kıyaslama testi yoktur; dolayısıyla belirtilebilecek bir süre bulunmamaktadır.
 
-### Pepper Sync'ten kimler faydalanır?
+</FaqItem>
 
-- Yeni Kullanıcılar - Gecikmeler nedeniyle cesaretleri kırılmadan cüzdanlarını hızlıca kurabilir.
-- Günlük Kullanıcılar - Güvenilir senkronizasyon, shielded ödemeleri günlük kullanım için pratik hale getirir.
-- Geliştiriciler ve Test Uzmanları - Daha kısa senkronizasyon süreleri daha hızlı test döngüleri anlamına gelir.
-- Mobil ve Hafif Cihazlar - Zingo artık kaynakları sınırlı donanımlarda bile verimli çalışır.
+<FaqItem q="Pepper Sync bir cüzdan mı?">
 
-### Zcash için neden önemlidir
+Hayır. Zingo içindeki motordur. Zingo uygulamasını kurarsınız ve Pepper Sync arka planda çalışır.
 
-Zcash, kripto para dünyasındaki en güçlü gizlilik araçlarından biri olan shielded işlemler etrafında inşa edilmiştir. Ancak gizlilik ancak erişilebilir olduğunda faydalıdır.
+</FaqItem>
 
-Pepper Sync buna şu yollarla yardımcı olur:
+<FaqItem q="Daha hızlı tarama, sunucunun görebildiklerini değiştirir mi?">
 
-- Giriş engellerini azaltır - Yeni kullanıcılar hızlıca başlayabilir.
-- Günlük kullanılabilirliği destekler - Shielded adreslere güvenmek daha kolay hale gelir.
-- Ekosistem büyümesini teşvik eder - Daha iyi bir cüzdan deneyimi daha fazla benimsenme, uygulama ve hizmet getirir.
+Hayır. Pepper Sync blokların hangi sırayla tarandığını değiştirir; sunucunun bağlantınız hakkında öğrendiklerini değiştirmez.
 
-Pepper Sync, cüzdan deneyimini iyileştirerek tüm Zcash ekosistemini güçlendirir.
+</FaqItem>
 
-### Başlarken: Zingo 2.0 ile ilk kurulum
+## Başlarken
 
-1. Cüzdanı İndirin - Doğru sürümü [zingolabs.org](https://zingolabs.org/) veya GitHub [mobil](https://github.com/zingolabs/zingo-mobile/releases) ve [masaüstü](https://github.com/zingolabs/zingo-pc/releases) sürüm sayfalarından edinin
-2. Cüzdanınızı Kurun - Yeni bir cüzdan oluşturun veya mevcut bir seed phrase'den geri yükleyin. [Zingo 2.0 ile Zingo Labs](https://www.youtube.com/watch?v=FREwMzf_LlM)
-3. Pepper Sync'in Çalışmasına İzin Verin - Cüzdanınız güncellenirken ilerleme göstergelerini izleyin. [Pepper Sync Çalışıyor](https://x.com/ZingoLabs/status/1961871338441724191)
-4. Zcash Kullanmaya Başlayın - Senkronizasyon tamamlanır tamamlanmaz korumalı ZEC gönderip alın.
-5. Kesintiler İçin Endişelenmeyin - Uygulama kapanırsa veya bağlantı koparsa Pepper Sync otomatik olarak devam eder.
+1. Resmî [Zingo Labs](https://github.com/zingolabs) kanallarından Zingo edinin.
+2. Bir cüzdan oluşturun veya kurtarma ifadenizle mevcut cüzdanınızı geri yükleyin. Zingo Labs tarafından hazırlanan [Zingo 2.0 videosunu](https://www.youtube.com/watch?v=FREwMzf_LlM) izleyebilirsiniz.
+3. İlk eşzamanlamanın tamamlanmasını bekleyin. Bu [Zingo Labs gönderisinde](https://x.com/ZingoLabs/status/1961871338441724191) olduğu gibi, ilerlemeyi uygulamada takip edebilirsiniz.
+4. Note'larınız tarandıktan sonra korumalı ZEC gönderip alabilirsiniz.
 
-## Yaygın Hatalar
+## İlgili sayfalar
 
-**Pepper Sync'i başlı başına bir cüzdan sanmak**. Pepper Sync, ayrı bir uygulama değil, Zingo! cüzdanının içindeki senkronizasyon motorudur. Siz Zingo'yu kurarsınız; Pepper Sync onun altında çalışan bileşendir.
+- [Zcash Wallet Syncing](/zcash-tech/zcash-wallet-syncing): cüzdan eşzamanlamasının Zcash ekosisteminde nasıl çalıştığı
+- [Lightwallet Nodes](/zcash-tech/lightwallet-nodes): Zingo gibi hafif cüzdanların eşzamanlandığı sunucular
+- [Zaino](/zcash-tech/zaino): Zingo ekibi tarafından geliştirilen dizinleyici
+- [Wallets](/using-zcash/wallets): Zcash cüzdanlarının dizini
 
-**Daha hızlı senkronizasyonun daha zayıf gizlilik anlamına geldiğini varsaymak**. Hız, daha fazla bilgi açığa çıkmasından değil, blok verisinin nasıl alındığı, sıralandığı ve önbelleğe alındığından kaynaklanır. Shielded işlemler süreç boyunca gizli kalır.
+## Daha fazla bilgi
 
-**Harcama yapabilmek için tamamen senkronize olmanız gerektiğini varsaymak**. Senkronizasyon tamamlanmadan harcama yapabilmek, Pepper Sync'in öne çıkan özelliklerinden biridir; bu yüzden cüzdanın zincirin en ucuna ulaşmasını beklemeniz gerekmez.
-
-## SSS - Yaygın sorular
-
-**S: Cüzdanı her açtığımda yeniden tarama yapmam gerekiyor mu?**
-
-C: Hayır. Pepper Sync ilerlemeyi kaydeder, bu yüzden yalnızca son noktadan itibaren güncelleme yaparsınız.
-
-**S: İnternet bağlantım kesilirse ne olur?**
-
-C: Senkronizasyon duraklar ve daha sonra yeniden başlamadan devam eder.
-
-**S: Senkronizasyon sırasında gizliliğim güvende mi?**
-
-C: Evet. Shielded işlemler tamamen gizli kalır.
-
-**S: İlk senkronizasyon ne kadar sürer?**
-
-C: Cihazınıza ve internetinize bağlı olarak genellikle saatler yerine dakikalar sürer.
-
-**S: Senkronizasyon bitmeden cüzdanı kullanabilir miyim?**
-
-C: Evet. Pepper Sync, senkronizasyon tamamlanmadan önce harcamayı destekler; bu nedenle cüzdanın zincirin en ucuna ulaşmasını beklemeniz gerekmez.
-
-## Sonuç
-
-Zingo 2.0 Pepper Sync ile senkronizasyon artık shielded cüzdanların en büyük sıkıntı noktası değil. Artık hızlı, kararlı ve kullanıcı dostu; yeni gelenler için giriş engelini azaltıyor ve günlük kullanımı çok daha pratik hale getiriyor.
-
-Kullanıcılar için bu, daha az bekleme ve daha fazla gizlilik demek. Geliştiriciler için üzerine inşa edilebilecek daha güçlü bir temel anlamına geliyor. Zcash ekosistemi içinse, shielded işlemleri herkes için erişilebilir kılma yolunda atılmış bir adım daha.
-
-Pepper Sync'li Zingo 2.0 sadece bir yükseltme değil; özel ve kullanılabilir kripto için ileriye doğru büyük bir sıçrama.
-
-## İlgili Sayfalar
-
-- [Zcash Cüzdan Senkronizasyonu](/zcash-tech/zcash-wallet-syncing) — cüzdan senkronizasyonunun Zcash ekosisteminde nasıl çalıştığı.
-- [Lightwallet Düğümleri](/zcash-tech/lightwallet-nodes) — Zingo gibi bir hafif cüzdanın senkronize olduğu altyapı.
-- [Zaino](/zcash-tech/zaino) — Zingo ekibi tarafından geliştirilen indeksleyici.
-- [Cüzdanlar](/wallets) — Zcash cüzdanlarının ve özelliklerinin tam dizini.
-
-## Daha Fazla Öğrenme
-
-- [Zingo! GitHub Deposu](https://github.com/zingolabs/zingolib)
-- [Zcash Topluluk Forumu](https://forum.zcashcommunity.com/)
-- Resmî Duyurular - [Zingo Labs Twitter](https://twitter.com/ZingoLabs)
-
-___
-___
+- [pepper-sync paket belgeleri](https://docs.rs/pepper-sync)
+- [Zingo Labs kod depoları](https://github.com/zingolabs)
+- X'te [Zingo Labs](https://twitter.com/ZingoLabs)
+- [Zcash Community Forum](https://forum.zcashcommunity.com/)

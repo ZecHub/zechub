@@ -1,5 +1,5 @@
 <a href="https://github.com/ZecHub/zechub/edit/main/site/Using_Zcash/Shielded_Newsletter.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 # Защищённая рассылка
@@ -16,7 +16,7 @@
 - Zaino, синхронизированный с этим узлом Zebra.
 - Zallet `v0.1.0-beta.3` или новее, сборка кошелька, с RPC, привязанным к localhost. В книге `z_sendmany` указан как реализованный. Числовая комиссия отклоняется: если вы передаёте `fee`, это должен быть `null`, поскольку Zallet всегда использует комиссию ZIP 317.
 - Пополненный аккаунт, чей Unified Address может расходовать защищённые средства.
-- Unified Addresses получателей. Мемо на прозрачном адресе вызывает ошибку.
+- Унифицированные адреса (Unified Addresses) получателей. Мемо на прозрачном адресе вызывает ошибку.
 
 Не помещайте пополненный адрес или cookie в вики либо в закоммиченный скрипт. В текущем `txBuilderFromFile.sh` жёстко задан Unified Address. Замените его локально и не коммитьте.
 

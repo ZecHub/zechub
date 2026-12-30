@@ -4,21 +4,27 @@
 
 # Zcash Media
 
-"Il nostro ruolo in questo sforzo collaborativo è di educare, ispirare ed entusiasmare gli Zcashers attuali e futuri, costruendo una base di sostenitori che rivaleggi con i progetti più grandi e oltre."
+Zcash Media è un canale video educativo indipendente su Zcash. Pubblica video in stile documentaristico e video esplicativi che presentano Zcash, la sua storia e la sua tecnologia a chi si avvicina per la prima volta, agli scettici e a chi già lo usa.
 
-## Background
+## Informazioni sul canale
 
-Prodotto da [37 LAINES](https://www.37laines.com/) per il bene pubblico, i video educativi di Zcash Media riguardano interamente Zcash e le criptovalute. È finanziato dal programma [Zcash Community Grants](https://x.com/ZcashCommGrants), ed è diventato un attore importante nell'ecosistema di Zcash.
+- **Chi lo realizza.** Zcash Media è stato creato da 37 Laines, un team di produzione cinematografica, ed è separato dai canali di Zcash Foundation e Electric Coin Company.
+- **Come è stato finanziato.** Le prime produzioni sono state finanziate da [Sovvenzioni della comunità Zcash](/zcash-organizations/zcash-community-grants): due sovvenzioni per un totale di US$420,000, approvate nell'aprile 2022.
+- **Dove guardarlo.** Su YouTube e su Odysee per le prime pubblicazioni.
 
-## Videos
+## Argomenti trattati
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=e8-nsKxIHdk9YGY2&amp;list=PLCBF_Zq-SbAL19zav5LPfNzXNPNP9IOeb"
-    title="Zcash Media Playlist"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+- La storia del denaro, le origini delle criptovalute e l'importanza del denaro digitale privato.
+- La cerimonia del trusted setup del 2016 e Powers of Tau.
+- Halo e l'aggiornamento della rete NU5. Per i dettagli tecnici, vedi [NU5](/zcash-tech/nu5) e [Halo](/zcash-tech/halo).
+- Interviste a personalità del mondo delle criptovalute.
+
+## Guarda
+
+<iframe src="https://www.youtube.com/embed/videoseries?list=PLCBF_Zq-SbAL19zav5LPfNzXNPNP9IOeb" title="Zcash Media: playlist"></iframe>
+
+## Fonti
+
+- [Canale YouTube di Zcash Media](https://forum.zcashcommunity.com/t/zcash-media-youtube-channel/40984): la proposta sul Zcash Community Forum
+- [Zcash Community Grants approva sovvenzioni per contenuti educativi su Zcash](https://rss.globenewswire.com/news-release/2022/04/25/2428313/0/en/Zcash-Community-Grants-Committee-Approves-Two-Grants-Totalling-420-000-for-the-Production-and-Distribution-of-Educational-Zcash-Content.html)
+- [Sovvenzioni della comunità Zcash](/zcash-organizations/zcash-community-grants)

@@ -1,265 +1,296 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Post_Quantum_Security.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Aɖe Axɔta"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Quantum Ƒe Dzesidzedze Le Zcash Me
+# Quantum ƒe megbe dedienuwo le Zcash me
 
-## TL;DR
+## Nu veviwo le kpɔɖeŋu me
 
-- Quantum kɔmpiutawo nye afɔmevi ƒe afɔku elabena woate ŋu agbã public-key cryptography si gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonuwo zazã egbea.
-- "Post-quantum" fia cryptography si wɔa dɔ le kɔmpiuta mamlɛawo dzi, gake wowɔe be wòatsi tsitre ɖe quantum kɔmpiutawo ƒe afɔmevi ƒe aʋawɔwɔ ŋu.
-- Zcash menye post-quantum bliboa egbea o.
-- Ɣaɣla [shielded] Zcash ɖea gaɖoɖo ƒe nyatakaka si le ŋkeke me be afɔmevi ƒe aʋawɔlawo nasrɔ la dzi, gake ɣaɣla zazã menye quantum ƒe aʋawɔwɔ ƒe tsitrenyawo bliboa o.
-- Zcash le ɖoɖo wɔm to srɔ̃srɔ̃, ZIP-wo, kple mɔ̃ ƒe sewo trɔtrɔ [network upgrade] ƒe aɖaŋuwo me, abe ZIP 2005 kple Project Tachyon ene.
-- Post-quantum ƒe dzodzro nyui aɖe le be wòakpɔ ga, ɣaɣla [privacy], gakotokuwo, gatrɔƒewo, kple gbegbɔgblɔ ɖi [consensus] ƒe sewo katã ɖe anyigba ɖeka dzi.
+- Quantum kɔmputa siwo ava le ŋgɔ me ate ŋu awɔ ŋutega, elabena woate ŋu abui public-key cryptography ƒe akpa aɖewo siwo blockchainwo zãna egbea.
+- "Quantum megbe" (post-quantum) fia cryptography si wɔa dɔ le kɔmputa siwo menye quantum o dzi, gake wòɖo ɖe eme be wòatsɔ̃ ŋu akpɔ ɖe quantum kɔmputa siwo ava le ŋgɔ me ƒe aʋaŋutinya ŋu.
+- Zcash menye quantum megbe blibo egbea o.
+- Zcash ɣaɣla tsɔa gaɖoɖo nyatakaka siwo le public me la ƒe agbɔsɔsɔ ɖe anyi, ale be aʋatsɔ̃ŋutɔ siwo ava le ŋgɔ me ate ŋu akpɔ wo. Gake ɣaɣla zãzã mele eme be wòwɔ quantum aʋaŋu dɔmeɖeɖe blibo o.
+- Zcash le ŋgɔkpɔŋu wɔm to ŋutinyanuwo, ZIPwo, kple mɔ̃ ƒe trɔtrɔ ɖoɖowo abe ZIP 2005, Project Tachyon, **Bonsai** asidede proposal si le ŋgɔgbɔna la ene, eye wòle transparent gaƒuƒoƒo me, kple **Epoch** project si ava le edziedzi me hena ɣaɣla quantum-megbe cryptography.
+- Quantum megbe mɔ̃trɔtrɔ si le dedie la ele be wòakpɔ ga, ɣaɣla, gakotokuwɔwɔ, gatrɔƒewo, kple gbegbɔgblɔ ɖi ƒe sewo ŋu le ɣeyiɣi ma ke me.
 
-Ne wòdi be yeanya nu si Ironwood trɔ kple ɣeyiɣi ƒe nɔnɔ si le akpa sia akpa ŋu la, kpɔ [Esia Zcash Nye Post-Quantum?](/zcash-tech/is-zcash-post-quantum).
+Nu ka Ironwood trɔ, kple gbeɖeɣi si wowɔ ɖe nu sia nu ŋu la, kpɔ le [Zcash Quantum Megbe?](/zcash-tech/is-zcash-post-quantum).
 
-## Nu Nenye Quantum Kɔmpiuta Wɔwɔ?
+## Nu Ka Nye Quantum Kɔmputa Dɔwɔwɔ?
 
-Kɔmpiuta mamlɛ aɖe dzraa nyatakaka le bits me. Bit ɖeka sia ɖe nye `0` alo `1`.
+Kɔmputa si menye quantum o dzra nyatakaka abe bits ene. Bit sia bit nye `0` alo `1`.
 
-Quantum kɔmpiuta zãa quantum bits, si woyɔna be qubits. Woate ŋu azã qubits kple algorithm tɔxɛwo be woaɖɔ matematiki ƒe kuxi aɖewo kpɔ kabakaba akpu wu kɔmpiuta mamlɛwo.
+Quantum kɔmputa zãa quantum bits, siwo yɔna be qubits. Wozãa qubits le alɔ̃dɔwɔnu tɔxɛwo me siwo ate ŋu adze nu matematik ƒe nyawo siwo gɔmesese le vevie la me kabakaba wu kɔmputa si menye quantum o.
 
-Esia menye be quantum kɔmpiuta kabakaba wu nu sia nu me o. Afɔku la le teƒe tɔxɛ aɖe. Cryptography aɖewo tsɔ ɖokuinyenye matematiki si sesẽ na kɔmpiuta mamlɛwo, gake si bɔbɔe wu na quantum kɔmpiuta si hãnyuie.
+Esia fia be quantum kɔmputa le kabakaba le nu sia nu wɔwɔ me o. Ŋutega la le nu tɔxɛ aɖe si ŋu. Cryptography aɖewo dzia ɖe nuwo matematik me siwo kɔmputa si menye quantum o la tɔ̃a ŋu vevie, gake quantum kɔmputa si le ŋusẽ geɖe la ate ŋu awɔ wo kabakaba.
 
-Na gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonuwo la, kpɔɖeŋu vevi ŋutɔe nye public-key cryptography. Wozã public keys kple asidede agbalẽ te [signature]-wo be woaɖe kpe edzi be mɔ le mɔ̃zãla aɖe si be wòazã gaawo.
+Hena blockchainwo, public-key cryptography nye kpɔɖeŋu vevi. Wozãa public keywo kple asidede agbalẽ tewo be woada ɖase be dɔwɔla aɖe li be wòasɔ ga.
 
-## Nu Tae Gaɖoɖowo Ƒuƒoƒo Ƒe Ɖoɖonuwo Hia Esia
+## Nu Ka Ta Blockchainwo Le Eme
 
-Gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonuwo zãa cryptography na dɔ vovovowo:
+Blockchainwo zãa cryptography hena dɔwɔnu vovovowo:
 
-| Cryptography ƒe dɔwɔnu | Nu si wòwɔ | Quantum ƒe ŋusẽ |
+| Cryptographic dɔwɔnu | Nu ka wòwɔna | Quantum ƒe nudzɔdzɔ |
 | --- | --- | --- |
-| Digital signatures | Ɖe kpe edzi be ga ƒe nownerla de mɔ ga zazã | Afɔku gã na elliptic-curve ƒe ɖoɖowo si wozã zi geɖe |
-| Hash functions | Wɔa gaɖoƒe ƒe dzesiwo, adzɔgbeɖeɖewo, Merkle ƒe atiwo, kple biabiawo | Afɔku le eŋu sue, gake dzesidzedze ƒe mɔwo le vevie |
-| Zero-knowledge proofs | Ɖe kpe edzi be ɣaɣla gaɖoɖowo le nyuie, ne menya nyatakakaawo o | Etsɔ ɖaseɖigbalɛ [proof] ƒe ɖoɖo kple eƒe ɖoɖoɖiwo |
-| Key agreement | Kpe ɖe gakotokuwo ŋu be woaɣaɣlaŋlɔŋlɔ didienu ƒe nyatakaka na xɔlawo | Ele be woakpɔe nyuie le quantum ƒe afɔku ƒe kpɔɖeŋu te |
+| Digital asidede agbalẽ tewo | Woda ɖase be tɔa da asi be wòasɔ ga | Ŋutega gã le elliptic-curve siwo zãna fũu la ŋu |
+| Hash functions | Wɔa gaɖoƒe ƒe dzesiwo, adzɔgbeɖeɖewo, Merkle tsitsiwo, kple nyabiasewo | Ŋutega le sue, gake dedie ƒe kpɔɖeŋuwo le vevie |
+| Zero-knowledge ɖaseɖigbalɛwo | Woda ɖase be gaɖoɖo ɣaɣla la le sewo nu, eye womeɖea nuwo ŋu nyatakaka o | Wòdzɔa ɖe ɖaseɖigbalɛ ƒe mɔ̃nu kple nyateƒe siwo wòdze dzi ŋu |
+| Key agreement | Kpeɖea gakotokuwɔwɔwo be woaɣaɣla didienu nyatakaka na nuƒoƒoɖoɖola | Ele be woakpɔe nyuie le quantum ŋutega ƒe ɖoɖo me |
 
-Quantum kɔmpiuta si ŋusẽ le adekuku ate ŋu ado afɔku signature ƒe ɖoɖo geɖe si wozã egbea, eye elliptic-curve signatures hã le eme. Esia le vevie elabena signature enye nu si na network la nya be gaɖoɖo aɖe xɔ mɔ tso key si dze o me.
+Quantum kɔmputa si le ŋusẽ geɖe ŋutɔ ate ŋu axe aʋa ɖe asidede mɔ̃nu geɖe siwo wozãna egbea ŋu, eye elliptic-curve asidede agbalẽ tewo hã le eme. Esia le vevie elabena asidede agbalẽ te nye nu si na network la nya be gaɖoɖo aɖe si tɔa ƒe futi nyuie wòɖe asi le eŋu.
 
-Hash functions vovoe. Grover ƒe algorithm ate ŋu akpɔ kabakaba le brute force didi me, gake megbãa hash functions abe ale si wògbãa wo bubu ene o. Dzesidzedze ƒe mɔ gãwo ate ŋu akpe ɖe ŋu.
+Hash functions le mɔ̃nu bubu me. Grover ƒe algorithm ate ŋu adzro ŋu ɖe brute force me, gake womebu hash functions abe mɔ̃nu ma ke me o. Kpɔɖeŋu ɖoɖo siwo le dedie wu ate ŋu akpe ɖe ŋu.
 
-## Nu Nenye Post-Quantum Cryptography?
+## Nu Ka Nye Quantum Megbe Cryptography?
 
-Post-quantum cryptography nye cryptography si wowɔ be wòanɔ dedie tso kɔmpiuta mamlɛwo kple quantum kɔmpiutawo si ava me ŋu.
+Quantum megbe cryptography nye cryptography si wòwɔ ɖe eme be wòalé dedie le kɔmputa siwo menye quantum o kple quantum kɔmputa siwo ava le ŋgɔ me ƒe ŋkume.
 
-Menye be cryptography la zãa quantum kɔmpiuta o. Egbea be ɖoɖo la tsɔ matematiki ƒe kuxi bubuwo si sesẽ.
+Esia fia be cryptography la zãa quantum kɔmputa o. Efia be ɖoɖo la dzia ɖe nu matematik bubuwo siwo le vevie ŋu.
 
-Le 2024 me la, NIST ɖe post-quantum ƒe dzadzra se gbãtɔwo si wowu wɔnɛ:
+Le 2024 me la, NIST ɖe quantum megbe standard siwo wowɔ mlɔetɔ la ɖe go:
 
-- **ML-KEM** na key ƒe ɖoɖo
-- **ML-DSA** na digital signatures
-- **SLH-DSA** na hash-based digital signatures
+- **ML-KEM** hena key ɖoɖo
+- **ML-DSA** hena digital asidede agbalẽ tewo
+- **SLH-DSA** hena hash dzi digital asidede agbalẽ tewo
 
-Sewo siawo nye mɔzɔzɔ gã aɖe, gake gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu aɖe mate ŋu atrɔ algorithm ɖeka yi bubu me le zã ɖeka me o. Ele be woabui gbegbɔgblɔ ɖi ƒe sewo, gakotokuwo, asikplɔwo dzra mɔwo, gaɖoɖo ƒe lolome, adzɔwo, kple ɣaɣla katã.
+Standard siawo nye mɔ̃kpɔɖeŋu gã, gake blockchain mate ŋu atrɔ algorithm ɖeka ɖe bubu dzi le zã ma me o. Gbengbɔgblɔ ɖi ƒe sewo, gakotokuwɔwɔwo, asikplɔwo dzra mɔ, gaɖoɖowo ƒe lolome, adzɔwo, kple ɣaɣla la katã ele be woakpɔ wo ŋu.
 
-## Ale Si Quantum Ƒe Afɔku Ɖea Eɖokui Ɖe Ɖoɖonu Dzi
+## Ale Si Quantum Ŋutega Nya Le ɖoɖonu Dzi
 
-Mɔ bɔbɔe aɖe si wòate ŋu abu afɔku lae nye:
+Mɔ bɔbɔe aɖe si míate ŋu asusu ŋutega la le:
 
-1. Mɔ̃zãla aɖe wɔa key ƒe pair.
-2. Public key alo signature ƒe nyatakaka ate ŋu adze ɖoɖonu dzi [on-chain].
-3. Quantum ƒe aʋawɔla si ava me ate ŋu azã nyatakaka sia si le amewo ƒe ŋku me be wòanya private key la.
-4. Ne key sia kpɔa dzi le gaawo ŋu hafi la, afɔku ate ŋu anɔ wo ŋu.
+1. Dɔwɔla wɔa futi ƒe ƒuƒoƒo.
+2. Public key alo asidede nyatakaka ate ŋu ade ɖoɖonu dzi.
+3. Quantum aʋatsɔ̃ŋutɔ si ava le ŋgɔ me ate ŋu azã nyatakaka public sia be wòanya private key.
+4. Ne ga le futi ma teƒe dzi yeti, woate ŋu axe aʋa ɖe eŋu.
 
-Nuwo ƒe ʋuʋuɖi [transparent] gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonuwo ɖea nyatakaka geɖe fia ɖe wɔnɔnɔ me. Gaɖoƒe ƒe dzesiwo, ga ƒe kadodo, kple gaɖoɖo ƒe kadodowo le amewo ƒe ŋku me. Public key ƒe nyatakaka hã ate ŋu adze ŋkume ne wozã gaawo.
+Transparent blockchainwo ɖea nyatakaka geɖe ɖe go le wo ƒe ɖoɖo nu. Gaɖoƒe ƒe dzesiwo, agbɔsɔsɔ, kple gaɖoɖo ƒe kadodo le public me. Public key nyatakaka hã ate ŋu afia ɖe asi ne wosɔa ga.
 
-Esiae nye ta ɖeka si megaɖoƒe ƒe dzesi azã zi evelia gbegblẽ o. Azã zi eveli nana nyatakakpɔlawo kpɔ nyatakaka geɖe be woakplɔeƒo egbea, eye wòna afɔmevi ƒe aʋawɔlawo hã kpɔ xoxo ƒe nyatakaka geɖe be woasrɔ̃.
+Esia nye nu vevi si ta gaɖoƒe ƒe dzesi zãzã bubue nye nu vɔ̃. Zãzã bubue naa be amewo ate ŋu akpɔ kadodo geɖe le nyatakaka me egbea, eye wònaa aʋatsɔ̃ŋutɔ siwo ava le ŋgɔ me nyatakaka xoxo geɖe be woate ŋu ade dzodzro.
 
-## Nu Nenye Tɔxɛ Le Zcash Ŋu?
+## Nu Ka Vovototo Le Zcash Me?
 
-Zcash kplɔa nuwo ƒe ʋuʋuɖi kple ɣaɣla gaɖoɖowo siaa.
+Zcash ɖea transparent kple ɣaɣla gaɖoɖowo katã kpena ɖe ŋu.
 
-Nuwo ƒe ʋuʋuɖi Zcash wɔa dɔ abe Bitcoin ƒe public blockchain zazã ene. Gaɖoƒe ƒe dzesiwo, ga ƒe kadodo, kple gaɖoɖo ƒe kadodowo le amewo ƒe ŋku me.
+Transparent Zcash dzea abe Bitcoin ƒe blockchain zãzã public ene. Gaɖoƒe ƒe dzesiwo, agbɔsɔsɔwo, kple gaɖoɖowo ƒe kadodo le public me.
 
-Ɣaɣla Zcash vovoe. Ɣaɣla gaɖoɖowo zãa zero-knowledge proofs be network la nakpɔe be gaɖoɖo aɖe le sewo dometɔ, ne menya dɔla, xɔla, alo ga ƒe kadodo o.
+ɣaɣla Zcash vovo. Gaɖoɖo ɣaɣla zãa zero-knowledge ɖaseɖigbalɛwo be network la ate ŋu akpɔe ɖa be gaɖoɖo la le sewo nu, eye womefia dɔwɔla, nuƒoƒoɖoɖola, alo agbɔsɔsɔ la o.
 
-Esia naa Zcash ɣaɣla ƒe nyonyo vevi aɖe:
+Esia naa Zcash ɣaɣla ƒe viɖe vevi:
 
-- Wometsɔ gaɖoɖo ƒe nyatakaka geɖe doa amesia ame ƒe ŋkume o.
-- Mɔ̃zãlawo mewɔa public fexexe [payment] ƒe kadodo o ne wonɔ ɣaɣla me.
-- Afɔmevi ƒe nyatakpɔlawo akpɔ public ga ƒe xoxo nyatakaka sue be woasrɔ̃.
-- Nyatakaka tɔxɛ ɣaɣla [selective disclosure] ate ŋu ava to nukpɔsafuiwo [viewing key] me le public-by-default ƒe rekordwo teƒe.
+- Wotsɔa gaɖoɖo nyatakaka si wotsɔa ɖe go na ame sia ame la ƒe agbɔsɔsɔ ɖe anyi.
+- Ne wode le ɣaɣla me la, amewo mekɔa fexexe public ƒe kadodoƒe o.
+- Ɣeyiɣi siwo le ŋgɔ me kpɔla la ƒe nyatakaka public si wòate ŋu adzro le ŋu la su.
+- Selective disclosure ate ŋu adzɔ to nukpɔsafuiwo me, esia meɖea asi le record siwo le public me le woƒe ɖoɖo nu o.
 
-Gake ɣaɣla Zcash menye post-quantum le eɖokui ŋu tɔ o. Gaƒuƒoƒowo [pool] si le ɣaɣla me hã tsɔ cryptography ƒe ɖoɖoɖiwo. Ga zazã ƒe mɔɖeɖe, didienu ƒe adzɔgbeɖeɖewo, gaɣaɣla ɖeɖe dzesiwo [nullifier], proof ƒe ɖoɖowo, ɣaɣlaŋlɔŋlɔ [encryption], kple gakotoku ƒe keys katã hia kpɔkpɔ nyui.
+Gake ɣaɣla Zcash mefia quantum megbe le eɖokui me o. Gaƒuƒoƒo ɣaɣla la dzia ɖe cryptography nyateƒe aɖewo ŋu. Fexexe ɖoɖo, didienu adzɔgbeɖeɖewo, gaɣaɣla ɖeɖe dzesiwo, ɖaseɖigbalɛ mɔ̃nuwo, ɣaɣlaŋlɔŋlɔ, kple gakotoku ƒe futiwo katã ele be woakpɔ wo ŋu nyuie.
 
-Nya vevie lae nye:
+Nu vevi si wòle:
 
-> Ɣaɣla zazã ɖea public ƒe nyatakaka ƒe dedeɖe dzi, gake Zcash gale be wòawɔ post-quantum mɔ̃ ƒe sewo trɔtrɔ ɖe eɖokui ŋu.
+> ɣaɣla zãzã tsɔa nu si le public me la ƒe agbɔsɔsɔ ɖe anyi, gake Zcash hiã quantum megbe trɔtrɔ si wowɔ ɖe ŋutilã.
 
-## Zcash Ƒe Afɔku Ƒe Map
+## Zcash Ŋutega Ƒe Nyaɖoɖo
 
-| Teƒe | Gɔmesese na amesi wòle gɔme srɔm | Post-quantum ƒe dziku |
+| Akpa | Gɔmesese bɔbɔe | Quantum megbe nudzɔdzɔ |
 | --- | --- | --- |
-| Nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo | Public gaɖoƒe ƒe dzesiwo kple public gaɖoɖo ƒe kadodo | Afɔku si sɔ kple nuwo ƒe ʋuʋuɖi gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu bubuwo |
-| Ga zazã ƒe mɔɖeɖe | Ɖase be mɔ le mɔ̃zãla aɖe si be wòazã ga | Signature ƒe ɖoɖowo ate ŋu ahiã trɔtrɔ alo dzodzro |
-| Ɣaɣla didienuwo | Ga ƒe rekord si woɣaɣla le ɣaɣla gaƒuƒoƒowo me | Akpa aɖewo ate ŋu ahiã ɖoɖoɖi yeye alo dzodzro ƒe dɔwɔnuwɔ |
-| zk-SNARKs | Ɖaseɖigbalɛwo si fia be ɣaɣla gaɖoɖowo le nyuie | Ele be woakpɔ proof-system ƒe ɖoɖoɖiwo nyuie |
-| Gakotoku ƒe scanning | Ale si gakotokuwo di kple ɣaɣlaŋlɔŋlɔ didienuwo si woɖo ɖa | Key agreement kple didienu ƒe ɣaɣlaŋlɔŋlɔ hia kpɔkpɔ |
-| Dzodzro | Ga ƒe wɔnɛ yi cryptography si dedie wu me | Ele be wòatsi ga ƒe vuvɔ kple ɣaɣla ƒe dedeɖe siaa ŋu |
+| Transparent gaɖoƒe ƒe dzesiwo | Gaɖoƒe ƒe dzesiwo kple fexexe ƒe kadodoƒe le public me | Ŋutega abe blockchain transparent bubuwo ene |
+| Fexexe ɖoɖo | ɖaseɖigbalɛ be dɔwɔla ate ŋu asɔ ga | Ele be woatrɔ asidede mɔ̃nuwo alo woaɖo mɔ̃nu yeye dzi |
+| Didienu ɣaɣla | Ga si le didienu me le gaƒuƒoƒo ɣaɣla me | Akpa aɖewo ate ŋu ahiã nyateƒe yeye alo gakpɔkpɔ dɔwɔnuwo |
+| zk-SNARKs | ɖaseɖigbalɛwo be gaɖoɖo ɣaɣla la le sewo nu | Ele be woakpɔ ɖaseɖigbalɛ mɔ̃nu ƒe nyateƒe ŋu |
+| Gakotoku ƒe dzodzro | Ale si gakotokuwɔwɔwo kpɔa didienu siwo woɣo ɖe wo ŋu eye woɣaɣla wo | Ele be woakpɔ key agreement kple didienu ɣaɣla ŋu |
+| Mɔ̃trɔtrɔ | Ga si le mɔ̃nu dedie wu dzi tsɔtsɔ | Ele be wòakpɔ ga buɖiɖi kple ɣaɣla nu fukpekpe ŋu |
 
-## Ale Si Zcash Le Ɖoɖo Wɔm
+## Ale Si Zcash Le Ŋgɔkpɔŋu Wɔm
 
-### Zcash Ƒe Mɔ̃ Ƒe Sewo Trɔtrɔ Ƒe Mɔ Le Esi
+### Zcash Le Network Ƒe Mɔ̃trɔtrɔ Ƒe Ɖoɖo Si Wole
 
-Zcash trɔ eƒe cryptography kpɔ xoxo. Sapling wɔ ɣaɣla gaɖoɖowo ƒe zazã bɔbɔe wu. NU5 ɖe Orchard, Unified Addresses, kple Halo 2 fia.
+Zcash trɔ eƒe cryptography va yi. Sapling na gaɖoɖo ɣaɣla zãzã bɔbɔe wu. NU5 kplɔ Orchard, Unified Addresses, kple Halo 2 va.
 
-Esia le vevie elabena post-quantum ƒe dzadzra menye software ƒe patch si wòle ɖeka ko ƒe nyagbegbe o. Ehie network ƒe mɔ̃ ƒe sewo trɔtrɔ si wode ɖeɖe, gakotoku ƒe tɔtrɔwo, kpɔkpɔwo, kple ɣeyiɣi na mɔ̃zãlawo be woatrɔ.
+Esia le vevie elabena quantum megbe dedinɔnɔ menye software patch ƒe kɔkɔ o. Ehiã network mɔ̃trɔtrɔ siwo woɖo ɖe anyi, gakotoku trɔtrɔwo, dzodzro nyuie, kple ɣeyiɣi si amewo ate ŋu atrɔ.
 
-Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ si va yi fia be ecosystem la kpɔ xɔse le cryptography xoxo ƒe dzodzro yi ɖoɖo yeyewo gbɔ.
+Zcash xoxo ƒe mɔ̃trɔtrɔwo ɖea fia be ecosystem la nya ale si wòatrɔ cryptography xoxo ɖe mɔ̃nu yeye dzi.
 
-### Halo Kple Orchard Ɖe Ɖoɖoɖi Xoxowo Dzi
+### Halo Kple Orchard Ɖe Nyateƒe Xoxo Ƒe Agbɔsɔsɔ ɖe Anyi
 
-Halo 2 le Orchard me, si nye Zcash ƒe ɣaɣla gaƒuƒoƒo yeye. Ɖeɖeɖe vevi aɖe nye be Halo ɖe mɔ̃ ƒe ɖoɖo xexlẽnuwo [trusted setup] ƒe hiahiã ɖa le Orchard proof system la me.
+Halo 2 nye nu si Orchard zãna, eye nye Zcash ƒe gaƒuƒoƒo ɣaɣla yeyetɔ. Trɔtrɔ vevi aɖe nye be Halo ɖe trusted setup hiãhiã ɖa le Orchard ɖaseɖigbalɛ mɔ̃nu la.
 
-Esia menye post-quantum dzesidzedze o. Gake ele vevie elabena wòfia be Zcash ate ŋu atrɔ cryptography ƒe ɖoɖo veviwo ne ɖoɖo nyuiwo li.
+Esia menye nu ve si nye quantum megbe dedinɔnɔ o. Eya hã le vevie elabena wòfia be ne mɔ̃nu nyuie wu li la, Zcash ate ŋu atsɔ cryptography ƒe dɔwɔnu gãwo atrɔ.
 
-### ZIP 2005 Tsɔ Dzodzro Le Quantum Ƒe Ŋu
+### ZIP 2005 Tsɔa Ŋku Ɖo Quantum Ƒe Gakpɔkpɔ Ŋu
 
-ZIP 2005 ƒe tanyae nye "Orchard Quantum Recoverability." Eɖo tɔtrɔwo ɖe anyi si wòwɔ be woakpe ɖe Orchard ƒe mɔ̃zãlawo ŋu be woatsɔ woƒe gaawo ava alo woatrɔ woƒe gaawo ne quantum ƒe aʋawɔwɔ ɖe ɖoɖoɖi xoxowo ŋu wɔa dɔ.
+ZIP 2005 ƒe ŋkɔe nye "Orchard Quantum Gakpɔkpɔ." Etsɔa trɔtrɔwo ɖoɖo siwo le be woakpe ɖe Orchard dɔwɔla geɖewo be woagakpɔ alo woatrɔ ga ne quantum aʋaŋu ɖe nyateƒe xoxo aɖewo ŋu va nɔ dɔwɔwɔm.
 
-Dzodzro menye post-quantum dzesidzedze bliboa o. Enye nu sue wu, gake ewɔ dɔ:
+Gakpɔkpɔ menye quantum megbe dedinɔnɔ blibo o. Eya ƒe afɔdi le kpɔkpɔ me, gake wòle vevie:
 
-- Post-quantum dzesidzedze bliboa dina be quantum ƒe aʋawɔwɔwo nanɔ dɔ wɔm o.
-- Dzodzro naa mɔ nyui wu mɔ̃zãlawo si wɔa nu nyuie ne cryptography xoxo la meganye dedie o.
+- Quantum megbe dedinɔnɔ blibo dzia ɖe quantum aʋaŋu ƒe dɔwɔwɔ ŋu be woagbe.
+- Gakpɔkpɔ naa ame nyateƒeawo mɔ nyuie wu ne cryptography xoxo la megbɔ dedie o.
 
-Na amesi wòle gɔme srɔm la, bui abe mɔ si wòato dogo le fũ me ene. Menye be wòtrɔ xɔ la katã o, gake ekpe ɖe amewo ŋu be woato xɔ xoxo la me dedie ne mɔtrɔ ƒe gaƒoɖeɖe la gbɔ.
+Ne wòle gɔmedzedze me la, susuae abe tsi tsɔtsɔ ƒe mɔ̃ kpɔɖeŋu ene. Emegbɔa xɔ me katã o, gake wòkpena ɖe amewo be woaɖe le xɔ xoxo la me dedie ne agbalẽfuti xoxo la megbɔ ŋusẽ o.
 
-### Project Tachyon Kpɔa Mɔ̃ Ƒe Ɖoɖo Gãwo Ƒe Ŋgɔ
+Ironwood (NU6.3) ɖe didienu siwo woate ŋu akpɔ wo ɖa le quantum ŋutega me la ɖe go abe lẽ ene. Esia naa gaƒuƒoƒo ɣaɣla ZEC ƒe tɔwo ƒe geɖe la mɔ be woagakpɔ, ne elliptic-curve nyateƒe siwo wòdzia ɖo la megbɔ dedie o, esi wole mɔ̃nu quantum megbe si ava le edziedzi me la wɔm.
 
-Project Tachyon nye Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ aɖe si wogblɔ be wòtsɔe do ŋgɔ le scale, sync, kple state ƒe dzidzi ŋu. Eƒe public site gblɔ be aɖaŋu la dina be wòana gaɖoɖowo nasue, wòadzɔ validator ƒe state ƒe dzidzi dzi, eye wòaxɔ post-quantum ɣaɣla bliboa abe side effect ene.
+### Bonsai: NEAR-ɣeyiɣi Ƒe Quantum Megbe Asidede agbalẽ tewo Hena Gaƒuƒoƒo Transparent
 
-Elabena Tachyon nye aɖaŋu aɖe la, gale be engineering ƒe dɔ, kpɔkpɔ, kple community ƒe xɔseva nanɔ anyi hafi woawɔe. Nyui wu be wòasee abe Zcash ƒe srɔ̃srɔ̃ kple mɔ̃ ƒe sewo trɔtrɔ ƒe mɔ si le dɔ wɔm ene, menye abe nu si mɔ̃zãlawo xɔ egbea xoxo ene o.
+Le 2026 ƒe December ƒe gɔmedzedze me la, Zakura (Zcash ƒe full-node project si Project Tachyon kple Valar Group wɔ la) kplɔ **Bonsai**, asidede quantum megbe mɔ̃nu si woɖo ɖe Zcash ƒe gaƒuƒoƒo transparent ŋu ɖe go.
 
-### Srɔ̃srɔ̃ Kple Sewo Le Zɔzɔm
+Bonsai nye 160-bit dedie ƒe mɔ̃nu si tso SPHINCS ƒe hash dzi asidede family me (technical identifier ZPQ-SHA2-160). Wowɔe ɖe NIST ƒe SLH-DSA standard (FIPS 205) ƒe susuwo dzi, gake wowɔ parameters la ɖe blockchain zãzã ŋu. Nu veviwoe nye:
 
-Cryptography ƒe xexeame katã hã le zɔzɔm. NIST ƒe post-quantum sewo naa ɖoɖonu wɔlawo ɖoɖo nyuiwo na signatures kple key ƒe ɖoɖo. Zero-knowledge ƒe nyatakaka srɔ̃lawo gale proof ƒe ɖoɖowo srɔm si ate ŋu atsitre ɖe quantum ƒe ɖoɖoɖiwo ŋu.
+- Public key ƒe lolome: byte 40
+- Asidede ƒe lolome: byte 7,812 (esɔ abe standard parameter set aɖewo ƒe afã ene)
+- Asidede wɔwɔ ŋusẽ le asikplɔwo dzra mɔ kple mɔbail dɔwɔnuwo dzi
+- Mɔ̃nu eve: mɔ̃nu si dze na dɔwɔla ɣesiaɣi kple asikplɔwo dzra mɔ (si kpena ŋu na asidede miliɔ geɖe le key ɖeka dzi) kple mɔ̃nu si le volume gã me na gatrɔƒewo, nukuku gaƒuƒoƒowo, kple dɔwɔnu bubu aɖewo
 
-Zcash ate ŋu axɔ vi tso dɔ sia me, gake ele be wòatrɔe na gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu si kpɔa ɣaɣla ŋu.
+Zakura gblɔ be eƒe taɖodzinu nye be woatsɔ Bonsai aɖe Zcash me le kwasiɖa geɖe me. Gbe ma ke si wode announcement la ɖe go la, amegbetɔwo gblɔ be gbegbɔgblɔ ɖi gã le dɔwɔla kple cryptography nyalawo dome le ecosystem la katã be woaɖo SPHINCS-ƒe mɔ̃nu abe Bonsai ene le 2026 ƒe December me.
 
-## Mɔ̃ Ƒe Sewo Trɔtrɔ Ƒe Mɔ Siwo Ate Ŋu Ava Me
+**Nya veviwo le ɣeyiɣi si nye egbea ŋu**: Bonsai nye ŋutinyanu proposal. Le 2026 ƒe December ƒe gɔmedzedze me la, mɔ̃nu la mekpɔ formal security ɖaseɖigbalɛ o, external review si le mɔ̃nu nu o, ZIP menɔ o, eye activation height hã menɔ o. Ne wodae ɖo vɔ hã la, transparent tɔwo ele be woatrɔ ga ɖe gaɖoƒe ƒe dzesi yeye siwo Bonsai kpɔa ŋu wo ŋutɔ; mɔ̃trɔtrɔ la mekpɔa ga transparent xoxo la ŋu le eɖokui me o.
 
-### Post-Quantum Ga Zazã Ƒe Mɔɖeɖe
+Bonsai ɖoa ŋku ɖe gaƒuƒoƒo transparent ƒe ŋutega ŋu (elliptic-curve asidede agbalẽ tewo) le ɣeyiɣi si sɔ kpuie me. Mèkpɔa gaɖoɖo ɣaɣla ŋu o.
 
-Zcash ate ŋu ahiã ga zazã ƒe mɔɖeɖe si metsɔ quantum ƒe afɔku ƒe signature ɖoɖowo o le ŋgɔ.
+### Epoch: Quantum Megbe Cryptography Si Ava Le Edziedzi Me Hena Zcash Ɣaɣla
 
-Esia ate ŋu azã post-quantum signatures, hybrid signatures, alo ɖoɖo bubu aɖe. Hybrid ɖoɖo zãa classical kple post-quantum ƒe kpɔkpɔ siaa le tɔtrɔ ƒe ɣeyiɣi aɖe me, ale be ɖoɖo la magbɔ ɖoɖoɖi ɖeka ko ŋu o.
+Le 2026 ƒe October me la, Shielded Labs ɖe **Epoch** project ɖe go. Project sia kɔ ŋutinyanu kple mɔ̃ ƒe dɔwɔwɔ be woawɔ quantum megbe cryptography si dze dɔ wɔwɔ gã kple dedie xoxoe hena Zcash.
 
-Kuxi lae nye lolome kple asi. Post-quantum signatures ate ŋu agã wu signatures si le egbea, eye esia ɖea gaɖoɖo ƒe lolome, bandwidth, adzɔwo, mobile gakotokuwo, kple asikplɔwo dzra mɔwo ŋu.
+Epoch ƒe taɖodzinu nye be wòawɔ Zcash si dze ŋgɔ be quantum kɔmputa, AI si wòate ŋu awɔ nu geɖe, hacker siwo le aʋatsɔ̃ŋutinya ŋu, kple dziƒo ƒe amesiwo le aʋaŋu dɔwɔm la me. Project la di be wòakpɔ cryptography implementation si dze dɔwɔwɔ me va 2027 ƒe nuwuwu, si naa dedie ƒe bits 128 hena ɣaɣla nyatakaka kple nyateƒe, dzia ɖe nyateƒe siwo menye geɖe o, eye woate ŋu ase wo ŋu, kple formal verification. Wòle be wòakpe ɖe dɔwɔwɔ bubuwo ŋu (Project Tachyon hã le eme), eye wòana quantum ƒe ɣeyiɣi siwo menya ɖo o ƒe nya la wòagbe vevie le Zcash dɔwɔla ƒe ga kple ɣaɣla ŋu.
 
-### Gaɖoƒe Ƒe Dzesi Kple Key Ƒe Ɖoɖo Yeye
+Epoch cryptography team la me Ulrich Haböck (Chief Cryptographer), Luke Edwards, kple Suyash Bagad le.
 
-Cryptography yeye hia keys kple gaɖoƒe ƒe dzesi yeye zi geɖe. Ele be mɔ̃zãlawo nakpɔ mɔ rõ ŋutɔ si woato atrɔ tso ɖoɖo xoxowo me yi ɖoɖo dedie wuwo me.
+### Project Tachyon Tsɔa Ŋku Ɖo Protocol Ƒe Trɔtrɔ Gãwo Ŋu
 
-Dzodzro la le be wòabɔbɔ le gakotokuwo me. Mɔ̃zãlawo katã mele be woase cryptography ƒe nyatakaka siaa hafi woanɔ dedie o.
+Project Tachyon nye Zcash mɔ̃trɔtrɔ proposal si wòtsɔ ŋku ɖo gãwɔwɔ, sync, kple state ƒe agbɔsɔsɔ ŋu. Eƒe public website gblɔ be proposal la di be wòatrɔ gaɖoɖowo ƒe lolome ɖe anyi, wòadzra validator state ƒe agbɔsɔsɔ ɖe anyi, eye wòakpɔ quantum megbe ɣaɣla blibo abe nudzɔdzɔ ene.
 
-### Dzodzro Si Kpɔa Ɣaɣla Ŋu
+Elabena Tachyon nye proposal, eya la dzia ɖe mɔ̃ ƒe dɔwɔwɔ, review, kple amewo ƒe approval ŋu hafi wòava dɔwɔwɔ me. Ele be wòabu edzi abe Zcash ƒe ŋutinyanu kple mɔ̃trɔtrɔ si le dɔwɔwɔm la ƒe akpa ene, menye nu si dɔwɔla zãna egbea o.
 
-Dzodzro nye nu si hia kpɔkpɔ ŋutɔ na Zcash. Ne mɔ̃zãlawo geɖe wɔa ga ƒe trɔtrɔ tso gaƒuƒoƒo xoxowo me yi yeyewo me le mɔ si dze ŋkume me la, dzodzro la ŋutɔ ate ŋu aɖe nyatakaka fia.
+### Ŋutinyanu Kple Standardwo Le Ɖoɖo Wɔm
 
-Dzodzro ƒe aɖaŋu nyui le be wòakpɔ:
+Cryptography ƒe dɔwɔwɔ gã la hã le mɔ̃trɔtrɔ wɔm. NIST ƒe quantum megbe standardwo naa algorithm wɔla mɔ̃nu nyuie wu hena asidede agbalẽ tewo kple key ɖoɖo. Zero-knowledge ŋutinyanuwɔla le ɖaseɖigbalɛ mɔ̃nu siwo ate ŋu alé quantum nyateƒeawo me ɖoƒe ŋu dzodzro wɔm.
 
-- Mɔ̃zãla ƒe ga
-- Mɔ̃zãla ƒe ɣaɣla
-- Gakotoku ƒe sɔsɔ
+Zcash ate ŋu adzro nu vevi aɖewo tso dɔwɔwɔ sia me, gake ele be wòatrɔ wo ɖe blockchain ɣaɣla ƒe nyawo ŋu.
+
+## Quantum Megbe Mɔ̃trɔtrɔ Ƒe Mɔnu Siwo Ate Ŋu Ava
+
+### Quantum Megbe Fexexe Ɖoɖo
+
+Zcash ate ŋu ahiã fexexe ɖoɖo si medzia ɖe asidede mɔ̃nu si quantum ate ŋu abui ŋu o.
+
+Esia ate ŋu azã quantum megbe asidede agbalẽ tewo, asidede agbalẽ te eve siwo wɔa dɔ kpena, alo mɔ̃nu bubu. Mɔ̃nu si wɔa dɔ kpena zãa classical kple quantum megbe kpɔkpɔwo katã le trɔtrɔ ɣeyiɣi me, ale be ɖoɖo la medzia ɖe nyateƒe ɖeka pɛ dzi o.
+
+Nyaŋu la nye lolome kple vevie. Quantum megbe asidede agbalẽ tewo ate ŋu asɔ wu asidede agbalẽ tewo siwo wozãna egbea, si ate ŋu atrɔ gaɖoɖo ƒe lolome, bandwidth, adzɔwo, mɔbail gakotokuwɔwɔwo, kple asikplɔwo dzra mɔ.
+
+Bonsai nye kpɔɖeŋu si dze ŋgɔgbɔna le mɔ̃ sia ŋu, eye wòzãa gaƒuƒoƒo transparent: hash dzi asidede mɔ̃nu si wowɔ ɖe eme be wòawɔ asidede le asikplɔwo dzra mɔ dzi, eye asidede ƒe lolome le ɖoɖonu dzi nɔ ŋutɔ.
+
+### Gaɖoƒe Ɖoɖo Yeye Kple Futi Ƒe Lolome
+
+Cryptography yeye hiãa futi kple gaɖoƒe ƒe dzesi yeye ɣesiaɣi. Ele be wòana dɔwɔla mɔ si gbɔmee wòatrɔ tso lolome xoxo dzi ɖe lolome dedie wu dzi.
+
+Ele be mɔ̃trɔtrɔ la nɔ bɔbɔe le gakotokuwɔwɔwo me. Dɔwɔla geɖe mele be woase cryptography ƒe nya ɖesiaɖe gɔme hafi woanɔ dedie o.
+
+### Mɔ̃trɔtrɔ Si Ɖea ɣaɣla kpɔ
+
+Mɔ̃trɔtrɔ le ŋu vevie na Zcash. Ne dɔwɔla geɖe trɔ ga tso gaƒuƒoƒo xoxo me ɖe gaƒuƒoƒo yeye me le mɔnu siwo fia le public me, mɔ̃trɔtrɔ la ŋutɔ ate ŋu ɖe nyatakaka ɖe go.
+
+Mɔ̃trɔtrɔ ƒe ɖoɖo nyuie ele be wòakpɔ:
+
+- Dɔwɔla ƒe ga
+- Dɔwɔla ƒe ɣaɣla
+- Gakotokuwɔwɔ ƒe kadodo
 - Gatrɔƒe ƒe kpekpeɖeŋu
 - Asikplɔwo dzra mɔ ƒe kpekpeɖeŋu
-- Network ƒe gbegbɔgblɔ ɖi ƒe dedienɔnɔ
+- Network consensus ƒe dedinɔnɔ
 
-### Post-Quantum Proof System Ƒe Kpɔkpɔ
+### Quantum Megbe Ɖaseɖigbalɛ Mɔ̃nu Ƒe Dzodzro
 
-Signature ƒe trɔtrɔ ko mede eme o. Zcash ƒe ɣaɣla ƒe ɖoɖo hã tsɔa zero-knowledge proofs kple adzɔgbeɖeɖewo.
+Asidede agbalẽ tewo trɔtrɔ pɛ koe meɖu nu ɖe eme o. Zcash ƒe ɣaɣla mɔ̃nu hã dzia ɖe zero-knowledge ɖaseɖigbalɛwo kple adzɔgbeɖeɖe ŋu.
 
-Dɔ si ava me ate ŋu ahiã be woakpɔ alo woatrɔ:
+Mɔ̃yeye dɔwɔwɔ ate ŋu ahiã be woakpɔ alo woatrɔ:
 
-- zk-SNARK ƒe ɖoɖoɖiwo
-- Polynomial ƒe adzɔgbeɖeɖewo
-- Fiat-Shamir ƒe biabia ƒe hashes
-- Didienu ƒe adzɔgbeɖeɖewo
+- zk-SNARK ƒe nyateƒe
+- Polynomial adzɔgbeɖeɖewo
+- Fiat-Shamir ƒe challenge hashwo
+- Didienu adzɔgbeɖeɖewo
 - Gaɣaɣla ɖeɖe dzesi ƒe wɔwɔ
-- Merkle ƒe ati ƒe ɖoɖoɖiwo
-- Didienu ƒe ɣaɣlaŋlɔŋlɔ kple nukpɔsafui ƒe nɔnɔ
+- Merkle tsitsi ƒe nyateƒe
+- Didienu ɣaɣla kple nukpɔsafui ƒe dɔwɔwɔ
 
-Akpa aɖewo ate ŋu anyo ne woatrɔ parameters. Akpa bubuwo ate ŋu ahiã ɖoɖo yeye.
+Akpa aɖewo ate ŋu adze ne woatrɔ parameters. Akpa bubuwo ate ŋu ahiã mɔ̃nu yeye. Project abe Epoch ene tsɔ ŋku ɖo ɣaɣla ƒe fukpekpe siwo ava le edziedzi me ŋu.
 
-## Kpɔɖeŋuwo Na Ametsi Wòle Gɔme Srɔm
+## Kpɔɖeŋuwo Na Gɔmedzedze
 
-### Kpɔɖeŋu 1: Gaƒoɖeɖe Xoxo
+### Kpɔɖeŋu 1: Agbalẽfuti Xoxo
 
-Bu safe aɖe si ƒe gaƒoɖeɖe sesẽ egbea. Dɔwɔnu yeye si woava wɔ le afɔmevi ate ŋu aʋu gaƒoɖeɖe xoxo sia kabakaba.
+Bu eɖokui be kadzo aɖe li si li ƒe futi dedie egbea. Dɔwɔnu yeye si woatsɔ adi le ŋgɔ me ate ŋu aʋu futi xoxo ma kabakaba.
 
-Post-quantum cryptography sɔ kple gaƒoɖeɖe ƒe trɔtrɔ yi ɖoɖo si womebu be dɔwɔnu yeye la agbãe o me.
+Quantum megbe cryptography le abe wòatrɔ futi la ɖe ɖoɖo si dɔwɔnu yeye la megbɔ ate ŋu abui o ene.
 
-Na gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu aɖe la, gaƒoɖeɖe ƒe trɔtrɔ sesẽ elabena gakotoku, ɣaɣla dzesi ŋɔŋlɔ [node], gatrɔƒe, kple asikplɔ ƒe dɔwɔnu siaa le be woase ɖoɖo yeye la.
+Hena blockchain la, futi trɔtrɔ sesẽ elabena gakotoku ɖesiaɖe, ɣaɣla dzesi ŋɔŋlɔ ɖesiaɖe, gatrɔƒe kple asikplɔ dɔwɔnu ɖesiaɖe ele be woase ɖoɖo yeye la gɔme.
 
-### Kpɔɖeŋu 2: Receipt Ƒe Aɖaka Si Le Amewo Ƒe Ŋkume
+### Kpɔɖeŋu 2: Ɖoƒe Si Wotsɔa Fexexe Ƒe Agbalẽwo Ɖoa
 
-Nuwo ƒe ʋuʋuɖi gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu ƒe nyatakaka sɔ kple receipt siaa ƒe tsɔtsɔ de aɖaka si le amewo ƒe ŋkume me tegbee. Ne ameke mate ŋu ale pattern siaa egbea o hã la, afɔmevi ƒe dɔwɔnuwo ate ŋu asrɔ̃ nu geɖe emegbe.
+Transparent blockchain ƒe nyatakaka le abe wòatsɔ fexexe ƒe agbalẽ ɖesiaɖe ade ɖoƒe public la me le ɣeyiɣi mavɔ me ene. Ne ame aɖeke mate ŋu ase nuwo ƒe mɔnuwo katã egbea hã la, dɔwɔnu siwo ava le ŋgɔ me ate ŋu ase nu geɖe.
 
-Ɣaɣla Zcash dina be wòageɖe receipt siawo ƒe tata ɖe amewo ƒe ŋkume le gɔmedzedze me. Esia kpe ɖe ɣeyiɣi didi ƒe ɣaɣla ŋu, gake gaƒoɖeɖe si kpɔa ɣaɣla ɖoɖo la ŋu la hia kpɔkpɔ na quantum ƒe afɔmevi.
+ɣaɣla Zcash tsɔa kpɔ be wòagbe fexexe ƒe agbalẽ siawo tsɔtsɔ ɖe go le gɔmedzedze me. Esia kpena ɖe ɣaɣla si ava le ɣeyiɣi didi me ŋu, gake ele be woakpɔ futi si kpɔa gaƒuƒoƒo ɣaɣla la ŋu le quantum ƒe ŋgɔkpɔŋu me.
 
-### Kpɔɖeŋu 3: Dogo Ƒe Aɖaŋu
+### Kpɔɖeŋu 3: Tsi Ƒe Mɔ
 
-Dzodzro sɔ kple mɔ si wòato dogo ƒe ɖoɖo hafi dzo ava. Wòle be mègahiãe o, gake enyo wu be wòaɖoe kaba na wòawɔe le dziku me.
+Gakpɔkpɔ le abe tsi ƒe mɔ woɖo ɖo hafi dzo va ene. Èle mɔ be mèhiãe o, gake wòle dedie ŋutɔ be woaɖo eŋu do ŋgɔ wu ne wòana dɔwɔ le dzɔgbevɔ̃ me.
 
-ZIP 2005 sɔ kple susu sia na Orchard ƒe didienuwo.
+ZIP 2005 de eƒe susu ɖe Orchard didienuwo ŋu.
 
-## Nu Si Mɔ̃zãlawo Ate Ŋu Awɔ Egbea
+## Nu Si Dɔwɔla Ate Ŋu Awɔ Egbea
 
-Mɔ̃zãlawo mele be woavɔ̃ o. Quantum kɔmpiuta siwo le amewo ƒe ŋkume, siwo ŋusẽ le agbã gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu ƒe cryptography si wode dzi la, mele o egbea.
+Dɔwɔla mele be woabu vɔvɔ̃ o. Quantum kɔmputa gã siwo ate ŋu abui blockchain cryptography si woda ɖo dɔwɔwɔ me la menɔ egbea o.
 
-Nɔnɔ nyuiwo gale kpekpeɖeŋu wɔm:
+Nɔnɔme nyuiwo kpena ŋu:
 
-- Tsɔ ɣaɣla Zcash ƒe zazã ne wòte ŋu.
-- Mègazã gaɖoƒe ƒe dzesiwo zi eveli o.
-- Wɔ gakotokuwo ƒe update.
-- Kplɔ Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ ƒe nyatakakadzesiwo ɖo.
-- Kpɔ ZIP-wo kple gakotoku ƒe mɔfiawo le dzodzro alo migration ŋu.
-- Mègabu be nuwo ƒe ʋuʋuɖi ƒe dɔwɔwɔ nye ɣaɣla o.
-- Mègatsɔ nyagblɔgblɔ ɖe ga trɔtrɔ ŋu o; lala mɔfia rõ tso Zcash ƒe mɔ̃ ƒe ɖoɖoŋlɔlawo kple gakotoku ƒe hatowo gbɔ.
+- Ne wòate ŋu la, zãa ɣaɣla Zcash.
+- Gbe gaɖoƒe ƒe dzesi zãzã bubue.
+- Dzra gakotokuwɔwɔwo yeyee.
+- Kpɔ Zcash network mɔ̃trɔtrɔ ƒe nyagblɔɖiwo.
+- Ɖo ŋku ɖe ZIPwo kple gakotoku ɖoɖo ŋu tso gakpɔkpɔ alo mɔ̃trɔtrɔ ŋu.
+- Mebusu transparent dɔwɔwɔ abe nu si le ɣaɣla me ene o.
+- Meɖo ga ɖe mɔ bubu dzi le nya siwo ɖe asi le ŋu ta o; lɔ̃ ŋgɔkpɔŋu si tso Zcash mɔ̃ ƒe ɖoɖoŋlɔla kple gakotoku teamwo gbɔ la.
 
-## Kuxiwo
+## Nyaŋuwo
 
-Post-quantum ƒe mɔ̃ ƒe sewo trɔtrɔ sesẽ na gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu siaa.
+Quantum megbe mɔ̃trɔtrɔwo sesẽ na blockchain ɖesiaɖe.
 
-Kuxi siwo va zi geɖe ƒe:
+Nyaŋu siwo doa dzesi le eme:
 
-- Keys kple signatures gãwo
-- Gaɖoɖowo gãwo
-- Asi gã wu na verification
-- Bandwidth ƒe zazã geɖe
-- Dzesidzedze ƒe kpɔkpɔ yeye
+- Futi kple asidede agbalẽ te siwo ƒe lolome le gã
+- Gaɖoɖo siwo ƒe lolome le gã
+- Dzodzro vevie ƒe adzɔ si le gã
+- Bandwidth zãzã si le gã
+- Security dzodzro yeye
 - Asikplɔwo dzra mɔ ƒe kpekpeɖeŋu
-- Mobile gakotoku ƒe dɔwɔwɔ
-- Gatrɔƒe kple asikplɔ-dzralá ƒe ɖoɖoƒo
-- Ɣaɣla ƒe dedeɖe le dzodzro me
-- Community ƒe lɔlɔ̃ ɖe gbegbɔgblɔ ɖi ƒe tɔtrɔwo ŋu
+- Mɔbail gakotoku ƒe dɔwɔwɔ ŋusẽ
+- Gatrɔƒe kple asikplɔ dɔwɔwɔ ƒe kadodo
+- ɣaɣla nu fukpekpe le mɔ̃trɔtrɔ me
+- Amewo ƒe gbegbɔgblɔ ɖi ɖe consensus ƒe trɔtrɔwo ŋu
 
-Na Zcash la, akpa si sesẽ wu menye gaawo ƒe zazã ƒe ɖeɖe ko o. Akpa si sesẽe nye be woana woazã gaawo, eye ɣeyiɣi ma ke me woakpɔ ɣaɣla si wɔa Zcash tɔxɛ la ŋu.
+Hena Zcash la, nya sesẽtɔ menye ga didi si wòate ŋu asɔ ɣesiaɣi koe o. Nya sesẽtɔe nye ga sɔsɔ si menye be wòagblẽ ɣaɣla si na Zcash vovo.
 
-## Nya Ƒe Kpukpui
+## Nya Ƒe Nufiafia
 
-Quantum kɔmpiutawo ate ŋu ado afɔku cryptography aɖewo si gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonuwo zãna. Post-quantum cryptography nye ɖoɖo na ɣeyiɣi didi, gake ele be woawɔe kple nyakpɔkpɔ.
+Quantum kɔmputa ate ŋu axe aʋa ɖe cryptography si blockchainwo zãna la ƒe akpa aɖewo ŋu le ŋgɔ me. Quantum megbe cryptography nye mɔ si ava le ɣeyiɣi didi me, gake ele be woaɖoe ɖo nyuie.
 
-Zcash menye post-quantum bliboa egbea o. Ke hã, Zcash ƒe ŋusẽ nyuiwo le eme: ɣaɣla gaɖoɖowo ɖea public ƒe nyatakaka ƒe dedeɖe dzi, network la kpɔ xɔse le cryptography ƒe mɔ̃ ƒe sewo trɔtrɔwo me, eye srɔ̃srɔ̃ si le dɔ wɔm abe ZIP 2005 kple Project Tachyon ene le quantum ƒe afɔmevi ƒe dzikuwo ŋu xoxo.
+Zcash menye quantum megbe blibo egbea o. Gake Zcash le ŋusẽ vevi aɖewo si: gaɖoɖo ɣaɣla ɖea nu si le public me la ƒe agbɔsɔsɔ ɖe anyi, network la ƒe nyawo tso cryptography mɔ̃trɔtrɔwo wɔwɔ ŋu le, eye ŋutinyanu kple proposal siwo le egbea, siwo kpena ŋu me ZIP 2005 / Ironwood gakpɔkpɔ, Bonsai ƒe asidede ɖe ga transparent ŋu, Project Tachyon, kple Epoch project la, katã tsɔ ŋku ɖo quantum ŋutega siwo ava le ŋgɔ me ŋu.
 
-Na ametsi wòle gɔme srɔm la, susu vevi la bɔbɔe: ɣaɣla egbea ɖea afɔmevi ƒe nyatakaka ƒe dedeɖe dzi, eye mɔ̃ ƒe sewo trɔtrɔ si woawɔ kple nyakpɔkpɔ ate ŋu akpe ɖe Zcash ŋu be wòayi quantum ƒe ɣeyiɣi ƒe dzesidzedze sesẽ wu gbɔ, ne wɔmewɔme ƒe bɔbɔe mele vɔm o.
+Ne wòle gɔmedzedze me la, susu vevi la bɔbɔe: ɣaɣla egbea tsɔa nyatakaka si ate ŋu afia le ŋgɔ me la ƒe agbɔsɔsɔ ɖe anyi, eye mɔ̃trɔtrɔ si woɖo ɖo nyuie ate ŋu akpe ɖe Zcash be wòatrɔ ɖe quantum-ɣeyiɣi dedinɔnɔ si le ŋusẽ wu dzi, eye meɖea zãzã bɔbɔe ŋu o.
 
-## Axɔtawo Si Ɖo Kple Esia
+## Nyatakaka Ƒe Axa
 
-- [Esia Zcash Nye Post-Quantum?](/zcash-tech/is-zcash-post-quantum) - Nu si Ironwood trɔ, nu si gale amewo ƒe ŋkume, kple ɣeyiɣi ƒe nɔnɔ ƒe kplɔ̃
-- [Ɣaɣla Gaƒuƒoƒowo](/using-zcash/shielded-pools) - Ale si Zcash ƒe ɣaɣla gaɖoɖowo kpɔa gaɖoɖo ƒe nyatakakawo ŋu
-- [Halo](/zcash-tech/halo) - Zcash ƒe proof system si metsɔ mɔ̃ ƒe ɖoɖo xexlẽnuwo o
-- [ZKP & zk-SNARKs](/zcash-tech/zk-snarks) - Ale si zero-knowledge proofs wɔa dɔ le Zcash me
-- [Nukpɔsafuiwo](/zcash-tech/viewing-keys) - Ale si nyatakaka tɔxɛ ɣaɣla wɔa dɔ na ɣaɣla Zcash
-- [Zcash Ɣaɣla Asset-wo](/zcash-tech/zcash-shielded-assets) - Ɣaɣla asset siwo ava me kple private asset ƒe kpekpeɖeŋu
+- [Zcash Quantum Megbe?](/zcash-tech/is-zcash-post-quantum) - Nu ka Ironwood trɔ, nu ka le public me, kple ɣeyiɣi ƒe status table
+- [Gaƒuƒoƒo ɣaɣla](/using-zcash/shielded-pools) - Ale si Zcash gaɖoɖo ɣaɣla kpɔa gaɖoɖo ƒe nyawo
+- [Halo](/zcash-tech/halo) - Zcash ƒe ɖaseɖigbalɛ mɔ̃nu si menye trusted setup o
+- [ZKP kple zk-SNARKs](/zcash-tech/zk-snarks) - Ale si zero-knowledge ɖaseɖigbalɛwo wɔna le Zcash me
+- [Nukpɔsafuiwo](/zcash-tech/viewing-keys) - Ale si nyatakaka tɔxɛ ɣaɣla zãa le Zcash ɣaɣla me
+- [Zcash Nu dzra ɣaɣla](/zcash-tech/zcash-shielded-assets) - Nu dzra ɣaɣla siwo ava le ŋgɔ me kple nu dzra tɔxɛ ƒe kpekpeɖeŋu
 
-## Nudzodzrowo
+## Nyatakaka Ƒe Dzɔɖɔɖo
 
-- [NIST: Post-quantum ɣaɣlaŋlɔŋlɔ ƒe se gbãtɔwo si wowu wɔnɛ](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
-- [NIST Post-Quantum Cryptography Project](https://csrc.nist.gov/projects/post-quantum-cryptography)
-- [ZIP 2005: Orchard Quantum Recoverability](https://zips.z.cash/zip-2005)
+- [NIST: Quantum megbe ɣaɣla standard siwo wòwɔ mlɔetɔ](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
+- [NIST ƒe Quantum Megbe Cryptography Project](https://csrc.nist.gov/projects/post-quantum-cryptography)
+- [ZIP 2005: Orchard Quantum Gakpɔkpɔ](https://zips.z.cash/zip-2005)
 - [Project Tachyon](https://tachyon.z.cash/)
-- [Zcash Ƒe Protocol ƒe Nyatakaka](https://zips.z.cash/protocol/protocol.pdf)
-- [Halo 2 Ƒe Agbalẽ](https://zcash.github.io/halo2/)
+- [Bonsai (Zakura proposal)](https://bonsai.zakura.com/)
+- [Epoch: Cryptography Si Woawɔ ɖe Ŋgɔkpɔŋu Na Zcash (Shielded Labs)](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/)
+- [Zcash Protocol Specification](https://zips.z.cash/protocol/protocol.pdf)
+- [Halo 2 Book](https://zcash.github.io/halo2/)

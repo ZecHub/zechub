@@ -58,14 +58,14 @@ Zcash memiliki kehadiran global yang aktif di X. Akun utama untuk diikuti:
 
 ## Hub Komunitas Regional
 
-- [Zcash dalam Bahasa Spanyol](https://zcashesp.com) - Komunitas berbahasa Spanyol (juga tersedia di Bluesky setelah penangguhan X)
-- [Zcash Brazil](https://x.com/zcashbrazil) - Komunitas Brasil
+- [Zcash berbahasa Spanyol](https://zcashesp.com) - Komunitas berbahasa Spanyol (juga tersedia di Bluesky setelah penangguhan X)
+- [Zcash Brasil](https://x.com/zcashbrazil) - Komunitas Brasil
 - [Zcash Meksiko](https://x.com/ZcashMx) - Komunitas Meksiko
 - [Zcash Turki](https://x.com/ZcashTR) - Komunitas Turki
 - [Zcash Arab](https://x.com/ZcashArabia) - Komunitas berbahasa Arab
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - Komunitas Nigeria
 - [ruZcash](https://x.com/ruZCASH) - Komunitas Zcash berbahasa Rusia
-- [Zcash Korea](https://x.com/zcash_korea) - Komunitas Korea
+- [Zcash Korea](https://x.com/zcashkorea) - Komunitas Korea
 - [Zcash Afrika Timur](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - Afrika Selatan dan Afrika Timur
 - [genzcash](https://x.com/genzcash) - Komunitas Zcash yang berfokus pada kaum muda
 
@@ -76,5 +76,5 @@ Zcash memiliki kehadiran global yang aktif di X. Akun utama untuk diikuti:
 - Situs Web Komunitas [Zcash](https://www.zcashcommunity.com/)
 - Wiki [ZecHub](https://zechub.wiki)
 - Grants Hub [Zcash](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- Global Ambassadors [Zcash](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - ringkasan program pada wiki ini (zcashambassadors.com sedang offline)
+- Global Ambassadors [Zcash](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - ringkasan program di wiki ini
 - [ZEC Bounties](https://bounties.zechub.wiki/)

@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Faucets.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="पेज संपादित करें"/>
 </a>
 
 # फॉसेट
@@ -7,10 +7,17 @@
 <img width="2138" height="878" alt="Screenshot_2025-10-30_10-36-45" src="/content-images/bba0da3b-7064-4680-9535-a0dfcf50cc00-1827fccf4b.webp" />
 
 
-फॉसेट (faucet) ऐसी सेवाएँ हैं जो थोड़ी मात्रा में क्रिप्टोकरेंसी (cryptocurrency) मुफ़्त में देती हैं। डेवलपर (developer) अक्सर इनका उपयोग क्रिप्टोकरेंसी के साथ प्रयोग करने के लिए करते हैं। उपयोगकर्ता इनसे क्रिप्टोकरेंसी खरीदे बिना थोड़ी मात्रा में क्रिप्टोकरेंसी कमा सकते हैं। आम तौर पर ये एक तय समय में किसी उपयोगकर्ता को मिलने वाली क्रिप्टोकरेंसी की मात्रा सीमित रखती हैं।
+फॉसेट ऐसी सेवाएँ हैं जो क्रिप्टोकरेंसी की छोटी मात्रा मुफ़्त में देती हैं। डेवलपर अक्सर इनका उपयोग क्रिप्टोकरेंसी के साथ प्रयोग करने के लिए करते हैं, और उपयोगकर्ता इसे खरीदे बिना क्रिप्टोकरेंसी की छोटी मात्रा अर्जित करने के लिए इनका उपयोग करते हैं। ये आमतौर पर किसी निश्चित समयावधि में उपयोगकर्ता को मिलने वाली क्रिप्टोकरेंसी की मात्रा सीमित करती हैं।
 
-मेननेट (Mainnet): <a href="https://zecfaucet.com">zecfaucet</a>
+### मेननेट
 
-टेस्टनेट (Testnet): <a href="https://fauzec.com/">fauzec.com</a>
+| नाम      | URL                                    |
+|-----------|----------------------------------------|
+| zecfaucet | [zecfaucet.com](https://zecfaucet.com) |
 
-टेस्टनेट: <a href="https://zcashfaucet.jinolabs.xyz/">zcashfaucet.jinolabs.xyz</a>
+### टेस्टनेट
+
+| नाम       | URL                                          |
+|------------|----------------------------------------------|
+| fauzec     | [fauzec.com](https://fauzec.com/)            |
+| faucet-taz | [faucet-taz](https://jacknrose.co.uk/faucet-taz) |

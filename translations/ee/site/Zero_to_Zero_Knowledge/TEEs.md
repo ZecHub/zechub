@@ -1,126 +1,62 @@
-# Zero to Zero Knowledge: Woate Ŋu Ɖe Dɔwɔƒewo (TEEs)
+# Zero to Zero Knowledge: Dɔwɔwɔ ƒe Mɔ̃ɖoɖo Ɖeɖe (TEEs)
 
-**Series:** Zero to Zero Knowledge
+**Ƒoƒo:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Zero to Zero Knowledge trɔ gbɔ kple nya yeye!  
-Kɔsiɖa sia me míele **Woate Ŋu Ɖe Dɔwɔƒewo (TEEs)** dzrom - ale si woazã wo le ɣaɣla gaɖeawo kple gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] ƒe dɔwɔwɔ bubuwo me.
+Dɔwɔwɔ ƒe Mɔ̃ɖoɖo Ɖeɖe (TEE) nye processor ƒe teƒe si woɖe ɖevi, afi si code ate ŋu awɔ dɔ le data si ame bubu le mɔ̃a me, kpe ɖe eƒe aɖaŋuɖola kple operating system ŋu, mate ŋu axlẽ o. Gaɖoɖowo ƒe ɖoɖonu ƒoƒowo zãa TEEs be woanya ɣaɣla. Zcash mewɔe o: efia ɖaseɖigbalɛwo siwo le zero-knowledge. Axadzraƒe sia ɖe alɔe le ale si TEEs wɔa dɔ, afi si gaɖoɖowo ƒe ɖoɖonu zãa wo, kple nu siwo wòle be nàbu ɖoɖe ŋu la me.
 
-![Trusted Execution Environments intro](/content-images/Fquj-h2WcAIgSnL-b80c8614cd.webp)
+## Nu ka ta wotsɔa gaɖoɖowo ƒe ɖoɖonu kple TEEs ƒoa ƒu
 
----
+Mɔ̃ɖoɖo eve siawo ƒe ŋusẽwo le ɖekɔ:
 
-## TEEs kple Gaɖoɖowo Ƒuƒoƒowo: Nɔnɔme Siwo Ɖo Ŋu Ɖe Ŋunye
+| | Gaɖoɖowo ƒe ɖoɖonu | TEE |
+|---|---|---|
+| Teƒe si míate ŋu akpɔ kple state si nɔa anyi | Ee | Ao: enclave meɖoa state aɖeke ɖe eya ŋutɔ ƒe ŋu o |
+| State blibo la ƒe ŋuɖoɖo si ame sia ame ate ŋu akpɔ | Ee | Ao |
+| Dɔwɔwɔ vevie si ŋu ɣaɣla le | Ɖeɖe | Ee |
 
-Gaɖoɖowo ƒuƒoƒowo kple TEEs ƒe ŋusẽwo ƒo ɖe wo nɔewo ŋu ŋutɔ:
+Mɔ̃ɖoɖo si ƒoa wo dome ate ŋu awɔ dɔwɔwɔ ɣaɣla le enclave me, eye ɖoɖonu la dzra state kple nuŋɔŋlɔ si ame sia ame ate ŋu akpɔ la ɖo.
 
-- **Gaɖoɖowo ƒuƒoƒowo** doa ŋugbe be nuwo anɔ anyi, nɔnɔme nanɔ yi, eye wòate ŋu akpɔ nɔnɔme blibo la katã ƒe kpekpeɖeŋu le amewo katã ŋkume - ke woƒe akɔnta ƒe ŋusẽ megbɔ o.  
-- **TEEs** ate ŋu awɔ akɔnta ƒe dɔ sesẽwo le ɣaɣla me - ke nɔnɔme si anɔ yi le wo me le dzidzime o.
+## Ale si TEE wɔa dɔ
 
-Ne woƒo ƒu la, woate ŋu awɔ ɣaɣla-sesĩe ƒe ɖoɖowo siwo ƒe ŋusẽ le ŋutɔ.
+- **Enclave.** Wotsɔ ɣaɣlaŋlɔŋlɔ wɔa code kple data le enclave me, eye wogbɔna wo ɖe nu ɖe processor la me ko.
+- **Dukɔ bubu me ƒe ŋuɖoɖo.** Enclave ate ŋu aɖe ɖase na ame si le dukɔ bubu me be enye hardware si le dedie, be application si wodi la le dɔ wɔm, eye womeɖo asi le eŋu o. Ŋuɖoɖo la ƒoa ɖe privet key siwo hardware la le asi, siwo womate ŋu axlẽ le eƒe go bubu o.
+- **Data ƒe dzraɖoɖo.** Esia ta be enclave mele storage si nɔa anyi ɖe edzi o, wotsɔ key si woɖo ɖe CPU la ŋu wɔa ɣaɣlaŋlɔŋlɔ na data hafi woatsɔ adzra ɖe eƒe go bubu. System ma ke ko ate ŋu agblɔe ɖe eme.
 
----
+## Gaɖoɖowo ƒe ɖoɖonu me kpɔɖeŋuwo
 
-## Secret Network: TEE-Ɖe Ŋusẽ Na Ɣaɣla
+**Secret Network** nye Cosmos SDK ɖoɖonu si eƒe validators wɔ dɔ le Intel SGX enclaves me. Woaɖoa gaɖoɖowo ɖe dɔ le enclave me, eye wogblɔa data ɖe eme le afi ma ko, ale be contracts ate ŋu awɔ dɔ le inputs, outputs kple state siwo woɣaɣla ŋu. Wotsɔ gbegbɔgblɔ ɖi ƒe ɣaɣlaŋlɔŋlɔ seed dzra ɖe validator ɖesiaɖe ƒe TEE me, eye contracts zãa ɣaɣlaŋlɔŋlɔ keys siwo le wo ŋutɔ.
 
-**Secret Network** zã TEE mɔ̃ (vevie Intel SGX) be wòawɔ akɔnta le nu siwo woŋlɔ ɣaɣla kple ɣaɣlaŋlɔŋlɔ [encryption] me, nu siwo doa go, kple nɔnɔme ŋu.
+**Oasis Network** naa smart contracts siwo ɣaɣla to eƒe Sapphire ParaTime dzi. Woahe data si woɣaɣla vaa TEE la me kple contract la, woɖea ɣaɣlaŋlɔŋlɔ ɖe eme eye woaɖoe le afi ma, eye wogblɔna ɣaɣlaŋlɔŋlɔ ɖe edzi hafi wòado go.
 
-Validator ɣaɣla dzesi ŋɔŋlɔ [node] sia sia wɔa dɔ kple Intel SGX chips. Woƒo gbegbɔgblɔ ɖi [consensus] kple akɔnta ƒe papa ɖeka:
+## TEEs kple validator ƒe keys
 
-- Woaɖe gaɖoɖowo [transactions] le enclave siwo le dedie me.  
-- Woaɖe ɣaɣlaŋlɔŋlɔ le **TEE me ko**.
+Proof-of-stake validators ele be woatsɔ signing keys wo ɣaɣla, woanɔ online, eye womagasɔ nya siwo woɖe ɖi o, elabena esia ate ŋu ana woaɖe ga le wo si. TEE ate ŋu atsɔ keys ma wo adzra eye azã wo, ne woŋlɔ wo ɖe plaintext me o; esia nye nu si ta wòle be TEEs le proof-of-stake mɔ̃ɖoɖowo me.
 
-Esia to vovo na Zcash, si zã **zero-knowledge ɖaseɖigbalɛwo [proofs]** na ɣaɣla. Le Zcash me la, woɖea ɣaɣla gaɖoɖowo ɖe go eye wole kpekpeɖeŋu wɔm le amewo katã ŋkume, eye data bubu aɖeke meɖea fia network la o. Zcash Shielded Assets wɔa ɖe gɔme sia ke dzi.
+## Ɖeɖeɖe kple ŋusẽvɔ̃
 
-![Secret Network TEE diagram](/content-images/FqulPjNX0AEfjRp-c7085732a2.webp)
+ɣaɣla si ɖo TEE ŋu la ɖoa eya hã ɖe chip vendor kple hardware la ŋu. Woɖo nyatakakawo ɖe ŋuɖoɖo sia ŋu:
 
-Ne nàdi be yeanya ale si woawɔ TEEs le Secret Network dzi ƒe numeɖeɖe blibo la, xlẽ nyatakaka nyui sia si @l_woetzel ŋlɔ:  
-https://carter-woetzel.medium.com/secret-network-tees-lets-talk-fud-vulnerability-33ca94b6df38
+- **Side channels kple dzɔdzɔmeŋu attack.** Researcherwo ƒe esi woɖe nyawo siwo ɣaɣla le TEEs me zi geɖe. Le October 2025 me, *TEE.Fail* attack la ɖe fia be, ne wotsɔ mɔ̃nu si wòwɔ ɖe eŋu ɖo processor la kple DDR5 memory dome, ame si le physical access si ate ŋu aɖe keys le Intel SGX kple TDX kple AMD SEV-SNP me. Attestation keys si woɖe la ate ŋu ana attacker la adze abe hardware si le dedie ene. Ɛkpɔ [The Hacker News ƒe nyaŋɔŋlɔ](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html).
+- **Vendor ƒe nya.** Intel kple AMD gblɔ be physical attacks menye nu si dɔwɔƒe siawo wɔa kpɔna o. Researcherwo gblɔ be womekpɔ ɖase aɖeke be wozãe le goƒe o.
+- **Nu si esia fia.** TEE ƒe ŋusẽ wu le attacker siwo tso remote ŋu. Node operator si le physical access ɖe mɔ̃a ŋu la nye ŋusẽvɔ̃ bubu.
 
----
+## Ɖeɖeɖe kple Zcash
 
-## Ale Si Secret Network Lea Keys Kple Nɔnɔme Ɖe Asi
+| | ɣaɣla si ɖo TEE ŋu | Zcash ƒe ɣaɣla gaƒuƒoƒowo |
+|---|---|---|
+| Afi si ɣaɣla tso | Hardware ƒe ɖeɖeɖe | Zero-knowledge ɖaseɖigbalɛwo |
+| Nu si wòle be nàxɔ ɖe dzi | Chip vendor, attestation kple nodes la ƒe physical dedie | Cryptography kple protocol la ƒe mɔ̃ɖoɖo |
+| Data si le validatorwo ŋu | Wogblɔa ɖe eme le enclaves me | Meli o: validators kpɔa ɖaseɖigbalɛwo ko |
+| Ne hardware la gbã | Data ate ŋu adze eme | Mele eŋu o |
 
-- Network la ƒe **gbegbɔgblɔ ɖi ƒe ɣaɣlaŋlɔŋlɔ ƒe nuku** le validator sia sia ƒe TEE me.  
-- Mɔ̃ŋlɔ ƒe dɔwɔwɔwo [smart contracts] zã ɣaɣlaŋlɔŋlɔ ƒe keys tɔxɛ siwo meate ŋu woakpɔe o.  
-- Secret contracts wɔa dɔ le Cosmos SDK compute module dzi, ke woɖoa alɔ na nu siwo woŋlɔ ɣaɣla kple nu siwo doa go, kple nɔnɔme.
+Le Zcash me, wodoa gaɖoɖo siwo ɣaɣla ɖe go eye wole wo kpɔm le ame sia ame ƒe ŋkume, eye ɖaseɖigbalɛ la meɖea naneke ɖe go tso nu si wòle be wòanɔe ko ŋu o. Zcash Shielded Assets zãa mɔ̃ ma ke.
 
----
+## Zcash kple proof of stake
 
-## Remote Attestation
+Zcash ƒe research le proof of stake ŋu va de [Crosslink](/zcash-tech/crosslink-protocol), hybrid protocol si woɖo ɖi, si tsɔ proof-of-stake finality layer kpe ɖe Zcash ƒe proof-of-work ɖoɖonu ŋu. Ɛkpɔ axadzraƒe ma le mɔ̃ɖoɖo la kple eƒe nyateƒe ƒe nɔnɔme ŋu.
 
-**Remote Attestation** nye ɖeɖeɖase be enclave a le dɔ wɔm le hardware ƒe dedie teƒe vavã me.
+## Nuxlɔ̃ame bubu
 
-Ena mɔ na ame si le didime be wòakpɔe be:
-- Dɔwɔwɔ nyuitɔe la le dɔ wɔm  
-- Meɖe asi le dɔwɔwɔ la ŋu o  
-- Ele dɔ wɔm le dedie me le Intel SGX enclave me
-
-![Remote Attestation explanation](/content-images/FqumRjoWwAAeT-M-6eff73af4d.webp)
-
-Enclaves hã le signing kple attestation keys siwo nye ame ŋutɔ tɔ, siwo meate ŋu woakpɔ wo tso gota o.
-
-![Enclave key protection](/content-images/Fqumv83XoAQq-MO-47c3ab77e0.webp)
-
----
-
-## Data Sealing
-
-Elabena enclaves menye nɔnɔme ƒe nuwo o la, zi aɖewo woate ŋu aɖo data ɖe memori si mewɔ ŋu se o me.  
-
-**Data Sealing** zã key si tso CPU me va la na data ɣaɣlaŋlɔŋlɔ le enclave me. Gaɖoɖowo ƒuƒoƒe [block] si woŋlɔ ɣaɣla la ate ŋu aɖe ɣaɣlaŋlɔŋlɔ la le **ɖoɖo ma ke** dzi ko.
-
-![Data Sealing diagram](/content-images/FqunBwyWYAA-TR3-933c2b0e6f.webp)
-
----
-
-## Oasis Network
-
-**Oasis Network** hã zã TEEs to eƒe confidential ParaTime (kpɔɖeŋu, Sapphire kple Cipher) me.
-
-Data si woŋlɔ ɣaɣla kple mɔ̃ŋlɔ ƒe dɔwɔwɔ la ge ɖe TEE me. Woaɖe ɣaɣlaŋlɔŋlɔ na data la, woawɔ dɔ kple e, eye woaŋlɔe ɣaɣla ake hafi wòado go tso enclave me.
-
-![Oasis Network TEE flow](/content-images/FqunJRDXwAMt4Ob-0e7969c7a8.webp)
-
----
-
-## TEEs Le Proof-of-Stake Networks Me
-
-Proof-of-Stake gaɖoɖowo ƒuƒoƒowo geɖe (siwo katã Secret kple Oasis hã le) zã **Tendermint** abe woƒe gbegbɔgblɔ ɖi ƒe ɖoɖo ene.
-
-Na PoS validators:
-- Ele be woakpɔ keys le dedie me eye woaɖe wo fia le plaintext me gbeɖe o.  
-- Ele be validators anɔ online (woaɖe fe na wo ne woɖe mɔ).  
-- Ne ame dea asi le mesajewo siwo ƒo tsiam na nɔewo ŋu la, wòate ŋu akplɔ ame ɖe slashing me.
-
-**TEEs** dze egbe na validator keys ƒe wɔwɔ kple zãzã le dedie me.
-
-![Tendermint & PoS security](/content-images/Fqun0HEX0AAooxW-7f6163ae1e.webp)
-
----
-
-## Zcash Kple Proof-of-Stake Ƒe Nudzodzro
-
-Zcash le nudzodzro wɔm vevi tso ale si wòava yi ɖe Proof-of-Stake ŋu.
-
-- Xlẽ nudzodzro la: https://electriccoin.co/blog/zcash-proof-of-stake-research/  
-- Kpɔ akpa sia le Zcash Foundation Community Call me si me woɖe PoS ƒe ɖoɖo vovovowo kple woƒe ɣaɣla ƒe nɔnɔmewo me:  
-  
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/22a-ROcb3AQ"
-    title="PoS designs"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
----
-
-**Thread Gbãtɔ si ZecHub (@ZecHub) ŋlɔ**  
-https://x.com/ZecHub/status/1633579659282587651
-
----
-
-*Woxɔ axa sia ƒe nuwo tso Zero to Zero Knowledge ƒe thread gbãtɔ me na ZecHub wiki.*
+- [Crosslink Protocol](/zcash-tech/crosslink-protocol)
+- [The Hacker News: TEE.Fail ƒe side-channel attack](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): Ƒoƒo blibo la

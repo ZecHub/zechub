@@ -4,7 +4,7 @@
 
 이 구분은 ZCSH에 관해 가장 자주 오해되는 점이며, 이 페이지는 여기서부터 시작합니다. 2026년 8월 25일, 이 펀드는 NYSE Arca에서 *Zcash ETF*라는 이름으로 거래를 시작했습니다. 미국 최초의 현물 Zcash 상장지수상품이며, 현재는 존재하는 ZEC 보유자 가운데 규모가 큰 축에 속합니다.
 
-![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](https://raw.githubusercontent.com/ZecHub/zechub/main/assets/ZCSH_ETP_Structure.png)
+![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](/content-images/ZCSH_ETP_Structure.png)
 
 ## 같은 펀드, 3단계의 변화
 

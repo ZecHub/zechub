@@ -2,157 +2,215 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# FROST et garde à seuil pour les ZEC protégés
+# FROST et garde à seuil pour les ZEC protégées
 
-> Pour tous les détails cryptographiques du protocole FROST, consultez la [page technique FROST](FROST.md).
+FROST La garde à seuil revient souvent dans les conversations de Zcash, mais le concept n’est pas toujours expliqué en termes simples. Cette page présente ce que cela signifie, dans quels cas vous en avez réellement besoin, les compromis à faire et les outils qui la prennent en charge aujourd’hui. Pour en savoir plus sur la cryptographie sous-jacente, consultez la [FROST page technique](/zcash-tech/frost).
 
-La garde à seuil FROST revient sans cesse dans les discussions autour de Zcash : c'était la catégorie phare du Hackathon ZecHub 2026. Pourtant, le concept n'est pas toujours expliqué en termes simples. Cette page explique ce qu'elle signifie, dans quels cas vous en avez réellement besoin, quels compromis elle implique et quels outils la prennent en charge aujourd'hui.
+## Quand devriez-vous utiliser la garde à seuil ?
 
----
-
-## En bref
-
-- **FROST** permet à un groupe de détenteurs de clés de contrôler collectivement une adresse Zcash protégée sans qu'aucune personne ne détienne à elle seule la clé privée complète.
-- Un seuil **t-sur-n** signifie que t personnes doivent cosigner pour dépenser ; t-1 personnes ou moins ne peuvent pas déplacer les fonds seules.
-- Les transactions ressemblent à n'importe quelle autre transaction protégée : aucune trace on-chain ne révèle qu'une signature à seuil a été utilisée.
-- C'est fondamentalement différent de la multisignature transparente (publique on-chain, et prise en charge depuis longtemps par Zcash) : FROST fonctionne à l'intérieur du pool protégé.
-- C'est utile pour les DAO, les exchanges, les services de garde, l'épargne commune et les trésoreries d'équipe, partout où un point de défaillance unique au niveau des clés est inacceptable.
-
----
-
-## Qu'est-ce que FROST, en termes simples ?
-
-Imaginez trois associés qui détiennent chacun un morceau d'une clé. Pour dépenser depuis leur portefeuille commun, deux des trois doivent se mettre d'accord et cosigner. La transaction obtenue est identique à un envoi individuel ordinaire : aucun observateur ne peut déduire de la blockchain que plusieurs personnes y ont participé.
-
-FROST (**Flexible Round-Optimized Schnorr Threshold Signatures**) est le protocole cryptographique qui rend cela possible pour les Zcash protégés. Il a été créé par Chelsea Komlo (Université de Waterloo / Zcash Foundation) et Ian Goldberg.
-
-Ses propriétés essentielles :
-
-- **Seuil** : seuls t signataires sur n doivent participer (p. ex. 2 sur 3, 3 sur 5)
-- **Protégé** : fonctionne à l'intérieur du pool de confidentialité Orchard ; les montants, l'expéditeur et le destinataire restent confidentiels
-- **Indiscernable** : la signature finale ressemble à celle de n'importe quelle autre transaction protégée Zcash
-- **Non dépositaire** : aucune partie ne détient jamais la clé complète, pas même le coordinateur
-
----
-
-## Quand utiliser la garde à seuil ?
-
-La garde à seuil est pertinente lorsque **la perte d'une clé ou d'une personne ne doit pas entraîner la perte des fonds**.
+La garde à seuil est pertinente lorsque **la perte d’une seule clé ou d’une seule personne ne devrait pas entraîner la perte des fonds**.
 
 | Situation | Pourquoi la garde à seuil est utile |
 |-----------|----------------------------|
-| **DAO ou trésorerie d'équipe** | Aucun administrateur ne peut vider les fonds unilatéralement ; un consensus est requis |
-| **Exchange ou dépositaire** | Répartit le risque lié aux clés entre plusieurs zones de sécurité ou employés |
-| **Stockage à froid personnel (avec des proches de confiance)** | 2 sur 3 entre vous et deux membres de votre famille : en cas de décès ou de perte d'accès, les fonds ne sont pas perdus |
-| **Séquestre** | L'acheteur, le vendeur et l'arbitre détiennent chacun une part ; les fonds sont libérés lorsque deux d'entre eux sont d'accord |
-| **Versement de subventions importantes** | À la manière de ZCG : plusieurs signataires indépendants sont requis avant tout paiement |
-| **Gestion des clés des développeurs** | Prévient la menace interne : aucun ingénieur ne peut vider seul les fonds d'un protocole |
+| **Trésorerie d’une DAO ou d’une équipe** | Aucun administrateur ne peut retirer les fonds unilatéralement ; un consensus est nécessaire |
+| **Exchange ou dépositaire** | Le risque lié aux clés est réparti entre plusieurs zones de sécurité ou employés |
+| **Stockage à froid personnel (avec des proches de confiance)** | Configuration 2 sur 3 entre vous et deux proches : si vous décédez ou perdez l’accès, les fonds ne sont pas perdus |
+| **Séquestre** | L’acheteur, le vendeur et l’arbitre détiennent chacun une part ; les fonds sont débloqués lorsque deux d’entre eux sont d’accord |
+| **Versement de subventions importantes** | À la manière de ZCG : plusieurs signataires indépendants doivent donner leur accord avant le versement |
+| **Gestion des clés des développeurs** | Prévenir les menaces internes : aucun ingénieur ne peut à lui seul retirer les fonds d’un protocole |
 
-Vous n'avez probablement **pas** besoin de la garde à seuil pour un portefeuille personnel que vous contrôlez seul, pour de petits montants, ou lorsque la charge de coordination supplémentaire l'emporte sur la réduction du risque.
+Vous n’avez probablement **pas** besoin d’une garde à seuil pour un portefeuille personnel que vous contrôlez seul, pour de petites sommes ou dans les situations où la coordination supplémentaire l’emporte sur la réduction du risque.
 
----
+## Qu’est-ce que FROST en termes simples ?
 
-## En quoi diffère-t-elle de la multisignature transparente ?
+Imaginez que trois associés détiennent chacun une partie d’une clé. Pour dépenser les fonds de leur portefeuille partagé, deux d’entre eux doivent se mettre d’accord et cosigner. La transaction obtenue est identique à un envoi ordinaire effectué par une seule personne : aucun observateur ne peut savoir, à partir de la blockchain, que plusieurs personnes ont participé.
 
-Zcash prend en charge depuis longtemps la multisignature transparente, qui exige plusieurs clés pour dépenser depuis une adresse t. Mais la multisignature transparente a un coût important en matière de confidentialité : **la structure multisignature, toutes les clés publiques et tous les signataires sont visibles sur la blockchain**.
+FROST (**Signatures à seuil Schnorr flexibles et optimisées en nombre de tours**) est le protocole cryptographique qui rend cela possible pour les transactions protégées Zcash. Il a été créé par Chelsea Komlo (Université de Waterloo / Zcash Foundation) et Ian Goldberg.
 
-FROST résout ce problème en fonctionnant à l'intérieur du pool protégé :
+Les principales propriétés :
 
-| | Multisignature transparente | Seuil FROST (protégé) |
+- **À seuil** : seuls t signataires sur n doivent participer (p. ex. 2 sur 3, 3 sur 5).
+- **Protégé** : fonctionne dans le pool de confidentialité Orchard ; les montants, l’expéditeur et le destinataire restent privés.
+- **Indiscernable** : la signature finale ressemble à n’importe quelle autre transaction protégée de Zcash.
+- **Non dépositaire** : aucune partie ne détient jamais la clé complète, pas même le coordinateur.
+
+## En quoi cela diffère des signatures multiples transparentes
+
+Zcash prend en charge depuis longtemps les signatures multiples transparentes : plusieurs clés sont nécessaires pour dépenser depuis une adresse t. Mais les signatures multiples transparentes ont un coût important en matière de confidentialité : **la structure multisignature, toutes les clés publiques et tous les signataires sont visibles sur la blockchain**.
+
+FROST résout ce problème en fonctionnant dans le pool protégé :
+
+<div className="hidden md:block">
+
+| | Signatures multiples transparentes | Seuil FROST (protégé) |
 |--|---------------------|--------------------------|
 | Pool | Transparent (public) | Orchard (protégé) |
-| Signataires visibles on-chain | Oui : toutes les clés publiques sont exposées | Non : indiscernable d'une dépense à signataire unique |
+| Signataires visibles on-chain | Oui — toutes les clés publiques sont exposées | Non — indiscernable d’une dépense avec un seul signataire |
 | Montants visibles | Oui | Non |
-| Coordination requise | Script on-chain | Échange de messages hors chaîne |
-| Confidentialité | Aucune | Confidentialité protégée complète |
+| Coordination nécessaire | Script on-chain | Échange de messages hors chaîne |
+| Confidentialité | Aucune | Confidentialité totale grâce à la protection |
 
----
+</div>
 
-## Compromis et limites
+<div className="md:hidden my-4 space-y-3">
 
-FROST est puissant, mais implique de réels compromis que vous devez comprendre avant de l'utiliser :
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-### Charge de coordination
-Les signataires doivent être en ligne simultanément (ou presque) pour mener à bien une session de signature. Si vos t signataires sont répartis sur plusieurs fuseaux horaires ou disposent de connexions peu fiables, chaque dépense exige une coordination dont un portefeuille individuel se passe.
+**Pool**
 
-### Aucune signature possible sans quorum
-Si trop de détenteurs de clés sont indisponibles (malades, en voyage, injoignables), les fonds sont temporairement impossibles à dépenser. Choisissez soigneusement votre seuil et le nombre de parts : 2 sur 3 est plus résilient que 2 sur 2.
+Signatures multiples transparentes : Transparent (public)
 
-### Cérémonie de génération des clés
-La mise en place de FROST nécessite une cérémonie de génération distribuée de clés (DKG) au cours de laquelle les n participants sont en ligne ensemble. Il s'agit d'un événement unique, mais il doit être mené avec soin : si des participants sont compromis pendant la DKG, la sécurité est affaiblie.
+Seuil FROST (protégé) : Orchard (protégé)
 
-### Des outils encore en maturation
-FROST pour les Zcash protégés est relativement récent. La norme de l'IETF (draft-irtf-cfrg-frost) est mature, mais les intégrations dans les portefeuilles restent limitées. Attendez-vous à quelques imperfections par rapport à un portefeuille standard à clé unique.
+</div>
 
-### Complexité de la récupération
-Perdre une part n'est pas une catastrophe (c'est tout l'intérêt du seuil), mais les plans de récupération doivent être documentés à l'avance. Qui détient les sauvegardes ? Que se passe-t-il si deux parts sont perdues simultanément ?
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
----
+**Signataires visibles on-chain**
 
-## Qui développe avec FROST sur Zcash ?
+Signatures multiples transparentes : Oui — toutes les clés publiques sont exposées
 
-### Zcash Foundation — frost.zfnd.org
-La Zcash Foundation a publié une implémentation fonctionnelle de FROST ainsi qu'un site de démonstration. Il s'agit de l'implémentation de référence utilisée pour les tests et le développement.
+Seuil FROST (protégé) : Non — indiscernable d’une dépense avec un seul signataire
 
-### Démo Ywallet FROST
-Ywallet disposait d'une première intégration de démonstration de FROST, présentée pas à pas dans le [guide de la démo Ywallet FROST](/guides/Ywallet_FROST_Demo). Ywallet n'est plus maintenu et ne sera pas mis à jour pour Ironwood : lisez donc ce guide à titre de contexte plutôt que comme une procédure à suivre aujourd'hui. Zkool, du même développeur, en est le successeur maintenu et compte la multisignature FROST parmi ses fonctionnalités.
+</div>
 
-### Hackathon ZecHub 2026 — projets de la catégorie FROST
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-La catégorie FROST a été la plus disputée du Hackathon ZecHub 2026. Projets notables :
+**Montants visibles**
 
-- **ZecVault** — séquestre protégé 2 sur 3 réglé sur le réseau principal (seuil FROST)
-- **Steward** — garde à seuil pour les Zcash protégés, avec une expérience utilisateur axée sur la récupération
+Signatures multiples transparentes : Oui
 
-### Coinbase
-Coinbase a développé une implémentation de production de FROST pour ses systèmes de signature à seuil (pour Bitcoin), avec des modifications qui suppriment l'étape de prétraitement et répartissent le rôle d'agrégateur entre tous les participants. Son expérience valide le modèle de sécurité de FROST à l'échelle de la production.
+Seuil FROST (protégé) : Non
 
----
+</div>
 
-## Comment se déroule une session de signature (version simplifiée)
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-1. **Mise en place (une seule fois) :** les n participants mènent une cérémonie de génération distribuée de clés (DKG). Chacun obtient une part privée ; une clé publique commune en est dérivée. Aucune partie ne connaît la clé privée complète.
+**Coordination nécessaire**
 
-2. **Coordination des signataires :** lorsqu'une dépense est nécessaire, un coordinateur (qui peut être l'un des signataires) recueille les engagements de t participants disposés à signer.
+Signatures multiples transparentes : Script on-chain
 
-3. **Tour 1 :** chaque signataire participant génère un nonce et diffuse un engagement (public, non sensible).
+Seuil FROST (protégé) : Échange de messages hors chaîne
 
-4. **Tour 2 :** chaque signataire participant calcule sa signature partielle à l'aide de sa part privée et la diffuse.
+</div>
 
-5. **Agrégation :** le coordinateur combine les t signatures partielles en une signature Schnorr finale, indiscernable on-chain d'une signature à partie unique.
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-6. **Diffusion :** la transaction est diffusée sur le réseau Zcash comme d'habitude.
+**Confidentialité**
 
-Si un signataire envoie une signature partielle invalide, le protocole l'identifie et s'interrompt (le signataire est exclu des sessions suivantes). La coordination a lieu hors chaîne : la blockchain ne voit que la transaction finale.
+Signatures multiples transparentes : Aucune
 
----
+Seuil FROST (protégé) : Confidentialité totale grâce à la protection
 
-## Choisir vos paramètres de seuil
+</div>
+
+</div>
+
+## Fonctionnement d’une session de signature
+
+1. **Configuration (une fois) :** Les n participants exécutent une cérémonie de génération distribuée des clés (DKG). Chacun obtient un fragment privé ; une clé publique partagée est dérivée. Aucune partie ne connaît la clé privée complète.
+
+2. **Coordination des signataires :** Lorsqu’une dépense est nécessaire, un coordinateur (qui peut être l’un des signataires) recueille les engagements des t participants disposés à signer.
+
+3. **Tour 1 :** Chaque signataire participant génère un nonce et diffuse un engagement (public et non sensible).
+
+4. **Tour 2 :** Chaque signataire participant calcule sa signature partielle à l’aide de son fragment privé et la diffuse.
+
+5. **Agrégation :** Le coordinateur combine les t signatures partielles en une seule signature Schnorr finale, indiscernable on-chain d’une signature produite par une seule partie.
+
+6. **Diffusion :** La transaction est diffusée normalement sur le réseau Zcash.
+
+Si un signataire transmet une signature partielle invalide, le protocole l’identifie et interrompt la procédure (il est exclu des sessions ultérieures). La coordination se déroule hors chaîne : la blockchain ne voit que la transaction finale.
+
+## Choisir votre seuil
 
 | Configuration | Résilience | Risque |
 |-------|-----------|------|
-| 1 sur 1 | Aucune résilience : point de défaillance unique | Perte de la clé = perte définitive |
-| 2 sur 2 | Les deux signataires sont indispensables : aucune tolérance aux pannes | Un signataire indisponible = fonds gelés |
-| 2 sur 3 | Une part peut être perdue ou indisponible | Marge de sécurité inférieure à 3 sur 5 |
-| 3 sur 5 | Deux parts peuvent être perdues ; sécurité élevée | Charge de coordination plus importante |
+| 1 sur 1 | Aucune résilience — point de défaillance unique | Perte de la clé = perte définitive |
+| 2 sur 2 | Les deux signataires doivent être présents — aucune tolérance aux pannes | Indisponibilité d’un signataire = fonds bloqués |
+| 2 sur 3 | Un fragment peut être perdu ou indisponible | Marge de sécurité inférieure à celle d’une configuration 3 sur 5 |
+| 3 sur 5 | Deux fragments peuvent être perdus ; sécurité élevée | Coordination plus complexe |
 | 3 sur 7 | Niveau institutionnel ; tolère deux défaillances | Coût de coordination élevé |
 
-Un point de départ pratique pour la plupart des équipes : **2 sur 3** (résilient, coordination minimale) ou **3 sur 5** (institutionnel, sécurité accrue).
+Pour la plupart des équipes, un bon point de départ pratique est une configuration **2 sur 3** (résiliente, coordination minimale) ou **3 sur 5** (institutionnelle, sécurité renforcée).
 
----
+## Compromis et limites
+
+- **Coordination supplémentaire.** Les signataires doivent être en ligne simultanément (ou presque) pour terminer un tour de signature. Si vos t signataires se trouvent dans différents fuseaux horaires ou disposent de connexions peu fiables, les dépenses nécessitent une coordination dont vous n’auriez pas besoin avec un portefeuille individuel.
+- **Impossible de signer si le quorum n’est pas disponible.** Si un nombre suffisant de détenteurs de clés est indisponible (maladie, déplacement, absence de réponse), les fonds ne peuvent temporairement pas être dépensés. Choisissez soigneusement votre seuil et le nombre de parts : une configuration 2 sur 3 est plus résiliente qu’une configuration 2 sur 2.
+- **Cérémonie de génération des clés.** La mise en place de FROST nécessite une cérémonie de génération distribuée des clés (DKG), à laquelle les n participants doivent prendre part en ligne en même temps. Cet événement n’a lieu qu’une seule fois, mais il faut procéder avec soin : si les participants sont compromis pendant la DKG, la sécurité est affaiblie.
+- **Les outils sont encore en développement.** FROST pour les Zcash protégées est relativement récent. FROST est une norme publiée ([RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html), juin 2024), mais les intégrations dans les portefeuilles sont limitées. Attendez-vous à quelques imperfections par rapport à un portefeuille standard à clé unique.
+- **Complexité de la récupération.** La perte d’un fragment n’est pas une catastrophe (c’est tout l’intérêt du seuil), mais les plans de récupération doivent être documentés à l’avance. Qui détient les sauvegardes ? Que se passe-t-il si deux fragments sont perdus en même temps ?
+
+## Qui utilise FROST ?
+
+<div className="hidden md:block">
+
+| Projet | Description | Utilité |
+| --- | --- | --- |
+| **[ZF FROST bibliothèques](https://frost.zfnd.org)** | Rust implémentations de [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) maintenues par la Zcash Foundation et documentées dans le livre ZF FROST. | Implémentation de référence pour le développement et les tests |
+| **[Zkool](https://hhanh00.github.io/zkool2)** | Comptes protégés à signatures multiples basés sur FROST, avec génération distribuée des clés et sans coordinateur centralisé. La relève maintenue de Ywallet. Consultez le [Zkool guide des signatures multiples](/guides/zkool-multisig). | Expérimenter les signatures multiples avec un portefeuille |
+| **[Ywallet démo FROST](/guides/ywallet-frost-demo)** | Une première intégration de FROST. Ywallet n’est plus maintenu et ne sera pas mis à jour pour Ironwood. | Pour se documenter uniquement |
+| **Coinbase (hors de Zcash)** | Une implémentation FROST en production pour leurs systèmes de signature à seuil, pour Bitcoin, dont l’étape de prétraitement a été supprimée et où le rôle d’agrégateur est partagé entre tous les participants. | La preuve que ce modèle fonctionne à l’échelle de la production |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[ZF FROST bibliothèques](https://frost.zfnd.org)**
+
+Rust implémentations de [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) maintenues par la Zcash Foundation et documentées dans le livre ZF FROST.
+
+*Implémentation de référence pour le développement et les tests.*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[Zkool](https://hhanh00.github.io/zkool2)**
+
+Comptes protégés à signatures multiples basés sur FROST, avec génération distribuée des clés et sans coordinateur centralisé. La relève maintenue de Ywallet. Consultez le [Zkool guide des signatures multiples](/guides/zkool-multisig).
+
+*Expérimenter les signatures multiples avec un portefeuille.*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[Ywallet démo FROST](/guides/ywallet-frost-demo)**
+
+Une première intégration de FROST. Ywallet n’est plus maintenu et ne sera pas mis à jour pour Ironwood.
+
+*Pour se documenter uniquement.*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Coinbase (hors de Zcash)**
+
+Une implémentation FROST en production pour leurs systèmes de signature à seuil, pour Bitcoin, dont l’étape de prétraitement a été supprimée et où le rôle d’agrégateur est partagé entre tous les participants.
+
+*La preuve que ce modèle fonctionne à l’échelle de la production.*
+
+</div>
+
+</div>
 
 ## Pages connexes
 
-- [FROST — analyse technique approfondie](FROST.md) — détails cryptographiques du protocole (DKG, tours de signature, preuves de sécurité)
-- [Guide de la démo Ywallet FROST](/guides/Ywallet_FROST_Demo) — contexte, Ywallet n'est plus maintenu
-- [Clés pour lecture seule](Viewing_Keys.md) — accès en lecture seule aux adresses protégées (complémentaire de la garde à seuil)
-- [Actifs protégés Zcash](Zcash_Shielded_Assets.md) — FROST est également une infrastructure clé pour l'émission de ZSA
+- [FROST, analyse technique approfondie](/zcash-tech/frost) : le protocole lui-même (DKG, tours de signature, preuves de sécurité).
+- [Ywallet FROST guide de la démo](/guides/ywallet-frost-demo) : pour se documenter uniquement, Ywallet n’est plus maintenu.
+- [Viewing Keys](/zcash-tech/viewing-keys) : accès en lecture seule aux adresses protégées, complémentaire à la garde à seuil.
+- [Zcash actifs protégés](/zcash-tech/zcash-shielded-assets) : FROST constitue également une infrastructure de clés pour l’émission de ZSA.
 
 ## Ressources
 
-- [Article de recherche sur FROST (Komlo & Goldberg, 2020)](https://eprint.iacr.org/2020/852.pdf)
-- [Projet de norme FROST de l'IETF (draft-irtf-cfrg-frost)](https://datatracker.ietf.org/doc/draft-irtf-cfrg-frost/)
-- [Implémentation FROST de la Zcash Foundation](https://frost.zfnd.org)
+- [FROST article de recherche (Komlo et Goldberg, 2020)](https://eprint.iacr.org/2020/852.pdf)
+- [RFC 9591 : le protocole FROST (IETF, juin 2024)](https://www.rfc-editor.org/rfc/rfc9591.html)
+- [Zcash Foundation implémentation FROST](https://frost.zfnd.org)
 - [Chelsea Komlo — Que sont les signatures à seuil ? (Zcon3)](https://youtu.be/cAfTTfblzoU?t=110)
 - [Coinbase — Signatures numériques à seuil](https://www.coinbase.com/blog/threshold-digital-signatures)
-- [ROAST — Robust Async Schnorr Threshold Signatures (Blockstream)](https://eprint.iacr.org/2022/550.pdf)
+- [ROAST — Signatures à seuil asynchrones robustes Schnorr (Blockstream)](https://eprint.iacr.org/2022/550.pdf)

@@ -4,99 +4,98 @@
 
 # Funguo za kutazama
 
-Anwani za faragha [shielded addresses] hukuruhusu kufanya miamala huku ukifichua kiasi kidogo iwezekanavyo kwenye blockchain ya Zcash. Hivyo, nini hutokea unapohitaji *kweli* kumwonyesha mhusika maalumu unachomiliki, au ulichotuma? Ufunguo wa kutazama [viewing key] hutoa ufikiaji wa kusoma bila kutoa uwezo wa kutumia pesa. Funguo za kutazama tayari zilikuwepo kwa ajili ya Sprout; Sapling iliongeza uwezo kama vile kugundua wakati dokezo lililopokelewa linapotumiwa. [ZIP 310](https://zips.z.cash/zip-0310) ni rasimu ya taarifa inayorekodi sifa za usalama za funguo za kutazama za Sapling, wala si uboreshaji ulioanzisha funguo za kutazama.
+Anwani za faragha hukuruhusu kufanya miamala huku ukifichua taarifa chache iwezekanavyo kwenye blockchain ya Zcash. Basi, nini hutokea unapohitaji *kweli* kumwonyesha mtu fulani kile unachomiliki, au ulichotuma? Ufunguo wa kutazama [viewing key] hutoa ruhusa ya kusoma bila kutoa uwezo wa kutumia pesa. Funguo za kutazama zilikuwepo tayari kwa ajili ya Sprout; Sapling iliongeza uwezo kama vile kugundua dokezo lililopokewa linapotumika. [ZIP 310](https://zips.z.cash/zip-0310) ni rasimu ya taarifa inayoeleza sifa za usalama za funguo za kutazama za Sapling, wala si maboresho yaliyoanzisha funguo za kutazama.
 
-Ufunguo wa kutazama ni kifaa cha selective disclosure: unachagua ni nani aone nini, na kamwe humpi mamlaka ya kutumia pesa ili kufanya hivyo.
+Ufunguo wa kutazama ni kifaa cha selective disclosure: unachagua nani anaona nini, na humpi mtu mwingine mamlaka ya kutumia pesa.
 
-## Kwa ufupi
+## Kwa muhtasari
 
-Ufunguo wa kutazama hutoa ufikiaji wa **kusoma pekee** shughuli za anwani au akaunti ya faragha ya Zcash: yeyote anayeushikilia anaweza kuona miamala inayoingia (na, kwa funguo kamili za kutazama, inayotoka), lakini hawezi kamwe kutumia pesa.
-
-- **Ni nini:** Kifaa cha selective disclosure cha mabwawa ya faragha, chenye uwezo unaotofautiana kulingana na bwawa na aina ya ufunguo. [ZIP 310](https://zips.z.cash/zip-0310) kinaeleza kile ambacho ufunguo kamili wa kutazama wa Sapling hufichua na taarifa zipi zimehakikishwa, hazijathibitishwa, hazijafafanuliwa au hazijafichuliwa.
-- **Kinachotoa:** Utambuzi wa amana (funguo za kuingia za `uivk…`) au uwezo kamili wa kuona kinachoingia/kinachotoka kwa akaunti (funguo kamili zilizounganishwa za kutazama za `uview…`), pamoja na funguo za zamani za Sapling `zxviews…`.
-- **Kisichotoa:** Mamlaka ya kutumia pesa. Hakuna chochote anachofanya mmiliki wa ufunguo wa kutazama kinachoweza kuhamisha fedha.
-- **Mahali kinapofanya kazi leo:** Kuuza nje/kuingiza katika [Zallet](https://github.com/zcash/zallet) (v0.1.0-beta.2+, `z_exportviewingkey` / `z_importviewingkey`) na akaunti za kutazama pekee katika pochi kama Zkool; tazama ukurasa wa [Pochi](/using-zcash/wallets) kwa jedwali la sasa la usaidizi.
-- **Kanuni ya jumla:** Pendelea ufunguo wenye upeo mwembamba zaidi unaojibu swali linaloulizwa, na kumbuka kwamba ufunguo uliotolewa hauwezi kurejeshwa — unaweza tu kupitwa na wakati kwa kuhamisha fedha.
+- Ufunguo wa kutazama hutoa ufikiaji wa **kusoma pekee** kwenye akaunti ya faragha. Mwenye ufunguo anaweza kuona shughuli lakini hawezi kamwe kutumia pesa.
+- Ufunguo kamili (UFVK) huonyesha miamala inayoingia na inayotoka. Ufunguo wa kuingia (UIVK) huonyesha inayoingia pekee.
+- Ufunguo uliomkabidhi mtu hauwezi kurejeshwa. Shiriki ufunguo mwembamba zaidi unaojibu swali husika.
+- Unaweza kuhamisha na kuleta funguo ukitumia [Zallet](https://github.com/zcash/zallet) (v0.1.0-beta.2 au toleo jipya zaidi) na akaunti za kutazama pekee kwenye pochi kama vile Zkool. Tazama [Pochi](/using-zcash/wallets) kwa maelezo ya usaidizi wa sasa.
 
 ---
 
 ## Kwa nini utumie ufunguo wa kutazama?
 
-Maandishi ya Electric Coin Company kuhusu mada hii yanaeleza hali zinazojitokeza mara nyingi zaidi, na bado ndizo hali za kawaida leo:
+Maandishi ya Electric Coin Company kuhusu mada hii yanaeleza hali zinazojitokeza mara nyingi zaidi, na bado ndizo zinazojitokeza sana leo:
 
-- **Soko la kubadilishana sarafu linalofuatilia amana.** Soko la kubadilishana sarafu hupakia ufunguo wa kutazama unaoingia kwenye node ya utambuzi inayofikika kupitia intaneti ili liweze kutambua amana za wateja kwenye anwani ya faragha, huku ufunguo wa kutumia pesa ukibaki kwenye hardware wallet ambayo haigusi mtandao kamwe.
-- **Mlezi anayethibitisha mali zake.** Mlezi humpa mkaguzi ufunguo kamili wa kutazama kwa kila anwani ya faragha. Mkaguzi anaweza kukagua salio hizo na kupitia shughuli za zamani kwenda na kutoka kwenye anwani hizo, na hawezi kufanya jambo lingine.
-- **Uchunguzi wa kina wa mhusika mwingine.** Pale ambapo soko la kubadilishana sarafu linahitaji kupitia historia ya faragha ya mteja kama sehemu ya uchunguzi wa kina ulioimarishwa, linaweza kuomba ufunguo wa kutazama badala ya fedha.
+- **Soko la kubadilishana sarafu linalofuatilia amana.** Soko hupakia ufunguo wa kutazama unaoingia kwenye node ya kugundua inayounganishwa na intaneti ili iweze kugundua amana za wateja kwenye anwani ya faragha, huku ufunguo wa kutumia pesa ukibaki kwenye kifaa kisichowahi kuunganishwa na mtandao.
+- **Mlinzi wa mali anayethibitisha anachomiliki.** Mlinzi wa mali humpa mkaguzi ufunguo kamili wa kutazama kwa kila anwani ya faragha. Mkaguzi anaweza kukagua salio hilo na kupitia shughuli za zamani za kwenda na kutoka kwenye anwani hizo, na hawezi kufanya jambo lingine lolote.
+- **Uchunguzi wa kina wa mshirika wa kibiashara.** Soko la kubadilishana sarafu linapohitaji kupitia historia ya faragha ya mteja kama sehemu ya uchunguzi wa kina ulioimarishwa, linaweza kuomba ufunguo wa kutazama badala ya kuomba fedha.
 
-## Ufunguo wa kutazama hufichua nini na haufichui nini
+## Ufunguo wa kutazama hufichua na haufichui nini
 
-Kuna zaidi ya aina moja ya ufunguo, na tofauti hiyo huamua kiasi unachotoa.
+Kuna aina zaidi ya moja ya ufunguo, na tofauti yake huamua ni kiasi gani unafichua.
 
-| Ufunguo | Kiambishi awali | Hutoa |
+| Ufunguo | Kiambishi awali | Hutoa uwezo wa |
 |---|---|---|
-| Ufunguo kamili uliounganishwa wa kutazama (UFVK) | `uview…` | Huona miamala inayoingia **na** inayotoka kwa kila bwawa katika akaunti |
-| Ufunguo uliounganishwa unaoingia wa kutazama (UIVK) | `uivk…` | Huona miamala inayoingia pekee, kwa kila bwawa katika akaunti |
-| Ufunguo kamili uliopanuliwa wa kutazama wa Sapling | `zxviews…` | Huona shughuli zinazoingia na zinazotoka za Sapling kwa anwani za ufunguo huo |
+| Ufunguo kamili wa kutazama wa pamoja (UFVK) | `uview…` | Kuona miamala inayoingia **na** inayotoka katika kila bwawa la akaunti |
+| Ufunguo wa kutazama unaoingia wa pamoja (UIVK) | `uivk…` | Kuona miamala inayoingia pekee, katika kila bwawa la akaunti |
+| Sapling ufunguo kamili wa kutazama uliopanuliwa | `zxviews…` | Kuona shughuli za Sapling zinazoingia na kutoka kwa anwani za ufunguo huo |
 
-Hakuna kati ya hizi zinazoweza kutumia pesa. Zote ni za kudumu kwa namna muhimu: ufunguo ulioutoa hauwezi kurejeshwa, unaweza tu kupitwa na wakati kwa kuhamisha fedha kwenye akaunti ambayo mhusika mwingine hana funguo zake.
+Hakuna kati ya funguo hizi inayoweza kutumia pesa. Zote ni za kudumu kwa maana muhimu: ufunguo uliomkabidhi mtu hauwezi kurejeshwa, unaweza tu kuishiwa na umuhimu pale unapohamisha fedha kwenda kwenye akaunti ambayo funguo zake mtu huyo hana.
 
-Kuna mitego miwili ya ufichuaji inayofaa kuijua kabla ya kushiriki chochote.
+Kuna mtego mmoja kuhusu ufichuaji ambao ni vyema kuufahamu kabla ya kushiriki chochote.
 
-**Kuingia hakumaanishi upeo mwembamba.** Ufunguo uliounganishwa unaoingia wa kutazama una upeo wa akaunti nzima, si wa anwani moja uliyoombwa. Kuuza nje UIVK kwa anwani moja ya Sapling bado hutoa mwonekano wa miamala inayoingia katika kila bwawa la akaunti hiyo, hivyo hufichua zaidi ya anwani inayotajwa. Kitabu cha [Zallet](https://zcash.github.io/zallet/zcashd/json_rpc.html) kinasema hili waziwazi.
-
-**Anwani iliyochapishwa tayari hufichua ufunguo wake unaoingia wa kutazama kwa mpinzani wa baadaye.** [ZIP 326](https://zips.z.cash/zip-0326) inaeleza kwamba mpinzani mwenye kompyuta ya quantum anaweza kurejesha ufunguo wa kutazama unaoingia kutoka kwenye anwani iliyochapishwa yenye diversifier, jambo linalowezekana kwa namna ambayo kurejesha ufunguo wa nullifier hakujawa. Kuchapisha anwani si sawa na kuchapisha ufunguo wa kutazama leo, lakini mambo hayo mawili hukaribiana zaidi baada ya muda mrefu wa kutosha.
+**“Zinazoingia” haimaanishi “nyembamba.”** Ufunguo wa pamoja wa kutazama unaoingia huhusu akaunti nzima, wala si anwani moja tu uliyoombewa. Kuhamisha UIVK ya anwani moja ya Sapling bado hutoa uwezo wa kuona miamala inayoingia katika kila bwawa la akaunti hiyo, kwa hiyo hufichua zaidi ya anwani iliyotajwa. [Zallet Book](https://zcash.github.io/zallet/zcashd/json_rpc.html) inaeleza hili waziwazi.
 
 ## Funguo za kutazama baada ya Ironwood
 
-NU6.3 ilianzisha bwawa la faragha la Ironwood na kulifanya bwawa la Orchard litumike kwa matumizi pekee, hivyo fedha huhama kutoka moja hadi jingine kadiri muda unavyopita. Tazama [Ironwood](/zcash-tech/ironwood) na [Turnstile](/zcash-tech/the-turnstile) kwa maelezo ya uboreshaji wenyewe.
+NU6.3 ilianzisha bwawa la faragha la Ironwood na kufanya bwawa la Orchard litumike tu kwa kutumia pesa, kwa hiyo fedha huhama kutoka moja kwenda jingine baada ya muda. Tazama [Ironwood](/zcash-tech/ironwood) na [Turnstile](/zcash-tech/the-turnstile) kwa maelezo ya maboresho yenyewe.
 
-**Ufunguo wa kutazama uliotolewa kabla ya Ironwood unaendelea kufanya kazi baada ya uhamaji.** ZIP 326 hubainisha kwamba mpokeaji, na ufunguo wake unaolingana wa kutazama unaoingia, una upeo wa itifaki ya Orchard badala ya bwawa: ufunguo huohuo wa kutazama unaoingia hujaribu kufumbua maandishi fiche ya madokezo ya bwawa la Orchard na bwawa la Ironwood. Zallet hutekeleza hali hiyo, ikieleza madokezo ya Ironwood kuwa yenye muundo wa Orchard na yanayojaribiwa kufumbuliwa kwa funguo za kutazama za Orchard za akaunti chini ya kikoa cha usimbaji fiche wa dokezo cha Ironwood.
+**Ufunguo wa kutazama uliotolewa kabla ya Ironwood huendelea kufanya kazi baada ya uhamishaji.** ZIP 326 inabainisha kwamba kipokezi, na ufunguo wake unaolingana wa kutazama unaoingia, huhusu *itifaki* ya Orchard badala ya bwawa: ufunguo uleule wa kutazama unaoingia hujaribu kusimbua ciphertext za madokezo za mabwawa ya Orchard na Ironwood. Zallet hutekeleza jambo hilo hivyo, ikieleza kwamba madokezo ya Ironwood yana umbo la Orchard na husimbuliwa kwa majaribio kwa kutumia funguo za kutazama za akaunti za Orchard chini ya eneo la usimbaji fiche wa dokezo la Ironwood.
 
-Matokeo matatu kwa yeyote anayeshikilia au kutoa ufunguo:
+Mambo matatu yanayohusu kila mtu anayeshikilia au kutoa ufunguo:
 
-1. **Salio huhama kati ya mabwawa, na mtazamaji huona hili likitokea.** [ZIP 318](https://zips.z.cash/zip-0318) hubainisha uhamaji kama mfululizo wa miamala midogo ya Orchard-kwenda-Ironwood iliyo na viwango vilivyokusudiwa kufanana, inayotangazwa kwa ratiba iliyochanganywa kwa nasibu; kila mmoja hutumia dokezo moja la Orchard na kutoa matokeo moja ya Ironwood yenye dhehebu la kawaida. Mkaguzi anayetazama kwa ufunguo wa kutazama huona mali zikihama kutoka bwawa moja hadi jingine kwa hatua katika wiki kadhaa, si kwa uhamisho mmoja. Pochi inaweza kujenga upya maendeleo yake yenyewe ya uhamaji kutoka data ya mnyororo kwa kutumia funguo zake za kutazama.
-2. **Kila hatua ya uhamaji hufichua thamani inayohamishwa.** Hili ni la asili katika kuvuka turnstile, na ndilo hufanya uhamaji ukagulikwe. Kugawa salio katika madhehebu ya kawaida humaanisha hakuna muamala mmoja unaofichua salio lote la bwawa la Orchard.
-3. **Akaunti zilizoanzishwa baada ya Ironwood zinaweza kupata funguo zake kwa njia tofauti.** [ZIP 2005](https://zips.z.cash/zip-2005) huongeza alama ya `use_qsk` kwa funguo zinazoweza kurejeshwa kwa quantum, na hubadilisha namna funguo za kuingia, kutoka na diversifier zinavyopatikana, hivyo funguo za `use_qsk = true` ni funguo tofauti kweli. ZIP 326 huhitaji alama hiyo ifanane katika akaunti nzima na hukataza kuzalisha funguo za `use_qsk = true` kabla ya NU6.3 kuanzishwa kwenye Mainnet. Kwa hiyo ufunguo unaouzwa nje kutoka akaunti iliyokuwepo kabla ya Ironwood ni ufunguo wa `use_qsk = false`, na unaendelea kuwa sahihi kwa akaunti hiyo. Usidhanie kwamba ufunguo unaouzwa nje kutoka akaunti moja unaeleza akaunti nyingine.
+1. **Salio huhama kati ya mabwawa, na mtazamaji huona hilo likitokea.** [ZIP 318](https://zips.z.cash/zip-0318) inabainisha kwamba uhamishaji hufanyika kupitia mfululizo wa miamala midogo ya Orchard-kwenda-Ironwood iliyo sawa kimakusudi, inayotangazwa kwa ratiba nasibu. Kila mmoja hutumia dokezo moja la Orchard na kutoa matokeo moja ya Ironwood ya thamani sanifu. Mkaguzi anayetazama kwa kutumia ufunguo wa kutazama huona mali zikihama kutoka bwawa moja kwenda jingine hatua kwa hatua baada ya muda, si kwa hatua moja tu. Pochi inaweza kujenga upya maendeleo ya uhamishaji wake kutoka kwenye data ya mnyororo kwa kutumia funguo zake za kutazama.
+2. **Kila hatua ya uhamishaji hufichua thamani inayohamishwa.** Hilo ni jambo la asili wakati wa kuvuka turnstile, na ndilo linalofanya uhamishaji uweze kukaguliwa. Kugawa salio katika thamani sanifu kunamaanisha kwamba hakuna muamala mmoja unaofichua salio lote la bwawa la Orchard.
+3. **Akaunti zilizoundwa baada ya Ironwood zinaweza kupata funguo kwa njia tofauti.** [ZIP 2005](https://zips.z.cash/zip-2005) (Ironwood Quantum Recoverability) huongeza alama ya `use_qsk` inayobadilisha namna funguo za kutazama zinazoingia na zinazotoka, pamoja na funguo za diversifier, zinavyopatikana. Kwa hiyo, funguo za `use_qsk = true` ni tofauti kweli. Alama hiyo haiamui kama dokezo linaweza kurejeshwa kwa kompyuta ya quantum: madokezo yote ya bwawa la Ironwood yanaweza kurejeshwa hivyo, na madokezo ya bwawa la Orchard hayawezi. Pochi inayorejesha akaunti kutoka kwenye seed haijui thamani hiyo na hulazimika kujaribu zote mbili. ZIP 326 inahitaji alama hiyo ifanane katika akaunti nzima na inakataza kuzalisha funguo za `use_qsk = true` kabla ya NU6.3 kuwashwa kwenye Mainnet. Kwa hiyo, ufunguo uliohamishwa kutoka kwenye akaunti iliyokuwepo kabla ya Ironwood ni ufunguo wa `use_qsk = false`, na unaendelea kuwa sahihi kwa akaunti hiyo. Usidhani kwamba ufunguo uliohamishwa kutoka akaunti moja unaeleza akaunti nyingine.
 
-## Kuuza nje ufunguo wa kutazama
+## Funguo za kutazama na hardware wallet
+
+Uwekaji sahihi wa nje ya mtandao unategemea mgawanyo huohuo. Hardware wallet huhamisha ufunguo wa kutazama (UFVK, au FVK ya Orchard kwenye Ledger) kwenda kwenye programu saidizi, ambayo huitumia kufuatilia akaunti na kuandaa miamala. Ufunguo wa kutumia pesa hubaki kwenye kifaa. Programu saidizi inaweza kuona shughuli zako zote za faragha, kwa hiyo ichukulie kama mtu mwingine yeyote anayeshikilia ufunguo. Tazama [Uwekaji Sahihi wa Faragha Bila Mtandao](/zcash-tech/shielded-cold-signing).
+
+## Kuhamisha ufunguo wa kutazama
 
 ### Zallet
 
-[Zallet](https://github.com/zcash/zallet) ni pochi ya full node iliyochukua nafasi ya pochi iliyokuwa ndani ya zcashd. Uuzaji nje na uingizaji wa funguo za kutazama uliwasili katika **v0.1.0-beta.2 (28 Julai 2026)**, kwa hiyo hakikisha toleo lako kwanza; matoleo ya awali hayana mbinu hizi. Kila hoja baada ya jina la mbinu lazima iwe JSON halali, kumaanisha thamani za maandishi hubaki na alama zao mbili za nukuu. Mwongozo wa Marejeo ya Haraka wa [Zallet](/using-zcash/zallet-quick-reference-guide) unaeleza mtindo wa jumla wa amri.
+[Zallet](https://github.com/zcash/zallet) ni pochi ya full node iliyochukua nafasi ya pochi iliyokuwa ndani ya zcashd. Uwezo wa kuhamisha na kuleta funguo za kutazama uliongezwa katika **v0.1.0-beta.2 (28 Julai 2026)**, kwa hiyo angalia toleo lako kwanza; matoleo ya awali hayana njia hizi. Kila hoja baada ya jina la njia lazima iwe JSON sahihi, kwa hiyo thamani za mfuatano wa herufi huhifadhi alama zake za kunukuu mbili. [Zallet Mwongozo wa Marejeleo ya Haraka](/using-zcash/zallet-quick-reference-guide) unaeleza mtindo wa jumla wa amri.
 
-Orodhesha kile ambacho pochi inashikilia:
+Orodhesha vitu vilivyomo kwenye pochi:
 
 ```bash
 zallet rpc listaddresses
 ```
 
-Uza nje ufunguo kamili uliounganishwa wa kutazama wa akaunti kwa kupitisha anwani iliyounganishwa:
+Hamisha ufunguo kamili wa kutazama wa pamoja wa akaunti kwa kupitisha anwani ya pamoja:
 
 ```bash
 zallet rpc z_exportviewingkey '"<unified address>"'
 ```
 
-Badala yake, uza nje ufunguo uliounganishwa unaoingia wa kutazama wa akaunti, ukitumia hoja ya hiari ya `ivk`:
+Badala yake, hamisha ufunguo wa kutazama unaoingia wa pamoja wa akaunti kwa kutumia hoja ya hiari ya `ivk`:
 
 ```bash
 zallet rpc z_exportviewingkey '"<unified address>"' true
 ```
 
-Kupitisha anwani ya Sapling hurejesha ufunguo kamili uliopanuliwa wa kutazama wa Sapling wa akaunti hiyo (`zxviews…`), unaolingana na tabia ya zamani ya zcashd. Kuna vikwazo viwili vilivyoandikwa: anwani za Sprout hukataliwa, na ufunguo kamili uliopanuliwa wa kutazama wa Sapling hauwezi kuuzwa nje kutoka akaunti ambayo yenyewe iliingizwa kama ya kutazama pekee, kwa kuwa pochi haiwezi kuujenga upya. Muundo wa `ivk` hufanya kazi kwa akaunti zilizoingizwa za kutazama pekee.
+Kupitisha anwani ya Sapling hurejesha ufunguo kamili wa kutazama uliopanuliwa wa akaunti hiyo wa Sapling (`zxviews…`), unaolingana na tabia ya zamani ya zcashd. Kuna mipaka miwili iliyoelezwa: anwani za Sprout hukataliwa, na ufunguo kamili wa kutazama uliopanuliwa wa Sapling hauwezi kuhamishwa kutoka kwenye akaunti iliyoletwa ikiwa akaunti hiyo ililetwa ikiwa ya kutazama pekee, kwa sababu pochi haiwezi kuujenga upya. Muundo wa `ivk` hufanya kazi kwa akaunti zilizoletwa za kutazama pekee.
 
-### Pochi zinazouza nje funguo za kutazama kupitia kiolesura chao wenyewe
+### Pochi zinazohamisha funguo za kutazama kupitia kiolesura chao
 
-Ukurasa wa [Pochi](/using-zcash/wallets) hufuatilia usaidizi wa funguo za kutazama na utayari wa Ironwood kwa kila pochi. Wakati wa kuandika, pochi zinazoorodhesha usaidizi wa funguo za kutazama na **Ironwood: Tayari** zinajumuisha ZODL, Zingo!, Zkool, Cake, Zallet, zecd na Nozy. Kagua ukurasa huo badala ya huu kabla ya kutegemea pochi yoyote moja, kwa sababu utayari hubadilika.
+Ukurasa wa [Pochi](/using-zcash/wallets) hufuatilia usaidizi wa funguo za kutazama na utayari wa Ironwood kwa kila pochi. Wakati wa kuandika, pochi zilizoorodhesha usaidizi wa funguo za kutazama na **Ironwood: Tayari** ni pamoja na ZODL, Zingo!, Zkool, Cake, Zallet, zecd na Nozy. Angalia ukurasa huo badala ya huu kabla ya kutegemea pochi yoyote, kwa sababu utayari hubadilika.
 
-## Kuingiza ufunguo wa kutazama kama akaunti ya kutazama pekee
+## Kuleta ufunguo wa kutazama kama akaunti ya kutazama pekee
 
 ### Zkool
 
-[Zkool](https://github.com/hhanh00/zkool2) ndilo chaguo lenye kubadilika zaidi hapa, kwa sababu linakubali funguo zilizounganishwa pamoja na zile za zamani. README yake huandika akaunti za kutazama pekee zilizoundwa kutoka **ufunguo wa kutazama uliounganishwa** au **ufunguo uliopanuliwa wa kutazama wa Sapling**, pamoja na funguo za zamani zilizopanuliwa za faragha zilizouzwa nje kutoka zcashd. Ongeza akaunti mpya, chagua njia ya kutazama pekee, na ubandike ufunguo wa `uview…` au `zxviews…`; akaunti hiyo kisha husawazisha na kuripoti salio na historia bila mamlaka ya kutumia pesa.
+[Zkool](https://github.com/hhanh00/zkool2) ndilo chaguo linaloweza kubadilishwa kulingana na mahitaji zaidi hapa, kwa sababu linakubali funguo za pamoja pamoja na za zamani. README yake inaeleza akaunti za kutazama pekee zinazoundwa kwa kutumia **ufunguo wa kutazama wa pamoja** au **ufunguo wa kutazama uliopanuliwa wa Sapling**, pamoja na funguo za zamani za faragha zilizopanuliwa zilizohamishwa kutoka zcashd. Ongeza akaunti mpya, chagua njia ya kutazama pekee, kisha ubandike ufunguo wa `uview…` au `zxviews…`; akaunti itasawazishwa na kuonyesha salio na historia bila kutoa uwezo wa kutumia pesa.
 
-Usaidizi wa itifaki wa Ironwood na uhamaji wa Orchard-kwenda-Ironwood uliwasili katika Zkool 6.24.0 (20 Julai 2026), na 6.26.1 (2 Agosti 2026) ilirekebisha utambuzi wa miamala ya Ironwood katika mempool. Kwa kuwa NU7 imewashwa kwenye Mainnet (block 3,543,405), tumia [6.35.0](https://github.com/hhanh00/zkool2/releases/tag/zkool-v6.35.0) (25 Oktoba 2026) au toleo la baadaye: ni toleo la kwanza la Zkool lililojengwa kwa urefu wa kuwezesha Mainnet wa NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)).
+Usaidizi wa itifaki ya Ironwood na uhamishaji wa Orchard-kwenda-Ironwood uliongezwa katika Zkool 6.24.0 (20 Julai 2026), na toleo la 6.26.1 (2 Agosti 2026) lilirekebisha ugunduzi wa miamala ya Ironwood kwenye mempool. Kwa kuwa NU7 imewashwa kwenye Mainnet (block 3,543,405), tumia [6.35.0](https://github.com/hhanh00/zkool2/releases/tag/zkool-v6.35.0) (25 Oktoba 2026) au toleo jipya zaidi: hili ndilo toleo la kwanza la Zkool lililojengwa kwa kutumia kimo cha kuwashwa kwa Mainnet cha NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)).
 
-6.35.0 pia inakubali **funguo za kutazama zinazoingia zilizounganishwa**. Bandika ufunguo wa `uivk…` mahali ambapo ufunguo wowote huwekwa, na Zkool itaunda akaunti ya kupokea pekee: inaonyesha kile ambacho akaunti ya awali inapokea, pamoja na jumbe, na haionyeshi chochote inachotuma ([zkool2#1348](https://github.com/hhanh00/zkool2/pull/1348)). Ufunguo wa kupokea hauwezi kuona matumizi, kwa hivyo salio la akaunti ni jumla ya pesa zilizopokelewa, si kiasi kilichobaki, na akaunti haiwezi kutumia pesa. Zkool pia inaweza kuhamisha UIVK ya akaunti ([zkool2#1347](https://github.com/hhanh00/zkool2/pull/1347)).
+Toleo la 6.35.0 pia linakubali **funguo za kutazama za pamoja zinazoingia**. Bandika ufunguo wa `uivk…` mahali popote ambapo ufunguo huwekwa, na Zkool huunda akaunti ya kupokea pekee: huonyesha kile ambacho akaunti ya awali hupokea, pamoja na jumbe, na si kile inachotuma ([zkool2#1348](https://github.com/hhanh00/zkool2/pull/1348)). Ufunguo unaoingia hauwezi kuona matumizi ya pesa, kwa hiyo salio la akaunti ni jumla ya kilichopokelewa, si kilichosalia, na akaunti haiwezi kutumia pesa. Zkool pia inaweza kuhamisha UIVK ya akaunti ([zkool2#1347](https://github.com/hhanh00/zkool2/pull/1347)).
 
 ### Zallet
 
@@ -104,89 +103,82 @@ Usaidizi wa itifaki wa Ironwood na uhamaji wa Orchard-kwenda-Ironwood uliwasili 
 zallet rpc z_importviewingkey '"<zxviews… key>"' '"whenkeyisnew"' 0
 ```
 
-Hoja ya pili ni sera ya kuchanganua upya: `"whenkeyisnew"` (chaguo-msingi), `"yes"` au `"no"`. Ya tatu ni urefu wa block wa kuanzia kuchanganua upya. Zallet huingiza ufunguo kama akaunti ya kutazama pekee na hufuatilia miamala inayoingia na inayotoka kwa anwani zake bila mamlaka ya kutumia pesa.
+Hoja ya pili ni sera ya kuchanganua upya: `"whenkeyisnew"` (chaguomsingi), `"yes"` au `"no"`. Ya tatu ni kimo cha block cha kuanzia kuchanganua upya. Zallet huleta ufunguo kama akaunti ya kutazama pekee na kufuatilia miamala inayoingia na inayotoka kwa anwani zake bila uwezo wa kutumia pesa.
 
-**Zallet huingiza funguo kamili zilizopanuliwa za kutazama za Sapling pekee.** Haitaingiza ufunguo kamili uliounganishwa wa kutazama wa `uview…`, ingawa inaweza kuuza nje huo. Ili kutoa ufikiaji wa kusoma kwa akaunti nzima iliyounganishwa, uza nje UFVK kutoka Zallet na uiingize kwenye pochi inayokubali funguo zilizounganishwa, kama Zkool.
+**Zallet huleta funguo kamili za kutazama zilizopanuliwa za Sapling pekee.** Haitaingiza ufunguo kamili wa kutazama wa pamoja wa `uview…`, ingawa inaweza kuuhamisha. Ili kumpa mtu ufikiaji wa kusoma akaunti nzima ya pamoja, hamisha UFVK kutoka Zallet na uilete kwenye pochi inayokubali funguo za pamoja, kama vile Zkool.
 
-Ili kubadilisha ufunguo ulioingizwa kuwa faili kamili ya historia ya miamala, yenye txid, ada na jumbe, tazama [Kuuza Nje Historia ya Miamala kutoka Viewing Key](/guides/viewing-key-transaction-export).
+Ili kugeuza ufunguo ulioletwa kuwa faili kamili ya historia ya miamala, yenye txid, ada na jumbe, tazama [Kuhamisha Historia ya Miamala kutoka kwa Viewing Key](/guides/viewing-key-transaction-export).
 
-## Kilichobadilika, na unachopaswa kuacha kutafuta
+## Kilichobadilika na mambo ya kuacha kutafuta
 
 Ikiwa ulifuata toleo la zamani la ukurasa huu, au tafsiri yake, njia tatu hazifanyi kazi tena.
 
-- **`zcash-cli z_exportviewingkey` na `z_importviewingkey`.** zcashd ilifikia kusitishwa kwake kwa mwisho wa usaidizi tarehe 18 Julai 2026 na haifanyi kazi tena. Mbinu za Zallet zenye majina sawa ndizo mbadala; tazama mwongozo wa uhamaji wa [](/guides/migration-guide-zcashd-to-zebrad-zallet).
-- **Mwongozo wa Ywallet.** Ukurasa wa Pochi unaweka alama kwa Ywallet kuwa **Ironwood: Haiko Tayari**, kwa hiyo si pochi ya kuelekeza watu kwa funguo za kutazama za enzi ya Ironwood. Zkool, kutoka kwa msanidi programu yuleyule, hukubali aina hiyohiyo ya funguo na imewekewa alama Tayari.
-- **zcashblockexplorer.com/vk.** Huduma hii hurejesha HTTP 503 yenye cheti batili, na imeondolewa badala ya kubadilishwa. Kubandika ufunguo wa kutazama kwenye tovuti hukabidhi historia yako yote ya miamala kwa yeyote anayeendesha tovuti hiyo, jambo ambalo daima lilikuwa chaguo dhaifu zaidi kati ya yale matatu kwenye ukurasa wa zamani. Ingiza ufunguo kwenye pochi unayoendesha badala yake.
+- **`zcash-cli z_exportviewingkey` na `z_importviewingkey`.** zcashd ilisimamishwa baada ya kufikia mwisho wa muda wa usaidizi tarehe 18 Julai 2026 na haifanyi kazi tena. Mbinu zenye majina yaleyale za Zallet ndizo mbadala; tazama [mwongozo wa uhamishaji](/guides/migration-guide-zcashd-to-zebrad-zallet).
+- **Maelekezo ya hatua kwa hatua ya Ywallet.** Ywallet haipokei masasisho tena na imebadilishwa na Zkool, inayokubali aina zilezile za funguo. Ukurasa wa Pochi unaonyesha Ywallet kuwa **Ironwood: Haiko Tayari**, kwa hiyo elekeza watu kwenye Zkool badala yake.
+- **zcashblockexplorer.com/vk.** Huduma hiyo hurejesha HTTP 503 pamoja na cheti batili, na imeondolewa badala ya kubadilishwa. Kuweka ufunguo wa kutazama kwenye tovuti kunakabidhi historia yako yote ya miamala kwa anayeendesha tovuti hiyo. Hilo ndilo lililokuwa chaguo dhaifu zaidi kati ya matatu kwenye ukurasa wa zamani. Leta ufunguo kwenye pochi unayoiendesha badala yake.
 
 ## Taswira / Mfano
 
 ### Dirisha la mkaguzi
 
-Fikiria akaunti ya faragha kama chumba cha sanduku za amana salama katika benki:
+Fikiria akaunti ya faragha kama chumba cha kuhifadhia vitu vya thamani katika benki:
 
-- **Ufunguo wa kutumia pesa** ni ufunguo wa chumba. Yeyote anayeshikilia anaweza kufungua sanduku na kutoa yaliyomo.
-- **Ufunguo wa kutazama** ni dirisha la mkaguzi linaloangalia chumba hicho. Mkaguzi anaweza kutazama kila sanduku likiingia na kutoka, kusoma lebo, na kuweka leja — lakini dirisha halina kipini. Hakuna kilichomo ndani ya chumba kinachoweza kuhamishwa na mtu anayetazama kupitia hilo.
+- **Ufunguo wa kutumia pesa** ni ufunguo wa chumba. Anayeushikilia anaweza kufungua masanduku na kutoa vilivyomo.
+- **Ufunguo wa kutazama** ni dirisha la mkaguzi linaloelekea ndani ya chumba hicho. Mkaguzi anaweza kutazama kila sanduku linapoingizwa na kutolewa, kusoma lebo zake na kutunza rejesta — lakini dirisha halina mpini. Mtu anayetazama kupitia dirisha hawezi kuhamisha chochote kilicho ndani ya chumba.
 
 ### Kile ambacho dirisha haliwezi kuonyesha
 
-Dirisha linatazama chumba, si ulimwengu wa nje. Linaonyesha shughuli za faragha za akaunti inayofuatiliwa; halimgeuzi mtazamaji kuwa mwangalizi wa blockchain nzima, wala halimruhusu mtazamaji kuhusianisha shughuli za akaunti na historia ya uwazi ya mtu mwingine. Na kwa kuwa dirisha limesakinishwa katika kiwango cha akaunti, kumpa mtu tundu la kutazamia sanduku moja la amana (anwani moja) bado humpa mtazamo wa miamala inayoingia wa chumba kizima — hasa ndiyo sababu kanuni ya ufunguo wenye upeo mwembamba zaidi ipo.
+Dirisha linaelekea ndani ya chumba, wala si kwenye ulimwengu ulio nje yake. Linaonyesha shughuli za faragha za akaunti inayofuatiliwa; halimgeuzi mtazamaji kuwa mwangalizi wa blockchain nzima, wala halimwezeshi kuoanisha shughuli za akaunti hiyo na historia ya mtu mwingine isiyo ya faragha. Na kwa sababu dirisha huwekwa kwenye kiwango cha akaunti, kumpa mtu tundu dogo la kutazama sanduku moja la amana (anwani moja) bado humpa mwonekano wa miamala yote inayoingia kwenye chumba kizima — ndiyo hasa sababu ya kanuni ya kutumia ufunguo mwembamba zaidi.
 
-### Kwa nini huwezi kulichukua dirisha tena
+## Maelezo ya Kina
 
-Ufunguo wa kutazama ni taarifa, si ingizo la ruhusa. Baada ya kunakiliwa, huendelea kuwepo hadi fedha zitoke kwenye akaunti inayotazama. Suluhisho la vitendo ni mzunguko: hamisha salio kwenye akaunti mpya ambayo funguo zake hazikuwahi kupokewa na mhusika mwingine, na dirisha la zamani hutazama chumba tupu.
+### Usimbuaji wa majaribio: jinsi kutazama kunavyofanya kazi
 
-## Uchambuzi wa Kina
+Kila muamala wa faragha [shielded transaction] husimba fiche matini wazi za madokezo [note plaintexts] zake kwa ajili ya mpokeaji aliyekusudiwa. Pochi [wallet] yenye ufunguo wa kutazama [viewing key] hufanya **usimbuaji wa majaribio [trial decryption]**: kwa kila muamala inayoipata kwenye mnyororo, hujaribu kusimbua misimbo fiche ya madokezo [note ciphertexts] kwa kutumia ufunguo huo. Matokeo yanayolingana huonyesha thamani ya dokezo, kigeuzi cha mpokeaji [recipient diversifier] na ujumbe [memo]. Jaribio lisilofanikiwa hugharimu takriban kiasi sawa na jaribio lililofanikiwa, kwa sababu hatua ghali, yaani makubaliano ya ufunguo [key agreement], hutokea kabla pochi haijaweza kujua ikiwa dokezo ni lake, kwa hiyo gharama ya kuchanganua huongezeka kwa kila ufunguo ambao pochi hufuatilia (tazama [Kutambua malipo ya faragha](Detecting_Shielded_Payments.md)). Hii ndiyo sababu ufunguo uleule wa kutazama unaoingia [incoming viewing key] huendelea kufanya kazi katika mabwawa ya Orchard na Ironwood — [ZIP 326](https://zips.z.cash/zip-0326) huwekea mpokeaji upeo wa Orchard *itifaki*, kwa hiyo misimbo fiche ya madokezo ya Ironwood huwa na umbo la Orchard na husimbuliwa kwa majaribio kwa kutumia funguo za kutazama za akaunti za Orchard chini ya kikoa cha usimbaji fiche wa madokezo cha Ironwood.
 
-### Ufumbuzi wa majaribio: jinsi utazamaji unavyofanya kazi
+### Kamili dhidi ya inayoingia: uamuzi wa utoaji wa ufunguo
 
-Kila muamala wa faragha husimba kwa fiche maandishi wazi ya madokezo kwa mpokeaji aliyekusudiwa. Pochi inayoshikilia ufunguo wa kutazama hufanya **ufumbuzi wa majaribio**: kwa kila muamala unaoupata kwenye mnyororo, hujaribu kufumbua maandishi fiche ya madokezo kwa ufunguo huo. Mafanikio hufichua thamani ya dokezo, diversifier ya mpokeaji na ujumbe. Jaribio lisilofanikiwa hugharimu karibu sawa na lililofanikiwa, kwa sababu hatua ghali, makubaliano ya ufunguo, hutokea kabla pochi haijatambua kama dokezo ni lake, hivyo gharama ya uchanganuzi huongezeka kwa kila ufunguo ambao pochi hufuatilia (tazama [Detecting shielded payments](Detecting_Shielded_Payments.md)). Hii ndiyo sababu ufunguo huohuo wa kutazama unaoingia huendelea kufanya kazi katika mabwawa ya Orchard na Ironwood — [ZIP 326](https://zips.z.cash/zip-0326) huweka upeo wa mpokeaji kwenye itifaki ya Orchard *protocol*, hivyo maandishi fiche ya dokezo ya Ironwood yana muundo wa Orchard na hufumbuliwa kwa majaribio kwa funguo za kutazama za Orchard za akaunti chini ya kikoa cha usimbaji fiche wa dokezo cha Ironwood.
+Ufunguo **kamili** wa kutazama unaweza kupata uwezo wa kutazama miamala inayotoka, unaomwezesha mkaguzi kujenga upya upande wa *mtumaji* wa uhamisho baada ya kusimbua muamala. Ufunguo **unaoingia** hukomea kimakusudi kabla ya hapo: hugundua na kusimbua madokezo yanayoingia lakini hauwezi kujenga upya uhusiano wa miamala inayotoka. Utoaji wa ufunguo kati ya uwezo huu hufanyika upande mmoja tu — ufunguo unaoingia hutolewa *kutoka* kwenye ufunguo kamili, wala si kinyume chake — na hilo ndilo linalofanya “unaoingia pekee” uwe upunguzaji wa uwezo wa kweli, badala ya ahadi tu. Alama ya `use_qsk` kutoka [ZIP 2005](https://zips.z.cash/zip-2005) hubadilisha utoaji wenyewe, kwa hiyo funguo za `use_qsk = true` ni familia tofauti ya funguo, si tofauti ndogo ya familia ya zamani.
 
-### Kamili dhidi ya unaoingia: kile kinachoamuliwa na upataji
+## Athari za Kiutendaji
 
-Ufunguo wa kutazama **kamili** unaweza kupata uwezo wa kutazama unaotoka, ambao humruhusu mkaguzi kujenga upya upande wa *mtumaji* wa uhamisho baada ya muamala kufumbuliwa. Ufunguo wa kutazama **unaoingia** hukomea kwa makusudi: hutambua na kufumbua madokezo yanayoingia lakini hauwezi kujenga upya uhusiano unaotoka. Upataji kati ya uwezo huu ni wa njia moja — ufunguo unaoingia hupatikana *kutoka* kwenye ufunguo kamili, kamwe si kinyume chake — jambo linalofanya “unaoingia pekee” kuwa upunguzaji halisi badala ya ahadi. Alama ya `use_qsk` kutoka [ZIP 2005](https://zips.z.cash/zip-2005) hubadilisha upataji wenyewe, hivyo funguo zinazoweza kurejeshwa kwa quantum ni familia tofauti kabisa ya funguo, si toleo la zile za zamani.
-
-### Uhamaji huonekanaje kwa mtazamaji
-
-Kwa sababu uhamaji wa [ZIP 318](https://zips.z.cash/zip-0318) ni mfululizo uliochanganywa kwa nasibu wa miamala midogo yenye viwango vinavyofanana ya Orchard-kwenda-Ironwood, mtazamaji anayeshikilia ufunguo huona ngazi: hatua nyingi za thamani ya dhehebu la kawaida badala ya mruko mmoja. Hakuna hatua moja inayofichua salio lote linalohamishwa, lakini *muundo* unatambulika — ambayo ndiyo ubadilishanaji uliokusudiwa wa turnstile inayoweza kukaguliwa.
-
-## Athari za Vitendo
-
-- **Kwa masoko ya kubadilishana sarafu na wachakataji wa malipo:** Pakia ufunguo wa kutazama unaoingia wa akaunti (au UFVK kwa ufunikaji kamili) kwenye node ya utambuzi na sawazisha amana za wateja kiotomatiki, kama ungefanya kwa anwani ya uwazi — lakini ufunguo wa kutumia pesa wa mteja hautoki kamwe kwenye uhifadhi baridi.
-- **Kwa wakaguzi na uthibitisho wa akiba:** Ufunguo kamili wa kutazama hubadilisha “tuamini” kuwa “thibitisha hili”: salio na historia kamili ya miamala kwa akaunti zinazotazamwa, bila uwezo wowote wa kuzigusa. Changanya na [Ufichuaji wa Malipo](/zcash-tech/payment-disclosures) kwa uthibitisho wa mara moja kuhusu malipo moja.
-- **Kwa uchunguzi wa kina:** Mpe mhusika mwingine ufunguo wa akaunti inayohusika na makubaliano, si pochi yako yote. Ikiwa uhusiano utaisha, zungusha akaunti.
-- **Kwa uchaguzi wa vifaa:** Zallet huuza nje UFVK na huingiza funguo kamili zilizopanuliwa za kutazama za Sapling; Zkool hukubali funguo zilizounganishwa na za zamani kama akaunti za kutazama pekee. Kagua ukurasa wa [Pochi](/using-zcash/wallets) kwa jedwali la sasa la utayari wa Ironwood kabla ya kusanifisha pochi.
-- **Gharama ya ufichuaji ni ya kudumu:** Kila mmiliki wa ziada wa ufunguo ni mstari wa kudumu wa faragha usioweza kufungwa. Toa funguo kwa kila uhusiano, ziwekee upeo wa akaunti moja, na andika ni nani anashikilia nini.
+- **Kwa masoko ya kubadilishana sarafu na wachakataji wa malipo:** pakia ufunguo wa kutazama unaoingia wa akaunti (au UFVK kwa ufuatiliaji kamili) kwenye node ya kugundua na ulinganishe amana za wateja kiotomatiki, kama vile ambavyo ungefanya kwa anwani ya uwazi — lakini ufunguo wa kutumia pesa wa mteja hauondoki kamwe kwenye hifadhi ya nje ya mtandao.
+- **Kwa wakaguzi na uthibitisho wa akiba:** ufunguo kamili wa kutazama hubadilisha “tuaminieni” kuwa “hakikisheni hili”: salio na historia kamili ya miamala ya akaunti zinazofuatiliwa, bila uwezo wowote wa kuzigusa. Changanya na [Ufichuaji wa malipo](/zcash-tech/payment-disclosures) kwa uthibitisho wa mara moja kuhusu malipo moja.
+- **Kwa uchunguzi wa kina:** mpe mshirika ufunguo wa akaunti husika kwa makubaliano hayo, wala si wa pochi yako nzima. Uhusiano ukiisha, badilisha akaunti.
+- **Kwa uchaguzi wa vifaa:** Zallet huhamisha UFVK na huleta funguo kamili za kutazama zilizopanuliwa za Sapling; Zkool hukubali funguo za pamoja na za zamani kama akaunti za kutazama pekee. Angalia ukurasa wa [Pochi](/using-zcash/wallets) kwa jedwali la sasa la utayari wa Ironwood kabla ya kuchagua pochi ya kutumia kwa kiwango rasmi.
+- **Gharama ya kufichua ni ya kudumu:** kila mtu wa ziada mwenye ufunguo ni kama mkopo wa kudumu wa faragha ambao huwezi kuufunga. Toa funguo kulingana na uhusiano, zihusishe na akaunti moja, na uandike nani anashikilia nini.
 
 ## Makosa ya Kawaida
 
-| Imani ya kawaida | Hali halisi |
+| Dhana ya kawaida | Hali halisi |
 | --- | --- |
-| "Ufunguo wa kutazama unaweza kutumia fedha ukivuja." | Hauwezi. Funguo za kutazama hazina mamlaka ya kutumia pesa; ubaya mkubwa wa uvujaji ni kufichua historia. |
-| "Ninaweza kubatilisha ufunguo wa kutazama baadaye." | Huwezi. Ufunguo uliotolewa hufanya kazi hadi fedha zihamishwe kwenye akaunti ambayo mhusika mwingine hana funguo zake. |
-| "Kuuza nje UIVK kwa anwani moja huonyesha anwani hiyo pekee." | Funguo za kutazama zina upeo wa akaunti. UIVK huonyesha shughuli zinazoingia kwa kila bwawa katika akaunti. |
-| "`zcash-cli z_exportviewingkey` bado inafanya kazi." | Hapana. zcashd ilifikia kusitishwa kwake kwa mwisho wa usaidizi tarehe 18 Julai 2026; tumia Zallet za `z_exportviewingkey` / `z_importviewingkey` badala yake. |
-| "Kubandika ufunguo wa kutazama kwenye kifaa cha wavuti ni salama kwa sababu ni wa kusoma pekee." | Kusoma pekee bado kunamaanisha historia yako yote ya miamala ya akaunti hiyo inakabidhiwa kwa yeyote anayeendesha tovuti. Ingiza ufunguo kwenye pochi unayoendesha. |
-| "Zallet inaweza kuingiza ufunguo wowote wa kutazama ambao Zallet inaweza kuuza nje." | Hapana. Zallet huingiza funguo kamili zilizopanuliwa za kutazama za Sapling pekee; funguo zilizounganishwa za `uview…` lazima ziende kwenye pochi zinazokubali funguo zilizounganishwa, kama Zkool. |
+| “Ufunguo wa kutazama unaweza kutumia fedha ukivuja.” | Hauwezi. Funguo za kutazama hazina mamlaka ya kutumia pesa; madhara makubwa zaidi ya kuvuja ni kufichua historia. |
+| “Ninaweza kubatilisha ufunguo wa kutazama baadaye.” | Huwezi. Ufunguo uliokabidhiwa hufanya kazi hadi fedha zihamishwe kwenye akaunti ambayo funguo zake mtu mwingine hana. |
+| “Kuhamisha UIVK ya anwani moja huonyesha anwani hiyo pekee.” | Funguo za kutazama huhusu akaunti nzima. UIVK huonyesha shughuli zinazoingia katika kila bwawa la akaunti. |
+| “`zcash-cli z_exportviewingkey` bado inafanya kazi.” | Hapana. zcashd ilisimamishwa baada ya kufikia mwisho wa muda wa usaidizi tarehe 18 Julai 2026; tumia Zallet `z_exportviewingkey` / `z_importviewingkey` badala yake. |
+| “Kuweka ufunguo wa kutazama kwenye kifaa cha wavuti ni salama kwa sababu kinaruhusu kusoma pekee.” | Kusoma pekee bado kunamaanisha kwamba historia yote ya miamala ya akaunti hiyo inakabidhiwa kwa anayeendesha tovuti. Leta ufunguo kwenye pochi unayoiendesha. |
+| “Zallet inaweza kuleta ufunguo wowote wa kutazama ambao Zallet inaweza kuhamisha.” | Hapana. Zallet huleta funguo kamili za kutazama zilizopanuliwa za Sapling pekee; funguo za pamoja za `uview…` lazima ziwekwe kwenye pochi zinazokubali funguo za pamoja, kama vile Zkool. |
 
 ## Kurasa Zinazohusiana
 
-- [Ufichuaji wa Malipo](/zcash-tech/payment-disclosures) — kuthibitisha maelezo yaliyochaguliwa ya malipo moja bila kutoa ufikiaji endelevu kwa akaunti
-- [Anwani Zilizounganishwa](/zcash-tech/unified-addresses) — safu ya anwani inayobeba vipokezi vya funguo za kutazama
-- [Ironwood](/zcash-tech/ironwood) — bwawa la faragha la NU6.3 ambalo Orchard huhamia ndani yake
-- [Turnstile](/zcash-tech/the-turnstile) — utaratibu wa uhamaji wa Orchard-kwenda-Ironwood ambao watazamaji wanaweza kufuatilia
-- [Pochi](/using-zcash/wallets) — saraka kamili ya pochi, usaidizi wa funguo za kutazama na utayari wa Ironwood
-- [Kuuza Nje Historia ya Miamala kutoka Viewing Key](/guides/viewing-key-transaction-export) — kubadilisha ufunguo ulioingizwa kuwa faili kamili ya historia ya txid/ada/ujumbe
+- [Ufichuaji wa Malipo](/zcash-tech/payment-disclosures) — kuthibitisha maelezo mahususi ya malipo moja bila kutoa ufikiaji endelevu wa akaunti
+- [Anwani za Pamoja](/zcash-tech/unified-addresses) — tabaka la anwani linalobeba vipokezi vya funguo za kutazama
+- [Ironwood](/zcash-tech/ironwood) — bwawa la faragha la NU6.3 ambalo Orchard huhamia
+- [Turnstile](/zcash-tech/the-turnstile) — utaratibu wa uhamishaji wa Orchard-kwenda-Ironwood ambao watazamaji wanaweza kufuatilia
+- [Uwekaji Sahihi wa Faragha Bila Mtandao](/zcash-tech/shielded-cold-signing) — jinsi hardware wallet hushiriki ufunguo wa kutazama na kuhifadhi ufunguo wa kutumia pesa
+- [Pochi](/using-zcash/wallets) — orodha kamili ya pochi, usaidizi wa funguo za kutazama na utayari wa Ironwood
+- [Kuhamisha Historia ya Miamala kutoka kwa Viewing Key](/guides/viewing-key-transaction-export) — kugeuza ufunguo ulioletwa kuwa faili kamili ya historia ya txid/ada/ujumbe
 
 ## Rasilimali
 
-Tumia funguo za kutazama inapohitajika, na pendelea ufunguo wenye upeo mwembamba zaidi unaojibu swali linaloulizwa.
+Tumia funguo za kutazama inapohitajika, na pendelea ufunguo mwembamba zaidi unaojibu swali linaloulizwa.
 
-- [Ufichuaji wa Malipo](/zcash-tech/payment-disclosures) - kuthibitisha maelezo yaliyochaguliwa ya malipo moja bila kutoa ufikiaji endelevu kwa akaunti
-- [ZIP 326: Madhara ya NU6.3 kwa Pochi](https://zips.z.cash/zip-0326) — jinsi funguo za kutazama zinavyofanya kazi katika mabwawa ya Orchard na Ironwood
-- [ZIP 229: Muundo wa Muamala wa Toleo la 6](https://zips.z.cash/zip-0229) — hufafanua mabwawa ya Orchard na Ironwood
+- [Ufichuaji wa malipo](/zcash-tech/payment-disclosures) - kuthibitisha maelezo mahususi ya malipo moja bila kutoa ufikiaji endelevu wa akaunti
+- [ZIP 326: Matokeo ya NU6.3 kwa Pochi](https://zips.z.cash/zip-0326) — jinsi funguo za kutazama zinavyofanya kazi katika mabwawa ya Orchard na Ironwood
+- [ZIP 318: Uhamishaji wa Orchard kwenda Ironwood](https://zips.z.cash/zip-0318) — jinsi pochi inavyohamisha fedha zake za Orchard, na kile ambacho ufunguo wa kutazama unaweza kutambua
 - [ZIP 310](https://zips.z.cash/zip-0310) — vipimo vya ufunguo wa kutazama
-- [Zallet kumbukumbu ya mabadiliko](https://github.com/zcash/zallet/blob/main/CHANGELOG.md) — ni toleo gani lililoongeza mbinu gani ya RPC
-- [Zkool README](https://github.com/hhanh00/zkool2/blob/main/README.md) — aina za akaunti na funguo zinazosaidiwa
-- [ECC, Kueleza Funguo za Kutazama](https://electriccoin.co/blog/explaining-viewing-keys/)
-- [ECC, Selective Disclosure na Funguo za Kutazama](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
-- [ECC, Uwasilishaji wa Video wa Zcash Viewing Key](https://www.youtube.com/watch?v=NXjK_Ms7D5U&t=199s)
+- [Zallet changelog](https://github.com/zcash/zallet/blob/main/CHANGELOG.md) — ni toleo gani lililoongeza njia gani ya RPC
+- [Zkool README](https://github.com/hhanh00/zkool2/blob/main/README.md) — aina za akaunti na funguo zinazotumika
+- [ECC, Ufafanuzi wa Funguo za Kutazama](https://electriccoin.co/blog/explaining-viewing-keys/)
+- [ECC, Ufichuaji Teule na Funguo za Kutazama](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
+- [ECC, Zcash Viewing Key Wasilisho la Video](https://www.youtube.com/watch?v=NXjK_Ms7D5U&t=199s)

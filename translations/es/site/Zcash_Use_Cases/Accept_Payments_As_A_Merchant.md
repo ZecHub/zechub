@@ -1,139 +1,79 @@
-# <img src="/content-images/shopping-cart-free-15-svgrepo-com-991c5b52e9.svg" width="24" height="24" alt="finance icon"/> Acepta pagos como comerciante con Zcash
+# Aceptar pagos como comerciante con Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Principiante - 5 min
-</span>
+<span>Principiante - 5 min</span>
 
-## En resumen
+Acepta ZEC en tu tienda sin publicar tus ingresos, las compras de tus clientes ni tu historial de pedidos. En una blockchain transparente, cualquiera puede leer esos tres datos. Una Zcash payment blindada no revela quién pagó, quién recibió ni cuánto, así que tus cuentas siguen siendo privadas.
 
-- Acepta pagos usando una dirección blindada [shielded]
-- Evita exponer los datos de transacciones de los clientes
-- Usa memos o sistemas off-chain para el seguimiento de pedidos
-- Mantén privados los ingresos de la empresa
+Esta guía es para tiendas en línea, proveedores de servicios y pequeñas empresas que quieren aceptar criptomonedas sin exponer su negocio al público.
 
-<br/>
+## Por qué los pagos blindados son adecuados para los comerciantes
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> ¿Para quién es esto?
+Las blockchains públicas convierten cada venta en información pública. Cualquiera que descubra tu dirección de pago puede seguir tus ingresos, tus días de mayor actividad y tus clientes habituales, y vincular la compra de un cliente con el resto del historial de su billetera.
 
-- Comerciantes en línea
-- Proveedores de servicios
-- Pequeñas empresas
-- Tiendas compatibles con criptomonedas
+Las Zcash payments blindadas cifran al remitente, al destinatario y el monto. Los clientes mantienen sus compras privadas y la competencia no puede consultar tus ingresos en la red.
 
-<br/>
+## Lo que necesitas
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> El problema
+- Una billetera compatible con Zcash blindadas y direcciones unificadas. Consulta el [directorio de billeteras](/wallets).
+- Una forma de mostrar los detalles del pago: un proceso manual para unos pocos pedidos o un procesador de pagos para una tienda con mucha actividad.
+- Una manera sencilla de asociar cada pago con un pedido.
 
-Los pagos tradicionales con criptomonedas exponen:
-- El comportamiento de compra de los clientes
-- Los ingresos del comerciante
-- El historial de transacciones
+## Cómo aceptar pagos
 
-Esto conduce a:
-- Pérdida de privacidad de los clientes
-- Filtraciones de inteligencia competitiva
-- Transparencia financiera que quizá no deseas
+### Paso 1: Elige cómo procesar los pagos
 
-<br/>
+Para unos pocos pedidos a la semana, basta con una billetera. Para una tienda en línea, usa un procesador que genere la factura y verifique el pago por ti. El plugin [BTCPay Server Zcash](/guides/btcpayserver-zcash-plugin) y los [procesadores de pagos](/payment-processors) incluidos en la wiki son compatibles con los pagos blindados.
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> ¿Por qué Zcash?
+### Paso 2: Crea una dirección de recepción blindada
 
-Zcash permite:
-- Pagos privados de clientes
-- Seguimiento confidencial de ingresos
-- Protección de la actividad empresarial
+Genera una dirección unificada que incluya un receptor blindado y mantenla separada de las direcciones transparentes. Si tu billetera puede crear una dirección nueva para cada pedido, úsala. Así, cada pedido tendrá su propia dirección y podrás distinguir los pagos sin herramientas adicionales.
 
+### Paso 3: Muestra instrucciones de pago claras
 
-<br/>
+Para cada pedido, proporciona al cliente:
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Lo que necesitas
+- La dirección, como texto y como código QR
+- El monto exacto en ZEC, con una nota sobre cuánto tiempo se mantiene vigente el precio indicado
+- Una referencia del pedido, si quieres que añada un memo
 
-- Una billetera [wallet] Zcash compatible con transacciones blindadas
-- Un flujo de pago sencillo (manual o integrado)
-- Opcional: sistema de seguimiento de pedidos
+### Paso 4: Asocia los pagos con los pedidos
 
+Usa uno de estos métodos, ordenados de mayor a menor fiabilidad:
 
-<br/>
+- Una dirección distinta para cada pedido
+- Un monto único para cada pedido
+- Un memo con el ID del pedido, por ejemplo, Pedido #4821
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Guía paso a paso
+No es obligatorio que los remitentes añadan un memo, así que no dependas solamente de los memos.
 
-### Paso 1: Configura una dirección de pago
+### Paso 5: Confirma el pago
 
-- Genera una dirección blindada (z)
-- Úsala para recibir pagos
+Vigila tu billetera o el procesador para detectar el pago blindado entrante y asociarlo con el pedido. Zcash produce un bloque aproximadamente cada 25 segundos. Decide cuántas confirmaciones necesitas antes de enviar el pedido y solicita más para los pedidos de mayor valor.
 
+### Paso 6: Lleva tus cuentas
 
-### Paso 2: Muestra las instrucciones de pago
+No necesitas exponer tu libro mayor para llevar tus cuentas. Una clave de visualización da acceso de solo lectura a un contable para consultar los pagos entrantes y no permite gastar tus fondos. La [guía de registro contable](/zcash-use-cases/keeping-records-with-shielded-zec) explica cómo configurarlo.
 
-Para cada transacción:
-- Muestra tu dirección z
-- Indica el importe del pago
-- Incluye opcionalmente una referencia en el memo
+## Errores comunes que debes evitar
 
-### Paso 3: Realiza el seguimiento de los pedidos
+- **Aceptar pagos en una dirección transparente.** Los montos y el historial se vuelven públicos.
+- **Publicar IDs de transacciones o pruebas de pago.** Una prueba compartida puede vincular a un cliente con un pago específico.
+- **Vincular la identidad de los clientes con datos on-chain.** Guarda los detalles de los pedidos en tu propio sistema, no en publicaciones públicas.
+- **Depender solamente de los memos.** Los clientes pueden olvidarlos, así que combínalos con direcciones o montos distintos para cada pedido.
+- **Enviar ingresos blindados a direcciones transparentes.** El monto queda expuesto cuando se transfieren los fondos.
 
-Usa:
-- Memos (p. ej., ID de pedido)
-- O seguimiento off-chain (base de datos, hoja de cálculo)
-
-
-Ejemplo:
-- Pedido n.º 4821
-
-
-### Paso 4: Confirma el pago
-
-- Supervisa las transacciones blindadas entrantes
-- Vincula el memo o el importe con el pedido
-
-
-### Paso 5: Mantén buenas prácticas de privacidad
-
-- Evita reutilizar direcciones públicamente si es posible
-- No expongas el historial de transacciones
-- Separa las billeteras para distintas unidades de negocio si es necesario
-
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Errores comunes que debes evitar
-
-- Usar direcciones transparentes [transparent] para pagos  
-- Publicar pruebas [proofs] de transacciones públicamente  
-- Vincular la identidad del cliente con datos de la blockchain  
-- No realizar un seguimiento adecuado de los pagos  
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Resultado
-
-Puedes:
-- Aceptar pagos de forma privada
-- Proteger a tus clientes
-- Mantener confidenciales los datos de tu empresa
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Relacionado
-
+## Relacionado
 
 - [Billeteras](/wallets)
-- [Quién puede ver tu pago de Zcash](/start-here/who-can-see-your-zcash-payment)
+- [Procesadores de pagos](/payment-processors)
+- [Quién puede ver tus Zcash payment](/start-here/who-can-see-your-zcash-payment)
 
-<br/>
+## Progreso
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progreso
+**Paso 4 de 8**
 
-**Paso 4 de 6**
-
-Ahora puedes gestionar flujos de pago privados para empresas.
-
-<br/>
+Ahora puedes gestionar pagos privados para tu negocio.
 
 ## Siguiente paso
 
-- [Gestiona una tesorería comunitaria privada](/zcash-use-cases/private-community-treasury)
-<br/>
+- [Gestionar una tesorería comunitaria privada](/zcash-use-cases/private-community-treasury)
