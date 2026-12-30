@@ -33,7 +33,7 @@ The pinned versions change as upstream releases land. [`packages/`](https://gith
 > **Check the pins before you run Mainnet.**
 >
 > * **Older than [NU8](/zcash-tech/nu8) on 29 December 2026:** `zaino` 0.10.2, `zinder` 0.17.0, `zallet` 0.1.0-beta.3, `lightwalletd-rs` 0.2.0 and `zpay`. Don't run them on Mainnet until their pins support NU8: NU8 activated there at block 3,685,000 on 17 December 2026. NU8 support starts with Zaino 0.12.0, Zinder 0.41.0 and Zallet 0.1.0-beta.5.
-> * **Every Zebra and Zakura release stops at a fixed Mainnet block**, sometimes less than two weeks after it ships. Zakura 1.10.2 stops after block 3,728,739 (29 December 2026) and Zebra 8.0.1 after block 3,777,123 (about 12 January 2027). When `packages/` has a newer one, run `nix flake update zcash-nix` and rebuild.
+> * **Every Zebra and Zakura release stops at a fixed Mainnet block**, sometimes less than two weeks after it ships. Zakura 1.10.2, still the packaged version on 30 December 2026, stopped after block 3,728,739 on 29 December, so it no longer runs on Mainnet. Zebra 8.0.1 stops after block 3,777,123 (about 12 January 2027). When `packages/` has a newer one, run `nix flake update zcash-nix` and rebuild.
 
 There is no zcashd package: zcashd is retired (see [Full Nodes](/zcash-tech/full-nodes)).
 
