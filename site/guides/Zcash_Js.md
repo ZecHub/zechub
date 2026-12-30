@@ -71,14 +71,17 @@ try {
 
 **Important defaults** (as of v2.0.1):
 
-- Spending and change are Ironwood-only by default
+- Spending and change are Ironwood-only by default. A restored wallet's Sapling and transparent funds count in `amounts.total`, but a payment that needs them fails with `INSUFFICIENT_FUNDS` until you open the wallet with a [`transactionPolicy`](https://zcashlabs.github.io/zcashjs/api/proposals.html) that allows those pools. Since NU8, one payment can't combine Sapling with other funds
+- Old Orchard funds (`amounts.unsupportedLegacy`) are in the total too, but the SDK can't spend them. To move them, restore the same mnemonic in another wallet, for example Zkool 6.42.0
 - Fee rule: ZIP-317
 - Confirmations: 3 trusted / 3 untrusted
 - Always call `wallet.sync()` before proposing a payment
 
 ## High-Level Wallet Workflow
 
-1. Add an account and attach its signer. New account: call `wallet.sync()` first, then `wallet.accounts.create()`. Restored account: call `wallet.accounts.import()` with a `birthday` from `resolveBirthday()`, or `'fullScan'` if you don't know the height; no sync is needed first
+1. Add an account and attach its signer. New account: call `wallet.sync()` first, then `wallet.accounts.create()`. Restored account: call `wallet.accounts.import()` with a `birthday` from `resolveBirthday()`; no sync is needed first
+   - Its `firstScanHeight` must be at or before the wallet's first payment: older shielded funds are left out without a warning. If you don't know the height, use 419200 on Mainnet, where Sapling started
+   - Don't use `'fullScan'` in 2.0.1. It asks for the state of block 0, which lightwalletd 0.7.0 and the Mainnet server above refuse, so the sync stops with `TRANSPORT_ERROR` and shows only part of the balance. If that happened, import again into a new storage path
 2. Call `wallet.sync()` to scan for the account
 3. Request a receive address (prefer Unified / Ironwood)
 4. Create a proposal → review it → call `wallet.send()`
