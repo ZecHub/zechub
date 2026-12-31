@@ -117,26 +117,42 @@ Check the Zallet GitHub / release page for binaries.
 
 You do not need a running zcashd for this. Zallet reads the `wallet.dat` file directly, which matters because zcashd can no longer be started.
 
-> **Keep `wallet.dat`.** The migration reports anything it cannot represent in a Zallet wallet instead of importing it, and that key material then exists only in `wallet.dat`. Do not delete it after migrating.
+> **Keep `wallet.dat`.** The migration does not report everything it leaves out (see the Sapling warning below), and some key material then exists only in `wallet.dat`. Do not delete it after migrating, even if your balances look right.
 
-Run `zallet init-wallet-encryption` first. Zallet encrypts key material to an age identity, and that identity has to exist before any keys are imported.
+Let `zebrad` sync to the chain tip first. Migrating against a node that is still syncing can set the wallet's start height too late, and Zallet then never finds the older funds.
 
-Then convert your config and your wallet:
+> **Sapling funds can be missing from your balance.** In Zallet 0.1.0-beta.5 (17 December 2026), funds on Sapling addresses made with `z_getnewaddress`, or imported with `z_importkey` or `z_importviewingkey`, show in no balance after the migration, and the migration doesn't report it ([zallet#838](https://github.com/zcash/zallet/issues/838)). Beta.5 can't spend those funds either. Both are fixed in Zallet 0.1.0-beta.6. A wallet migrated with 0.1.0-beta.6 shows the balances, and `z_sendmany` can send the funds of addresses from `z_getnewaddress` and `z_importkey` ([zallet#1071](https://github.com/zcash/zallet/pull/1071)). Upgrading Zallet doesn't repair a wallet that beta.5 or earlier migrated. Install Zallet 0.1.0-beta.6 or later, then migrate again from the original `wallet.dat` into a new data directory, and keep the old one: accounts you made in Zallet since then are not in `wallet.dat`, so the new wallet doesn't show their funds. To move them, stop the new wallet, start the old one and send them to an address of the new wallet ([zallet#1080](https://github.com/zcash/zallet/issues/1080)). The funds have not moved. For addresses from `z_getnewaddress` and `z_importkey`, the spending keys are in your `wallet.dat`. For addresses from `z_importviewingkey`, `wallet.dat` only holds the viewing key, so you need the spending key from wherever you kept it. As of 30 December 2026, a pause of all Sapling transactions from 12 January 2027 is [proposed](https://forum.zcashcommunity.com/t/60414), not decided. Don't leave your Sapling funds until then: send them with `z_sendmany` to an Ironwood address of your own, one old address at a time ([steps](https://zcash.github.io/zallet/zcashd/index.html#moving-the-funds-of-old-sapling-addresses)). There is also a way without Zallet: [Argos](/using-zcash/recovering-funds) 2.1.0 can sweep the Sapling spending keys in a `wallet.dat`, or a single one, to a Unified Address. In a test on 30 December 2026, on a private network with NU8 active, its command-line version moved the funds of `z_getnewaddress` and `z_importkey` addresses. It does not move transparent ZEC from a file that also has Sapling keys: [Recovering Funds](/using-zcash/recovering-funds) says how to move that. The desktop app and Mainnet were not tested. Argos leaves out addresses from `z_importviewingkey` without naming them, so compare its list with your own addresses, and keep your `wallet.dat`. See [Moving ZEC Out of Sapling](/using-zcash/moving-out-of-sapling).
+
+**1. Convert the config.** While Zallet is in beta, both migration commands refuse to run without the long flag at the end.
 
 ```bash
-# translate zcash.conf into zallet.toml
-zallet migrate-zcash-conf --zcashd-datadir /path/to/zcashd/datadir -o /path/to/zallet/datadir/zallet.toml
-
-# import wallet.dat into Zallet's wallet.db
-zallet migrate-zcashd-wallet --zcashd-datadir /path/to/zcashd/datadir
+mkdir -p /path/to/zallet/datadir
+zallet migrate-zcash-conf --zcashd-datadir /path/to/zcashd/datadir \
+  -o /path/to/zallet/datadir/zallet.toml \
+  --this-is-beta-code-and-you-will-need-to-redo-the-migration-later
 ```
 
-`migrate-zcashd-wallet` is only present in builds with the `zcashd-import` feature, and reading `wallet.dat` needs the `db_dump` utility from Berkeley DB 6.2, the version zcashd used. If you have more than one wallet file, run the command once per file and add `--allow-multiple-wallet-imports` on the later runs; each becomes its own set of accounts. Your `rpcuser` and `rpcpassword` are not carried over, because Zallet's JSON-RPC uses cookie authentication by default; add credentials with `zallet add-rpc-user` if you need them.
+**2. Point Zallet at Zebra.** `zebrad` must be running with `listen_addr` and `indexer_listen_addr` set under `[rpc]` in `zebrad.toml`. The new `zallet.toml` leaves `[indexer]` empty. Set `validator_address`, set `validator_cookie_path` to Zebra's cookie file (cookie login is on by default; on Linux the file is `~/.cache/zebra/.cookie` unless you set `cookie_dir`), and add `[indexer.read_state_service]` as described in the [Zallet setup guide](https://zcash.github.io/zallet/guide/setup.html). Use a `zebrad` built with the `indexer` feature, which the release binaries leave out. Without it the import works and Zallet shows no error, but it can't look up which transaction spent a transparent output ([build command and known issues](https://zebra.zfnd.org/user/zallet.html)). In a Regtest test without it, a restored wallet still showed the right balance after a full scan; this was not tested on Mainnet. If your node is already synced, switching to that build adds the missing index to the existing state.
+
+**3. Create the encryption identity, then import the wallet.** The import needs the `db_dump` utility from Berkeley DB 6.2, the version zcashd used, on your `PATH`. The beta.6 Linux archive does not include it, and Debian's version 5.3 cannot read `wallet.dat`. Building Zallet from source with the `zcashd-import` feature builds a copy; keep the build directory, because Zallet runs it from there.
+
+```bash
+zallet -d /path/to/zallet/datadir generate-encryption-identity
+zallet -d /path/to/zallet/datadir init-wallet-encryption
+zallet -d /path/to/zallet/datadir migrate-zcashd-wallet \
+  --zcashd-datadir /path/to/zcashd/datadir \
+  --this-is-beta-code-and-you-will-need-to-redo-the-migration-later
+zallet -d /path/to/zallet/datadir start
+```
+
+Back up `encryption-identity.txt`. Without it, the keys in the Zallet wallet can't be decrypted.
+
+The official release binary includes `migrate-zcashd-wallet`; a source build needs the `zcashd-import` feature. If you have more than one wallet file, run the command once per file and add `--allow-multiple-wallet-imports` on the later runs; each becomes its own set of accounts. Your `rpcuser` and `rpcpassword` are carried over as an `[[rpc.auth]]` entry that stores a hash of the password. Without them, Zallet uses cookie authentication; add a login with `zallet add-rpc-user`. Zallet's RPC server only starts if `rpc.bind` is set in `zallet.toml`, and the migration only sets it if your `zcash.conf` had `rpcbind`.
 
 **What comes across**
 
 * Mnemonic seeds and the keys derived from them, with accounts rebuilt to match the zcashd wallet
-* Standalone imported Sapling spending keys and transparent keys
+* Standalone imported transparent keys. Sapling spending keys are stored too, but see the warning above about their balances
 * Transparent watch-only entries that include their public key or redeem script
 * Account birthdays, so chain scanning starts at the right height
 
@@ -145,7 +161,6 @@ zallet migrate-zcashd-wallet --zcashd-datadir /path/to/zcashd/datadir
 * **Sprout spending keys and funds.** Zallet does not support the Sprout pool. The documented route was to move Sprout funds out using zcashd before retiring it, and that is no longer possible. If this affects you, ask on the [Zcash R&D Discord](https://discord.gg/xpzPR53xtU) or the [community forum](https://forum.zcashcommunity.com/) before doing anything else.
 * Address book entries
 * Watch-only entries stored without a public key or redeem script, and entries with uncompressed public keys
-* Regtest wallets
 
 **Backing up afterwards.** A mnemonic on its own is not a complete backup, because imported keys exist only in the wallet database. Keep secure copies of `wallet.db`, the age encryption identity file named by the `keystore.encryption_identity` option, and your mnemonic phrase, and keep the original `wallet.dat`. Note that `wallet.db` is not itself encrypted: it holds your transaction history and viewing keys in the clear, so store the backup somewhere safe.
 
@@ -157,7 +172,13 @@ zallet migrate-zcashd-wallet --zcashd-datadir /path/to/zcashd/datadir
 **7. Verify Balances and Sync**
 
 Once imported, Zallet will connect to your Zebrad node and rescan the blockchain.
-When synchronization completes, your balances and transactions should appear exactly as before.
+When synchronization completes, compare each balance with your own zcashd records. If Zallet 0.1.0-beta.5 or earlier did the migration, funds on older Sapling addresses don't show; see the warning in step 6.
+
+To see the balances, add `bind = ["127.0.0.1:28232"]` under `[rpc]` in `zallet.toml` (if there is no `[rpc]` line, add one above `[[rpc.auth]]`) and start Zallet again. Then run this in a second terminal:
+
+```bash
+zallet -d /path/to/zallet/datadir rpc z_getbalances
+```
 
 You can verify your node's sync status by running:
 
@@ -195,8 +216,8 @@ Or check logs.
       </tr>
       <tr className="border-b border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-900/50">
         <td className="px-6 py-4">Wallet missing transactions</td>
-        <td className="px-6 py-4">Partial key import</td>
-        <td className="px-6 py-4">Re-import keys or rescan in Zallet</td>
+        <td className="px-6 py-4">Funds on older Sapling addresses, or a migration done before Zebra was synced</td>
+        <td className="px-6 py-4">See the Sapling warning in step 6. Do not import the same **wallet.dat** into this wallet again. If you migrated too early, repeat step 6 in a new, empty data directory and keep the old one</td>
       </tr>
       <tr className="border-b border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-900/50">
         <td className="px-6 py-4">Zallet can't connect to node</td>
