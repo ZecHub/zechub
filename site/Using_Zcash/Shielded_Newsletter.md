@@ -8,7 +8,7 @@
 
 A shielded newsletter is a series of shielded transactions. Each output pays a tiny amount to a recipient Unified Address and carries the next slice of the note in the memo field. Zallet builds and sends those transactions. Zebra only provides chain data.
 
-The scripts live in [`site/tutorials/shieldedNewsletter`](https://github.com/ZecHub/zechub/tree/main/site/tutorials/shieldedNewsletter). They were written for an early Zallet and are not safe to run as-is against the current release. This page is the updated procedure. Checked against Zallet `v0.1.0-beta.5`, Zebra `8.0.1` and the Zallet book as of 29 December 2026.
+The scripts live in [`site/tutorials/shieldedNewsletter`](https://github.com/ZecHub/zechub/tree/main/site/tutorials/shieldedNewsletter). They were written for an early Zallet and are not safe to run as-is against the current release. This page is the updated procedure. Checked against Zallet `v0.1.0-beta.6`, Zebra `8.0.1` and the Zallet book as of 31 December 2026.
 
 ## What you need
 
