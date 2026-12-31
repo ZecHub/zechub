@@ -15,7 +15,7 @@ Zallet is currently in **beta**. It has not been fully reviewed. Breaking change
 - Zallet is a **full-node RPC wallet**, not a mobile light wallet and not a consensus node.
 - It replaces the wallet half of `zcashd`. The node half is [Zebra](Zebra_Full_Node.md) or [Zakura](Zakura_Node.md); Zallet itself works only with Zebra.
 - Written in **Rust**, dual-licensed MIT / Apache-2.0, maintained in [zcash/zallet](https://github.com/zcash/zallet).
-- Latest published release: **v0.1.0-beta.5** (17 December 2026). It follows [NU7](NU7.md) and [NU8](NU8.md), and needs `zebrad` **8.0.0 or later**.
+- Latest published release: **v0.1.0-beta.6** (30 December 2026). It follows [NU7](NU7.md) and [NU8](NU8.md), and needs `zebrad` **8.0.0 or later**.
 - Reads chain data through one backend, **zebra**: `ReadStateService` against the state directory of a `zebrad` on the same host, plus Zebra's JSON-RPC. The Zaino backend was removed in v0.1.0-beta.4.
 - Exposes a **zcashd-compatible JSON-RPC** subset. Some methods changed; some were omitted on purpose.
 - Key material is always encrypted with **age**. Transaction history, addresses, and viewing keys sit in the clear in `wallet.db`.
@@ -37,7 +37,7 @@ Zallet is currently in **beta**. It has not been fully reviewed. Breaking change
 
 Splitting the wallet out of the node means:
 
-- The node can be upgraded or replaced without moving keys. Zallet v0.1.0-beta.5 itself works only with `zebrad`: it can't read the state database of current Zakura releases.
+- The node can be upgraded or replaced without moving keys. Zallet v0.1.0-beta.6 itself works only with `zebrad`: it can't read the state database of current Zakura releases.
 - Wallet scanning and spend authority live in a process that can be locked down separately.
 - RPC semantics can evolve toward ZIP 32 accounts, Unified Addresses, and PCZTs instead of staying frozen on `zcashd` quirks.
 
@@ -104,8 +104,8 @@ Zallet is built around ZIP 32 accounts, not `zcashd`’s single implicit account
 - **Accounts** are derived from a seed with a ZIP 32 account index. Inside one Zallet instance they also have a local **UUID**. The portable identity of an account is `(seedfp, account index)`.
 - Addresses are **ZIP 316 Unified Addresses**, produced with `z_getaddressforaccount`. One account can have many diversified addresses; shielded receivers are not linkable on-chain.
 - An imported Sapling spending key (`z_importkey`) becomes its own UUID account. `z_importaddress` adds a transparent public key or redeem script, watch-only, to an existing account you name. No mnemonic covers either.
-- `z_exportviewingkey` returns a unified full viewing key for a unified address. For a Sapling address of an account derived from a mnemonic, it returns a Sapling extended full viewing key (`zxviews…`); for an imported Sapling key that export fails. Set its second parameter to `true` to get the account's unified incoming viewing key instead, which works for both and covers every pool of the account.
-- `z_importviewingkey` takes less: in v0.1.0-beta.5 it accepts only Sapling extended full viewing keys (`zxviews…` on Mainnet). A unified key, including one Zallet exported itself, fails with an error that starts "Invalid viewing key:". Support for unified full viewing keys is proposed in [zallet#1012](https://github.com/zcash/zallet/pull/1012), which is not merged yet.
+- `z_exportviewingkey` returns a unified full viewing key for a unified address. For a Sapling address of an account derived from a mnemonic, it returns a Sapling extended full viewing key (`zxviews…`); for an imported Sapling key, or an old `z_getnewaddress` address migrated from `zcashd`, that export fails. Set its second parameter to `true` to get the account's unified incoming viewing key instead, which works for both and covers every pool of the account.
+- `z_importviewingkey` takes less: in v0.1.0-beta.6 it accepts only Sapling extended full viewing keys (`zxviews…` on Mainnet). A unified key, including one Zallet exported itself, fails with an error that starts "Invalid viewing key:". Support for unified full viewing keys is proposed in [zallet#1012](https://github.com/zcash/zallet/pull/1012), which is not merged yet.
 
 `getnewaddress` is not implemented. Use `z_getnewaccount` and `z_getaddressforaccount`.
 
@@ -183,7 +183,7 @@ Reproducible images can be built with [StageX](https://codeberg.org/stagex/stage
 
 Keep `wallet.dat` for good, even after your balances look right.
 
-> **Sapling funds can be missing from your balance.** In v0.1.0-beta.5, funds on Sapling addresses made with `z_getnewaddress`, or imported with `z_importkey` or `z_importviewingkey`, show in no balance after the migration, and the migration doesn't report it ([zallet#838](https://github.com/zcash/zallet/issues/838)). Beta.5 can't spend those funds either. Both are fixed on the main branch but, as of 30 December 2026, not in a release. A wallet migrated with that newer code shows the balances, and `z_sendmany` can send the funds of addresses from `z_getnewaddress` and `z_importkey` ([zallet#1071](https://github.com/zcash/zallet/pull/1071)). Upgrading Zallet doesn't repair a wallet that beta.5 or earlier migrated. Once a newer release is out, migrate again from the original `wallet.dat` into a new data directory, and keep the old one: accounts you made in Zallet since then are not in `wallet.dat`, so the new wallet doesn't show their funds. To move them, stop the new wallet, start the old one and send them to an address of the new wallet ([zallet#1080](https://github.com/zcash/zallet/issues/1080)). Addresses from `z_importviewingkey` stay view-only. As of 30 December 2026, a pause of all Sapling transactions from 12 January 2027 is [proposed](https://forum.zcashcommunity.com/t/60414), not decided. You don't have to wait for a Zallet release: [Argos](/using-zcash/recovering-funds) 2.1.0 can sweep the Sapling spending keys in a `wallet.dat`, or a single one, to a Unified Address. In a test on 30 December 2026, on a private network with NU8 active, its command-line version moved the funds of `z_getnewaddress` and `z_importkey` addresses. It does not move transparent ZEC from a file that also has Sapling keys: [Recovering Funds](/using-zcash/recovering-funds) says how to move that. The desktop app and Mainnet were not tested. Argos leaves out addresses from `z_importviewingkey` without naming them, so compare its list with your own addresses, and keep your `wallet.dat`. See [Moving ZEC Out of Sapling](/using-zcash/moving-out-of-sapling).
+> **Sapling funds can be missing from your balance.** In v0.1.0-beta.5, funds on Sapling addresses made with `z_getnewaddress`, or imported with `z_importkey` or `z_importviewingkey`, show in no balance after the migration, and the migration doesn't report it ([zallet#838](https://github.com/zcash/zallet/issues/838)). Beta.5 can't spend those funds either. Both are fixed in v0.1.0-beta.6. A wallet migrated with v0.1.0-beta.6 shows the balances, and `z_sendmany` can send the funds of addresses from `z_getnewaddress` and `z_importkey` ([zallet#1071](https://github.com/zcash/zallet/pull/1071)). Upgrading Zallet doesn't repair a wallet that beta.5 or earlier migrated. Install v0.1.0-beta.6 or later, then migrate again from the original `wallet.dat` into a new data directory, and keep the old one: accounts you made in Zallet since then are not in `wallet.dat`, so the new wallet doesn't show their funds. To move them, stop the new wallet, start the old one and send them to an address of the new wallet ([zallet#1080](https://github.com/zcash/zallet/issues/1080)). Addresses from `z_importviewingkey` stay view-only. As of 30 December 2026, a pause of all Sapling transactions from 12 January 2027 is [proposed](https://forum.zcashcommunity.com/t/60414), not decided. Don't leave your Sapling funds until then: send them with `z_sendmany` to an Ironwood address of your own, one old address at a time ([steps](https://zcash.github.io/zallet/zcashd/index.html#moving-the-funds-of-old-sapling-addresses)). There is also a way without Zallet: [Argos](/using-zcash/recovering-funds) 2.1.0 can sweep the Sapling spending keys in a `wallet.dat`, or a single one, to a Unified Address. In a test on 30 December 2026, on a private network with NU8 active, its command-line version moved the funds of `z_getnewaddress` and `z_importkey` addresses. It does not move transparent ZEC from a file that also has Sapling keys: [Recovering Funds](/using-zcash/recovering-funds) says how to move that. The desktop app and Mainnet were not tested. Argos leaves out addresses from `z_importviewingkey` without naming them, so compare its list with your own addresses, and keep your `wallet.dat`. See [Moving ZEC Out of Sapling](/using-zcash/moving-out-of-sapling).
 
 Let `zebrad` sync to the chain tip first and keep it running. While Zallet is in beta, both migration commands refuse to run without the long flag.
 
@@ -204,7 +204,7 @@ zallet -d /path/to/zallet/datadir migrate-zcashd-wallet \
   --this-is-beta-code-and-you-will-need-to-redo-the-migration-later
 ```
 
-The official release binary includes `migrate-zcashd-wallet`; a source build needs the `zcashd-import` feature. Reading `wallet.dat` needs `db_dump` from **Berkeley DB 6.2**, the version `zcashd` used, on your `PATH`. The beta.5 Linux archive does not include it. Building Zallet from source with that feature builds a copy; keep the build directory, because Zallet runs it from there.
+The official release binary includes `migrate-zcashd-wallet`; a source build needs the `zcashd-import` feature. Reading `wallet.dat` needs `db_dump` from **Berkeley DB 6.2**, the version `zcashd` used, on your `PATH`. The beta.6 Linux archive does not include it. Building Zallet from source with that feature builds a copy; keep the build directory, because Zallet runs it from there.
 
 Step-by-step operator notes: [Migration Guide: zcashd to Zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
@@ -239,7 +239,7 @@ Zallet and **zecd** can both sit in front of Zebra. Pick Zallet when you need th
 
 - [The Zallet Book](https://zcash.github.io/zallet/)
 - [zcash/zallet on GitHub](https://github.com/zcash/zallet)
-- [Releases](https://github.com/zcash/zallet/releases) · [v0.1.0-beta.5 changelog](https://github.com/zcash/zallet/blob/v0.1.0-beta.5/CHANGELOG.md)
+- [Releases](https://github.com/zcash/zallet/releases) · [v0.1.0-beta.6 changelog](https://github.com/zcash/zallet/blob/v0.1.0-beta.6/CHANGELOG.md)
 - [JSON-RPC altered semantics](https://zcash.github.io/zallet/zcashd/json_rpc.html)
 - [ZecHub migration guide](/guides/migration-guide-zcashd-to-zebrad-zallet)
 - [ZecHub Raspberry Pi guide (Zebra + Zallet)](/guides/raspberry-pi-4-full-node)
