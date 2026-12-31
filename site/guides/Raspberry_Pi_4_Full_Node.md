@@ -43,7 +43,7 @@ sudo reboot
 ## Step 4: Install and run Zebra
 If you plan to run Zallet (Step 5 onward), use **Option C**. Zallet reads chain data straight from Zebra's state database, and the [Zallet Book](https://zcash.github.io/zallet/guide/setup.html#reading-chain-state-from-a-local-zebrad) asks for a `zebrad` built with the `indexer` feature. The Docker image and the pre-built binaries leave that feature out. Options A and B as shown here also leave Zebra's RPC and indexer ports off, so `zallet start` stops with an error such as "transport error". If you turn those ports on and `zebra_state_path` (Step 6) points at Zebra's data, Zallet starts and shows no error, but without the feature it can't look up which transaction spent a transparent output ([Zebra Book: known issues](https://zebra.zfnd.org/user/zallet.html#known-issues)). In a Regtest test without it, a restored wallet still showed the right balance after a full scan; this was not tested on Mainnet.
 
-Whichever option you pick, use Zebra 8.0.1 or newer. [NU8](/zcash-tech/nu8) activated on Mainnet at block 3,685,000 (17 December 2026), and Zebra 7 and older can't follow the chain past that height ([release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1)). Zebra 8.0.1 stops itself after block 3,777,123 (about 12 January 2027), so install a newer one before then. If you already run Zebra 7, back up `state/v29` first: Zebra 8 converts the database one way ([upgrade steps](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0)). Zallet 0.1.0-beta.5 can only read the new database format (v30).
+Whichever option you pick, use Zebra 8.0.1 or newer. [NU8](/zcash-tech/nu8) activated on Mainnet at block 3,685,000 (17 December 2026), and Zebra 7 and older can't follow the chain past that height ([release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1)). Zebra 8.0.1 stops itself after block 3,777,123 (about 12 January 2027), so install a newer one before then. If you already run Zebra 7, back up `state/v29` first: Zebra 8 converts the database one way ([upgrade steps](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0)). Zallet 0.1.0-beta.6 can only read the new database format (v30).
 
 ### Option A — Docker (recommended)
 ```bash
@@ -90,7 +90,7 @@ Start it with `zebrad start`. Its startup log lists the compiled features; `inde
 **On sync time:** expect this to take a while — commonly-cited first-sync figures (roughly 2 hours) come from reference hardware that is more powerful than a Pi 4's CPU, so your actual sync time on real Pi 4 hardware will likely run longer.
 
 ## Step 5: Install Zallet
-Zallet is currently in **beta** (0.1.0-beta.5, released 17 December 2026) — expect breaking changes, and don't treat it as production-ready custody for significant funds yet. Use beta.5 or later: it is the first release that follows NU8. If you already run beta.4, save a copy of the wallet with `zallet -d /mnt/zcash-data/zallet backup <file>` before you upgrade, because beta.4 cannot open the wallet database once beta.5 has opened it.
+Zallet is currently in **beta** (0.1.0-beta.6, released 30 December 2026) — expect breaking changes, and don't treat it as production-ready custody for significant funds yet. Use beta.5 or later: it is the first release that follows NU8. If you already run beta.4, save a copy of the wallet with `zallet -d /mnt/zcash-data/zallet backup <file>` before you upgrade, because beta.4 cannot open the wallet database once beta.5 has opened it.
 
 ### Option A — Docker (recommended)
 ```bash
@@ -98,7 +98,7 @@ docker pull zodlinc/zallet:latest
 ```
 This image supports ARM64 (via a Nix-based build) and runs from a minimal, shell-less filesystem — pass configuration and data paths explicitly via `--datadir` and volume mounts (see Step 6).
 
-If you are importing a zcashd wallet (Step 9), use Option B instead. The import needs a tool called `db_dump`, which the beta.5 Docker image does not include.
+If you are importing a zcashd wallet (Step 9), use Option B instead. The import needs a tool called `db_dump`, which the 0.1.0-beta.6 Docker image does not include ([a later release will](https://github.com/zcash/zallet/pull/1069)).
 
 ### Option B — Build from source
 ```bash
@@ -151,7 +151,7 @@ Zallet encrypts all key material using `age`/`rage`:
 zallet -d /mnt/zcash-data/zallet generate-encryption-identity -p
 cargo install rage   # reads the exported recovery phrase in Step 8
 ```
-Choose a passphrase when asked; it can't be empty. **Save it: you cannot recover the identity file without it.** Don't make the identity with `rage-keygen` 0.13.0 and its default settings: Zallet 0.1.0-beta.5 can't read that newer key type ([zallet#1051](https://github.com/zcash/zallet/issues/1051)).
+Choose a passphrase when asked; it can't be empty. **Save it: you cannot recover the identity file without it.** Don't make the identity with `rage-keygen` 0.13.0 and its default settings: Zallet 0.1.0-beta.6 can't read that newer key type ([zallet#1051](https://github.com/zcash/zallet/issues/1051)).
 
 ## Step 8: Initialize and start the wallet
 Importing a zcashd wallet? Run only `init-wallet-encryption` here, then do Step 9, then come back for the backup and `start`.
