@@ -14,7 +14,7 @@
 - `gpg` reports the **subkey** that signed a file, not the primary key named in announcements. A fingerprint that looks wrong is usually a subkey, not an attack.
 - If verification fails, do not run the binary.
 
-*Verified against Zebra `v8.0.1` and Zallet `v0.1.0-beta.5` on 2026-12-29.*
+*Verified against Zebra `v8.0.1` and Zallet `v0.1.0-beta.6` on 2026-12-31.*
 
 ## Why this matters more for Zcash
 
@@ -271,22 +271,22 @@ Zallet publishes a different set of assets:
 Download the archive and its signature:
 
 ```bash
-BASE=https://github.com/zcash/zallet/releases/download/v0.1.0-beta.5
-curl -sLO $BASE/zallet-v0.1.0-beta.5-linux-amd64.tar.gz
-curl -sLO $BASE/zallet-v0.1.0-beta.5-linux-amd64.tar.gz.asc
+BASE=https://github.com/zcash/zallet/releases/download/v0.1.0-beta.6
+curl -sLO $BASE/zallet-v0.1.0-beta.6-linux-amd64.tar.gz
+curl -sLO $BASE/zallet-v0.1.0-beta.6-linux-amd64.tar.gz.asc
 ```
 
 Run the verification *first*, with no key imported:
 
 ```bash
-gpg --verify zallet-v0.1.0-beta.5-linux-amd64.tar.gz.asc \
-             zallet-v0.1.0-beta.5-linux-amd64.tar.gz
+gpg --verify zallet-v0.1.0-beta.6-linux-amd64.tar.gz.asc \
+             zallet-v0.1.0-beta.6-linux-amd64.tar.gz
 ```
 
 Real output:
 
 ```
-gpg: Signature made Thu 17 Dec 2026 02:47:21 AM UTC
+gpg: Signature made Wed 30 Dec 2026 09:35:57 PM UTC
 gpg:                using RSA key 1FE99324758F296718B457067F4BBBBA23F0617F
 gpg:                issuer "sysadmin@zodl.com"
 gpg: Can't check signature: No public key
@@ -301,14 +301,14 @@ This is not a failure. It tells you a signature exists and names exactly which k
 ```bash
 curl -sL https://apt.z.cash/zodl.asc -o zodl.asc
 gpg --import zodl.asc
-gpg --verify zallet-v0.1.0-beta.5-linux-amd64.tar.gz.asc \
-             zallet-v0.1.0-beta.5-linux-amd64.tar.gz
+gpg --verify zallet-v0.1.0-beta.6-linux-amd64.tar.gz.asc \
+             zallet-v0.1.0-beta.6-linux-amd64.tar.gz
 ```
 
 Real output:
 
 ```
-gpg: Signature made Thu 17 Dec 2026 02:47:21 AM UTC
+gpg: Signature made Wed 30 Dec 2026 09:35:57 PM UTC
 gpg:                using RSA key 1FE99324758F296718B457067F4BBBBA23F0617F
 gpg:                issuer "sysadmin@zodl.com"
 gpg: Good signature from "Zcash Open Development Lab (ZODL) (Dallas, Texas) <sysadmin@zodl.com>" [unknown]
@@ -494,4 +494,4 @@ Verification works differently once you leave direct downloads.
 
 ---
 
-*Commands in this page were run against Zebra `v8.0.1` and Zallet `v0.1.0-beta.5` on 2026-12-29. The PowerShell commands were run in PowerShell 7.7.1 on Linux, not on Windows. The macOS commands were not run on a Mac. Release tooling changes: if output differs from what is shown here, trust your own run and please open a PR.*
+*Commands in this page were run against Zebra `v8.0.1` and Zallet `v0.1.0-beta.6` on 2026-12-31. The PowerShell commands were run in PowerShell 7.7.1 on Linux, not on Windows. The macOS commands were not run on a Mac. Release tooling changes: if output differs from what is shown here, trust your own run and please open a PR.*
