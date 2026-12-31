@@ -9,6 +9,13 @@ ZecHub does not endorse any particular exchange service, please do your own rese
 Each `###` heading below is one card on https://zechub.wiki/using-zcash/centralizedswaps.
 Add, edit, or remove a block here; the wiki picks it up from this file.
 
+### Crypto Dispensers
+
+- Website: https://www.cryptodispensers.com/swap-zcash
+- Description: Swap BTC, ETH, SOL, stablecoins and other coins to or from ZEC without an account. ZEC is paid to transparent addresses, so shield it after it arrives. Swaps are carried out by Changelly, which may ask for more information on some swaps.
+
+___
+
 ### LetsExchange
 
 <img src="/content-images/1500x500-1-9d3b008870.webp" alt="LetsExchange" width="200" height="100"/>
