@@ -1,19 +1,16 @@
 #!/bin/bash
 
-# HISTORICAL -- part of the Magic-Wormhole memo demo, which no longer runs.
+# Sending side of the Magic-Wormhole memo demo. It only calls wormhole: pick
+# a code, run this, then send the code as a shielded memo to the receiver,
+# who reads it with receiveOwlsWormhole.sh (Zallet).
 #
-# This helper itself only calls wormhole. The receiving side of the demo,
-# receiveOwlsWormhole.sh, drives zcashd through zcash-cli, and zcashd reached
-# its automatic End-of-Support halt on 18 July 2026, so the workflow this
-# helper supports cannot be completed as written.
+# Usage: bash shieldData.sh <code> <file>
 #
-# Kept as a record of the Magic-Wormhole memo demo. For reading memos with
-# Zallet see:
-#   https://zechub.wiki/using-zcash/zallet-quick-reference-guide
+# Guide: https://zechub.wiki/using-zcash/memos
 
 code="${1}"   #1 represent 1st argument
-myfile="${2}"   #1 represent 1st argument
+myfile="${2}"   #2 represent 2nd argument
 
-output=$(wormhole send --code $code $myfile)
+output=$(wormhole send --code "$code" "$myfile")
 
 echo $output
