@@ -86,7 +86,7 @@ Validation and indexing are different jobs.
 
 ### Zaino (what Z3 ships)
 
-Zaino reads Zebra and serves a lightwalletd-compatible gRPC API plus a JSON-RPC proxy. Zallet does **not** need the standalone Zaino container: the beta.1 that Z3 pins embeds Zaino libraries and talks to Zebra over JSON-RPC, and from beta.4 on, Zallet reads Zebra's state files directly. It still needs Zebra's JSON-RPC and indexer ports (`rpc.listen_addr` and `rpc.indexer_listen_addr`), and stops at startup if either is off. [Zallet's guide](https://github.com/zcash/zallet/blob/v0.1.0-beta.5/book/src/guide/installation/README.md) also asks for a Zebra built with the `indexer` feature, which the official binaries and Docker images don't have. Start standalone Zaino when you want external light wallets, explorers, or faucets:
+Zaino reads Zebra and serves a lightwalletd-compatible gRPC API plus a JSON-RPC proxy. Zallet does **not** need the standalone Zaino container: the beta.1 that Z3 pins embeds Zaino libraries and talks to Zebra over JSON-RPC, and from beta.4 on, Zallet reads Zebra's state files directly. It still needs Zebra's JSON-RPC and indexer ports (`rpc.listen_addr` and `rpc.indexer_listen_addr`), and stops at startup if either is off. [Zallet's guide](https://github.com/zcash/zallet/blob/v0.1.0-beta.6/book/src/guide/installation/README.md) also asks for a Zebra built with the `indexer` feature, which the official binaries and Docker images don't have. Start standalone Zaino when you want external light wallets, explorers, or faucets:
 
 ```bash
 docker compose --env-file .env.mainnet --profile indexer up -d
