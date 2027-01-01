@@ -98,14 +98,14 @@ Each Zakura release has a last supported Mainnet height, written into its code, 
 | v0.4.4, chart 0.27.0 default | 1.10.0 | 3,728,739 |
 | v0.4.5, chart 0.28.0 default | 1.11.0 | 3,752,904 |
 
-NU8 activated at block 3,685,000 on December 17, 2026, and Zakura 1.10.0 is the first release that follows it, so a build that embeds 1.9.x can't serve Mainnet any more. Mainnet produces about 3,456 blocks a day (25-second blocks since NU7). On January 1, 2027 the chain was near block 3,736,500: past the 1.10.0 limit, and about 16,400 blocks (under five days) before the limit of [Zakura 1.11.0](https://github.com/zakura-core/zakura/releases/tag/v1.11.0) (December 23, 2026).
+NU8 activated at block 3,685,000 on December 17, 2026, and Zakura 1.10.0 is the first release that follows it, so a build that embeds 1.9.x can't serve Mainnet any more. Mainnet produces about 3,456 blocks a day (25-second blocks since NU7). On January 1, 2027 the chain was near block 3,736,500: past the 1.10.0 limit, and about 16,400 blocks (under five days) before the limit of [Zakura 1.11.0](https://github.com/zakura-core/zakura/releases/tag/v1.11.0) (December 23, 2026). [Zakura 1.11.1](https://github.com/zakura-core/zakura/releases/tag/v1.11.1) (January 1, 2027) is supported until block 3,773,636, around January 10, 2027; no ztreamer release or chart embeds it yet.
 
 What to do:
 
 * Check which Zakura version your ztreamer build embeds: the `zakurad` line in ztreamer's [`Cargo.toml`](https://github.com/zcashlabs/ztreamer/blob/main/Cargo.toml).
 * Watch the [Zakura releases](https://github.com/zakura-core/zakura/releases). A node logs "Your Zakura release is too old and it will stop running" about three days before its limit.
 * Upgrade the chart (or `image.ref`) when ztreamer moves to a new Zakura release, or rebuild your own image.
-* In `remote` mode Zakura is a separate image, so you update `zakura.image.ref` on its own.
+* In `remote` mode Zakura is a separate image, so you update `zakura.image.ref` on its own (for example to `zakuracore/zakura:1.11.1`).
 
 ## Deployment modes
 
