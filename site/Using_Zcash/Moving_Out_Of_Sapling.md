@@ -30,6 +30,14 @@ A Unified Address (`u1...`) can include a Sapling receiver too, so using one doe
 
 ZEC in Ironwood, Orchard or a transparent address is not part of this proposal.
 
+If your ZEC is not in a wallet app:
+
+- **On an exchange:** the exchange has to take care of it, not you. If you withdraw, use a `u1` or `t1` address, because new ZEC cannot go to a `zs` address anymore
+- **On a Ledger, Trezor or Keystone:** these do not hold Sapling ZEC, unless you used the old Zondax app on a Ledger
+- **On a Ledger with the old Zondax app:** Zkool can still move it if you type in the Ledger's seed phrase and turn on "Zondax Ledger Seed (Sapling)" under Advanced Options. That ends the Ledger's protection for every coin on it, so move your other coins to a new seed phrase first ([details](https://canishield.app/sapling))
+- **In a FROST multisig:** the Zcash Foundation [asks you to move it out now](https://forum.zcashcommunity.com/t/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs-updated/60479), whichever pool it is in. Use the wallet version you have if it can still send, because an update may remove FROST
+- **Only a seed phrase left:** see "Find your ZEC with only a seed phrase" further down
+
 ## What is proposed
 
 On December 22, 2026, ten Zcash organizations [proposed](https://forum.zcashcommunity.com/t/proposal-to-disable-sapling-withdrawals-on-jan-12th-until-quantum-recovery-goes-live/60414) pausing Sapling withdrawals from January 12, 2027. Sapling uses a different kind of elliptic curve from Orchard and Ironwood, and the best known attacks on that kind have improved quickly since November. The Zcash Foundation says it knows of no active attack and that the known ones are impractical today, so the pause is a precaution. Sapling would reopen once a quantum-safe recovery method is live.
@@ -84,6 +92,20 @@ Start here first if this is you, because recovery may not cover these keys.
 
 Follow the full steps in [Recovering Funds](/using-zcash/recovering-funds).
 
+## Find your ZEC with only a seed phrase
+
+A seed phrase does not say where your ZEC is. An app has to search for it, and it can show zero while the ZEC is still there.
+
+1. **Pick an app that takes your phrase.** ZODL 3.25 or later takes 12, 18 or 24 words. For 15 or 21 words, use Zkool or Argos.
+2. **Enter an early [birthday height](/using-zcash/wallet-birthday-height).** The app skips every block before it. If you leave the field empty in Zkool, it starts from today and finds nothing old. Block 419,200 covers everything that was ever in Sapling, but it takes the longest.
+3. **Let it sync, then look for Sapling.** In ZODL, tap your balance. In Zkool, look under Pool Balances. If there is ZEC in Sapling, move it as described above.
+
+Still zero? Check these before you give up:
+
+- **A phrase from zcashd:** it does not bring back zcashd's `zs` addresses in ZODL, Zkool or Argos. Look for the `wallet.dat` file and open that in Argos
+- **A phrase from Zecwallet Lite:** use Argos, because other apps can miss some of its addresses
+- **A phrase with more than one account:** restore it again in Zkool with [another Account Index](/using-zcash/recovering-funds#restoring-a-seed-from-a-different-wallet)
+
 ## Stay safe
 
 Deadlines attract scammers.
@@ -98,6 +120,7 @@ Deadlines attract scammers.
 - [The Sapling pause poll (Zcash Foundation)](https://zfnd.org/the-sapling-pause-poll)
 - [ZIP 219: Disabling Addition of New Value to the Sapling Chain Value Pool](https://zips.z.cash/zip-0219)
 - [ZODL 3.24.0 for Android: changelog](https://github.com/zodl-inc/zodl-android/blob/3.24.0-4530/CHANGELOG.md)
+- [ZODL 3.25.0 for Android: changelog](https://github.com/zodl-inc/zodl-android/blob/3.25.0-4637/CHANGELOG.md)
 - [ZODL for iPhone: App Store version history](https://apps.apple.com/us/app/zodl-zcash-wallet/id1672392439)
 - [Zkool changelog](https://github.com/hhanh00/zkool2/blob/main/CHANGELOG.md)
 - [Cake Wallet: Ironwood migration](https://docs.cakewallet.com/cryptos/zcash/ironwood-migration)
@@ -105,6 +128,8 @@ Deadlines attract scammers.
 - [Nozy: Sapling to Ironwood source code](https://github.com/LEONINE-DAO/Nozy-wallet/blob/v2.4.10/src/sapling_tx.rs)
 - [Zingo PC 3.1.1 release notes](https://github.com/zingolabs/zingo-pc/releases/tag/zingo-pc-3.1.1-210)
 - [Can I Shield: per-wallet notes with sources](https://canishield.app/sapling), kept by the author of this page
+- [FROST on Zcash: stop new deployments and move funds out (Zcash Foundation)](https://forum.zcashcommunity.com/t/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs-updated/60479)
+- [zcashd: how it makes `zs` addresses (source code)](https://github.com/zcash/zcash/blob/v6.20.0/src/wallet/wallet.cpp#L118-L183)
 
 ## Related pages
 
