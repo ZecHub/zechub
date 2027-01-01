@@ -1,77 +1,155 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/guides/Visualizing_Zcash_Addresses.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/guides/Visualizing_Zcash_Addresses.md)
 
 # Візуалізація адрес Zcash
 
-Якщо ви вперше дізнаєтеся про Zcash, то одразу зрозумієте, що існує два типи транзакцій [](https://zechub.wiki/using-zcash/transactions): *прозорі [transparent]* та *захищені [shielded]*.
-Крім того, якщо ви стежили за останніми розробками в екосистемі Zcash, то, можливо, вже дізналися про [Уніфіковані адреси](https://zips.z.cash/zip-0316), або UA.
-Коли люди в індустрії Zcash говорять про *захищені* транзакції, вони мають на увазі транзакції з адресами, закодованими для протоколів Sapling або Orchard.
-UA створені для того, щоб об’єднати *будь-який* тип захищеної чи прозорої транзакції в одну адресу. Це узагальнення є ключем до спрощення UX у майбутньому. Мета цього посібника — доповнити розуміння UA наочними прикладами.
+## Коротко
 
-## Типи адрес Zcash
+- Префікс указує на тип адреси: `t1` — прозора, `zs` — Sapling, а `u1` — уніфікована.
+- Уніфікована адреса (UA) містить один або кілька приймачів. Що більше приймачів, то довша адреса й щільніший QR-код.
+- П’ять уніфікованих адрес на цій сторінці виглядають непов’язаними, але в них використовуються різні комбінації тих самих трьох приймачів.
+- За виглядом `u1` адреси неможливо визначити, які приймачі вона містить. Її має декодувати програмне забезпечення.
+- Окремої Ironwood адреси немає. Тепер гаманці надсилають платежі для приймача Orchard до пулу Ironwood, а наявні уніфіковані адреси й далі працюють.
+- Наведені тут адреси — приклади. Не надсилайте на них ZEC.
 
-Наразі використовуються три основні типи адрес. До них належать:
+## Основне пояснення
 
-* прозорі
+Zcash підтримує прозорі, захищені та змішані [транзакції](/using-zcash/transactions). Повністю захищена транзакція в межах одного пулу приховує відправника, отримувача й суму. Транзакції з прозорими адресами розкривають частину або всю цю інформацію, а переміщення коштів між захищеними пулами розкриває суму.
 
-![img1](/content-images/219261771-a9957ec3-2841-4073-9cfd-1db9d6-574fc930f0.webp)
+Уніфікована адреса, визначена в [ZIP 316](https://zips.z.cash/zip-0316), може містити прозорі й захищені приймачі. Приймач — це частина адреси, яка вказує гаманцю, як надіслати вам платіж за допомогою певного протоколу.
 
-* Sapling
+### Три основні типи адрес
 
-![img2](/content-images/219261784-1a617e70-f588-4eed-96bf-f0789d-e10ebfc543.webp)
+#### Прозора
 
-* Уніфікована адреса (повна)
+![QR code of a transparent address that starts with t1](/content-images/219261771-a9957ec3-2841-4073-9cfd-1db9d6-574fc930f0.webp)
 
-![img3](/content-images/219261794-bcc79db6-4dc6-4c6a-867b-3717b8-a3650f8968.webp)
+35 символів:
 
+`t1goiSyw2JinFCmUnfiwwp72LEZzD42TyYu`
 
-Насамперед зверніть увагу, що довжина кожного типу адреси відрізняється. Це можна побачити за кількістю символів у рядку адреси *або* за відповідними QR-кодами. Що довша адреса, то більше QR-код віддаляється, щоб умістити більше даних у квадрат.
+#### Sapling
 
-* `t1goiSyw2JinFCmUnfiwwp72LEZzD42TyYu` має 35 символів
-* `zs1cpf4prtmnqpg6x2ngcrwelu9a39z9l9lqukq9fwagnaqrknk34a7n3szwxpjuxfjdxkuzykel53` має 78 символів
-* `u1ckeydud0996ftppqrnpdsqyeq4e57qcyjr4raht4dc8j3njuyj3gmm9yk7hq9k88cdkqfuqusgpcpjfhwu3plm2vrd32g8du78kzkm5un357r4vkhz4vhxd4yfl8zvszk99cmsc89qv4trd7jzkcs8h6lukzgy25j8cv76p0g603nrrg6yt6cxsh2v8rmkasskd69ylfyphhjyv0cxs` має 213 символів
+![QR code of a Sapling address that starts with zs1](/content-images/219261784-1a617e70-f588-4eed-96bf-f0789d-e10ebfc543.webp)
 
-По-друге, зверніть увагу на префікс кожного рядка адреси: прозорі адреси починаються з *t*, Sapling — з *zs*, а UA — з *u1*.
+78 символів:
 
-Важливо зазначити:
+`zs1cpf4prtmnqpg6x2ngcrwelu9a39z9l9lqukq9fwagnaqrknk34a7n3szwxpjuxfjdxkuzykel53`
 
-#### "Адреси платежів Orchard не мають окремого кодування у вигляді рядка. Натомість ми визначаємо "уніфіковані адреси", які можуть об’єднувати адреси різних типів, зокрема Orchard. Уніфіковані адреси мають людиночитану частину "u" у Mainnet, тобто їхній префікс — "u1". "
+#### Уніфікована, з усіма трьома приймачами
 
-## Ресивери уніфікованих адрес
+![QR code of a unified address with transparent, Sapling, and Orchard receivers](/content-images/219261794-bcc79db6-4dc6-4c6a-867b-3717b8-a3650f8968.webp)
 
-Як обговорюється [тут](https://medium.com/@hanh425/transaction-privacy-78f80f9f175e), можна створювати UA з різними ресиверами — певними комбінаціями типів адрес transparent, Sapling та Orchard.
-Окрім повної UA, ось найпоширеніші варіанти, які можна зустріти:
+213 символів:
 
-* transparent + Sapling
+`u1ckeydud0996ftppqrnpdsqyeq4e57qcyjr4raht4dc8j3njuyj3gmm9yk7hq9k88cdkqfuqusgpcpjfhwu3plm2vrd32g8du78kzkm5un357r4vkhz4vhxd4yfl8zvszk99cmsc89qv4trd7jzkcs8h6lukzgy25j8cv76p0g603nrrg6yt6cxsh2v8rmkasskd69ylfyphhjyv0cxs`
 
-![img4](/content-images/219267475-38ad1419-0aac-4205-b18e-687328-46b8f12f80.webp)
+Для зберігання довшої адреси QR-коду потрібно більше модулів (маленьких квадратів). За незмінного розміру друку кожен квадрат стає меншим.
 
-* transparent + Orchard
+Orchard і Ironwood не мають власних форматів адрес. Приймач Orchard завжди міститься всередині уніфікованої адреси, а платежі на нього тепер надходять до пулу Ironwood.
 
+### Ті самі приймачі в різних комбінаціях
 
-![img5](/content-images/219267496-90db21ff-f4e1-4a50-8f2a-1a71d9-7423486eb5.webp)
+Гаманець може вибрати, які приймачі включити. У чотирьох адресах нижче повторно використано приймачі з наведеної вище адреси завдовжки 213 символів.
 
-* Sapling + Orchard
+#### Прозорий і Sapling
 
+![QR code of a unified address with transparent and Sapling receivers](/content-images/219267475-38ad1419-0aac-4205-b18e-687328-46b8f12f80.webp)
 
-![img6](/content-images/219267520-6b731ec2-e911-4469-acc5-c39d4a-a89ba01b88.webp)
+141 символ:
 
-* Orchard
-  
-![img7](/content-images/219267538-1a748fff-4034-4559-96ac-182723-3d69e23dac.webp)
+`u13qutpuktq026dwczvxmnh8mxdacsjx3kg2rrhzgns8zsty53t9y0hqp5d440zc9w7z7zkkjqw8dq0uuc0mkt883464mq8mkys7l4xjnhylh7u3u02ukknurm5yxerqlf500y2atq28e`
 
-Насамперед зауважте, що всі ці UA походять від одного й того самого приватного ключа! По-друге, зверніть увагу на довжину кожного типу UA:
+#### Прозорий і Orchard
 
-* t+s `u13qutpuktq026dwczvxmnh8mxdacsjx3kg2rrhzgns8zsty53t9y0hqp5d440zc9w7z7zkkjqw8dq0uuc0mkt883464mq8mkys7l4xjnhylh7u3u02ukknurm5yxerqlf500y2atq28e` 141 символ
-* t+o `u1yvwppp7ann6n3pgkysdu0spvr50w4jf4jwgme3c8x8fp4av59rupgvdd3fddc3f2cwrk3ghs5lxt87ggj8cvjuzcrf4jkejwlu9pc83gk2vtx03ucqcc3ed0furcuypqs6d6swu3nws` 141 символ
-* s+o `u1dq8kg78fgpjsc7dn2ynpdzc8xu99wra0jec4jy30rjqk5frsj62qtgqcu9nn0j8g352phlwprshancgxcuhdcclx0wxtvqylhmuegas7ul8hwnwggy727l05pyujuywtnn4nkfznctaelpkcrqcm9cxhkgv3t9jtrvgym7la5varrmzc` 178 символів
-* o   `u1cysntkxwt0h4sahp7rhj7u27pgc2ga7685ekf65g0d5ht5glkfm4zkumhvkd2zg2pdrgv3mrwq2x3vw2yl5u7zef3cr2nqwrzu7v2dsa` 106 символів
+![QR code of a unified address with transparent and Orchard receivers](/content-images/219267496-90db21ff-f4e1-4a50-8f2a-1a71d9-7423486eb5.webp)
 
-По-третє, зверніть увагу, що кожна UA має трохи інший вигляд! Перевага UA — це *вибір*, який вони надають кінцевим користувачам. Якщо в майбутньому знадобиться новий протокол, UA будуть до цього готові.
+141 символ:
 
-## Джерела
+`u1yvwppp7ann6n3pgkysdu0spvr50w4jf4jwgme3c8x8fp4av59rupgvdd3fddc3f2cwrk3ghs5lxt87ggj8cvjuzcrf4jkejwlu9pc83gk2vtx03ucqcc3ed0furcuypqs6d6swu3nws`
 
-https://zcash.github.io/orchard/design/keys.html
+#### Sapling і Orchard
 
-https://medium.com/@hanh425/transaction-privacy-78f80f9f175e
+![QR code of a unified address with Sapling and Orchard receivers](/content-images/219267520-6b731ec2-e911-4469-acc5-c39d4a-a89ba01b88.webp)
+
+178 символів:
+
+`u1dq8kg78fgpjsc7dn2ynpdzc8xu99wra0jec4jy30rjqk5frsj62qtgqcu9nn0j8g352phlwprshancgxcuhdcclx0wxtvqylhmuegas7ul8hwnwggy727l05pyujuywtnn4nkfznctaelpkcrqcm9cxhkgv3t9jtrvgym7la5varrmzc`
+
+#### Лише Orchard
+
+![QR code of a unified address with only an Orchard receiver](/content-images/219267538-1a748fff-4034-4559-96ac-182723-3d69e23dac.webp)
+
+106 символів:
+
+`u1cysntkxwt0h4sahp7rhj7u27pgc2ga7685ekf65g0d5ht5glkfm4zkumhvkd2zg2pdrgv3mrwq2x3vw2yl5u7zef3cr2nqwrzu7v2dsa`
+
+### Порівняння всіх семи
+
+| Тип адреси | Прозора | Sapling | Orchard | Символи |
+|---|---|---|---|---|
+| Прозора | Так | Ні | Ні | 35 |
+| Sapling | Ні | Так | Ні | 78 |
+| Уніфікована | Так | Так | Так | 213 |
+| Уніфікована | Так | Так | Ні | 141 |
+| Уніфікована | Так | Ні | Так | 141 |
+| Уніфікована | Ні | Так | Так | 178 |
+| Уніфікована | Ні | Ні | Так | 106 |
+
+Дві уніфіковані адреси мають однакову довжину, оскільки приймачі Sapling і Orchard мають однаковий розмір — по 43 байти. Прозорий приймач займає 20 байтів.
+
+Окремі адреси теж збігаються. Декодувавши адресу завдовжки 213 символів, ви знайдете ті самі прозорий і Sapling приймачі, які закодовано в адресах `t1` і `zs1`.
+
+### Куди надходить платіж із Ironwood
+
+Гаманець відправника використовує найкращий із підтримуваних приймачів: спершу Orchard, потім Sapling, а далі прозорий. У 2026 році два оновлення змінили пул, до якого надходять кошти:
+
+| Приймач | Куди надходить новий платіж |
+|---|---|
+| Orchard | До пулу Ironwood, починаючи з NU6.3, 28 липня 2026 року ([ZIP 326](https://zips.z.cash/zip-0326)) |
+| Sapling | До пулу Sapling, але лише з коштів, які вже є в ньому, починаючи з NU8, 17 грудня 2026 року ([ZIP 219](https://zips.z.cash/zip-0219)) |
+| Прозорий | До прозорого пулу, де платіж є відкритим |
+
+[Ironwood](/zcash-tech/ironwood) — це нинішній основний захищений пул. Формати адрес не змінювалися ([ZIP 229](https://zips.z.cash/zip-0229)), тому приклади на цій сторінці, створені до оновлення, досі актуальні.
+
+- **Якщо ваша уніфікована адреса містить приймач Orchard,** ви можете й надалі нею користуватися. Оновлюйте гаманець, щоб він міг знаходити платежі, які надходять у Ironwood.
+- **Якщо вона містить лише прозорі приймачі та приймачі Sapling,** вона не може отримувати захищені платежі з коштів Ironwood. Створіть нову адресу з приймачем Orchard за допомогою оновленого гаманця. У ZIP 219 також рекомендовано, щоб гаманці не включали приймачі Sapling до нових уніфікованих адрес.
+
+Старий пул Orchard призначений лише для витрачання. Якщо у вашому гаманці там іще є кошти, скористайтеся функцією міграції, щоб перемістити їх до Ironwood. Сума, яку ви перемістите, буде відкритою.
+
+### Чому схожі адреси мають такий різний вигляд
+
+Перш ніж уніфіковану адресу записують як текст, її вміст проходить етап перемішування під назвою F4Jumble. Невелика зміна вмісту змінює весь рядок. Тому після `u1` п’ять прикладів не мають нічого спільного, хоча використовують спільні приймачі.
+
+Перемішування нічого не приховує. Будь-хто може декодувати уніфіковану адресу й прочитати її приймачі. Якщо ви дасте двом людям адреси зі спільним приймачем, вони зможуть порівняти їх і дізнатися, що обидві належать вам. Попросіть гаманець створити для кожної людини нову адресу з новими приймачами.
+
+Інструкції з декодування дивіться в розділі [Перевірка уніфікованої адреси (ZIP 316)](/zcash-tech/unified-addresses).
+
+## Візуальна аналогія
+
+Уявіть зв’язку, на якій до трьох ключів запечатані всередині непрозорої коробки. За розміром коробки можна здогадатися, скільки в ній ключів, але не видно, які саме. Дві коробки можуть виглядати зовсім по-різному, але містити копії одного й того самого ключа.
+
+Коробка — це уніфікована адреса, а ключі — її приймачі.
+
+## Поширені помилки
+
+- **Оцінювати приватність за префіксом `u1`.** Адреса може містити прозорий приймач, а платіж на нього є відкритим.
+- **Вважати, що різні рядки означають різні гаманці.** Уніфіковані адреси, які виглядають непов’язаними, можуть містити однакові приймачі.
+- **Шукати адресу Ironwood.** Ironwood використовує приймач Orchard всередині уніфікованої адреси. Адреса `u1` виглядає так само, як і до оновлення.
+
+## Ресурси
+
+- [ZIP 316: Уніфіковані адреси та уніфіковані ключі перегляду](https://zips.z.cash/zip-0316)
+- [ZIP 229: Формат транзакції версії 6](https://zips.z.cash/zip-0229), про Ironwood і формати адрес
+- [ZIP 326: Наслідки NU6.3 для гаманців](https://zips.z.cash/zip-0326) (Чернетка)
+- [ZIP 219: Заборона додавання нової вартості до пулу вартості ланцюга Sapling](https://zips.z.cash/zip-0219) (Статус чернетки, діє в Mainnet із NU8)
+- [Orchard примітки щодо дизайну: Ключі й адреси](https://zcash.github.io/orchard/design/keys.html)
+- [Приватність транзакцій](https://medium.com/@hanh425/transaction-privacy-78f80f9f175e), автор Hanh Huynh Huu, 2022
+
+## Пов’язані сторінки
+
+- [Уніфіковані адреси](/using-zcash/unified-addresses): як користуватися уніфікованою адресою щодня.
+- [Уніфіковані адреси (технічний опис)](/zcash-tech/unified-addresses): як кодується формат і як його перевірити.
+- [Zcash Адреси](/zero-to-zero-knowledge/zcash-addresses): вступ до типів адрес для початківців.
+- [Ironwood](/zcash-tech/ironwood): нинішній основний захищений пул і причини його створення.
+- [Захищені пули](/using-zcash/shielded-pools): для чого потрібен кожен пул і який у нього поточний статус.
+- [Orchard](/zcash-tech/orchard): протокол, що лежить в основі приймача Orchard.
