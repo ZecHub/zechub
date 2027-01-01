@@ -1,6 +1,6 @@
 # <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" alt="lock icon"/> Banye na Zcash
 
-<span className="inline-flex items-center gap-[6px]"><span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></spanỌkwa etiti - nkeji 7</span>
+<span className="inline-flex items-center gap-[6px]"><span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>Ọkwa etiti - nkeji 7</span>
 
 Banye site n’ịgosipụta na ị na-achịkwa Zcash Adreesị akpa ego [address], kama iji paswọọdụ. Ebe adreesị nke e chebere echebe [shielded] na-ezochi ego fọdụrụ na akụkọ ihe mere eme, igosi na ị na-achịkwa ya anaghị ekpughe ego gị. E nwere ụzọ abụọ a na-eji ugbu a: ịbinye aka n’ihe ịma aka, ma ọ bụ izipu Kwụọ ụhwo [payment] nke e chebere echebe nwere koodu n’ime memo. Usoro a ka dị ọhụrụ, enweghịkwa ọkọlọtọ akwadoro, mmejuputa dị iche iche anaghịkwa arụkọ ọrụ ọnụ.
 

@@ -4,7 +4,7 @@
 
 ## Γρήγορες απαντήσεις
 
-<FaqGlance items='[{"label":"Αγορά ZEC","text":"Σε ανταλλακτήρια, DEX ή πλατφόρμες swap.","href":"#how-can-i-acquire-zcash"},{"label":"Ιδιωτικότητα","text":"Οι θωρακισμένες συναλλαγές κρύβουν τον αποστολέα, το ποσό και τον παραλήπτη.","href":"#is-zcash-really-private"},{"label":"zcashd","text":"Αποσύρθηκε. Τρέξε Zebra, Zaino και Zallet αντ' αυτού.","href":"#zcashd-stopped-working-what-do-i-run-now"},{"label":"Ironwood","text":"Ενεργό από τις 28 Ιουλίου 2026. Τα θωρακισμένα κεφάλαια ίσως χρειαστεί να μετακινηθούν.","href":"#what-is-ironwood-and-do-i-need-to-do-anything"}]' />
+<FaqGlance items='[{"label":"Αγορά ZEC","text":"Σε ανταλλακτήρια, DEX ή πλατφόρμες swap.","href":"#how-can-i-acquire-zcash"},{"label":"Ιδιωτικότητα","text":"Οι θωρακισμένες συναλλαγές κρύβουν τον αποστολέα, το ποσό και τον παραλήπτη.","href":"#is-zcash-really-private"},{"label":"zcashd","text":"Αποσύρθηκε. Τρέξε Zebra, Zaino και Zallet αντ’ αυτού.","href":"#zcashd-stopped-working-what-do-i-run-now"},{"label":"Ironwood","text":"Ενεργό από τις 28 Ιουλίου 2026. Τα θωρακισμένα κεφάλαια ίσως χρειαστεί να μετακινηθούν.","href":"#what-is-ironwood-and-do-i-need-to-do-anything"}]' />
 
 ## Τα βασικά
 

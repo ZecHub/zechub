@@ -6,7 +6,7 @@
 
 Pepper Sync, Zingo Labs tarafından geliştirilen ve pepper-sync Rust paketi olarak yayımlanan Zingo cüzdanının eşzamanlama motorudur (synchronization engine). Korumalı bakiyelerinizi ve işlemlerinizi blokları tarayarak bulur, ancak Zincir’i baştan sona okumaz. Öncelik sırasına göre tarama yapar; böylece harcama açısından önemli olanlar önce işlenir.
 
-<FaqGlance items='[{"label":"Tarama","text":"Doğrusal olmayan: Blok aralıklarına öncelik atanır ve en yüksek öncelikli aralık önce işlenir"},{"label":"Eşzamanlama tamamlanmadan harcama","text":"Evet, daha önce taranmış note'lar için"},{"label":"Duraklatma ve sürdürme","text":"Evet. Eşzamanlama duraklatılabilir, sürdürülebilir veya durdurulabilir"},{"label":"Paket","text":"docs.rs üzerinde pepper-sync, MIT lisansı","href":"https://docs.rs/pepper-sync"}]' />
+<FaqGlance items='[{"label":"Tarama","text":"Doğrusal olmayan: Blok aralıklarına öncelik atanır ve en yüksek öncelikli aralık önce işlenir"},{"label":"Eşzamanlama tamamlanmadan harcama","text":"Evet, daha önce taranmış note’lar için"},{"label":"Duraklatma ve sürdürme","text":"Evet. Eşzamanlama duraklatılabilir, sürdürülebilir veya durdurulabilir"},{"label":"Paket","text":"docs.rs üzerinde pepper-sync, MIT lisansı","href":"https://docs.rs/pepper-sync"}]' />
 
 > **Kısaca:** Pepper Sync önce önemli blokları tarar, daha önce bulduğu note'ları harcamanıza olanak tanır ve duraklatılıp sürdürülebilir. Paket belgelerinde hız değerleri verilmediği gibi bu sayfada da verilmemiştir. Son doğrulama: Kasım 2026.
 
