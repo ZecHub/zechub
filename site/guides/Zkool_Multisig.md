@@ -1,5 +1,10 @@
 # Zkool Multisig Guide
 
+> [!WARNING]
+> **Do not create or retain a Zcash FROST multisig.** The [Zcash Foundation's 23 December 2026 advisory](https://zfnd.org/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/) asks existing FROST holders to move funds out now and says FROST is not expected to be supported in the first post-quantum shielded upgrade. If a wallet labels a FROST address "quantum recoverable," that refers to superseded hybrid support that is not now planned for deployment.
+>
+> Use the exact exit-capable wallet release that holds the group, check Zkool's current deprecation/support notice, and follow the [FROST & Threshold Custody exit checklist](../Zcash_Tech/FROST_Threshold_Custody.md). This guide is retained for background only; do not use it to create a new FROST group.
+
 This guide provides a step by step walkthrough on how to perform multisig transactions using Zkool. It includes creating accounts, sending or receiving funds, and setting up distributed key generation (DKG) for multisig. Screenshots are included for each major step.
 
 ## Tutorial

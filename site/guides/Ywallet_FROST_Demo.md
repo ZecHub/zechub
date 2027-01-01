@@ -1,6 +1,11 @@
 # Ywallet FROST demo
 
-> **Ywallet is no longer maintained.** Its developer has confirmed it will not be updated for Ironwood (NU6.3), so it can no longer follow the chain and the steps below cannot be completed on mainnet. This page is kept for reference. Zkool, from the same developer, is the maintained successor and supports FROST multisig.
+> **Ywallet is no longer maintained.** Its developer has confirmed it will not be updated for Ironwood (NU6.3), so it can no longer follow the chain and the steps below cannot be completed on mainnet. This page is kept for reference. Zkool, from the same developer, is the maintained successor and has historically supported FROST multisig; that support must not be read as a recommendation to create or retain a FROST group.
+
+> [!WARNING]
+> **Do not create or keep a FROST deployment.** The [Zcash Foundation's 23 December 2026 advisory](https://zfnd.org/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/) asks existing FROST multisig holders to migrate funds out now. FROST is not expected to be supported in the first post-quantum shielded upgrade. If a wallet labels a FROST address "quantum recoverable," that refers to superseded hybrid support that is not now planned for deployment.
+>
+> Ywallet cannot be used as an exit path on current mainnet. For an existing group, use the exact exit-capable wallet release that holds the funds, check that tool's own deprecation notice, and follow the [FROST & Threshold Custody exit checklist](../Zcash_Tech/FROST_Threshold_Custody.md) before sweeping.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
