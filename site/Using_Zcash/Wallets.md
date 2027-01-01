@@ -48,7 +48,7 @@
 - Operating System: Android | iOS | Windows | Linux | macOS
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sapling | Ironwood
-- Features: Address Book | Financial Insights | Batch Payments (desktop only) | Payment Request | PepperSync | Shielded Memo | Swaps | TEX Address | Testnet Support | Send to Post-Quantum Address | ZNS NamesF
+- Features: Address Book | Financial Insights | Batch Payments (desktop only) | Payment Request | PepperSync | Shielded Memo | Swaps | TEX Address | Testnet Support | Send to Post-Quantum Address | Zcash Names
 - Nym Mixnet: Supported
 - NU8: Compatible
 - Source: Open Source
@@ -62,7 +62,7 @@
 - Operating System: Android | iOS
 - Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Automatic Shielding | Multi Coin | Shielded Memo | Spend before Sync | Swaps | TEX Address | ZNS Names
+- Features: Automatic Shielding | Multi Coin | Shielded Memo | Spend before Sync | Swaps | TEX Address | Zcash Names
 - NU8: Compatible
 - Source: Open Source
 
@@ -75,7 +75,7 @@
 - Operating System: Android | iOS
 - Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: CrossPay | Multi Coin | Spend before Sync | Swaps | ZNS Names | TEX Address
+- Features: CrossPay | Multi Coin | Spend before Sync | Swaps | Zcash Names | TEX Address
 - NU8: Compatible
 - Source: Open Source
 
@@ -115,7 +115,7 @@
 - Operating System: Android | iOS | Linux | macOS
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Address Book | Address Rotation | Automatic Shielding | Batch Payments | Multi Coin | Shielded Memo | Swaps | Tor Support
+- Features: Address Book | Address Rotation | Automatic Shielding | Batch Payments | Multi Coin | Shielded Memo | Swaps | Tor Support | Zcash Names
 - NU8: Compatible
 - Source: Open Source
 
@@ -208,7 +208,7 @@
 - Operating System: Android | Browser (Chrome Extension)
 - Wallet Support: Seed Phrase | Wallet Import | Self-Custodial | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Swaps | ZNS Names | X Tipping | Bonsai (Post-Quantum) Addresses | DApp Connections | Cross-Chain Payments (NEAR) | QR Payments | Encrypted Backup
+- Features: Swaps | Zcash Names | X Tipping | Bonsai (Post-Quantum) Addresses | DApp Connections | Cross-Chain Payments (NEAR) | QR Payments | Encrypted Backup
 - NU8: Compatible
 - Source: Open Source
 
@@ -360,7 +360,7 @@
 - Operating System: Browser
 - Wallet Support: Seed Phrase | Unified Address | Hardware | Keystone | Ledger | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: DApp Connections | Lending & Borrowing | Swaps | TEX Address | ZNS Names | Voting | Post-Quantum Transparent Address (Bonsai)
+- Features: DApp Connections | Lending & Borrowing | Swaps | TEX Address | Zcash Names | Voting | Post-Quantum Transparent Address (Bonsai)
 - NU8: Compatible
 - Source: Open Source
 
@@ -426,7 +426,7 @@
 - Operating System: iOS | Windows | Linux | macOS | Browser
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Spending Key | Full Node | 24-Word Seed Phrase | Self-Custodial
 - Pools: Ironwood
-- Features: Address Book | I2P Support | Shielded Memo | Tor Support | Transaction Export
+- Features: Address Book | I2P Support | Shielded Memo | Tor Support | Transaction Export | Zcash Names
 - Nym Mixnet: Supported
 - NU8: Compatible
 - Source: Open Source
@@ -603,7 +603,7 @@
  - Operating System: Android | iOS | macOS
  - Wallet Support: Seed Phrase | 24-Word Seed Phrase | Self-Custodial | Secure Key Storage
  - Pools: Transparent | Ironwood
- - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | ZNS Names | Payment Notifications | Biometric Authentication
+ - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | Zcash Names | Payment Notifications | Biometric Authentication
 - NU8: Compatible
  - Stage: Beta
  - Source: Closed Source
