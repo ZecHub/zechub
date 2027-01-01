@@ -6,7 +6,7 @@
 
 Pepper Sync ni ẹ̀rọ ìṣiṣẹ́pọ̀ ti Àpò Owó (wallet) Zingo, tí Zingo Labs kọ́, tí a sì tẹ̀jáde rẹ̀ gẹ́gẹ́ bí crate pepper-sync Rust. Ó ń rí àwọn owó àti àwọn Ìṣípò Owó (transaction) rẹ tí a dáàbò bò (shielded) nípa ṣíṣàyẹ̀wò àwọn Búlọ́ọ̀kù (block), ṣùgbọ́n kì í ka chain láti ìbẹ̀rẹ̀ dé òpin. Ó ń ṣàyẹ̀wò ní ìtòlẹ́sẹẹsẹ pàtàkì, nítorí náà ohun tí ó ṣe pàtàkì fún ìná ni a kọ́kọ́ ṣe.
 
-<FaqGlance items='[{"label":"Ṣíṣàyẹ̀wò","text":"Kì í ṣe ìlà tààrà: àwọn ìwọ̀n Búlọ́ọ̀kù ní ipò pàtàkì, èyí tí ó ga jù ló kọ́kọ́"},{"label":"Náínì kí ìṣiṣẹ́pọ̀ tó parí","text":"Bẹ́ẹ̀ ni, fún àwọn Ẹyọ-owó (note) tí a ti ṣàyẹ̀wò tẹ́lẹ̀"},{"label":"Dúró àti tẹ̀síwájú","text":"Bẹ́ẹ̀ ni. A lè dá ìṣiṣẹ́pọ̀ dúró fún ìgbà díẹ̀, tẹ̀síwájú, tàbí dá a dúró pátápátá"},{"label":"Crate","text":"pepper-sync lórí docs.rs, MIT ìwé àṣẹ","href":"https://docs.rs/pepper-sync"}]'" />
+<FaqGlance items='[{"label":"Ṣíṣàyẹ̀wò","text":"Kì í ṣe ìlà tààrà: àwọn ìwọ̀n Búlọ́ọ̀kù ní ipò pàtàkì, èyí tí ó ga jù ló kọ́kọ́"},{"label":"Náínì kí ìṣiṣẹ́pọ̀ tó parí","text":"Bẹ́ẹ̀ ni, fún àwọn Ẹyọ-owó (note) tí a ti ṣàyẹ̀wò tẹ́lẹ̀"},{"label":"Dúró àti tẹ̀síwájú","text":"Bẹ́ẹ̀ ni. A lè dá ìṣiṣẹ́pọ̀ dúró fún ìgbà díẹ̀, tẹ̀síwájú, tàbí dá a dúró pátápátá"},{"label":"Crate","text":"pepper-sync lórí docs.rs, MIT ìwé àṣẹ","href":"https://docs.rs/pepper-sync"}]' />
 
 > **Ní kúkúrú:** Pepper Sync ń ṣàyẹ̀wò àwọn Búlọ́ọ̀kù tí ó ṣe pàtàkì kọ́kọ́, ó ń jẹ́ kí o lè ná àwọn Ẹyọ-owó tí ó ti rí tẹ́lẹ̀, a sì lè dá a dúró fún ìgbà díẹ̀ kí a tún tẹ̀síwájú. Ìwé àlàyé crate kò fi kálámù ìyára kankan, bẹ́ẹ̀ ni ojú-ìwé yìí kò fi. A ṣe ìjẹ́rìí ìkẹyìn ní November 2026.
 

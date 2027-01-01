@@ -4,7 +4,7 @@
 
 # Tachyon Projesi
 
-<FaqGlance items='[{"label":"Durum","text":"Geliştirme aşamasında olan bir öneri. Etkinleştirilmedi ve NU7 kapsamında değil (6 Kasım 2026'dan beri etkin)"},{"label":"Yazar","text":"Sean Bowe, ilk kez 2 Nisan 2025'te yayımlandı","href":"https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/"},{"label":"Goal","text":"Wallet etkinliğinizi izleyen, Zincir'in boyutunu izlemeyen eşitleme"},{"label":"Uzun vadeli hedef","text":"Saniyede 50.000'den fazla özel ödeme"}]' />
+<FaqGlance items='[{"label":"Durum","text":"Geliştirme aşamasında olan bir öneri. Etkinleştirilmedi ve NU7 kapsamında değil (6 Kasım 2026’dan beri etkin)"},{"label":"Yazar","text":"Sean Bowe, ilk kez 2 Nisan 2025’te yayımlandı","href":"https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/"},{"label":"Goal","text":"Wallet etkinliğinizi izleyen, Zincir’in boyutunu izlemeyen eşitleme"},{"label":"Uzun vadeli hedef","text":"Saniyede 50.000’den fazla özel ödeme"}]' />
 
 ## Özet
 

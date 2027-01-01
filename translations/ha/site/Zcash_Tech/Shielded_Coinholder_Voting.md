@@ -16,7 +16,7 @@ Sabon zuwa Zcash? Ku fara da [Menene ZEC da Zcash](/start-here/what-is-zec-and-z
 
 ## A taƙaice
 
-<FaqGlance items='[{"label":"Menene shi","text":"Ƙuri'ar masu riƙe da ZEC masu kariya ta sirri, wadda aka auna ta hannun jari kuma aka ɓoye"},{"label":"Nauyi","text":"Ɗaya Ironwood ZEC a tubalin bayanan snapshot yana daidai da ƙuri'a ɗaya"},{"label":"Wanda ya gina shi","text":"Valar Group, a kan keɓaɓɓen chain na zaɓe"},{"label":"Ƙuri'ar NU7","text":"Ƙuri'ar batun NU7, an wallafa sakamakonta a watan Satumba na 2026"}]' />
+<FaqGlance items='[{"label":"Menene shi","text":"Ƙuri’ar masu riƙe da ZEC masu kariya ta sirri, wadda aka auna ta hannun jari kuma aka ɓoye"},{"label":"Nauyi","text":"Ɗaya Ironwood ZEC a tubalin bayanan snapshot yana daidai da ƙuri’a ɗaya"},{"label":"Wanda ya gina shi","text":"Valar Group, a kan keɓaɓɓen chain na zaɓe"},{"label":"Ƙuri’ar NU7","text":"Ƙuri’ar batun NU7, an wallafa sakamakonta a watan Satumba na 2026"}]' />
 
 ## Sakamakon ƙuri'ar NU7
 

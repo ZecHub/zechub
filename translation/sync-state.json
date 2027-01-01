@@ -8916,7 +8916,7 @@
       "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna+srvbase",
+      "tool": "codex/gpt-6-luna+srvbase+mdxfix",
       "edited": false,
       "served_hash": "sha256:a218b02ebb67c8462ac9a216cb607c47665f2354d14e891f59a7a2e685583800",
       "served_slug": "glossary-and-faqs/faq"
@@ -15696,7 +15696,7 @@
       "src_commit": "8e7e8e4c226280790c9149964be4d9ffa6ee2a17",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+srvbase",
+      "tool": "claude-opus-5-5+srvbase+mdxfix",
       "edited": false,
       "served_hash": "sha256:a218b02ebb67c8462ac9a216cb607c47665f2354d14e891f59a7a2e685583800",
       "served_slug": "glossary-and-faqs/faq"
@@ -17981,7 +17981,7 @@
       "src_commit": "8ddaa2e2ea99e9c3eb21cb6e69e3cf267f203ee6",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+mdxfix",
       "edited": false,
       "served_hash": "sha256:a218b02ebb67c8462ac9a216cb607c47665f2354d14e891f59a7a2e685583800",
       "served_slug": "glossary-and-faqs/faq"
@@ -19359,7 +19359,7 @@
       "src_commit": "f2aafa14a860efc1e72f7e88cf7994af233a15be",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+mdxfix",
       "edited": false,
       "served_hash": "sha256:e6acd8a2612c85dfa0e6c14f0cd61f44e94aa9f34dd73ba3f3943ea694857060",
       "served_slug": "zcash-tech/shielded-coinholder-voting"
@@ -26498,7 +26498,7 @@
       "src_commit": "3b2c72f474a34b9b3673f80ed288d43e649f62c3",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "tool": "codex/gpt-5.6-terra+srvbase+mdxfix",
       "edited": false,
       "served_hash": "sha256:387399e6239040585a758487687d0fbb8a0957d76dbd3595e6247d4010ad3b64",
       "served_slug": "zcash-use-cases/sign-in-with-zcash"
@@ -41996,7 +41996,7 @@
       "src_commit": "6d291adb9b7f062648847bf5d71d95a41720955b",
       "engine": "llm",
       "mode": "full",
-      "tool": "openai/gpt-6-luna+altfix+handfix+srvbase",
+      "tool": "openai/gpt-6-luna+altfix+handfix+srvbase+mdxfix",
       "edited": false,
       "served_hash": "sha256:855998cb36132aa6d2206794343f9a64f768d76d8a739404cfa57c39bfb2ebd7",
       "served_slug": "zcash-tech/pepper-sync"
@@ -42032,7 +42032,7 @@
       "src_commit": "6d291adb9b7f062648847bf5d71d95a41720955b",
       "engine": "llm",
       "mode": "full",
-      "tool": "openai/gpt-6-luna+altfix+handfix+srvbase",
+      "tool": "openai/gpt-6-luna+altfix+handfix+srvbase+mdxfix",
       "edited": false,
       "served_hash": "sha256:a81500bfeb07e0576d30d6f4e1b4ffe5e5d6167ee1674fc6a8d08db12809d20a",
       "served_slug": "zcash-tech/project-tachyon"
@@ -46566,7 +46566,7 @@
       "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "tool": "codex/gpt-5.6-terra+srvbase+mdxfix",
       "edited": false,
       "served_hash": "sha256:855998cb36132aa6d2206794343f9a64f768d76d8a739404cfa57c39bfb2ebd7",
       "served_slug": "zcash-tech/pepper-sync"
@@ -49496,7 +49496,7 @@
       "src_commit": "2fb3e9641c2df5cd84187491d6716544ceafe5c7",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix+protectedterms-repair",
+      "tool": "codex/gpt-5.6-terra+termfix+protectedterms-repair+mdxfix",
       "edited": false
     },
     "guides/Ledger_Shielded_ZEC.md": {

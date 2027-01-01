@@ -4,7 +4,7 @@ Une liste des questions les plus courantes sur Zcash. Pour résoudre les problè
 
 ## Réponses rapides
 
-<FaqGlance items='[{"label":"Acheter du ZEC","text":"Sur les exchanges, les DEX ou les plateformes d’échange.","href":"#how-can-i-acquire-zcash"},{"label":"Confidentialité","text":"Les transactions protégées masquent l’expéditeur, le montant et le destinataire.","href":"#is-zcash-really-private"},{"label":"zcashd","text":"Retiré. Exécutez plutôt Zebra, Zaino et Zallet.","href":"#zcashd-stopped-working-what-do-i-run-now"},{"label":"Ironwood","text":"En service depuis le 28 juillet 2026. Les fonds protégés devront peut-être être déplacés.","href":"#what-is-ironwood-and-do-i-need-to-do-anything"}' />
+<FaqGlance items='[{"label":"Acheter du ZEC","text":"Sur les exchanges, les DEX ou les plateformes d’échange.","href":"#how-can-i-acquire-zcash"},{"label":"Confidentialité","text":"Les transactions protégées masquent l’expéditeur, le montant et le destinataire.","href":"#is-zcash-really-private"},{"label":"zcashd","text":"Retiré. Exécutez plutôt Zebra, Zaino et Zallet.","href":"#zcashd-stopped-working-what-do-i-run-now"},{"label":"Ironwood","text":"En service depuis le 28 juillet 2026. Les fonds protégés devront peut-être être déplacés.","href":"#what-is-ironwood-and-do-i-need-to-do-anything"}]' />
 
 ## Les bases
 

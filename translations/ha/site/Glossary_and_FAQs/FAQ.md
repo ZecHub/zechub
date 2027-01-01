@@ -4,7 +4,7 @@ Jerin tambayoyin da aka fi yawan yi game da Zcash. Don warware matsalolin manhaj
 
 ## Amsoshi cikin sauri
 
-<FaqGlance items='[{"label":"Sayi ZEC","text":"A dandalan ciniki, DEXs ko dandalan swap.","href":"#how-can-i-acquire-zcash"},{"label":"Sirrin kudi (privacy)","text":"Mu'amalolin kudi masu kariya ta sirri suna ɓoye mai aikawa, adadi da mai karɓa.","href":"#is-zcash-really-private"},{"label":"zcashd","text":"An daina amfani da shi. Ku gudanar da Zebra, Zaino da Zallet a maimakonsa.","href":"#zcashd-stopped-working-what-do-i-run-now"},{"label":"Ironwood","text":"Yana aiki tun daga 28 ga Yuli 2026. Ana iya buƙatar a matsar da kuɗin da ke cikin rukunin masu kariya ta sirri.","href":"#what-is-ironwood-and-do-i-need-to-do-anything"}]' />
+<FaqGlance items='[{"label":"Sayi ZEC","text":"A dandalan ciniki, DEXs ko dandalan swap.","href":"#how-can-i-acquire-zcash"},{"label":"Sirrin kudi (privacy)","text":"Mu’amalolin kudi masu kariya ta sirri suna ɓoye mai aikawa, adadi da mai karɓa.","href":"#is-zcash-really-private"},{"label":"zcashd","text":"An daina amfani da shi. Ku gudanar da Zebra, Zaino da Zallet a maimakonsa.","href":"#zcashd-stopped-working-what-do-i-run-now"},{"label":"Ironwood","text":"Yana aiki tun daga 28 ga Yuli 2026. Ana iya buƙatar a matsar da kuɗin da ke cikin rukunin masu kariya ta sirri.","href":"#what-is-ironwood-and-do-i-need-to-do-anything"}]' />
 
 ## Abubuwan da ake buƙatar sani
 
