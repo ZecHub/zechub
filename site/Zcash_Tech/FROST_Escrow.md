@@ -4,7 +4,12 @@
 
 # FROST 2-of-3 Escrow
 
-An escrow lets two people who don't trust each other trade: the buyer's money is locked until the deal is settled, and a neutral third party resolves disputes. With [FROST](FROST.md) this works on Zcash as an ordinary shielded transaction.
+> [!WARNING]
+> **Do not create a new FROST escrow.** The [Zcash Foundation's 23 December 2026 advisory](https://zfnd.org/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/) asks existing FROST multisig holders to move funds out and says FROST is not expected to be supported in the first post-quantum shielded upgrade. This page is retained as historical/technical background, not deployment advice.
+>
+> If a wallet calls this escrow "quantum recoverable," that refers to superseded hybrid support that is not now planned for deployment. Existing holders must migrate. See [FROST & Threshold Custody](FROST_Threshold_Custody.md) for destination trade-offs and an exit checklist.
+
+An escrow lets two people who don't trust each other trade: the buyer's money is locked until the deal is settled, and a neutral third party resolves disputes. Historically, [FROST](FROST.md) could make this work on Zcash as an ordinary shielded transaction. This page does not recommend creating a new escrow.
 
 ## The setup
 
@@ -12,7 +17,7 @@ The buyer, the seller and an arbiter create a FROST group with a threshold of 2 
 
 FROST splits only the spend authorizing key ([ZIP 312](https://zips.z.cash/zip-0312)). The other key parts behind the address, `nk` and `rivk`, are not split. [ZIP 2005](https://zips.z.cash/zip-2005) has the group privately agree on a secret `sk` and derive them from it, which also keeps Ironwood's quantum recovery path. So every member, the arbiter included, holds the escrow's full viewing key.
 
-Use a new group and address for every deal, so a share and its viewing key only ever reveal or move one deal.
+For historical reference, the demo design used a new group and address for every deal, so a share and its viewing key only ever revealed or moved one deal. Do not create a new group for a live deal.
 
 ## Three ways to pay out
 

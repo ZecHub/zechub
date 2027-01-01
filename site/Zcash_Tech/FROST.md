@@ -3,13 +3,18 @@
 </a>
 # FROST
 
+> [!WARNING]
+> **FROST exit advisory — 23 December 2026.** The [Zcash Foundation advisory](https://zfnd.org/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/) urges all FROST multisig holders to move funds out now and tells projects not to create new Zcash FROST deployments. It explains why the planned [ZIP 2005](https://zips.z.cash/zip-2005) recovery path does not cover FROST and why the [post-quantum Zcash work](https://github.com/zcash/pqzcash) is not expected to support FROST in the first shielded upgrade. See [FROST & Threshold Custody](FROST_Threshold_Custody.md) for destination trade-offs and an exit checklist.
+>
+> If a wallet labels a FROST address "quantum recoverable," that refers to superseded hybrid support that is not now planned for deployment. The label does not remove the need to exit.
+
 
 ## TL;DR
 
 * FROST (Flexible Round-Optimised Schnorr Threshold Signatures) is a threshold signature and distributed key generation protocol: several signers each hold a share of a common private key, and a threshold number of them must cooperate to produce one signature.
 * Because the result is a single Schnorr signature, a transaction made this way looks like an ordinary transaction on the network.
 * It requires minimal rounds of communication, can run in parallel, and can identify and exclude a misbehaving participant.
-* For Zcash, this means FROST enables multiple, geographically separated parties to control the spend authority of shielded ZEC — useful for custody, escrow, non-custodial services, and Zcash Shielded Assets (ZSA).
+* Historically, FROST was intended to let multiple, geographically separated parties control the spend authority of shielded ZEC. It is no longer a supported Zcash deployment direction; existing holders must migrate.
 * It was created by Chelsea Komlo (University of Waterloo, Zcash Foundation) and Ian Goldberg (University of Waterloo).
 
 ## Core Explanation
@@ -120,11 +125,11 @@ FROST version 11 (two-round variant) has been [submitted to IRTF](https://datatr
 
 ## Practical Implications
 
-Absolutely yes. The introduction of FROST to Zcash will allow multiple parties, separated geographically, to control the spend authority of shielded ZEC. Transactions broadcast using this signature scheme will be indistinguishable from other transactions on the network, maintaining strong resistance to payment tracking and limiting the amount of blockchain data available for analysis.
+Historically, FROST would have allowed multiple parties, separated geographically, to control the spend authority of shielded ZEC. Transactions broadcast using this signature scheme would be indistinguishable from other transactions on the network, maintaining strong resistance to payment tracking and limiting the amount of blockchain data available for analysis.
 
-In practice, this enables a wide range of new applications to be built on the network, ranging from escrow providers to other non-custodial services.
+That capability is now halted for Zcash. Do not build new deployments or create new groups; existing holders should migrate to an exit destination described on the [FROST & Threshold Custody](FROST_Threshold_Custody.md) page.
 
-FROST will also become an essential component in the secure issuance and management of Zcash Shielded Assets (ZSA), enabling safer management of spend authority within development orgs & ZEC custodians such as exchanges, while also providing this capability to Zcash users.
+FROST was also previously considered for secure issuance and management of Zcash Shielded Assets (ZSA), but it is no longer a supported design direction for Zcash. Shielded multisig will require later post-quantum protocol work.
 
 ## Common Mistakes
 
