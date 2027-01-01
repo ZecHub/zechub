@@ -1,0 +1,494 @@
+{
+  "generatedAt": "2027-01-01T19:32:56.004Z",
+  "filesScanned": 46,
+  "linksFound": 842,
+  "uniqueExternalChecked": 0,
+  "retriedAfterNetworkFailure": 0,
+  "allowlistEntries": 6,
+  "totals": {
+    "dns": 0,
+    "broken": 0,
+    "route": 0,
+    "asset": 0,
+    "tls": 0,
+    "timeout": 0,
+    "error": 0,
+    "invalid": 0,
+    "blocked": 0,
+    "redirect": 0,
+    "duplicate": 67,
+    "revived": 0
+  },
+  "serious": 0,
+  "findings": [
+    {
+      "kind": "duplicate",
+      "url": "https://console.akash.network",
+      "file": "site/guides/Akash_Network_Zcashd.md",
+      "count": 3,
+      "detail": "appears 3 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://console.akash.network",
+      "file": "site/guides/Akash_Network_Zebra.md",
+      "count": 4,
+      "detail": "appears 4 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://air.akash.network",
+      "file": "site/guides/Akash_Network_Zebra.md",
+      "count": 4,
+      "detail": "appears 4 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/red-dev-inc/red-bridge/tree/main/Architecture",
+      "file": "site/guides/Avalanche_RedBridge.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://nym.com/blog/using-blockchain-privately",
+      "file": "site/guides/Blockchain_Explorers.md",
+      "count": 3,
+      "detail": "appears 3 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/releases/tag/v2.0.0",
+      "file": "site/guides/BTCPayServer_Zcash_Plugin.md",
+      "count": 3,
+      "detail": "appears 3 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0#configuration",
+      "file": "site/guides/BTCPayServer_Zcash_Plugin.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash.yml",
+      "file": "site/guides/BTCPayServer_Zcash_Plugin.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15",
+      "file": "site/guides/Crosslink_Feature_Net.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18",
+      "file": "site/guides/Crosslink_Feature_Net.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/ShieldedLabs/crosslink_monolith/releases/latest",
+      "file": "site/guides/Crosslink_Feature_Net.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://shieldedlabs.net/crosslink-faq/",
+      "file": "site/guides/Crosslink_Feature_Net.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://shieldedlabs.net/crosslink-incentivized-feature-nets/",
+      "file": "site/guides/Crosslink_Feature_Net.md",
+      "count": 3,
+      "detail": "appears 3 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14",
+      "file": "site/guides/Crosslink_Feature_Net.md",
+      "count": 4,
+      "detail": "appears 4 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210",
+      "file": "site/guides/Crosslink_Feature_Net.md",
+      "count": 3,
+      "detail": "appears 3 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://crosslink.staker.space/",
+      "file": "site/guides/Crosslink_Feature_Net.md",
+      "count": 3,
+      "detail": "appears 3 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://ctaz.cash/",
+      "file": "site/guides/Crosslink_Feature_Net.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://keyst.one/firmware",
+      "file": "site/guides/Keystone_Zashi.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zcash.github.io/zallet/",
+      "file": "site/guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md",
+      "count": 3,
+      "detail": "appears 3 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://shapeshift.com/",
+      "file": "site/guides/ShapeShift_Zcash.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://z.cash/",
+      "file": "site/guides/ShapeShift_Zcash.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zodl.com",
+      "file": "site/guides/ShapeShift_Zcash.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zcashcommunitygrants.org/",
+      "file": "site/guides/ShapeShift_Zcash.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zcash.github.io/zallet/",
+      "file": "site/guides/Shielded_Payment_Processing_Developer_Guide.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zips.z.cash/zip-2005",
+      "file": "site/guides/Shielded_Payment_Processing_Developer_Guide.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zips.z.cash/zip-0326",
+      "file": "site/guides/Shielded_Payment_Processing_Developer_Guide.md",
+      "count": 3,
+      "detail": "appears 3 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zips.z.cash/zip-0219",
+      "file": "site/guides/Shielded_Payment_Processing_Developer_Guide.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zips.z.cash/zip-0321",
+      "file": "site/guides/Shielded_Payment_Processing_Developer_Guide.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zips.z.cash/zip-0318",
+      "file": "site/guides/Shielded_Payment_Processing_Developer_Guide.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zips.z.cash/zip-0218",
+      "file": "site/guides/Shielded_Payment_Processing_Developer_Guide.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zips.z.cash/zip-0315",
+      "file": "site/guides/Shielded_Payment_Processing_Developer_Guide.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zips.z.cash/zip-0203",
+      "file": "site/guides/Shielded_Payment_Processing_Developer_Guide.md",
+      "count": 3,
+      "detail": "appears 3 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zips.z.cash/zip-0316",
+      "file": "site/guides/Shielded_Payment_Processing_Developer_Guide.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://thorchain.org/",
+      "file": "site/guides/Using_ZEC_in_DeFi.md",
+      "count": 5,
+      "detail": "appears 5 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://app.uniswap.org/?intro=true",
+      "file": "site/guides/Using_ZEC_in_DeFi.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://app.uniswap.org/swap",
+      "file": "site/guides/Using_ZEC_in_DeFi.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://web3.bitget.com/",
+      "file": "site/guides/Using_ZEC_in_DeFi.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://forum.zcashcommunity.com/t/exporting-transaction-history-to-json-csv-from-ufvk-seed/54662",
+      "file": "site/guides/Viewing_Key_Transaction_Export.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zips.z.cash/zip-0316",
+      "file": "site/guides/Visualizing_Zcash_Addresses.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zips.z.cash/zip-0326",
+      "file": "site/guides/Visualizing_Zcash_Addresses.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zips.z.cash/zip-0219",
+      "file": "site/guides/Visualizing_Zcash_Addresses.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zips.z.cash/zip-0229",
+      "file": "site/guides/Visualizing_Zcash_Addresses.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/zcashlabs/zcash-skills",
+      "file": "site/guides/Zcash_Agent_Skills.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/zcashlabs/thus-spoke-zakura",
+      "file": "site/guides/Zcash_Agent_Skills.md",
+      "count": 3,
+      "detail": "appears 3 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/zcashlabs/zcash-skills/blob/add-initial-skills/docs/versioned-facts.md",
+      "file": "site/guides/Zcash_Agent_Skills.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zcashlabs.github.io/zcash-skills/",
+      "file": "site/guides/Zcash_Agent_Skills.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/zcashlabs/zcash-skills/blob/add-initial-skills/evals/README.md",
+      "file": "site/guides/Zcash_Agent_Skills.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://docs.cakewallet.com/cupcake/zcash",
+      "file": "site/guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://docs.cakewallet.com/cupcake/zcash#pair-it-with-cake-wallet",
+      "file": "site/guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/0xOucan/leekwallet-zcash-android/tree/v3.17.0-leek.2#what-it-adds-to-zodl",
+      "file": "site/guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zcashlabs.github.io/zcashjs/api/walkthrough.html",
+      "file": "site/guides/Zcash_Js.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/cypherpunktech/zcash.nix",
+      "file": "site/guides/Zcash_NixOS.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/cypherpunktech/zcash.nix/blob/main/docs/options.md",
+      "file": "site/guides/Zcash_NixOS.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/ZcashFoundation/z3",
+      "file": "site/guides/Zcash_Node_RPC_and_Indexing.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/zcashlabs/ztreamer",
+      "file": "site/guides/Zcash_Node_RPC_and_Indexing.md",
+      "count": 3,
+      "detail": "appears 3 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/ZcashFoundation/z3/blob/main/docs/regtest.md",
+      "file": "site/guides/Zcash_Node_RPC_and_Indexing.md",
+      "count": 3,
+      "detail": "appears 3 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/zecrocks/zcash-stack",
+      "file": "site/guides/Zcash_Stack.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/zecrocks/zcash-stack/blob/main/charts/zcash-stack/README.md",
+      "file": "site/guides/Zcash_Stack.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://github.com/zecrocks/zcash-stack/tree/main/docs",
+      "file": "site/guides/Zcash_Stack.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://hosh.zec.rocks/zec",
+      "file": "site/guides/Zcash_Stack.md",
+      "count": 3,
+      "detail": "appears 3 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zechub.wiki/wallets",
+      "file": "site/guides/Zgo_Payment_Processor.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://zgo.cash/",
+      "file": "site/guides/Zgo_Payment_Processor.md",
+      "count": 3,
+      "detail": "appears 3 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://www.xero.com/",
+      "file": "site/guides/Zgo_Payment_Processor.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://z.cash/",
+      "file": "site/guides/Zgo_Payment_Processor.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://hedgedoc.vergara.tech/s/4iXC67fmb",
+      "file": "site/guides/Zgo_Payment_Processor.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://woocommerce.com/",
+      "file": "site/guides/Zgo_Payment_Processor.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    },
+    {
+      "kind": "duplicate",
+      "url": "https://wordpress.org/",
+      "file": "site/guides/Zgo_Payment_Processor.md",
+      "count": 2,
+      "detail": "appears 2 times in this file"
+    }
+  ]
+}
