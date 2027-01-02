@@ -145,7 +145,7 @@ The WebZjs wallet reaches Zcash through `https://zjs.zec.rocks/mainnet`, a WebZj
 ## **7. Check Address Components**
 
 1. Go to the **Receive** section - your Unified Address will be displayed by default.  
-2. Copy the Unified Address and visit the [Zcash Block Explorer](https://mainnet.zcashexplorer.app/).  
+2. Copy the Unified Address and visit the [Zcash Block Explorer](https://zecblock.com/).  
 3. Paste your Unified Address into the search bar.  
 4. You will now see all the components of the Unified Address, which include:
 ``` 
@@ -166,7 +166,7 @@ The WebZjs wallet reaches Zcash through `https://zjs.zec.rocks/mainnet`, a WebZj
 > Shielded proofs may take time, WebAssembly handles computation in-browser.  
 > Recovery is simple,install MetaMask and the Snap, then import your existing seed.  
 > The Snap defaults to **shielded ZEC**, transparent addresses are **not the focus**.  
-> Use [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app) for transaction confirmations.
+> Use [zecblock.com](https://zecblock.com) for transaction confirmations.
 
 
 

@@ -167,10 +167,6 @@ Block explorer designed for testing transactions on the Zcash Testnet.
 Public transparency dashboard for the Zcash Dev Fund, including ZCG and FPF grant accounting, the Lockbox, governance, and disbursements.  
 [Visit](https://openzcash.org/)
 
-### Zcash Block Explorer
-Comprehensive Zcash block explorer from Nighthawk Apps.  
-[Visit](https://mainnet.zcashexplorer.app/)
-
 ### Zcash.Space
 Browser-based Zcash Unified Address parser for inspecting Unified Addresses.  
 [Visit](https://zcash.space/)
