@@ -4,38 +4,58 @@
 
 # Using ZEC, privately
 
-#### Shielded (Private) vs. Transparent
+## TL;DR
 
-As it currently stands, there are two addresses and transaction types in Zcash, shielded and transparent. The difference between shielded and transparent ZEC is very simple. Shielded ZEC keeps your money and your transactions private, as where transparent ZEC operates like Bitcoin, completely transparent. This means that someone can view your balance and all of your transactions if they know your address.
+- Shielded ZEC keeps your balance and payments private. Transparent ZEC is public (just like Bitcoin).
+- Keep your ZEC in a wallet that you control and make sure the balance is marked as shielded.
+- To get ZEC you share a Unified Address (starting with `u1`). Since December 17, 2026, no more ZEC can enter the old Sapling pool, so an address starting with `zs` can no longer receive a withdrawal from an exchange.
+- If your exchange only sends to transparent addresses then just withdraw to your `t` address and then shield the funds.
+- Pay from shielded to shielded when you can. Any step that hits a transparent address is public.
 
-When people first start using ZEC, they might not realize which type of address they are using. This is because not all exchanges support shielded ZEC and/or shielded ZEC withdrawals. 
+## Core Explanation
 
-So, for example, if someone uses Coinbase and they buy ZEC, they would buy transparent ZEC and only be able to withdraw that ZEC to a transparent address in a wallet. Wallets like [Zodl](https://zodl.com/) can shield funds sent to a transparent address to solve this, but not everyone is aware of that. A lot of people, simply put, use ZEC in the way their exchange or primary wallet allows them to.
+### Shielded and transparent ZEC
 
-#### Making sure your ZEC is shielded
+You can hold ZEC in two ways. Transparent ZEC works like Bitcoin: anyone who knows your address can look up your balance and all your transactions. There's also shielded ZEC, which is encrypted on the blockchain so your balance isn't visible to the public and outsiders can't see who paid whom.
 
-We recommend that everyone self-custodies their ZEC. Meaning, move your ZEC from an exchange to a wallet. The best way to know if you're using shielded, a.k.a private, ZEC is by looking at the address the balance sits in. If the address starts with a "z" or "u1" , then your balance is shielded. If the address starts with a "t", then the balance is transparent.
+People new to ZEC often don't know what kind they have because the exchange decides for them. Coinbase, for instance, only sends ZEC to transparent addresses. If you buy from them, you get transparent ZEC and must shield it in a wallet like [Zodl](https://zodl.com/).
 
-There are generally two paths to get to shielded ZEC.
+### How to tell what you have
 
-From an exchange that supports **shielded** withdrawals:
+Look at how your wallet labels the balance. The address helps too, with one exception:
 
-  1. Buy ZEC in an exchange
-  2. Start the withdrawal process in the exchange
-  3. Open your shielded ZEC wallet and make sure the receiving address starts with a "u1" or "z"
-  4. Run the withdrawal from your exchange
+| Address starts with | What it means |
+|---|---|
+| `t` | Transparent. Balance and history are public. |
+| `u1` | Unified Address. It usually contains a shielded receiver, and it may contain a transparent one as well. |
+| `zs` | Sapling, an older shielded pool. You can still spend from it, but new ZEC cannot enter. |
 
-From an exchange that supports **transparent** withdrawals:
+A payment to a `u1` address can still be transparent ZEC if the sender doesn't support shielded payments. Your wallet will show those funds as transparent or awaiting shielding.
 
+### Withdraw to your wallet
 
-  1. Buy ZEC in an exchange
-  2. Start the withdrawal process in the exchange
-  3. Open your autoshielding ZEC wallet and use the transparent receiving address
-  4. Run the withdrawal from your exchange
-  5. Wait ten confirmations, and then shield the ZEC from your transparent address to shielded address
+Move your ZEC off the exchange into a wallet you control. The [Custodial Exchanges](/using-zcash/custodial-exchanges) page lists which withdrawal types each exchange supports.
 
+**If the exchange supports shielded withdrawals:**
 
-Here's a tutorial for how to withdraw ZEC from an exchange. Note that this is a shielded withdrawal.
+1. Buy ZEC on the exchange.
+2. Open your shielded wallet and copy your Unified Address (`u1`).
+3. Initiate the withdrawal, paste in the address and check that it matches the one in your wallet.
+4. Confirm the withdrawal. The ZEC should show up in your shielded balance.
+
+**If the exchange only supports transparent withdrawals:**
+
+1. Buy ZEC on the exchange.
+2. Open a wallet that can shield funds and copy its transparent address (`t`).
+3. Withdraw to that address.
+4. Wait until your wallet shows the funds as ready. [ZIP 315](https://zips.z.cash/zip-0315) (draft guide for wallets) recommends 10 confirmations for incoming funds, about 4 minutes with 25-second blocks.
+5. Shield the funds. Some wallets will do this automatically, others will ask you to press a button.
+
+The withdrawal to your `t` address and the amount you shield will be visible on the blockchain. What you do with the ZEC inside the shielded pool afterward is private.
+
+### Video tutorials
+
+How to withdraw ZEC from an exchange. This one is a shielded withdrawal from Gemini.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -47,10 +67,8 @@ Here's a tutorial for how to withdraw ZEC from an exchange. Note that this is a 
     loading="lazy"
   />
 </div>
-    
 
----
-Here's a tutorial for how to shield your ZEC from a transparent address to a shielded address.
+How to shield ZEC that's on a transparent address.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -63,9 +81,7 @@ Here's a tutorial for how to shield your ZEC from a transparent address to a shi
   />
 </div>
 
-
----
-Here's a tutorial for how to buy ZEC on Coinbase and send to Zodl.
+How to buy ZEC on Coinbase and send it to Zodl. The video refers to the wallet by its previous name (Zashi).
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -78,19 +94,46 @@ Here's a tutorial for how to buy ZEC on Coinbase and send to Zodl.
   />
 </div>
 
+The videos were recorded before the 2026 network upgrades, so some screens may appear different.
 
-#### Transactions
+### What each payment reveals
 
-After ensuring that your ZEC is in a shielded wallet that supports shielded addresses, you can now decide if you'd like to transact with that ZEC. Transacting with ZEC is super easy. You can send ZEC to either shielded or transparent addresses depending on the person's preference. As with any monetary transaction, there are small chances that people can leak data. ZEC is the best at fighting against data leakeage, but that doesn't mean you should use it care free. Here are some things you'll want to avoid when transacting with ZEC.
+Once your ZEC is shielded you can send it to either type of address. The choice of which you send it to will determine what the public can see.
 
-- Disclosing your shielded address
-- Using a shielded address as a pass through for t-addresses (a.k.a "mixing")
-- Running, and disclosing your running of, a high number of shielded to transparent transactions
-- Regularly letting people know where you spend shielded ZEC
+| From | To | What is public |
+|---|---|---|
+| Shielded | Shielded | The transaction exists and its fee. Sender, recipient and amount are hidden. |
+| Shielded | Transparent | The recipient's address and the amount |
+| Transparent | Shielded | Your transparent address and the amount |
+| Transparent | Transparent | Everything, as with Bitcoin |
 
+Shielded ZEC that moves between two pools also reveals the amount that crosses (even though both sides are shielded). This occurs when a wallet moves older Orchard or Sapling funds into Ironwood (the current pool).
 
-Essentially, the best thing to do with your ZEC is hold it in a shielded wallet, transact between shielded addresses, and be careful about how you use ZEC in public (ie. a coffee shop). Ensuring privacy comes with a level of responsibility. 
+## Practical Implications
 
-#### Resources
+- **If you have ZEC in Sapling,** see [Moving ZEC Out of Sapling](/using-zcash/moving-out-of-sapling). There is a proposal to suspend Sapling spending from January 12, 2027. As of January 2, 2027, it has not been decided.
+- **Leave time between shielding and spending.** A study of early Zcash use ([Kappos and others, 2018](https://arxiv.org/abs/1805.03180)) showed that simple patterns, such as the same amount going in and out, can link transactions.
+- **Keep only what you need on transparent addresses.** ZIP 315 recommends holding your funds shielded in the long term.
 
-[Zcash transactions](https://zechub.wiki/using-zcash/transactions)
+## Common Mistakes
+
+- **Giving an exchange your `zs` address.** The Sapling pool is closed to new ZEC, so use a Unified Address.
+- **Assuming a `u1` address always means a shielded balance.** Check the balance in your wallet.
+- **Using the shielded pool as a quick pass-through.** Sending ZEC from one `t` address through the pool to another fairly shortly afterward and in the same amount makes the two very easy to connect.
+- **Shielding several transparent addresses in a single transaction.** That way the public can see they all belong to the same person.
+- **Linking your name to your payments in the public domain.** If you post your address alongside your identity or tell people where and when you spend, then you're effectively revealing what the blockchain is designed to hide. No one can read your shielded balance from the address alone.
+
+## Resources
+
+- [ZIP 219: Disabling Addition of New Value to the Sapling Chain Value Pool](https://zips.z.cash/zip-0219)
+- [ZIP 315: Best Practices for Wallet Implementations](https://zips.z.cash/zip-0315) (Draft)
+- [ZIP 316: Unified Addresses and Unified Viewing Keys](https://zips.z.cash/zip-0316)
+- [An Empirical Analysis of Anonymity in Zcash](https://arxiv.org/abs/1805.03180)
+
+## Related Pages
+
+- [Transactions](/using-zcash/transactions): how Zcash payments work
+- [Who Can See Your Zcash Payment?](/start-here/who-can-see-your-zcash-payment): the four payment paths in a picture
+- [Buying ZEC](/using-zcash/buying-zec): exchanges and what they support
+- [Wallets](/using-zcash/wallets): find a wallet that supports shielded ZEC
+- [Shielded Pools](/using-zcash/shielded-pools): Sapling, Orchard and Ironwood compared
