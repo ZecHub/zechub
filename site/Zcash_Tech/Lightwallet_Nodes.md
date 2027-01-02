@@ -118,7 +118,7 @@ Zaino has its own page with architecture diagrams, so this page only covers its 
 
 [ztreamer](https://github.com/zcashlabs/ztreamer) is a high-performance Zcash indexer and light-wallet server written in Rust by Zcash Labs. It is designed for low latency and high throughput, and it powers the public [fastz.cash](https://forum.zcashcommunity.com/t/announcing-fastz-cash-rpc-by-zcash-labs/59478) indexer network (announced 19 November 2026).
 
-fastz.cash runs regional edge servers (currently Frankfurt, London, Virginia, Oregon, São Paulo, Singapore, and Osaka). Each region has its own full node and local ztreamer index. TLS terminates at the node. Measured median time to first response for a GetLatestBlock call was approximately 35 ms worldwide. Block-range sync is reported up to ~3× faster than recent lightwalletd, with a small index footprint (~18 GB) that makes additional edge locations practical.
+fastz.cash runs regional edge servers (23 regions on six continents as of 23 December 2026; the current list is on [fastz.cash](https://fastz.cash)). Each region has its own ztreamer index. TLS terminates at the node. Measured median time to first response for a GetLatestBlock call was 24 ms worldwide, from 1,518 Globalping probes on 23 December 2026. Block-range sync is reported up to ~3× faster than recent lightwalletd, with a small index footprint (~18 GB) that makes additional edge locations practical.
 
 Status and closest endpoint: [status.fastz.cash](https://status.fastz.cash).
 
@@ -195,7 +195,8 @@ Servers listed on public dashboards at the time of writing:
 | zec.0xrpc.io:443 | Run by 0xRPC, which offers free public endpoints for a number of chains and asks for donations to cover capacity |
 | zaino.unsafe.zec.rocks:443 | A Zaino instance. Note the hostname, treat it as experimental |
 | testnet.zec.rocks:443 | Testnet, with a Zaino testnet instance listed at zaino.testnet.unsafe.zec.rocks |
-| rpc.fastz.cash | Public ztreamer network by Zcash Labs. Check status.fastz.cash for regional endpoints and health. |
+| rpc.fastz.cash:443 | Public ztreamer network by Zcash Labs. Routes to the nearest region. Check status.fastz.cash for regional endpoints and health. |
+| testnet.fastz.cash:443 | Testnet, on the same Zcash Labs network |
 | zec.global | zingod public endpoint by Zingo Labs. Check status.zec.global. |
 | zero.zec.rocks:443 | zero-indexer (Shielded Labs). Sync as usual; Orchard/Sapling turnstile transactions go to a shared hub that publishes them batched and shuffled. Attestation status on [ZecBlock](https://zecblock.com/network/attestations). |
 | shield.fastz.cash:443 | Zcash Labs’ zero-indexer server, same design as zero.zec.rocks. |
