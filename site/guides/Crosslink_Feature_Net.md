@@ -8,14 +8,16 @@
 
 - The Feature Net is Shielded Labs' public test network for [Crosslink](/zcash-tech/crosslink-protocol), the proposed finality layer that adds staking next to Zcash's proof-of-work.
 - It runs on a test coin, cTAZ. Nothing you do on it moves or risks mainnet ZEC.
-- One desktop app is the node, the miner, the wallet and the finalizer. It mines cTAZ by default and has a faucet button.
+- One desktop app is the node, the miner, the wallet and the finalizer. It can mine cTAZ (off by default since version 22) and has a faucet button.
 - Staking, unstaking and withdrawing only work during a "Staking Day", one day in every three. Miss it and you wait for the next one.
 - To stake, you paste a finalizer's identity and click an amount. This guide uses ZecHub's finalizer as the example.
 - Two RPC calls show where you stand: `wallet_staking_positions` and `get_tfl_recency_status`.
 
-*Tested with Feature Net version 14 on Windows 11 (version 10.0.26200.9550), from 8 to 10 October 2026. The software is a prototype and changes with every release. If what you see differs from this page, trust your own run and please open a PR.*
+*First tested with Feature Net version 14 on Windows 11 (version 10.0.26200.9550), from 8 to 10 October 2026. The software is a prototype and changes with every release. If what you see differs from this page, trust your own run and please open a PR.*
 
 **Update, 17 November 2026: version 14 can no longer join the Feature Net.** [Version 15](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15) (13 October) carried a network upgrade at PoW height 55,296. Starting with [version 16](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v16), "each version stops running two weeks after it ships", and Shielded Labs plans a release every week. [Version 17](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v17) (5 November) carried another upgrade at PoW height 165,000. The newest release when this note was written is [version 18](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18) (17 November 2026): it cannot talk to version 17 nodes, carries a network upgrade at block 189,000, and stops running at block 212,568, about 30 November. Download the [latest release](https://github.com/ShieldedLabs/crosslink_monolith/releases/latest), not version 14. The steps below were not re-run on it. Two known differences: file names have changed, and the staking RPC is now `wallet_staking_action` (see [One RPC name to watch](#one-rpc-name-to-watch)).
+
+**Update, 30 December 2026, last changed 2 January 2027:** the newest release when this note was written is [version 23](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v23) (24 December), which stops running at block 340,834, about 7 January. Several steps below changed since version 14 and are corrected in place. The main ones: RPC calls now need a password, mining is off until you turn it on, a first start asks you to set up a wallet, and `secret.seed` has moved. Version 23 also needs one more step: add the slash rule to the app's [settings file](#the-settings-file), as its release notes describe. The notes say that without it, the node can't get past block 311,039. The network passed that block on 29 December. The rule burns nobody's stake, according to the same notes. On 29 and 30 December, these were tried with version 23 on Linux: the first start, the folders, the settings file, the mining switch, the RPC password, a full sync, a faucet request over RPC, getting past block 311,039 with the slash rule, stakes of 0.01 cTAZ on a Staking Day, over RPC and with the app's buttons, a stake over RPC outside a Staking Day (refused, as it should be), unstaking a bond over RPC on the day it was made (also refused), adding the slash rule to a node that had run without it, moving a wallet over from the Ubuntu builds of versions 14 and 17 to 19, and restoring a wallet from its seed phrase (without a network connection). On 2 January 2027, unstaking on a later Staking Day also worked, over RPC and with the app's button. Withdrawing was not tried. On 30 December, the Windows commands on this page that don't start the app, except the one that opens Notepad, were tried with the version 23 file on a clean Windows Server 2025 machine, in Windows PowerShell 5.1 and PowerShell 7: the checksum, the settings file's place and content, the password step and the RPC calls. The checksum command and the `curl` calls were tried the same way on an Intel Mac. A small test server answered the calls, not the app. Everything else about version 23 on Windows and macOS, starting the app included, comes from the release notes and source code.
 
 ## What the Feature Net is
 
@@ -33,7 +35,7 @@ The repository behind it opens with a disclaimer worth reading before you instal
 
 ### What version 14 changed
 
-[Version 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14) came out on 1 October 2026. Its network starts as plain proof-of-work and turns Crosslink on in three steps ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/librustzcash/zcash_primitives/src/bft.rs#L546-L555), also shown on [ctaz.cash](https://ctaz.cash/v14)):
+[Version 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14) came out on 1 October 2026. Its network starts as plain proof-of-work and turns Crosslink on in three steps ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/librustzcash/zcash_primitives/src/bft.rs#L546-L555)):
 
 | Block | What happens |
 |---|---|
@@ -52,21 +54,21 @@ cTAZ ("Crosslink TAZ") is the Feature Net's test coin. You stake cTAZ, never ZEC
 Real ZEC enters only at the end. Shielded Labs has [set aside 500 ZEC](https://shieldedlabs.net/crosslink-incentivized-feature-nets/) for the feature nets, and the [release notes](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14) say it is paid out "on a pro rata basis based only on the amount of cTAZ each participant earned through mining or staking". Two consequences:
 
 - **Faucet coins do not count.** cTAZ you were given, by the faucet or by anyone else, earns nothing by sitting in your wallet. Only block rewards from mining and staking count.
-- **Payouts are claimed, not automatic.** Shielded Labs announces each round in the [forum thread](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210). For Round 2 it asked participants to send their wallet's viewing key and a mainnet address by 4 October 2026 ([post 94](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210/94)). The network that version 14 runs on, the one this guide joins, was announced as Round 3 ([post 101](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210/101)).
+- **Payouts are claimed, not automatic.** Shielded Labs announces each round in the [forum thread](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210). For Round 2 it asked participants to send their wallet's viewing key and a mainnet address by 4 October 2026 ([post 94](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210/94)). The network that version 14 runs on, the one this guide joins, was announced as Round 3 ([post 101](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210/101)). For Round 3, Shielded Labs asked for the viewing key of every wallet used and a mainnet Ironwood address by 31 December 2026, 23:59 UTC. The snapshot for that round is block 320,000, and payouts were planned for the first week of January 2027 ([post 137](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210/137)). On 18 December, Shielded Labs said Round 4 would launch in early January ([post 136](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210/136)). Check the end of the thread for anything announced since.
 
 ## Before you start
 
-- **A computer you can leave running.** Version 14 had builds for Windows, macOS, Ubuntu and Arch Linux. Versions 17 and 18 have builds for Windows, macOS and Ubuntu. This guide was run on Windows, on a PC with an Intel Core i5-8350U processor.
+- **A computer you can leave running.** Version 14 had builds for Windows, macOS, Ubuntu and Arch Linux. Versions 17 to 23 have builds for Windows, macOS and Ubuntu. The version 23 file for macOS runs only on Macs with an M1 chip or later, not on Intel Macs. The version 23 file for Ubuntu starts on Ubuntu 24.04, but not on 22.04. This guide was run on Windows, on a PC with an Intel Core i5-8350U processor.
 - **A Staking Day.** Check when the next one opens before you plan anything. [Staker Space's dashboard](https://crosslink.staker.space/) counts down to it.
 - **Nothing else.** No ZEC, no account and no sign-up.
 
 ## Step 1: Download the app and check the file
 
 1. Open the [latest release](https://github.com/ShieldedLabs/crosslink_monolith/releases/latest) and scroll to **Assets**. This guide was run with the [version 14 release](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14), which can no longer join the network.
-2. Download the file for your system. On Windows it ends in `_win32.exe`: `zebrad_v14_win32.exe` in the run below, `zebra-crosslink_v18_win32.exe` for version 18. Use your own file's name and digest in the commands that follow.
+2. Download the file for your system. On Windows it ends in `_win32.exe`: `zebrad_v14_win32.exe` in the run below, `zebra-crosslink_v23_win32.exe` for version 23. Use your own file's name and digest in the commands that follow. GitHub shows the digest with `sha256:` in front. Leave that part out.
 3. Compare the file's SHA-256 with the digest GitHub shows beside that asset.
 
-On Windows, in PowerShell:
+On Windows, open PowerShell and go to the folder with the download. If it is in Downloads, type `cd "$HOME\Downloads"`. Then run:
 
 ```powershell
 Get-FileHash .\zebrad_v14_win32.exe -Algorithm SHA256 | Format-List
@@ -90,29 +92,122 @@ if ($actual -eq $expected) { "OK" } else { "MISMATCH" }
 OK
 ```
 
+On Ubuntu, open a terminal in the folder with the download:
+
+```bash
+sha256sum zebra-crosslink_v23_ubuntu
+```
+
+```text
+1fa8884796e3c5adf529c8000ab95b84cd7b28eb7ceaf0d92db226bd376d00c8  zebra-crosslink_v23_ubuntu
+```
+
+On macOS, open Terminal and go to the folder with the download. If it is in Downloads, type `cd ~/Downloads`. Then run `shasum -a 256 zebra-crosslink_v23_macos` and compare the result with the digest GitHub shows for that file.
+
 Know what this check is worth. The release carries no signature, so a matching hash tells you the download is complete and is the file GitHub is serving. It does not tell you who built it. [Verifying Zcash Releases](/guides/verifying-zcash-releases) explains the difference.
 
 ## Step 2: Start the node and let it sync
 
-Start the app from a terminal, so that its startup messages stay on screen. Use an ordinary PowerShell window, not one opened with "Run as administrator": this is unsigned prototype software, and it does not need administrator rights.
+**Two things to do before the first start of version 23:**
+
+- **Add the slash rule.** Create the [settings file](#the-settings-file) and paste in the rule from the [version 23 release notes](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v23), exactly as written.
+- **Bring your old wallet along.** If you ran version 19 or older, read [Coming from version 19 or older](#coming-from-version-19-or-older) first.
+
+Start the app from a terminal, so that its startup messages stay on screen. On Windows, use an ordinary PowerShell window in the folder with the download, not one opened with "Run as administrator": this is unsigned prototype software, and it does not need administrator rights.
 
 ```powershell
 .\zebrad_v14_win32.exe
 ```
 
-A window titled "Zcash Crosslink Visualizer" opens. The wallet is on the left, with **Your Wallet** and **Faucet Wallet** tabs, the chain is drawn in the middle, and finalizers are listed on the right. The terminal keeps printing the node's log. Leave both open while you use the network.
+For version 23, the file is `zebra-crosslink_v23_win32.exe`. On Ubuntu, open a terminal in the folder with the download. Make the file executable once, then start it:
 
-The release notes link a [video of the Windows install](https://www.youtube.com/watch?v=cO-5Oa4B1Tk).
+```bash
+chmod +x zebra-crosslink_v23_ubuntu
+./zebra-crosslink_v23_ubuntu
+```
+
+On macOS, run the same two commands in Terminal, with `zebra-crosslink_v23_macos` as the file name. If macOS refuses to open the file, the macOS help explains how to [allow it in Privacy & Security](https://support.apple.com/en-us/102445).
+
+A window titled "Zcash Crosslink Visualizer" opens. In version 23, a first start shows **Set up your wallet**. Press **Generate new wallet**, or paste the 24-word seed phrase of a Crosslink test wallet you already have and press **Restore wallet**. Never use the phrase of a wallet that holds real ZEC. The button stays grey until the 24 words form a valid phrase. A restored wallet shows a zero balance until the app has synced and scanned the chain from the first block. Once it is set up, the wallet is on the left, with **Your Wallet** and **Faucet Wallet** tabs, the chain is drawn in the middle, and finalizers are listed on the right. The terminal keeps printing the node's log. Leave both open while you use the network.
+
+The version 14 release notes link videos of the install on [Windows](https://www.youtube.com/watch?v=cO-5Oa4B1Tk), [macOS](https://www.youtube.com/watch?v=C5o5W2sRKVM) and [Linux](https://www.youtube.com/watch?v=i8AABDUS_iM).
 
 The app keeps its data in a cache folder: `%LOCALAPPDATA%\zebra` on Windows, `~/.cache/zebra` on Linux and `~/Library/Caches/zebra` on macOS, according to the release notes.
 
-**Keep the secret to yourself.** That folder holds a file named `secret.seed`. The app creates it on first start ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebrad/src/commands/start.rs#L280-L305)) and derives your wallet and your finalizer identity from it ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebrad/src/commands/start.rs#L625-L626)). The app also has a **Copy Seed** button that puts the same secret on your clipboard. Whoever has either controls your wallet. Never paste them into a chat, a forum post or a screenshot.
+**Keep the secret to yourself.** The app also keeps a file named `secret.seed`. Up to version 19, it is inside that cache folder. Since [version 20](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v20), it is in `%LOCALAPPDATA%\crosslink\crosslink_featurenet_20261001` on Windows, `~/.local/share/crosslink/crosslink_featurenet_20261001` on Linux and `~/Library/Application Support/crosslink/crosslink_featurenet_20261001` on macOS. The app creates it on first start; in version 23, that is when you set up the wallet ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v23/zebra-crosslink/zebrad/src/commands/start.rs#L341-L371)). It derives your wallet and your finalizer identity from it ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebrad/src/commands/start.rs#L625-L626)). The app also has a **Copy Seed** button (in version 23, under **User**) that puts the same secret on your clipboard. Whoever has either controls your wallet. Never paste them into a chat, a forum post or a screenshot.
+
+### Coming from version 19 or older
+
+Close the old app and back up the old `secret.seed` first. For versions 17 to 19, it is in the folder `crosslink_featurenet_20260929_staking3d` inside the cache folder. The new version does not move it by itself. It normally refuses to start until you run `migrate-seed` once, as the [version 20 release notes](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v20) describe. Run it in the folder with the new download. On Windows:
+
+```powershell
+.\zebra-crosslink_v23_win32.exe migrate-seed
+```
+
+On Ubuntu:
+
+```bash
+chmod +x zebra-crosslink_v23_ubuntu
+./zebra-crosslink_v23_ubuntu migrate-seed
+```
+
+On macOS, run the same two commands with `zebra-crosslink_v23_macos` as the file name.
+
+If you start the app with `-c` and a path, put the same `-c` and path before `migrate-seed`.
+
+**The Ubuntu build of version 14 is different.** It used another folder, so version 23 starts with a new, empty wallet, and `migrate-seed` does not find your old seed. Before you start version 23 for the first time, copy the seed yourself:
+
+```bash
+mkdir -p ~/.local/share/crosslink/crosslink_featurenet_20261001
+cp -n ~/.cache/zebra/crosslink_featurenet_20260929/secret.seed ~/.local/share/crosslink/crosslink_featurenet_20261001/
+```
+
+If you already started version 23, stop it and rename its new `crosslink_featurenet_20261001` folder in `~/.local/share/crosslink` first. Then run the two commands above and start version 23 again. Keep the renamed folder: it holds the new wallet's seed.
+
+### The settings file
+
+The release notes call the settings file `zebrad.toml`. Started without extra options, the app looks for a different name, `crosslink_s1_v2_zebrad.toml` ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v23/zebra-crosslink/zebrad/src/commands.rs#L36)). Create it if it is not there:
+
+- Windows: `%LOCALAPPDATA%\crosslink_s1_v2_zebrad.toml`
+- Linux: `~/.config/crosslink_s1_v2_zebrad.toml`
+- macOS: `~/Library/Preferences/crosslink_s1_v2_zebrad.toml`
+
+On Windows, this opens the file in Notepad, which offers to create it if it is missing:
+
+```powershell
+notepad "$env:LOCALAPPDATA\crosslink_s1_v2_zebrad.toml"
+```
+
+On Linux, this opens it in the terminal editor nano. Paste the text, press Ctrl+O and Enter to save, then Ctrl+X to close:
+
+```bash
+mkdir -p ~/.config
+nano ~/.config/crosslink_s1_v2_zebrad.toml
+```
+
+On macOS, use `nano ~/Library/Preferences/crosslink_s1_v2_zebrad.toml` in Terminal. The keys are the same.
+
+To use a file with another name or place, start the app with `-c` and its path. Restart the app after each change. At each start, the terminal prints "Using config file" with the path. If it prints "No config file provided", the app did not find your file.
+
+**The slash rule.** The release notes say that without it, version 23 stops at block 311,039 and logs no error, but that the terminal prints a warning about every five minutes that the block at 311,040 "has been deferred". On 29 December, before that block, a version 23 node without the rule stopped following finality at BFT height 206,949. It still reached the newest block, and its window looked synced. Its terminal kept printing "BFT-Finality is falling behind the PoW chain". If the file already has a line `slashforks = []` or `hardforks = []`, delete that line before you paste the rule, or the app does not start. If the terminal says "unknown field" and a name, delete the line with that name too. Leave the rule in the file, unchanged, for as long as you run version 23.
 
 ### How to tell you are synced
 
-The release notes say there is "no built-in monitoring for how close to the network tip you are synced". Version 14 does have some: the **Network Info** drop-down at the top of the window has rows for PoW Height, Wallet Sync and Blocks Behind Known PoW ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-gui/src/ui.rs#L4362-L4373)). Compare your height with the one on [Staker Space](https://crosslink.staker.space/) or [ctaz.cash](https://ctaz.cash/).
+The release notes say there is "no built-in monitoring for how close to the network tip you are synced". The app does show some of it: the **Network Info** drop-down at the top of the window has rows for PoW Height, Wallet Sync and Blocks Behind Known PoW ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-gui/src/ui.rs#L4362-L4373)). Blocks Behind Known PoW only says how far the wallet is behind your own node, not how far your node is behind the network. In version 23 the drop-down reads **Syncing to** and a block number while your node is behind, and **Network Info** once it has caught up. Compare your height with the one on [Staker Space](https://crosslink.staker.space/) or [ctaz.cash](https://ctaz.cash/).
 
-The node also answers over RPC:
+The node also answers over RPC.
+
+**Since [version 17](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v17), every RPC call needs a password.** The node writes a new one to a file named `.cookie` in its cache folder at each start. On Windows, leave the app running and open a second PowerShell window for the calls. Run this there once, and again each time you restart the app or a call answers "unauthenticated method". The commands on this page then send the password themselves:
+
+```powershell
+$cookie = (Get-Content "$env:LOCALAPPDATA\zebra\.cookie" -Raw).Trim()
+$basic = [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes($cookie))
+$PSDefaultParameterValues['Invoke-RestMethod:Headers'] = @{ Authorization = "Basic $basic" }
+```
+
+Use that window only for your own node, because `Invoke-RestMethod` now sends the password to every address you call. Never share the cookie: any program on your computer that has it can spend your node's wallet funds. For `curl`, see [On Linux and macOS](#on-linux-and-macos).
+
+This call asks for the block height:
 
 ```powershell
 Invoke-RestMethod -Uri http://127.0.0.1:8232 -Method Post -ContentType 'application/json' -Body '{"jsonrpc":"2.0","method":"getblockcount","params":[],"id":1}' | ConvertTo-Json -Depth 20
@@ -126,17 +221,23 @@ Invoke-RestMethod -Uri http://127.0.0.1:8232 -Method Post -ContentType 'applicat
 }
 ```
 
-The RPC port `127.0.0.1:8232` is open by default in this build and needs no password ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebrad/src/config.rs#L333-L337)). It listens on your own machine only, and anything running on that machine can call it.
+In version 14, the RPC port `127.0.0.1:8232` is open by default and needs no password ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebrad/src/config.rs#L333-L337)). It listens on your own machine only, and anything running on that machine can call it.
 
-On this run the first sync, from block 0 to the tip at about block 28,400, took roughly 50 minutes.
+On this run the first sync, from block 0 to the tip at about block 28,400, took roughly 50 minutes. By late December 2026 the chain was more than ten times as long: on 29 December, version 23 took about eight hours to reach the tip at block 310,785. Start well before the Staking Day you want.
 
-**After a restart your balance reads zero for a while.** Each time the app starts, it rebuilds the wallet from `secret.seed` and scans the chain again from block 0 ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L3609-L3623)). Until the scan reaches your transactions, your balance and your stake show as 0. On this run they were back about 15 minutes after a restart. The faucet's wallet is rescanned the same way ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L3588)), and during the scan the Faucet Wallet tab showed a very large balance. Ignore both until Wallet Sync is complete.
+**After a restart your balance reads zero for a while.** Each time the app starts, it rebuilds the wallet from `secret.seed` and scans the chain again from block 0 ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L3609-L3623)). Until the scan reaches your transactions, your balance and your stake show as 0. On this run, with about 36,000 blocks, they were back about 15 minutes after a restart. With version 23 on 30 December, at about 312,700 blocks, it took about 95 minutes after one start and 54 minutes after another on the test machine, where the app ran at low priority. The node itself was back at the newest block within two minutes, so go by Wallet Sync under Network Info, not by the block height. Until the scan reaches your coins, the Stake window keeps every amount grey and says "Insufficient funds. Try the faucet!". Don't stake before Wallet Sync is complete: your coins can show up before a stake you already made, so it can look as if you have not staked yet. If you restart on a Staking Day, leave a few hours before it ends. The faucet's wallet is rescanned the same way ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L3588)), and during the scan the Faucet Wallet tab showed a very large balance. Ignore both until Wallet Sync is complete.
 
 ## Step 3: Get some cTAZ
 
 ### Mine it
 
-According to the release notes, the app starts CPU mining to your own wallet once it is synced. You do not have to switch anything on. Mined coins go to a transparent address of your own wallet ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebrad/src/commands/start.rs#L349-L355)).
+**Since [version 22](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v22), mining is off by default.** To turn it on, click **MINING** in the box above the chain, at the top of the window. A tick shows that it is on, and a second click stops it. The app forgets this switch when you close it. To start with mining on every time, wait until the first sync is complete. Then open the [settings file](#the-settings-file) and add two lines below the slash rule: `[mining]`, and under it `internal_miner = true`. If the file already has a `[mining]` section, change the value there instead. Or, for one run only, type this in the PowerShell window where you start the app, before you start it:
+
+```powershell
+$env:ZEBRA_MINING__INTERNAL_MINER = "true"
+```
+
+The app then mines on your CPU to your own wallet. In version 14, it did so without this setting. Let the app sync before you turn mining on. Version 23 does not wait for the sync ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v23/zebra-crosslink/zebra-rpc/src/methods/types/get_block_template.rs#L880-L882)): in a test without a network connection, it mined a chain of its own. Mined coins go to a transparent address of your own wallet ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebrad/src/commands/start.rs#L349-L355)).
 
 Whether it finds a block is another matter. The notes warn that "you may be out-competed by others mining more quickly, so there is no guarantee of success". By default the built-in miner uses a single CPU thread ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-rpc/src/config/mining.rs#L97-L100)).
 
@@ -147,7 +248,9 @@ $env:ZEBRA_MINING__INTERNAL_MINER_THREADS = "4"
 .\zebrad_v14_win32.exe
 ```
 
-The variable lasts only as long as that window. With it set, Windows' processor counter showed the node using four to five processors' worth of time, in percent of one logical processor:
+`zebrad_v14_win32.exe` is the file of that run. Use the name of the file you downloaded. On Linux and macOS, once the first sync is complete, put the variables in front of the start command, for example `ZEBRA_MINING__INTERNAL_MINER=true ZEBRA_MINING__INTERNAL_MINER_THREADS=4 ./zebra-crosslink_v23_ubuntu`.
+
+PowerShell variables last only as long as that window. With four threads set, Windows' processor counter showed the node using four to five processors' worth of time, in percent of one logical processor:
 
 ```powershell
 (Get-Counter '\Process(zebrad_v14_win32)\% Processor Time' -SampleInterval 2 -MaxSamples 3).CounterSamples.CookedValue
@@ -183,7 +286,7 @@ Invoke-RestMethod -Uri http://127.0.0.1:8232 -Method Post -ContentType 'applicat
 }
 ```
 
-That reply means the request was queued, not that it was sent. On this run the faucet's 0.5 cTAZ was mined at block 33,306 and was spendable at block 33,322. Ask once: the faucet is shared, and a second request for the same address is refused while the first is pending ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L3553)).
+That reply means the request was queued, not that it was sent. On this run the faucet's 0.5 cTAZ was mined at block 33,306 and was spendable at block 33,322. In version 23, a request that can't be paid at that moment, for example because your wallet is still syncing, is dropped, and the reply does not tell you ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v23/wallet/src/lib.rs#L5606-L5624)). If nothing has arrived after about 20 blocks, ask again. Until then, ask once: the faucet is shared, and a second request for the same address is refused while the first is pending ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L3553)). A payment can also be refused when the app sends it. On 29 December, the first request was never paid, and the terminal showed `wallet.transaction_send_failed` with "double-spend". A second request, about 20 blocks later, was mined at block 310,814 and was spendable at block 310,816.
 
 ### Or ask another participant
 
@@ -214,7 +317,7 @@ This was the reply once the faucet's 0.5 cTAZ had arrived, with the address shor
 }
 ```
 
-Amounts are in zatoshis: 100,000,000 make one cTAZ. Shielded coins need 3 confirmations before they count as spendable ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-rpc/src/methods.rs#L621-L634)). Coins from the faucet and from other participants land in `spendable_zats`. Mined coins are transparent, so they land in `unshielded_zats` ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L4659)).
+Amounts are in zatoshis: 100,000,000 make one cTAZ. Shielded coins need 3 confirmations before they count as spendable ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-rpc/src/methods.rs#L621-L634)). Coins from the faucet and from other participants land in `spendable_zats`. Mined coins are transparent, so they first land in `unshielded_zats` ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L4659)). Version 23 then shields them for you once they add up to 0.1 cTAZ ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v23/wallet/src/lib.rs#L333-L347)).
 
 One block after the second stake on this run, the rest of the balance showed under `pending_zats`. A few blocks later it was spendable again.
 
@@ -228,9 +331,9 @@ Staking, unstaking and withdrawing are only accepted while
 block height mod 10,368 < 3,456
 ```
 
-which is a window of 3,456 blocks at the start of every 10,368. At the network's 25-second block target that is one day in every three ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/librustzcash/zcash_primitives/src/transaction/mod.rs#L1540-L1547)). The first windows of version 14 open at blocks 20,736, 31,104, 41,472 and 51,840.
+which is a window of 3,456 blocks at the start of every 10,368. At the network's 25-second block target that is one day in every three ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/librustzcash/zcash_primitives/src/transaction/mod.rs#L1540-L1547)). The first windows of version 14 open at blocks 20,736, 31,104, 41,472 and 51,840. After 30 December, the next two open at blocks 321,408 and 331,776. Both come after the Round 3 snapshot at block 320,000.
 
-According to the release notes, the app announces the start and end of each Staking Day. On this run its block list showed a red "* STAKING DAY END *" line between blocks 34,559 and 34,560.
+According to the release notes, the app announces the start and end of each Staking Day. In version 23, the announcement follows the last final block, so it can come late, or not at all, when finality is behind ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v23/zebra-gui/src/lib.rs#L1635-L1650)). The stake buttons follow the newest block. On this run its block list showed a red "* STAKING DAY END *" line between blocks 34,559 and 34,560.
 
 **The release notes say two things.** Their list of changes gives "~1 day for Staking Day and ~3 days for the Staking Cycle", which matches the code. Further down, a section carried over from Season 1 still says a Staking Day begins every 150 blocks and lasts 70. Go by the first. The end line above sits where the first rule closes the window (34,560 mod 10,368 = 3,456); under the second rule block 34,560 would fall inside a window.
 
@@ -244,20 +347,20 @@ zfinv1j65qJgeSId7ssZk6a71NvQG2KjD5hfJCYxWkCSPvQSmwibffVw52UYU72wKbrEL0-cw-C4PQoO
 
 Copy an identity from a source you trust. According to the release notes, the app also lists finalizers in its right-hand panel, with a copy icon to the left of each.
 
-After you stake, the wallet history and the RPC name the finalizer by a hex key instead of its identity. For ZecHub's finalizer that key is `2941ef23...266aae8f`.
+After you stake, the RPC groups your bonds under a hex key instead of the finalizer's identity. For ZecHub's finalizer that key is `2941ef23...266aae8f`. The wallet history showed the same key in version 14; version 23 shows a shortened identity there ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v23/zebra-gui/src/ui.rs#L1586-L1622)).
 
 Choose a finalizer you trust. The design has no automatic slashing, but it allows "a user-coordinated hard fork that burns all stake delegated to a named finalizer" ([Crosslink book, design overview](https://shieldedlabs.github.io/crosslink_book/branches/main/crosslink-design-overview-20260914.html)).
 
-The choice also decides who votes. Every active bond earns its share of the staking reward. If its finalizer is among the 12 on the roster, a tenth of that share goes to the finalizer as commission. A bond pointed at a finalizer outside the 12 keeps its whole share, but that finalizer does not vote ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-state/src/service.rs#L2063-L2079)).
+The choice also decides who votes: only the 12 finalizers with the most stake, the roster, do. Since block 55,296, a tenth of each block's staking reward goes to those 12, in proportion to their stake. The other nine tenths go to all active bonds, whichever finalizer they back, and to rewards the 12 have earned but not taken out. Each gets a share in proportion to its size ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v23/zebra-crosslink/zebra-state/src/service.rs#L2342-L2440)).
 
 ### Stake
 
 1. Copy the finalizer identity.
 2. On the **Your Wallet** tab, press **Stake**.
 3. Press **Paste Identity**. The line above the button changes to the first and last characters of the identity, `[zfinv1j6..YWyzp4YN]` for ZecHub's. Check it before you go on.
-4. Click an amount. Amounts come in fixed steps, the smallest is 0.01 cTAZ, and only the amounts your balance covers are lit. With 0.5 cTAZ, +0.01 cTAZ and +0.1 cTAZ were.
+4. Click an amount. Amounts come in fixed steps, the smallest is 0.01 cTAZ, and only the amounts you can pay now, with the fee, are lit. Outside a Staking Day, none are lit. In version 23 the buttons read **Stake 0.01 cTAZ**, **Stake 0.1 cTAZ** and so on, up to 10000 cTAZ.
 
-**Nothing asks you to confirm, and nothing seems to happen.** On this run, in the tester's words: "I clicked it once and nothing happened, it just turned grey and lit up back." The stake had gone through. The wallet history showed "Staked @ 33334 to 2941ef23..266aae8f", the fee was 0.00015 cTAZ, and the wallet showed 0.010 cTAZ Staked. A second stake a few minutes later made a second bond, at block 33,348.
+**Nothing asks you to confirm, and nothing seems to happen.** On this run, in the tester's words: "I clicked it once and nothing happened, it just turned grey and lit up back." The stake had gone through. The wallet history showed "Staked @ 33334 to 2941ef23..266aae8f", the fee was 0.00015 cTAZ, and the wallet showed 0.010 cTAZ Staked. A second stake a few minutes later made a second bond, at block 33,348. In version 23 on 30 December, the amounts lit up again about a minute after the click, but the balance and the stake stayed the same for about three minutes. The bond was listed almost five minutes after the click. In two more tests that day, a second click made while the amounts were lit again and the balance had not changed yet did nothing: each time there was only one new bond. A later second click was not tested on version 23, so click only once.
 
 Each stake creates its own delegation bond. The fixed amounts and the Staking Day both exist for privacy: they make one person's stake harder to tell from another's.
 
@@ -301,9 +404,9 @@ This was the reply at block 36,490, two days after staking:
 }
 ```
 
-The call takes no parameters. It returns your active bonds, grouped under the key of the finalizer each one backs, and the bonds that have finished unstaking and can be withdrawn. Each bond shows the amount staked (`initial_val`), its value now (`latest_val`), and the transaction and block height that created it. Rewards are added to the bond itself: by block 36,490 each bond of 1,000,000 zatoshis had grown to 1,003,451.
+The call takes no parameters. It returns your active bonds, grouped under the key of the finalizer each one backs, and, under `withdrawable`, the bonds you have unstaked. In version 23, a bond is listed there as soon as its unstaking is in a block, but it can only be withdrawn on a later Staking Day. Each bond shows the amount staked (`initial_val`), its value now (`latest_val`), and the transaction and block height that created it. Rewards are added to the bond itself: by block 36,490 each bond of 1,000,000 zatoshis had grown to 1,003,451.
 
-**The Edit Stake window shows each bond ten times too large.** On this run each 0.01 cTAZ bond read 0.100 cTAZ on its own row, and 0.1003536 cTAZ once rewards had started, while the totals above the rows (0.020 cTAZ, later 0.02007 cTAZ) agreed with the RPC. Go by the totals and the RPC.
+**In version 14, the Edit Stake window showed each bond ten times too large.** On this run each 0.01 cTAZ bond read 0.100 cTAZ on its own row, and 0.1003536 cTAZ once rewards had started, while the totals above the rows (0.020 cTAZ, later 0.02007 cTAZ) agreed with the RPC. Version 23 fixes this ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v23/zebra-gui/src/ui.rs#L1450-L1454)): on 30 December, a bond of 0.01 cTAZ read 0.010 cTAZ. If the numbers still differ, go by the totals and the RPC.
 
 The same window put a warning triangle next to the finalizer, before and after finality started. In the source, the triangle means your app does not count that finalizer as online, and an online one gets a Wi-Fi icon instead ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-gui/src/ui.rs#L2646-L2648)). The bonds earned rewards all the same.
 
@@ -373,15 +476,16 @@ A few minutes later the app's right-hand panel showed "Finalizers (23)".
 
 ### On Linux and macOS
 
-The [source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-rpc/src/methods.rs#L602-L610) gives the call in `curl` form. Change the method name for the other calls. This form was not run for this guide:
+The [source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-rpc/src/methods.rs#L602-L610) gives the call in `curl` form. Change the method name for the other calls. For `requestfaucetdonation`, also fill in `params` as shown [above](#or-use-the-faucet). Since version 17, every call also needs the `--user` line. Leave the app running and type the command in a second terminal window. On macOS, put `~/Library/Caches/zebra/.cookie` in place of `~/.cache/zebra/.cookie`. If `curl` asks for a password, there is no file at the path you gave. This form was run on Linux with version 23:
 
 ```bash
-curl -X POST -H "Content-Type: application/json" -d \
+curl --user "$(cat ~/.cache/zebra/.cookie)" \
+-X POST -H "Content-Type: application/json" -d \
 '{ "jsonrpc": "2.0", "method": "get_tfl_recency_status", "params": [], "id": 1 }' \
 http://127.0.0.1:8232
 ```
 
-On Linux, the release notes say you probably need `xclip` installed before copy and paste work in the app.
+On Linux, the version 14 release notes say you probably need `xclip` installed before copy and paste work in the app.
 
 ### One RPC name to watch
 
@@ -400,13 +504,15 @@ The version 14 release notes describe a staking call named `wallet_staking_actio
 
 The staking method it registers is [`staking_command`](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-rpc/src/methods.rs#L418-L420), which takes one string holding the request as JSON, with the finalizer given by its `zfinv1` identity ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-crosslink/src/lib.rs#L750-L760)). It was not tried for this guide.
 
-**Changed after version 14.** From version 15 on, the node registers `wallet_staking_action` and no longer has `staking_command` ([version 18 source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v18/zebra-crosslink/zebra-rpc/src/methods.rs#L620-L622)). It takes one object with exactly one of four shapes, `CreateNewDelegationBond`, `RetargetDelegationBond`, `BeginDelegationUnbonding` or `WithdrawDelegationBond`, and the finalizer is given as a 64-character hex key ([version 15 release notes](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15)). From block 189,000, each staking action also names the bond's current version, so an action built against an out-of-date bond is refused and wallets must run version 18 ([version 18 release notes](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18)). It was not tried for this guide either.
+**Changed after version 14.** From version 15 on, the node registers `wallet_staking_action` and no longer has `staking_command` ([version 18 source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v18/zebra-crosslink/zebra-rpc/src/methods.rs#L620-L622)). It takes one object with exactly one of four shapes, `CreateNewDelegationBond`, `RetargetDelegationBond`, `BeginDelegationUnbonding` or `WithdrawDelegationBond`, and the finalizer is given as a 64-character hex key ([version 15 release notes](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15)). From block 189,000, each staking action also names the bond's current version, so an action built against an out-of-date bond is refused and wallets must run version 18 ([version 18 release notes](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18)). In version 23, there is a fifth shape, `ConvertFinalizerRewardToDelegationBond`, and the finalizer is given by its `zfinv1` identity again; a hex key is refused ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v23/librustzcash/zcash_primitives/src/transaction/mod.rs#L2115-L2127)). To stake 0.01 cTAZ, `params` is `[{"CreateNewDelegationBond":{"amount_zats":1000000,"target_finalizer":"YOUR_FINALIZER_IDENTITY"}}]`. Put the finalizer's `zfinv1` identity in place of `YOUR_FINALIZER_IDENTITY`. For this guide, `CreateNewDelegationBond` and `BeginDelegationUnbonding` were tried on version 23. `BeginDelegationUnbonding` was refused on the day the bond was made and worked on the next Staking Day. The answer took about ten minutes. For this call, `params` is `[{"BeginDelegationUnbonding":{"bond_key":"YOUR_BOND_KEY"}}]`. Put the bond's `pk` from `wallet_staking_positions` in place of `YOUR_BOND_KEY`. On a Staking Day, with a `zfinv1` identity, `CreateNewDelegationBond` made a bond of 0.01 cTAZ, and the answer took four minutes. Outside a Staking Day, it was refused, as it should be. In that case, the terminal showed "staking action outside staking window" almost four minutes after the call, which had given up after three.
+
+If you set a time limit, make it at least fifteen minutes. Before you send a stake, call `wallet_spendable_funds` and write down `spendable_zats` and `pending_zats`. If the call ends without an answer, call `getblockcount` and write down the height. The check below needs these numbers. A stake can still go through after your call has ended, so don't send it again straight away. On 30 December, one call was cut off after 90 seconds. For about two more minutes, `committed_zats` was 0, the balance was unchanged and no new bond was listed, but the stake went through. If you restarted the app after the call, first wait until Wallet Sync is complete. Then call `wallet_spendable_funds` until its `tip_height` is at least 10 blocks above the block height at which your call ended. Send the stake again only if `committed_zats` is then 0, `spendable_zats` and `pending_zats` together are no lower than before the first call, and the wallet history shows no new stake. In the test with the call cut off after 90 seconds, this check rightly said not to send the stake again. In another test, the call was cut off after two seconds. That stake was never sent, the check said to send it again, and the second call made one bond.
 
 ## Unstake and withdraw
 
-A bond cannot be undone the day it is made. It takes three Staking Days from start to finish: stake in one, unstake in a later one, withdraw in a third. The release notes add that one bond cannot take two staking actions in the same Staking Day.
+A bond cannot be undone the day it is made. It takes three Staking Days from start to finish: stake in one, unstake in a later one, withdraw in a third. That takes at least five days, so you may have to update the app before you can withdraw. The release notes add that one bond cannot take two staking actions in the same Staking Day. On 30 December, version 23 refused to unstake a bond made earlier that day: "staking action delay not met", with a required delay of 3457 blocks. The RPC answer gives this message as a list of numbers. The terminal shows it as text. On the next Staking Day, the same bond could be unstaked.
 
-*Not run for this guide. From the version 14 release notes:* to unstake, press **Edit Stake**, choose a bond from the Staked Bonds list and click the chain-link icon. To withdraw on a later Staking Day, press **Edit Stake**, choose a bond from the Withdrawable Bonds list and click the money icon. Moving a bond to a different finalizer, which the notes call retargeting, is allowed at any time.
+*Unstaking was done this way with version 23 on Linux on 2 January 2027. Withdrawing has not been completed for this guide. The steps for withdrawing come from the version 14 release notes and the version 23 source code.* To unstake, press **Edit Stake**, click the finalizer under Staked Bonds to show its bonds, and click the chain-link icon next to a bond. On a Staking Day the icon is lit even for a bond made that day, which can't be unstaked yet. There is no confirmation step. Click once: users of version 21 reported that nothing seemed to happen ([#536](https://github.com/ShieldedLabs/crosslink_monolith/issues/536), [#545](https://github.com/ShieldedLabs/crosslink_monolith/issues/545)), so check the wallet history after a few minutes instead of clicking again. To withdraw on a later Staking Day, press **Edit Stake**, choose a bond from the Withdrawable Bonds list and click the money icon. In version 23, a lock icon means the bond can't be withdrawn yet, and the line under it says which block it waits for ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v23/zebra-gui/src/ui.rs#L2862-L2925)). Moving a bond to a different finalizer, which the notes call retargeting, is allowed at any time.
 
 ## Where to watch the network
 
@@ -423,9 +529,11 @@ The [Crosslink tab on ZecHub Tools](https://zechub.wiki/tools?tool=crosslink) co
 
 **Expecting to mine your stake.** A four-thread CPU miner on an Intel Core i5-8350U found no block between 8 and 9 October. Get your first cTAZ from the faucet or from another participant.
 
-**Clicking again because nothing seemed to happen.** Every click on an amount is a new bond. Check the wallet history or `wallet_staking_positions` first.
+**Clicking again because nothing seemed to happen.** A second click can make a second bond, as it did on version 14. In version 23, a stake can take several minutes to show, even though the buttons are lit again. Wait fifteen minutes, then check the wallet history. `wallet_staking_positions` lists a bond only once it is in a block. When you unstake, the chain-link icon also stays lit after the click. Look for "Unstaking..." in the wallet history instead.
 
 **Panicking after a restart.** Your balance and stake read zero until the wallet has rescanned. Wait for Wallet Sync to finish.
+
+**Being stuck at block 311,039.** The slash rule is missing from the settings file. Stop the app, add the rule and start it again. On a node that had not reached that block yet, this worked: its finality caught up in 19 minutes, without a new sync. Until then, the terminal can still print "BFT-Finality is falling behind the PoW chain". It was not tried on a node already stuck there. If the terminal says "Nothing of this node's state is changed" after you add the rule, stop the app and open the folder "crosslink_featurenet_20261001" inside the cache folder. Delete the folders "state" and "non_finalized_state" there, then start it again. It then syncs from the beginning. Don't delete "secret.seed", or a "state" folder directly in the cache folder: that one belongs to an ordinary Zebra node.
 
 **Treating cTAZ as play money, or the secret as harmless.** cTAZ is a test coin, but the cTAZ you earn decides your share of real ZEC. Guard `secret.seed` as you would a wallet.
 
@@ -449,4 +557,4 @@ The [Crosslink tab on ZecHub Tools](https://zechub.wiki/tools?tool=crosslink) co
 
 ---
 
-*The steps on this page were run with Feature Net version 14 on Windows 11 (version 10.0.26200.9550), from 8 to 10 October 2026. A statement that cites the release notes or the source code is taken from them. Anything marked "not run" was not tried.*
+*Except where the page says otherwise, the steps were run with Feature Net version 14 on Windows 11 (version 10.0.26200.9550), from 8 to 10 October 2026. The update of 30 December 2026 at the top says what was tried with version 23. A statement that cites the release notes or the source code is taken from them.*
