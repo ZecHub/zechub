@@ -4,85 +4,127 @@
 
 # Zero Knowledge vs Decoy based Systems
 
+## TL;DR
+
+- Zcash and Monero both hide payments on the blockchain, but they hide the sender in different ways.
+- A shielded Zcash payment uses a zero-knowledge proof. It shows that the coin being spent is one of all the coins ever created in that shielded pool, without saying which.
+- A Monero payment names 16 possible coins: the real one and 15 decoys. The network knows that one of the 16 was spent.
+- Decoys can be weakened. Someone who owns many of the coins used as decoys can rule them out.
+- Monero payments are private by default. In Zcash, privacy depends on using shielded addresses.
+- Monero developers are working on a replacement for decoys called FCMP++. As of January 2, 2027, Monero's released software does not schedule it for the main network.
+
+## Core Explanation
+
 "Cryptocurrency exposes all your spending activities to the public since it's just like a Twitter to your Bank account and this is a great issue that must be solved by adopting on chain privacy." - Ian Miers at [Devcon4](https://youtube.com/watch?v=9s3EbSKDA3o&feature=share9).
 
-Certain crypto projects have gained recognition for their privacy-centric approaches. Zcash is renowned for employing Zero Knowledge Proofs (ZK) to protect transaction amounts and addresses. Monero stands out for its utilization of a Decoy-based sender obfuscation in combination with other encryption schemes to attain user privacy on the blockchain.
+<img src="/content-images/257773807-af8ae27d-0805-4a60-a5ba-749e2f-cafd67320f.webp" alt="Title card: Understanding the concept, ZK proofs vs decoy system" width="400" height="300"/>
 
+### How Zcash hides a payment
 
-<a href="">
-    <img src="/content-images/257773807-af8ae27d-0805-4a60-a5ba-749e2f-cafd67320f.webp" alt="" width="400" height="300"/>
-</a>
+A zero-knowledge proof lets one party (the prover) convince another (the verifier) that a statement is true without revealing anything else about it. In a shielded Zcash transaction, the proof shows that the sender is allowed to spend the funds and is not creating money from nothing. Each spend also publishes a one-time code called a nullifier, which lets the network reject a second spend of the same coin. The sender is not revealed, and the recipient and amount are encrypted.
 
+Shielded coins are called notes. Every note ever created in a pool is recorded in one structure, the note commitment tree. When you spend a note, you prove that it is somewhere in that tree. The blockchain does not show a shortlist of candidates.
 
-## Understanding ZK Proofs and Decoy Based Systems
+### How a decoy system hides a payment
 
-Zero Knowledge Proofs are cryptographic systems that allow one party (the prover) to demonstrate to another party (the verifier) the validity of a statement without revealing *any underlying information about the statement itself*. In the context of Zcash, ZK proofs are employed to verify the validity of a transaction without disclosing transaction details such as the SENDER, RECEIVER or transaction AMOUNT. 
+Monero combines three techniques:
 
-**This ensures that user privacy is preserved as the transaction remains confidential while still being validated. This technology is designed to ensure the confidentiality of financial transactions on the Zcash network.**
+| What is hidden | Technique |
+|---|---|
+| Sender | A [ring signature](https://www.getmonero.org/resources/moneropedia/ringsignatures.html) mixes the coin being spent with decoys taken from the blockchain |
+| Recipient | A [stealth address](https://www.getmonero.org/resources/moneropedia/stealthaddress.html) gives every payment its own one-time address |
+| Amount | [RingCT](https://www.getmonero.org/resources/moneropedia/ringCT.html) replaces the amount with a cryptographic commitment |
 
-In the Decoy-based systems such as [RingCT](https://twitter.com/ZecHub/status/1636473585781948416), multiple transactions are combined making it challenging or difficult to trace the actual source and destination of funds. The algorithm introduces decoy inputs and outputs in transactions also employing encryption of the addresses used as inputs & using Range proofs to validate the amount transferred is spendable. 
+The [ring size](https://www.getmonero.org/resources/moneropedia/ring-size.html) is fixed at 16, so each spend lists 15 decoys next to the real coin. An observer cannot tell from the signature which one is real. The list itself is public, though, and it can be compared with other transactions.
 
-This approach obfuscates the transaction trail. The use of decoy inputs makes it challenging for anyone analyzing the blockchain to identify the real sender, receiver, or transaction amount. 
+### Anonymity set
 
-**Important Note**: This method of on-chain privacy preserving transaction still explicitly reveals (encrypted) inputs to all user transactions. Metadata such as the *FLOW OF TRANSACTIONS* between different users on the network can still be gathered. If an adversary actively participates in generating transactions on the network, it effectively deanonymises the decoy inputs of other users. 
+The [anonymity set](https://docs.wasabiwallet.io/FAQ/FAQ-UseWasabi.html#what-is-the-difference-between-anonymity-set-and-anonymity-score) is the group of coins that yours could be confused with. This is the main technical difference between the two designs.
 
+- **Zcash:** all notes created so far in the same shielded pool. Notes in Sapling, Orchard and Ironwood are counted separately.
+- **Monero:** the 16 coins listed for each spend.
 
-## Advantages of ZK Over Decoy Based Systems
+Both numbers are upper limits. In Zcash, the set shrinks in practice if you move the same amount in and out of the pool or spend right after shielding ([Kappos and others, 2018](https://arxiv.org/abs/1805.03180)). In Monero, it shrinks when some decoys can be ruled out.
 
-Both Zcash and Monero are privacy-focused cryptocurrencies, but they achieve privacy in different ways. 
+### How decoys can be weakened
 
-Here are some advantages of Zcash's zero-knowledge proofs (ZK) over Monero's decoy system:
+- **Flooding.** An attacker who creates a large share of all transactions knows that those coins are not yours. In March 2024, Monero's transaction volume almost tripled. A researcher [estimated](https://librejo.monerodevs.org/Ecosystem/misc-research/raw/branch/main/Monero-Black-Marble-Flood/pdf/monero-black-marble-flood.pdf) that if one attacker was behind it, the effective ring size fell from 16 to about 5.5. Who sent the transactions was not established.
+- **Decoy selection bugs.** In July 2021, Monero developers disclosed a bug that made the real coin easier to pick out when funds were spent within about 20 minutes of arriving. It did not expose addresses or amounts ([CoinDesk](https://coindesk.com/markets/2021/07/27/bug-found-in-decoy-algorithm-for-privacy-coin-monero)).
 
-1) **Selective Disclosure**: With Zcash ZK feature set, users have the option to reveal transaction details to specific parties [Read ECC Blog on Selective Disclosure](https://electriccoin.co/blog/viewing-keys-selective-disclosure/). In Zcash, shielded transactions' encrypted contents allow individuals to selectively reveal data from a particular transfer. Additionally, a viewing key can be provided to disclose all transactions associated with a specific shielded address. This feature allows for regulatory compliance and auditability without compromising the overall privacy of the network. 
+### Selective disclosure
 
-While Monero's decoy algorithm (ring signature) helps in providing privacy, it does not offer *selective* disclosure in the same way.
+<img src="/content-images/257793324-2dcc6047-300e-4fa7-a28d-2e6cbb-7242c98ea4.webp" alt="Selective disclosure: a spending key kept offline and a viewing key that can go online" width="400" height="80"/>
 
+Both networks let you show your activity to someone you choose. They differ in how much the key shows.
 
-<a href="">
-    <img src="/content-images/257793324-2dcc6047-300e-4fa7-a28d-2e6cbb-7242c98ea4.webp" alt="" width="400" height="80"/>
-</a>
+- **Zcash** has an incoming viewing key, which shows payments received, and a full viewing key, which shows outgoing payments too. An auditor with a full viewing key can check a balance without being able to spend. See [Viewing Keys](/zcash-tech/viewing-keys).
+- **Monero** has a private view key that shows incoming payments. Monero's own documentation says that it does not reliably show outgoing ones, so the balance it displays [should not be relied upon](https://www.getmonero.org/resources/moneropedia/viewkey.html). A sender can also [prove a single payment](https://www.getmonero.org/resources/user-guides/prove-payment.html) with that transaction's key.
 
+A standard way to prove a single Zcash payment, [ZIP 311](https://zips.z.cash/zip-0311), is still a draft.
 
-2) **Optional Visibility**: Zcash allows users to choose between transparent (non-private) and shielded (private) transactions. This connotes that Zcash offers users the flexibility to either keep their financial information private (shielded) or make it transparent and publicly available similar to most other blockchains as explained on [Zcash official website](https://z.cash/learn/what-is-the-difference-between-shielded-and-transparent-zcash/). This opt-in privacy allows for greater flexibility and business/organisational relevant use cases, as some transactions may require less privacy for public scrutiny, while others benefit from enhanced privacy.
+### Optional and default privacy
 
+Zcash has transparent and shielded addresses. An organization can publish its accounts on a transparent address and pay salaries from a shielded one. The cost of this choice is that a user can end up with public transactions by accident. Monero hides the sender, recipient and amount in every transaction, so its users do not have to choose.
 
-3) **Anonymity Set**: The [anonymity set](https://docs.wasabiwallet.io/FAQ/FAQ-UseWasabi.html#what-is-the-difference-between-anonymity-set-and-anonymity-score) of zero knowledge shielded pools comprises all transactions that have *ever* occurred. This is significantly larger than most other on-chain techniques for achieving transaction unlinkability. Note: this only applies to transactions within the same shielded pool.
+### Trusted setup and proof bugs
 
-The use of decoys does increase the anonymity set. However this approach is dependent entirely on the number of *real* users on the network. 
+Zcash's first two shielded pools, Sprout and Sapling, needed a [trusted setup](/zcash-tech/sapling): a ceremony in which several people created the parameters and destroyed the secrets behind them. Orchard, which launched with NU5 in May 2022, removed that requirement by using [Halo 2](/zcash-tech/halo). Ironwood, the current pool, uses Halo 2 as well. Monero's ring signatures and RingCT do not need a trusted setup either.
 
-4) **No Trusted Setup**: Zcash's Sprout & Sapling setup utilized a multi-party computation known as the "trusted setup ceremony". The recent NU5 upgrade did not require any Trust in the integrity of the zero knowledge circuit's setup. [Read ECC Blog on NU5](https://electriccoin.co/blog/nu5-activates-on-mainnet-eliminating-trusted-setup-and-launching-a-new-era-for-zcash/).
+A proof system still depends on correct code. In May 2026, a researcher found a bug in the Orchard circuit that could have allowed counterfeit ZEC inside the pool. There is no evidence that it was used. The circuit was fixed in June, and funds now move to [Ironwood](/zcash-tech/ironwood) through a public checkpoint that counts them.
 
-5) **Data Privacy**: The [zk-SNARK technology](https://zechub.wiki/zcash-tech/zk-snarks) used in Zcash's shielded pools allows for significantly enhanced security for users. The reduction of metadata leakage on-chain means that users are safe from adversaries such as potential hackers or oppressive state bodies. 
+### Side by side
 
-There are a number of instances in which bugs have been identified in Monero's decoy selection algorithm. These bugs had the potential to reveal user spends according to a report from [CoinDesk](https://coindesk.com/markets/2021/07/27/bug-found-in-decoy-algorithm-for-privacy-coin-monero). 
+| | Zcash (shielded) | Monero |
+|---|---|---|
+| Hides the sender with | Zero-knowledge proof | Ring signature with decoys |
+| Anonymity set for a spend | All notes in the pool so far | 16 coins |
+| Recipient and amount | Encrypted | One-time address and hidden amount |
+| Private by default | No, transparent addresses also exist | Yes |
+| Viewing Key | Incoming only, or incoming and outgoing | Incoming only |
+| Trusted setup | None for Orchard and Ironwood | None |
 
+### What FCMP++ would change
 
-In summary what really matters the most is to reduce or eliminate the leak of user information and data as explained by Zooko at the [Orchid (priv8) AMA live session](https://youtube.com/watch?v=XpRzKqEfpP4&feature=share9) 
+[FCMP++](https://www.getmonero.org/2024/04/27/fcmps.html) (full-chain membership proofs) would let a Monero spend prove that its coin is somewhere among all coins on the chain. That is the same idea as Zcash's note commitment tree, and it would remove the 16-coin limit. The code is in development. The latest release, 0.18.5.5 from December 2026, still follows the rules from Monero's August 2022 upgrade, with a ring size of 16.
 
+## Visual / Analogy
 
-<a href="">
-    <img src="/content-images/257788813-509f1139-7daa-4f95-bbb4-c53564-f815d11477.webp" alt="" width="400" height="200"/>
-</a>
+Imagine someone pays from a safe deposit box, and you want to know which box was opened.
 
+With decoys, the bank gives you a list of 16 box numbers and says that one of them was opened. You can start crossing numbers off, especially if some of the boxes are yours.
 
-____
+With a zero-knowledge proof, the bank confirms that a valid box in the building was opened and gives you no list at all.
 
-***Reference Links***
+## Practical Implications
 
-https://z.cash/learn/
+<img src="/content-images/257788813-509f1139-7daa-4f95-bbb4-c53564-f815d11477.webp" alt="Keyboard key with a padlock and the words Data privacy" width="400" height="200"/>
 
-https://www.getmonero.org/get-started/what-is-monero/
+Neither system hides your IP address, what you tell an exchange, or what you post online. Zooko talks about limiting leaks of user data in this [Orchid (priv8) AMA live session](https://youtube.com/watch?v=XpRzKqEfpP4&feature=share9).
 
-https://youtu.be/9s3EbSKDA3o
+With Zcash, the most useful habit is to keep funds shielded and pay from shielded to shielded. [Using ZEC, privately](/guides/using-zec-privately) explains how.
 
-https://electriccoin.co/blog/nu5-activates-on-mainnet-eliminating-trusted-setup-and-launching-a-new-era-for-zcash/
+## Common Mistakes
 
-https://youtu.be/XpRzKqEfpP4
+- **"All ZEC is private."** Only shielded ZEC is. A transparent address is as public as a Bitcoin address.
+- **"Monero has no way to share transaction data."** It has view keys and payment proofs, with the limits described above.
+- **"A ring signature proves who paid."** It shows that one of 16 coins was spent. Any narrowing comes from outside information.
+- **"No trusted setup means no bugs."** The Orchard bug of 2026 was in a system without a trusted setup.
+- **"Monero already uses FCMP++."** Check the current release before repeating this, because the plan can change.
 
-https://electriccoin.co/blog/zcash-evolution/
+## Resources
 
-https://web.archive.org/web/20240327000137/https://electriccoin.co/zcash-metrics/
-https://electriccoin.co/blog/viewing-keys-selective-disclosure/
+- [What is the difference between shielded and transparent Zcash?](https://z.cash/learn/what-is-the-difference-between-shielded-and-transparent-zcash/)
+- [Zcash Protocol Specification](https://zips.z.cash/protocol/protocol.pdf)
+- [What is Monero?](https://www.getmonero.org/get-started/what-is-monero/)
+- [Monero network upgrade history](https://github.com/monero-project/monero#scheduled-softwarenetwork-upgrades)
+- [ECC on viewing keys and selective disclosure](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
+- [ECC on NU5 and the end of trusted setup](https://electriccoin.co/blog/nu5-activates-on-mainnet-eliminating-trusted-setup-and-launching-a-new-era-for-zcash/)
+- [ZecHub thread on RingCT](https://twitter.com/ZecHub/status/1636473585781948416)
 
+## Related Pages
 
-
+- [zk-SNARKs](/zcash-tech/zk-snarks): the proofs behind shielded ZEC
+- [CryptoNote](/zero-to-zero-knowledge/cryptonote): the protocol family Monero comes from
+- [Shielded Pools](/using-zcash/shielded-pools): Sapling, Orchard and Ironwood
+- [Viewing Keys](/zcash-tech/viewing-keys): share read access without spending access
+- [Using ZEC, privately](/guides/using-zec-privately): practical steps
